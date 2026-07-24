@@ -5,6 +5,7 @@ import (
 	"strings"
 
 	"github.com/sagernet/sing-box/adapter"
+	C "github.com/sagernet/sing-box/constant"
 )
 
 var _ RuleItem = (*ProcessItem)(nil)
@@ -20,7 +21,7 @@ func NewProcessItem(processNameList []string) *ProcessItem {
 		processMap: make(map[string]bool),
 	}
 	for _, processName := range processNameList {
-		rule.processMap[processName] = true
+		rule.processMap[processMatchKey(processName)] = true
 	}
 	return rule
 }
@@ -29,7 +30,14 @@ func (r *ProcessItem) Match(metadata *adapter.InboundContext) bool {
 	if metadata.ProcessInfo == nil || metadata.ProcessInfo.ProcessPath == "" {
 		return false
 	}
-	return r.processMap[filepath.Base(metadata.ProcessInfo.ProcessPath)]
+	return r.processMap[processMatchKey(filepath.Base(metadata.ProcessInfo.ProcessPath))]
+}
+
+func processMatchKey(value string) string {
+	if C.IsWindows || C.IsDarwin && !C.IsIos {
+		return strings.ToLower(value)
+	}
+	return value
 }
 
 func (r *ProcessItem) String() string {
