@@ -42,7 +42,7 @@ require (
 	github.com/sagernet/nftables v0.3.0-mod.4.0.20261114074246-0b310c3e010b
 	github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1
 	github.com/sagernet/sing v0.9.7-0.20261230095702-6616830d5bce
-	github.com/sagernet/sing-anytls v0.0.0-20260902113941-3a0c2f92e1af
+	github.com/sagernet/sing-anytls v0.0.0-20260902142641-43bb1cbea74e
 	github.com/sagernet/sing-cloudflared v0.1.4-0.20261215151234-52a3a5dde868
 	github.com/sagernet/sing-mux v0.3.10-0.20261230102436-9441b211b848
 	github.com/sagernet/sing-openconnect v0.1.1-0.20261228091728-e3b3a9a14116
