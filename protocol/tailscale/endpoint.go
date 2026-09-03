@@ -72,6 +72,7 @@ var (
 	_ adapter.InterfaceUpdateListener     = (*Endpoint)(nil)
 	_ adapter.Referrer                    = (*Endpoint)(nil)
 	_ adapter.OutboundWithMultiplex       = (*Endpoint)(nil)
+	_ adapter.OnDemandEndpoint            = (*Endpoint)(nil)
 	_ dialer.PacketDialerWithDestination  = (*Endpoint)(nil)
 	_ tun.Port                            = (*Endpoint)(nil)
 )
@@ -122,6 +123,9 @@ type Endpoint struct {
 	sshServerInstance *tailssh.Server
 	sshServerOptions  *option.TailscaleSSHServerOptions
 	taildrop          *taildropManager
+	onDemand          bool
+	suspendAccess     sync.Mutex
+	suspended         atomic.Bool
 
 	systemInterface     bool
 	systemInterfaceName string
@@ -247,6 +251,7 @@ func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextL
 		systemInterfaceName:        options.SystemInterfaceName,
 		systemInterfaceMTU:         options.SystemInterfaceMTU,
 		keyAuth:                    options.AuthKey != "",
+		onDemand:                   options.OnDemand,
 	}, nil
 }
 
@@ -572,6 +577,9 @@ func (t *Endpoint) postStart(scope *adapter.Scope) error {
 		t.sshReconfigHook = sshServer.OnReconfig
 		t.sshServerInstance = sshServer
 	}
+	if t.onDemand {
+		t.SetKeepIdleConnections(false)
+	}
 	go t.watchState(scope.Context())
 	t.started.Store(true)
 	scope.Add(func() error {
@@ -637,6 +645,9 @@ func (t *Endpoint) watchState(ctx context.Context) {
 				reportedAuthURL = ""
 				if exitNodePending {
 					tryApplyExitNode()
+				}
+				if t.suspended.Load() {
+					t.updateRunning()
 				}
 			}
 			return true
@@ -796,6 +807,32 @@ func (t *Endpoint) InterfaceUpdated(ctx context.Context) {
 	}
 }
 
+func (t *Endpoint) OnDemand() bool {
+	return t.onDemand
+}
+
+func (t *Endpoint) SetKeepIdleConnections(keep bool) {
+	t.suspended.Store(!keep)
+	t.updateRunning()
+}
+
+func (t *Endpoint) updateRunning() {
+	t.suspendAccess.Lock()
+	defer t.suspendAccess.Unlock()
+	localBackend := t.server.ExportLocalBackend()
+	suspended := t.suspended.Load()
+	if suspended && localBackend.State() != ipn.Running {
+		return
+	}
+	_, err := localBackend.EditPrefs(&ipn.MaskedPrefs{
+		Prefs:          ipn.Prefs{WantRunning: !suspended},
+		WantRunningSet: true,
+	})
+	if err != nil {
+		t.logger.Error(E.Cause(err, "update running state"))
+	}
+}
+
 func (t *Endpoint) DialContext(ctx context.Context, network string, destination M.Socksaddr) (net.Conn, error) {
 	switch network {
 	case N.NetworkTCP:
@@ -805,6 +842,9 @@ func (t *Endpoint) DialContext(ctx context.Context, network string, destination 
 	}
 	if !t.started.Load() {
 		return nil, E.New("Tailscale is not ready yet")
+	}
+	if t.suspended.Load() {
+		return nil, endpoint.ErrSuspended
 	}
 	if destination.IsDomain() {
 		destinationAddresses, err := t.dnsRouter.Lookup(ctx, destination.Fqdn, adapter.DNSQueryOptions{})
@@ -864,6 +904,9 @@ func (t *Endpoint) DialContext(ctx context.Context, network string, destination 
 func (t *Endpoint) listenPacketWithAddress(ctx context.Context, destination M.Socksaddr) (net.PacketConn, error) {
 	if !t.started.Load() {
 		return nil, E.New("Tailscale is not ready yet")
+	}
+	if t.suspended.Load() {
+		return nil, endpoint.ErrSuspended
 	}
 	if t.systemDialer != nil {
 		return t.systemDialer.ListenPacket(ctx, destination)

@@ -19,7 +19,7 @@ func (e *Endpoint) PortMTU() uint32 {
 }
 
 func (e *Endpoint) WritePackets(packets [][]byte) error {
-	wgDevice := e.device
+	wgDevice := e.device.Load()
 	if wgDevice == nil {
 		return E.New("WireGuard device is not ready")
 	}

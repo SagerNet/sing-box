@@ -10,6 +10,7 @@ import (
 	"os"
 	"strings"
 	"sync"
+	"sync/atomic"
 
 	"github.com/sagernet/sing-box/common/dialer"
 	"github.com/sagernet/sing-box/service/powerreport"
@@ -34,12 +35,13 @@ type Endpoint struct {
 	allowedAddress []netip.Prefix
 	tunDevice      Device
 	returnDevice   *returnDeviceWrapper
-	device         *device.Device
+	device         atomic.Pointer[device.Device]
 	allowedIPs     *device.AllowedIPs
 	egressPool     *tun.UDPEgressPool
 	pause          pause.Manager
 	pauseCallback  *list.Element[pause.Callback]
 	stateAccess    sync.Mutex
+	suspended      atomic.Bool
 }
 
 func NewEndpoint(options EndpointOptions) (*Endpoint, error) {
@@ -249,18 +251,18 @@ func (e *Endpoint) Start() error {
 	}
 	e.allowedIPs = wgDevice.AllowedIPs()
 	e.stateAccess.Lock()
-	e.device = wgDevice
 	e.pause = service.FromContext[pause.Manager](e.options.Context)
+	e.device.Store(wgDevice)
 	if e.pause != nil {
 		e.pauseCallback = e.pause.RegisterCallback(e.onPauseUpdated)
 	}
-	if e.pause == nil || !e.pause.IsNetworkPaused() {
+	if !e.suspended.Load() && (e.pause == nil || !e.pause.IsNetworkPaused()) {
 		err = wgDevice.Up()
 	}
 	if err != nil {
 		pauseCallback := e.pauseCallback
 		e.pauseCallback = nil
-		e.device = nil
+		e.device.Store(nil)
 		e.stateAccess.Unlock()
 		if pauseCallback != nil {
 			e.pause.UnregisterCallback(pauseCallback)
@@ -286,6 +288,30 @@ func (e *Endpoint) ListenPacket(ctx context.Context, destination M.Socksaddr) (n
 	return e.tunDevice.ListenPacket(ctx, destination)
 }
 
+func (e *Endpoint) Suspended() bool {
+	return e.suspended.Load()
+}
+
+func (e *Endpoint) SetSuspended(suspended bool) {
+	e.stateAccess.Lock()
+	defer e.stateAccess.Unlock()
+	if e.suspended.Load() == suspended {
+		return
+	}
+	wgDevice := e.device.Load()
+	if suspended {
+		e.suspended.Store(true)
+		if wgDevice != nil {
+			wgDevice.Down()
+		}
+		return
+	}
+	if wgDevice != nil && (e.pause == nil || !e.pause.IsNetworkPaused()) {
+		wgDevice.Up()
+	}
+	e.suspended.Store(false)
+}
+
 func (e *Endpoint) Close() error {
 	if e.pauseCallback != nil {
 		e.pause.UnregisterCallback(e.pauseCallback)
@@ -296,11 +322,13 @@ func (e *Endpoint) Close() error {
 		e.egressPool = nil
 	}
 	e.stateAccess.Lock()
-	defer e.stateAccess.Unlock()
-	if e.device != nil {
-		e.device.Down()
-		e.device.Close()
-		e.device = nil
+	wgDevice := e.device.Swap(nil)
+	if wgDevice != nil {
+		wgDevice.Down()
+		wgDevice.Close()
+	}
+	e.stateAccess.Unlock()
+	if wgDevice != nil {
 		return nil
 	}
 	return e.tunDevice.Close()
@@ -316,10 +344,11 @@ func (e *Endpoint) Lookup(address netip.Addr) *device.Peer {
 func (e *Endpoint) BindUpdate() error {
 	e.stateAccess.Lock()
 	defer e.stateAccess.Unlock()
-	if e.device == nil || e.pause != nil && e.pause.IsNetworkPaused() {
+	wgDevice := e.device.Load()
+	if wgDevice == nil || e.suspended.Load() || e.pause != nil && e.pause.IsNetworkPaused() {
 		return nil
 	}
-	return e.device.BindUpdate()
+	return wgDevice.BindUpdate()
 }
 
 func (e *Endpoint) onPauseUpdated(event int) {
@@ -332,13 +361,14 @@ func (e *Endpoint) onPauseUpdated(event int) {
 func (e *Endpoint) updateNetworkPause(paused bool) {
 	e.stateAccess.Lock()
 	defer e.stateAccess.Unlock()
-	if e.device == nil || paused != e.pause.IsNetworkPaused() {
+	wgDevice := e.device.Load()
+	if wgDevice == nil || paused != e.pause.IsNetworkPaused() {
 		return
 	}
 	if paused {
-		e.device.Down()
-	} else {
-		e.device.Up()
+		wgDevice.Down()
+	} else if !e.suspended.Load() {
+		wgDevice.Up()
 	}
 }
 

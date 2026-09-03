@@ -111,7 +111,7 @@ func (t *Endpoint) DetachReturn(returnPath tun.Return) error {
 }
 
 func (t *Endpoint) WritePackets(packets [][]byte) error {
-	if !t.started.Load() {
+	if !t.started.Load() || t.suspended.Load() {
 		return E.New("Tailscale is not ready yet")
 	}
 	unmatched, err := t.wgEngine.InputPackets(packets)

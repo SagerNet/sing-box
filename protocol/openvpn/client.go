@@ -36,6 +36,7 @@ var (
 	_ adapter.OutboundWithPreferredRoutes = (*ClientEndpoint)(nil)
 	_ adapter.FlowOutbound                = (*ClientEndpoint)(nil)
 	_ adapter.InterfaceUpdateListener     = (*ClientEndpoint)(nil)
+	_ adapter.OnDemandEndpoint            = (*ClientEndpoint)(nil)
 	_ dialer.PacketDialerWithDestination  = (*ClientEndpoint)(nil)
 	_ tun.Port                            = (*ClientEndpoint)(nil)
 )
@@ -50,6 +51,8 @@ type ClientEndpoint struct {
 	queryOptions   adapter.DNSQueryOptions
 	client         *ovpn.Client
 	device         ovpntransport.Device
+	onDemand       bool
+	suspended      atomic.Bool
 	stateAccess    sync.Mutex
 	state          atomic.Pointer[clientState]
 	dnsTransport   *DNSTransport
@@ -82,6 +85,7 @@ func NewClientEndpoint(ctx context.Context, router adapter.Router, logger log.Co
 		loopContext:   loopContext,
 		cancelLoop:    cancelLoop,
 		dnsRouter:     service.FromContext[adapter.DNSRouter](ctx),
+		onDemand:      options.OnDemand,
 		statusUpdated: make(chan struct{}),
 	}
 	success := false
@@ -612,6 +616,9 @@ func (c *ClientEndpoint) Start(stage adapter.StartStage, scope *adapter.Scope) e
 			loopGroup.Wait()
 			return nil
 		})
+		if c.onDemand {
+			c.SetKeepIdleConnections(false)
+		}
 		err := c.client.Start()
 		if err != nil {
 			return err
@@ -666,6 +673,60 @@ func (c *ClientEndpoint) InterfaceUpdated(ctx context.Context) {
 	c.client.RestartSession()
 }
 
+func (c *ClientEndpoint) OnDemand() bool {
+	return c.onDemand
+}
+
+func (c *ClientEndpoint) SetKeepIdleConnections(keep bool) {
+	c.suspended.Store(!keep)
+	if keep {
+		c.client.Resume()
+	} else {
+		c.client.Suspend()
+	}
+}
+
+func (c *ClientEndpoint) waitReady(ctx context.Context) error {
+	if c.suspended.Load() {
+		return endpoint.ErrSuspended
+	}
+	if c.client.PendingChallenge() != nil {
+		return endpoint.ErrLoginRequired
+	}
+	if !c.onDemand {
+		if !c.ready() || !c.client.Ready() {
+			return endpoint.ErrNotReady
+		}
+		return nil
+	}
+	waitCtx, cancel := context.WithTimeout(ctx, C.TCPTimeout)
+	defer cancel()
+	err := c.client.WaitReady(waitCtx)
+	if err != nil {
+		return err
+	}
+	for {
+		c.statusAccess.Lock()
+		statusUpdated := c.statusUpdated
+		terminalError := c.terminalError
+		c.statusAccess.Unlock()
+		if c.suspended.Load() {
+			return endpoint.ErrSuspended
+		}
+		if terminalError != "" {
+			return E.New(terminalError)
+		}
+		if c.ready() {
+			return nil
+		}
+		select {
+		case <-waitCtx.Done():
+			return waitCtx.Err()
+		case <-statusUpdated:
+		}
+	}
+}
+
 func (c *ClientEndpoint) PreMatchFlow(network string, destination netip.Addr) adapter.PreMatchAction {
 	return adapter.PreMatchFlow
 }
@@ -702,7 +763,7 @@ func (c *ClientEndpoint) ready() bool {
 func (c *ClientEndpoint) WritePackets(packets [][]byte) error {
 	state := c.state.Load()
 	if !state.started || !state.tunnelConfigured {
-		return E.New("endpoint is not ready yet")
+		return endpoint.ErrNotReady
 	}
 	if state.blockIPv6 {
 		outboundPackets := packets[:0]
@@ -722,7 +783,7 @@ func (c *ClientEndpoint) WritePackets(packets [][]byte) error {
 	}
 	err := c.client.WriteDataPacketBuffers(packetBuffers)
 	if E.IsMulti(err, ovpn.ErrDataChannelNotReady) {
-		return E.New("endpoint is not ready yet")
+		return endpoint.ErrNotReady
 	}
 	return err
 }
@@ -769,8 +830,9 @@ func (c *ClientEndpoint) DialContext(ctx context.Context, network string, destin
 	case N.NetworkUDP:
 		c.logger.InfoContext(ctx, "outbound packet connection to ", destination)
 	}
-	if !c.ready() || !c.client.Ready() {
-		return nil, E.New("endpoint is not ready yet")
+	readyErr := c.waitReady(ctx)
+	if readyErr != nil {
+		return nil, readyErr
 	}
 	if destination.IsDomain() {
 		destinationAddresses, err := c.dnsRouter.Lookup(ctx, destination.Fqdn, adapter.DNSQueryOptions{})
@@ -787,8 +849,9 @@ func (c *ClientEndpoint) DialContext(ctx context.Context, network string, destin
 
 func (c *ClientEndpoint) ListenPacketWithDestination(ctx context.Context, destination M.Socksaddr) (net.PacketConn, netip.Addr, error) {
 	c.logger.InfoContext(ctx, "outbound packet connection to ", destination)
-	if !c.ready() || !c.client.Ready() {
-		return nil, netip.Addr{}, E.New("endpoint is not ready yet")
+	readyErr := c.waitReady(ctx)
+	if readyErr != nil {
+		return nil, netip.Addr{}, readyErr
 	}
 	if destination.IsDomain() {
 		destinationAddresses, err := c.dnsRouter.Lookup(ctx, destination.Fqdn, adapter.DNSQueryOptions{})

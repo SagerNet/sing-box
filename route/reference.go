@@ -11,6 +11,7 @@ import (
 	"github.com/sagernet/sing-box/option"
 	"github.com/sagernet/sing/common/observable"
 	"github.com/sagernet/sing/service"
+	"github.com/sagernet/sing/service/pause"
 )
 
 var _ adapter.LifecycleService = (*ReferenceManager)(nil)
@@ -24,6 +25,7 @@ type ReferenceManager struct {
 	staticTransports       []string
 	domainResolvers        map[string]string
 	subscriber             *observable.Subscriber[struct{}]
+	pauseManager           pause.Manager
 	keepIdle               map[any]bool
 	unreferencedTransports map[string]bool
 }
@@ -68,6 +70,8 @@ func NewReferenceManager(ctx context.Context, logger log.ContextLogger, options 
 		staticOutbounds:  staticOutbounds,
 		staticTransports: staticTransports,
 		domainResolvers:  domainResolvers,
+		subscriber:       observable.NewSubscriber[struct{}](1),
+		pauseManager:     service.FromContext[pause.Manager](ctx),
 	}
 }
 
@@ -86,7 +90,6 @@ func (m *ReferenceManager) Start(stage adapter.StartStage, scope *adapter.Scope)
 	if stage != adapter.StartStateStarted {
 		return nil
 	}
-	m.subscriber = observable.NewSubscriber[struct{}](1)
 	scope.Add(m.subscriber.Close)
 	history := service.PtrFromContext[urltest.HistoryStorage](m.ctx)
 	if history != nil {
@@ -95,6 +98,18 @@ func (m *ReferenceManager) Start(stage adapter.StartStage, scope *adapter.Scope)
 	clashMode := service.PtrFromContext[clashmode.Manager](m.ctx)
 	if clashMode != nil {
 		clashMode.AddUpdateHook(m.subscriber)
+	}
+	if m.pauseManager != nil {
+		pauseCallback := m.pauseManager.RegisterCallback(func(event int) {
+			switch event {
+			case pause.EventDevicePaused, pause.EventDeviceWake:
+				m.subscriber.Emit(struct{}{})
+			}
+		})
+		scope.Add(func() error {
+			m.pauseManager.UnregisterCallback(pauseCallback)
+			return nil
+		})
 	}
 	m.update()
 	go m.loop()
@@ -142,7 +157,12 @@ func (m *ReferenceManager) update() {
 			outboundQueue = append(outboundQueue, defaultOutbound.Tag())
 		}
 	}
+	var onDemandEndpoints []adapter.OnDemandEndpoint
 	for _, outbound := range outboundManager.Outbounds() {
+		if onDemandEndpoint, isOnDemandEndpoint := outbound.(adapter.OnDemandEndpoint); isOnDemandEndpoint && onDemandEndpoint.OnDemand() {
+			onDemandEndpoints = append(onDemandEndpoints, onDemandEndpoint)
+			continue
+		}
 		if _, isEndpoint := outbound.(adapter.Endpoint); isEndpoint {
 			outboundQueue = append(outboundQueue, outbound.Tag())
 		}
@@ -210,6 +230,7 @@ func (m *ReferenceManager) update() {
 		}
 	}
 
+	devicePaused := m.pauseManager != nil && m.pauseManager.IsDevicePaused()
 	keepIdle := make(map[any]bool)
 	for _, outbound := range outboundManager.Outbounds() {
 		keeper, isKeeper := outbound.(adapter.IdleConnectionKeeper)
@@ -224,6 +245,18 @@ func (m *ReferenceManager) update() {
 			typeName: outbound.Type(),
 			tag:      outbound.Tag(),
 			keep:     referencedOutbounds[outbound.Tag()],
+		})
+	}
+	for _, endpoint := range onDemandEndpoints {
+		m.applyKeepIdle(keepIdle, idleTarget{
+			value:        endpoint,
+			keeper:       endpoint,
+			kind:         "endpoint/",
+			action:       "suspending",
+			typeName:     endpoint.Type(),
+			tag:          endpoint.Tag(),
+			keep:         referencedOutbounds[endpoint.Tag()] && !devicePaused,
+			devicePaused: devicePaused,
 		})
 	}
 	unreferencedTransports := make(map[string]bool)
@@ -261,13 +294,14 @@ type idleKeeper interface {
 }
 
 type idleTarget struct {
-	value    any
-	keeper   idleKeeper
-	kind     string
-	action   string
-	typeName string
-	tag      string
-	keep     bool
+	value        any
+	keeper       idleKeeper
+	kind         string
+	action       string
+	typeName     string
+	tag          string
+	keep         bool
+	devicePaused bool
 }
 
 func (m *ReferenceManager) applyKeepIdle(keepIdle map[any]bool, target idleTarget) {
@@ -277,7 +311,11 @@ func (m *ReferenceManager) applyKeepIdle(keepIdle map[any]bool, target idleTarge
 		return
 	}
 	if !target.keep {
-		m.logger.Debug(target.kind, target.typeName, "[", target.tag, "] is unreferenced, ", target.action)
+		if target.devicePaused {
+			m.logger.Debug(target.kind, target.typeName, "[", target.tag, "] device paused, ", target.action)
+		} else {
+			m.logger.Debug(target.kind, target.typeName, "[", target.tag, "] is unreferenced, ", target.action)
+		}
 	}
 	target.keeper.SetKeepIdleConnections(target.keep)
 }
