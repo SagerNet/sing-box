@@ -30,6 +30,7 @@ var (
 	_ adapter.OutboundWithPreferredRoutes = (*Endpoint)(nil)
 	_ adapter.InterfaceUpdateListener     = (*Endpoint)(nil)
 	_ adapter.OutboundWithMultiplex       = (*Endpoint)(nil)
+	_ adapter.OnDemandEndpoint            = (*Endpoint)(nil)
 	_ dialer.PacketDialerWithDestination  = (*Endpoint)(nil)
 )
 
@@ -45,6 +46,7 @@ type Endpoint struct {
 	logger         logger.ContextLogger
 	localAddresses []netip.Prefix
 	endpoint       *wireguard.Endpoint
+	onDemand       bool
 	bindAccess     sync.Mutex
 	started        atomic.Bool
 }
@@ -57,6 +59,7 @@ func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextL
 		dnsRouter:      service.FromContext[adapter.DNSRouter](ctx),
 		logger:         logger,
 		localAddresses: options.Address,
+		onDemand:       options.OnDemand,
 	}
 	if options.Detour != "" && options.ListenPort != 0 {
 		return nil, E.New("`listen_port` is conflict with `detour`")
@@ -138,6 +141,7 @@ func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextL
 func (w *Endpoint) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 	switch stage {
 	case adapter.StartStateInitialize:
+		w.endpoint.SetSuspended(w.onDemand)
 		scope.Add(w.endpoint.Close)
 	case adapter.StartStateStart:
 		return w.endpoint.Start(false)
@@ -166,6 +170,14 @@ func (w *Endpoint) InterfaceUpdated(ctx context.Context) {
 		return
 	}
 	go w.updateBind(ctx)
+}
+
+func (w *Endpoint) OnDemand() bool {
+	return w.onDemand
+}
+
+func (w *Endpoint) SetKeepIdleConnections(keep bool) {
+	w.endpoint.SetSuspended(!keep)
 }
 
 func (w *Endpoint) updateBind(ctx context.Context) {
@@ -223,7 +235,7 @@ func (w *Endpoint) NewDNSPacket(payload []byte, source M.Socksaddr, destination 
 }
 
 func (w *Endpoint) WritePackets(packets [][]byte) error {
-	if !w.started.Load() {
+	if !w.started.Load() || w.endpoint.Suspended() {
 		return E.New("WireGuard is not ready yet")
 	}
 	return w.endpoint.WritePackets(packets)
@@ -283,6 +295,9 @@ func (w *Endpoint) DialContext(ctx context.Context, network string, destination 
 	if !w.started.Load() {
 		return nil, E.New("WireGuard is not ready yet")
 	}
+	if w.endpoint.Suspended() {
+		return nil, endpoint.ErrSuspended
+	}
 	if destination.IsDomain() {
 		destinationAddresses, err := w.dnsRouter.Lookup(ctx, destination.Fqdn, adapter.DNSQueryOptions{})
 		if err != nil {
@@ -299,6 +314,9 @@ func (w *Endpoint) ListenPacketWithDestination(ctx context.Context, destination 
 	w.logger.InfoContext(ctx, "outbound packet connection to ", destination)
 	if !w.started.Load() {
 		return nil, netip.Addr{}, E.New("WireGuard is not ready yet")
+	}
+	if w.endpoint.Suspended() {
+		return nil, netip.Addr{}, endpoint.ErrSuspended
 	}
 	if destination.IsDomain() {
 		destinationAddresses, err := w.dnsRouter.Lookup(ctx, destination.Fqdn, adapter.DNSQueryOptions{})

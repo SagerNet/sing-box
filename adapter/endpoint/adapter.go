@@ -1,6 +1,17 @@
 package endpoint
 
-import "github.com/sagernet/sing-box/option"
+import (
+	"context"
+
+	"github.com/sagernet/sing-box/option"
+	E "github.com/sagernet/sing/common/exceptions"
+)
+
+var (
+	ErrNotReady      = E.New("endpoint is not ready yet")
+	ErrSuspended     = E.Cause(context.Canceled, "endpoint suspended")
+	ErrLoginRequired = E.New("login required")
+)
 
 type Adapter struct {
 	endpointType string
