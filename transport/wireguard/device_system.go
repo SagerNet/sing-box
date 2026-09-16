@@ -9,7 +9,6 @@ import (
 	"sync"
 
 	"github.com/sagernet/sing-box/adapter"
-	transportDevice "github.com/sagernet/sing-box/transport/device"
 	"github.com/sagernet/sing-tun"
 	"github.com/sagernet/sing/common"
 	M "github.com/sagernet/sing/common/metadata"
@@ -33,24 +32,13 @@ type systemDevice struct {
 }
 
 func newSystemDevice(options DeviceOptions) (*systemDevice, error) {
-	var inet4Address netip.Addr
-	var inet6Address netip.Addr
-	if len(options.Address) > 0 {
-		if prefix := common.Find(options.Address, func(it netip.Prefix) bool {
-			return it.Addr().Is4()
-		}); prefix.IsValid() {
-			inet4Address = prefix.Addr()
-		}
+	if options.Name == "" {
+		options.Name = tun.CalculateInterfaceName("wg")
 	}
-	if len(options.Address) > 0 {
-		if prefix := common.Find(options.Address, func(it netip.Prefix) bool {
-			return it.Addr().Is6()
-		}); prefix.IsValid() {
-			inet6Address = prefix.Addr()
-		}
-	}
+	inet4Address, inet6Address := deviceAddresses(options.Address)
 	return &systemDevice{
 		options:      options,
+		dialer:       options.CreateDialer(options.Name),
 		events:       make(chan wgTun.Event, 1),
 		inet4Address: inet4Address,
 		inet6Address: inet6Address,
@@ -102,7 +90,7 @@ func (w *systemDevice) Start() error {
 	if runtime.GOOS == "darwin" {
 		tunOptions.AutoRoute = true
 	}
-	tunInterface, err := transportDevice.OpenTun(&tunOptions, "wg", "")
+	tunInterface, err := tun.New(tunOptions)
 	if err != nil {
 		return err
 	}
@@ -111,8 +99,6 @@ func (w *systemDevice) Start() error {
 		tunInterface.Close()
 		return err
 	}
-	w.options.Name = tunOptions.Name
-	w.dialer = w.options.CreateDialer(tunOptions.Name)
 	w.options.Logger.Info("started at ", w.options.Name)
 	w.device = tunInterface
 	batchTUN, isBatchTUN := tunInterface.(tun.LinuxTUN)
