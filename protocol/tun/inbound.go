@@ -602,7 +602,7 @@ func (t *Inbound) JudgeFlow(network uint8, source netip.AddrPort, destination ne
 	}) {
 		return tun.FlowVerdict{Action: tun.ActionBypass}
 	}
-	return adapter.JudgeFlow(t.router, t.tag, C.TypeTun, network, source, destination, firstPacket)
+	return adapter.JudgeFlow(t.router, adapter.InboundContext{Inbound: t.tag, InboundType: C.TypeTun}, network, source, destination, firstPacket)
 }
 
 func (t *Inbound) NewDNSPacket(payload []byte, source M.Socksaddr, destination M.Socksaddr, writer N.PacketWriter) {
