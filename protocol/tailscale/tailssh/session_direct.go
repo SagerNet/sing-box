@@ -1,4 +1,4 @@
-//go:build with_gvisor && unix && !ios
+//go:build with_tailscale && unix && !ios
 
 package tailssh
 

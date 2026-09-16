@@ -1,5 +1,3 @@
-//go:build with_gvisor
-
 package openconnect
 
 import (
@@ -18,17 +16,17 @@ type systemStackDevice struct {
 }
 
 func newSystemStackDevice(options DeviceOptions) (*systemStackDevice, error) {
-	stackOptions := options
-	stackOptions.System = false
-	if options.Name != "" {
-		stackOptions.ExcludeInterface = []string{options.Name}
-	}
-	stackDevice, err := newStackDevice(stackOptions)
+	system, err := newSystemDevice(options)
 	if err != nil {
 		return nil, err
 	}
+	stackDevice, err := newStackDevice(options)
+	if err != nil {
+		system.Close()
+		return nil, err
+	}
 	return &systemStackDevice{
-		systemDevice: newSystemDevice(options),
+		systemDevice: system,
 		stackDevice:  stackDevice,
 	}, nil
 }
