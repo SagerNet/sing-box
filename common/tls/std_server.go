@@ -411,14 +411,14 @@ func NewSTDServer(ctx context.Context, logger log.ContextLogger, options option.
 			tlsConfig.Certificates = []tls.Certificate{keyPair}
 		}
 	}
-	if len(options.ClientCertificate) > 0 || len(options.ClientCertificatePath) > 0 || len(options.ClientCertificatePublicKeySHA256) > 0 {
+	if len(options.ClientCertificate) > 0 || len(options.ClientCertificatePath) > 0 || len(options.ClientCertificateSHA256) > 0 || len(options.ClientCertificatePublicKeySHA256) > 0 {
 		if tlsConfig.ClientAuth == tls.NoClientCert {
 			tlsConfig.ClientAuth = tls.RequireAndVerifyClientCert
 		}
 	}
 	if tlsConfig.ClientAuth == tls.VerifyClientCertIfGiven || tlsConfig.ClientAuth == tls.RequireAndVerifyClientCert {
-		if len(options.ClientCertificatePublicKeySHA256) > 0 && (len(options.ClientCertificate) > 0 || len(options.ClientCertificatePath) > 0) {
-			return nil, E.New("client_certificate_public_key_sha256 is conflict with client_certificate or client_certificate_path")
+		if (len(options.ClientCertificateSHA256) > 0 || len(options.ClientCertificatePublicKeySHA256) > 0) && (len(options.ClientCertificate) > 0 || len(options.ClientCertificatePath) > 0) {
+			return nil, E.New("client_certificate_sha256 or client_certificate_public_key_sha256 is conflict with client_certificate or client_certificate_path")
 		}
 		if len(options.ClientCertificate) > 0 {
 			clientCertificateCA := x509.NewCertPool()
@@ -438,22 +438,23 @@ func NewSTDServer(ctx context.Context, logger log.ContextLogger, options option.
 				}
 			}
 			tlsConfig.ClientCAs = clientCertificateCA
-		} else if len(options.ClientCertificatePublicKeySHA256) > 0 {
-			verifyIfGiven := tlsConfig.ClientAuth == tls.VerifyClientCertIfGiven
+		} else if len(options.ClientCertificateSHA256) > 0 || len(options.ClientCertificatePublicKeySHA256) > 0 {
+			var certificateOptional bool
 			switch tlsConfig.ClientAuth {
 			case tls.RequireAndVerifyClientCert:
 				tlsConfig.ClientAuth = tls.RequireAnyClientCert
 			case tls.VerifyClientCertIfGiven:
 				tlsConfig.ClientAuth = tls.RequestClientCert
+				certificateOptional = true
 			}
 			tlsConfig.VerifyPeerCertificate = func(rawCerts [][]byte, verifiedChains [][]*x509.Certificate) error {
-				if verifyIfGiven && len(rawCerts) == 0 {
+				if certificateOptional && len(rawCerts) == 0 {
 					return nil
 				}
-				return VerifyPublicKeySHA256(options.ClientCertificatePublicKeySHA256, rawCerts)
+				return VerifyPinnedCertificate(options.ClientCertificateSHA256, options.ClientCertificatePublicKeySHA256, rawCerts)
 			}
 		} else {
-			return nil, E.New("missing client_certificate, client_certificate_path or client_certificate_public_key_sha256 for client authentication")
+			return nil, E.New("missing client_certificate, client_certificate_path, client_certificate_sha256 or client_certificate_public_key_sha256 for client authentication")
 		}
 	}
 	var echKeyPath string
