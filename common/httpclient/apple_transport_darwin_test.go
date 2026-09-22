@@ -50,10 +50,11 @@ type appleHTTPObservedRequest struct {
 }
 
 type appleHTTPTestServer struct {
-	baseURL        string
-	dialHost       string
-	certificatePEM string
-	publicKeyHash  []byte
+	baseURL         string
+	dialHost        string
+	certificatePEM  string
+	publicKeyHash   []byte
+	certificateHash []byte
 }
 
 func TestAppleTransportRoundTripHTTPS(t *testing.T) {
@@ -182,6 +183,49 @@ func TestAppleTransportPinnedPublicKey(t *testing.T) {
 	if err == nil {
 		response.Body.Close()
 		t.Fatal("expected incorrect pinned public key to fail")
+	}
+}
+
+func TestAppleTransportPinnedCertificate(t *testing.T) {
+	server := startAppleHTTPTestServer(t, func(w http.ResponseWriter, r *http.Request) {
+		w.WriteHeader(http.StatusOK)
+		_, _ = w.Write([]byte("pinned"))
+	})
+
+	goodTransport := newAppleHTTPTestTransport(t, server, option.HTTPClientOptions{
+		Version: 2,
+		OutboundTLSOptionsContainer: option.OutboundTLSOptionsContainer{
+			TLS: &option.OutboundTLSOptions{
+				Enabled:           true,
+				ServerName:        "localhost",
+				CertificateSHA256: badoption.Listable[[]byte]{server.certificateHash},
+			},
+		},
+	})
+
+	response, err := goodTransport.RoundTrip(newAppleHTTPRequest(t, http.MethodGet, server.URL("/good"), nil))
+	if err != nil {
+		t.Fatalf("expected pinned request to succeed: %v", err)
+	}
+	response.Body.Close()
+
+	badHash := append([]byte(nil), server.certificateHash...)
+	badHash[0] ^= 0xff
+	badTransport := newAppleHTTPTestTransport(t, server, option.HTTPClientOptions{
+		Version: 2,
+		OutboundTLSOptionsContainer: option.OutboundTLSOptionsContainer{
+			TLS: &option.OutboundTLSOptions{
+				Enabled:           true,
+				ServerName:        "localhost",
+				CertificateSHA256: badoption.Listable[[]byte]{badHash},
+			},
+		},
+	})
+
+	response, err = badTransport.RoundTrip(newAppleHTTPRequest(t, http.MethodGet, server.URL("/bad"), nil))
+	if err == nil {
+		response.Body.Close()
+		t.Fatal("expected incorrect pinned certificate to fail")
 	}
 }
 
@@ -353,10 +397,11 @@ func startAppleHTTPTestServer(t *testing.T, handler http.HandlerFunc) *appleHTTP
 	baseURL.Host = net.JoinHostPort("localhost", parsedURL.Port())
 
 	return &appleHTTPTestServer{
-		baseURL:        baseURL.String(),
-		dialHost:       parsedURL.Hostname(),
-		certificatePEM: serverCertificatePEM,
-		publicKeyHash:  certificatePublicKeySHA256(t, serverCertificate.Certificate[0]),
+		baseURL:         baseURL.String(),
+		dialHost:        parsedURL.Hostname(),
+		certificatePEM:  serverCertificatePEM,
+		publicKeyHash:   certificatePublicKeySHA256(t, serverCertificate.Certificate[0]),
+		certificateHash: certificateSHA256(serverCertificate.Certificate[0]),
 	}
 }
 
@@ -429,6 +474,11 @@ func newAppleHTTPTestCertificate(t *testing.T, serverName string) (stdtls.Certif
 		t.Fatal(err)
 	}
 	return certificate, string(certificatePEM)
+}
+
+func certificateSHA256(certificateDER []byte) []byte {
+	hashValue := sha256.Sum256(certificateDER)
+	return append([]byte(nil), hashValue[:]...)
 }
 
 func certificatePublicKeySHA256(t *testing.T, certificateDER []byte) []byte {
