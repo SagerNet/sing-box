@@ -82,6 +82,7 @@ func NewRealityServer(ctx context.Context, logger log.ContextLogger, options opt
 	if tls.ClientAuthType(options.ClientAuthentication) != tls.NoClientCert ||
 		len(options.ClientCertificate) > 0 ||
 		len(options.ClientCertificatePath) > 0 ||
+		len(options.ClientCertificateSHA256) > 0 ||
 		len(options.ClientCertificatePublicKeySHA256) > 0 {
 		return nil, E.New("client authentication is unavailable in reality")
 	}
