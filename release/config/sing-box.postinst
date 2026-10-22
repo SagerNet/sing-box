@@ -2,10 +2,6 @@
 
 set -e
 
-if command -v systemd-sysusers >/dev/null; then
-    systemd-sysusers sing-box.conf
-fi
-
 if [ -d /run/systemd/system ]; then
     systemctl --system daemon-reload >/dev/null || true
 fi
