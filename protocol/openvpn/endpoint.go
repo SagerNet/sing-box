@@ -34,8 +34,10 @@ func RegisterEndpoint(registry *endpoint.Registry) {
 
 type endpointBase struct {
 	endpoint.Adapter
-	router adapter.Router
-	logger log.ContextLogger
+	router  adapter.Router
+	logger  log.ContextLogger
+	system  bool
+	network adapter.NetworkManager
 }
 
 func (e *endpointBase) newConnection(ctx context.Context, user string, localAddresses []netip.Prefix, conn net.Conn, source M.Socksaddr, destination M.Socksaddr, onClose N.CloseHandlerFunc) {
@@ -100,10 +102,13 @@ func loopbackAddressFor(address netip.Addr) netip.Addr {
 	return netip.IPv6Loopback()
 }
 
-func (e *endpointBase) judgeFlow(user string, localAddresses []netip.Prefix, network uint8, source netip.AddrPort, destination netip.AddrPort, firstPacket []byte) tun.FlowVerdict {
+func (e *endpointBase) judgeFlow(ctx context.Context, user string, localAddresses []netip.Prefix, network uint8, source netip.AddrPort, destination netip.AddrPort, firstPacket []byte) tun.FlowVerdict {
 	for _, localPrefix := range localAddresses {
 		if destination.Addr() == localPrefix.Addr() {
-			return tun.FlowVerdict{Action: tun.ActionAccept}
+			if e.system {
+				return tun.FlowVerdict{Action: tun.ActionAccept}
+			}
+			return adapter.JudgeHostFlow(ctx, e.network, e.logger, network, source, destination)
 		}
 	}
 	return adapter.JudgeFlow(e.router, adapter.InboundContext{Inbound: e.Tag(), InboundType: e.Type(), User: user}, network, source, destination, firstPacket)
