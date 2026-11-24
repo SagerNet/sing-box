@@ -2,12 +2,12 @@ package httpclient
 
 import (
 	"context"
-	"io"
 	"net"
 	"net/http"
 	"strings"
 
 	"github.com/sagernet/sing-box/common/tls"
+	E "github.com/sagernet/sing/common/exceptions"
 	M "github.com/sagernet/sing/common/metadata"
 	N "github.com/sagernet/sing/common/network"
 
@@ -44,20 +44,16 @@ func requestReplayable(request *http.Request) bool {
 	return request.Body == nil || request.Body == http.NoBody || request.GetBody != nil
 }
 
-func cloneRequestForRetry(request *http.Request) *http.Request {
+func cloneRequestForRetry(request *http.Request) (*http.Request, error) {
 	cloned := request.Clone(request.Context())
 	if request.Body != nil && request.Body != http.NoBody && request.GetBody != nil {
-		cloned.Body = mustGetBody(request)
+		body, err := request.GetBody()
+		if err != nil {
+			return nil, E.Cause(err, "get request body")
+		}
+		cloned.Body = body
 	}
-	return cloned
-}
-
-func mustGetBody(request *http.Request) io.ReadCloser {
-	body, err := request.GetBody()
-	if err != nil {
-		panic(err)
-	}
-	return body
+	return cloned, nil
 }
 
 func requestAuthority(request *http.Request) string {
