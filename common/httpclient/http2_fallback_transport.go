@@ -68,7 +68,11 @@ func (t *http2FallbackTransport) RoundTrip(request *http.Request) (*http.Respons
 		return response, err
 	}
 	t.markH2Fallback(authority)
-	return t.h1Transport.RoundTrip(cloneRequestForRetry(request))
+	request, err = cloneRequestForRetry(request)
+	if err != nil {
+		return nil, err
+	}
+	return t.h1Transport.RoundTrip(request)
 }
 
 func (t *http2FallbackTransport) CloseIdleConnections() {
