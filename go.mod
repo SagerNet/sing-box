@@ -45,7 +45,7 @@ require (
 	github.com/sagernet/sing-cloudflared v0.1.4-0.20261215151234-52a3a5dde868
 	github.com/sagernet/sing-mux v0.3.10-0.20261230102436-9441b211b848
 	github.com/sagernet/sing-openconnect v0.1.1-0.20261228091728-e3b3a9a14116
-	github.com/sagernet/sing-openvpn v0.1.1-0.20261230131937-e84c1c5b34cb
+	github.com/sagernet/sing-openvpn v0.1.1-0.20261230132037-4465ea607577
 	github.com/sagernet/sing-quic v0.7.2-0.20261230081702-dcf9ddea54ea
 	github.com/sagernet/sing-shadowsocks v0.2.9-0.20261222105445-c2a6315dad87
 	github.com/sagernet/sing-shadowsocks2 v0.2.2-0.20261222105445-5a07ac6276e6
@@ -56,7 +56,7 @@ require (
 	github.com/sagernet/sing-vmess v0.2.9-0.20261223024356-cfd88b812f47
 	github.com/sagernet/smux v1.5.50-sing-box-mod.1
 	github.com/sagernet/tailscale v1.102.1-sing-box-1.14-mod.5.0.20261224081547-4fb5ace8dccd
-	github.com/sagernet/wireguard-go v0.0.8-0.20261230030348-fe59096fca7c
+	github.com/sagernet/wireguard-go v0.0.8-0.20261230030415-d9c0f5db07df
 	github.com/sagernet/ws v0.0.0-20231204124109-acfe8907c854
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
@@ -64,7 +64,7 @@ require (
 	github.com/vishvananda/netns v0.0.5
 	go.uber.org/zap v1.27.1
 	go4.org/mem v0.0.0-20240501181205-ae6ca9944745
-	go4.org/netipx v0.0.0-20231129151722-fdeea329fbba
+	go4.org/netipx v0.0.0-20260823151212-3075585bcbeb
 	golang.org/x/crypto v0.55.0
 	golang.org/x/exp v0.0.0-20260410095643-746e56fc9e2f
 	golang.org/x/mod v0.38.0
