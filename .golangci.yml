@@ -36,6 +36,10 @@ linters:
     presets:
       - comments
       - common-false-positives
+    rules:
+      - linters:
+          - staticcheck
+        text: 'SA1019: \(?\*?golang\.org/x/net/http2\.'
     paths:
       - transport/simple-obfs
       - \.pb\.go$
