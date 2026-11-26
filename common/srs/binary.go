@@ -208,7 +208,7 @@ func readDefaultRule(reader varbin.Reader, recover bool, mmap *mmapReader) (rule
 			}
 			if recover {
 				rule.SourceIPCIDR = common.Map(rule.SourceIPSet.Prefixes(), func(it netip.Prefix) *badoption.Prefixable {
-					return common.Ptr(badoption.Prefixable(it))
+					return new(badoption.Prefixable(it))
 				})
 			}
 		case ruleItemIPCIDR:
@@ -222,7 +222,7 @@ func readDefaultRule(reader varbin.Reader, recover bool, mmap *mmapReader) (rule
 			}
 			if recover {
 				rule.IPCIDR = common.Map(rule.IPSet.Prefixes(), func(it netip.Prefix) *badoption.Prefixable {
-					return common.Ptr(badoption.Prefixable(it))
+					return new(badoption.Prefixable(it))
 				})
 			}
 		case ruleItemSourcePort:
