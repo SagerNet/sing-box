@@ -4,6 +4,7 @@ import (
 	"context"
 	"errors"
 	"net"
+	"os"
 	"sync"
 	"sync/atomic"
 	"time"
@@ -25,6 +26,9 @@ const (
 	reuseProbeRetryInterval = time.Minute
 	reuseDemoteFailureLimit = 3
 
+	multiplexIdleTimeout     = 15 * time.Second
+	multiplexLivenessTimeout = 2 * time.Second
+
 	reuseProbeQueryIdA uint16 = 1
 	reuseProbeQueryIdB uint16 = 2
 )
@@ -35,6 +39,7 @@ type queryMultiplexerOptions struct {
 	readNext       func(conn net.Conn) (*mDNS.Msg, error)
 	retryReadError bool
 	probeReuse     bool
+	idleTimeout    time.Duration
 }
 
 type queryMultiplexer struct {
@@ -56,30 +61,34 @@ type queryMultiplexer struct {
 
 type multiplexConn struct {
 	net.Conn
-	writeAccess sync.Mutex
-	readEpoch   atomic.Uint64
+	writeAccess    sync.Mutex
+	readEpoch      atomic.Uint64
+	pendingQueries int
+	dead           atomic.Bool
 }
 
-type queryMultiplexerReadError struct {
+type queryMultiplexerConnError struct {
 	cause error
 }
 
-func (e *queryMultiplexerReadError) Error() string {
+func (e *queryMultiplexerConnError) Error() string {
 	return e.cause.Error()
 }
 
-func (e *queryMultiplexerReadError) Unwrap() error {
+func (e *queryMultiplexerConnError) Unwrap() error {
 	return e.cause
 }
 
 type pendingQuery struct {
-	conn        *multiplexConn
-	message     *mDNS.Msg
-	readEpoch   uint64
-	callback    func(response *mDNS.Msg, err error)
-	stopContext func() bool
-	stopConn    func() bool
-	retryCtx    context.Context
+	conn          *multiplexConn
+	message       *mDNS.Msg
+	readEpoch     uint64
+	callback      func(response *mDNS.Msg, err error)
+	stopContext   func() bool
+	stopConn      func() bool
+	retried       bool
+	retryCtx      context.Context
+	livenessTimer *time.Timer
 }
 
 func newQueryMultiplexer(options queryMultiplexerOptions) *queryMultiplexer {
@@ -87,7 +96,8 @@ func newQueryMultiplexer(options queryMultiplexerOptions) *queryMultiplexer {
 		options: options,
 		queries: make(map[uint16]*pendingQuery),
 		connection: NewConnPool(ConnPoolOptions[*multiplexConn]{
-			Mode: ConnPoolSingle,
+			Mode:        ConnPoolSingle,
+			IdleTimeout: options.idleTimeout,
 			IsAlive: func(conn *multiplexConn) bool {
 				return conn != nil
 			},
@@ -147,16 +157,16 @@ func (m *queryMultiplexer) Exchange(ctx context.Context, message *mDNS.Msg) (*mD
 }
 
 func (m *queryMultiplexer) ExchangeAsync(ctx context.Context, message *mDNS.Msg, callback func(response *mDNS.Msg, err error)) {
-	m.dispatch(ctx, message, callback, true)
+	m.dispatch(ctx, message, callback, false)
 }
 
-func (m *queryMultiplexer) dispatch(ctx context.Context, message *mDNS.Msg, callback func(response *mDNS.Msg, err error), retryReadError bool) {
+func (m *queryMultiplexer) dispatch(ctx context.Context, message *mDNS.Msg, callback func(response *mDNS.Msg, err error), retried bool) {
 	if m.options.probeReuse && m.reuseState.Load() != reuseStateSupported {
 		m.maybeStartProbe(ctx, message)
 		go m.exchangeSingle(ctx, message, callback)
 		return
 	}
-	go m.exchangeAsync(ctx, message, callback, retryReadError)
+	go m.exchangeAsync(ctx, message, callback, retried)
 }
 
 func (m *queryMultiplexer) exchangeSingle(ctx context.Context, message *mDNS.Msg, callback func(response *mDNS.Msg, err error)) {
@@ -282,22 +292,21 @@ func (m *queryMultiplexer) executeReuseProbe(ctx context.Context, questionName s
 	return true, false
 }
 
-func (m *queryMultiplexer) recordConnDeath(conn *multiplexConn) {
+func (m *queryMultiplexer) invalidateConn(conn *multiplexConn, cause error, inFlight bool) {
+	if conn.dead.CompareAndSwap(false, true) {
+		m.recordConnDeath(conn, inFlight)
+	}
+	m.connection.Invalidate(conn, &queryMultiplexerConnError{cause: cause})
+}
+
+func (m *queryMultiplexer) recordConnDeath(conn *multiplexConn, inFlight bool) {
 	if !m.options.probeReuse || m.reuseState.Load() != reuseStateSupported {
 		return
 	}
 	if conn.readEpoch.Load() == 0 {
 		return
 	}
-	m.queryAccess.Lock()
-	var pendingOnConn int
-	for _, pending := range m.queries {
-		if pending.conn == conn {
-			pendingOnConn++
-		}
-	}
-	m.queryAccess.Unlock()
-	if pendingOnConn == 0 {
+	if !inFlight {
 		m.demoteFailures.Store(0)
 		return
 	}
@@ -313,7 +322,7 @@ func (m *queryMultiplexer) recordConnDeath(conn *multiplexConn) {
 	m.demoteFailures.Store(0)
 }
 
-func (m *queryMultiplexer) exchangeAsync(ctx context.Context, message *mDNS.Msg, callback func(response *mDNS.Msg, err error), retryReadError bool) {
+func (m *queryMultiplexer) exchangeAsync(ctx context.Context, message *mDNS.Msg, callback func(response *mDNS.Msg, err error), retried bool) {
 	for firstAttempt := true; ; firstAttempt = false {
 		conn, connCtx, created, err := m.connection.AcquireShared(ctx, m.dialConn)
 		if err != nil {
@@ -323,7 +332,7 @@ func (m *queryMultiplexer) exchangeAsync(ctx context.Context, message *mDNS.Msg,
 		if created {
 			go m.recvLoop(conn)
 		}
-		queryId, err := m.register(ctx, connCtx, conn, message, callback, retryReadError && m.options.retryReadError && !created)
+		queryId, err := m.register(ctx, connCtx, conn, message, callback, created, retried)
 		if err != nil {
 			m.connection.Release(conn, true)
 			m.closeIdleConnection()
@@ -331,13 +340,16 @@ func (m *queryMultiplexer) exchangeAsync(ctx context.Context, message *mDNS.Msg,
 			return
 		}
 		conn.writeAccess.Lock()
+		deadline, _ := ctx.Deadline()
+		conn.SetWriteDeadline(deadline)
 		writeErr := m.options.write(conn, message, queryId)
+		conn.SetWriteDeadline(time.Time{})
 		conn.writeAccess.Unlock()
 		if writeErr == nil {
 			return
 		}
 		pending := m.take(queryId)
-		m.connection.Invalidate(conn, writeErr)
+		m.invalidateConn(conn, writeErr, true)
 		if pending == nil {
 			return
 		}
@@ -357,7 +369,7 @@ func (m *queryMultiplexer) dialConn(ctx context.Context) (*multiplexConn, error)
 	return &multiplexConn{Conn: conn}, nil
 }
 
-func (m *queryMultiplexer) register(ctx context.Context, connCtx context.Context, conn *multiplexConn, message *mDNS.Msg, callback func(response *mDNS.Msg, err error), retryReadError bool) (uint16, error) {
+func (m *queryMultiplexer) register(ctx context.Context, connCtx context.Context, conn *multiplexConn, message *mDNS.Msg, callback func(response *mDNS.Msg, err error), created bool, retried bool) (uint16, error) {
 	m.queryAccess.Lock()
 	defer m.queryAccess.Unlock()
 	start := m.queryId
@@ -376,10 +388,17 @@ func (m *queryMultiplexer) register(ctx context.Context, connCtx context.Context
 		message:   message,
 		readEpoch: conn.readEpoch.Load(),
 		callback:  callback,
+		retried:   retried,
 	}
-	if retryReadError {
+	if m.options.retryReadError && !created && !retried {
 		pending.retryCtx = ctx
+		if conn.pendingQueries == 0 && pending.readEpoch > 0 {
+			pending.livenessTimer = time.AfterFunc(multiplexLivenessTimeout, func() {
+				m.checkLiveness(queryId, pending)
+			})
+		}
 	}
+	conn.pendingQueries++
 	m.queries[queryId] = pending
 	pending.stopContext = context.AfterFunc(ctx, func() {
 		m.completeContextDone(queryId, ctx)
@@ -396,9 +415,9 @@ func (m *queryMultiplexer) completeConnDone(queryId uint16, connCtx context.Cont
 		return
 	}
 	connErr := context.Cause(connCtx)
-	_, readFailed := connErr.(*queryMultiplexerReadError)
-	if pending.retryCtx != nil && readFailed {
-		m.dispatch(pending.retryCtx, pending.message, pending.callback, false)
+	_, connFailed := connErr.(*queryMultiplexerConnError)
+	if pending.retryCtx != nil && connFailed {
+		m.dispatch(pending.retryCtx, pending.message, pending.callback, true)
 		return
 	}
 	pending.callback(nil, connErr)
@@ -412,10 +431,24 @@ func (m *queryMultiplexer) take(queryId uint16) *pendingQuery {
 		return nil
 	}
 	delete(m.queries, queryId)
+	pending.conn.pendingQueries--
 	m.queryAccess.Unlock()
 	pending.stopContext()
 	pending.stopConn()
+	if pending.livenessTimer != nil {
+		pending.livenessTimer.Stop()
+	}
 	return pending
+}
+
+func (m *queryMultiplexer) checkLiveness(queryId uint16, pending *pendingQuery) {
+	m.queryAccess.Lock()
+	registered := m.queries[queryId] == pending
+	m.queryAccess.Unlock()
+	if !registered || pending.conn.readEpoch.Load() != pending.readEpoch {
+		return
+	}
+	m.invalidateConn(pending.conn, os.ErrDeadlineExceeded, true)
 }
 
 func (m *queryMultiplexer) complete(queryId uint16, response *mDNS.Msg, err error, releaseConn bool) {
@@ -439,8 +472,8 @@ func (m *queryMultiplexer) completeContextDone(queryId uint16, ctx context.Conte
 		return
 	}
 	err := ctx.Err()
-	if errors.Is(err, context.DeadlineExceeded) && pending.conn.readEpoch.Load() == pending.readEpoch {
-		m.connection.Invalidate(pending.conn, err)
+	if errors.Is(err, context.DeadlineExceeded) && !pending.retried && pending.conn.readEpoch.Load() == pending.readEpoch {
+		m.invalidateConn(pending.conn, err, true)
 	} else {
 		m.connection.Release(pending.conn, true)
 	}
@@ -452,8 +485,10 @@ func (m *queryMultiplexer) recvLoop(conn *multiplexConn) {
 	for {
 		message, err := m.options.readNext(conn)
 		if err != nil {
-			m.recordConnDeath(conn)
-			m.connection.Invalidate(conn, &queryMultiplexerReadError{cause: err})
+			m.queryAccess.Lock()
+			inFlight := conn.pendingQueries > 0
+			m.queryAccess.Unlock()
+			m.invalidateConn(conn, err, inFlight)
 			return
 		}
 		conn.readEpoch.Add(1)

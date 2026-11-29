@@ -88,6 +88,7 @@ func NewTLSRaw(logger logger.ContextLogger, adapter dns.TransportAdapter, dialer
 		},
 		retryReadError: true,
 		probeReuse:     true,
+		idleTimeout:    multiplexIdleTimeout,
 	})
 	return t
 }

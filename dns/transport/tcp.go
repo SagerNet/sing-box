@@ -75,6 +75,7 @@ func NewTCPRaw(adapter dns.TransportAdapter, dialer N.Dialer, serverAddr M.Socks
 		},
 		retryReadError: true,
 		probeReuse:     true,
+		idleTimeout:    multiplexIdleTimeout,
 	})
 	return t
 }
