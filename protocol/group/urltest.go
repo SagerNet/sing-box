@@ -5,7 +5,6 @@ import (
 	"io"
 	"maps"
 	"net"
-	"slices"
 	"sync"
 	"sync/atomic"
 	"time"
@@ -68,10 +67,13 @@ func NewURLTest(ctx context.Context, router adapter.Router, logger log.ContextLo
 	if len(outbound.tags) == 0 {
 		return nil, E.New("missing tags")
 	}
-	for i, tag := range outbound.tags {
-		if slices.Contains(outbound.tags[:i], tag) {
+	tagSet := make(map[string]struct{}, len(outbound.tags))
+	for _, tag := range outbound.tags {
+		_, loaded := tagSet[tag]
+		if loaded {
 			return nil, E.New("duplicate tag: ", tag)
 		}
+		tagSet[tag] = struct{}{}
 	}
 	return outbound, nil
 }
