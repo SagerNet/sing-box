@@ -263,11 +263,11 @@ TUN 接口上 DNS 的处理方式。
 
 `hijack` 在 `native` 之上额外执行：
 
-*Linux*：发往本机接口地址（如 `127.0.0.53` 或本机 LAN 接口 IP）的 DNS 不会被劫持。
+*Linux*：本机发往自身接口地址（如 `127.0.0.53` 或本机 LAN 接口 IP）的 DNS 不会被劫持。
 
-- 未启用 `auto_redirect` 时：发往直连子网的 53 端口流量也会经由 TUN 路由。
+- 未启用 `auto_redirect` 时：发往直连子网的 53 端口流量也会经由 TUN 路由。其他设备发往本机接口地址的 DNS（如以网关 LAN 接口 IP 作为 DNS 服务器的局域网客户端）不会被劫持。
 - 启用 `auto_redirect` 时：53 端口流量被重定向至
-  [`dns_address`](#dns_address)。
+  [`dns_address`](#dns_address)，包括其他设备发往本机接口地址的 DNS。
 
 *Windows 启用 [`strict_route`](#strict_route) 时*：阻止经由非 TUN 接口的 53 端口流量。
 
