@@ -39,7 +39,7 @@ func init() {
 		quicConfig.Allow0RTT = true
 		quicConfig.DisablePathManager = true
 		quicConfig.EnableDatagrams = true
-		quicListener, err := qtls.ListenEarly(udpConn, tlsConfig, quicConfig)
+		quicListener, err := qtls.ListenEarly(udpConn, tlsConfig, quicConfig, qtls.ListenOptions{})
 		if err != nil {
 			udpConn.Close()
 			return nil, err
