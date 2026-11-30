@@ -167,6 +167,14 @@ var OptionTunStack = Note{
 	MigrationLink:     "https://sing-box.sagernet.org/migration/#migrate-tun-stack",
 }
 
+var OptionLegacyRouteOptionsFallbackDelay = Note{
+	Name:              "legacy-route-options-fallback-delay",
+	Description:       "numeric `fallback_delay` in route rule actions",
+	DeprecatedVersion: "1.15.0",
+	ScheduledVersion:  "1.17.0",
+	EnvName:           "LEGACY_ROUTE_OPTIONS_FALLBACK_DELAY",
+}
+
 var Options = []Note{
 	OptionOutboundDNSRuleItem,
 	OptionMissingDomainResolver,
@@ -180,4 +188,5 @@ var Options = []Note{
 	OptionStoreRDRC,
 	OptionImplicitDefaultHTTPClient,
 	OptionTunStack,
+	OptionLegacyRouteOptionsFallbackDelay,
 }
