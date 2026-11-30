@@ -66,7 +66,11 @@ func (c *CacheFile) queueDNSCache(transportName string, qName string, qType uint
 	defer c.pendingAccess.Unlock()
 	oldEntry, loaded := c.pending.dnsCache[key]
 	c.pending.dnsCache[key] = saveDNSCacheEntry{value}
-	c.enqueueLocked(!loaded, len(qName)+len(value)-len(oldEntry.value))
+	sizeDelta := len(value) - len(oldEntry.value)
+	if !loaded {
+		sizeDelta += len(qName)
+	}
+	c.enqueueLocked(!loaded, sizeDelta)
 }
 
 func (c *CacheFile) ClearDNSCache() error {

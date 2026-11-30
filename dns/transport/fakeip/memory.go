@@ -1,11 +1,11 @@
 package fakeip
 
 import (
+	"bytes"
 	"net/netip"
 	"sync"
 
 	"github.com/sagernet/sing-box/adapter"
-	"github.com/sagernet/sing/common/logger"
 )
 
 var _ adapter.FakeIPStorage = (*MemoryStorage)(nil)
@@ -35,32 +35,73 @@ func (s *MemoryStorage) FakeIPSaveMetadata(metadata *adapter.FakeIPMetadata) err
 }
 
 func (s *MemoryStorage) FakeIPReserve(metadata *adapter.FakeIPMetadata, current netip.Addr, reservedEnd netip.Addr) error {
+	s.addressAccess.Lock()
+	s.domainAccess.Lock()
+	defer s.addressAccess.Unlock()
+	defer s.domainAccess.Unlock()
+	if len(s.addressCache) == 0 {
+		return nil
+	}
+	from := current.AsSlice()
+	to := reservedEnd.AsSlice()
+	wrapped := bytes.Compare(to, from) <= 0
+	for address, domain := range s.addressCache {
+		if address.Is4() != current.Is4() || address == current {
+			continue
+		}
+		addrBytes := address.AsSlice()
+		var inRange bool
+		if wrapped {
+			inRange = bytes.Compare(addrBytes, from) > 0 || bytes.Compare(addrBytes, to) <= 0
+		} else {
+			inRange = bytes.Compare(addrBytes, from) > 0 && bytes.Compare(addrBytes, to) <= 0
+		}
+		if !inRange {
+			continue
+		}
+		delete(s.addressCache, address)
+		if address.Is4() {
+			if s.domainCache4[domain] == address {
+				delete(s.domainCache4, domain)
+			}
+		} else {
+			if s.domainCache6[domain] == address {
+				delete(s.domainCache6, domain)
+			}
+		}
+	}
 	return nil
 }
 
 func (s *MemoryStorage) FakeIPStore(address netip.Addr, domain string) error {
 	s.addressAccess.Lock()
 	s.domainAccess.Lock()
-	if oldDomain, loaded := s.addressCache[address]; loaded {
+	if oldDomain, loaded := s.addressCache[address]; loaded && oldDomain != domain {
 		if address.Is4() {
-			delete(s.domainCache4, oldDomain)
+			if s.domainCache4[oldDomain] == address {
+				delete(s.domainCache4, oldDomain)
+			}
 		} else {
-			delete(s.domainCache6, oldDomain)
+			if s.domainCache6[oldDomain] == address {
+				delete(s.domainCache6, oldDomain)
+			}
 		}
 	}
-	s.addressCache[address] = domain
 	if address.Is4() {
+		if oldAddress, loaded := s.domainCache4[domain]; loaded && oldAddress != address {
+			delete(s.addressCache, oldAddress)
+		}
 		s.domainCache4[domain] = address
 	} else {
+		if oldAddress, loaded := s.domainCache6[domain]; loaded && oldAddress != address {
+			delete(s.addressCache, oldAddress)
+		}
 		s.domainCache6[domain] = address
 	}
+	s.addressCache[address] = domain
 	s.domainAccess.Unlock()
 	s.addressAccess.Unlock()
 	return nil
-}
-
-func (s *MemoryStorage) FakeIPStoreAsync(address netip.Addr, domain string, logger logger.Logger) {
-	_ = s.FakeIPStore(address, domain)
 }
 
 func (s *MemoryStorage) FakeIPLoad(address netip.Addr) (string, bool) {
