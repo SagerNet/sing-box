@@ -551,3 +551,109 @@ func TestMultiplexerSlowQueryKeepsActiveConn(t *testing.T) {
 		}
 	}
 }
+
+func TestMultiplexerEDNS0TCPKeepalive(t *testing.T) {
+	t.Parallel()
+	listener, err := net.Listen("tcp", "127.0.0.1:0")
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer listener.Close()
+	var accepted atomic.Int32
+	var keepaliveTimeout atomic.Uint32
+	keepaliveTimeout.Store(2)
+	go func() {
+		for {
+			conn, acceptErr := listener.Accept()
+			if acceptErr != nil {
+				return
+			}
+			accepted.Add(1)
+			go func() {
+				defer conn.Close()
+				for {
+					request, readErr := ReadMessage(conn)
+					if readErr != nil {
+						return
+					}
+					opt := request.IsEdns0()
+					if opt == nil {
+						return
+					}
+					var sawKeepalive bool
+					for _, option := range opt.Option {
+						if ka, ok := option.(*mDNS.EDNS0_TCP_KEEPALIVE); ok && ka.Timeout == 0 {
+							sawKeepalive = true
+						}
+					}
+					if !sawKeepalive {
+						return
+					}
+					response := new(mDNS.Msg)
+					response.SetReply(request)
+					response.SetEdns0(mDNS.DefaultMsgSize, false)
+					responseOpt := response.IsEdns0()
+					responseOpt.Option = append(responseOpt.Option, &mDNS.EDNS0_TCP_KEEPALIVE{
+						Code:    mDNS.EDNS0TCPKEEPALIVE,
+						Timeout: uint16(keepaliveTimeout.Load()),
+					})
+					WriteMessage(conn, request.Id, response)
+				}
+			}()
+		}
+	}()
+
+	multiplexer := newQueryMultiplexer(queryMultiplexerOptions{
+		dial: func(ctx context.Context) (net.Conn, error) {
+			return net.Dial("tcp", listener.Addr().String())
+		},
+		retryReadError: true,
+		tcpKeepalive:   true,
+	})
+	defer multiplexer.Close()
+
+	exchange := func() *mDNS.Msg {
+		msg := new(mDNS.Msg)
+		msg.SetQuestion("example.com.", mDNS.TypeA)
+		ctx, cancel := context.WithTimeout(context.Background(), time.Second)
+		defer cancel()
+		resp, exErr := multiplexer.Exchange(ctx, msg)
+		if exErr != nil {
+			t.Fatal(exErr)
+		}
+		if opt := resp.IsEdns0(); opt != nil {
+			for _, option := range opt.Option {
+				if _, ok := option.(*mDNS.EDNS0_TCP_KEEPALIVE); ok {
+					t.Fatal("expected EDNS0_TCP_KEEPALIVE to be stripped from response")
+				}
+			}
+		}
+		return resp
+	}
+
+	exchange()
+	exchange()
+	if got := accepted.Load(); got != 1 {
+		t.Fatalf("expected reused connection within keepalive window, accepted %d", got)
+	}
+
+	time.Sleep(250 * time.Millisecond)
+	exchange()
+	if got := accepted.Load(); got != 2 {
+		t.Fatalf("expected expired connection to be replaced immediately, accepted %d", got)
+	}
+
+	keepaliveTimeout.Store(0)
+	exchange()
+	if got := accepted.Load(); got != 2 {
+		t.Fatalf("expected existing connection to serve query before seeing zero timeout, accepted %d", got)
+	}
+	exchange()
+	if got := accepted.Load(); got != 3 {
+		t.Fatalf("expected zero timeout response to disable further reuse of that connection, accepted %d", got)
+	}
+	exchange()
+	if got := accepted.Load(); got != 4 {
+		t.Fatalf("expected subsequent zero timeout response to disable further reuse, accepted %d", got)
+	}
+}

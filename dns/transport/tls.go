@@ -80,15 +80,9 @@ func NewTLSRaw(logger logger.ContextLogger, adapter dns.TransportAdapter, dialer
 			}
 			return conn, nil
 		},
-		write: func(conn net.Conn, message *mDNS.Msg, queryId uint16) error {
-			return WriteMessage(conn, queryId, message)
-		},
-		readNext: func(conn net.Conn) (*mDNS.Msg, error) {
-			return ReadMessage(conn)
-		},
 		retryReadError: true,
 		probeReuse:     true,
-		idleTimeout:    multiplexIdleTimeout,
+		tcpKeepalive:   true,
 	})
 	return t
 }
