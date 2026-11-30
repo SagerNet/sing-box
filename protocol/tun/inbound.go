@@ -9,6 +9,7 @@ import (
 	"strconv"
 	"strings"
 	"sync"
+	"sync/atomic"
 	"time"
 
 	"github.com/sagernet/sing-box/adapter"
@@ -63,6 +64,7 @@ type Inbound struct {
 	routeAddressSetAccess   sync.RWMutex
 	routeAddressSet         []*netipx.IPSet
 	routeExcludeAddressSet  []*netipx.IPSet
+	routeAddressFilter      atomic.Pointer[routeAddressFilter]
 }
 
 func NewInbound(ctx context.Context, router adapter.Router, logger log.ContextLogger, tag string, options option.TunInboundOptions) (adapter.Inbound, error) {
@@ -379,6 +381,13 @@ func (t *Inbound) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 			if t.usePlatformAutoRedirect {
 				t.autoRedirect, err = newPlatformAutoRedirect(t)
 			} else {
+				var routeAddressSetCallback func() ([]netip.Prefix, []netip.Prefix, error)
+				if len(t.routeRuleSet) > 0 || len(t.routeExcludeRuleSet) > 0 {
+					routeAddressSetCallback = func() ([]netip.Prefix, []netip.Prefix, error) {
+						include, exclude := t.routeAddressSetPrefixes()
+						return include, exclude, nil
+					}
+				}
 				t.autoRedirect, err = tun.NewAutoRedirect(tun.AutoRedirectOptions{
 					TunOptions:      &t.tunOptions,
 					Context:         t.ctx,
@@ -388,6 +397,7 @@ func (t *Inbound) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 					InterfaceFinder: t.networkManager.InterfaceFinder(),
 					TableName:       "sing-box",
 					DisableNFTables: t.disableNFTables,
+					RouteAddressSet: routeAddressSetCallback,
 				})
 			}
 			if err != nil {
@@ -416,10 +426,7 @@ func (t *Inbound) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 				routeExcludeAddressSet = append(routeExcludeAddressSet, ipSets...)
 			}
 			if t.autoRedirect != nil {
-				t.routeAddressSetAccess.Lock()
-				t.routeAddressSet = routeAddressSet
-				t.routeExcludeAddressSet = routeExcludeAddressSet
-				t.routeAddressSetAccess.Unlock()
+				t.storeRouteAddressSet(routeAddressSet, routeExcludeAddressSet)
 				for _, routeRuleSet := range t.routeRuleSet {
 					callback := routeRuleSet.RegisterCallback(t.updateRouteAddressSet)
 					scope.Add(func() error {
@@ -540,27 +547,115 @@ func (t *Inbound) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 	return nil
 }
 
-func (t *Inbound) updateRouteAddressSet(it adapter.RuleSet) {
-	routeAddressSet := common.FlatMap(t.routeRuleSet, adapter.RuleSet.ExtractIPSet)
-	routeExcludeAddressSet := common.FlatMap(t.routeExcludeRuleSet, adapter.RuleSet.ExtractIPSet)
+type routeAddressFilter struct {
+	hasInclude4 bool
+	include4    *netipx.IPSet
+	hasInclude6 bool
+	include6    *netipx.IPSet
+	exclude4    *netipx.IPSet
+	exclude6    *netipx.IPSet
+}
+
+func (f *routeAddressFilter) allow(destination netip.Addr) bool {
+	destination = destination.Unmap()
+	if destination.Is4() {
+		if f.hasInclude4 && (f.include4 == nil || !f.include4.Contains(destination)) {
+			return false
+		}
+		if f.exclude4 != nil && f.exclude4.Contains(destination) {
+			return false
+		}
+		return true
+	}
+	if f.hasInclude6 && (f.include6 == nil || !f.include6.Contains(destination)) {
+		return false
+	}
+	if f.exclude6 != nil && f.exclude6.Contains(destination) {
+		return false
+	}
+	return true
+}
+
+func (t *Inbound) storeRouteAddressSet(routeAddressSet []*netipx.IPSet, routeExcludeAddressSet []*netipx.IPSet) {
 	t.routeAddressSetAccess.Lock()
 	t.routeAddressSet = routeAddressSet
 	t.routeExcludeAddressSet = routeExcludeAddressSet
 	t.routeAddressSetAccess.Unlock()
+
+	buildFamilySets := func(static4 []netip.Prefix, static6 []netip.Prefix, sets []*netipx.IPSet) (has4 bool, set4 *netipx.IPSet, has6 bool, set6 *netipx.IPSet, err error) {
+		var builder4, builder6 netipx.IPSetBuilder
+		for _, prefix := range static4 {
+			builder4.AddPrefix(prefix)
+			has4 = true
+		}
+		for _, prefix := range static6 {
+			builder6.AddPrefix(prefix)
+			has6 = true
+		}
+		for _, ipSet := range sets {
+			for _, prefix := range ipSet.Prefixes() {
+				if prefix.Addr().Is4() {
+					builder4.AddPrefix(prefix)
+					has4 = true
+				} else if prefix.Addr().Is6() {
+					builder6.AddPrefix(prefix)
+					has6 = true
+				}
+			}
+		}
+		if has4 {
+			set4, err = builder4.IPSet()
+			if err != nil {
+				return
+			}
+		}
+		if has6 {
+			set6, err = builder6.IPSet()
+			if err != nil {
+				return
+			}
+		}
+		return
+	}
+
+	hasInclude4, include4, hasInclude6, include6, err := buildFamilySets(t.tunOptions.Inet4RouteAddress, t.tunOptions.Inet6RouteAddress, routeAddressSet)
+	if err != nil {
+		t.logger.Error("build route address filter: ", err)
+		return
+	}
+	hasExclude4, exclude4, hasExclude6, exclude6, err := buildFamilySets(t.tunOptions.Inet4RouteExcludeAddress, t.tunOptions.Inet6RouteExcludeAddress, routeExcludeAddressSet)
+	if err != nil {
+		t.logger.Error("build route exclude address filter: ", err)
+		return
+	}
+	if !hasInclude4 && !hasInclude6 && !hasExclude4 && !hasExclude6 {
+		t.routeAddressFilter.Store(nil)
+		return
+	}
+	t.routeAddressFilter.Store(&routeAddressFilter{
+		hasInclude4: hasInclude4,
+		include4:    include4,
+		hasInclude6: hasInclude6,
+		include6:    include6,
+		exclude4:    exclude4,
+		exclude6:    exclude6,
+	})
+}
+
+func (t *Inbound) updateRouteAddressSet(it adapter.RuleSet) {
+	routeAddressSet := common.FlatMap(t.routeRuleSet, adapter.RuleSet.ExtractIPSet)
+	routeExcludeAddressSet := common.FlatMap(t.routeExcludeRuleSet, adapter.RuleSet.ExtractIPSet)
+	t.storeRouteAddressSet(routeAddressSet, routeExcludeAddressSet)
 	err := t.autoRedirect.UpdateRouteAddressSet()
 	if err != nil {
 		t.logger.Error("update route address set: ", err)
 	}
 }
 
-//nolint:unused
 func (t *Inbound) routeAddressSetPrefixes() (include []netip.Prefix, exclude []netip.Prefix) {
 	t.routeAddressSetAccess.RLock()
 	defer t.routeAddressSetAccess.RUnlock()
 	include = common.FlatMap(t.routeAddressSet, (*netipx.IPSet).Prefixes)
-	if len(t.routeAddressSet) > 0 && len(include) == 0 {
-		include = []netip.Prefix{netip.PrefixFrom(netip.IPv4Unspecified(), 32), netip.PrefixFrom(netip.IPv6Unspecified(), 128)}
-	}
 	exclude = common.FlatMap(t.routeExcludeAddressSet, (*netipx.IPSet).Prefixes)
 	return
 }
@@ -593,19 +688,7 @@ func (t *Inbound) JudgeFlow(network uint8, source netip.AddrPort, destination ne
 		}
 		return tun.FlowVerdict{Action: tun.ActionAccept}
 	}
-	t.routeAddressSetAccess.RLock()
-	routeAddressSet := t.routeAddressSet
-	routeExcludeAddressSet := t.routeExcludeAddressSet
-	t.routeAddressSetAccess.RUnlock()
-	destinationAddress := destination.Addr()
-	if len(routeAddressSet) > 0 && !slices.ContainsFunc(routeAddressSet, func(it *netipx.IPSet) bool {
-		return it.Contains(destinationAddress)
-	}) {
-		return tun.FlowVerdict{Action: tun.ActionBypass}
-	}
-	if slices.ContainsFunc(routeExcludeAddressSet, func(it *netipx.IPSet) bool {
-		return it.Contains(destinationAddress)
-	}) {
+	if filter := t.routeAddressFilter.Load(); filter != nil && !filter.allow(destination.Addr()) {
 		return tun.FlowVerdict{Action: tun.ActionBypass}
 	}
 	return adapter.JudgeFlow(t.router, adapter.InboundContext{Inbound: t.tag, InboundType: C.TypeTun}, network, source, destination, firstPacket)
