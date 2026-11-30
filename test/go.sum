@@ -335,8 +335,8 @@ github.com/sagernet/quic-go v0.61.0-sing-box-mod.16 h1:lbYSW7JcDaNnBKIc6x4c8FHGr
 github.com/sagernet/quic-go v0.61.0-sing-box-mod.16/go.mod h1:hmLC8GJPp+BrpBgrgJnacvI4fZGIhasuy1ROJJ8GR4E=
 github.com/sagernet/sing v0.9.7-0.20261130041537-fdbcdfd4788f h1:RulJqs59FFyEs2pPprr1++pseyFbg/FEasLPAmq6ap4=
 github.com/sagernet/sing v0.9.7-0.20261130041537-fdbcdfd4788f/go.mod h1:K3Owt3xPhHugvlnlPPxZJ/exXdaJfEPOTNorGk4AXjo=
-github.com/sagernet/sing-cloudflared v0.1.4-0.20261125132439-71e2e5ed8ed0 h1:xGM1kyl4+0Tq2AIjGgKjRROd+Nwb4RGYA4UbyEg5Pq4=
-github.com/sagernet/sing-cloudflared v0.1.4-0.20261125132439-71e2e5ed8ed0/go.mod h1:XEqEDYRCAYLaoPjZ1ifVWJg5iWAJHL2gOAXe/PM28Cg=
+github.com/sagernet/sing-cloudflared v0.1.4-0.20261130041832-2a193a6e353e h1:zKD+YKmsUuHibhrC0R8rdAiovCMYGNNjK/l875uZ2lg=
+github.com/sagernet/sing-cloudflared v0.1.4-0.20261130041832-2a193a6e353e/go.mod h1:XEqEDYRCAYLaoPjZ1ifVWJg5iWAJHL2gOAXe/PM28Cg=
 github.com/sagernet/sing-mux v0.3.10-0.20261130041420-bc4e03cf6f04 h1:xlWv0DynYUx/8YSRTEmwMndKzwB/42TbACyPNKuFFYw=
 github.com/sagernet/sing-mux v0.3.10-0.20261130041420-bc4e03cf6f04/go.mod h1:jricpwCOndDsTEM1TM3piJvhL/2Mm7OhLkm+JadJJ1Q=
 github.com/sagernet/sing-openconnect v0.1.1-0.20261126032024-f641df2c35c6 h1:55lMpRb+98B5rJHrsqYRAjYy6/wWBUiMPYasBqUCEjQ=
