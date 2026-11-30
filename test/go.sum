@@ -326,8 +326,8 @@ github.com/sagernet/netlink v0.0.0-20261125120807-b006b90aa077 h1:L1pxwVWz02wU/o
 github.com/sagernet/netlink v0.0.0-20261125120807-b006b90aa077/go.mod h1:xLnfdiJbSp8rNqYEdIW/6eDO4mVoogml14Bh2hSiFpM=
 github.com/sagernet/nftables v0.3.0-mod.4.0.20261114074246-0b310c3e010b h1:dgnXJAbP71bzUrl31YvQNO3DGqQq20tz7h8MaroD4fY=
 github.com/sagernet/nftables v0.3.0-mod.4.0.20261114074246-0b310c3e010b/go.mod h1:8kslHG4VvYNihcco+i6uxIX7qbT8A56T0y5q7U44ZaQ=
-github.com/sagernet/quic-go v0.66.0-sing-box-mod.1 h1:Wo0ZwRzKEzlRLMDoe+xZ/IS0PoQERYgu7iFCWfWvV3Q=
-github.com/sagernet/quic-go v0.66.0-sing-box-mod.1/go.mod h1:Zo98Ai4X4V5LfA+9lieDJyoYRQlhMQBvVSWQgD2uNe4=
+github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1 h1:juZyMBvUThCPPNAU8Ta+S7eQHUIhFZOpJmSnbSdhl+I=
+github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1/go.mod h1:Zo98Ai4X4V5LfA+9lieDJyoYRQlhMQBvVSWQgD2uNe4=
 github.com/sagernet/sing v0.9.7-0.20261130041551-abc96ebc087c h1:PQCX8Y6O6Q4rGYfOzEXtvBAkRU9L0sZzlncM0g32eO8=
 github.com/sagernet/sing v0.9.7-0.20261130041551-abc96ebc087c/go.mod h1:K3Owt3xPhHugvlnlPPxZJ/exXdaJfEPOTNorGk4AXjo=
 github.com/sagernet/sing-anytls v0.0.0-20261124060518-f3865241cc12 h1:wtDB6/fB45XwYip/dNRXt25ZBDa8wp7M/47Y9ZKCneA=
@@ -340,8 +340,8 @@ github.com/sagernet/sing-openconnect v0.1.1-0.20261126032024-bc53c1ef8ca9 h1:a8a
 github.com/sagernet/sing-openconnect v0.1.1-0.20261126032024-bc53c1ef8ca9/go.mod h1:4AKZLVcvY3r54UaK2Gbnm7aN8pOwdLz+y4EP0QFZ5Eg=
 github.com/sagernet/sing-openvpn v0.1.1-0.20261125120933-28a40b4ceb1f h1:v7anDtJ8NktAy6T2NfZKtrb7V7p8DbZBpuza+xrq8W8=
 github.com/sagernet/sing-openvpn v0.1.1-0.20261125120933-28a40b4ceb1f/go.mod h1:PWX7WygD8jpwfqfaGNySXpJYTn0SOwjBI1BKHHC2+Bw=
-github.com/sagernet/sing-quic v0.7.2-0.20261126024618-27f15a98d9c9 h1:ho7WPneTQLzKx/Jpk80lIZjAvYN9YjJXUZogH9bSHIs=
-github.com/sagernet/sing-quic v0.7.2-0.20261126024618-27f15a98d9c9/go.mod h1:syfvvkNZjArtiJAVYYi+aS/vV5Cm1xQtQ5MgneLVs+s=
+github.com/sagernet/sing-quic v0.7.2-0.20261130062013-fc401f541d5e h1:2GYT06ZFJ/uhWcH4s9XarWmrCq78BIgmN+j+NjQD2lI=
+github.com/sagernet/sing-quic v0.7.2-0.20261130062013-fc401f541d5e/go.mod h1:KeWhvh2LMLjXS92V6DYVdH2xcjHaA1psaCcN2XVEdAk=
 github.com/sagernet/sing-shadowsocks v0.2.9-0.20260929204512-65740e0f0e3e h1:LKgE/uuqp/D2kgxYViOz8vf4slaCUfpFywXjtuwD5gU=
 github.com/sagernet/sing-shadowsocks v0.2.9-0.20260929204512-65740e0f0e3e/go.mod h1:lo7TWEMDcN5/h5B8S0ew+r78ZODn6SwVaFhvB6H+PTI=
 github.com/sagernet/sing-shadowsocks2 v0.2.2-0.20261110092058-52ade8ab7e95 h1:nuxgfThM++EpCxofrB8chW9UF6p317rnLPGH7O1qXP4=
