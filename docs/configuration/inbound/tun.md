@@ -568,6 +568,9 @@ to customize the mapping and filtering behavior.
     Since 1.15.0, sing-tun uses its own TCP/IP stack, with substantial improvements over all previous
     implementations in peak performance, energy efficiency, and memory usage.
 
+    :material-alert: The `with_gvisor` [build tag](/installation/build-from-source/#build-tags) is no longer included by default;
+    configuring `gvisor` or `mixed` without it triggers a deprecation warning and falls back to sing-tun's own TCP/IP stack.
+
 !!! quote "Changes in sing-box 1.8.0"
 
     :material-delete-alert: The legacy LWIP stack has been deprecated and removed.
