@@ -121,6 +121,7 @@ func (t *Transport) Exchange(ctx context.Context, message *mDNS.Msg) (*mDNS.Msg,
 				&quic.Config{
 					InitialPacketSize: 1200,
 				},
+				nil,
 			)
 			if err != nil {
 				rawConn.Close()
