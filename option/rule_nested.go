@@ -65,12 +65,12 @@ func hasAnyJSONKey(ctx context.Context, content []byte, keys ...string) (bool, e
 
 func inspectRouteRuleAction(ctx context.Context, content []byte) (string, RouteActionOptions, error) {
 	var rawAction _RuleAction
-	err := json.UnmarshalContext(ctx, content, &rawAction)
+	err := json.UnmarshalContext(context.Background(), content, &rawAction)
 	if err != nil {
 		return "", RouteActionOptions{}, err
 	}
 	var routeOptions RouteActionOptions
-	err = json.UnmarshalContext(ctx, content, &routeOptions)
+	err = json.UnmarshalContext(context.Background(), content, &routeOptions)
 	if err != nil {
 		return "", RouteActionOptions{}, err
 	}
