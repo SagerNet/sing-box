@@ -4,7 +4,6 @@ icon: material/new-box
 
 !!! quote "sing-box 1.15.0 中的更改"
 
-    :material-plus: [auto_redirect_tproxy_mark](#auto_redirect_tproxy_mark)  
     :material-plus: [multi_queue](#multi_queue)  
     :material-delete-clock: [stack](#stack)
 
@@ -97,7 +96,6 @@ icon: material/new-box
   "auto_redirect_input_mark": "0x2023",
   "auto_redirect_output_mark": "0x2024",
   "auto_redirect_reset_mark": "0x2025",
-  "auto_redirect_tproxy_mark": "0x2026",
   "auto_redirect_nfqueue": 100,
   "auto_redirect_iproute2_fallback_rule_index": 32768,
   "exclude_mptcp": false,
@@ -380,14 +378,6 @@ TUN 接口上 DNS 的处理方式。
 `auto_redirect` 预匹配使用的连接重置标记。
 
 默认使用 `0x2025`（Android 上为 `0x600000`）。
-
-#### auto_redirect_tproxy_mark
-
-!!! question "自 sing-box 1.15.0 起"
-
-`auto_redirect` iptables 后端为 IPv6 TCP 使用的连接 TPROXY 标记。
-
-默认使用 `0x2026`（Android 上为 `0x800000`）。
 
 #### auto_redirect_nfqueue
 
