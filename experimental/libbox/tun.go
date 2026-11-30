@@ -96,7 +96,7 @@ func (o *tunOptions) GetInet6Address() RoutePrefixIterator {
 }
 
 func (o *tunOptions) GetDNSMode() *StringBox {
-	return wrapString(o.Options.DNSMode)
+	return wrapString(o.Options.DNSModeOrDefault())
 }
 
 func (o *tunOptions) GetDNSServerAddress() (StringIterator, error) {
