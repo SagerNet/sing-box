@@ -7,6 +7,7 @@ import (
 	"time"
 
 	C "github.com/sagernet/sing-box/constant"
+	"github.com/sagernet/sing-box/experimental/deprecated"
 	"github.com/sagernet/sing-box/schema"
 	E "github.com/sagernet/sing/common/exceptions"
 	"github.com/sagernet/sing/common/json"
@@ -53,8 +54,8 @@ func (r RuleAction) MarshalJSON() ([]byte, error) {
 	return badjson.MarshallObjects(_RuleAction(r), v)
 }
 
-func (r *RuleAction) UnmarshalJSON(data []byte) error {
-	err := json.Unmarshal(data, (*_RuleAction)(r))
+func (r *RuleAction) UnmarshalJSONContext(ctx context.Context, data []byte) error {
+	err := json.UnmarshalContext(ctx, data, (*_RuleAction)(r))
 	if err != nil {
 		return err
 	}
@@ -79,10 +80,9 @@ func (r *RuleAction) UnmarshalJSON(data []byte) error {
 		return E.New("unknown rule action: " + r.Action)
 	}
 	if v == nil {
-		// check unknown fields
-		return json.UnmarshalDisallowUnknownFields(data, &_RuleAction{})
+		return json.UnmarshalContextDisallowUnknownFields(ctx, data, &_RuleAction{})
 	}
-	err = badjson.UnmarshallExcluded(data, (*_RuleAction)(r), v)
+	err = badjson.UnmarshallExcludedContext(ctx, data, (*_RuleAction)(r), v)
 	if err != nil {
 		return err
 	}
@@ -188,17 +188,18 @@ func (c FallbackDelayCompat) MarshalJSON() ([]byte, error) {
 	return json.Marshal(time.Duration(c).String())
 }
 
-func (c *FallbackDelayCompat) UnmarshalJSON(data []byte) error {
+func (c *FallbackDelayCompat) UnmarshalJSONContext(ctx context.Context, data []byte) error {
 	var valueNumber uint64
 	err := json.Unmarshal(data, &valueNumber)
 	if err == nil {
 		if valueNumber > math.MaxInt64 {
 			return E.New("fallback_delay overflow")
 		}
+		deprecated.Report(ctx, deprecated.OptionLegacyRouteOptionsFallbackDelay)
 		*c = FallbackDelayCompat(valueNumber)
 		return nil
 	}
-	return json.Unmarshal(data, (*badoption.Duration)(c))
+	return json.UnmarshalContext(ctx, data, (*badoption.Duration)(c))
 }
 
 func (c FallbackDelayCompat) DescribeSchema(builder schema.Builder) (*schema.Node, error) {
@@ -209,8 +210,8 @@ func (c FallbackDelayCompat) DescribeSchema(builder schema.Builder) (*schema.Nod
 
 type RouteOptionsActionOptions RawRouteOptionsActionOptions
 
-func (r *RouteOptionsActionOptions) UnmarshalJSON(data []byte) error {
-	err := json.Unmarshal(data, (*RawRouteOptionsActionOptions)(r))
+func (r *RouteOptionsActionOptions) UnmarshalJSONContext(ctx context.Context, data []byte) error {
+	err := json.UnmarshalContextDisallowUnknownFields(ctx, data, (*RawRouteOptionsActionOptions)(r))
 	if err != nil {
 		return err
 	}
@@ -248,8 +249,8 @@ type AbstractDNSRouteActionOptions struct {
 
 type DNSRouteOptionsActionOptions AbstractDNSRouteActionOptions
 
-func (r *DNSRouteOptionsActionOptions) UnmarshalJSON(data []byte) error {
-	err := json.Unmarshal(data, (*AbstractDNSRouteActionOptions)(r))
+func (r *DNSRouteOptionsActionOptions) UnmarshalJSONContext(ctx context.Context, data []byte) error {
+	err := json.UnmarshalContextDisallowUnknownFields(ctx, data, (*AbstractDNSRouteActionOptions)(r))
 	if err != nil {
 		return err
 	}
@@ -274,8 +275,8 @@ func (r RejectActionOptions) MarshalJSON() ([]byte, error) {
 	return json.Marshal(_RejectActionOptions(r))
 }
 
-func (r *RejectActionOptions) UnmarshalJSON(bytes []byte) error {
-	err := json.Unmarshal(bytes, (*_RejectActionOptions)(r))
+func (r *RejectActionOptions) UnmarshalJSONContext(ctx context.Context, bytes []byte) error {
+	err := json.UnmarshalContextDisallowUnknownFields(ctx, bytes, (*_RejectActionOptions)(r))
 	if err != nil {
 		return err
 	}
