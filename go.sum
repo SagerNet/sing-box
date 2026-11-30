@@ -323,10 +323,10 @@ github.com/sagernet/sing-shadowsocks v0.2.9-0.20261222105445-c2a6315dad87 h1:PQ7
 github.com/sagernet/sing-shadowsocks v0.2.9-0.20261222105445-c2a6315dad87/go.mod h1:lo7TWEMDcN5/h5B8S0ew+r78ZODn6SwVaFhvB6H+PTI=
 github.com/sagernet/sing-shadowsocks2 v0.2.2-0.20261222105445-5a07ac6276e6 h1:W6D0Jt9Js9nuW6cj7WQE1KesI+gvtIGmDKXrrASfilk=
 github.com/sagernet/sing-shadowsocks2 v0.2.2-0.20261222105445-5a07ac6276e6/go.mod h1:RnXS0lExcDAovvDeniJ4IKa2IuChrdipolPYWBv9hWQ=
-github.com/sagernet/sing-shadowtls v0.2.2-0.20261125124310-5028b2558ebf h1:1qCQPI1qWXi7pKpta0nedF/53zqbsCdtQVuXUD8HD+s=
-github.com/sagernet/sing-shadowtls v0.2.2-0.20261125124310-5028b2558ebf/go.mod h1:WyztWlXzZUKSu8uXVRfXTo4vgK2Jvpe5X6+sWRmUZrI=
-github.com/sagernet/sing-snell v0.0.0-20261125120456-6dfe590430a8 h1:tS4oi/f36knm2Q/X2aaPunk/dPbeF0GG+7rFOmWBfSQ=
-github.com/sagernet/sing-snell v0.0.0-20261125120456-6dfe590430a8/go.mod h1:9O6b0qRI/QjuycrYQVnftrRjztzHUV2qYuX6rmpDtCY=
+github.com/sagernet/sing-shadowtls v0.2.2-0.20261130041900-48a23e99c5db h1:dnRMVU7O6mcCe+NG7mQ2qefFfGrJ6XPkALBgKZpGcKg=
+github.com/sagernet/sing-shadowtls v0.2.2-0.20261130041900-48a23e99c5db/go.mod h1:WyztWlXzZUKSu8uXVRfXTo4vgK2Jvpe5X6+sWRmUZrI=
+github.com/sagernet/sing-snell v0.0.0-20261130040758-408285b2f496 h1:ZUGbEh1Kvhsv9rwc7usnGFClhcyn3irbP7/13yJa1k4=
+github.com/sagernet/sing-snell v0.0.0-20261130040758-408285b2f496/go.mod h1:9O6b0qRI/QjuycrYQVnftrRjztzHUV2qYuX6rmpDtCY=
 github.com/sagernet/sing-tun v0.9.7-0.20261215065202-9b1f375535b1 h1:iVTCDQPmx/9tLLJahwJRMMFa72lIrjUVn7HDDAg63g4=
 github.com/sagernet/sing-tun v0.9.7-0.20261215065202-9b1f375535b1/go.mod h1:4zbFh2PyjeJikVCvcjdOC+wL71Jg6Kw+z5OKrLRdfOk=
 github.com/sagernet/sing-usbip v0.0.0-20261215065319-9b98aa2e5327 h1:A0+z9xyu+HzyWeM561ya15r4kiD4FiS6tJ44Tmgv+2U=
