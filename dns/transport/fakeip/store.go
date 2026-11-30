@@ -20,9 +20,25 @@ type Store struct {
 	logger  logger.Logger
 	storage adapter.FakeIPStorage
 
-	addressAccess sync.Mutex
-	inet4         addressPool
-	inet6         addressPool
+	inflightAccess sync.Mutex
+	inflight       map[inflightKey]*inflightCall
+
+	addressAccess  sync.Mutex
+	storeCond      *sync.Cond
+	inflightStores int
+	inet4          addressPool
+	inet6          addressPool
+}
+
+type inflightKey struct {
+	domain string
+	isIPv6 bool
+}
+
+type inflightCall struct {
+	done    chan struct{}
+	address netip.Addr
+	err     error
 }
 
 type addressPool struct {
@@ -41,12 +57,15 @@ func NewStore(ctx context.Context, logger logger.Logger, inet4Range netip.Prefix
 	if inet6Range.IsValid() && inet6Range.Addr().BitLen()-inet6Range.Bits() < 2 {
 		return nil, E.New("inet6_range must have at least 2 host bits")
 	}
-	return &Store{
-		ctx:    ctx,
-		logger: logger,
-		inet4:  newAddressPool(inet4Range),
-		inet6:  newAddressPool(inet6Range),
-	}, nil
+	store := &Store{
+		ctx:      ctx,
+		logger:   logger,
+		inflight: make(map[inflightKey]*inflightCall),
+		inet4:    newAddressPool(inet4Range),
+		inet6:    newAddressPool(inet6Range),
+	}
+	store.storeCond = sync.NewCond(&store.addressAccess)
+	return store, nil
 }
 
 func newAddressPool(addressRange netip.Prefix) addressPool {
@@ -133,6 +152,9 @@ func (s *Store) Close() error {
 	}
 	s.addressAccess.Lock()
 	defer s.addressAccess.Unlock()
+	for s.inflightStores > 0 {
+		s.storeCond.Wait()
+	}
 	s.inet4.resetReservation()
 	s.inet6.resetReservation()
 	return s.storage.FakeIPSaveMetadata(&adapter.FakeIPMetadata{
@@ -148,11 +170,31 @@ func (s *Store) Create(domain string, isIPv6 bool) (netip.Addr, error) {
 		return address, nil
 	}
 
-	s.addressAccess.Lock()
-	defer s.addressAccess.Unlock()
+	key := inflightKey{domain: domain, isIPv6: isIPv6}
+	s.inflightAccess.Lock()
+	if existing, ok := s.inflight[key]; ok {
+		s.inflightAccess.Unlock()
+		<-existing.done
+		return existing.address, existing.err
+	}
+	call := &inflightCall{done: make(chan struct{})}
+	s.inflight[key] = call
+	s.inflightAccess.Unlock()
+	defer func() {
+		s.inflightAccess.Lock()
+		delete(s.inflight, key)
+		s.inflightAccess.Unlock()
+		close(call.done)
+	}()
 
-	// Double-check after acquiring lock
+	call.address, call.err = s.createNew(domain, isIPv6)
+	return call.address, call.err
+}
+
+func (s *Store) createNew(domain string, isIPv6 bool) (netip.Addr, error) {
+	s.addressAccess.Lock()
 	if address, loaded := s.storage.FakeIPLoadDomain(domain, isIPv6); loaded {
+		s.addressAccess.Unlock()
 		return address, nil
 	}
 
@@ -161,12 +203,21 @@ func (s *Store) Create(domain string, isIPv6 bool) (netip.Addr, error) {
 		pool = &s.inet6
 	}
 	if !pool.current.IsValid() {
+		s.addressAccess.Unlock()
 		if isIPv6 {
 			return netip.Addr{}, E.New("missing IPv6 fakeip address range")
 		}
 		return netip.Addr{}, E.New("missing IPv4 fakeip address range")
 	}
-	if pool.reservedCount == 0 {
+	for pool.reservedCount == 0 {
+		if s.inflightStores > 0 {
+			s.storeCond.Wait()
+			if address, loaded := s.storage.FakeIPLoadDomain(domain, isIPv6); loaded {
+				s.addressAccess.Unlock()
+				return address, nil
+			}
+			continue
+		}
 		reservedEnd := pool.current
 		for range pool.reservedStep {
 			reservedEnd = pool.next(reservedEnd)
@@ -184,15 +235,31 @@ func (s *Store) Create(domain string, isIPv6 bool) (netip.Addr, error) {
 		}
 		err := s.storage.FakeIPReserve(metadata, pool.current, reservedEnd)
 		if err != nil {
+			s.addressAccess.Unlock()
 			return netip.Addr{}, E.Cause(err, "save fakeip metadata")
 		}
 		pool.reservedEnd = reservedEnd
 		pool.reservedCount = pool.reservedStep
 	}
 	pool.reservedCount--
-	pool.current = pool.next(pool.current)
-	s.storage.FakeIPStoreAsync(pool.current, domain, s.logger)
-	return pool.current, nil
+	address := pool.next(pool.current)
+	pool.current = address
+	s.inflightStores++
+	s.addressAccess.Unlock()
+
+	err := s.storage.FakeIPStore(address, domain)
+
+	s.addressAccess.Lock()
+	s.inflightStores--
+	if s.inflightStores == 0 {
+		s.storeCond.Broadcast()
+	}
+	s.addressAccess.Unlock()
+
+	if err != nil {
+		return netip.Addr{}, E.Cause(err, "store fakeip record")
+	}
+	return address, nil
 }
 
 func (s *Store) Lookup(address netip.Addr) (string, bool) {
@@ -202,6 +269,9 @@ func (s *Store) Lookup(address netip.Addr) (string, bool) {
 func (s *Store) Reset() error {
 	s.addressAccess.Lock()
 	defer s.addressAccess.Unlock()
+	for s.inflightStores > 0 {
+		s.storeCond.Wait()
+	}
 	s.inet4.resetReservation()
 	s.inet6.resetReservation()
 	return s.storage.FakeIPReset()
