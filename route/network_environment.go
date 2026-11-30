@@ -34,12 +34,7 @@ func (r *NetworkManager) updateNetworkEnvironment() {
 		r.environmentUpdateTimer.Stop()
 	}
 	var defaultInterface *adapter.NetworkInterface
-	if r.defaultOptions.BindInterface != "" {
-		bindInterface, err := r.interfaceFinder.ByName(r.defaultOptions.BindInterface)
-		if err == nil {
-			defaultInterface = &adapter.NetworkInterface{Interface: *bindInterface}
-		}
-	} else if r.interfaceMonitor != nil {
+	if r.interfaceMonitor != nil {
 		defaultInterface = r.DefaultNetworkInterface()
 	}
 	var (

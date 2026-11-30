@@ -62,7 +62,7 @@ type NetworkManager struct {
 	startedCtx              context.Context
 	interfaceUpdateAccess   sync.Mutex
 	interfaceUpdateCancel   context.CancelFunc
-	bindInterface           *control.Interface
+	bindInterface           common.TypedValue[*control.Interface]
 	networkResetPending     bool
 	resetRunAccess          sync.Mutex
 	powerUpdateAccess       sync.Mutex
@@ -174,8 +174,11 @@ func (r *NetworkManager) Start(stage adapter.StartStage, scope *adapter.Scope) e
 				return err
 			}
 			scope.Add(r.interfaceMonitor.Close)
-			if r.defaultOptions.BindInterface != "" {
-				r.bindInterface, _ = r.interfaceFinder.ByName(r.defaultOptions.BindInterface)
+			if !r.autoDetectInterface && r.defaultOptions.BindInterface != "" {
+				bindInterface, err := r.interfaceFinder.ByName(r.defaultOptions.BindInterface)
+				if err == nil && bindInterface.Flags&net.FlagUp != 0 {
+					r.bindInterface.Store(bindInterface)
+				}
 				bindInterfaceUpdateElement := r.interfaceFinder.RegisterInterfaceUpdateCallback(r.notifyBindInterfaceUpdate)
 				scope.Add(func() error {
 					r.interfaceFinder.UnregisterInterfaceUpdateCallback(bindInterfaceUpdateElement)
@@ -327,7 +330,12 @@ func (r *NetworkManager) UpdateInterfaces() error {
 }
 
 func (r *NetworkManager) DefaultNetworkInterface() *adapter.NetworkInterface {
-	iif := r.interfaceMonitor.DefaultInterface()
+	var iif *control.Interface
+	if !r.autoDetectInterface && r.defaultOptions.BindInterface != "" {
+		iif = r.bindInterface.Load()
+	} else if r.interfaceMonitor != nil {
+		iif = r.interfaceMonitor.DefaultInterface()
+	}
 	if iif == nil {
 		return nil
 	}
@@ -509,9 +517,7 @@ func (r *NetworkManager) FlushSystemDNSCache() {
 func (r *NetworkManager) notifyInterfaceUpdate(_ *control.Interface, _ int) {
 	r.interfaceUpdateAccess.Lock()
 	defer r.interfaceUpdateAccess.Unlock()
-	if r.autoDetectInterface || r.defaultOptions.RoutingMark == 0 {
-		r.networkResetPending = true
-	}
+	r.networkResetPending = true
 	if r.startedCtx != nil {
 		r.dispatchInterfaceUpdateLocked()
 	}
@@ -520,60 +526,32 @@ func (r *NetworkManager) notifyInterfaceUpdate(_ *control.Interface, _ int) {
 func (r *NetworkManager) notifyBindInterfaceUpdate(interfaces []control.Interface) {
 	var bindInterface *control.Interface
 	bindInterfaceIndex := slices.IndexFunc(interfaces, func(it control.Interface) bool {
-		return it.Name == r.defaultOptions.BindInterface
+		return it.Name == r.defaultOptions.BindInterface && it.Flags&net.FlagUp != 0
 	})
 	if bindInterfaceIndex != -1 {
 		bindInterface = &interfaces[bindInterfaceIndex]
 	}
 	r.interfaceUpdateAccess.Lock()
 	defer r.interfaceUpdateAccess.Unlock()
-	if !bindInterfaceChanged(r.bindInterface, bindInterface) {
+	if !tun.InterfaceChanged(r.bindInterface.Load(), bindInterface) {
 		return
 	}
-	r.bindInterface = bindInterface
+	r.bindInterface.Store(bindInterface)
 	r.networkResetPending = true
 	if r.startedCtx != nil {
 		r.dispatchInterfaceUpdateLocked()
 	}
 }
 
-func bindInterfaceChanged(oldInterface *control.Interface, newInterface *control.Interface) bool {
-	if oldInterface == nil || newInterface == nil {
-		return oldInterface != newInterface
-	}
-	if oldInterface.Index != newInterface.Index ||
-		oldInterface.MTU != newInterface.MTU ||
-		oldInterface.Flags != newInterface.Flags ||
-		!slices.Equal(oldInterface.HardwareAddr, newInterface.HardwareAddr) {
-		return true
-	}
-	oldNetworks := bindInterfaceNetworks(oldInterface.Addresses)
-	newNetworks := bindInterfaceNetworks(newInterface.Addresses)
-	return len(oldNetworks) != len(newNetworks) || !common.All(oldNetworks, func(it netip.Prefix) bool {
-		return slices.Contains(newNetworks, it)
-	})
-}
-
-func bindInterfaceNetworks(addresses []netip.Prefix) []netip.Prefix {
-	return common.Uniq(common.Map(addresses, func(it netip.Prefix) netip.Prefix {
-		if it.Addr().Is6() {
-			return netip.PrefixFrom(it.Addr(), min(it.Bits(), 64)).Masked()
-		}
-		return it
-	}))
-}
-
 func (r *NetworkManager) dispatchInterfaceUpdateLocked() {
 	var defaultInterface *control.Interface
-	if r.defaultOptions.BindInterface != "" {
-		defaultInterface = r.bindInterface
+	if !r.autoDetectInterface && r.defaultOptions.BindInterface != "" {
+		defaultInterface = r.bindInterface.Load()
 	} else {
 		defaultInterface = r.interfaceMonitor.DefaultInterface()
 	}
 	if defaultInterface == nil {
-		if r.autoDetectInterface || (r.platformInterface != nil && r.platformInterface.UsePlatformDefaultInterfaceMonitor()) {
-			r.pauseManager.NetworkPause()
-		}
+		r.pauseManager.NetworkPause()
 		r.logger.Error("missing default interface")
 		return
 	}
