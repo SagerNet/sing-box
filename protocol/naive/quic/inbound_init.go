@@ -72,7 +72,7 @@ func init() {
 			MaxIncomingStreams: 1 << 60,
 			Allow0RTT:          true,
 			DisablePathManager: true,
-		})
+		}, qtls.ListenOptions{})
 		if err != nil {
 			udpConn.Close()
 			return nil, err
