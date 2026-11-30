@@ -307,8 +307,8 @@ github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1
 github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1/go.mod h1:Zo98Ai4X4V5LfA+9lieDJyoYRQlhMQBvVSWQgD2uNe4=
 github.com/sagernet/sing v0.9.7-0.20261215065026-5380e42d66c5 h1:KRNL3mqvc75m3EM4YUscu4RioQ7+W+aPSBfhEt/ksbg=
 github.com/sagernet/sing v0.9.7-0.20261215065026-5380e42d66c5/go.mod h1:K3Owt3xPhHugvlnlPPxZJ/exXdaJfEPOTNorGk4AXjo=
-github.com/sagernet/sing-anytls v0.0.0-20261124060518-f3865241cc12 h1:wtDB6/fB45XwYip/dNRXt25ZBDa8wp7M/47Y9ZKCneA=
-github.com/sagernet/sing-anytls v0.0.0-20261124060518-f3865241cc12/go.mod h1:VRKLnj0ObEsN228h+zuzf91p+6sjtYE8SBaLPVsBy5o=
+github.com/sagernet/sing-anytls v0.0.0-20261130041010-3d7db6ab4eb1 h1:ZzcpfoMH6J7ZSqEdC98mV34gHgj3yTbDJOTyzrlm7bo=
+github.com/sagernet/sing-anytls v0.0.0-20261130041010-3d7db6ab4eb1/go.mod h1:VRKLnj0ObEsN228h+zuzf91p+6sjtYE8SBaLPVsBy5o=
 github.com/sagernet/sing-cloudflared v0.1.4-0.20261215151234-52a3a5dde868 h1:G20n8jPbe7OLidQ/QNKQk0BcrgCmqfg7a3DL7vtNsaY=
 github.com/sagernet/sing-cloudflared v0.1.4-0.20261215151234-52a3a5dde868/go.mod h1:XEqEDYRCAYLaoPjZ1ifVWJg5iWAJHL2gOAXe/PM28Cg=
 github.com/sagernet/sing-mux v0.3.10-0.20261130041448-9cdc0254e52b h1:vRpvCumeLvtiKIWRFHjq3PG+cHuCAtzgHwFwo3nf9jY=
