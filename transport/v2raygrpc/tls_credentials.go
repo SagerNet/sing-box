@@ -26,17 +26,21 @@ func (c *TLSTransportCredentials) Info() credentials.ProtocolInfo {
 }
 
 func (c *TLSTransportCredentials) ClientHandshake(ctx context.Context, authority string, rawConn net.Conn) (net.Conn, credentials.AuthInfo, error) {
-	cfg := c.config.Clone()
-	if cfg.ServerName() == "" {
-		serverName, _, err := net.SplitHostPort(authority)
-		if err != nil {
-			serverName = authority
+	conn, isTLS := rawConn.(tls.Conn)
+	if !isTLS {
+		cfg := c.config.Clone()
+		if cfg.ServerName() == "" {
+			serverName, _, err := net.SplitHostPort(authority)
+			if err != nil {
+				serverName = authority
+			}
+			cfg.SetServerName(serverName)
 		}
-		cfg.SetServerName(serverName)
-	}
-	conn, err := tls.ClientHandshake(ctx, rawConn, cfg)
-	if err != nil {
-		return nil, nil, err
+		var err error
+		conn, err = tls.ClientHandshake(ctx, rawConn, cfg)
+		if err != nil {
+			return nil, nil, err
+		}
 	}
 	tlsInfo := credentials.TLSInfo{
 		State: conn.ConnectionState(),
@@ -48,7 +52,7 @@ func (c *TLSTransportCredentials) ClientHandshake(ctx context.Context, authority
 	if id != nil {
 		tlsInfo.SPIFFEID = id
 	}
-	return internal_credentials.WrapSyscallConn(rawConn, conn), tlsInfo, nil
+	return internal_credentials.WrapSyscallConn(conn.NetConn(), conn), tlsInfo, nil
 }
 
 func (c *TLSTransportCredentials) ServerHandshake(rawConn net.Conn) (net.Conn, credentials.AuthInfo, error) {
