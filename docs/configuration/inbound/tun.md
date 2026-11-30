@@ -4,7 +4,6 @@ icon: material/new-box
 
 !!! quote "Changes in sing-box 1.15.0"
 
-    :material-plus: [auto_redirect_tproxy_mark](#auto_redirect_tproxy_mark)  
     :material-plus: [multi_queue](#multi_queue)  
     :material-delete-clock: [stack](#stack)
 
@@ -97,7 +96,6 @@ icon: material/new-box
   "auto_redirect_input_mark": "0x2023",
   "auto_redirect_output_mark": "0x2024",
   "auto_redirect_reset_mark": "0x2025",
-  "auto_redirect_tproxy_mark": "0x2026",
   "auto_redirect_nfqueue": 100,
   "auto_redirect_iproute2_fallback_rule_index": 32768,
   "exclude_mptcp": false,
@@ -388,14 +386,6 @@ Connection output mark used by `auto_redirect`.
 Connection reset mark used by `auto_redirect` pre-matching.
 
 `0x2025` is used by default (`0x600000` on Android).
-
-#### auto_redirect_tproxy_mark
-
-!!! question "Since sing-box 1.15.0"
-
-Connection TPROXY mark used by the `auto_redirect` iptables backend for IPv6 TCP.
-
-`0x2026` is used by default (`0x800000` on Android).
 
 #### auto_redirect_nfqueue
 
