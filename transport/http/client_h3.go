@@ -113,7 +113,7 @@ func (c *http3ClientImpl) dialConn(ctx context.Context, offer *dialOffer) (*http
 	var quicConn *quic.Conn
 	rawConn, err := c.dialer.DialContext(adapter.ContextForMultiplexSession(ctx), N.NetworkUDP, c.server)
 	if err == nil {
-		quicConn, err = qtls.DialEarly(ctx, rawConn, c.tlsConfig, c.quicConfig)
+		quicConn, err = qtls.DialEarly(ctx, rawConn, c.tlsConfig, c.quicConfig, nil)
 		if err != nil {
 			rawConn.Close()
 		} else {
