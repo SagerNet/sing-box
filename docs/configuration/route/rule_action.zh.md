@@ -150,10 +150,6 @@ icon: material/new-box
 }
 ```
 
-!!! note ""
-
-    当内容只有一项时，可以忽略 JSON 数组 [] 标签
-
 `route-options` 为路由设置选项。
 
 #### override_address

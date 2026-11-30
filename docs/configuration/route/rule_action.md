@@ -36,10 +36,6 @@ icon: material/new-box
 }
 ```
 
-!!! note ""
-
-    You can ignore the JSON Array [] tag when the content is only one item
-
 `route` inherits the classic rule behavior of routing connection to the specified outbound.
 
 #### outbound

@@ -147,7 +147,7 @@ func (d *resolveDialer) Upstream() any {
 
 func (d *resolveParallelNetworkDialer) DialContext(ctx context.Context, network string, destination M.Socksaddr) (net.Conn, error) {
 	if destination.IsDomain() {
-		return d.DialParallelNetwork(ctx, network, destination, nil, nil, nil, nil, 0)
+		return d.DialParallelNetwork(ctx, network, destination, nil, nil, 0)
 	}
 	err := d.initialize()
 	if err != nil {
@@ -156,7 +156,7 @@ func (d *resolveParallelNetworkDialer) DialContext(ctx context.Context, network 
 	return d.dialer.DialContext(ctx, network, destination)
 }
 
-func (d *resolveParallelNetworkDialer) DialParallelNetwork(ctx context.Context, network string, destination M.Socksaddr, destinationAddresses []netip.Addr, strategy *C.NetworkStrategy, interfaceType []C.InterfaceType, fallbackInterfaceType []C.InterfaceType, fallbackDelay time.Duration) (net.Conn, error) {
+func (d *resolveParallelNetworkDialer) DialParallelNetwork(ctx context.Context, network string, destination M.Socksaddr, destinationAddresses []netip.Addr, strategy *C.NetworkStrategy, fallbackDelay time.Duration) (net.Conn, error) {
 	err := d.initialize()
 	if err != nil {
 		return nil, err
@@ -172,11 +172,11 @@ func (d *resolveParallelNetworkDialer) DialParallelNetwork(ctx context.Context, 
 		fallbackDelay = d.fallbackDelay
 	}
 	if d.parallel || len(destinationAddresses) <= 1 {
-		return d.dialer.DialParallelNetwork(ctx, network, destination, destinationAddresses, strategy, interfaceType, fallbackInterfaceType, fallbackDelay)
+		return d.dialer.DialParallelNetwork(ctx, network, destination, destinationAddresses, strategy, fallbackDelay)
 	}
 	var errors []error
 	for _, address := range destinationAddresses {
-		conn, err := d.dialer.DialParallelNetwork(ctx, network, destination, []netip.Addr{address}, strategy, interfaceType, fallbackInterfaceType, fallbackDelay)
+		conn, err := d.dialer.DialParallelNetwork(ctx, network, destination, []netip.Addr{address}, strategy, fallbackDelay)
 		if err == nil {
 			return conn, nil
 		}
@@ -185,7 +185,7 @@ func (d *resolveParallelNetworkDialer) DialParallelNetwork(ctx context.Context, 
 	return nil, E.Errors(errors...)
 }
 
-func (d *resolveParallelNetworkDialer) ListenSerialNetworkPacket(ctx context.Context, destination M.Socksaddr, destinationAddresses []netip.Addr, strategy *C.NetworkStrategy, interfaceType []C.InterfaceType, fallbackInterfaceType []C.InterfaceType, fallbackDelay time.Duration) (net.PacketConn, netip.Addr, error) {
+func (d *resolveParallelNetworkDialer) ListenSerialNetworkPacket(ctx context.Context, destination M.Socksaddr, destinationAddresses []netip.Addr, strategy *C.NetworkStrategy) (net.PacketConn, netip.Addr, error) {
 	err := d.initialize()
 	if err != nil {
 		return nil, netip.Addr{}, err
@@ -197,8 +197,5 @@ func (d *resolveParallelNetworkDialer) ListenSerialNetworkPacket(ctx context.Con
 			return nil, netip.Addr{}, err
 		}
 	}
-	if fallbackDelay == 0 {
-		fallbackDelay = d.fallbackDelay
-	}
-	return d.dialer.ListenSerialNetworkPacket(ctx, destination, destinationAddresses, strategy, interfaceType, fallbackInterfaceType, fallbackDelay)
+	return d.dialer.ListenSerialNetworkPacket(ctx, destination, destinationAddresses, strategy)
 }

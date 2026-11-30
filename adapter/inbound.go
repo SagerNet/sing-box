@@ -86,10 +86,8 @@ type InboundContext struct {
 	TLSSpoof                  string
 	TLSSpoofMethod            tlsspoof.Method
 
-	NetworkStrategy     *C.NetworkStrategy
-	NetworkType         []C.InterfaceType
-	FallbackNetworkType []C.InterfaceType
-	FallbackDelay       time.Duration
+	NetworkStrategy *C.NetworkStrategy
+	FallbackDelay   time.Duration
 
 	DestinationAddresses                []netip.Addr
 	DNSResponse                         *dns.Msg
