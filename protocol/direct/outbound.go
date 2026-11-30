@@ -90,7 +90,7 @@ func NewOutbound(ctx context.Context, router adapter.Router, logger log.ContextL
 		icmpControl := defaultDialer.ICMPControl()
 		outbound.icmpPort = ping.NewPort(ctx, logger, func(destination netip.Addr) control.Func {
 			return icmpControl
-		}, C.ICMPTimeout, C.ICMPFlowMax)
+		}, 0)
 	}
 	return outbound, nil
 }
