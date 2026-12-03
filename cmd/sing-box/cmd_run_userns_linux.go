@@ -74,6 +74,9 @@ func runInUserNamespaceIfNeeded(options option.Options, optionsList []*OptionsEn
 	err = command.Wait()
 	exitError, isExitError := E.Cast[*exec.ExitError](err)
 	if isExitError {
+		if status, loaded := exitError.Sys().(syscall.WaitStatus); loaded && status.Signaled() {
+			os.Exit(128 + int(status.Signal()))
+		}
 		os.Exit(exitError.ExitCode())
 	}
 	if err != nil {
