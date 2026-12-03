@@ -343,8 +343,8 @@ github.com/sagernet/sing-vmess v0.2.9-0.20261130040717-f97239c0f17e h1:jrWUeEsBp
 github.com/sagernet/sing-vmess v0.2.9-0.20261130040717-f97239c0f17e/go.mod h1:P11scgTxMxVVQ8dlM27yNm3Cro40mD0+gHbnqrNGDuY=
 github.com/sagernet/smux v1.5.50-sing-box-mod.1 h1:XkJcivBC9V4wBjiGXIXZ229aZCU1hzcbp6kSkkyQ478=
 github.com/sagernet/smux v1.5.50-sing-box-mod.1/go.mod h1:NjhsCEWedJm7eFLyhuBgIEzwfhRmytrUoiLluxs5Sk8=
-github.com/sagernet/tailscale v1.106.1-sing-box-1.15-mod.1 h1:sskUGvq7GI2/5zk2u2kVk85LL37RJOdneJsVEyOE2Ao=
-github.com/sagernet/tailscale v1.106.1-sing-box-1.15-mod.1/go.mod h1:/fHrFaIIgJuWDB5+VmB/UP5i2Y5wVTShSBgtWI2INkI=
+github.com/sagernet/tailscale v1.106.3-sing-box-1.15-mod.1 h1:GjliGW+puHOTno/cTCok4yqK1SiRP4X9lunVqd5kLzw=
+github.com/sagernet/tailscale v1.106.3-sing-box-1.15-mod.1/go.mod h1:/fHrFaIIgJuWDB5+VmB/UP5i2Y5wVTShSBgtWI2INkI=
 github.com/sagernet/wireguard-go v0.0.8-0.20261126003404-5825d8004736 h1:bP68vtdOj/5AEk9+ZmebAXjUQDk4I/DDvq5PHD3P8z8=
 github.com/sagernet/wireguard-go v0.0.8-0.20261126003404-5825d8004736/go.mod h1:oFNUuxfcUjcOOiWvQ5UeEAd2eA+TEnTWH636gQOVH3o=
 github.com/sagernet/ws v0.0.0-20231204124109-acfe8907c854 h1:6uUiZcDRnZSAegryaUGwPC/Fj13JSHwiTftrXhMmYOc=
