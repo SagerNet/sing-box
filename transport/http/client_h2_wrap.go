@@ -27,7 +27,9 @@ type http2ClientConn struct {
 }
 
 func newHTTP2ClientConn(transport *http2.Transport, conn net.Conn) (*http2ClientConn, error) {
-	clientConn, err := transportHTTP2NewClientConn(http2TransportInit(transport), conn, nil)
+	h1Transport := http2TransportInit(transport)
+	transportFromH1Transport(h1Transport)
+	clientConn, err := transportHTTP2NewClientConn(h1Transport, conn, nil)
 	if err != nil {
 		return nil, err
 	}
@@ -43,16 +45,14 @@ func (c *http2ClientConn) reserveNewRequest() bool {
 }
 
 func (c *http2ClientConn) roundTrip(request *http.Request) (*http.Response, error) {
-	response, err := c.RoundTrip(request)
-	// net/http/internal/http2 returns errExtendedConnectNotSupported before consuming the reservation.
-	if err != nil && isExtendedConnectNotSupported(err) {
-		c.Release()
-	}
-	return response, err
+	return c.RoundTrip(request)
 }
 
 //go:linkname http2TransportInit golang.org/x/net/http2.(*Transport).init
 func http2TransportInit(transport *http2.Transport) *http.Transport
+
+//go:linkname transportFromH1Transport net/http/internal/http2_test.transportFromH1Transport
+func transportFromH1Transport(transport *http.Transport) any
 
 //go:linkname transportHTTP2NewClientConn net/http.(*Transport).http2NewClientConn
 func transportHTTP2NewClientConn(transport *http.Transport, conn net.Conn, internalStateHook func()) (http2GenericClientConn, error)
