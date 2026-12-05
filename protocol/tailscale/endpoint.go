@@ -428,32 +428,31 @@ func (t *Endpoint) watchState(ctx context.Context) {
 			}
 			status := localBackend.StatusWithoutPeers()
 			running = status.BackendState == ipn.Running.String()
+			if status.AuthURL != reportedAuthURL {
+				reportedAuthURL = status.AuthURL
+				if reportedAuthURL != "" {
+					t.logger.Info("Waiting for authentication: ", reportedAuthURL)
+					if t.platformInterface != nil && t.platformInterface.UsePlatformNotification() {
+						err := t.platformInterface.SendNotification(&adapter.Notification{
+							Identifier: "tailscale-authentication",
+							TypeName:   "Tailscale Authentication Notifications",
+							TypeID:     10,
+							Title:      "Tailscale Authentication",
+							Body:       F.ToString("Tailscale outbound[", t.Tag(), "] is waiting for authentication."),
+							OpenURL:    reportedAuthURL,
+						})
+						if err != nil {
+							t.logger.Error("send authentication notification: ", err)
+						}
+					}
+				}
+			}
 			switch status.BackendState {
 			case ipn.NoState.String(), ipn.NeedsLogin.String():
 				if t.exitNode != "" {
 					exitNodePending = true
 				}
-				authURL := status.AuthURL
-				if authURL == "" || authURL == reportedAuthURL {
-					return true
-				}
-				reportedAuthURL = authURL
-				t.logger.Info("Waiting for authentication: ", authURL)
-				if t.platformInterface != nil && t.platformInterface.UsePlatformNotification() {
-					err := t.platformInterface.SendNotification(&adapter.Notification{
-						Identifier: "tailscale-authentication",
-						TypeName:   "Tailscale Authentication Notifications",
-						TypeID:     10,
-						Title:      "Tailscale Authentication",
-						Body:       F.ToString("Tailscale outbound[", t.Tag(), "] is waiting for authentication."),
-						OpenURL:    authURL,
-					})
-					if err != nil {
-						t.logger.Error("send authentication notification: ", err)
-					}
-				}
 			case ipn.Running.String():
-				reportedAuthURL = ""
 				if exitNodePending {
 					tryApplyExitNode()
 				}
@@ -596,6 +595,17 @@ func (t *Endpoint) Logout(ctx context.Context) error {
 		return err
 	}
 	err = localBackend.StartLoginInteractive(ctx)
+	if err != nil {
+		return E.Cause(err, "start interactive login")
+	}
+	return nil
+}
+
+func (t *Endpoint) Reauthenticate(ctx context.Context) error {
+	if !t.started.Load() {
+		return E.New("Tailscale is not ready yet")
+	}
+	err := t.server.ExportLocalBackend().StartLoginInteractive(ctx)
 	if err != nil {
 		return E.Cause(err, "start interactive login")
 	}

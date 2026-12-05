@@ -35,7 +35,7 @@ import (
 	"google.golang.org/protobuf/types/known/emptypb"
 )
 
-const APIVersion = 4
+const APIVersion = 5
 
 const (
 	urlTestPushMinInterval = 250 * time.Millisecond
@@ -1757,6 +1757,30 @@ func (s *StartedService) TailscaleLogout(ctx context.Context, request *Tailscale
 		return nil, status.Error(codes.FailedPrecondition, "endpoint does not support tailscale")
 	}
 	err = tsEndpoint.Logout(ctx)
+	if err != nil {
+		return nil, err
+	}
+	return &emptypb.Empty{}, nil
+}
+
+func (s *StartedService) TailscaleReauthenticate(ctx context.Context, request *TailscaleReauthenticateRequest) (*emptypb.Empty, error) {
+	err := s.waitForStarted(ctx)
+	if err != nil {
+		return nil, err
+	}
+	s.serviceAccess.RLock()
+	boxService := s.instance
+	s.serviceAccess.RUnlock()
+
+	endpoint, err := resolveTailscaleEndpoint(boxService, request.EndpointTag)
+	if err != nil {
+		return nil, err
+	}
+	tsEndpoint, loaded := endpoint.(adapter.TailscaleEndpoint)
+	if !loaded {
+		return nil, status.Error(codes.FailedPrecondition, "endpoint does not support tailscale")
+	}
+	err = tsEndpoint.Reauthenticate(ctx)
 	if err != nil {
 		return nil, err
 	}
