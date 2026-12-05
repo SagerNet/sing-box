@@ -1562,6 +1562,7 @@ jobs:
         run: |-
           cd clients/apple
           xcodebuild archive \
+            -skipMacroValidation \
             -clonedSourcePackagesDirPath "$RUNNER_TEMP/SourcePackages" \
             -derivedDataPath "$RUNNER_TEMP/DerivedData" \
             -scheme "${{ matrix.scheme }}" \
