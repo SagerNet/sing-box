@@ -198,7 +198,7 @@ func (r *Router) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 		if startContext != nil {
 			startContext.Close()
 		}
-		r.ruleSetUpdater = R.NewRuleSetUpdater(r.ctx, r.ruleSets)
+		r.ruleSetUpdater = R.NewRuleSetUpdater(r.ctx, r.logger, r.ruleSets)
 		if r.ruleSetUpdater != nil {
 			scope.Add(r.ruleSetUpdater.Close)
 		}

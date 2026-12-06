@@ -7,6 +7,7 @@ import (
 	"io/fs"
 	"os"
 	"path/filepath"
+	"slices"
 	"strings"
 	"sync"
 
@@ -62,21 +63,25 @@ func NewStore(ctx context.Context, logger logger.Logger, options option.Certific
 	default:
 		return nil, E.New("unknown certificate store: ", options.Store)
 	}
+	certificatePaths := make([]string, 0, len(options.CertificatePath))
+	for _, path := range options.CertificatePath {
+		path, _ = filepath.Abs(filemanager.BasePath(ctx, path))
+		certificatePaths = append(certificatePaths, path)
+	}
+	certificateDirectoryPaths := make([]string, 0, len(options.CertificateDirectoryPath))
+	for _, path := range options.CertificateDirectoryPath {
+		path, _ = filepath.Abs(filemanager.BasePath(ctx, path))
+		certificateDirectoryPaths = append(certificateDirectoryPaths, path)
+	}
 	store := &Store{
 		ctx:                       ctx,
 		storeType:                 storeType,
 		systemPool:                systemPool,
 		certificate:               strings.Join(options.Certificate, "\n"),
-		certificatePaths:          options.CertificatePath,
-		certificateDirectoryPaths: options.CertificateDirectoryPath,
+		certificatePaths:          certificatePaths,
+		certificateDirectoryPaths: certificateDirectoryPaths,
 	}
-	var watchPaths []string
-	for _, target := range options.CertificatePath {
-		watchPaths = append(watchPaths, target)
-	}
-	for _, target := range options.CertificateDirectoryPath {
-		watchPaths = append(watchPaths, target)
-	}
+	watchPaths := append(slices.Clone(certificatePaths), certificateDirectoryPaths...)
 	if len(watchPaths) > 0 {
 		watcher, err := fswatch.NewWatcher(fswatch.Options{
 			Path:   watchPaths,
