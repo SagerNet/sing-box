@@ -91,6 +91,9 @@ jobs:
           rm -f ~/cronet-go/naiveproxy/src/build/linux/sysroot_scripts/keyring.gpg
           cd ~/cronet-go
           GPG_TTY=/dev/null ./naiveproxy/src/build/linux/sysroot_scripts/generate_keyring.sh
+      - name: Patch OpenWrt toolchain download
+        if: matrix.naive
+        run: git -C ~/cronet-go/naiveproxy apply < .github/cronet_get_openwrt.patch
       - name: Cache Chromium toolchain
         if: matrix.naive
         id: cache-chromium-toolchain

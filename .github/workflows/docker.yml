@@ -29,7 +29,6 @@ jobs:
           - { arch: arm64, naive: true, docker_platform: "linux/arm64" }
           - { arch: "386", naive: true, docker_platform: "linux/386" }
           - { arch: arm, goarm: "7", naive: true, docker_platform: "linux/arm/v7" }
-          - { arch: mipsle, gomips: softfloat, naive: true, docker_platform: "linux/mipsle" }
           - { arch: riscv64, naive: true, docker_platform: "linux/riscv64" }
           - { arch: loong64, naive: true, docker_platform: "linux/loong64" }
           # Non-naive builds
@@ -74,6 +73,9 @@ jobs:
           rm -f ~/cronet-go/naiveproxy/src/build/linux/sysroot_scripts/keyring.gpg
           cd ~/cronet-go
           GPG_TTY=/dev/null ./naiveproxy/src/build/linux/sysroot_scripts/generate_keyring.sh
+      - name: Patch OpenWrt toolchain download
+        if: matrix.naive
+        run: git -C ~/cronet-go/naiveproxy apply < .github/cronet_get_openwrt.patch
       - name: Cache Chromium toolchain
         if: matrix.naive
         id: cache-chromium-toolchain
@@ -126,7 +128,6 @@ jobs:
           GOOS: linux
           GOARCH: ${{ matrix.arch }}
           GOARM: ${{ matrix.goarm }}
-          GOMIPS: ${{ matrix.gomips }}
       - name: Build (non-naive)
         if: ${{ ! matrix.naive }}
         run: |

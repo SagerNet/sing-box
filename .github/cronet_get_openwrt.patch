@@ -1,0 +1,24 @@
+--- a/src/get-openwrt.sh
++++ b/src/get-openwrt.sh
+@@ -37,13 +37,17 @@ if [ "$subtarget" != generic -o "$major" -ge 22 ]; then
+ else
+   SDK_PATH=openwrt-$path_suffix-$release-${target}_gcc-${gcc_ver}_${abi}.Linux-x86_64
+ fi
+-SDK_URL=https://downloads.openwrt.org/releases/$release/targets/$target/$subtarget/$SDK_PATH.tar.$tarball_suffix
+-rm -rf $SDK_PATH
++SDK_ARCHIVE="$SDK_PATH.tar.$tarball_suffix"
++SDK_RELEASE_PATH="releases/$release/targets/$target/$subtarget/$SDK_ARCHIVE"
++rm -rf $SDK_PATH "$SDK_ARCHIVE"
++curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors -o "$SDK_ARCHIVE" "https://archive.openwrt.org/$SDK_RELEASE_PATH" ||
++  curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors -o "$SDK_ARCHIVE" "https://downloads.openwrt.org/$SDK_RELEASE_PATH"
+ if [ $tarball_suffix = xz ]; then
+-  curl $SDK_URL | tar xJf -
++  tar xJf "$SDK_ARCHIVE"
+ elif [ $tarball_suffix = zst ]; then
+-  curl $SDK_URL | tar --zstd -xf -
++  tar --zstd -xf "$SDK_ARCHIVE"
+ fi
++rm -f "$SDK_ARCHIVE"
+ 
+ full_root=toolchain-*_gcc-${gcc_ver}_${abi}
+ 
