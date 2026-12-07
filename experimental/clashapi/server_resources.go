@@ -108,15 +108,15 @@ func (s *Server) downloadZIP(body io.Reader, output string) error {
 		if trimDir {
 			pathElements = pathElements[1:]
 		}
-		saveDirectory := output
-		if len(pathElements) > 1 {
-			saveDirectory = filepath.Join(saveDirectory, filepath.Join(pathElements[:len(pathElements)-1]...))
+		relativePath := filepath.Join(pathElements...)
+		if !filepath.IsLocal(relativePath) {
+			return E.New("invalid external UI archive entry: ", file.Name)
 		}
-		err = filemanager.MkdirAll(s.ctx, saveDirectory, 0o755)
+		savePath := filepath.Join(output, relativePath)
+		err = filemanager.MkdirAll(s.ctx, filepath.Dir(savePath), 0o755)
 		if err != nil {
 			return err
 		}
-		savePath := filepath.Join(saveDirectory, pathElements[len(pathElements)-1])
 		err = downloadZIPEntry(s.ctx, file, savePath)
 		if err != nil {
 			return err
@@ -156,7 +156,7 @@ func zipIsInSingleDirectory(files []*zip.File) bool {
 			continue
 		}
 		pathElements := strings.Split(file.Name, "/")
-		if len(pathElements) == 0 {
+		if len(pathElements) < 2 {
 			return false
 		}
 		if singleDirectory == "" {
@@ -165,5 +165,5 @@ func zipIsInSingleDirectory(files []*zip.File) bool {
 			return false
 		}
 	}
-	return true
+	return singleDirectory != ""
 }
