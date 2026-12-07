@@ -50,13 +50,13 @@ require (
 	github.com/sagernet/sing-mux v0.3.10-0.20261130041420-bc4e03cf6f04
 	github.com/sagernet/sing-openconnect v0.1.1-0.20261203142749-a72ef1dd4ddf
 	github.com/sagernet/sing-openvpn v0.1.1-0.20261125120933-494cce526aab
-	github.com/sagernet/sing-quic v0.7.2-0.20261204043913-9b628e33ef1b
+	github.com/sagernet/sing-quic v0.7.2-0.20261207120018-a512d1004402
 	github.com/sagernet/sing-shadowsocks v0.2.9-0.20260929204512-65740e0f0e3e
 	github.com/sagernet/sing-shadowsocks2 v0.2.2-0.20261130040933-46f0d2cda3d6
 	github.com/sagernet/sing-shadowtls v0.2.2-0.20261130041900-48a23e99c5db
 	github.com/sagernet/sing-snell v0.0.0-20261130040758-408285b2f496
-	github.com/sagernet/sing-tun v0.9.7-0.20261206003813-5ecc80f39d21
-	github.com/sagernet/sing-usbip v0.0.0-20260817040617-28bd42667eca
+	github.com/sagernet/sing-tun v0.9.7-0.20261207093654-35c4fa56c3e7
+	github.com/sagernet/sing-usbip v0.0.0-20261207105222-acdb2783a594
 	github.com/sagernet/sing-vmess v0.2.9-0.20261130040717-f97239c0f17e
 	github.com/sagernet/smux v1.5.50-sing-box-mod.1
 	github.com/sagernet/tailscale v1.102.1-sing-box-1.14-mod.5.0.20261019070639-79c1732442a9
