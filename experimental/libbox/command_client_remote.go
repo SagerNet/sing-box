@@ -69,6 +69,7 @@ func newRemoteConnection(options *RemoteConnectionOptions) (*remoteConnection, e
 	}
 	dialOptions := []grpc.DialOption{
 		grpc.WithTransportCredentials(transportCredentials),
+		grpc.WithDisableServiceConfig(),
 		grpc.WithChainUnaryInterceptor(daemon.UnaryClientLocaleInterceptor, func(ctx context.Context, method string, request, reply any, connection *grpc.ClientConn, invoker grpc.UnaryInvoker, options ...grpc.CallOption) error {
 			if authorization != "" {
 				ctx = metadata.AppendToOutgoingContext(ctx, "authorization", authorization)
