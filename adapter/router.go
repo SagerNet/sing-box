@@ -133,7 +133,8 @@ type DNSRuleSetUpdateValidator interface {
 
 // ip_version is not a headless-rule item, so ContainsIPVersionRule is intentionally absent.
 type RuleSetMetadata struct {
-	ContainsProcessRule      bool
+	ContainsProcessOwnerRule bool
+	ContainsProcessPathRule  bool
 	ContainsWIFIRule         bool
 	ContainsIPCIDRRule       bool
 	ContainsDNSQueryTypeRule bool
