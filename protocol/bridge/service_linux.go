@@ -91,7 +91,7 @@ func (s *Service) start(bridgeName string) error {
 	if err != nil {
 		return E.Cause(err, "set bridge tun up")
 	}
-	inet6Active, err := setupBridgeNetfilter(s.logger, s.nftTableName, s.tunName, s.inet6Port.IsValid())
+	inet6Active, err := setupBridgeNetfilter(s.logger, s.nftTableName, s.tunName, s.inet4Port, s.inet6Port)
 	if err != nil {
 		return E.Cause(err, "set up bridge netfilter")
 	}
