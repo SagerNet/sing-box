@@ -122,7 +122,9 @@ icon: material/alert-decagram
 
     仅支持 Linux、Windows 和 macOS。
 
-在没有 `process_name`、`process_path`、`package_name`、`user` 或 `user_id` 规则时启用进程搜索以输出日志。
+启用进程路径搜索以输出日志。
+
+当存在 `process_name`、`process_path` 或 `process_path_regex` 规则时，进程路径搜索会自动启用。
 
 #### find_neighbor
 
