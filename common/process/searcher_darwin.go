@@ -28,7 +28,7 @@ func (d *darwinSearcher) Close() error {
 	return nil
 }
 
-func (d *darwinSearcher) FindProcessInfo(ctx context.Context, network string, source netip.AddrPort, destination netip.AddrPort) (*adapter.ConnectionOwner, error) {
+func (d *darwinSearcher) FindProcessInfo(ctx context.Context, network string, source netip.AddrPort, destination netip.AddrPort, _ FindLevel) (*adapter.ConnectionOwner, error) {
 	return FindDarwinConnectionOwner(network, source, destination)
 }
 
