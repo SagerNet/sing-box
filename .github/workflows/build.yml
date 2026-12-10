@@ -1571,7 +1571,8 @@ jobs:
             -scheme "${{ matrix.scheme }}" \
             -configuration Release \
             -destination "${{ matrix.destination }}" \
-            -archivePath "${{ matrix.archive }}"
+            -archivePath "${{ matrix.archive }}" \
+            SWIFT_ACTIVE_COMPILATION_CONDITIONS='$(inherited) TESTFLIGHT'
         env:
           DISABLE_SWIFTLINT: "1"
       - name: Upload to App Store Connect

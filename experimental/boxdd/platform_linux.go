@@ -110,6 +110,10 @@ func (p *linuxPlatformInterface) UnderNetworkExtension() bool {
 	return false
 }
 
+func (p *linuxPlatformInterface) UnderAppStore() bool {
+	return false
+}
+
 func (p *linuxPlatformInterface) NetworkExtensionIncludeAllNetworks() bool {
 	return false
 }

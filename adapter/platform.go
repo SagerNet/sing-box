@@ -26,6 +26,7 @@ type PlatformInterface interface {
 	NetworkInterfaces() ([]NetworkInterface, error)
 
 	UnderNetworkExtension() bool
+	UnderAppStore() bool
 	NetworkExtensionIncludeAllNetworks() bool
 
 	ClearDNSCache()
