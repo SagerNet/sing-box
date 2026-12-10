@@ -18,7 +18,7 @@ func newPlatformSearcher(platform adapter.PlatformInterface) process.Searcher {
 	return &platformSearcher{platform: platform}
 }
 
-func (s *platformSearcher) FindProcessInfo(ctx context.Context, network string, source netip.AddrPort, destination netip.AddrPort) (*adapter.ConnectionOwner, error) {
+func (s *platformSearcher) FindProcessInfo(ctx context.Context, network string, source netip.AddrPort, destination netip.AddrPort, _ process.FindLevel) (*adapter.ConnectionOwner, error) {
 	if !s.platform.UsePlatformConnectionOwnerFinder() {
 		return nil, process.ErrNotFound
 	}

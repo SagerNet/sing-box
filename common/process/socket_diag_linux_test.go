@@ -94,7 +94,7 @@ func TestLinuxSearcherFindProcessInfo(t *testing.T) {
 	tcpConn, err := net.Dial("tcp", listener.Addr().String())
 	require.NoError(t, err)
 	defer tcpConn.Close()
-	info, err := searcher.FindProcessInfo(context.Background(), N.NetworkTCP, M.AddrPortFromNet(tcpConn.LocalAddr()), M.AddrPortFromNet(listener.Addr()))
+	info, err := searcher.FindProcessInfo(context.Background(), N.NetworkTCP, M.AddrPortFromNet(tcpConn.LocalAddr()), M.AddrPortFromNet(listener.Addr()), FindLevelPath)
 	require.NoError(t, err)
 	require.Equal(t, []string{executable}, info.ProcessPaths)
 	require.Equal(t, int32(os.Getuid()), info.UserId)
@@ -102,7 +102,7 @@ func TestLinuxSearcherFindProcessInfo(t *testing.T) {
 	udpConn, err := net.ListenUDP("udp4", &net.UDPAddr{})
 	require.NoError(t, err)
 	defer udpConn.Close()
-	info, err = searcher.FindProcessInfo(context.Background(), N.NetworkUDP, netip.AddrPortFrom(netip.AddrFrom4([4]byte{127, 0, 0, 1}), M.AddrPortFromNet(udpConn.LocalAddr()).Port()), netip.AddrPortFrom(netip.AddrFrom4([4]byte{127, 0, 0, 1}), 53))
+	info, err = searcher.FindProcessInfo(context.Background(), N.NetworkUDP, netip.AddrPortFrom(netip.AddrFrom4([4]byte{127, 0, 0, 1}), M.AddrPortFromNet(udpConn.LocalAddr()).Port()), netip.AddrPortFrom(netip.AddrFrom4([4]byte{127, 0, 0, 1}), 53), FindLevelPath)
 	require.NoError(t, err)
 	require.Equal(t, []string{executable}, info.ProcessPaths)
 }
