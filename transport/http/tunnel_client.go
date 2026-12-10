@@ -10,6 +10,7 @@ import (
 	"net/url"
 	"strings"
 
+	"github.com/sagernet/sing-box/transport/http2client"
 	"github.com/sagernet/sing/common/buf"
 	"github.com/sagernet/sing/common/bufio"
 	E "github.com/sagernet/sing/common/exceptions"
@@ -62,11 +63,11 @@ func (c *Client) openTunnel(ctx context.Context, request tunnelRequest) (net.Con
 			return nil, nil, err
 		}
 	}
-	if !extendedConnectAvailable && c.tlsDialer != nil && c.disableVersionFallback {
+	if !extendedConnectAvailable && c.http2 != nil && c.disableVersionFallback {
 		return nil, nil, errExtendedConnectUnavailable
 	}
-	if extendedConnectAvailable && c.tlsDialer != nil && !c.http2Unsupported.Load() && !c.http2ExtendedConnectUnsupported.Load() {
-		session, conn, err := c.acquireHTTP2(ctx)
+	if extendedConnectAvailable && c.http2 != nil && !c.http2Unsupported.Load() && !c.http2ExtendedConnectUnsupported.Load() {
+		session, conn, err := c.http2.Acquire(ctx)
 		if err != nil {
 			return nil, nil, err
 		}
@@ -149,7 +150,7 @@ func (c *Client) openTunnelHTTP1(ctx context.Context, conn net.Conn, request tun
 	return conn, nil
 }
 
-func (c *Client) openTunnelHTTP2(ctx context.Context, session *http2Session, request tunnelRequest) (net.Conn, error) {
+func (c *Client) openTunnelHTTP2(ctx context.Context, session *http2client.Session, request tunnelRequest) (net.Conn, error) {
 	requestURL := *request.url
 	requestURL.Scheme = "https"
 	requestURL.Host = c.authority()
@@ -161,7 +162,7 @@ func (c *Client) openTunnelHTTP2(ctx context.Context, session *http2Session, req
 	}
 	httpRequest.Header.Set(":protocol", request.protocol)
 	httpRequest.Header.Set("Capsule-Protocol", "?1")
-	streamConn, err := c.roundTripHTTP2(ctx, session, httpRequest, request.destination)
+	streamConn, err := roundTripHTTP2(ctx, session, httpRequest)
 	if err != nil {
 		return nil, err
 	}
