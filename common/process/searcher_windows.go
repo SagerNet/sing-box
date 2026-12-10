@@ -36,10 +36,13 @@ func (s *windowsSearcher) Close() error {
 	return nil
 }
 
-func (s *windowsSearcher) FindProcessInfo(ctx context.Context, network string, source netip.AddrPort, destination netip.AddrPort) (*adapter.ConnectionOwner, error) {
+func (s *windowsSearcher) FindProcessInfo(ctx context.Context, network string, source netip.AddrPort, destination netip.AddrPort, level FindLevel) (*adapter.ConnectionOwner, error) {
 	owner, err := winiphlpapi.FindSocketOwner(network, source, destination)
 	if err != nil {
 		return nil, err
+	}
+	if level < FindLevelPath {
+		return &adapter.ConnectionOwner{ProcessID: owner.Pid, UserId: -1}, nil
 	}
 	path, err := getProcessPath(owner.Pid)
 	if err != nil {
