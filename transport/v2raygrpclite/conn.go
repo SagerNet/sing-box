@@ -2,13 +2,11 @@ package v2raygrpclite
 
 import (
 	std_bufio "bufio"
-	"context"
 	"encoding/binary"
 	"io"
 	"net"
 	"net/http"
 	"os"
-	"sync"
 	"time"
 
 	"github.com/sagernet/sing/common"
@@ -23,52 +21,19 @@ import (
 var _ net.Conn = (*GunConn)(nil)
 
 type GunConn struct {
-	rawReader     io.Reader
+	rawReader     io.ReadCloser
 	reader        *std_bufio.Reader
 	writer        io.Writer
 	flusher       http.Flusher
-	create        chan struct{}
-	err           error
-	cancel        context.CancelFunc
 	readRemaining uint64
-	onClose       func()
-	access        sync.Mutex
-	closed        bool
 }
 
-func newGunConn(reader io.Reader, writer io.Writer, flusher http.Flusher) *GunConn {
+func newGunConn(reader io.ReadCloser, writer io.Writer, flusher http.Flusher) *GunConn {
 	return &GunConn{
 		rawReader: reader,
 		reader:    std_bufio.NewReader(reader),
 		writer:    writer,
 		flusher:   flusher,
-	}
-}
-
-func newLateGunConn(writer io.Writer, cancel context.CancelFunc) *GunConn {
-	return &GunConn{
-		create: make(chan struct{}),
-		writer: writer,
-		cancel: cancel,
-	}
-}
-
-func (c *GunConn) setup(reader io.Reader, err error) {
-	c.access.Lock()
-	closed := c.closed
-	if closed {
-		c.err = net.ErrClosed
-	} else {
-		if reader != nil {
-			c.rawReader = reader
-			c.reader = std_bufio.NewReader(reader)
-		}
-		c.err = err
-	}
-	close(c.create)
-	c.access.Unlock()
-	if closed {
-		common.Close(reader)
 	}
 }
 
@@ -78,13 +43,6 @@ func (c *GunConn) Read(b []byte) (n int, err error) {
 }
 
 func (c *GunConn) read(b []byte) (n int, err error) {
-	if c.create != nil {
-		<-c.create
-		if c.err != nil {
-			return 0, c.err
-		}
-	}
-
 	if c.readRemaining > 0 {
 		if uint64(len(b)) > c.readRemaining {
 			b = b[:c.readRemaining]
@@ -158,22 +116,7 @@ func (c *GunConn) FrontHeadroom() int {
 }
 
 func (c *GunConn) Close() error {
-	c.access.Lock()
-	if c.closed {
-		c.access.Unlock()
-		return net.ErrClosed
-	}
-	c.closed = true
-	reader := c.rawReader
-	c.access.Unlock()
-	err := common.Close(reader, c.writer)
-	if c.cancel != nil {
-		c.cancel()
-	}
-	if c.onClose != nil {
-		c.onClose()
-	}
-	return err
+	return c.rawReader.Close()
 }
 
 func (c *GunConn) LocalAddr() net.Addr {
