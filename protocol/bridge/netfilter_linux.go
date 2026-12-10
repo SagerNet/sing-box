@@ -5,7 +5,6 @@ import (
 	"net/netip"
 	"os"
 	"os/exec"
-	"runtime"
 	"slices"
 	"strconv"
 	"strings"
@@ -15,6 +14,7 @@ import (
 	"github.com/sagernet/nftables"
 	"github.com/sagernet/nftables/binaryutil"
 	"github.com/sagernet/nftables/expr"
+	C "github.com/sagernet/sing-box/constant"
 	E "github.com/sagernet/sing/common/exceptions"
 	"github.com/sagernet/sing/common/logger"
 
@@ -113,11 +113,15 @@ var (
 	nftablesMissing   bool
 )
 
-// A kernel built without CONFIG_NF_TABLES (common on pre-GKI Android) answers a
-// whole nfnetlink batch with a single EOPNOTSUPP ack, while the client waits for
-// one ack per batched message and blocks forever; only non-batch requests are
-// answered reliably, so probe with a dump before the first batch operation.
+// Android always uses iptables, as sing-tun auto_redirect does. Elsewhere, a
+// kernel built without CONFIG_NF_TABLES answers a whole nfnetlink batch with a
+// single EOPNOTSUPP ack, while the client waits for one ack per batched message
+// and blocks forever; only non-batch requests are answered reliably, so probe
+// with a dump before the first batch operation.
 func bridgeUseIptables() bool {
+	if C.IsAndroid {
+		return true
+	}
 	nftablesProbeOnce.Do(func() {
 		nft, err := nftables.New()
 		if err != nil {
@@ -130,15 +134,15 @@ func bridgeUseIptables() bool {
 	return nftablesMissing
 }
 
-func setupBridgeNetfilter(logger logger.ContextLogger, tableName string, tunName string, inet6 bool) (bool, error) {
+func setupBridgeNetfilter(logger logger.ContextLogger, tableName string, tunName string, inet4Port netip.Addr, inet6Port netip.Addr) (bool, error) {
 	if bridgeUseIptables() {
-		return setupBridgeIptables(logger, tableName, tunName, inet6)
+		return setupBridgeIptables(logger, tableName, tunName, inet4Port, inet6Port)
 	}
-	err := setupBridgeNftables(tableName, tunName)
+	err := setupBridgeNftables(tableName, inet4Port, inet6Port)
 	if err != nil {
 		return false, err
 	}
-	return inet6, nil
+	return inet6Port.IsValid(), nil
 }
 
 func setupBridgeClamp(tableName string, tunName string, inet4Port netip.Addr, inet6Port netip.Addr, mtu int) error {
@@ -156,44 +160,43 @@ func cleanupBridgeNetfilter(tableName string) {
 	cleanupBridgeNftables(tableName)
 }
 
-// Bit 30 stays clear of Android netd's fwmark, which occupies bits 0-20 (netid,
-// explicit, protected, permission, uid billing).
-const bridgeIptablesMark = "0x40000000/0x40000000"
-
 // The libsu root process inherits a PATH without /system/bin.
 func iptablesPath(binary string) string {
 	path, err := exec.LookPath(binary)
 	if err == nil {
 		return path
 	}
-	if runtime.GOOS == "android" {
+	if C.IsAndroid {
 		return "/system/bin/" + binary
 	}
 	return binary
 }
 
+// -w waits for the xtables lock held by netd or other concurrent callers
+// instead of failing.
+func iptablesCommand(binary string, args ...string) *exec.Cmd {
+	return exec.Command(iptablesPath(binary), append([]string{"-w"}, args...)...)
+}
+
 func runIptables(binary string, args ...string) error {
-	output, err := exec.Command(iptablesPath(binary), args...).CombinedOutput()
+	output, err := iptablesCommand(binary, args...).CombinedOutput()
 	if err != nil {
 		return E.Cause(err, binary, " ", strings.Join(args, " "), ": ", strings.TrimSpace(string(output)))
 	}
 	return nil
 }
 
-// iptables refuses input interface matches in nat POSTROUTING, so the mangle
-// FORWARD chain marks packets entering from the bridge tun and the nat chain
-// masquerades by mark.
-func setupBridgeIptables(logger logger.ContextLogger, tableName string, tunName string, inet6 bool) (bool, error) {
+func setupBridgeIptables(logger logger.ContextLogger, tableName string, tunName string, inet4Port netip.Addr, inet6Port netip.Addr) (bool, error) {
 	cleanupBridgeIptables(tableName)
-	err := setupBridgeIptablesFamily("iptables", tableName, tunName)
+	err := setupBridgeIptablesFamily("iptables", tableName, tunName, inet4Port)
 	if err != nil {
 		cleanupBridgeIptablesFamily("iptables", tableName)
 		return false, err
 	}
-	if !inet6 {
+	if !inet6Port.IsValid() {
 		return false, nil
 	}
-	err = setupBridgeIptablesFamily("ip6tables", tableName, tunName)
+	err = setupBridgeIptablesFamily("ip6tables", tableName, tunName, inet6Port)
 	if err != nil {
 		cleanupBridgeIptablesFamily("ip6tables", tableName)
 		logger.Debug(E.Cause(err, "IPv6 NAT unavailable, disabling IPv6 forwarding"))
@@ -202,12 +205,12 @@ func setupBridgeIptables(logger logger.ContextLogger, tableName string, tunName 
 	return true, nil
 }
 
-func setupBridgeIptablesFamily(binary string, tableName string, tunName string) error {
+func setupBridgeIptablesFamily(binary string, tableName string, tunName string, port netip.Addr) error {
 	err := runIptables(binary, "-t", "nat", "-N", tableName)
 	if err != nil {
 		return err
 	}
-	err = runIptables(binary, "-t", "nat", "-A", tableName, "-m", "mark", "--mark", bridgeIptablesMark, "-j", "MASQUERADE")
+	err = runIptables(binary, "-t", "nat", "-A", tableName, "-s", netip.PrefixFrom(port, port.BitLen()).String(), "-j", "MASQUERADE")
 	if err != nil {
 		return err
 	}
@@ -216,10 +219,6 @@ func setupBridgeIptablesFamily(binary string, tableName string, tunName string) 
 		return err
 	}
 	err = runIptables(binary, "-t", "mangle", "-N", tableName)
-	if err != nil {
-		return err
-	}
-	err = runIptables(binary, "-t", "mangle", "-A", tableName, "-i", tunName, "-j", "MARK", "--set-xmark", bridgeIptablesMark)
 	if err != nil {
 		return err
 	}
@@ -265,10 +264,6 @@ func setupBridgeClampIptables(tableName string, tunName string, inet4Port netip.
 		if err != nil {
 			return err
 		}
-		err = runIptables(family.binary, "-t", "mangle", "-A", tableName, "-i", tunName, "-j", "MARK", "--set-xmark", bridgeIptablesMark)
-		if err != nil {
-			return err
-		}
 		err = runIptables(family.binary, "-t", "mangle", "-A", tableName, "-i", tunName,
 			"-p", "tcp", "--tcp-flags", "SYN,RST", "SYN",
 			"-j", "TCPMSS", "--set-mss", strconv.Itoa(mtu-family.headerSize))
@@ -291,10 +286,9 @@ func cleanupBridgeIptablesFamily(binary string, tableName string) {
 }
 
 func cleanupBridgeIptablesTable(binary string, table string, hookChain string, tableName string) {
-	path := iptablesPath(binary)
-	_ = exec.Command(path, "-t", table, "-D", hookChain, "-j", tableName).Run()
-	_ = exec.Command(path, "-t", table, "-F", tableName).Run()
-	_ = exec.Command(path, "-t", table, "-X", tableName).Run()
+	_ = iptablesCommand(binary, "-t", table, "-D", hookChain, "-j", tableName).Run()
+	_ = iptablesCommand(binary, "-t", table, "-F", tableName).Run()
+	_ = iptablesCommand(binary, "-t", table, "-X", tableName).Run()
 }
 
 func setupBridgeFamily(tunName string, ruleIndex int, routeTable int, preferMainTable bool, family int, port netip.Addr) error {
@@ -508,11 +502,24 @@ func egressRoutes(routeTable int, family int, link netlink.Link, fallbackType in
 		Type:      unix.RTN_UNICAST,
 		Dst:       defaultDestination(family),
 	}
-	if len(resolved[0].Gw) > 0 {
-		defaultRoute.Gw = resolved[0].Gw
+	gateway := resolved[0].Gw
+	if len(gateway) > 0 && !isLinkAddress(link, family, gateway) {
+		defaultRoute.Gw = gateway
 		defaultRoute.Flags = int(unix.RTNH_F_ONLINK)
 	}
 	return append(routes, defaultRoute)
+}
+
+// Android cellular data links report the interface's own address as the
+// default gateway.
+func isLinkAddress(link netlink.Link, family int, address net.IP) bool {
+	addresses, err := netlink.AddrList(link, family)
+	if err != nil {
+		return false
+	}
+	return slices.ContainsFunc(addresses, func(linkAddress netlink.Addr) bool {
+		return linkAddress.IP.Equal(address)
+	})
 }
 
 func activeBridgeFamilies(inet6Port netip.Addr) []int {
@@ -537,7 +544,7 @@ func defaultDestination(family int) *net.IPNet {
 	return &net.IPNet{IP: net.IPv4zero, Mask: net.CIDRMask(0, 32)}
 }
 
-func setupBridgeNftables(tableName string, tunName string) error {
+func setupBridgeNftables(tableName string, inet4Port netip.Addr, inet6Port netip.Addr) error {
 	cleanupBridgeNftables(tableName)
 	nft, err := nftables.New()
 	if err != nil {
@@ -560,15 +567,31 @@ func setupBridgeNftables(tableName string, tunName string) error {
 	if fullConeSupported() {
 		sourceNat = &expr.FullCone{}
 	}
-	nft.AddRule(&nftables.Rule{
-		Table: table,
-		Chain: chain,
-		Exprs: []expr.Any{
-			&expr.Meta{Key: expr.MetaKeyIIFNAME, Register: 1},
-			&expr.Cmp{Op: expr.CmpOpEq, Register: 1, Data: nftIfname(tunName)},
-			sourceNat,
-		},
-	})
+	families := []struct {
+		protocol      byte
+		port          netip.Addr
+		addressOffset uint32
+	}{
+		{unix.NFPROTO_IPV4, inet4Port, 12},
+		{unix.NFPROTO_IPV6, inet6Port, 8},
+	}
+	for _, family := range families {
+		if !family.port.IsValid() {
+			continue
+		}
+		address := family.port.AsSlice()
+		nft.AddRule(&nftables.Rule{
+			Table: table,
+			Chain: chain,
+			Exprs: []expr.Any{
+				&expr.Meta{Key: expr.MetaKeyNFPROTO, Register: 1},
+				&expr.Cmp{Op: expr.CmpOpEq, Register: 1, Data: []byte{family.protocol}},
+				&expr.Payload{DestRegister: 1, Base: expr.PayloadBaseNetworkHeader, Offset: family.addressOffset, Len: uint32(len(address))},
+				&expr.Cmp{Op: expr.CmpOpEq, Register: 1, Data: address},
+				sourceNat,
+			},
+		})
+	}
 	nft.AddChain(&nftables.Chain{
 		Name:     "forward",
 		Table:    table,
@@ -646,9 +669,6 @@ func cleanupBridgeNftables(tableName string) {
 }
 
 func fullConeSupported() bool {
-	if runtime.GOOS == "android" {
-		return false
-	}
 	if bridgeUseIptables() {
 		return false
 	}
