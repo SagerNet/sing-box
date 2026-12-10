@@ -5,132 +5,49 @@ import (
 	"net"
 	"net/http"
 	"net/url"
-	"slices"
 	"strings"
+	"time"
 
-	"github.com/sagernet/sing-box/adapter"
+	"github.com/sagernet/sing-box/transport/http2client"
+	"github.com/sagernet/sing/common/bufio/deadline"
 	E "github.com/sagernet/sing/common/exceptions"
 	M "github.com/sagernet/sing/common/metadata"
-	"github.com/sagernet/sing/common/pipe"
+	N "github.com/sagernet/sing/common/network"
 
 	"golang.org/x/net/http2"
 )
 
-type http2Session struct {
-	clientConn *http2ClientConn
-	streams    int
-}
-
-func (c *Client) acquireHTTP2(ctx context.Context) (*http2Session, net.Conn, error) {
-	for {
-		c.http2Access.Lock()
-		c.http2Sessions = slices.DeleteFunc(c.http2Sessions, func(it *http2Session) bool { return it.clientConn.isClosed() })
-		for _, session := range c.http2Sessions {
-			if session.clientConn.reserveNewRequest() {
-				session.streams++
-				c.http2Access.Unlock()
-				return session, nil, nil
-			}
-		}
-		offer := c.http2Dial
-		if offer == nil {
-			offer = &dialOffer{done: make(chan struct{})}
-			c.http2Dial = offer
-			c.http2Access.Unlock()
-			return c.dialHTTP2(ctx, offer)
-		}
-		c.http2Access.Unlock()
-		select {
-		case <-offer.done:
-		case <-ctx.Done():
-			return nil, nil, ctx.Err()
-		}
-		if offer.err != nil {
-			return nil, nil, offer.err
-		}
-	}
-}
-
-func (c *Client) dialHTTP2(ctx context.Context, offer *dialOffer) (*http2Session, net.Conn, error) {
-	conn, err := c.tlsDialer.DialTLSContext(adapter.ContextForMultiplexSession(ctx), c.server)
-	var clientConn *http2ClientConn
-	if err == nil && conn.ConnectionState().NegotiatedProtocol == http2.NextProtoTLS {
-		clientConn, err = newHTTP2ClientConn(c.http2Transport, conn)
-		if err != nil {
-			conn.Close()
-			err = E.Cause(err, "create HTTP/2 connection")
-		}
-	}
-	c.http2Access.Lock()
-	defer c.http2Access.Unlock()
-	defer close(offer.done)
-	current := c.http2Dial == offer
-	if current {
-		c.http2Dial = nil
-	}
+func (c *Client) dialHTTP2(ctx context.Context, dialer tlsDialer) (net.Conn, bool, error) {
+	conn, err := dialer.DialTLSContext(ctx, c.server)
 	if err != nil {
-		if ctx.Err() != nil {
-			return nil, nil, ctx.Err()
-		}
-		offer.err = err
-		return nil, nil, err
+		return nil, false, err
 	}
-	if clientConn == nil {
+	if conn.ConnectionState().NegotiatedProtocol != http2.NextProtoTLS {
 		if !c.disableVersionFallback {
 			c.http2Unsupported.Store(true)
 		}
-		return nil, conn, nil
+		return conn, false, nil
 	}
-	if !current {
-		clientConn.Close()
-		return nil, nil, net.ErrClosed
-	}
-	clientConn.reserveNewRequest()
-	session := &http2Session{clientConn: clientConn, streams: 1}
-	c.http2Sessions = append(c.http2Sessions, session)
-	return session, nil, nil
+	return conn, true, nil
 }
 
-func (c *Client) releaseHTTP2(session *http2Session, keepSession bool) {
-	c.http2Access.Lock()
-	defer c.http2Access.Unlock()
-	session.streams--
-	if session.streams == 0 && !keepSession && c.closeIdle.Load() {
-		session.clientConn.Close()
-	}
-}
-
-func (c *Client) connectHTTP2(ctx context.Context, session *http2Session, destination M.Socksaddr) (net.Conn, error) {
+func (c *Client) connectHTTP2(ctx context.Context, session *http2client.Session, destination M.Socksaddr) (net.Conn, error) {
 	request := &http.Request{
 		Method: http.MethodConnect,
 		URL:    &url.URL{Host: destination.String()},
 		Host:   destination.String(),
 		Header: buildRequestHeader(c.headers, c.authorization, false),
 	}
-	streamConn, err := c.roundTripHTTP2(ctx, session, request, destination)
+	streamConn, err := roundTripHTTP2(ctx, session, request)
 	if err != nil {
 		return nil, err
 	}
-	return newClientTunnelConn(streamConn), nil
+	return newClientTunnelConn(streamConn, destination), nil
 }
 
-func (c *Client) roundTripHTTP2(ctx context.Context, session *http2Session, request *http.Request, destination M.Socksaddr) (*clientStreamConn, error) {
-	keepSession := adapter.KeepSessionFromContext(ctx)
-	pipeReader, pipeWriter := pipe.Pipe()
-	streamCtx, cancel := context.WithCancel(context.Background())
-	request.Body = pipeReader
-	request = request.WithContext(streamCtx)
-	stop := context.AfterFunc(ctx, cancel)
-	response, err := session.clientConn.roundTrip(request)
-	stopped := stop()
-	if err == nil && !stopped {
-		response.Body.Close()
-		err = ctx.Err()
-	}
+func roundTripHTTP2(ctx context.Context, session *http2client.Session, request *http.Request) (*http2client.StreamConn, error) {
+	streamConn, response, err := session.RoundTrip(ctx, request)
 	if err != nil {
-		cancel()
-		pipeWriter.Close()
-		c.releaseHTTP2(session, keepSession)
 		if ctx.Err() != nil {
 			return nil, ctx.Err()
 		}
@@ -140,20 +57,10 @@ func (c *Client) roundTripHTTP2(ctx context.Context, session *http2Session, requ
 		return nil, E.Cause(err, "HTTP/2 CONNECT")
 	}
 	if response.StatusCode != http.StatusOK {
-		response.Body.Close()
-		cancel()
-		pipeWriter.Close()
-		c.releaseHTTP2(session, keepSession)
+		streamConn.Close()
 		return nil, statusError(response)
 	}
-	return &clientStreamConn{
-		reader:     response.Body,
-		writer:     pipeWriter,
-		cancel:     cancel,
-		onClose:    func() { c.releaseHTTP2(session, keepSession) },
-		localAddr:  M.Socksaddr{},
-		remoteAddr: destination,
-	}, nil
+	return streamConn, nil
 }
 
 // golang.org/x/net/http2 and net/http/internal/http2 have no exported sentinel for a peer
@@ -174,3 +81,31 @@ func (c *Client) connectAndClose(ctx context.Context, conn net.Conn, destination
 	}
 	return result, nil
 }
+
+type clientTunnelConn struct {
+	N.ExtendedConn
+	streamConn *http2client.StreamConn
+	remoteAddr net.Addr
+}
+
+func newClientTunnelConn(streamConn *http2client.StreamConn, remoteAddr net.Addr) *clientTunnelConn {
+	return &clientTunnelConn{ExtendedConn: deadline.NewConn(streamConn), streamConn: streamConn, remoteAddr: remoteAddr}
+}
+
+func (c *clientTunnelConn) RemoteAddr() net.Addr {
+	return c.remoteAddr
+}
+
+func (c *clientTunnelConn) CloseWrite() error {
+	return c.streamConn.CloseWrite()
+}
+
+func (c *clientTunnelConn) SetDeadline(t time.Time) error {
+	return E.Errors(c.SetReadDeadline(t), c.SetWriteDeadline(t))
+}
+
+func (c *clientTunnelConn) Upstream() any {
+	return c.ExtendedConn
+}
+
+var _ N.WriteCloser = (*clientTunnelConn)(nil)
