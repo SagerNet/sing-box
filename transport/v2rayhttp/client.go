@@ -170,10 +170,13 @@ func (c *Client) dialHTTP2(ctx context.Context) (net.Conn, error) {
 			if handshakeTimedOut.Load() {
 				err = os.ErrDeadlineExceeded
 			}
+			pipeInReader.CloseWithError(err)
 			conn.Setup(nil, err)
 		} else if response.StatusCode != 200 {
 			response.Body.Close()
-			conn.Setup(nil, E.New("v2ray-http: unexpected status: ", response.Status))
+			err = E.New("v2ray-http: unexpected status: ", response.Status)
+			pipeInReader.CloseWithError(err)
+			conn.Setup(nil, err)
 		} else {
 			conn.Setup(response.Body, nil)
 		}
