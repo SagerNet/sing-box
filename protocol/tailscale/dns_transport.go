@@ -37,7 +37,6 @@ import (
 
 	mDNS "github.com/miekg/dns"
 	"go4.org/netipx"
-	"golang.org/x/net/http2"
 )
 
 func RegistryTransport(registry *dns.TransportRegistry) {
@@ -229,7 +228,7 @@ func (t *DNSTransport) createResolver(resolverScope *adapter.Scope, directDialer
 			}
 			tlsConfig, err := tls.NewClient(t.ctx, t.logger, serverAddr.AddrString(), option.OutboundTLSOptions{
 				Enabled: true,
-				ALPN:    []string{http2.NextProtoTLS, "http/1.1"},
+				ALPN:    []string{"h2", "http/1.1"},
 			})
 			if err != nil {
 				return nil, E.Cause(err, "create TLS config for resolver ", resolver.Addr)
