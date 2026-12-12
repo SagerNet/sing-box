@@ -4,9 +4,11 @@ import (
 	"context"
 	"net"
 	"net/http"
+	"slices"
 
 	"github.com/sagernet/sing-box/adapter"
 	boxService "github.com/sagernet/sing-box/adapter/service"
+	"github.com/sagernet/sing-box/common/badhttp"
 	"github.com/sagernet/sing-box/common/listener"
 	"github.com/sagernet/sing-box/common/tls"
 	C "github.com/sagernet/sing-box/constant"
@@ -17,9 +19,6 @@ import (
 	E "github.com/sagernet/sing/common/exceptions"
 	N "github.com/sagernet/sing/common/network"
 	aTLS "github.com/sagernet/sing/common/tls"
-
-	"golang.org/x/net/http2"
-	"golang.org/x/net/http2/h2c" //nolint:staticcheck
 )
 
 func RegisterService(registry *boxService.Registry) {
@@ -83,22 +82,22 @@ func (s *Service) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 		scope.Add(s.dashboard.close)
 	}
 	httpServer := &http.Server{
-		//nolint:staticcheck
-		Handler: h2c.NewHandler(newHTTPHandler(s.logger, grpcServer, s.options, s.dashboard), new(http2.Server)),
+		Handler: newHTTPHandler(s.logger, grpcServer, s.options, s.dashboard),
 		BaseContext: func(net.Listener) context.Context {
 			return ctx
 		},
 	}
+	badhttp.ConfigureHTTP2(httpServer, true)
 	if s.tlsConfig != nil {
 		err := s.tlsConfig.Start()
 		if err != nil {
 			return E.Cause(err, "create TLS config")
 		}
 		scope.Add(s.tlsConfig.Close)
-		if !common.Contains(s.tlsConfig.NextProtos(), http2.NextProtoTLS) {
-			s.tlsConfig.SetNextProtos(append([]string{http2.NextProtoTLS}, s.tlsConfig.NextProtos()...))
+		if !slices.Contains(s.tlsConfig.NextProtos(), "h2") {
+			s.tlsConfig.SetNextProtos(append([]string{"h2"}, s.tlsConfig.NextProtos()...))
 		}
-		if !common.Contains(s.tlsConfig.NextProtos(), "http/1.1") {
+		if !slices.Contains(s.tlsConfig.NextProtos(), "http/1.1") {
 			s.tlsConfig.SetNextProtos(append(s.tlsConfig.NextProtos(), "http/1.1"))
 		}
 	}

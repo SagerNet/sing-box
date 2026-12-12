@@ -6,6 +6,7 @@ import (
 	"io"
 	"net"
 	"net/http"
+	"slices"
 
 	"github.com/sagernet/sing-box/adapter"
 	"github.com/sagernet/sing-box/adapter/inbound"
@@ -26,9 +27,6 @@ import (
 	M "github.com/sagernet/sing/common/metadata"
 	N "github.com/sagernet/sing/common/network"
 	aTLS "github.com/sagernet/sing/common/tls"
-
-	"golang.org/x/net/http2"
-	"golang.org/x/net/http2/h2c" //nolint:staticcheck
 )
 
 var (
@@ -106,18 +104,18 @@ func (n *Inbound) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 			return err
 		}
 		n.httpServer = &http.Server{
-			//nolint:staticcheck
-			Handler: h2c.NewHandler(n, &http2.Server{}),
+			Handler: n,
 			BaseContext: func(listener net.Listener) context.Context {
 				return n.ctx
 			},
 		}
+		badhttp.ConfigureHTTP2(n.httpServer, true)
 		listener := net.Listener(tcpListener)
 		if n.tlsConfig != nil {
 			if len(n.tlsConfig.NextProtos()) == 0 {
-				n.tlsConfig.SetNextProtos([]string{http2.NextProtoTLS, "http/1.1"})
-			} else if !common.Contains(n.tlsConfig.NextProtos(), http2.NextProtoTLS) {
-				n.tlsConfig.SetNextProtos(append([]string{http2.NextProtoTLS}, n.tlsConfig.NextProtos()...))
+				n.tlsConfig.SetNextProtos([]string{"h2", "http/1.1"})
+			} else if !slices.Contains(n.tlsConfig.NextProtos(), "h2") {
+				n.tlsConfig.SetNextProtos(append([]string{"h2"}, n.tlsConfig.NextProtos()...))
 			}
 			listener = aTLS.NewListener(tcpListener, n.tlsConfig)
 		}
