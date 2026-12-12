@@ -48,6 +48,7 @@ The type of the DNS server.
 | `tailscale`     | [Tailscale](./tailscale/) |
 | `openconnect`   | [OpenConnect](./openconnect/) |
 | `openvpn`       | [OpenVPN](./openvpn/)         |
+| `ikev2`         | [IKEv2](./ikev2/)             |
 | `resolved`      | [Resolved](./resolved/)   |
 
 #### tag
