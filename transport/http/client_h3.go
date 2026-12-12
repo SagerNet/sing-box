@@ -254,7 +254,7 @@ func (c *http3ClientImpl) DialContext(ctx context.Context, destination M.Socksad
 	}, nil
 }
 
-func (c *http3ClientImpl) OpenTunnel(ctx context.Context, request tunnelRequest) (DatagramStream, error) {
+func (c *http3ClientImpl) OpenTunnel(ctx context.Context, request *ClientTunnelRequest) (DatagramStream, error) {
 	requestURL := *request.url
 	requestURL.Scheme = "https"
 	requestURL.Host = c.authority
