@@ -10,7 +10,6 @@ run:
     - with_acme
     - with_clash_api
     - with_tailscale
-    - http2legacy
     - badlinkname
     - tfogo_checklinkname0
 linters:
