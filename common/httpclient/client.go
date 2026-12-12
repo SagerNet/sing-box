@@ -95,47 +95,28 @@ func NewTransport(ctx context.Context, logger logger.ContextLogger, tag string, 
 }
 
 func newTransport(rawDialer N.Dialer, baseTLSConfig tls.Config, options option.HTTPClientOptions) (innerTransport, error) {
-	version := options.Version
-	if version == 0 {
-		version = 2
-	}
-	fallbackDelay := time.Duration(options.DialerOptions.FallbackDelay)
-	if fallbackDelay == 0 {
-		fallbackDelay = 300 * time.Millisecond
-	}
-	var transport innerTransport
-	var err error
-	switch version {
+	switch options.Version {
 	case 1:
-		transport = newHTTP1Transport(rawDialer, baseTLSConfig)
-	case 2:
-		if options.DisableVersionFallback {
-			transport, err = newHTTP2Transport(rawDialer, baseTLSConfig, options.HTTP2Options)
-		} else {
-			transport, err = newHTTP2FallbackTransport(rawDialer, baseTLSConfig, options.HTTP2Options)
-		}
+		return newHTTP1Transport(rawDialer, baseTLSConfig), nil
+	case 0, 2:
+		return newHTTP2Transport(rawDialer, baseTLSConfig, options.HTTP2Options, !options.DisableVersionFallback), nil
 	case 3:
 		if baseTLSConfig != nil {
-			_, err = baseTLSConfig.STDConfig()
+			_, err := baseTLSConfig.STDConfig()
 			if err != nil {
 				return nil, err
 			}
 		}
 		if options.DisableVersionFallback {
-			transport, err = newHTTP3Transport(rawDialer, baseTLSConfig, options.HTTP3Options)
-		} else {
-			var h2Fallback innerTransport
-			h2Fallback, err = newHTTP2FallbackTransport(rawDialer, baseTLSConfig, options.HTTP2Options)
-			if err != nil {
-				return nil, err
-			}
-			transport, err = newHTTP3FallbackTransport(rawDialer, baseTLSConfig, h2Fallback, options.HTTP3Options, fallbackDelay)
+			return newHTTP3Transport(rawDialer, baseTLSConfig, options.HTTP3Options)
 		}
+		fallbackDelay := time.Duration(options.DialerOptions.FallbackDelay)
+		if fallbackDelay == 0 {
+			fallbackDelay = 300 * time.Millisecond
+		}
+		h2Fallback := newHTTP2Transport(rawDialer, baseTLSConfig, options.HTTP2Options, true)
+		return newHTTP3FallbackTransport(rawDialer, baseTLSConfig, h2Fallback, options.HTTP3Options, fallbackDelay)
 	default:
-		return nil, E.New("unknown HTTP version: ", version)
+		return nil, E.New("unknown HTTP version: ", options.Version)
 	}
-	if err != nil {
-		return nil, err
-	}
-	return transport, nil
 }

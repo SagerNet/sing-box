@@ -27,7 +27,6 @@ import (
 	"github.com/sagernet/sing/service"
 
 	mDNS "github.com/miekg/dns"
-	"golang.org/x/net/http2"
 )
 
 func RegisterDNSTransport(registry *boxDNS.TransportRegistry) {
@@ -268,7 +267,7 @@ func (t *DNSTransport) createResolver(server ovpntransport.DNSServer, address ne
 	tlsConfig, err := boxTLS.NewClient(t.ctx, t.logger, serverName, option.OutboundTLSOptions{
 		Enabled:    true,
 		ServerName: serverName,
-		ALPN:       []string{http2.NextProtoTLS, "http/1.1"},
+		ALPN:       []string{"h2", "http/1.1"},
 	})
 	if err != nil {
 		return nil, err

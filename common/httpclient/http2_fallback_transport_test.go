@@ -5,7 +5,7 @@ import (
 )
 
 func TestHTTP2FallbackAuthorityIsolation(t *testing.T) {
-	transport := &http2FallbackTransport{fallbackAuthority: make(map[string]struct{})}
+	transport := &http2Transport{fallbackAuthority: make(map[string]struct{})}
 
 	transport.markH2Fallback("a.example:443")
 	if !transport.isH2Fallback("a.example:443") {
@@ -25,7 +25,7 @@ func TestHTTP2FallbackAuthorityIsolation(t *testing.T) {
 }
 
 func TestHTTP2FallbackEmptyAuthorityNoOp(t *testing.T) {
-	transport := &http2FallbackTransport{fallbackAuthority: make(map[string]struct{})}
+	transport := &http2Transport{fallbackAuthority: make(map[string]struct{})}
 
 	transport.markH2Fallback("")
 	if len(transport.fallbackAuthority) != 0 {

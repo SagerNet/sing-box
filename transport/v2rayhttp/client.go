@@ -18,8 +18,6 @@ import (
 	E "github.com/sagernet/sing/common/exceptions"
 	M "github.com/sagernet/sing/common/metadata"
 	N "github.com/sagernet/sing/common/network"
-
-	"golang.org/x/net/http2"
 )
 
 var _ adapter.V2RayMultiplexClientTransport = (*Client)(nil)
@@ -38,15 +36,13 @@ func NewClient(ctx context.Context, dialer N.Dialer, serverAddr M.Socksaddr, opt
 	var http2Client *http2client.Client
 	if tlsConfig != nil {
 		if len(tlsConfig.NextProtos()) == 0 {
-			tlsConfig.SetNextProtos([]string{http2.NextProtoTLS})
+			tlsConfig.SetNextProtos([]string{"h2"})
 		}
-		tlsDialer := tls.NewDialer(dialer, tlsConfig)
-		http2Client = http2client.NewClient(&http2.Transport{
-			ReadIdleTimeout: time.Duration(options.IdleTimeout),
-			PingTimeout:     time.Duration(options.PingTimeout),
-		}, func(ctx context.Context) (net.Conn, bool, error) {
-			conn, err := tlsDialer.DialTLSContext(ctx, serverAddr)
-			return conn, true, err
+		http2Client = http2client.NewClient(tls.NewDialer(dialer, tlsConfig), serverAddr, &http.Transport{
+			HTTP2: &http.HTTP2Config{
+				SendPingTimeout: time.Duration(options.IdleTimeout),
+				PingTimeout:     time.Duration(options.PingTimeout),
+			},
 		})
 	}
 	if options.Method == "" {

@@ -24,7 +24,6 @@ import (
 	"github.com/sagernet/sing/protocol/socks"
 
 	"github.com/stretchr/testify/require"
-	"golang.org/x/net/http2"
 )
 
 func appendVarint(b []byte, value uint64) []byte {
@@ -185,7 +184,7 @@ func TestHTTPOutboundUDPHTTP2(t *testing.T) {
 		Enabled:         true,
 		ServerName:      "example.org",
 		CertificatePath: certPem,
-		ALPN:            []string{http2.NextProtoTLS},
+		ALPN:            []string{"h2"},
 	})
 }
 

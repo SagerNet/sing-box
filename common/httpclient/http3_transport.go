@@ -146,7 +146,7 @@ func (t *http3FallbackTransport) RoundTrip(request *http.Request) (*http.Respons
 func (t *http3FallbackTransport) roundTripHTTP3(request *http.Request) (*http.Response, error) {
 	authority := requestAuthority(request)
 	if t.h3Broken(authority) {
-		return t.h2FallbackRoundTrip(request)
+		return t.h2Fallback.RoundTrip(request)
 	}
 	if !requestReplayable(request) {
 		response, err := t.h3Transport.RoundTrip(request)
@@ -170,7 +170,7 @@ func (t *http3FallbackTransport) roundTripHTTP3(request *http.Request) (*http.Re
 		if err != nil {
 			return nil, err
 		}
-		return t.h2FallbackRoundTrip(request)
+		return t.h2Fallback.RoundTrip(request)
 	}
 	return t.roundTripHTTP3Race(request, authority)
 }
@@ -196,7 +196,7 @@ func (t *http3FallbackTransport) roundTripHTTP3Race(request *http.Request, autho
 				if useH3 {
 					response, err = roundTripHTTP3(t.h3Transport, raceRequest)
 				} else {
-					response, err = t.h2FallbackRoundTrip(raceRequest)
+					response, err = t.h2Fallback.RoundTrip(raceRequest)
 				}
 			}
 			results <- result{response: response, err: err, h3: useH3}
@@ -284,13 +284,6 @@ func (b *cancelOnCloseBody) Close() error {
 	err := b.ReadCloser.Close()
 	b.cancel()
 	return err
-}
-
-func (t *http3FallbackTransport) h2FallbackRoundTrip(request *http.Request) (*http.Response, error) {
-	if fallback, isFallback := t.h2Fallback.(*http2FallbackTransport); isFallback {
-		return fallback.roundTrip(request, true)
-	}
-	return t.h2Fallback.RoundTrip(request)
 }
 
 func (t *http3FallbackTransport) CloseIdleConnections() {
