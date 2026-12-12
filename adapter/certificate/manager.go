@@ -6,6 +6,7 @@ import (
 
 	"github.com/sagernet/sing-box/adapter"
 	"github.com/sagernet/sing-box/log"
+	"github.com/sagernet/sing-box/option"
 	E "github.com/sagernet/sing/common/exceptions"
 )
 
@@ -30,7 +31,10 @@ func (m *Manager) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 	providers := m.providers
 	m.access.Unlock()
 	for _, provider := range providers {
-		name := "certificate-provider/" + provider.Type() + "[" + provider.Tag() + "]"
+		name := "certificate-provider/" + provider.Type()
+		if provider.Tag() != "" {
+			name += "[" + provider.Tag() + "]"
+		}
 		err := scope.Start(name, provider, stage)
 		if err != nil {
 			return err
@@ -66,4 +70,22 @@ func (m *Manager) Create(ctx context.Context, logger log.ContextLogger, tag stri
 	m.providers = append(m.providers, provider)
 	m.providerByTag[tag] = provider
 	return nil
+}
+
+func (m *Manager) Resolve(ctx context.Context, logger log.ContextLogger, options *option.CertificateProviderOptions) (adapter.CertificateProviderService, error) {
+	if options.IsShared() {
+		provider, found := m.Get(options.Tag)
+		if !found {
+			return nil, E.New("certificate provider not found: ", options.Tag)
+		}
+		return provider, nil
+	}
+	provider, err := m.registry.Create(ctx, logger, "", options.Type, options.Options)
+	if err != nil {
+		return nil, E.Cause(err, "create inline certificate provider")
+	}
+	m.access.Lock()
+	m.providers = append(m.providers, provider)
+	m.access.Unlock()
+	return provider, nil
 }

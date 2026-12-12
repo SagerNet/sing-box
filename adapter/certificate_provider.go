@@ -34,4 +34,5 @@ type CertificateProviderManager interface {
 	CertificateProviders() []CertificateProviderService
 	Get(tag string) (CertificateProviderService, bool)
 	Create(ctx context.Context, logger log.ContextLogger, tag string, providerType string, options any) error
+	Resolve(ctx context.Context, logger log.ContextLogger, options *option.CertificateProviderOptions) (CertificateProviderService, error)
 }
