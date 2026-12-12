@@ -55,7 +55,7 @@ jobs:
           go build -tags "$BUILD_TAGS" -ldflags "$LDFLAGS_SHARED" ./cmd/sing-box
       - name: Test HTTP transports
         if: matrix.os == 'ubuntu-latest'
-        run: go test -C test -v -tags "$BUILD_TAGS,with_grpc" -ldflags "$LDFLAGS_SHARED" -run '^Test(HTTPSelf|V2RayHTTPSelf|V2RayHTTPPlainSelf|V2RayGRPCLite)$' .
+        run: go test -C test -v -tags "$BUILD_TAGS,with_grpc" -ldflags "$LDFLAGS_SHARED" -run '^Test(HTTP|MASQUE|MixedUDPTimeout|V2RayHTTPSelf|V2RayHTTPPlainSelf|V2RayGRPCLite)' .
       - name: Test (unix)
         if: matrix.os != 'windows-latest'
         run: go test -v -exec sudo -tags "$BUILD_TAGS" -ldflags "$LDFLAGS_SHARED" ./...
