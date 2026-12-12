@@ -31,24 +31,16 @@ var (
 
 type CertificateProvider struct {
 	certificate.Adapter
-	endpointTag string
-	endpoint    *Endpoint
-	dialer      N.Dialer
-	localClient *local.Client
+	endpointTag     string
+	endpointManager adapter.EndpointManager
+	endpoint        *Endpoint
+	dialer          N.Dialer
+	localClient     *local.Client
 }
 
 func NewCertificateProvider(ctx context.Context, _ log.ContextLogger, tag string, options option.TailscaleCertificateProviderOptions) (adapter.CertificateProviderService, error) {
 	if options.Endpoint == "" {
 		return nil, E.New("missing tailscale endpoint tag")
-	}
-	endpointManager := service.FromContext[adapter.EndpointManager](ctx)
-	rawEndpoint, loaded := endpointManager.Get(options.Endpoint)
-	if !loaded {
-		return nil, E.New("endpoint not found: ", options.Endpoint)
-	}
-	endpoint, isTailscale := rawEndpoint.(*Endpoint)
-	if !isTailscale {
-		return nil, E.New("endpoint is not Tailscale: ", options.Endpoint)
 	}
 	providerDialer, err := dialer.NewWithOptions(dialer.Options{
 		Context:        ctx,
@@ -59,10 +51,10 @@ func NewCertificateProvider(ctx context.Context, _ log.ContextLogger, tag string
 		return nil, E.Cause(err, "create tailscale certificate provider dialer")
 	}
 	return &CertificateProvider{
-		Adapter:     certificate.NewAdapter(C.TypeTailscale, tag),
-		endpointTag: options.Endpoint,
-		endpoint:    endpoint,
-		dialer:      providerDialer,
+		Adapter:         certificate.NewAdapter(C.TypeTailscale, tag),
+		endpointTag:     options.Endpoint,
+		endpointManager: service.FromContext[adapter.EndpointManager](ctx),
+		dialer:          providerDialer,
 	}, nil
 }
 
@@ -71,21 +63,31 @@ func (p *CertificateProvider) References() ([]string, []string) {
 }
 
 func (p *CertificateProvider) Start(stage adapter.StartStage, scope *adapter.Scope) error {
-	if stage != adapter.StartStateStart {
-		return nil
-	}
-	localClient, err := p.endpoint.Server().LocalClient()
-	if err != nil {
-		return E.Cause(err, "initialize tailscale local client for endpoint ", p.endpointTag)
-	}
-	originalDial := localClient.Dial
-	localClient.Dial = func(ctx context.Context, network, addr string) (net.Conn, error) {
-		if originalDial != nil && addr == "local-tailscaled.sock:80" {
-			return originalDial(ctx, network, addr)
+	switch stage {
+	case adapter.StartStateInitialize:
+		rawEndpoint, loaded := p.endpointManager.Get(p.endpointTag)
+		if !loaded {
+			return E.New("endpoint not found: ", p.endpointTag)
 		}
-		return p.dialer.DialContext(ctx, network, M.ParseSocksaddr(addr))
+		endpoint, isTailscale := rawEndpoint.(*Endpoint)
+		if !isTailscale {
+			return E.New("endpoint is not Tailscale: ", p.endpointTag)
+		}
+		p.endpoint = endpoint
+	case adapter.StartStateStart:
+		localClient, err := p.endpoint.Server().LocalClient()
+		if err != nil {
+			return E.Cause(err, "initialize tailscale local client for endpoint ", p.endpointTag)
+		}
+		originalDial := localClient.Dial
+		localClient.Dial = func(ctx context.Context, network, addr string) (net.Conn, error) {
+			if originalDial != nil && addr == "local-tailscaled.sock:80" {
+				return originalDial(ctx, network, addr)
+			}
+			return p.dialer.DialContext(ctx, network, M.ParseSocksaddr(addr))
+		}
+		p.localClient = localClient
 	}
-	p.localClient = localClient
 	return nil
 }
 
