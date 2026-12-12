@@ -6,7 +6,6 @@ import (
 	"net/http"
 	"net/netip"
 	"net/url"
-	"os"
 	"slices"
 	"strconv"
 	"strings"
@@ -325,90 +324,32 @@ func (t *DNSTransport) PreferredDomain(domain string) bool {
 }
 
 func (t *DNSTransport) Exchange(ctx context.Context, message *mDNS.Msg) (*mDNS.Msg, error) {
-	done := make(chan struct{})
-	var response *mDNS.Msg
-	var err error
-	t.ExchangeAsync(ctx, message, func(callbackResponse *mDNS.Msg, callbackErr error) {
-		response = callbackResponse
-		err = callbackErr
-		close(done)
-	})
-	<-done
-	return response, err
+	return dnsTransport.ExchangeSync(ctx, t, message)
 }
 
 func (t *DNSTransport) ExchangeAsync(ctx context.Context, message *mDNS.Msg, callback func(response *mDNS.Msg, err error)) {
-	if len(message.Question) != 1 {
-		callback(nil, os.ErrInvalid)
-		return
+	var searchDomains []string
+	if t.acceptSearchDomain {
+		searchDomains = t.SearchDomains()
 	}
-	t.access.RLock()
-	searchDomains := slices.Clone(t.searchDomains)
-	t.access.RUnlock()
-	if t.acceptSearchDomain && len(searchDomains) > 0 && mDNS.CountLabel(message.Question[0].Name) == 1 {
-		t.exchangeWithSearchDomains(ctx, message, searchDomains, callback)
-		return
-	}
-	t.exchangeOnce(ctx, message, t.acceptDefaultResolvers, callback)
+	dnsTransport.ExchangeWithSearchDomains(ctx, message, searchDomains, t.selectResolvers, callback)
 }
 
-func (t *DNSTransport) exchangeWithSearchDomains(ctx context.Context, message *mDNS.Msg, searchDomains []string, callback func(response *mDNS.Msg, err error)) {
-	originalQuestion := message.Question[0]
-	singleLabel := strings.TrimSuffix(originalQuestion.Name, ".")
-	exchangers := make([]dnsTransport.AsyncExchanger, 0, len(searchDomains)+1)
-	for _, searchDomain := range searchDomains {
-		expandedName := singleLabel + "." + searchDomain
-		exchangers = append(exchangers, func(exchangeCtx context.Context, exchangeCallback func(response *mDNS.Msg, err error)) {
-			question := originalQuestion
-			question.Name = expandedName
-			rewritten := *message
-			rewritten.Question = []mDNS.Question{question}
-			t.exchangeOnce(exchangeCtx, &rewritten, false, func(response *mDNS.Msg, err error) {
-				if err == nil {
-					restoreOpenVPNOriginalQuestion(response, expandedName, originalQuestion)
-				}
-				exchangeCallback(response, err)
-			})
-		})
-	}
-	exchangers = append(exchangers, func(exchangeCtx context.Context, exchangeCallback func(response *mDNS.Msg, err error)) {
-		t.exchangeOnce(exchangeCtx, message, t.acceptDefaultResolvers, exchangeCallback)
-	})
-	dnsTransport.ExchangeSequential(ctx, exchangers, func(response *mDNS.Msg, err error) bool {
-		return err == nil && response.Rcode != mDNS.RcodeNameError
-	}, callback)
-}
-
-func (t *DNSTransport) exchangeOnce(ctx context.Context, message *mDNS.Msg, allowDefaultResolvers bool, callback func(response *mDNS.Msg, err error)) {
-	question := message.Question[0]
+func (t *DNSTransport) selectResolvers(name string, expanded bool) []adapter.DNSTransport {
 	t.access.RLock()
+	defer t.access.RUnlock()
 	var matchedResolvers []adapter.DNSTransport
 	matchedLength := -1
 	for route, resolvers := range t.routes {
-		if openVPNDomainMatches(route, question.Name) && len(route) > matchedLength {
+		if len(route) > matchedLength && openVPNDomainMatches(route, name) {
 			matchedLength = len(route)
 			matchedResolvers = resolvers
 		}
 	}
-	defaultResolvers := slices.Clone(t.defaultResolvers)
-	t.access.RUnlock()
-	if len(matchedResolvers) > 0 {
-		dnsTransport.ExchangeSequential(ctx, openVPNResolverExchangers(matchedResolvers, message), nil, callback)
-		return
+	if len(matchedResolvers) == 0 && !expanded && t.acceptDefaultResolvers {
+		return t.defaultResolvers
 	}
-	if allowDefaultResolvers && len(defaultResolvers) > 0 {
-		dnsTransport.ExchangeSequential(ctx, openVPNResolverExchangers(defaultResolvers, message), nil, callback)
-		return
-	}
-	callback(nil, boxDNS.RcodeNameError)
-}
-
-func openVPNResolverExchangers(resolvers []adapter.DNSTransport, message *mDNS.Msg) []dnsTransport.AsyncExchanger {
-	return common.Map(resolvers, func(resolver adapter.DNSTransport) dnsTransport.AsyncExchanger {
-		return func(ctx context.Context, callback func(response *mDNS.Msg, err error)) {
-			resolver.ExchangeAsync(ctx, message, callback)
-		}
-	})
+	return matchedResolvers
 }
 
 func (t *DNSTransport) collectResolversLocked() []adapter.DNSTransport {
@@ -441,15 +382,6 @@ func normalizeOpenVPNDomains(domains []string) []string {
 		}
 	}
 	return normalized
-}
-
-func restoreOpenVPNOriginalQuestion(response *mDNS.Msg, expandedName string, originalQuestion mDNS.Question) {
-	response.Question = []mDNS.Question{originalQuestion}
-	for _, resourceRecord := range response.Answer {
-		if strings.EqualFold(resourceRecord.Header().Name, expandedName) {
-			resourceRecord.Header().Name = originalQuestion.Name
-		}
-	}
 }
 
 var (
