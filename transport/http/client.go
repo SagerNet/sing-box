@@ -121,6 +121,7 @@ func NewClientWithTLS(ctx context.Context, logger logger.ContextLogger, outbound
 		}
 		if options.Version == 3 {
 			http3TLSConfig := baseTLSConfig.Clone()
+			http3TLSConfig.SetHandshakeTimeout(tlsOptions.HandshakeTimeout.Build())
 			if alpnIsDefault {
 				http3TLSConfig.SetNextProtos([]string{"h3"})
 			}
