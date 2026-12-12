@@ -59,6 +59,10 @@ func TestChainedInbound(t *testing.T) {
 				Type: C.TypeShadowsocks,
 				Tag:  "ss-out",
 				Options: &option.ShadowsocksOutboundOptions{
+					ServerOptions: option.ServerOptions{
+						Server:     "detour.invalid",
+						ServerPort: otherPort,
+					},
 					Method:   method,
 					Password: password,
 					DialerOptions: option.DialerOptions{
