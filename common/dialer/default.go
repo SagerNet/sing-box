@@ -125,7 +125,7 @@ func NewDefault(ctx context.Context, options option.DialerOptions) (*DefaultDial
 					networkFallbackDelay = defaultOptions.FallbackDelay
 				}
 				if networkStrategy == nil {
-					networkStrategy = common.Ptr(C.NetworkStrategyDefault)
+					networkStrategy = new(C.NetworkStrategyDefault)
 					defaultNetworkStrategy = true
 				}
 				bindFunc := networkManager.ProtectFunc()
