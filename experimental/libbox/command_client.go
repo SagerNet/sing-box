@@ -1068,6 +1068,21 @@ func (c *CommandClient) SubscribeOpenVPNStatus(handler OpenVPNStatusHandler) (*O
 	return session, nil
 }
 
+func (c *CommandClient) SubscribeIKEv2Status(handler IKEv2StatusHandler) (*IKEv2StatusSubscription, error) {
+	session := new(IKEv2StatusSubscription)
+	err := subscribeStatus(c, &session.streamSession, "ikev2 status", func(ctx context.Context, client daemon.StartedServiceClient) (grpc.ServerStreamingClient[daemon.IKEv2StatusUpdate], error) {
+		return client.SubscribeIKEv2Status(ctx, &emptypb.Empty{})
+	}, func(update *daemon.IKEv2StatusUpdate) {
+		handler.OnStatusUpdate(&IKEv2StatusUpdate{
+			endpoints: common.Map(update.Endpoints, ikev2EndpointStatusFromGRPC),
+		})
+	}, handler.OnError)
+	if err != nil {
+		return nil, err
+	}
+	return session, nil
+}
+
 func (c *CommandClient) SubmitOpenVPNChallengeResponse(endpointTag string, challengeID string, response *OpenVPNChallengeResponse) error {
 	_, err := callWithResult(c, func(ctx context.Context, client daemon.StartedServiceClient) (*emptypb.Empty, error) {
 		return client.SubmitOpenVPNChallengeResponse(ctx, &daemon.OpenVPNChallengeSubmission{
