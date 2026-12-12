@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-VERSION="1.27.4"
+VERSION="1.27.5"
 PATCH_COMMITS=(
   "042f409b154a743972239baefcfc400d5ff33de5"
   "d6ea9ffecf266da2d2793b635a07e7db60a3adaf"
