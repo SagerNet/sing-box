@@ -2,6 +2,23 @@
 icon: material/alert-decagram
 ---
 
+#### 1.15.0-beta.1
+
+* Add IKEv2 client and server support **1**
+* Improve MASQUE client interoperability **2**
+* Fixes and improvements
+
+**1**:
+
+The new [IKEv2 Client](/configuration/endpoint/ikev2-client/) and
+[IKEv2 Server](/configuration/endpoint/ikev2-server/) endpoints provide IKEv2/IPsec VPN support.
+The new [IKEv2 DNS server](/configuration/dns/server/ikev2/) uses DNS settings provided by the VPN server.
+
+**2**:
+
+The [MASQUE Client](/configuration/endpoint/masque-client/) now supports static tunnel addresses
+and new protocol options for compatibility with more servers.
+
 #### 1.15.0-alpha.18
 
 * Add reauthentication support for Tailscale endpoint **1**
