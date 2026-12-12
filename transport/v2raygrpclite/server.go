@@ -5,6 +5,7 @@ import (
 	"net"
 	"net/http"
 	"os"
+	"slices"
 	"strings"
 	"time"
 
@@ -20,9 +21,6 @@ import (
 	M "github.com/sagernet/sing/common/metadata"
 	N "github.com/sagernet/sing/common/network"
 	aTLS "github.com/sagernet/sing/common/tls"
-
-	"golang.org/x/net/http2"
-	"golang.org/x/net/http2/h2c" //nolint:staticcheck
 )
 
 var _ adapter.V2RayServerTransport = (*Server)(nil)
@@ -32,8 +30,6 @@ type Server struct {
 	logger     logger.ContextLogger
 	handler    adapter.V2RayServerTransportHandler
 	httpServer *http.Server
-	h2Server   *http2.Server
-	h2cHandler http.Handler
 	path       string
 }
 
@@ -43,12 +39,10 @@ func NewServer(ctx context.Context, logger logger.ContextLogger, options option.
 		logger:    logger,
 		handler:   handler,
 		path:      "/" + options.ServiceName + "/Tun",
-		h2Server: &http2.Server{
-			IdleTimeout: time.Duration(options.IdleTimeout),
-		},
 	}
 	server.httpServer = &http.Server{
-		Handler: server,
+		Handler:     server,
+		IdleTimeout: time.Duration(options.IdleTimeout),
 		BaseContext: func(net.Listener) context.Context {
 			return ctx
 		},
@@ -56,16 +50,11 @@ func NewServer(ctx context.Context, logger logger.ContextLogger, options option.
 			return log.ContextWithNewID(ctx)
 		},
 	}
-	//nolint:staticcheck
-	server.h2cHandler = h2c.NewHandler(server, server.h2Server)
+	badhttp.ConfigureHTTP2(server.httpServer, false)
 	return server, nil
 }
 
 func (s *Server) ServeHTTP(writer http.ResponseWriter, request *http.Request) {
-	if request.Method == "PRI" && len(request.Header) == 0 && request.URL.Path == "*" && request.Proto == "HTTP/2.0" {
-		s.h2cHandler.ServeHTTP(writer, request)
-		return
-	}
 	if request.URL.Path != s.path {
 		s.invalidRequest(writer, request, http.StatusNotFound, E.New("bad path: ", request.URL.Path))
 		return
@@ -103,7 +92,7 @@ func (s *Server) Network() []string {
 
 func (s *Server) Serve(listener net.Listener) error {
 	if s.tlsConfig != nil {
-		if !common.Contains(s.tlsConfig.NextProtos(), http2.NextProtoTLS) {
+		if !slices.Contains(s.tlsConfig.NextProtos(), "h2") {
 			s.tlsConfig.SetNextProtos(append([]string{"h2"}, s.tlsConfig.NextProtos()...))
 		}
 		listener = aTLS.NewListener(listener, s.tlsConfig)

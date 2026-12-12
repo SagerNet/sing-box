@@ -20,6 +20,7 @@ import (
 
 	"github.com/sagernet/sing-box/adapter"
 	boxService "github.com/sagernet/sing-box/adapter/service"
+	"github.com/sagernet/sing-box/common/badhttp"
 	"github.com/sagernet/sing-box/common/dialer"
 	"github.com/sagernet/sing-box/common/listener"
 	"github.com/sagernet/sing-box/common/tls"
@@ -50,8 +51,6 @@ import (
 	"github.com/coder/websocket"
 	"github.com/go-chi/render"
 	"go4.org/mem"
-	"golang.org/x/net/http2"
-	"golang.org/x/net/http2/h2c" //nolint:staticcheck
 )
 
 func Register(registry *boxService.Registry) {
@@ -252,15 +251,14 @@ func (d *Service) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 		}
 		scope.Add(d.listener.Close)
 		if len(d.tlsConfig.NextProtos()) == 0 {
-			d.tlsConfig.SetNextProtos([]string{http2.NextProtoTLS, "http/1.1"})
-		} else if !common.Contains(d.tlsConfig.NextProtos(), http2.NextProtoTLS) {
-			d.tlsConfig.SetNextProtos(append([]string{http2.NextProtoTLS}, d.tlsConfig.NextProtos()...))
+			d.tlsConfig.SetNextProtos([]string{"h2", "http/1.1"})
+		} else if !slices.Contains(d.tlsConfig.NextProtos(), "h2") {
+			d.tlsConfig.SetNextProtos(append([]string{"h2"}, d.tlsConfig.NextProtos()...))
 		}
 		tcpListener = aTLS.NewListener(tcpListener, d.tlsConfig)
-		httpServer := &http.Server{
-			//nolint:staticcheck
-			Handler: h2c.NewHandler(derpMux, &http2.Server{}),
-		}
+		httpServer := &http.Server{Handler: derpMux}
+		badhttp.ConfigureHTTP2(httpServer, true)
+		scope.Add(httpServer.Close)
 		go httpServer.Serve(tcpListener)
 
 		if d.stunListener != nil {
