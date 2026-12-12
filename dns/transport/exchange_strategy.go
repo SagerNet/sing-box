@@ -2,9 +2,12 @@ package transport
 
 import (
 	"context"
+	"os"
 	"strings"
 	"sync"
 
+	"github.com/sagernet/sing-box/adapter"
+	"github.com/sagernet/sing-box/dns"
 	"github.com/sagernet/sing/common"
 	"github.com/sagernet/sing/common/buf"
 	E "github.com/sagernet/sing/common/exceptions"
@@ -13,6 +16,19 @@ import (
 )
 
 type AsyncExchanger = func(ctx context.Context, callback func(response *mDNS.Msg, err error))
+
+func ExchangeSync(ctx context.Context, resolver adapter.DNSTransport, message *mDNS.Msg) (*mDNS.Msg, error) {
+	done := make(chan struct{})
+	var response *mDNS.Msg
+	var err error
+	resolver.ExchangeAsync(ctx, message, func(callbackResponse *mDNS.Msg, callbackErr error) {
+		response = callbackResponse
+		err = callbackErr
+		close(done)
+	})
+	<-done
+	return response, err
+}
 
 // ExchangeSequential tries exchangers in order until accept returns true
 // (nil accept means err == nil); the last result is delivered as-is.
@@ -144,6 +160,52 @@ func (p *parallelExchange) complete(index int, response *mDNS.Msg, err error) {
 		}
 	}
 	p.callback(nil, E.Errors(p.errors...))
+}
+
+func ExchangeWithSearchDomains(ctx context.Context, message *mDNS.Msg, searchDomains []string, selectResolvers func(name string, expanded bool) []adapter.DNSTransport, callback func(response *mDNS.Msg, err error)) {
+	if len(message.Question) != 1 {
+		callback(nil, os.ErrInvalid)
+		return
+	}
+	original := message.Question[0]
+	if len(searchDomains) == 0 || mDNS.CountLabel(original.Name) != 1 {
+		exchangeResolvers(ctx, message, selectResolvers(original.Name, false), callback)
+		return
+	}
+	label := strings.TrimSuffix(original.Name, ".")
+	exchangers := make([]AsyncExchanger, 0, len(searchDomains)+1)
+	for _, domain := range searchDomains {
+		exchangers = append(exchangers, func(ctx context.Context, callback func(response *mDNS.Msg, err error)) {
+			question := original
+			question.Name = label + "." + domain
+			request := *message
+			request.Question = []mDNS.Question{question}
+			exchangeResolvers(ctx, &request, selectResolvers(question.Name, true), func(response *mDNS.Msg, err error) {
+				if err == nil {
+					restoreOriginalQuestion(response, question.Name, original)
+				}
+				callback(response, err)
+			})
+		})
+	}
+	exchangers = append(exchangers, func(ctx context.Context, callback func(response *mDNS.Msg, err error)) {
+		exchangeResolvers(ctx, message, selectResolvers(original.Name, false), callback)
+	})
+	ExchangeSequential(ctx, exchangers, func(response *mDNS.Msg, err error) bool {
+		return err == nil && response.Rcode != mDNS.RcodeNameError
+	}, callback)
+}
+
+func exchangeResolvers(ctx context.Context, message *mDNS.Msg, resolvers []adapter.DNSTransport, callback func(response *mDNS.Msg, err error)) {
+	if len(resolvers) == 0 {
+		callback(nil, dns.RcodeNameError)
+		return
+	}
+	ExchangeSequential(ctx, common.Map(resolvers, func(resolver adapter.DNSTransport) AsyncExchanger {
+		return func(ctx context.Context, callback func(response *mDNS.Msg, err error)) {
+			resolver.ExchangeAsync(ctx, message, callback)
+		}
+	}), nil, callback)
 }
 
 func ExchangeNames(ctx context.Context, names []string, question mDNS.Question, exchangerFor func(fqdn string) AsyncExchanger, callback func(response *mDNS.Msg, err error)) {
