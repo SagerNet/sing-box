@@ -103,6 +103,7 @@ nav:
               - Tailscale: configuration/dns/server/tailscale.md
               - OpenConnect: configuration/dns/server/openconnect.md
               - OpenVPN: configuration/dns/server/openvpn.md
+              - IKEv2: configuration/dns/server/ikev2.md
               - Resolved: configuration/dns/server/resolved.md
           - DNS Rule: configuration/dns/rule.md
           - DNS Rule Action: configuration/dns/rule_action.md
@@ -158,6 +159,8 @@ nav:
           - OpenConnect Client: configuration/endpoint/openconnect.md
           - OpenVPN Client: configuration/endpoint/openvpn-client.md
           - OpenVPN Server: configuration/endpoint/openvpn-server.md
+          - IKEv2 Client: configuration/endpoint/ikev2-client.md
+          - IKEv2 Server: configuration/endpoint/ikev2-server.md
           - MASQUE Client: configuration/endpoint/masque-client.md
           - MASQUE Server: configuration/endpoint/masque-server.md
       - Inbound:

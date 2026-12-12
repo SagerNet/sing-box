@@ -26,6 +26,8 @@
 | `openconnect`    | [OpenConnect 客户端](./openconnect/)       |
 | `openvpn-client` | [OpenVPN 客户端](./openvpn-client/)         |
 | `openvpn-server` | [OpenVPN 服务器](./openvpn-server/)         |
+| `ikev2-client`   | [IKEv2 客户端](./ikev2-client/)             |
+| `ikev2-server`   | [IKEv2 服务器](./ikev2-server/)             |
 | `masque-client`  | [MASQUE 客户端](./masque-client/)           |
 | `masque-server`  | [MASQUE 服务器](./masque-server/)           |
 
