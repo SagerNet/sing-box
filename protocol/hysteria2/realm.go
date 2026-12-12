@@ -5,6 +5,7 @@ import (
 	"errors"
 	"net"
 	"net/http"
+	"slices"
 	"time"
 
 	"github.com/sagernet/sing-box/adapter"
@@ -23,8 +24,6 @@ import (
 	"github.com/go-chi/chi/v5"
 	"github.com/go-chi/chi/v5/middleware"
 	"github.com/go-chi/render"
-	"golang.org/x/net/http2"
-	"golang.org/x/net/http2/h2c" //nolint:staticcheck
 )
 
 func RegisterRealmService(registry *boxService.Registry) {
@@ -98,20 +97,21 @@ func NewRealmService(ctx context.Context, logger log.ContextLogger, tag string, 
 			Listen:  options.ListenOptions,
 		}),
 		httpServer: &http.Server{
-			//nolint:staticcheck
-			Handler: h2c.NewHandler(chiRouter, &http2.Server{
-				IdleTimeout:                  time.Duration(options.IdleTimeout),
-				ReadIdleTimeout:              time.Duration(options.KeepAlivePeriod),
-				MaxUploadBufferPerStream:     int32(options.StreamReceiveWindow.Value()),
-				MaxUploadBufferPerConnection: int32(options.ConnectionReceiveWindow.Value()),
-				MaxConcurrentStreams:         uint32(options.MaxConcurrentStreams),
-			}),
+			Handler:     chiRouter,
+			IdleTimeout: time.Duration(options.IdleTimeout),
+			HTTP2: &http.HTTP2Config{
+				SendPingTimeout:               time.Duration(options.KeepAlivePeriod),
+				MaxReceiveBufferPerStream:     int(options.StreamReceiveWindow.Value()),
+				MaxReceiveBufferPerConnection: int(options.ConnectionReceiveWindow.Value()),
+				MaxConcurrentStreams:          options.MaxConcurrentStreams,
+			},
 			ConnContext: func(ctx context.Context, _ net.Conn) context.Context {
 				return log.ContextWithNewID(ctx)
 			},
 		},
 		server: server,
 	}
+	badhttp.ConfigureHTTP2(s.httpServer, true)
 	if options.TLS != nil {
 		tlsConfig, err := tls.NewServer(ctx, logger, common.PtrValueOrDefault(options.TLS))
 		if err != nil {
@@ -150,7 +150,7 @@ func (s *RealmService) Start(stage adapter.StartStage, scope *adapter.Scope) err
 		return nil
 	})
 	if s.tlsConfig != nil {
-		if !common.Contains(s.tlsConfig.NextProtos(), http2.NextProtoTLS) {
+		if !slices.Contains(s.tlsConfig.NextProtos(), "h2") {
 			s.tlsConfig.SetNextProtos(append([]string{"h2"}, s.tlsConfig.NextProtos()...))
 		}
 		tcpListener = aTLS.NewListener(tcpListener, s.tlsConfig)
