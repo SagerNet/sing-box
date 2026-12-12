@@ -6,46 +6,25 @@ import (
 	"net"
 	"net/http"
 	_ "unsafe"
-
-	"golang.org/x/net/http2"
 )
 
 // Same method set as net/http.genericClientConn, the interface returned by
 // (*net/http.Transport).http2NewClientConn.
 type genericClientConn interface {
+	clientConn
 	Available() int
-	Close() error
 	Err() error
 	InFlight() int
 	Release()
-	Reserve() error
-	RoundTrip(request *http.Request) (*http.Response, error)
 }
 
-type clientConn struct {
-	genericClientConn
+// http.ClientConn.RoundTrip rejects the :protocol pseudo-header required by extended CONNECT.
+func newTunnelTransport(transport *http.Transport) (func(net.Conn) (clientConn, error), error) {
+	transportFromH1Transport(transport)
+	return func(conn net.Conn) (clientConn, error) {
+		return transportHTTP2NewClientConn(transport, conn, nil)
+	}, nil
 }
-
-func newClientConn(transport *http2.Transport, conn net.Conn) (*clientConn, error) {
-	h1Transport := http2TransportInit(transport)
-	transportFromH1Transport(h1Transport)
-	genericConn, err := transportHTTP2NewClientConn(h1Transport, conn, nil)
-	if err != nil {
-		return nil, err
-	}
-	return &clientConn{genericConn}, nil
-}
-
-func (c *clientConn) reserveNewRequest() bool {
-	return c.Reserve() == nil
-}
-
-func (c *clientConn) roundTrip(request *http.Request) (*http.Response, error) {
-	return c.RoundTrip(request)
-}
-
-//go:linkname http2TransportInit golang.org/x/net/http2.(*Transport).init
-func http2TransportInit(transport *http2.Transport) *http.Transport
 
 //go:linkname transportFromH1Transport net/http/internal/http2_test.transportFromH1Transport
 func transportFromH1Transport(transport *http.Transport) any

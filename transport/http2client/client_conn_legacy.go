@@ -6,25 +6,32 @@ import (
 	"net"
 	"net/http"
 
+	E "github.com/sagernet/sing/common/exceptions"
+
 	"golang.org/x/net/http2"
 )
 
-type clientConn struct {
+type legacyClientConn struct {
 	*http2.ClientConn
 }
 
-func newClientConn(transport *http2.Transport, conn net.Conn) (*clientConn, error) {
-	http2Conn, err := transport.NewClientConn(conn)
+func newTunnelTransport(transport *http.Transport) (func(net.Conn) (clientConn, error), error) {
+	h2Transport, err := http2.ConfigureTransports(transport)
 	if err != nil {
-		return nil, err
+		return nil, E.Cause(err, "configure HTTP/2 transport")
 	}
-	return &clientConn{ClientConn: http2Conn}, nil
+	return func(conn net.Conn) (clientConn, error) {
+		http2Conn, err := h2Transport.NewClientConn(conn)
+		if err != nil {
+			return nil, err
+		}
+		return legacyClientConn{http2Conn}, nil
+	}, nil
 }
 
-func (c *clientConn) reserveNewRequest() bool {
-	return c.ReserveNewRequest()
-}
-
-func (c *clientConn) roundTrip(request *http.Request) (*http.Response, error) {
-	return c.RoundTrip(request)
+func (c legacyClientConn) Reserve() error {
+	if !c.ReserveNewRequest() {
+		return E.New("HTTP/2 connection unavailable")
+	}
+	return nil
 }
