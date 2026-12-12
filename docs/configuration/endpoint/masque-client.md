@@ -15,11 +15,15 @@
   "server_port": 443,
   "username": "",
   "password": "",
+  "protocol": "connect-ip",
   "path": "",
   "headers": {},
   "version": 0,
   "disable_version_fallback": false,
+  "http2_connect_mode": "extended",
+  "capsule_include_context_id": true,
   "tls": {},
+  "address": [],
   "advertise_routes": [],
   "system": false,
   "name": "",
@@ -58,6 +62,12 @@ Basic authorization username.
 
 Basic authorization password.
 
+### protocol
+
+Protocol token sent in the HTTP/1.1 `Upgrade` header or the HTTP/2 and HTTP/3 Extended CONNECT `:protocol` pseudo-header.
+
+Defaults to `connect-ip`.
+
 ### path
 
 URI template path of the IP proxying resource, may contain the `target` and `ipproto` variables.
@@ -82,11 +92,34 @@ When `2`, [QUIC Fields](#quic-fields) are replaced by [HTTP2 Fields](#http2-fiel
 
 Disable automatic fallback to lower HTTP version.
 
+### http2_connect_mode
+
+Selects the CONNECT request format for HTTP/2, including fallback from HTTP/3.
+
+- `extended` (default) uses Extended CONNECT with [protocol](#protocol) and [path](#path).
+- `plain` sends a regular CONNECT request to the host and port. It omits `:protocol`, `:scheme` and `:path` and does not add the `Capsule-Protocol` header.
+  Use [headers](#headers) for any headers required by the server.
+
+### capsule_include_context_id
+
+Include Context ID 0 before each IP packet in DATAGRAM capsules. Enabled by default.
+
+Disable this option for servers that send and receive raw IP packets in DATAGRAM capsules.
+Native HTTP/3 datagrams always include the Context ID.
+
 ### tls
 
 TLS configuration, see [TLS](/configuration/shared/tls/#outbound).
 
 Required for HTTP/3.
+
+### address
+
+Static local tunnel addresses in CIDR notation, for example `192.0.2.2/32` and `2001:db8::2/128`.
+
+If empty, the client requests addresses from the server.
+When configured, the client uses these addresses on every connection and ignores address assignments from the server.
+The client accepts packets destined for these prefixes in addition to [advertise_routes](#advertise_routes).
 
 ### advertise_routes
 
