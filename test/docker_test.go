@@ -2,6 +2,7 @@ package main
 
 import (
 	"context"
+	"io"
 	"os"
 	"path/filepath"
 	"testing"
@@ -12,7 +13,9 @@ import (
 	"github.com/sagernet/sing/common/rw"
 
 	"github.com/docker/docker/api/types/container"
+	"github.com/docker/docker/api/types/image"
 	"github.com/docker/docker/client"
+	"github.com/docker/docker/errdefs"
 	"github.com/docker/docker/pkg/stdcopy"
 	"github.com/docker/go-connections/nat"
 	"github.com/stretchr/testify/require"
@@ -33,6 +36,15 @@ func startDockerContainer(t *testing.T, options DockerOptions) {
 	dockerClient, err := client.NewClientWithOpts(client.FromEnv, client.WithAPIVersionNegotiation())
 	require.NoError(t, err)
 	defer dockerClient.Close()
+
+	_, _, err = dockerClient.ImageInspectWithRaw(t.Context(), options.Image)
+	if errdefs.IsNotFound(err) {
+		imageStream, pullErr := dockerClient.ImagePull(t.Context(), options.Image, image.PullOptions{})
+		require.NoError(t, pullErr)
+		_, err = io.Copy(io.Discard, imageStream)
+		imageStream.Close()
+	}
+	require.NoError(t, err)
 
 	writeStdin := len(options.Stdin) > 0
 

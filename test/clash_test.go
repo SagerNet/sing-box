@@ -13,12 +13,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sagernet/sing-box/log"
 	"github.com/sagernet/sing/common/control"
 	F "github.com/sagernet/sing/common/format"
 
-	"github.com/docker/docker/api/types/image"
-	"github.com/docker/docker/client"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )
@@ -31,7 +28,6 @@ const (
 	ImageV2RayCore             = "v2fly/v2fly-core:latest"
 	ImageTrojan                = "trojangfw/trojan:latest"
 	ImageNaive                 = "pocat/naiveproxy:client"
-	ImageBoringTun             = "ghcr.io/ntkme/boringtun:edge"
 	ImageHysteria              = "tobyxdd/hysteria:v1.3.5"
 	ImageHysteria2             = "tobyxdd/hysteria:v2"
 	ImageNginx                 = "nginx:stable"
@@ -42,63 +38,7 @@ const (
 	ImageTUICClient            = "kilvn/tuic-client:latest"
 )
 
-var allImages = []string{
-	ImageShadowsocksRustServer,
-	ImageShadowsocksRustClient,
-	ImageV2RayCore,
-	ImageTrojan,
-	ImageNaive,
-	ImageBoringTun,
-	ImageHysteria,
-	ImageHysteria2,
-	ImageNginx,
-	ImageShadowTLS,
-	ImageXRayCore,
-	ImageShadowsocksLegacy,
-	ImageTUICServer,
-	ImageTUICClient,
-}
-
 var localIP = netip.MustParseAddr("127.0.0.1")
-
-func init() {
-	dockerClient, err := client.NewClientWithOpts(client.FromEnv, client.WithAPIVersionNegotiation())
-	if err != nil {
-		panic(err)
-	}
-	defer dockerClient.Close()
-
-	list, err := dockerClient.ImageList(context.Background(), image.ListOptions{All: true})
-	if err != nil {
-		log.Warn(err)
-		return
-	}
-
-	imageExist := func(image string) bool {
-		for _, item := range list {
-			for _, tag := range item.RepoTags {
-				if image == tag {
-					return true
-				}
-			}
-		}
-		return false
-	}
-
-	for _, i := range allImages {
-		if imageExist(i) {
-			continue
-		}
-
-		log.Info("pulling image: ", i)
-		imageStream, err := dockerClient.ImagePull(context.Background(), i, image.PullOptions{})
-		if err != nil {
-			panic(err)
-		}
-
-		io.Copy(io.Discard, imageStream)
-	}
-}
 
 func newPingPongPair() (chan []byte, chan []byte, func(t *testing.T) error) {
 	pingCh := make(chan []byte)

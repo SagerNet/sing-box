@@ -19,7 +19,7 @@ on:
       - unstable
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}-${{ inputs.build }}
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
   cancel-in-progress: true
 
 jobs:
@@ -34,6 +34,7 @@ jobs:
           - macos-latest
         go:
           - ~1.26
+          - ~1.27
     runs-on: ${{ matrix.os }}
     steps:
       - name: Checkout
@@ -47,6 +48,14 @@ jobs:
         run: |
           echo "BUILD_TAGS=$(cat release/DEFAULT_BUILD_TAGS_OTHERS)" >> "$GITHUB_ENV"
           echo "LDFLAGS_SHARED=$(cat release/LDFLAGS)" >> "$GITHUB_ENV"
+      - name: Build CLI with and without default tags
+        if: matrix.os == 'ubuntu-latest'
+        run: |
+          go build ./cmd/sing-box
+          go build -tags "$BUILD_TAGS" -ldflags "$LDFLAGS_SHARED" ./cmd/sing-box
+      - name: Test HTTP transports
+        if: matrix.os == 'ubuntu-latest'
+        run: go test -C test -v -tags "$BUILD_TAGS,with_grpc" -ldflags "$LDFLAGS_SHARED" -run '^Test(HTTPSelf|V2RayHTTPSelf|V2RayHTTPPlainSelf|V2RayGRPCLite)$' .
       - name: Test (unix)
         if: matrix.os != 'windows-latest'
         run: go test -v -exec sudo -tags "$BUILD_TAGS" -ldflags "$LDFLAGS_SHARED" ./...
