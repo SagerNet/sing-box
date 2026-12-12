@@ -41,17 +41,14 @@ make install
 
 ## :material-cog: 自定义构建
 
-使用 Go 1.27 或更高版本构建 sing-box 1.14 时，请在自定义构建标签中保留 `http2legacy`。
-直接运行 `go build` 或设置 `TAGS` 时不会自动包含默认标签。
-
 ```bash
-TAGS="with_quic with_utls http2legacy" make
+TAGS="tag_a tag_b" make
 ```
 
 or
 
 ```bash
-go build -tags http2legacy ./cmd/sing-box
+go build -tags "tag_a tag_b" ./cmd/sing-box
 ```
 
 ## :material-folder-settings: 构建标记
@@ -73,7 +70,6 @@ go build -tags http2legacy ./cmd/sing-box
 | `with_ocm`                         | :material-check:  | 构建 OpenAI Codex Multiplexer 服务支持。                                                                                                                                                                                                                                                                                             |
 | `with_naive_outbound`              | :material-check:  | 构建 NaiveProxy 出站支持，参阅 [NaiveProxy 出站](/zh/configuration/outbound/naive/)。                                                                                                                                                                                                                                                         |
 | `with_cloudflared`                 | :material-check:  | 构建 Cloudflare Tunnel 入站支持，参阅 [Cloudflared 入站](/zh/configuration/inbound/cloudflared/)。                                                                                                                                                                                                                                              |
-| `http2legacy`                      | :material-check:  | 使用 `golang.org/x/net/http2` 的原有实现，在 Go 1.27 及以上版本中保持 HTTP/2 连接复用与重置行为。 |
 | `badlinkname`                      | :material-check:  | 启用 `go:linkname` 以访问标准库内部函数。                                                                                                                                                                                                                                                                                        |
 | `tfogo_checklinkname0`             | :material-check:  | 表示构建使用 `-checklinkname=0` 链接器标志，需要与 `badlinkname` 一起使用。                                                                                                                                                                                                                                                          |
 
