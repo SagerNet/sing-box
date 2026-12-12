@@ -52,6 +52,7 @@ service StartedService {
   rpc SubscribeOpenVPNStatus(google.protobuf.Empty) returns (stream OpenVPNStatusUpdate) {}
   rpc SubmitOpenVPNChallengeResponse(OpenVPNChallengeSubmission) returns (google.protobuf.Empty) {}
   rpc CancelOpenVPNChallenge(OpenVPNChallengeCancel) returns (google.protobuf.Empty) {}
+  rpc SubscribeIKEv2Status(google.protobuf.Empty) returns (stream IKEv2StatusUpdate) {}
   rpc SubscribeNotifications(google.protobuf.Empty) returns (stream NotificationEvent) {}
 }
 
@@ -788,6 +789,31 @@ message OpenVPNChallengeSubmission {
 message OpenVPNChallengeCancel {
   string endpointTag = 1;
   string challengeID = 2;
+}
+
+message IKEv2StatusUpdate {
+  repeated IKEv2EndpointStatus endpoints = 1;
+}
+
+message IKEv2EndpointStatus {
+  string endpointTag = 1;
+  string state = 2;
+  string stateText = 3;
+  string error = 4;
+  string lastError = 5;
+  IKEv2TunnelInfo tunnelInfo = 6;
+}
+
+message IKEv2TunnelInfo {
+  string server = 1;
+  string transport = 2;
+  string localAddress = 3;
+  string remoteAddress = 4;
+  repeated string ipv4 = 5;
+  repeated string ipv6 = 6;
+  repeated string dns = 7;
+  uint32 mtu = 8;
+  int64 connectedSince = 9;
 }
 
 message NotificationEvent {
