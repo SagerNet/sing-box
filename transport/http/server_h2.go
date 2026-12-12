@@ -21,21 +21,19 @@ import (
 	"golang.org/x/net/http2"
 )
 
-const http2Preface = "PRI * HTTP/2.0\r\n\r\nSM\r\n\r\n"
-
 func (r *Reader) isHTTP2Preface() (bool, error) {
 	head, err := r.Peek(3)
 	if err != nil {
 		return false, err
 	}
-	if string(head) != http2Preface[:3] {
+	if string(head) != http2.ClientPreface[:3] {
 		return false, nil
 	}
-	preface, err := r.Peek(len(http2Preface))
+	preface, err := r.Peek(len(http2.ClientPreface))
 	if err != nil {
 		return false, err
 	}
-	return string(preface) == http2Preface, nil
+	return string(preface) == http2.ClientPreface, nil
 }
 
 type connectionStater interface {
@@ -54,6 +52,9 @@ func (c *statedConn) ConnectionState() tls.ConnectionState {
 func (s *Server) serveHTTP2(ctx context.Context, conn net.Conn, reader *Reader, handler Handler, source M.Socksaddr, onClose N.CloseHandlerFunc) {
 	serveConn := reader.cachedConn(conn)
 	stater, isStater := conn.(connectionStater)
+	if isStater && handler != nil {
+		serveConn = newHTTP2ProxyConn(serveConn)
+	}
 	if isStater && serveConn != conn {
 		serveConn = &statedConn{Conn: serveConn, stater: stater}
 	}
@@ -157,16 +158,15 @@ func (h *httpHandler) serveConnect(ctx context.Context, writer http.ResponseWrit
 }
 
 func (h *httpHandler) serveForward(ctx context.Context, writer http.ResponseWriter, request *http.Request, source M.Socksaddr) {
-	// golang.org/x/net/http2 (internal/httpcommon.NewServerRequest) and quic-go/http3 build the request
-	// URL from :path only; :scheme survives only as request.TLS, which x/net/http2 sets when :scheme is
-	// https and the served conn exposes ConnectionState, and http3 sets unless :scheme is http, so on a
-	// plaintext conn the scheme is unknowable.
-	if request.URL.Scheme == "" {
+	if request.ProtoMajor == 2 {
 		if h.plaintext {
 			h.server.logger.ErrorContext(ctx, "process connection from ", source, ": forward request over cleartext HTTP/2")
 			writer.WriteHeader(http.StatusBadRequest)
 			return
 		}
+		request.URL.Scheme = takeHTTP2Scheme(request.Header)
+	} else if request.URL.Scheme == "" {
+		// quic-go/http3 clears Request.TLS for :scheme=http.
 		if request.TLS != nil {
 			request.URL.Scheme = "https"
 		} else {
