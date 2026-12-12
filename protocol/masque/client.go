@@ -136,12 +136,16 @@ func NewClientEndpoint(ctx context.Context, router adapter.Router, logger log.Co
 	clientEndpoint.state.Store(&clientState{})
 	clientEndpoint.deviceOptions = newDeviceOptions(ctx, logger, clientEndpoint, options.MASQUEEndpointOptions, time.Duration(options.UDPTimeout), nil)
 	clientEndpoint.client, err = masque.NewClient(masque.ClientOptions{
-		Context:         ctx,
-		Logger:          logger,
-		HTTPClient:      httpClient,
-		Path:            options.Path,
-		AdvertiseRoutes: options.AdvertiseRoutes,
-		Handler:         clientEndpoint,
+		Context:              ctx,
+		Logger:               logger,
+		HTTPClient:           httpClient,
+		Protocol:             options.Protocol,
+		Path:                 options.Path,
+		HTTP2ConnectMode:     options.HTTP2ConnectMode,
+		OmitCapsuleContextID: options.CapsuleIncludeContextID != nil && !*options.CapsuleIncludeContextID,
+		Address:              options.Address,
+		AdvertiseRoutes:      options.AdvertiseRoutes,
+		Handler:              clientEndpoint,
 	})
 	if err != nil {
 		httpClient.Close()

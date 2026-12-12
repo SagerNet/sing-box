@@ -3596,6 +3596,9 @@
             "tls": {
               "$ref": "#/$defs/OutboundTLSOptions"
             },
+            "protocol": {
+              "type": "string"
+            },
             "path": {
               "type": "string"
             },
@@ -3613,6 +3616,29 @@
             },
             "disable_version_fallback": {
               "type": "boolean"
+            },
+            "http2_connect_mode": {
+              "type": "string",
+              "enum": [
+                "extended",
+                "plain"
+              ]
+            },
+            "capsule_include_context_id": {
+              "type": "boolean"
+            },
+            "address": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/IPPrefix"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/IPPrefix"
+                  }
+                }
+              ]
             },
             "advertise_routes": {
               "type": "array",

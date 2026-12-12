@@ -31,15 +31,16 @@ type sessionHandler interface {
 }
 
 type session struct {
-	ctx            context.Context
-	cancel         context.CancelCauseFunc
-	stream         io.ReadWriteCloser
-	datagrams      transportHTTP.DatagramStream
-	reader         *std_bufio.Reader
-	handler        sessionHandler
-	packetHeadroom func() int
-	stopClose      func() bool
-	writeAccess    sync.Mutex
+	ctx                  context.Context
+	cancel               context.CancelCauseFunc
+	stream               io.ReadWriteCloser
+	datagrams            transportHTTP.DatagramStream
+	omitCapsuleContextID bool
+	reader               *std_bufio.Reader
+	handler              sessionHandler
+	packetHeadroom       func() int
+	stopClose            func() bool
+	writeAccess          sync.Mutex
 }
 
 func newSession(ctx context.Context, stream io.ReadWriteCloser, handler sessionHandler, packetHeadroom func() int) *session {
@@ -120,22 +121,28 @@ func (s *session) loopCapsule() error {
 }
 
 func (s *session) readDatagramCapsule(length int) error {
-	contextID, contextLength, err := transportHTTP.ReadVarint(s.reader)
-	if err != nil {
-		return err
+	if !s.omitCapsuleContextID {
+		contextID, contextLength, err := transportHTTP.ReadVarint(s.reader)
+		if err != nil {
+			return err
+		}
+		if contextLength > length {
+			return E.New("malformed datagram capsule")
+		}
+		length -= contextLength
+		if contextID != 0 {
+			_, err = s.reader.Discard(length)
+			return err
+		}
 	}
-	if contextLength > length {
-		return E.New("malformed datagram capsule")
-	}
-	payloadLength := length - contextLength
-	if contextID != 0 || payloadLength == 0 || payloadLength > maxPacketSize {
-		_, err = s.reader.Discard(payloadLength)
+	if length == 0 || length > maxPacketSize {
+		_, err := s.reader.Discard(length)
 		return err
 	}
 	headroom := s.packetHeadroom()
-	buffer := buf.NewSize(headroom + payloadLength)
+	buffer := buf.NewSize(headroom + length)
 	buffer.Resize(headroom, 0)
-	_, err = buffer.ReadFullFrom(s.reader, payloadLength)
+	_, err := buffer.ReadFullFrom(s.reader, length)
 	if err != nil {
 		buffer.Release()
 		return err
@@ -189,10 +196,11 @@ func (s *session) writeCapsule(capsule *buf.Buffer) error {
 }
 
 func (s *session) writePackets(buffers []*buf.Buffer) error {
-	capsules := buffers[:0]
-	for i, buffer := range buffers {
-		datagram := transportHTTP.PrependContextID(buffer)
-		if s.datagrams != nil {
+	capsules := buffers
+	if s.datagrams != nil {
+		capsules = buffers[:0]
+		for i, buffer := range buffers {
+			datagram := transportHTTP.PrependContextID(buffer)
 			err := s.datagrams.SendDatagram(datagram.Bytes())
 			var tooLarge *transportHTTP.DatagramTooLargeError
 			switch {
@@ -208,6 +216,9 @@ func (s *session) writePackets(buffers []*buf.Buffer) error {
 				}
 				err = E.New("QUIC connection is unable to carry ", minimumLinkMTU, " bytes packets")
 			case errors.Is(err, transportHTTP.ErrDatagramUnsupported):
+				if s.omitCapsuleContextID {
+					datagram.Advance(1)
+				}
 				capsules = append(capsules, datagram)
 				continue
 			}
@@ -216,7 +227,10 @@ func (s *session) writePackets(buffers []*buf.Buffer) error {
 			buf.ReleaseMulti(buffers[i+1:])
 			return err
 		}
-		capsules = append(capsules, datagram)
+	} else if !s.omitCapsuleContextID {
+		for i, buffer := range buffers {
+			capsules[i] = transportHTTP.PrependContextID(buffer)
+		}
 	}
 	if len(capsules) == 0 {
 		return nil

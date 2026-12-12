@@ -8,14 +8,18 @@ import (
 	"io"
 	"net"
 	"net/http"
+	"net/http/httptest"
 	"net/netip"
 	"strconv"
 	"sync/atomic"
 	"testing"
 	"time"
 
+	"github.com/sagernet/quic-go/http3"
+	"github.com/sagernet/quic-go/quicvarint"
 	C "github.com/sagernet/sing-box/constant"
 	"github.com/sagernet/sing-box/option"
+	"github.com/sagernet/sing-tun/gtcpip/header"
 	"github.com/sagernet/sing/common"
 	"github.com/sagernet/sing/common/auth"
 	"github.com/sagernet/sing/common/json/badoption"
@@ -23,7 +27,9 @@ import (
 	N "github.com/sagernet/sing/common/network"
 	"github.com/sagernet/sing/protocol/socks"
 
+	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
+	"golang.org/x/net/http2"
 )
 
 const (
@@ -173,6 +179,88 @@ func TestMASQUESelfToSelf(t *testing.T) {
 func TestMASQUEVersionFallback(t *testing.T) {
 	environment := startMASQUE(t, []int{1, 2}, 0, false, 0, nil, nil)
 	testSuitOpenVPN(t, environment.clientProxyPort, reserveOpenVPNEchoPort(t), masqueServerAddress)
+}
+
+func TestMASQUEHTTP2ConnectMode(t *testing.T) {
+	address := netip.MustParsePrefix("10.8.0.2/32")
+	destination := netip.MustParseAddrPort("192.0.2.1:1234")
+	for _, mode := range []string{"plain", "extended"} {
+		t.Run(mode, func(t *testing.T) {
+			server := httptest.NewUnstartedServer(http.HandlerFunc(func(writer http.ResponseWriter, request *http.Request) {
+				assert.Equal(t, 2, request.ProtoMajor)
+				assert.Equal(t, http.MethodConnect, request.Method)
+				if mode == "plain" {
+					assert.Equal(t, "example.org:443", request.Host)
+					assert.Empty(t, request.URL.Path)
+					assert.Empty(t, request.Header.Get(":protocol"))
+					assert.Empty(t, request.Header.Get("Capsule-Protocol"))
+				} else {
+					assert.Equal(t, "example.org", request.Host)
+					assert.Equal(t, "/vpn", request.URL.Path)
+					assert.Equal(t, "example-ip", request.Header.Get(":protocol"))
+					assert.Equal(t, "?1", request.Header.Get("Capsule-Protocol"))
+					writer.Header().Set("Capsule-Protocol", "?1")
+				}
+				assert.Equal(t, "example-ip", request.Header.Get("X-Connect-Proto"))
+				writer.(http.Flusher).Flush()
+
+				capsuleType, reader, err := http3.NewCapsuleParser(request.Body).Next()
+				if !assert.NoError(t, err) || !assert.Zero(t, capsuleType) {
+					return
+				}
+				packet, err := io.ReadAll(reader)
+				if !assert.NoError(t, err) {
+					return
+				}
+				payload, isUDP := endpointUDPPayload(packet)
+				if !assert.True(t, isUDP) {
+					return
+				}
+				ipHeader := header.IPv4(packet)
+				assert.Equal(t, address.Addr(), ipHeader.SourceAddr())
+				source := netip.AddrPortFrom(ipHeader.SourceAddr(), header.UDP(ipHeader.Payload()).SourcePort())
+				response := newOpenVPNDataPathUDPPacket(destination, source, payload)
+				assert.NoError(t, http3.WriteCapsule(quicvarint.NewWriter(writer), 0, response))
+				writer.(http.Flusher).Flush()
+				<-request.Context().Done()
+			}))
+			server.EnableHTTP2 = true
+			require.NoError(t, http2.ConfigureServer(server.Config, nil))
+			server.StartTLS()
+			t.Cleanup(server.Close)
+
+			instance := startInstance(t, masqueInstanceOptions(C.TypeMASQUEClient, &option.MASQUEClientEndpointOptions{
+				ServerOptions: option.ServerOptions{
+					Server:     "127.0.0.1",
+					ServerPort: uint16(server.Listener.Addr().(*net.TCPAddr).Port),
+				},
+				OutboundTLSOptionsContainer: option.OutboundTLSOptionsContainer{
+					TLS: &option.OutboundTLSOptions{Enabled: true, Insecure: true},
+				},
+				Headers: badoption.HTTPHeader{
+					"Host":            {"example.org"},
+					"X-Connect-Proto": {"example-ip"},
+				},
+				Version:                 2,
+				DisableVersionFallback:  true,
+				Path:                    "/vpn",
+				Protocol:                "example-ip",
+				HTTP2ConnectMode:        mode,
+				CapsuleIncludeContextID: common.Ptr(false),
+				Address:                 []netip.Prefix{address},
+				OnDemand:                true,
+			}, reserveOpenVPNTCPPort(t), ""))
+			endpoint, loaded := instance.Endpoint().Get("masque")
+			require.True(t, loaded)
+			ctx, cancel := context.WithTimeout(t.Context(), 5*time.Second)
+			defer cancel()
+			conn, err := endpoint.DialContext(ctx, N.NetworkUDP, M.SocksaddrFromNetIP(destination))
+			require.NoError(t, err)
+			defer conn.Close()
+			require.NoError(t, conn.SetDeadline(time.Now().Add(5*time.Second)))
+			require.NoError(t, writeAndReadPacketEcho(conn, []byte("ping")))
+		})
+	}
 }
 
 func TestMASQUEAdvertiseRoutes(t *testing.T) {

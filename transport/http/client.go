@@ -55,7 +55,7 @@ type ClientOptions struct {
 
 type http3Client interface {
 	DialContext(ctx context.Context, destination M.Socksaddr) (net.Conn, error)
-	OpenTunnel(ctx context.Context, request tunnelRequest) (DatagramStream, error)
+	OpenTunnel(ctx context.Context, request *ClientTunnelRequest) (DatagramStream, error)
 	CloseIdleConnections()
 	ResetConnection()
 	Close() error
@@ -410,10 +410,9 @@ func (c *Client) ListenPacket(ctx context.Context, destination M.Socksaddr) (net
 }
 
 func (c *Client) listenPacket(ctx context.Context, destination M.Socksaddr) (N.PacketConn, error) {
-	conn, stream, err := c.openTunnel(ctx, tunnelRequest{
-		protocol:    connectUDPProtocol,
-		url:         connectUDPURL(destination),
-		destination: destination,
+	conn, stream, err := c.openTunnel(ctx, &ClientTunnelRequest{
+		protocol: connectUDPProtocol,
+		url:      connectUDPURL(destination),
 	})
 	if err != nil {
 		return nil, err
