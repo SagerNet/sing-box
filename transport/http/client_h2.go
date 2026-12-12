@@ -13,8 +13,6 @@ import (
 	E "github.com/sagernet/sing/common/exceptions"
 	M "github.com/sagernet/sing/common/metadata"
 	N "github.com/sagernet/sing/common/network"
-
-	"golang.org/x/net/http2"
 )
 
 func (c *Client) dialHTTP2(ctx context.Context, dialer tlsDialer) (net.Conn, bool, error) {
@@ -22,7 +20,7 @@ func (c *Client) dialHTTP2(ctx context.Context, dialer tlsDialer) (net.Conn, boo
 	if err != nil {
 		return nil, false, err
 	}
-	if conn.ConnectionState().NegotiatedProtocol != http2.NextProtoTLS {
+	if conn.ConnectionState().NegotiatedProtocol != "h2" {
 		if !c.disableVersionFallback {
 			c.http2Unsupported.Store(true)
 		}
