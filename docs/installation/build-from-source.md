@@ -6,6 +6,10 @@ icon: material/file-code
 
 ## :material-graph: Requirements
 
+### sing-box 1.14
+
+* Go 1.26.0 - ~
+
 ### sing-box 1.11
 
 * Go 1.23.1 - ~
@@ -33,14 +37,17 @@ make install
 
 ## :material-cog: Custom Build
 
+When building sing-box 1.14 with Go 1.27 or later, include `http2legacy` in your custom build tags.
+Running `go build` directly or overriding `TAGS` skips the default tags.
+
 ```bash
-TAGS="tag_a tag_b" make
+TAGS="with_quic with_utls http2legacy" make
 ```
 
 or
 
 ```bash
-go build -tags "tag_a tag_b" ./cmd/sing-box
+go build -tags http2legacy ./cmd/sing-box
 ```
 
 ## :material-folder-settings: Build Tags
@@ -62,6 +69,7 @@ go build -tags "tag_a tag_b" ./cmd/sing-box
 | `with_ocm`                         | :material-check:     | Build with OpenAI Codex Multiplexer service support.                                                                                                                                                                                                                                                                           |
 | `with_naive_outbound`              | :material-check:     | Build with NaiveProxy outbound support, see [NaiveProxy outbound](/configuration/outbound/naive/).                                                                                                                                                                                                                             |
 | `with_cloudflared`                 | :material-check:     | Build with Cloudflare Tunnel inbound support, see [Cloudflared inbound](/configuration/inbound/cloudflared/).                                                                                                                                                                                                                  |
+| `http2legacy`                      | :material-check:     | Use the original `golang.org/x/net/http2` implementation on Go 1.27 and later to preserve HTTP/2 connection reuse and reset behavior. |
 | `badlinkname`                      | :material-check:     | Enable `go:linkname` access to internal standard library functions.                                                                                                                                                                                                                                                            |
 | `tfogo_checklinkname0`             | :material-check:     | Indicates the build uses the `-checklinkname=0` linker flag. Required together with `badlinkname`.                                                                                                                                                                                                                            |
 

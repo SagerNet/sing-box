@@ -12,6 +12,7 @@ run:
     - with_tailscale
     - with_ccm
     - with_ocm
+    - http2legacy
     - badlinkname
     - tfogo_checklinkname0
 linters:
