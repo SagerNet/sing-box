@@ -35,6 +35,7 @@ type http3ClientImpl struct {
 	headers       http.Header
 	authorization string
 	quicConfig    *quic.Config
+	allowFallback bool
 	transport     *http3.Transport
 	closeIdle     *atomic.Bool
 	access        sync.Mutex
@@ -76,6 +77,7 @@ func newHTTP3Client(options ClientOptions, authorization string, closeIdle *atom
 		headers:       headers,
 		authorization: authorization,
 		quicConfig:    quicConfig,
+		allowFallback: !options.DisableVersionFallback,
 		transport:     &http3.Transport{EnableDatagrams: true, DisableCompression: true},
 		closeIdle:     closeIdle,
 	}, nil
@@ -110,10 +112,16 @@ func (c *http3ClientImpl) acquire(ctx context.Context) (*http3Conn, error) {
 }
 
 func (c *http3ClientImpl) dialConn(ctx context.Context, offer *dialOffer) (*http3Conn, error) {
+	dialCtx := ctx
+	if deadline, ok := ctx.Deadline(); ok && c.allowFallback {
+		var cancel context.CancelFunc
+		dialCtx, cancel = context.WithTimeout(ctx, time.Until(deadline)/2)
+		defer cancel()
+	}
 	var quicConn *quic.Conn
-	rawConn, err := c.dialer.DialContext(adapter.ContextForMultiplexSession(ctx), N.NetworkUDP, c.server)
+	rawConn, err := c.dialer.DialContext(adapter.ContextForMultiplexSession(dialCtx), N.NetworkUDP, c.server)
 	if err == nil {
-		quicConn, err = qtls.DialEarly(ctx, rawConn, c.tlsConfig, c.quicConfig, nil)
+		quicConn, err = qtls.DialEarly(dialCtx, rawConn, c.tlsConfig, c.quicConfig, nil)
 		if err != nil {
 			rawConn.Close()
 		} else {
