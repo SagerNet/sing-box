@@ -14,6 +14,7 @@ require (
 	github.com/opencontainers/image-spec v1.1.0
 	github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1
 	github.com/sagernet/sing v0.9.7-0.20261228055619-d56611d3a94d
+	github.com/sagernet/sing-ikev2 v0.0.0-20261228091829-f5e460948da9
 	github.com/sagernet/sing-openvpn v0.1.1-0.20261228091758-432bb65cebc1
 	github.com/sagernet/sing-quic v0.7.2-0.20261228055929-c0505a53b223
 	github.com/sagernet/sing-shadowsocks v0.2.9-0.20261222105445-c2a6315dad87
@@ -28,6 +29,7 @@ require (
 )
 
 require (
+	filippo.io/bigmod v0.1.0 // indirect
 	filippo.io/edwards25519 v1.2.0 // indirect
 	github.com/Azure/go-ansiterm v0.0.0-20210617225240-d185dfc1b5a1 // indirect
 	github.com/Microsoft/go-winio v0.6.1 // indirect
