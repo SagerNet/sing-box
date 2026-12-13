@@ -18,6 +18,22 @@ import (
 	"google.golang.org/protobuf/types/known/emptypb"
 )
 
+type usbProviderStream struct {
+	server     grpc.BidiStreamingServer[USBProviderMessage, USBServerMessage]
+	sendAccess sync.Mutex
+	// A late reply must not match a new device reusing the same device ID.
+	seq atomic.Uint64
+}
+
+func (s *usbProviderStream) send(ctx context.Context, message *USBServerMessage) error {
+	s.sendAccess.Lock()
+	defer s.sendAccess.Unlock()
+	if err := ctx.Err(); err != nil {
+		return err
+	}
+	return s.server.Send(message)
+}
+
 func (s *StartedService) ProvideUSBDevices(server grpc.BidiStreamingServer[USBProviderMessage, USBServerMessage]) error {
 	ctx := server.Context()
 	err := s.waitForStarted(ctx)
@@ -35,24 +51,12 @@ func (s *StartedService) ProvideUSBDevices(server grpc.BidiStreamingServer[USBPr
 		return E.New("missing service manager")
 	}
 
-	sessionCtx, cancel := context.WithCancel(ctx)
-	defer cancel()
-
-	var sendAccess sync.Mutex
-	send := func(message *USBServerMessage) error {
-		sendAccess.Lock()
-		defer sendAccess.Unlock()
-		return server.Send(message)
-	}
-
-	var devicesAccess sync.Mutex
+	stream := &usbProviderStream{server: server}
 	devices := make(map[string]*usbProvidedDevice)
 	defer func() {
-		devicesAccess.Lock()
 		for _, device := range devices {
 			device.close()
 		}
-		devicesAccess.Unlock()
 	}()
 
 	for {
@@ -67,41 +71,33 @@ func (s *StartedService) ProvideUSBDevices(server grpc.BidiStreamingServer[USBPr
 		case *USBProviderMessage_Attach:
 			attach := body.Attach
 			deviceID := attach.GetDescriptor_().GetDeviceId()
-			device, addErr := addUSBDevice(sessionCtx, serviceManager, send, attach)
+			device, addErr := stream.addDevice(ctx, serviceManager, attach)
 			if addErr != nil {
-				_ = send(&USBServerMessage{Message: &USBServerMessage_Error{Error: &USBError{
+				_ = stream.send(ctx, &USBServerMessage{Message: &USBServerMessage_Error{Error: &USBError{
 					DeviceId: deviceID,
 					Message:  addErr.Error(),
 				}}})
 				continue
 			}
-			devicesAccess.Lock()
 			previous, replaced := devices[deviceID]
 			devices[deviceID] = device
-			devicesAccess.Unlock()
 			if replaced {
 				previous.close()
 			}
-			_ = send(&USBServerMessage{Message: &USBServerMessage_Ready{Ready: &USBDeviceReady{
+			_ = stream.send(ctx, &USBServerMessage{Message: &USBServerMessage_Ready{Ready: &USBDeviceReady{
 				DeviceId: deviceID,
 				BusId:    device.busID,
 			}}})
 		case *USBProviderMessage_Detach:
 			deviceID := body.Detach.GetDeviceId()
-			devicesAccess.Lock()
 			device, found := devices[deviceID]
 			if found {
 				delete(devices, deviceID)
-			}
-			devicesAccess.Unlock()
-			if found {
 				device.close()
 			}
 		case *USBProviderMessage_UrbResponse:
 			response := body.UrbResponse
-			devicesAccess.Lock()
 			device, found := devices[response.GetDeviceId()]
-			devicesAccess.Unlock()
 			if found {
 				device.deliver(response)
 			}
@@ -202,7 +198,7 @@ func usbSharedDevicesToProto(devices []usbip.ControlDeviceInfo) []*USBSharedDevi
 	return out
 }
 
-func addUSBDevice(ctx context.Context, serviceManager adapter.ServiceManager, send func(*USBServerMessage) error, attach *USBDeviceAttach) (*usbProvidedDevice, error) {
+func (s *usbProviderStream) addDevice(ctx context.Context, serviceManager adapter.ServiceManager, attach *USBDeviceAttach) (*usbProvidedDevice, error) {
 	serverService, found := serviceManager.Get(attach.GetServerTag())
 	if !found {
 		return nil, E.New("usbip-server not found: ", attach.GetServerTag())
@@ -215,16 +211,19 @@ func addUSBDevice(ctx context.Context, serviceManager adapter.ServiceManager, se
 	if descriptor == nil {
 		return nil, E.New("missing device descriptor")
 	}
+	deviceCtx, cancel := context.WithCancel(ctx)
 	device := &usbProvidedDevice{
 		deviceID: descriptor.GetDeviceId(),
 		provider: provider,
-		send:     send,
-		ctx:      ctx,
+		stream:   s,
+		ctx:      deviceCtx,
+		cancel:   cancel,
 		pending:  make(map[uint64]chan *USBURBResponse),
 	}
 	entry := usbDeviceEntryFromDescriptor(descriptor)
 	busID, err := provider.AddDevice(usbip.ProvidedDeviceInfo{Entry: entry}, device)
 	if err != nil {
+		cancel()
 		return nil, err
 	}
 	device.busID = busID
@@ -262,20 +261,19 @@ type usbProvidedDevice struct {
 	deviceID string
 	busID    string
 	provider adapter.USBIPDynamicServer
-	send     func(*USBServerMessage) error
+	stream   *usbProviderStream
 	ctx      context.Context
+	cancel   context.CancelFunc
 
-	seq     atomic.Uint64
 	access  sync.Mutex
 	pending map[uint64]chan *USBURBResponse
-	closed  bool
 }
 
 func (d *usbProvidedDevice) Submit(request usbip.URBRequest) usbip.URBResponse {
-	seq := d.seq.Add(1)
+	seq := d.stream.seq.Add(1)
 	responseChan := make(chan *USBURBResponse, 1)
 	d.access.Lock()
-	if d.closed {
+	if d.ctx.Err() != nil {
 		d.access.Unlock()
 		return usbip.URBResponse{Error: E.New("device detached")}
 	}
@@ -304,7 +302,7 @@ func (d *usbProvidedDevice) Submit(request usbip.URBRequest) usbip.URBResponse {
 	if !directionIn {
 		message.OutData = request.Buffer
 	}
-	sendErr := d.send(&USBServerMessage{Message: &USBServerMessage_UrbRequest{UrbRequest: message}})
+	sendErr := d.stream.send(d.ctx, &USBServerMessage{Message: &USBServerMessage_UrbRequest{UrbRequest: message}})
 	if sendErr != nil {
 		return usbip.URBResponse{Error: sendErr}
 	}
@@ -325,7 +323,7 @@ func (d *usbProvidedDevice) Submit(request usbip.URBRequest) usbip.URBResponse {
 }
 
 func (d *usbProvidedDevice) AbortEndpoint(endpoint uint8) error {
-	return d.send(&USBServerMessage{Message: &USBServerMessage_Abort{Abort: &USBEndpointAbort{
+	return d.stream.send(d.ctx, &USBServerMessage{Message: &USBServerMessage_Abort{Abort: &USBEndpointAbort{
 		DeviceId: d.deviceID,
 		Endpoint: uint32(endpoint),
 	}}})
@@ -345,13 +343,7 @@ func (d *usbProvidedDevice) deliver(response *USBURBResponse) {
 }
 
 func (d *usbProvidedDevice) close() {
-	d.access.Lock()
-	if d.closed {
-		d.access.Unlock()
-		return
-	}
-	d.closed = true
-	d.access.Unlock()
+	d.cancel()
 	if d.busID != "" {
 		d.provider.RemoveDevice(d.busID)
 	}
