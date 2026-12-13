@@ -8,6 +8,7 @@ import (
 	"crypto/x509/pkix"
 	"encoding/pem"
 	"math/big"
+	"net"
 	"time"
 )
 
@@ -45,7 +46,11 @@ func GenerateCertificate(parent *x509.Certificate, parentKey any, timeFunc func(
 		Subject: pkix.Name{
 			CommonName: serverName,
 		},
-		DNSNames: []string{serverName},
+	}
+	if ip := net.ParseIP(serverName); ip != nil {
+		template.IPAddresses = []net.IP{ip}
+	} else {
+		template.DNSNames = []string{serverName}
 	}
 	if parent == nil {
 		parent = template
