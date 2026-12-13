@@ -11,7 +11,10 @@ import (
 	"net"
 	"os"
 	"slices"
+	"strconv"
+	"strings"
 	"sync"
+	"syscall"
 
 	"github.com/sagernet/sing-box/dns"
 	dnsTransport "github.com/sagernet/sing-box/dns/transport"
@@ -86,6 +89,15 @@ const (
 	mdnsResponderMaxReplyLength = 1 << 20
 )
 
+// Before Darwin 22, shared queries require a separate SCM_RIGHTS error socket.
+// A standalone query returns its status on the query socket itself.
+var mdnsResponderSupportsNoErrorSocket = func() bool {
+	release, _ := syscall.Sysctl("kern.osrelease")
+	major, _, _ := strings.Cut(release, ".")
+	version, _ := strconv.Atoi(major)
+	return version >= 22
+}()
+
 type systemResolver struct {
 	initOnce    sync.Once
 	connection  *dnsTransport.ConnPool[net.Conn]
@@ -101,7 +113,6 @@ type systemPendingQuery struct {
 	qclass         uint16
 	answers        []mDNS.RR
 	hasFinalAnswer bool
-	ready          bool
 	callback       func(response *mDNS.Msg, err error)
 	stopContext    func() bool
 	stopConn       func() bool
@@ -113,9 +124,13 @@ type systemCompletion struct {
 }
 
 func (r *systemResolver) init() {
-	r.queries = make(map[uint64]*systemPendingQuery)
+	mode := dnsTransport.ConnPoolOrdered
+	if mdnsResponderSupportsNoErrorSocket {
+		mode = dnsTransport.ConnPoolSingle
+		r.queries = make(map[uint64]*systemPendingQuery)
+	}
 	r.connection = dnsTransport.NewConnPool(dnsTransport.ConnPoolOptions[net.Conn]{
-		Mode: dnsTransport.ConnPoolSingle,
+		Mode: mode,
 		IsAlive: func(conn net.Conn) bool {
 			return conn != nil
 		},
@@ -137,6 +152,12 @@ func (r *systemResolver) reset() {
 
 func (r *systemResolver) exchangeAsync(ctx context.Context, interfaceIndex uint32, name string, qtype uint16, qclass uint16, callback func(response *mDNS.Msg, err error)) {
 	r.initOnce.Do(r.init)
+	if !mdnsResponderSupportsNoErrorSocket {
+		go func() {
+			callback(r.exchangeSingle(ctx, interfaceIndex, name, qtype, qclass))
+		}()
+		return
+	}
 	for firstAttempt := true; ; firstAttempt = false {
 		conn, connCtx, created, err := r.connection.AcquireShared(ctx, r.dial)
 		if err != nil {
@@ -164,6 +185,47 @@ func (r *systemResolver) exchangeAsync(ctx context.Context, interfaceIndex uint3
 	}
 }
 
+func (r *systemResolver) exchangeSingle(ctx context.Context, interfaceIndex uint32, name string, qtype uint16, qclass uint16) (*mDNS.Msg, error) {
+	conn, _, err := r.connection.Acquire(ctx, r.dial)
+	if err != nil {
+		return nil, err
+	}
+	defer r.connection.Release(conn, false)
+	stopCancel := context.AfterFunc(ctx, func() {
+		conn.Close()
+	})
+	defer stopCancel()
+
+	status, err := writeResponderRequest(conn, buildQueryRequest(0, interfaceIndex, name, qtype, qclass))
+	if err != nil {
+		return nil, contextError(ctx, err)
+	}
+	if status != mdnsResponderErrNoError {
+		return nil, darwinResolverError(name, status)
+	}
+	pending := systemPendingQuery{name: name, qtype: qtype, qclass: qclass}
+	for {
+		operation, _, data, err := readResponderReply(conn)
+		if err != nil {
+			return nil, contextError(ctx, err)
+		}
+		if operation != mdnsResponderQueryReply {
+			return nil, E.New("unexpected mDNSResponder reply op ", operation)
+		}
+		reply, err := parseResponderReply(data)
+		if err != nil {
+			return nil, err
+		}
+		done, err := pending.handleReply(reply)
+		if err != nil {
+			return nil, err
+		}
+		if done {
+			return pending.response(), nil
+		}
+	}
+}
+
 func (r *systemResolver) dial(ctx context.Context) (net.Conn, error) {
 	socketPath := cmp.Or(os.Getenv(mdnsResponderSocketEnv), mdnsResponderSocketPath)
 	var dialer net.Dialer
@@ -171,33 +233,37 @@ func (r *systemResolver) dial(ctx context.Context) (net.Conn, error) {
 	if err != nil {
 		return nil, E.Cause(err, "connect mDNSResponder")
 	}
+	if !mdnsResponderSupportsNoErrorSocket {
+		return conn, nil
+	}
 	stopCancel := context.AfterFunc(ctx, func() {
 		conn.Close()
 	})
-	err = writeConnectionRequest(conn)
+	request := appendResponderHeader(make([]byte, 0, mdnsResponderHeaderLength), mdnsResponderConnectionRequest, 0, 0, 0)
+	status, err := writeResponderRequest(conn, request)
 	stopCancel()
 	if err != nil {
 		conn.Close()
 		return nil, contextError(ctx, err)
 	}
+	if status != mdnsResponderErrNoError {
+		conn.Close()
+		return nil, E.New("mDNSResponder connection request failed: error ", status)
+	}
 	return conn, nil
 }
 
-func writeConnectionRequest(conn net.Conn) error {
-	_, err := conn.Write(appendResponderHeader(make([]byte, 0, mdnsResponderHeaderLength), mdnsResponderConnectionRequest, 0, 0, 0))
+func writeResponderRequest(conn net.Conn, request []byte) (int32, error) {
+	_, err := conn.Write(request)
 	if err != nil {
-		return E.Cause(err, "write mDNSResponder connection request")
+		return 0, E.Cause(err, "write mDNSResponder request")
 	}
 	var status [4]byte
 	_, err = io.ReadFull(conn, status[:])
 	if err != nil {
-		return E.Cause(err, "read mDNSResponder connection status")
+		return 0, E.Cause(err, "read mDNSResponder status")
 	}
-	statusCode := int32(binary.BigEndian.Uint32(status[:]))
-	if statusCode != mdnsResponderErrNoError {
-		return E.New("mDNSResponder connection request failed: error ", statusCode)
-	}
-	return nil
+	return int32(binary.BigEndian.Uint32(status[:])), nil
 }
 
 func (r *systemResolver) register(ctx context.Context, connCtx context.Context, conn net.Conn, name string, qtype uint16, qclass uint16, callback func(response *mDNS.Msg, err error)) uint64 {
@@ -266,10 +332,14 @@ func (r *systemResolver) finish(pending *systemPendingQuery, err error) {
 		pending.callback(nil, err)
 		return
 	}
-	pending.callback(&mDNS.Msg{
+	pending.callback(pending.response(), nil)
+}
+
+func (pending *systemPendingQuery) response() *mDNS.Msg {
+	return &mDNS.Msg{
 		Question: []mDNS.Question{{Name: mDNS.Fqdn(pending.name), Qtype: pending.qtype, Qclass: pending.qclass}},
 		Answer:   pending.answers,
-	}, nil)
+	}
 }
 
 func (r *systemResolver) recvLoop(conn net.Conn) {
@@ -295,6 +365,25 @@ func (r *systemResolver) recvLoop(conn net.Conn) {
 	}
 }
 
+func (pending *systemPendingQuery) handleReply(reply mdnsResponderReply) (bool, error) {
+	if reply.errorCode != mdnsResponderErrNoError {
+		if len(pending.answers) > 0 {
+			return true, nil
+		}
+		return true, darwinResolverError(pending.name, reply.errorCode)
+	}
+	if reply.flags&mdnsResponderFlagAdd != 0 && len(reply.rdata) > 0 {
+		record, err := buildResourceRecord(reply)
+		if err == nil {
+			pending.answers = append(pending.answers, record)
+			if record.Header().Rrtype == pending.qtype {
+				pending.hasFinalAnswer = true
+			}
+		}
+	}
+	return pending.hasFinalAnswer && reply.flags&mdnsResponderFlagMoreComing == 0, nil
+}
+
 // On a shared connection MoreComing applies collectively to all operations
 // (dns_sd.h "Collective kDNSServiceFlagsMoreComing flag"): the daemon sets it
 // whenever another reply, for any query, is queued behind this one. A reply
@@ -305,26 +394,9 @@ func (r *systemResolver) handleQueryReply(queryId uint64, reply mdnsResponderRep
 	r.queryAccess.Lock()
 	pending, loaded := r.queries[queryId]
 	if loaded {
-		if reply.errorCode != mdnsResponderErrNoError {
+		if done, err := pending.handleReply(reply); done {
 			delete(r.queries, queryId)
-			if len(pending.answers) > 0 {
-				completions = append(completions, systemCompletion{pending: pending})
-			} else {
-				completions = append(completions, systemCompletion{pending: pending, err: darwinResolverError(pending.name, reply.errorCode)})
-			}
-		} else {
-			if reply.flags&mdnsResponderFlagAdd != 0 && len(reply.rdata) > 0 {
-				record, buildErr := buildResourceRecord(reply)
-				if buildErr == nil {
-					pending.answers = append(pending.answers, record)
-					if record.Header().Rrtype == pending.qtype {
-						pending.hasFinalAnswer = true
-					}
-				}
-			}
-			if pending.hasFinalAnswer && reply.rrtype == pending.qtype {
-				pending.ready = true
-			}
+			completions = append(completions, systemCompletion{pending: pending, err: err})
 		}
 	}
 	if reply.flags&mdnsResponderFlagMoreComing == 0 {
@@ -355,7 +427,7 @@ func (r *systemResolver) completeQueryError(queryId uint64, flags uint32, errorC
 
 func (r *systemResolver) collectReadyLocked(completions []systemCompletion) []systemCompletion {
 	for queryId, pending := range r.queries {
-		if pending.ready {
+		if pending.hasFinalAnswer {
 			delete(r.queries, queryId)
 			completions = append(completions, systemCompletion{pending: pending})
 		}
@@ -376,8 +448,14 @@ func appendResponderHeader(buffer []byte, operation uint32, dataLength int, clie
 func buildQueryRequest(queryId uint64, interfaceIndex uint32, name string, qtype uint16, qclass uint16) []byte {
 	payloadLength := 4 + 4 + len(name) + 1 + 2 + 2
 	message := make([]byte, 0, mdnsResponderHeaderLength+payloadLength)
-	message = appendResponderHeader(message, mdnsResponderQueryRequest, payloadLength, queryId, mdnsResponderIPCFlagNoErrorSocket)
-	message = binary.BigEndian.AppendUint32(message, mdnsResponderFlagShareConnection|mdnsResponderFlagReturnIntermediates|mdnsResponderFlagTimeout)
+	var ipcFlags uint32
+	flags := uint32(mdnsResponderFlagReturnIntermediates | mdnsResponderFlagTimeout)
+	if queryId != 0 {
+		ipcFlags = mdnsResponderIPCFlagNoErrorSocket
+		flags |= mdnsResponderFlagShareConnection
+	}
+	message = appendResponderHeader(message, mdnsResponderQueryRequest, payloadLength, queryId, ipcFlags)
+	message = binary.BigEndian.AppendUint32(message, flags)
 	message = binary.BigEndian.AppendUint32(message, interfaceIndex)
 	message = append(message, name...)
 	message = append(message, 0)
