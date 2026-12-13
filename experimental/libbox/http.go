@@ -55,7 +55,7 @@ type HTTPRequest interface {
 }
 
 type HTTPResponse interface {
-	GetContent() (*StringBox, error)
+	GetContent() (string, error)
 	WriteTo(path string) error
 	WriteToWithProgress(path string, handler HTTPResponseWriteToProgressHandler) error
 }
@@ -249,15 +249,15 @@ func (h *httpResponse) errorString() string {
 	return fmt.Sprint("HTTP ", h.Status, ": ", content)
 }
 
-func (h *httpResponse) GetContent() (*StringBox, error) {
+func (h *httpResponse) GetContent() (string, error) {
 	h.getContentOnce.Do(func() {
 		defer h.Body.Close()
 		h.content, h.contentError = io.ReadAll(h.Body)
 	})
 	if h.contentError != nil {
-		return nil, h.contentError
+		return "", h.contentError
 	}
-	return wrapString(string(h.content)), nil
+	return string(h.content), nil
 }
 
 func (h *httpResponse) WriteTo(path string) error {

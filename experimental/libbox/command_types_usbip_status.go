@@ -3,30 +3,12 @@ package libbox
 import "github.com/sagernet/sing-box/daemon"
 
 type USBIPServerStatusUpdate struct {
-	servers []*USBIPServerStatus
-}
-
-func (u *USBIPServerStatusUpdate) Servers() USBIPServerStatusIterator {
-	return newIterator(u.servers)
-}
-
-type USBIPServerStatusIterator interface {
-	Next() *USBIPServerStatus
-	HasNext() bool
+	Servers []USBIPServerStatus
 }
 
 type USBIPServerStatus struct {
 	ServerTag string
-	devices   []*USBSharedDevice
-}
-
-func (s *USBIPServerStatus) Devices() USBSharedDeviceIterator {
-	return newIterator(s.devices)
-}
-
-type USBSharedDeviceIterator interface {
-	Next() *USBSharedDevice
-	HasNext() bool
+	Devices   []USBSharedDevice
 }
 
 const (
@@ -62,16 +44,7 @@ type USBSharedDevice struct {
 	NumConfigurations  int32
 	Serial             string
 	Product            string
-	interfaces         []*USBSharedDeviceInterface
-}
-
-func (d *USBSharedDevice) Interfaces() USBSharedDeviceInterfaceIterator {
-	return newIterator(d.interfaces)
-}
-
-type USBSharedDeviceInterfaceIterator interface {
-	Next() *USBSharedDeviceInterface
-	HasNext() bool
+	Interfaces         []USBSharedDeviceInterface
 }
 
 type USBSharedDeviceInterface struct {
@@ -81,7 +54,7 @@ type USBSharedDeviceInterface struct {
 }
 
 type USBIPServerStatusHandler interface {
-	OnStatusUpdate(status *USBIPServerStatusUpdate)
+	OnStatusUpdate(status USBIPServerStatusUpdate)
 	OnError(message string)
 }
 
@@ -89,36 +62,36 @@ type USBIPServerStatusSubscription struct {
 	streamSession
 }
 
-func usbipServerStatusUpdateFromGRPC(update *daemon.USBIPServerStatusUpdate) *USBIPServerStatusUpdate {
-	servers := make([]*USBIPServerStatus, len(update.Servers))
+func usbipServerStatusUpdateFromGRPC(update *daemon.USBIPServerStatusUpdate) USBIPServerStatusUpdate {
+	servers := make([]USBIPServerStatus, len(update.Servers))
 	for i, server := range update.Servers {
 		servers[i] = usbipServerStatusFromGRPC(server)
 	}
-	return &USBIPServerStatusUpdate{servers: servers}
+	return USBIPServerStatusUpdate{Servers: servers}
 }
 
-func usbipServerStatusFromGRPC(status *daemon.USBIPServerStatus) *USBIPServerStatus {
-	devices := make([]*USBSharedDevice, len(status.Devices))
+func usbipServerStatusFromGRPC(status *daemon.USBIPServerStatus) USBIPServerStatus {
+	devices := make([]USBSharedDevice, len(status.Devices))
 	for i, device := range status.Devices {
 		devices[i] = usbSharedDeviceFromGRPC(device)
 	}
-	return &USBIPServerStatus{
+	return USBIPServerStatus{
 		ServerTag: status.GetServerTag(),
-		devices:   devices,
+		Devices:   devices,
 	}
 }
 
-func usbSharedDeviceFromGRPC(device *daemon.USBSharedDevice) *USBSharedDevice {
+func usbSharedDeviceFromGRPC(device *daemon.USBSharedDevice) USBSharedDevice {
 	descriptor := device.GetDescriptor_()
-	interfaces := make([]*USBSharedDeviceInterface, len(descriptor.GetInterfaces()))
+	interfaces := make([]USBSharedDeviceInterface, len(descriptor.GetInterfaces()))
 	for i, deviceInterface := range descriptor.GetInterfaces() {
-		interfaces[i] = &USBSharedDeviceInterface{
+		interfaces[i] = USBSharedDeviceInterface{
 			InterfaceClass:    int32(deviceInterface.GetInterfaceClass()),
 			InterfaceSubClass: int32(deviceInterface.GetInterfaceSubClass()),
 			InterfaceProtocol: int32(deviceInterface.GetInterfaceProtocol()),
 		}
 	}
-	return &USBSharedDevice{
+	return USBSharedDevice{
 		BusID:              device.GetBusId(),
 		StableID:           device.GetStableId(),
 		Backend:            int32(device.GetBackend()),
@@ -137,6 +110,6 @@ func usbSharedDeviceFromGRPC(device *daemon.USBSharedDevice) *USBSharedDevice {
 		NumConfigurations:  int32(descriptor.GetNumConfigurations()),
 		Serial:             descriptor.GetSerial(),
 		Product:            descriptor.GetProduct(),
-		interfaces:         interfaces,
+		Interfaces:         interfaces,
 	}
 }

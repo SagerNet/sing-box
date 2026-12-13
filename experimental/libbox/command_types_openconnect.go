@@ -8,96 +8,54 @@ import (
 )
 
 type OpenConnectStatusUpdate struct {
-	endpoints []*OpenConnectEndpointStatus
-}
-
-func (u *OpenConnectStatusUpdate) Endpoints() OpenConnectEndpointStatusIterator {
-	return newIterator(u.endpoints)
-}
-
-type OpenConnectEndpointStatusIterator interface {
-	Next() *OpenConnectEndpointStatus
-	HasNext() bool
+	Endpoints []OpenConnectEndpointStatus
 }
 
 type OpenConnectEndpointStatus struct {
-	EndpointTag   string
-	State         string
-	StateText     string
-	AuthChallenge *OpenConnectAuthChallenge
-	Error         string
-	TunnelInfo    *OpenConnectTunnelInfo
+	EndpointTag      string
+	State            string
+	StateText        string
+	HasAuthChallenge bool
+	AuthChallenge    OpenConnectAuthChallenge
+	Error            string
+	HasTunnelInfo    bool
+	TunnelInfo       OpenConnectTunnelInfo
 }
 
 type OpenConnectTunnelInfo struct {
 	Server         string
 	Flavor         string
 	Transport      string
-	ipv4           []string
-	ipv6           []string
-	dns            []string
+	IPv4           []string
+	IPv6           []string
+	DNS            []string
 	MTU            int32
 	ConnectedSince int64
 }
 
-func (i *OpenConnectTunnelInfo) IPv4() StringIterator {
-	return newIterator(i.ipv4)
-}
-
-func (i *OpenConnectTunnelInfo) IPv6() StringIterator {
-	return newIterator(i.ipv6)
-}
-
-func (i *OpenConnectTunnelInfo) DNS() StringIterator {
-	return newIterator(i.dns)
-}
-
 type OpenConnectAuthChallenge struct {
-	ID      string
-	Banner  string
-	Message string
-	Error   string
-	Form    *OpenConnectAuthForm
-	Browser *OpenConnectBrowserRequest
+	ID         string
+	Banner     string
+	Message    string
+	Error      string
+	HasForm    bool
+	Form       OpenConnectAuthForm
+	HasBrowser bool
+	Browser    OpenConnectBrowserRequest
 }
 
 type OpenConnectAuthForm struct {
-	fields []*OpenConnectAuthFormField
-}
-
-func (f *OpenConnectAuthForm) Fields() OpenConnectAuthFormFieldIterator {
-	return newIterator(f.fields)
+	Fields []OpenConnectAuthFormField
 }
 
 type OpenConnectBrowserRequest struct {
 	URL                 string
 	FinalURL            string
 	CacheID             string
-	cookieNames         []string
-	earlyCookieNames    []string
-	headerNames         []string
-	callbackURLPrefixes []string
-}
-
-func (r *OpenConnectBrowserRequest) CookieNames() StringIterator {
-	return newIterator(r.cookieNames)
-}
-
-func (r *OpenConnectBrowserRequest) EarlyCookieNames() StringIterator {
-	return newIterator(r.earlyCookieNames)
-}
-
-func (r *OpenConnectBrowserRequest) HeaderNames() StringIterator {
-	return newIterator(r.headerNames)
-}
-
-func (r *OpenConnectBrowserRequest) CallbackURLPrefixes() StringIterator {
-	return newIterator(r.callbackURLPrefixes)
-}
-
-type OpenConnectAuthFormFieldIterator interface {
-	Next() *OpenConnectAuthFormField
-	HasNext() bool
+	CookieNames         []string
+	EarlyCookieNames    []string
+	HeaderNames         []string
+	CallbackURLPrefixes []string
 }
 
 type OpenConnectAuthFormField struct {
@@ -106,16 +64,7 @@ type OpenConnectAuthFormField struct {
 	Label         string
 	Kind          string
 	Value         string
-	options       []*OpenConnectAuthFormChoice
-}
-
-func (f *OpenConnectAuthFormField) Options() OpenConnectAuthFormChoiceIterator {
-	return newIterator(f.options)
-}
-
-type OpenConnectAuthFormChoiceIterator interface {
-	Next() *OpenConnectAuthFormChoice
-	HasNext() bool
+	Options       []OpenConnectAuthFormChoice
 }
 
 type OpenConnectAuthFormChoice struct {
@@ -183,7 +132,7 @@ func NewOpenConnectBrowserAuthResponse(result *OpenConnectBrowserResult) *OpenCo
 }
 
 type OpenConnectStatusHandler interface {
-	OnStatusUpdate(status *OpenConnectStatusUpdate)
+	OnStatusUpdate(status OpenConnectStatusUpdate)
 	OnError(message string)
 }
 
@@ -191,21 +140,21 @@ type OpenConnectStatusSubscription struct {
 	streamSession
 }
 
-func openConnectStatusUpdateFromGRPC(update *daemon.OpenConnectStatusUpdate) *OpenConnectStatusUpdate {
-	return &OpenConnectStatusUpdate{
-		endpoints: common.Map(update.Endpoints, openConnectEndpointStatusFromGRPC),
+func openConnectStatusUpdateFromGRPC(update *daemon.OpenConnectStatusUpdate) OpenConnectStatusUpdate {
+	return OpenConnectStatusUpdate{
+		Endpoints: common.Map(update.Endpoints, openConnectEndpointStatusFromGRPC),
 	}
 }
 
-func openConnectEndpointStatusFromGRPC(status *daemon.OpenConnectEndpointStatus) *OpenConnectEndpointStatus {
-	result := &OpenConnectEndpointStatus{
+func openConnectEndpointStatusFromGRPC(status *daemon.OpenConnectEndpointStatus) OpenConnectEndpointStatus {
+	result := OpenConnectEndpointStatus{
 		EndpointTag: status.EndpointTag,
 		State:       status.State,
 		StateText:   status.StateText,
 		Error:       status.Error,
 	}
 	if status.AuthChallenge != nil {
-		challenge := &OpenConnectAuthChallenge{
+		challenge := OpenConnectAuthChallenge{
 			ID:      status.AuthChallenge.Id,
 			Banner:  status.AuthChallenge.Banner,
 			Message: status.AuthChallenge.Message,
@@ -213,16 +162,17 @@ func openConnectEndpointStatusFromGRPC(status *daemon.OpenConnectEndpointStatus)
 		}
 		form := status.AuthChallenge.GetForm()
 		if form != nil {
-			challenge.Form = &OpenConnectAuthForm{
-				fields: common.Map(form.Fields, func(field *daemon.OpenConnectAuthFormField) *OpenConnectAuthFormField {
-					return &OpenConnectAuthFormField{
+			challenge.HasForm = true
+			challenge.Form = OpenConnectAuthForm{
+				Fields: common.Map(form.Fields, func(field *daemon.OpenConnectAuthFormField) OpenConnectAuthFormField {
+					return OpenConnectAuthFormField{
 						SubmissionKey: field.SubmissionKey,
 						Name:          field.Name,
 						Label:         field.Label,
 						Kind:          field.Kind,
 						Value:         field.Value,
-						options: common.Map(field.Options, func(option *daemon.OpenConnectAuthFormChoice) *OpenConnectAuthFormChoice {
-							return &OpenConnectAuthFormChoice{
+						Options: common.Map(field.Options, func(option *daemon.OpenConnectAuthFormChoice) OpenConnectAuthFormChoice {
+							return OpenConnectAuthFormChoice{
 								Value: option.Value,
 								Label: option.Label,
 							}
@@ -233,26 +183,29 @@ func openConnectEndpointStatusFromGRPC(status *daemon.OpenConnectEndpointStatus)
 		}
 		browser := status.AuthChallenge.GetBrowser()
 		if browser != nil {
-			challenge.Browser = &OpenConnectBrowserRequest{
+			challenge.HasBrowser = true
+			challenge.Browser = OpenConnectBrowserRequest{
 				URL:                 browser.Url,
 				FinalURL:            browser.FinalURL,
 				CacheID:             browser.CacheID,
-				cookieNames:         browser.CookieNames,
-				earlyCookieNames:    browser.EarlyCookieNames,
-				headerNames:         browser.HeaderNames,
-				callbackURLPrefixes: browser.CallbackURLPrefixes,
+				CookieNames:         browser.CookieNames,
+				EarlyCookieNames:    browser.EarlyCookieNames,
+				HeaderNames:         browser.HeaderNames,
+				CallbackURLPrefixes: browser.CallbackURLPrefixes,
 			}
 		}
+		result.HasAuthChallenge = true
 		result.AuthChallenge = challenge
 	}
 	if status.TunnelInfo != nil {
-		result.TunnelInfo = &OpenConnectTunnelInfo{
+		result.HasTunnelInfo = true
+		result.TunnelInfo = OpenConnectTunnelInfo{
 			Server:         status.TunnelInfo.Server,
 			Flavor:         status.TunnelInfo.Flavor,
 			Transport:      status.TunnelInfo.Transport,
-			ipv4:           status.TunnelInfo.Ipv4,
-			ipv6:           status.TunnelInfo.Ipv6,
-			dns:            status.TunnelInfo.Dns,
+			IPv4:           status.TunnelInfo.Ipv4,
+			IPv6:           status.TunnelInfo.Ipv6,
+			DNS:            status.TunnelInfo.Dns,
 			MTU:            int32(status.TunnelInfo.Mtu),
 			ConnectedSince: status.TunnelInfo.ConnectedSince,
 		}
