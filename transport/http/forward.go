@@ -19,6 +19,7 @@ import (
 
 type upstreamConn struct {
 	net.Conn
+	serverSide  net.Conn
 	reader      *std_bufio.Reader
 	limiter     *readLimiter
 	user        string
@@ -89,13 +90,18 @@ func (c *serverConn) serveForward(ctx context.Context, request *http.Request, so
 	}
 
 	upstream := c.openUpstream(ctx, source, destination)
+	var watcher bufio.ReadErrorWatcher
+	defer watcher.Stop()
 	writeDone := make(chan error, 1)
 	go func() {
 		err := request.Write(upstream)
 		if err != nil {
-			upstream.Close()
+			upstream.serverSide.Close()
 		}
 		writeDone <- err
+		if err == nil {
+			watcher.Watch(c.conn, c.reader.Reader, upstream.serverSide)
+		}
 	}()
 
 	var response *http.Response
@@ -105,6 +111,9 @@ func (c *serverConn) serveForward(ctx context.Context, request *http.Request, so
 		if err != nil {
 			c.closeUpstream()
 			writeErr := c.finishRequestWrite(writeDone)
+			if readErr := watcher.Stop(); readErr != nil {
+				return requestClose, readErr
+			}
 			err = E.Errors(upstream.closeErr(), E.Cause(err, "read upstream response"))
 			if !keepAlive || (writeErr != nil && request.Body != http.NoBody) {
 				return c.rejectAndClose(request, http.StatusBadGateway, err)
@@ -135,6 +144,7 @@ func (c *serverConn) serveForward(ctx context.Context, request *http.Request, so
 			c.finishRequestWrite(writeDone)
 			return requestClose, E.New("unexpected 101 response")
 		}
+		watcher.Stop()
 		return c.relayUpgrade(ctx, response, writeDone)
 	}
 
