@@ -20,7 +20,7 @@ func SubscribeNeighborTable(listener NeighborUpdateListener) (*NeighborSubscript
 	if err != nil {
 		return nil, err
 	}
-	listener.UpdateNeighborTable(tableToIterator(table))
+	listener.UpdateNeighborTable(tableToEntries(table))
 	subscription := &NeighborSubscription{
 		done: make(chan struct{}),
 	}
@@ -59,7 +59,7 @@ func (s *NeighborSubscription) loop(listener NeighborUpdateListener, connection 
 				}
 				connection.Close()
 				connection, table = newConnection, newTable
-				listener.UpdateNeighborTable(tableToIterator(table))
+				listener.UpdateNeighborTable(tableToEntries(table))
 			}
 			continue
 		}
@@ -83,7 +83,7 @@ func (s *NeighborSubscription) loop(listener NeighborUpdateListener, connection 
 			}
 		}
 		if changed {
-			listener.UpdateNeighborTable(tableToIterator(table))
+			listener.UpdateNeighborTable(tableToEntries(table))
 		}
 	}
 }

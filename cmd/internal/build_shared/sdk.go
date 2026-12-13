@@ -1,7 +1,6 @@
 package build_shared
 
 import (
-	"go/build"
 	"os"
 	"path/filepath"
 	"runtime"
@@ -87,20 +86,4 @@ func findNDK() bool {
 		}
 	}
 	return false
-}
-
-var GoBinPath string
-
-func FindMobile() {
-	goBin := filepath.Join(build.Default.GOPATH, "bin")
-	if runtime.GOOS == "windows" {
-		if !rw.IsFile(filepath.Join(goBin, "gobind.exe")) {
-			log.Fatal("missing gomobile installation")
-		}
-	} else {
-		if !rw.IsFile(filepath.Join(goBin, "gobind")) {
-			log.Fatal("missing gomobile installation")
-		}
-	}
-	GoBinPath = goBin
 }

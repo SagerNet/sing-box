@@ -22,7 +22,7 @@ func (t *STUNTest) Start(server string, handler STUNTestHandler) {
 			Server:  server,
 			Context: t.ctx,
 			OnProgress: func(p stun.Progress) {
-				handler.OnProgress(&STUNTestProgress{
+				handler.OnProgress(STUNTestProgress{
 					Phase:        int32(p.Phase),
 					ExternalAddr: p.ExternalAddr,
 					LatencyMs:    p.LatencyMs,
@@ -35,7 +35,7 @@ func (t *STUNTest) Start(server string, handler STUNTestHandler) {
 			handler.OnError(err.Error())
 			return
 		}
-		handler.OnResult(&STUNTestResult{
+		handler.OnResult(STUNTestResult{
 			ExternalAddr:     result.ExternalAddr,
 			LatencyMs:        result.LatencyMs,
 			NATMapping:       int32(result.NATMapping),

@@ -18,7 +18,7 @@ type TailscaleSSHOptions struct {
 	Rows         int32
 	WidthPixels  int32
 	HeightPixels int32
-	HostKeys     StringIterator
+	HostKeys     []string
 	ForwardAgent bool
 }
 

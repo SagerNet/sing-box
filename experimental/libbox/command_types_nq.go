@@ -29,8 +29,8 @@ type NetworkQualityResult struct {
 }
 
 type NetworkQualityTestHandler interface {
-	OnProgress(progress *NetworkQualityProgress)
-	OnResult(result *NetworkQualityResult)
+	OnProgress(progress NetworkQualityProgress)
+	OnResult(result NetworkQualityResult)
 	OnError(message string)
 }
 
@@ -38,8 +38,8 @@ type NetworkQualityTestSession struct {
 	streamSession
 }
 
-func networkQualityProgressFromGRPC(event *daemon.NetworkQualityTestProgress) *NetworkQualityProgress {
-	return &NetworkQualityProgress{
+func networkQualityProgressFromGRPC(event *daemon.NetworkQualityTestProgress) NetworkQualityProgress {
+	return NetworkQualityProgress{
 		Phase:                    event.Phase,
 		DownloadCapacity:         event.DownloadCapacity,
 		UploadCapacity:           event.UploadCapacity,

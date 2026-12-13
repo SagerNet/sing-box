@@ -13,18 +13,18 @@ type nativeShellSession struct {
 
 func OpenNativeShellSession(
 	shell, cwd string,
-	args, environ StringIterator,
+	args, environ []string,
 	term string,
 	rows, cols, uid, gid int32,
-	groups Int32Iterator,
+	groups []int32,
 ) (ShellSession, error) {
 	sh, err := tailssh.OpenPtyShell(
 		shell,
-		iteratorToArray[string](args),
-		iteratorToArray[string](environ),
+		args,
+		environ,
 		cwd,
 		int(uid), int(gid),
-		common.Map(iteratorToArray[int32](groups), func(g int32) int { return int(g) }),
+		common.Map(groups, func(g int32) int { return int(g) }),
 		uint16(rows), uint16(cols), 0, 0,
 	)
 	if err != nil {
@@ -35,17 +35,17 @@ func OpenNativeShellSession(
 
 func OpenNativePipeSession(
 	shell, cwd string,
-	args, environ StringIterator,
+	args, environ []string,
 	uid, gid int32,
-	groups Int32Iterator,
+	groups []int32,
 ) (ShellSession, error) {
 	sh, err := tailssh.OpenSocketpairShell(
 		shell,
-		iteratorToArray[string](args),
-		iteratorToArray[string](environ),
+		args,
+		environ,
 		cwd,
 		int(uid), int(gid),
-		common.Map(iteratorToArray[int32](groups), func(g int32) int { return int(g) }),
+		common.Map(groups, func(g int32) int { return int(g) }),
 	)
 	if err != nil {
 		return nil, err
