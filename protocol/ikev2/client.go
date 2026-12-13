@@ -218,6 +218,7 @@ func (c *ClientEndpoint) handleTunnelConfiguration(event ikev2.TunnelConfigurati
 	if !c.deviceStarted || deviceConfiguration.MTU != c.deviceConfiguration.MTU || !slices.Equal(deviceConfiguration.Address, c.deviceConfiguration.Address) {
 		err = c.device.UpdateConfiguration(deviceConfiguration)
 		if err != nil {
+			c.deviceConfiguration = device.Configuration{}
 			c.stateAccess.Unlock()
 			return E.Cause(err, "update device configuration")
 		}
