@@ -12,7 +12,7 @@ MAIN_PARAMS = $(PARAMS) -tags "$(TAGS)"
 MAIN = ./cmd/sing-box
 PREFIX ?= $(shell go env GOPATH)
 
-.PHONY: test release docs build schema lib_android lib_apple
+.PHONY: test release build schema lib_android lib_apple
 
 build:
 	export GOTOOLCHAIN=local && \
@@ -38,9 +38,6 @@ install:
 
 fmt:
 	@golangci-lint fmt
-
-fmt_docs:
-	go run ./cmd/internal/format_docs
 
 lint:
 	GOOS=linux golangci-lint run ./...
@@ -263,16 +260,6 @@ lib_android:
 lib_apple: OUT ?= $(if $(wildcard ../sing-box-for-apple),../sing-box-for-apple/Frameworks,build/ffi)
 lib_apple:
 	$(BUILD_LIBBOX) --platform apple
-
-docs:
-	venv/bin/mkdocs serve
-
-publish_docs:
-	venv/bin/mkdocs gh-deploy -m "Update" --force --ignore-version --no-history
-
-docs_install:
-	python3 -m venv venv
-	source ./venv/bin/activate && pip install --force-reinstall mkdocs-material=="9.7.2" mkdocs-static-i18n=="1.2.*"
 
 clean:
 	rm -rf bin dist sing-box
