@@ -4,53 +4,96 @@ import (
 	"net/netip"
 	"sync"
 
+	E "github.com/sagernet/sing/common/exceptions"
+
 	"go4.org/netipx"
 )
 
 type addressPool struct {
 	access    sync.Mutex
 	prefix    netip.Prefix
-	reserved  netip.Addr
-	last      netip.Addr
-	next      netip.Addr
+	shared    addressCursor
+	users     map[string]*addressCursor
 	allocated map[netip.Addr]struct{}
 }
 
-func newAddressPool(address netip.Prefix) *addressPool {
+type addressCursor struct {
+	ranges []netipx.IPRange
+	index  int
+	next   netip.Addr
+}
+
+func newAddressPool(address netip.Prefix, userPools map[string][]netip.Prefix, reserved *netipx.IPSet) (*addressPool, error) {
 	prefix := address.Masked()
-	return &addressPool{
+	var builder netipx.IPSetBuilder
+	builder.AddPrefix(prefix)
+	builder.Remove(address.Addr())
+	builder.Remove(prefix.Addr())
+	if address.Addr().Is4() {
+		builder.Remove(netipx.PrefixLastIP(prefix))
+	}
+	usable, err := builder.IPSet()
+	if err != nil {
+		return nil, err
+	}
+	if len(usable.Ranges()) == 0 {
+		return nil, E.New("address ", address, " leaves no addresses to assign")
+	}
+	pool := &addressPool{
 		prefix:    prefix,
-		reserved:  address.Addr(),
-		last:      netipx.PrefixLastIP(prefix),
-		next:      prefix.Addr(),
+		users:     make(map[string]*addressCursor),
 		allocated: make(map[netip.Addr]struct{}),
 	}
-}
-
-func (p *addressPool) usable(address netip.Addr) bool {
-	if address == p.reserved || address == p.prefix.Addr() {
-		return false
+	for username, prefixes := range userPools {
+		var userBuilder netipx.IPSetBuilder
+		for _, userPrefix := range prefixes {
+			if userPrefix.Addr().Is4() != address.Addr().Is4() {
+				continue
+			}
+			if !usable.OverlapsPrefix(userPrefix) {
+				return nil, E.New("address pool ", userPrefix, " for user ", username, " has no usable addresses")
+			}
+			userBuilder.AddPrefix(userPrefix)
+		}
+		userBuilder.Intersect(usable)
+		userSet, _ := userBuilder.IPSet()
+		if ranges := userSet.Ranges(); len(ranges) > 0 {
+			pool.users[username] = &addressCursor{ranges: ranges}
+		}
 	}
-	return !address.Is4() || address != p.last
+	builder.RemoveSet(reserved)
+	shared, _ := builder.IPSet()
+	pool.shared.ranges = shared.Ranges()
+	return pool, nil
 }
 
-func (p *addressPool) allocate() (netip.Addr, bool) {
+func (p *addressPool) allocate(username string) (netip.Addr, bool) {
 	p.access.Lock()
 	defer p.access.Unlock()
-	start := p.next
+	cursor := p.users[username]
+	if cursor == nil {
+		cursor = &p.shared
+	}
+	if len(cursor.ranges) == 0 {
+		return netip.Addr{}, false
+	}
+	if !cursor.next.IsValid() {
+		cursor.next = cursor.ranges[0].From()
+	}
+	start := cursor.next
 	for {
-		candidate := p.next
-		if candidate == p.last {
-			p.next = p.prefix.Addr()
+		candidate := cursor.next
+		if candidate == cursor.ranges[cursor.index].To() {
+			cursor.index = (cursor.index + 1) % len(cursor.ranges)
+			cursor.next = cursor.ranges[cursor.index].From()
 		} else {
-			p.next = candidate.Next()
+			cursor.next = candidate.Next()
 		}
-		_, inUse := p.allocated[candidate]
-		if !inUse && p.usable(candidate) {
+		if _, inUse := p.allocated[candidate]; !inUse {
 			p.allocated[candidate] = struct{}{}
 			return candidate, true
 		}
-		if p.next == start {
+		if cursor.next == start {
 			return netip.Addr{}, false
 		}
 	}
