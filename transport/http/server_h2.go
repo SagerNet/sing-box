@@ -262,6 +262,7 @@ func newUpstreamConn(ctx context.Context, handler Handler, source M.Socksaddr, d
 	limiter := &readLimiter{reader: clientSide, remaining: -1}
 	upstream := &upstreamConn{
 		Conn:        clientSide,
+		serverSide:  serverSide,
 		reader:      std_bufio.NewReader(limiter),
 		limiter:     limiter,
 		source:      source,
