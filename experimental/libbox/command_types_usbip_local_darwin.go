@@ -9,7 +9,6 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/sagernet/sing-box/daemon"
 	"github.com/sagernet/sing-usbip"
 	E "github.com/sagernet/sing/common/exceptions"
 )
@@ -392,7 +391,7 @@ func (d *usbDarwinProvidedDevice) close(detach bool) {
 	<-d.closeFinished
 }
 
-func (d *usbDarwinProvidedDevice) sendResponse(response *USBURBResponse) {
+func (d *usbDarwinProvidedDevice) sendResponse(response USBURBResponse) {
 	err := d.session.session.SendURBResponse(response)
 	if err != nil {
 		d.manager.onSessionError(d.info.ServerTag, E.Cause(err, "send USB URB response").Error())
@@ -430,8 +429,8 @@ func usbLocalDeviceInfoFromUSBIP(info usbip.LocalDeviceInfo) USBLocalDeviceInfo 
 	}
 }
 
-func usbDeviceDescriptorFromLocalInfo(serverTag string, deviceID string, info USBLocalDeviceInfo) *USBDeviceDescriptor {
-	descriptor := &USBDeviceDescriptor{
+func usbDeviceDescriptorFromLocalInfo(serverTag string, deviceID string, info USBLocalDeviceInfo) USBDeviceDescriptor {
+	return USBDeviceDescriptor{
 		ServerTag:          serverTag,
 		DeviceID:           deviceID,
 		BusNum:             info.BusNum,
@@ -447,15 +446,8 @@ func usbDeviceDescriptorFromLocalInfo(serverTag string, deviceID string, info US
 		NumConfigurations:  info.NumConfigurations,
 		Serial:             info.Serial,
 		Product:            info.Product,
+		Interfaces:         info.Interfaces,
 	}
-	for _, deviceInterface := range info.Interfaces {
-		descriptor.interfaces = append(descriptor.interfaces, &daemon.USBInterface{
-			InterfaceClass:    uint32(deviceInterface.InterfaceClass),
-			InterfaceSubClass: uint32(deviceInterface.InterfaceSubClass),
-			InterfaceProtocol: uint32(deviceInterface.InterfaceProtocol),
-		})
-	}
-	return descriptor
 }
 
 func usbIPRequestFromLocalProvider(request USBURBRequest) usbip.URBRequest {
@@ -503,15 +495,25 @@ func usbIPRequestFromLocalProvider(request USBURBRequest) usbip.URBRequest {
 	}
 }
 
-func usbURBResponseFromUSBIP(request USBURBRequest, result usbip.URBResponse) *USBURBResponse {
+func usbURBResponseFromUSBIP(request USBURBRequest, result usbip.URBResponse) USBURBResponse {
 	if result.Error != nil {
 		return usbURBErrorResponse(request)
 	}
-	response := NewUSBURBResponse(request.DeviceID, request.Seq)
-	response.Status = result.Status
-	response.ActualLength = result.ActualLength
-	for _, packet := range result.IsoPackets {
-		response.AddIsoPacket(packet.Offset, packet.Length, packet.ActualLength, packet.Status)
+	isoPackets := make([]USBIsoPacket, len(result.IsoPackets))
+	for i, packet := range result.IsoPackets {
+		isoPackets[i] = USBIsoPacket{
+			Offset:       packet.Offset,
+			Length:       packet.Length,
+			ActualLength: packet.ActualLength,
+			Status:       packet.Status,
+		}
+	}
+	response := USBURBResponse{
+		DeviceID:     request.DeviceID,
+		Seq:          request.Seq,
+		Status:       result.Status,
+		ActualLength: result.ActualLength,
+		IsoPackets:   isoPackets,
 	}
 	if request.DirectionIn && len(result.Buffer) > 0 {
 		if request.NumberOfPackets > 0 {
@@ -527,8 +529,10 @@ func usbURBResponseFromUSBIP(request USBURBRequest, result usbip.URBResponse) *U
 	return response
 }
 
-func usbURBErrorResponse(request USBURBRequest) *USBURBResponse {
-	response := NewUSBURBResponse(request.DeviceID, request.Seq)
-	response.Status = -5
-	return response
+func usbURBErrorResponse(request USBURBRequest) USBURBResponse {
+	return USBURBResponse{
+		DeviceID: request.DeviceID,
+		Seq:      request.Seq,
+		Status:   -5,
+	}
 }
