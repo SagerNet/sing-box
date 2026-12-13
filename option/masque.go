@@ -6,7 +6,6 @@ import (
 	"reflect"
 
 	"github.com/sagernet/sing-box/schema"
-	"github.com/sagernet/sing/common/auth"
 	"github.com/sagernet/sing/common/json"
 	"github.com/sagernet/sing/common/json/badjson"
 	"github.com/sagernet/sing/common/json/badoption"
@@ -80,7 +79,7 @@ func (o MASQUEClientEndpointOptions) DescribeSchema(builder schema.Builder) (*sc
 type _MASQUEServerEndpointOptions struct {
 	ListenOptions
 	MASQUEEndpointOptions
-	Users   []auth.User             `json:"users,omitempty"`
+	Users   []VPNServerUser         `json:"users,omitempty"`
 	Version badoption.Listable[int] `json:"version,omitempty" enum:"1,2,3"`
 	InboundTLSOptionsContainer
 	Path            string                           `json:"path,omitempty"`
