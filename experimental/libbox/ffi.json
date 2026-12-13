@@ -1,0 +1,79 @@
+{
+  "version": 2,
+  "name": "Libbox",
+  "package": ".",
+  "exclude": ["OOMRecorderOptions", "PowerReportOptions"],
+  "variables": {
+    "VERSION": "unknown",
+    "OUT": "../../build/ffi"
+  },
+  "build": {
+    "tags": [
+      "with_quic", "with_wireguard", "with_utls", "with_naive_outbound",
+      "with_clash_api", "with_usbip", "with_openvpn", "with_openconnect",
+      "with_ikev2", "badlinkname", "tfogo_checklinkname0", "with_tailscale",
+      "ts_omit_logtail", "ts_omit_ssh", "ts_omit_drive", "ts_omit_taildrop",
+      "ts_omit_webclient", "ts_omit_doctor", "ts_omit_capture", "ts_omit_kube",
+      "ts_omit_aws", "ts_omit_synology", "ts_omit_bird"
+    ],
+    "ldflags": "-X github.com/sagernet/sing-box/constant.Version=${VERSION} -X runtime.godebugDefault=multipathtcp=0,tlssha1=1 -checklinkname=0",
+    "buildvcs": false,
+    "trimpath": true
+  },
+  "overrides": [
+    { "match": { "debug": false }, "ldflags_append": "-s -w -buildid=" },
+    { "match": { "debug": true }, "tags_append": ["debug"], "trimpath": false }
+  ],
+  "platforms": [
+    {
+      "id": "android-main",
+      "type": "android",
+      "min_sdk": 24,
+      "ndk_version": "28.0.13004108",
+      "lib_name": "box",
+      "java_package": "io.nekohasekai.libbox",
+      "targets": ["arm64", "amd64", "arm", "386"],
+      "output": "${OUT}/libbox.aar"
+    },
+    {
+      "id": "android-legacy",
+      "type": "android",
+      "min_sdk": 21,
+      "ndk_version": "28.0.13004108",
+      "lib_name": "box",
+      "java_package": "io.nekohasekai.libbox",
+      "targets": ["arm64", "amd64", "arm", "386"],
+      "tags_remove": ["with_naive_outbound"],
+      "output": "${OUT}/libbox-legacy.aar"
+    },
+    {
+      "type": "apple",
+      "ios_version": "15.0",
+      "macos_version": "13.0",
+      "tvos_version": "17.0",
+      "targets": [
+        "ios/arm64", "ios/simulator/arm64", "ios/simulator/amd64",
+        "tvos/arm64", "tvos/simulator/arm64", "tvos/simulator/amd64",
+        "macos/arm64", "macos/amd64"
+      ],
+      "tags_append": ["with_dhcp", "grpcnotrace"],
+      "overrides": [
+        { "match": { "os": "ios" }, "tags_append": ["with_low_memory"] },
+        { "match": { "os": "tvos" }, "tags_append": ["with_low_memory"] }
+      ],
+      "output": "${OUT}/Libbox"
+    },
+    {
+      "id": "windows",
+      "type": "csharp",
+      "targets": ["windows/amd64"],
+      "namespace": "SagerNet",
+      "entrypoint": "Libbox",
+      "tags_append": ["with_purego"],
+      "format": "nuget",
+      "package_id": "SagerNet.Libbox",
+      "version": "0.0.0-local",
+      "output": "${OUT}/nuget"
+    }
+  ]
+}

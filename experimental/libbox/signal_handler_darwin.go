@@ -113,7 +113,7 @@ func forceGoSIGTRAPHandler() {
 
 // PrepareCrashSignalHandlers captures Go's original synchronous signal handlers.
 //
-// In gomobile/c-archive embeddings, package init runs on the first Go entry.
+// In c-archive embeddings, package init runs on the first Go entry.
 // That means a native crash reporter installed before the first Go call would
 // otherwise be captured as the "Go" handler and break handler restoration on
 // SIGSEGV. Go skips SIGTRAP in c-archive mode, so install its trap trampoline

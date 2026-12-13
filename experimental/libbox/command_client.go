@@ -11,6 +11,7 @@ import (
 	"time"
 
 	"github.com/sagernet/sing-box/daemon"
+	"github.com/sagernet/sing-box/experimental/deprecated"
 	"github.com/sagernet/sing/common"
 	E "github.com/sagernet/sing/common/exceptions"
 
@@ -50,11 +51,11 @@ type CommandClientHandler interface {
 	Disconnected(message string)
 	SetDefaultLogLevel(level int32)
 	ClearLogs()
-	WriteLogs(messageList LogIterator)
-	WriteStatus(message *StatusMessage)
-	WriteGroups(message OutboundGroupIterator)
-	WriteOutbounds(message OutboundGroupItemIterator)
-	InitializeClashMode(modeList StringIterator, currentMode string)
+	WriteLogs(messageList []LogEntry)
+	WriteStatus(message StatusMessage)
+	WriteGroups(message []OutboundGroup)
+	WriteOutbounds(message []OutboundGroupItem)
+	InitializeClashMode(modeList []string, currentMode string)
 	UpdateClashMode(newMode string)
 	WriteConnectionEvents(events *ConnectionEvents)
 }
@@ -62,12 +63,6 @@ type CommandClientHandler interface {
 type LogEntry struct {
 	Level   int32
 	Message string
-}
-
-type LogIterator interface {
-	Len() int32
-	HasNext() bool
-	Next() *LogEntry
 }
 
 type XPCDialer interface {
@@ -453,14 +448,14 @@ func (c *CommandClient) handleLogStream(client daemon.StartedServiceClient, ctx 
 		if logMessage.Reset_ {
 			c.handler.ClearLogs()
 		}
-		var messages []*LogEntry
+		messages := make([]LogEntry, 0, len(logMessage.Messages))
 		for _, msg := range logMessage.Messages {
-			messages = append(messages, &LogEntry{
+			messages = append(messages, LogEntry{
 				Level:   int32(msg.Level),
 				Message: msg.Message,
 			})
 		}
-		c.handler.WriteLogs(newIterator(messages))
+		c.handler.WriteLogs(messages)
 	}
 }
 
@@ -481,7 +476,9 @@ func (c *CommandClient) handleStatusStream(client daemon.StartedServiceClient, c
 			c.handler.Disconnected(E.Cause(err, "status stream recv").Error())
 			return
 		}
-		c.handler.WriteStatus(statusMessageFromGRPC(status))
+		if status != nil {
+			c.handler.WriteStatus(statusMessageFromGRPC(status))
+		}
 	}
 }
 
@@ -498,7 +495,7 @@ func (c *CommandClient) handleGroupStream(client daemon.StartedServiceClient, ct
 			c.handler.Disconnected(E.Cause(err, "groups stream recv").Error())
 			return
 		}
-		c.handler.WriteGroups(outboundGroupIteratorFromGRPC(groups))
+		c.handler.WriteGroups(outboundGroupsFromGRPC(groups))
 	}
 }
 
@@ -513,9 +510,9 @@ func (c *CommandClient) handleClashModeStream(client daemon.StartedServiceClient
 	}
 
 	if sFixAndroidStack {
-		go c.handler.InitializeClashMode(newIterator(modeStatus.ModeList), modeStatus.CurrentMode)
+		go c.handler.InitializeClashMode(modeStatus.ModeList, modeStatus.CurrentMode)
 	} else {
-		c.handler.InitializeClashMode(newIterator(modeStatus.ModeList), modeStatus.CurrentMode)
+		c.handler.InitializeClashMode(modeStatus.ModeList, modeStatus.CurrentMode)
 	}
 
 	if len(modeStatus.ModeList) == 0 {
@@ -561,8 +558,9 @@ func (c *CommandClient) handleConnectionsStream(client daemon.StartedServiceClie
 			c.handler.Disconnected(E.Cause(err, "connections stream recv").Error())
 			return
 		}
-		libboxEvents := connectionEventsFromGRPC(events)
-		c.handler.WriteConnectionEvents(libboxEvents)
+		if events != nil {
+			c.handler.WriteConnectionEvents(&ConnectionEvents{batch: events})
+		}
 	}
 }
 
@@ -579,7 +577,7 @@ func (c *CommandClient) handleOutboundsStream(client daemon.StartedServiceClient
 			c.handler.Disconnected(E.Cause(err, "outbounds stream recv").Error())
 			return
 		}
-		c.handler.WriteOutbounds(outboundGroupItemListFromGRPC(list))
+		c.handler.WriteOutbounds(outboundGroupItemsFromGRPC(list))
 	}
 }
 
@@ -728,22 +726,31 @@ func (c *CommandClient) TriggerOOMReport() error {
 	return nil
 }
 
-func (c *CommandClient) GetDeprecatedNotes() (DeprecatedNoteIterator, error) {
-	return callWithResult(c, func(ctx context.Context, client daemon.StartedServiceClient) (DeprecatedNoteIterator, error) {
+func (c *CommandClient) GetDeprecatedNotes() ([]DeprecatedNote, error) {
+	return callWithResult(c, func(ctx context.Context, client daemon.StartedServiceClient) ([]DeprecatedNote, error) {
 		warnings, err := client.GetDeprecatedWarnings(ctx, &emptypb.Empty{})
 		if err != nil {
 			return nil, E.Cause(err, "get deprecated warnings")
 		}
-		var notes []*DeprecatedNote
+		notes := make([]DeprecatedNote, 0, len(warnings.Warnings))
 		for _, warning := range warnings.Warnings {
-			notes = append(notes, &DeprecatedNote{
+			note := deprecated.Note{
 				Description:       warning.Description,
 				DeprecatedVersion: warning.DeprecatedVersion,
 				ScheduledVersion:  warning.ScheduledVersion,
 				MigrationLink:     warning.MigrationLink,
+			}
+			notes = append(notes, DeprecatedNote{
+				Description:       note.Description,
+				DeprecatedVersion: note.DeprecatedVersion,
+				ScheduledVersion:  note.ScheduledVersion,
+				MigrationLink:     note.MigrationLink,
+				Impending:         note.Impending(),
+				Message:           note.Message(),
+				MessageWithLink:   note.MessageWithLink(),
 			})
 		}
-		return newIterator(notes), nil
+		return notes, nil
 	})
 }
 
@@ -835,7 +842,7 @@ func (c *CommandClient) StartNetworkQualityTest(configURL string, outboundTag st
 				if event.Error != "" {
 					handler.OnError(event.Error)
 				} else {
-					handler.OnResult(&NetworkQualityResult{
+					handler.OnResult(NetworkQualityResult{
 						DownloadCapacity:         event.DownloadCapacity,
 						UploadCapacity:           event.UploadCapacity,
 						DownloadRPM:              event.DownloadRPM,
@@ -908,7 +915,7 @@ func (c *CommandClient) StartSTUNTest(server string, outboundTag string, handler
 				if event.Error != "" {
 					handler.OnError(event.Error)
 				} else {
-					handler.OnResult(&STUNTestResult{
+					handler.OnResult(STUNTestResult{
 						ExternalAddr:     event.ExternalAddr,
 						LatencyMs:        event.LatencyMs,
 						NATMapping:       event.NatMapping,
@@ -1073,8 +1080,8 @@ func (c *CommandClient) SubscribeIKEv2Status(handler IKEv2StatusHandler) (*IKEv2
 	err := subscribeStatus(c, &session.streamSession, "ikev2 status", func(ctx context.Context, client daemon.StartedServiceClient) (grpc.ServerStreamingClient[daemon.IKEv2StatusUpdate], error) {
 		return client.SubscribeIKEv2Status(ctx, &emptypb.Empty{})
 	}, func(update *daemon.IKEv2StatusUpdate) {
-		handler.OnStatusUpdate(&IKEv2StatusUpdate{
-			endpoints: common.Map(update.Endpoints, ikev2EndpointStatusFromGRPC),
+		handler.OnStatusUpdate(IKEv2StatusUpdate{
+			Endpoints: common.Map(update.Endpoints, ikev2EndpointStatusFromGRPC),
 		})
 	}, handler.OnError)
 	if err != nil {
@@ -1234,7 +1241,7 @@ func (c *CommandClient) StartTailscaleSSHSession(opts *TailscaleSSHOptions, hand
 			Rows:         opts.Rows,
 			WidthPixels:  opts.WidthPixels,
 			HeightPixels: opts.HeightPixels,
-			HostKeys:     iteratorToArray[string](opts.HostKeys),
+			HostKeys:     opts.HostKeys,
 			ForwardAgent: opts.ForwardAgent,
 		}},
 	})

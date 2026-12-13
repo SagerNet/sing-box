@@ -6,12 +6,6 @@ type FDroidMirror struct {
 	Name    string
 }
 
-type FDroidMirrorIterator interface {
-	Len() int32
-	HasNext() bool
-	Next() *FDroidMirror
-}
-
 var builtinFDroidMirrors = []FDroidMirror{
 	// Official
 	{URL: "https://f-droid.org/repo", Country: "Official", Name: "f-droid.org"},
@@ -87,6 +81,6 @@ var builtinFDroidMirrors = []FDroidMirror{
 	{URL: "https://mirror.gofoss.xyz/fdroid/repo", Country: "Europe", Name: "GoFOSS"},
 }
 
-func GetFDroidMirrors() FDroidMirrorIterator {
-	return newPtrIterator(builtinFDroidMirrors)
+func GetFDroidMirrors() []FDroidMirror {
+	return builtinFDroidMirrors
 }

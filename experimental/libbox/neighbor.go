@@ -6,11 +6,6 @@ type NeighborEntry struct {
 	Hostname   string
 }
 
-type NeighborEntryIterator interface {
-	Next() *NeighborEntry
-	HasNext() bool
-}
-
 type NeighborSubscription struct {
 	done chan struct{}
 }

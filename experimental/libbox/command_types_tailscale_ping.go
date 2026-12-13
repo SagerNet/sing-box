@@ -13,7 +13,7 @@ type TailscalePingResult struct {
 }
 
 type TailscalePingHandler interface {
-	OnPingResult(result *TailscalePingResult)
+	OnPingResult(result TailscalePingResult)
 	OnError(message string)
 }
 
@@ -21,8 +21,8 @@ type TailscalePingSession struct {
 	streamSession
 }
 
-func tailscalePingResultFromGRPC(response *daemon.TailscalePingResponse) *TailscalePingResult {
-	return &TailscalePingResult{
+func tailscalePingResultFromGRPC(response *daemon.TailscalePingResponse) TailscalePingResult {
+	return TailscalePingResult{
 		LatencyMs:      response.LatencyMs,
 		IsDirect:       response.IsDirect,
 		Endpoint:       response.Endpoint,

@@ -57,40 +57,40 @@ type usbDarwinProvidedDevice struct {
 	manager       *USBLocalProviderManager
 	session       *usbDarwinLocalProviderSession
 	local         usbip.LocalDevice
-	info          *USBLocalProvidedDevice
+	info          USBLocalProvidedDevice
 	queueAccess   sync.Mutex
-	queues        map[uint8]chan *USBURBRequest
+	queues        map[uint8]chan USBURBRequest
 	closed        bool
 	closeOnce     sync.Once
 	closeFinished chan struct{}
 }
 
-func (m *USBLocalProviderManager) ListDevices() (USBLocalDeviceInfoIterator, error) {
+func (m *USBLocalProviderManager) ListDevices() ([]USBLocalDeviceInfo, error) {
 	devices, err := usbip.ListLocalDevices()
 	if err != nil {
 		return nil, err
 	}
-	out := make([]*USBLocalDeviceInfo, 0, len(devices))
+	out := make([]USBLocalDeviceInfo, 0, len(devices))
 	for i := range devices {
 		out = append(out, usbLocalDeviceInfoFromUSBIP(devices[i]))
 	}
-	return newIterator(out), nil
+	return out, nil
 }
 
-func (m *USBLocalProviderManager) Attach(serverTag string, localDeviceID string) (*USBLocalProvidedDevice, error) {
+func (m *USBLocalProviderManager) Attach(serverTag string, localDeviceID string) (USBLocalProvidedDevice, error) {
 	if serverTag == "" {
-		return nil, E.New("missing usbip-server tag")
+		return USBLocalProvidedDevice{}, E.New("missing usbip-server tag")
 	}
 	if localDeviceID == "" {
-		return nil, E.New("missing local USB device id")
+		return USBLocalProvidedDevice{}, E.New("missing local USB device id")
 	}
 	session, err := m.ensureSession(serverTag)
 	if err != nil {
-		return nil, err
+		return USBLocalProvidedDevice{}, err
 	}
 	localDevice, err := usbip.OpenLocalDevice(localDeviceID, false)
 	if err != nil {
-		return nil, err
+		return USBLocalProvidedDevice{}, err
 	}
 	deviceID := fmt.Sprintf("local-%d", m.counter.Add(1))
 	localInfo := usbLocalDeviceInfoFromUSBIP(usbip.LocalDeviceInfo{
@@ -98,7 +98,7 @@ func (m *USBLocalProviderManager) Attach(serverTag string, localDeviceID string)
 		Entry:    localDevice.Entry(),
 	})
 	descriptor := usbDeviceDescriptorFromLocalInfo(serverTag, deviceID, localInfo)
-	provided := &USBLocalProvidedDevice{
+	provided := USBLocalProvidedDevice{
 		ServerTag:     serverTag,
 		DeviceID:      deviceID,
 		LocalDeviceID: localDevice.StableID(),
@@ -111,14 +111,14 @@ func (m *USBLocalProviderManager) Attach(serverTag string, localDeviceID string)
 		session:       session,
 		local:         localDevice,
 		info:          provided,
-		queues:        make(map[uint8]chan *USBURBRequest),
+		queues:        make(map[uint8]chan USBURBRequest),
 		closeFinished: make(chan struct{}),
 	}
 	m.access.Lock()
 	if m.closed {
 		m.access.Unlock()
 		_ = localDevice.Close()
-		return nil, os.ErrClosed
+		return USBLocalProvidedDevice{}, os.ErrClosed
 	}
 	m.devices[deviceID] = device
 	m.access.Unlock()
@@ -126,7 +126,7 @@ func (m *USBLocalProviderManager) Attach(serverTag string, localDeviceID string)
 	if err != nil {
 		m.removeDevice(deviceID)
 		device.close(false)
-		return nil, err
+		return USBLocalProvidedDevice{}, err
 	}
 	return provided, nil
 }
@@ -252,7 +252,7 @@ func (m *USBLocalProviderManager) detachMissing() {
 	}
 }
 
-func (m *USBLocalProviderManager) onURBRequest(request *USBURBRequest) {
+func (m *USBLocalProviderManager) onURBRequest(request USBURBRequest) {
 	device := m.device(request.DeviceID)
 	if device == nil {
 		return
@@ -324,7 +324,7 @@ type usbDarwinLocalProviderStreamHandler struct {
 func (h *usbDarwinLocalProviderStreamHandler) OnReady(deviceID string, busID string) {
 }
 
-func (h *usbDarwinLocalProviderStreamHandler) OnURBRequest(request *USBURBRequest) {
+func (h *usbDarwinLocalProviderStreamHandler) OnURBRequest(request USBURBRequest) {
 	h.manager.onURBRequest(request)
 }
 
@@ -340,7 +340,7 @@ func (h *usbDarwinLocalProviderStreamHandler) OnError(deviceID string, message s
 	h.manager.onDeviceError(h.serverTag, deviceID, message)
 }
 
-func (d *usbDarwinProvidedDevice) submit(request *USBURBRequest) {
+func (d *usbDarwinProvidedDevice) submit(request USBURBRequest) {
 	endpoint := uint8(request.Endpoint)
 	d.queueAccess.Lock()
 	if d.closed {
@@ -350,7 +350,7 @@ func (d *usbDarwinProvidedDevice) submit(request *USBURBRequest) {
 	}
 	queue := d.queues[endpoint]
 	if queue == nil {
-		queue = make(chan *USBURBRequest, 64)
+		queue = make(chan USBURBRequest, 64)
 		d.queues[endpoint] = queue
 		go d.runQueue(queue)
 	}
@@ -363,7 +363,7 @@ func (d *usbDarwinProvidedDevice) submit(request *USBURBRequest) {
 	}
 }
 
-func (d *usbDarwinProvidedDevice) runQueue(queue <-chan *USBURBRequest) {
+func (d *usbDarwinProvidedDevice) runQueue(queue <-chan USBURBRequest) {
 	for request := range queue {
 		result := d.local.Submit(usbIPRequestFromLocalProvider(request))
 		d.sendResponse(usbURBResponseFromUSBIP(request, result))
@@ -399,17 +399,17 @@ func (d *usbDarwinProvidedDevice) sendResponse(response *USBURBResponse) {
 	}
 }
 
-func usbLocalDeviceInfoFromUSBIP(info usbip.LocalDeviceInfo) *USBLocalDeviceInfo {
+func usbLocalDeviceInfoFromUSBIP(info usbip.LocalDeviceInfo) USBLocalDeviceInfo {
 	entry := info.Entry
-	interfaces := make([]*USBSharedDeviceInterface, 0, len(entry.Interfaces))
+	interfaces := make([]USBSharedDeviceInterface, 0, len(entry.Interfaces))
 	for _, deviceInterface := range entry.Interfaces {
-		interfaces = append(interfaces, &USBSharedDeviceInterface{
+		interfaces = append(interfaces, USBSharedDeviceInterface{
 			InterfaceClass:    int32(deviceInterface.BInterfaceClass),
 			InterfaceSubClass: int32(deviceInterface.BInterfaceSubClass),
 			InterfaceProtocol: int32(deviceInterface.BInterfaceProtocol),
 		})
 	}
-	return &USBLocalDeviceInfo{
+	return USBLocalDeviceInfo{
 		StableID:           info.StableID,
 		BusID:              entry.Info.BusIDString(),
 		Backend:            int32(info.Backend),
@@ -426,11 +426,11 @@ func usbLocalDeviceInfoFromUSBIP(info usbip.LocalDeviceInfo) *USBLocalDeviceInfo
 		NumConfigurations:  int32(entry.Info.BNumConfigurations),
 		Serial:             entry.Serial,
 		Product:            entry.Product,
-		interfaces:         interfaces,
+		Interfaces:         interfaces,
 	}
 }
 
-func usbDeviceDescriptorFromLocalInfo(serverTag string, deviceID string, info *USBLocalDeviceInfo) *USBDeviceDescriptor {
+func usbDeviceDescriptorFromLocalInfo(serverTag string, deviceID string, info USBLocalDeviceInfo) *USBDeviceDescriptor {
 	descriptor := &USBDeviceDescriptor{
 		ServerTag:          serverTag,
 		DeviceID:           deviceID,
@@ -448,7 +448,7 @@ func usbDeviceDescriptorFromLocalInfo(serverTag string, deviceID string, info *U
 		Serial:             info.Serial,
 		Product:            info.Product,
 	}
-	for _, deviceInterface := range info.interfaces {
+	for _, deviceInterface := range info.Interfaces {
 		descriptor.interfaces = append(descriptor.interfaces, &daemon.USBInterface{
 			InterfaceClass:    uint32(deviceInterface.InterfaceClass),
 			InterfaceSubClass: uint32(deviceInterface.InterfaceSubClass),
@@ -458,7 +458,7 @@ func usbDeviceDescriptorFromLocalInfo(serverTag string, deviceID string, info *U
 	return descriptor
 }
 
-func usbIPRequestFromLocalProvider(request *USBURBRequest) usbip.URBRequest {
+func usbIPRequestFromLocalProvider(request USBURBRequest) usbip.URBRequest {
 	endpoint := uint8(request.Endpoint)
 	direction := usbip.USBIPDirOut
 	if request.DirectionIn {
@@ -470,12 +470,8 @@ func usbIPRequestFromLocalProvider(request *USBURBRequest) usbip.URBRequest {
 	if request.DirectionIn {
 		buffer = make([]byte, max(0, int(request.TransferBufferLength)))
 	}
-	isoPackets := make([]usbip.IsoPacketDescriptor, 0, request.IsoPacketCount())
-	for i := int32(0); i < request.IsoPacketCount(); i++ {
-		packet := request.GetIsoPacket(i)
-		if packet == nil {
-			continue
-		}
+	isoPackets := make([]usbip.IsoPacketDescriptor, 0, len(request.IsoPackets))
+	for _, packet := range request.IsoPackets {
 		isoPackets = append(isoPackets, usbip.IsoPacketDescriptor{
 			Offset:       packet.Offset,
 			Length:       packet.Length,
@@ -507,7 +503,7 @@ func usbIPRequestFromLocalProvider(request *USBURBRequest) usbip.URBRequest {
 	}
 }
 
-func usbURBResponseFromUSBIP(request *USBURBRequest, result usbip.URBResponse) *USBURBResponse {
+func usbURBResponseFromUSBIP(request USBURBRequest, result usbip.URBResponse) *USBURBResponse {
 	if result.Error != nil {
 		return usbURBErrorResponse(request)
 	}
@@ -531,7 +527,7 @@ func usbURBResponseFromUSBIP(request *USBURBRequest, result usbip.URBResponse) *
 	return response
 }
 
-func usbURBErrorResponse(request *USBURBRequest) *USBURBResponse {
+func usbURBErrorResponse(request USBURBRequest) *USBURBResponse {
 	response := NewUSBURBResponse(request.DeviceID, request.Seq)
 	response.Status = -5
 	return response

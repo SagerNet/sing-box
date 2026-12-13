@@ -194,8 +194,8 @@ func (s *CommandServer) Close() {
 
 type OverrideOptions struct {
 	AutoRedirect   bool
-	IncludePackage StringIterator
-	ExcludePackage StringIterator
+	IncludePackage []string
+	ExcludePackage []string
 }
 
 func (s *CommandServer) StartOrReloadService(configContent string, options *OverrideOptions) error {
@@ -205,8 +205,8 @@ func (s *CommandServer) StartOrReloadService(configContent string, options *Over
 	}
 	err := s.StartedService.StartOrReloadService(s.ctx, configContent, &daemon.OverrideOptions{
 		AutoRedirect:   options.AutoRedirect,
-		IncludePackage: iteratorToArray(options.IncludePackage),
-		ExcludePackage: iteratorToArray(options.ExcludePackage),
+		IncludePackage: options.IncludePackage,
+		ExcludePackage: options.ExcludePackage,
 	})
 	if err != nil {
 		return E.Cause(err, "start or reload service")

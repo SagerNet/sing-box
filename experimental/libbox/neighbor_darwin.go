@@ -26,7 +26,7 @@ func SubscribeNeighborTable(listener NeighborUpdateListener) (*NeighborSubscript
 	for _, entry := range entries {
 		table[entry.Address] = entry.MACAddress
 	}
-	listener.UpdateNeighborTable(tableToIterator(table))
+	listener.UpdateNeighborTable(tableToEntries(table))
 	routeSocket, err := unix.Socket(unix.AF_ROUTE, unix.SOCK_RAW, 0)
 	if err != nil {
 		return nil, E.Cause(err, "open route socket")
@@ -99,16 +99,16 @@ func (s *NeighborSubscription) loop(listener NeighborUpdateListener, routeSocket
 			}
 		}
 		if changed {
-			listener.UpdateNeighborTable(tableToIterator(table))
+			listener.UpdateNeighborTable(tableToEntries(table))
 		}
 	}
 }
 
-func ReadBootpdLeases() NeighborEntryIterator {
+func ReadBootpdLeases() []NeighborEntry {
 	leaseIPToMAC, ipToHostname, macToHostname := route.ReloadLeaseFiles([]string{"/var/db/dhcpd_leases"})
-	entries := make([]*NeighborEntry, 0, len(leaseIPToMAC))
+	entries := make([]NeighborEntry, 0, len(leaseIPToMAC))
 	for address, mac := range leaseIPToMAC {
-		entry := &NeighborEntry{
+		entry := NeighborEntry{
 			Address:    address.String(),
 			MacAddress: mac.String(),
 		}
@@ -119,5 +119,5 @@ func ReadBootpdLeases() NeighborEntryIterator {
 		entry.Hostname = hostname
 		entries = append(entries, entry)
 	}
-	return &neighborEntryIterator{entries}
+	return entries
 }

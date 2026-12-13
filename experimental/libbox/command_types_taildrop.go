@@ -10,16 +10,8 @@ const TaildropChunkSize = daemon.TaildropChunkSize
 
 type TaildropInbox struct {
 	EndpointTag string
-	files       []*TaildropFile
-	receiving   []*TaildropReceivingFile
-}
-
-func (i *TaildropInbox) Files() TaildropFileIterator {
-	return newIterator(i.files)
-}
-
-func (i *TaildropInbox) Receiving() TaildropReceivingFileIterator {
-	return newIterator(i.receiving)
+	Files       []TaildropFile
+	Receiving   []TaildropReceivingFile
 }
 
 type TaildropFile struct {
@@ -27,11 +19,6 @@ type TaildropFile struct {
 	Size       int64
 	SenderName string
 	ModifiedAt int64
-}
-
-type TaildropFileIterator interface {
-	Next() *TaildropFile
-	HasNext() bool
 }
 
 type TaildropReceivingFile struct {
@@ -42,13 +29,8 @@ type TaildropReceivingFile struct {
 	SenderName    string
 }
 
-type TaildropReceivingFileIterator interface {
-	Next() *TaildropReceivingFile
-	HasNext() bool
-}
-
 type TaildropInboxHandler interface {
-	OnInboxUpdate(inbox *TaildropInbox)
+	OnInboxUpdate(inbox TaildropInbox)
 	OnError(message string)
 }
 
@@ -56,10 +38,14 @@ type TaildropInboxSubscription struct {
 	streamSession
 }
 
-func taildropInboxFromGRPC(inbox *daemon.TaildropInbox) *TaildropInbox {
-	result := &TaildropInbox{EndpointTag: inbox.EndpointTag}
+func taildropInboxFromGRPC(inbox *daemon.TaildropInbox) TaildropInbox {
+	result := TaildropInbox{
+		EndpointTag: inbox.EndpointTag,
+		Files:       make([]TaildropFile, 0, len(inbox.Files)),
+		Receiving:   make([]TaildropReceivingFile, 0, len(inbox.Receiving)),
+	}
 	for _, file := range inbox.Files {
-		result.files = append(result.files, &TaildropFile{
+		result.Files = append(result.Files, TaildropFile{
 			Name:       file.Name,
 			Size:       file.Size,
 			SenderName: file.SenderName,
@@ -67,7 +53,7 @@ func taildropInboxFromGRPC(inbox *daemon.TaildropInbox) *TaildropInbox {
 		})
 	}
 	for _, file := range inbox.Receiving {
-		result.receiving = append(result.receiving, &TaildropReceivingFile{
+		result.Receiving = append(result.Receiving, TaildropReceivingFile{
 			Name:          file.Name,
 			Size:          file.Size,
 			ReceivedBytes: file.ReceivedBytes,
