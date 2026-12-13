@@ -13,21 +13,17 @@ var _ Device = (*systemStackDevice)(nil)
 
 type systemStackDevice struct {
 	*systemDevice
-	stackDevice *stackDevice
+	stackDevice  *stackDevice
+	stackStarted bool
 }
 
 func newSystemStackDevice(options Options) (*systemStackDevice, error) {
-	system, err := newSystemDevice(options)
-	if err != nil {
-		return nil, err
-	}
 	stackDevice, err := newStackDevice(options)
 	if err != nil {
-		system.Close()
 		return nil, err
 	}
 	return &systemStackDevice{
-		systemDevice: system,
+		systemDevice: newSystemDevice(options),
 		stackDevice:  stackDevice,
 	}, nil
 }
@@ -38,12 +34,14 @@ func (d *systemStackDevice) SetPacketWriter(writer PacketWriter) {
 }
 
 func (d *systemStackDevice) Start() error {
-	err := d.stackDevice.Start()
-	if err != nil {
-		return err
+	if !d.stackStarted {
+		err := d.stackDevice.Start()
+		if err != nil {
+			return err
+		}
+		d.stackStarted = true
 	}
-	err = d.systemDevice.Start()
-	return err
+	return d.systemDevice.Start()
 }
 
 func (d *systemStackDevice) UpdateConfiguration(configuration Configuration) error {
