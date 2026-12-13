@@ -22,6 +22,7 @@ import (
 	"github.com/sagernet/gvisor/pkg/tcpip/transport/udp"
 	"github.com/sagernet/sing-box/common/interrupt"
 	"github.com/sagernet/sing-tun"
+	"github.com/sagernet/sing/common/auth"
 	"github.com/sagernet/sing/common/buf"
 	E "github.com/sagernet/sing/common/exceptions"
 	M "github.com/sagernet/sing/common/metadata"
@@ -40,6 +41,7 @@ type stackDevice struct {
 	inet6Address    netip.Addr
 	inet4UDP        interrupt.Group
 	inet6UDP        interrupt.Group
+	userMarks       map[string]uint32
 	udpForwarder    *tun.UDPForwarder
 	icmpForwarder   *tun.ICMPForwarder
 	logRouteOptions bool
@@ -71,7 +73,28 @@ func newStackDevice(options DeviceOptions) (*stackDevice, error) {
 		return nil, err
 	}
 	if options.Handler != nil {
-		ipStack.SetTransportProtocolHandler(tcp.ProtocolNumber, tun.NewTCPForwarder(options.Context, ipStack, options.Handler).HandlePacket)
+		var users []tun.GVisorUser
+		if len(options.Users) == 0 {
+			ipStack.SetTransportProtocolHandler(tcp.ProtocolNumber, tun.NewTCPForwarder(options.Context, ipStack, options.Handler).HandlePacket)
+		} else {
+			userHandler := options.Handler.(tun.UserHandler)
+			users = make([]tun.GVisorUser, len(options.Users)+1)
+			device.userMarks = make(map[string]uint32, len(options.Users))
+			tcpForwarders := make([]*tun.TCPForwarder, len(users))
+			for i := range users {
+				var name string
+				if i > 0 {
+					name = options.Users[i-1]
+					device.userMarks[name] = uint32(i)
+				}
+				ctx := auth.ContextWithUser(options.Context, name)
+				users[i] = tun.GVisorUser{UserHandler: userHandler, Name: name, Context: ctx}
+				tcpForwarders[i] = tun.NewTCPForwarder(ctx, ipStack, &users[i])
+			}
+			ipStack.SetTransportProtocolHandler(tcp.ProtocolNumber, func(id stack.TransportEndpointID, pkt *stack.PacketBuffer) bool {
+				return tcpForwarders[pkt.Mark].HandlePacket(id, pkt)
+			})
+		}
 		udpForwarder := tun.NewUDPForwarder(options.Context, ipStack, options.Handler, tun.UDPNatOptions{
 			Timeout:          options.UDPTimeout,
 			Shared:           true,
@@ -81,9 +104,11 @@ func newStackDevice(options DeviceOptions) (*stackDevice, error) {
 			InterfaceFinder:  options.InterfaceFinder,
 			ExcludeInterface: options.ExcludeInterface,
 		})
+		udpForwarder.Users = users
 		ipStack.SetTransportProtocolHandler(udp.ProtocolNumber, udpForwarder.HandlePacket)
 		device.udpForwarder = udpForwarder
 		icmpForwarder := tun.NewICMPForwarder(ipStack, options.Handler, options.Logger)
+		icmpForwarder.Users = users
 		ipStack.SetTransportProtocolHandler(icmp.ProtocolNumber4, icmpForwarder.HandlePacket)
 		ipStack.SetTransportProtocolHandler(icmp.ProtocolNumber6, icmpForwarder.HandlePacket)
 		device.icmpForwarder = icmpForwarder
@@ -159,10 +184,15 @@ func (d *stackDevice) updateAddresses(previousAddresses []netip.Prefix, addresse
 }
 
 func (d *stackDevice) WriteInboundBuffers(packetBuffers []*buf.Buffer) error {
-	return d.processInboundBuffers(packetBuffers, d.writeBuffers)
+	return d.WriteInboundBuffersWithUser(packetBuffers, "")
 }
 
-func (d *stackDevice) writeBuffers(packetBuffers []*buf.Buffer) error {
+func (d *stackDevice) WriteInboundBuffersWithUser(packetBuffers []*buf.Buffer, user string) error {
+	return d.processInboundBuffers(packetBuffers, user, d.writeBuffers)
+}
+
+func (d *stackDevice) writeBuffers(packetBuffers []*buf.Buffer, user string) error {
+	mark := d.userMarks[user]
 	networkProtocols := make([]tcpip.NetworkProtocolNumber, 0, len(packetBuffers))
 	stackPacketBuffers := make([]*stack.PacketBuffer, 0, len(packetBuffers))
 	var packetErr error
@@ -183,6 +213,7 @@ func (d *stackDevice) writeBuffers(packetBuffers []*buf.Buffer) error {
 		networkProtocols = append(networkProtocols, networkProtocol)
 		stackPacketBuffers = append(stackPacketBuffers, stack.NewPacketBuffer(stack.PacketBufferOptions{
 			Payload: buffer.MakeWithData(packet),
+			Mark:    mark,
 		}))
 	}
 	d.endpoint.deliverNetworkPackets(networkProtocols, stackPacketBuffers)

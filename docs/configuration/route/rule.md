@@ -228,7 +228,9 @@ Not limited if empty.
 
 #### auth_user
 
-Username, see each inbound for details.
+Match the authenticated username. See each inbound for details.
+
+For traffic routed by sing-box, `auth_user` matches `users.username` on `openvpn-server` in TLS mode with username and password authentication.
 
 #### protocol
 

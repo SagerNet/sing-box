@@ -13,11 +13,11 @@ require (
 	github.com/opencontainers/image-spec v1.1.0
 	github.com/sagernet/quic-go v0.61.0-sing-box-mod.16
 	github.com/sagernet/sing v0.9.7-0.20261213143948-a04fd3e97e84
-	github.com/sagernet/sing-openvpn v0.1.1-0.20261213020120-1e0240d161ee
+	github.com/sagernet/sing-openvpn v0.1.1-0.20261213145456-81b5ce22be5f
 	github.com/sagernet/sing-quic v0.7.2-0.20261207120018-a512d1004402
 	github.com/sagernet/sing-shadowsocks v0.2.9-0.20261213143948-b7c69cd26154
 	github.com/sagernet/sing-shadowsocks2 v0.2.2-0.20261130040933-46f0d2cda3d6
-	github.com/sagernet/sing-tun v0.9.7-0.20261213141124-dc468b4b1d22
+	github.com/sagernet/sing-tun v0.9.7-0.20261213145835-f9322412d883
 	github.com/spyzhov/ajson v0.9.4
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/goleak v1.3.0

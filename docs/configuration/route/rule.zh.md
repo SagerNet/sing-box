@@ -226,7 +226,9 @@ icon: material/new-box
 
 #### auth_user
 
-认证用户名，参阅入站设置。
+匹配通过认证的用户名。详情请参阅各入站的说明。
+
+对于由 sing-box 路由的流量，`auth_user` 匹配 `openvpn-server`（使用用户名和密码认证的 TLS 模式）的 `users.username`。
 
 #### protocol
 
