@@ -18,22 +18,18 @@ type systemStackDevice struct {
 }
 
 func newSystemStackDevice(options DeviceOptions) (*systemStackDevice, error) {
-	system, err := newSystemDevice(options)
-	if err != nil {
-		return nil, err
-	}
 	stackOptions := options
 	stackOptions.System = false
-	stackOptions.Name = system.options.Name
-	stackOptions.ExcludeInterface = []string{system.options.Name}
+	if options.Name != "" {
+		stackOptions.ExcludeInterface = []string{options.Name}
+	}
 	stackDevice, err := newStackDevice(stackOptions)
 	if err != nil {
-		system.Close()
 		return nil, err
 	}
 	stackDevice.logRouteOptions = false
 	return &systemStackDevice{
-		systemDevice: system,
+		systemDevice: newSystemDevice(options),
 		stackDevice:  stackDevice,
 	}, nil
 }

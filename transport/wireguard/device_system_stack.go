@@ -70,6 +70,10 @@ func newSystemStackDevice(options DeviceOptions) (*systemStackDevice, error) {
 	}
 	if options.Handler != nil {
 		ipStack.SetTransportProtocolHandler(tcp.ProtocolNumber, tun.NewTCPForwarder(options.Context, ipStack, options.Handler).HandlePacket)
+		var excludeInterface []string
+		if options.Name != "" {
+			excludeInterface = []string{options.Name}
+		}
 		udpForwarder := tun.NewUDPForwarder(options.Context, ipStack, options.Handler, tun.UDPNatOptions{
 			Timeout:          options.UDPTimeout,
 			Shared:           true,
@@ -77,7 +81,7 @@ func newSystemStackDevice(options DeviceOptions) (*systemStackDevice, error) {
 			Filtering:        options.UDPFiltering,
 			MaxSize:          options.UDPNATMax,
 			InterfaceFinder:  options.InterfaceFinder,
-			ExcludeInterface: []string{options.Name},
+			ExcludeInterface: excludeInterface,
 		})
 		ipStack.SetTransportProtocolHandler(udp.ProtocolNumber, udpForwarder.HandlePacket)
 		stackDevice.udpForwarder = udpForwarder

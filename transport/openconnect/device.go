@@ -87,7 +87,7 @@ func NewDevice(options DeviceOptions) (Device, error) {
 		return newStackDevice(options)
 	}
 	if !tun.WithGVisor {
-		return newSystemDevice(options)
+		return newSystemDevice(options), nil
 	}
 	return newSystemStackDevice(options)
 }
