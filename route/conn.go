@@ -278,6 +278,9 @@ func (m *ConnectionManager) NewPacketConnection(ctx context.Context, this N.Dial
 			udpTimeout = C.ProtocolTimeouts[protocol]
 		}
 	}
+	if inboundTimeout := metadata.InboundUDPTimeout; inboundTimeout > 0 && (udpTimeout == 0 || udpTimeout > inboundTimeout) {
+		udpTimeout = inboundTimeout
+	}
 	if udpTimeout > 0 {
 		ctx, conn = canceler.NewPacketConn(ctx, conn, udpTimeout)
 	}

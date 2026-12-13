@@ -955,6 +955,7 @@ func (t *Endpoint) NewPacketConnectionEx(ctx context.Context, conn N.PacketConn,
 	var metadata adapter.InboundContext
 	metadata.Inbound = t.Tag()
 	metadata.InboundType = t.Type()
+	metadata.InboundUDPTimeout = t.udpTimeout
 	metadata.Source = source
 	originDestination := destination
 	destinationAddress := tsaddr.UnmapVia(destination.Addr)
