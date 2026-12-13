@@ -10,10 +10,6 @@ USB/IP Client 服务通过 [USB/IP](https://usbip.sourceforge.net/) 导入由 [U
 
 可用于 Linux、Windows 和 macOS（macOS 需要使用 CGO 构建）。不支持 iOS。
 
-!!! question "自 sing-box 1.14.10 起"
-
-    也支持标准 USB/IP 服务端。标准协议不提供设备序列号，因此无法按序列号匹配设备。
-
 ### 结构
 
 ```json

@@ -11,10 +11,6 @@ exported by the [USB/IP Server](/configuration/service/usbip-server/).
 
 Available on Linux, Windows, and macOS (macOS requires a build with CGO). Not available on iOS.
 
-!!! question "Since sing-box 1.14.10"
-
-    Standard USB/IP servers are also supported. The standard protocol does not provide device serial numbers for matching.
-
 ### Structure
 
 ```json
