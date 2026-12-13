@@ -103,6 +103,6 @@ func (s *dynamicServerService) RemoveDevice(busID string) {
 	s.host.RemoveDevice(busID)
 }
 
-func (s *dynamicServerService) SubscribeDevices(ctx context.Context, listener func([]usbip.ControlDeviceInfo)) {
+func (s *ServerService) SubscribeDevices(ctx context.Context, listener func([]usbip.ControlDeviceInfo)) {
 	s.inner.SubscribeDevices(ctx, listener)
 }
