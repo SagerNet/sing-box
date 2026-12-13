@@ -3,7 +3,6 @@ package option
 import (
 	"net/netip"
 
-	"github.com/sagernet/sing/common/auth"
 	"github.com/sagernet/sing/common/json/badoption"
 )
 
@@ -75,7 +74,7 @@ type IKEv2ServerEndpointOptions struct {
 	KeyPath               string                           `json:"key_path,omitempty"`
 	CertificateProvider   *CertificateProviderOptions      `json:"certificate_provider,omitempty"`
 	PreSharedKey          string                           `json:"pre_shared_key,omitempty"`
-	Users                 []auth.User                      `json:"users,omitempty"`
+	Users                 []VPNServerUser                  `json:"users,omitempty"`
 	ClientCertificate     badoption.Listable[string]       `json:"client_certificate,omitempty"`
 	ClientCertificatePath string                           `json:"client_certificate_path,omitempty"`
 	EAPTLS                *IKEv2ServerEAPTLSOptions        `json:"eap_tls,omitempty"`

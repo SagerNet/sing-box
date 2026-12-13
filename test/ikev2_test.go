@@ -14,7 +14,6 @@ import (
 	"github.com/sagernet/sing-box/option"
 	"github.com/sagernet/sing-ikev2"
 	"github.com/sagernet/sing/common"
-	"github.com/sagernet/sing/common/auth"
 	"github.com/sagernet/sing/common/json/badjson"
 	"github.com/sagernet/sing/common/json/badoption"
 	M "github.com/sagernet/sing/common/metadata"
@@ -33,7 +32,7 @@ const (
 
 var (
 	ikev2ServerPrefix = []netip.Prefix{netip.MustParsePrefix(ikev2ServerAddress + "/24")}
-	ikev2Users        = []auth.User{{Username: ikev2Username, Password: ikev2Password}}
+	ikev2Users        = []option.VPNServerUser{{Username: ikev2Username, Password: ikev2Password}}
 )
 
 func TestIKEv2SelfToSelf(t *testing.T) {
