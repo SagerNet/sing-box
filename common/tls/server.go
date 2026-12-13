@@ -33,11 +33,11 @@ func NewServerWithOptions(options ServerOptions) (ServerConfig, error) {
 	}
 	if !options.KTLSCompatible {
 		if options.Options.KernelTx {
-			options.Logger.Warn("enabling kTLS TX in current scenarios will definitely reduce performance, please checkout https://sing-box.sagernet.org/configuration/shared/tls/#kernel_tx")
+			options.Logger.Warn("enabling kTLS TX in current scenarios will definitely reduce performance, please checkout https://sing-box.sagernet.org/en/docs/configuration/shared/tls/#kernel_tx")
 		}
 	}
 	if options.Options.KernelRx {
-		options.Logger.Warn("enabling kTLS RX will definitely reduce performance, please checkout https://sing-box.sagernet.org/configuration/shared/tls/#kernel_rx")
+		options.Logger.Warn("enabling kTLS RX will definitely reduce performance, please checkout https://sing-box.sagernet.org/en/docs/configuration/shared/tls/#kernel_rx")
 	}
 	if options.Options.Reality != nil && options.Options.Reality.Enabled {
 		return NewRealityServer(options.Context, options.Logger, options.Options)
