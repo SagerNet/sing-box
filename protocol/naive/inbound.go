@@ -143,8 +143,12 @@ func (n *Inbound) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 }
 
 func (n *Inbound) ServeHTTP(writer http.ResponseWriter, request *http.Request) {
+	if request.Method == http.MethodGet || request.Method == http.MethodHead {
+		http.NotFound(writer, request)
+		return
+	}
 	ctx := log.ContextWithNewID(request.Context())
-	if request.Method != "CONNECT" {
+	if request.Method != http.MethodConnect {
 		rejectHTTP(writer, http.StatusBadRequest)
 		n.badRequest(ctx, request, E.New("not CONNECT request"))
 		return
