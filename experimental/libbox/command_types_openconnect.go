@@ -72,63 +72,62 @@ type OpenConnectAuthFormChoice struct {
 	Label string
 }
 
-type OpenConnectFormValues struct {
-	values map[string]string
+type OpenConnectFormValue struct {
+	Key   string
+	Value string
 }
 
-func NewOpenConnectFormValues() *OpenConnectFormValues {
-	return &OpenConnectFormValues{values: make(map[string]string)}
-}
-
-func (v *OpenConnectFormValues) Add(key string, value string) {
-	v.values[key] = value
-}
-
-type OpenConnectBrowserResult struct {
-	FinalURL string
-	cookies  []openConnectBrowserCookie
-	headers  []openConnectBrowserHeader
-}
-
-func NewOpenConnectBrowserResult(finalURL string) *OpenConnectBrowserResult {
-	return &OpenConnectBrowserResult{FinalURL: finalURL}
-}
-
-func (r *OpenConnectBrowserResult) AddCookie(name string, value string) {
-	r.cookies = append(r.cookies, openConnectBrowserCookie{Name: name, Value: value})
-}
-
-func (r *OpenConnectBrowserResult) AddHeader(name string, value string) {
-	for i := range r.headers {
-		if strings.EqualFold(r.headers[i].Name, name) {
-			r.headers[i].Values = append(r.headers[i].Values, value)
-			return
-		}
-	}
-	r.headers = append(r.headers, openConnectBrowserHeader{Name: name, Values: []string{value}})
-}
-
-type openConnectBrowserCookie struct {
+type OpenConnectBrowserCookie struct {
 	Name  string
 	Value string
 }
 
-type openConnectBrowserHeader struct {
+type OpenConnectBrowserHeader struct {
 	Name   string
 	Values []string
 }
 
-type OpenConnectAuthResponse struct {
-	formValues    *OpenConnectFormValues
-	browserResult *OpenConnectBrowserResult
+type OpenConnectBrowserResult struct {
+	FinalURL string
+	Cookies  []OpenConnectBrowserCookie
+	Headers  []OpenConnectBrowserHeader
 }
 
-func NewOpenConnectAuthFormResponse(values *OpenConnectFormValues) *OpenConnectAuthResponse {
-	return &OpenConnectAuthResponse{formValues: values}
+func openConnectFormResponseToProto(values []OpenConnectFormValue) *daemon.OpenConnectAuthFormResponse {
+	formValues := make(map[string]string, len(values))
+	for _, entry := range values {
+		formValues[entry.Key] = entry.Value
+	}
+	return &daemon.OpenConnectAuthFormResponse{
+		Values: formValues,
+	}
 }
 
-func NewOpenConnectBrowserAuthResponse(result *OpenConnectBrowserResult) *OpenConnectAuthResponse {
-	return &OpenConnectAuthResponse{browserResult: result}
+func (r OpenConnectBrowserResult) toProto() *daemon.OpenConnectBrowserResult {
+	var mergedHeaders []*daemon.OpenConnectBrowserHeader
+	for _, header := range r.Headers {
+		merged := false
+		for _, existing := range mergedHeaders {
+			if strings.EqualFold(existing.Name, header.Name) {
+				existing.Values = append(existing.Values, header.Values...)
+				merged = true
+				break
+			}
+		}
+		if !merged {
+			mergedHeaders = append(mergedHeaders, &daemon.OpenConnectBrowserHeader{
+				Name:   header.Name,
+				Values: append([]string(nil), header.Values...),
+			})
+		}
+	}
+	return &daemon.OpenConnectBrowserResult{
+		FinalURL: r.FinalURL,
+		Cookies: common.Map(r.Cookies, func(cookie OpenConnectBrowserCookie) *daemon.OpenConnectBrowserCookie {
+			return &daemon.OpenConnectBrowserCookie{Name: cookie.Name, Value: cookie.Value}
+		}),
+		Headers: mergedHeaders,
+	}
 }
 
 type OpenConnectStatusHandler interface {

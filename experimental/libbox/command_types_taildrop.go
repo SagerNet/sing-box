@@ -64,25 +64,15 @@ func taildropInboxFromGRPC(inbox *daemon.TaildropInbox) TaildropInbox {
 	return result
 }
 
+type TaildropOutgoingFile struct {
+	Name string
+	Size int64
+}
+
 type TaildropSendOptions struct {
 	EndpointTag  string
 	PeerStableID string
-	files        []*daemon.TaildropOutgoingFile
-}
-
-func NewTaildropSendOptions() *TaildropSendOptions {
-	return &TaildropSendOptions{}
-}
-
-// AddFile queues a file whose content the caller writes through
-// TaildropSendSession.WriteChunk in queue order, terminated by FinishFile.
-// A negative size declares the size as unknown; a non-negative size is
-// verified against the written byte count.
-func (o *TaildropSendOptions) AddFile(name string, size int64) {
-	o.files = append(o.files, &daemon.TaildropOutgoingFile{
-		Name: name,
-		Size: size,
-	})
+	Files        []TaildropOutgoingFile
 }
 
 type TaildropDownloadHandler interface {
