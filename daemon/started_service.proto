@@ -620,6 +620,7 @@ message USBIPServerStatusUpdate {
 message USBIPServerStatus {
   string serverTag = 1;
   repeated USBSharedDevice devices = 2;
+  bool readOnly = 3;
 }
 
 message USBSharedDevice {

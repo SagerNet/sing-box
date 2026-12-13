@@ -5654,6 +5654,7 @@ type USBIPServerStatus struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	ServerTag     string                 `protobuf:"bytes,1,opt,name=serverTag,proto3" json:"serverTag,omitempty"`
 	Devices       []*USBSharedDevice     `protobuf:"bytes,2,rep,name=devices,proto3" json:"devices,omitempty"`
+	ReadOnly      bool                   `protobuf:"varint,3,opt,name=readOnly,proto3" json:"readOnly,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -5700,6 +5701,13 @@ func (x *USBIPServerStatus) GetDevices() []*USBSharedDevice {
 		return x.Devices
 	}
 	return nil
+}
+
+func (x *USBIPServerStatus) GetReadOnly() bool {
+	if x != nil {
+		return x.ReadOnly
+	}
+	return false
 }
 
 type USBSharedDevice struct {
@@ -8156,10 +8164,11 @@ const file_daemon_started_service_proto_rawDesc = "" +
 	"\bdeviceId\x18\x01 \x01(\tR\bdeviceId\x12\x18\n" +
 	"\amessage\x18\x02 \x01(\tR\amessage\"N\n" +
 	"\x17USBIPServerStatusUpdate\x123\n" +
-	"\aservers\x18\x01 \x03(\v2\x19.daemon.USBIPServerStatusR\aservers\"d\n" +
+	"\aservers\x18\x01 \x03(\v2\x19.daemon.USBIPServerStatusR\aservers\"\x80\x01\n" +
 	"\x11USBIPServerStatus\x12\x1c\n" +
 	"\tserverTag\x18\x01 \x01(\tR\tserverTag\x121\n" +
-	"\adevices\x18\x02 \x03(\v2\x17.daemon.USBSharedDeviceR\adevices\"\xdc\x01\n" +
+	"\adevices\x18\x02 \x03(\v2\x17.daemon.USBSharedDeviceR\adevices\x12\x1a\n" +
+	"\breadOnly\x18\x03 \x01(\bR\breadOnly\"\xdc\x01\n" +
 	"\x0fUSBSharedDevice\x12;\n" +
 	"\n" +
 	"descriptor\x18\x01 \x01(\v2\x1b.daemon.USBDeviceDescriptorR\n" +
