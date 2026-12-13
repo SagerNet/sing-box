@@ -36,7 +36,6 @@ require (
 	github.com/sagernet/cronet-go/all v0.0.0-20261126083600-ccefd17767e7
 	github.com/sagernet/fswatch v0.1.3-0.20261206004412-0f3da2cc8c36
 	github.com/sagernet/gliderssh v0.3.4-0.20261023092853-e0cad6d28647
-	github.com/sagernet/gomobile v0.1.12
 	github.com/sagernet/netlink v0.0.0-20261125120807-b006b90aa077
 	github.com/sagernet/nftables v0.3.0-mod.4.0.20261114074246-0b310c3e010b
 	github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1
@@ -171,6 +170,7 @@ require (
 	github.com/sagernet/cronet-go/lib/windows_amd64 v0.0.0-20261126082848-2767273ce7ab // indirect
 	github.com/sagernet/cronet-go/lib/windows_arm64 v0.0.0-20261126082848-2767273ce7ab // indirect
 	github.com/sagernet/gvisor v0.0.0-20260727.0-sing-box-mod.1 // indirect
+	github.com/sagernet/sing-ffi v0.1.0-beta.2 // indirect
 	github.com/smallstep/pkcs7 v0.1.1 // indirect
 	github.com/spf13/pflag v1.0.10 // indirect
 	github.com/tailscale/certstore v0.1.1-0.20260409135935-3638fb84b77d // indirect
@@ -195,3 +195,5 @@ require (
 	lukechampine.com/blake3 v1.3.0 // indirect
 	zombiezen.com/go/capnproto2 v2.18.2+incompatible // indirect
 )
+
+tool github.com/sagernet/sing-ffi/cmd/sing-ffi

@@ -8,19 +8,19 @@ import (
 
 func OpenNativeShellSession(
 	shell, cwd string,
-	args, environ StringIterator,
+	args, environ []string,
 	term string,
 	rows, cols, uid, gid int32,
-	groups Int32Iterator,
+	groups []int32,
 ) (ShellSession, error) {
 	return nil, E.New("native shell session not supported on this platform")
 }
 
 func OpenNativePipeSession(
 	shell, cwd string,
-	args, environ StringIterator,
+	args, environ []string,
 	uid, gid int32,
-	groups Int32Iterator,
+	groups []int32,
 ) (ShellSession, error) {
 	return nil, E.New("native pipe session not supported on this platform")
 }

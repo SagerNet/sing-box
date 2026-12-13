@@ -297,8 +297,6 @@ github.com/sagernet/fswatch v0.1.3-0.20261206004412-0f3da2cc8c36 h1:RY1J/BxUPPNs
 github.com/sagernet/fswatch v0.1.3-0.20261206004412-0f3da2cc8c36/go.mod h1:Kiyt2FElXESdAWKm3zsjIZFU6K/4VOeDLBMu68TvRM8=
 github.com/sagernet/gliderssh v0.3.4-0.20261023092853-e0cad6d28647 h1:k4Yg+5FnI1CIYc25zxHJJ1A5JDr/VULxw0Bs5U7fpsY=
 github.com/sagernet/gliderssh v0.3.4-0.20261023092853-e0cad6d28647/go.mod h1:FmW0l0t/PzGIdJMr3iXOL+KuxvJTt6XAfF4GxbMlfZc=
-github.com/sagernet/gomobile v0.1.12 h1:XwzjZaclFF96deLqwAgK8gU3w0M2A8qxgDmhV+A0wjg=
-github.com/sagernet/gomobile v0.1.12/go.mod h1:A8l3FlHi2D/+mfcd4HHvk5DGFPW/ShFb9jHP5VmSiDY=
 github.com/sagernet/gvisor v0.0.0-20260727.0-sing-box-mod.1 h1:IdQ7yTKkB2wv8txwshxUroPlO4npOYAV71xb7xQ7Lys=
 github.com/sagernet/gvisor v0.0.0-20260727.0-sing-box-mod.1/go.mod h1:9O3SQskYuCfdHNvHEsWuEAgoyKEF74PiWp4NsNUia8g=
 github.com/sagernet/netlink v0.0.0-20261125120807-b006b90aa077 h1:L1pxwVWz02wU/ojtL/TpR9jfT/LUsDlP7AoXrc2SX+0=
@@ -313,6 +311,8 @@ github.com/sagernet/sing-anytls v0.0.0-20261130041010-3d7db6ab4eb1 h1:ZzcpfoMH6J
 github.com/sagernet/sing-anytls v0.0.0-20261130041010-3d7db6ab4eb1/go.mod h1:VRKLnj0ObEsN228h+zuzf91p+6sjtYE8SBaLPVsBy5o=
 github.com/sagernet/sing-cloudflared v0.1.4-0.20261215151234-52a3a5dde868 h1:G20n8jPbe7OLidQ/QNKQk0BcrgCmqfg7a3DL7vtNsaY=
 github.com/sagernet/sing-cloudflared v0.1.4-0.20261215151234-52a3a5dde868/go.mod h1:XEqEDYRCAYLaoPjZ1ifVWJg5iWAJHL2gOAXe/PM28Cg=
+github.com/sagernet/sing-ffi v0.1.0-beta.2 h1:tpQADAD789m1fjX8lpmBt4zTSaBDQZiVsbj4z/Gk5hw=
+github.com/sagernet/sing-ffi v0.1.0-beta.2/go.mod h1:fhBiLCGSXW7ikVYjLVF1q7PaSdN4NSkoReh8dlwyYEY=
 github.com/sagernet/sing-ikev2 v0.0.0-20261212033313-16fa337ebd5d h1:Rothm3oqpwzrrcZyN/FLvxNxAkb6MFi1IL6WxF6Bluw=
 github.com/sagernet/sing-ikev2 v0.0.0-20261212033313-16fa337ebd5d/go.mod h1:0l5e/NJO/1nw5vb8OfE0OX4R7LQz1dJtfXE2qrqzgmU=
 github.com/sagernet/sing-mux v0.3.10-0.20261130041448-9cdc0254e52b h1:vRpvCumeLvtiKIWRFHjq3PG+cHuCAtzgHwFwo3nf9jY=

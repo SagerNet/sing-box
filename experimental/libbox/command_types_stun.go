@@ -19,8 +19,8 @@ type STUNTestResult struct {
 }
 
 type STUNTestHandler interface {
-	OnProgress(progress *STUNTestProgress)
-	OnResult(result *STUNTestResult)
+	OnProgress(progress STUNTestProgress)
+	OnResult(result STUNTestResult)
 	OnError(message string)
 }
 
@@ -28,8 +28,8 @@ type STUNTestSession struct {
 	streamSession
 }
 
-func stunTestProgressFromGRPC(event *daemon.STUNTestProgress) *STUNTestProgress {
-	return &STUNTestProgress{
+func stunTestProgressFromGRPC(event *daemon.STUNTestProgress) STUNTestProgress {
+	return STUNTestProgress{
 		Phase:        event.Phase,
 		ExternalAddr: event.ExternalAddr,
 		LatencyMs:    event.LatencyMs,

@@ -120,12 +120,12 @@ func (w *platformInterfaceWrapper) UsePlatformNetworkInterfaces() bool {
 }
 
 func (w *platformInterfaceWrapper) NetworkInterfaces() ([]adapter.NetworkInterface, error) {
-	interfaceIterator, err := w.iif.GetInterfaces()
+	rawInterfaces, err := w.iif.GetInterfaces()
 	if err != nil {
 		return nil, err
 	}
 	var interfaces []adapter.NetworkInterface
-	for _, netInterface := range iteratorToArray[*NetworkInterface](interfaceIterator) {
+	for _, netInterface := range rawInterfaces {
 		w.defaultInterfaceAccess.Lock()
 		// (GOOS=windows) SA4006: this value of `isDefault` is never used
 		// Why not used?
@@ -137,13 +137,13 @@ func (w *platformInterfaceWrapper) NetworkInterfaces() ([]adapter.NetworkInterfa
 				Index:     int(netInterface.Index),
 				MTU:       int(netInterface.MTU),
 				Name:      netInterface.Name,
-				Addresses: common.Map(iteratorToArray[string](netInterface.Addresses), netip.MustParsePrefix),
+				Addresses: common.Map(netInterface.Addresses, netip.MustParsePrefix),
 				Flags:     linkFlags(uint32(netInterface.Flags)),
 			},
 			Type:             C.InterfaceType(netInterface.Type),
-			DNSServers:       iteratorToArray[string](netInterface.DNSServer),
-			DNSSearchDomains: iteratorToArray[string](netInterface.DNSSearchDomain),
-			Gateways: common.Filter(common.Map(iteratorToArray[string](netInterface.Gateway), func(it string) netip.Addr {
+			DNSServers:       netInterface.DNSServer,
+			DNSSearchDomains: netInterface.DNSSearchDomain,
+			Gateways: common.Filter(common.Map(netInterface.Gateway, func(it string) netip.Addr {
 				gateway, _ := netip.ParseAddr(it)
 				return gateway.Unmap().WithZone("")
 			}), netip.Addr.IsValid),
@@ -198,7 +198,7 @@ func (w *platformInterfaceWrapper) FindConnectionOwner(request *adapter.FindConn
 	if err != nil {
 		return nil, err
 	}
-	processPaths := result.processPaths
+	processPaths := result.ProcessPaths
 	if len(processPaths) == 0 && result.ProcessPath != "" {
 		processPaths = []string{result.ProcessPath}
 	}
@@ -206,7 +206,7 @@ func (w *platformInterfaceWrapper) FindConnectionOwner(request *adapter.FindConn
 		UserId:       result.UserId,
 		UserName:     result.UserName,
 		ProcessPaths: processPaths,
-		PackageNames: result.androidPackageNames,
+		PackageNames: result.AndroidPackageNames,
 	}, nil
 }
 
@@ -253,11 +253,9 @@ func (w *platformInterfaceWrapper) OpenShellSession(user *adapter.PlatformUser, 
 		Gid:      int32(user.Gid),
 		HomeDir:  user.HomeDir,
 		Shell:    user.Shell,
+		Groups:   common.Map(user.Groups, func(g int) int32 { return int32(g) }),
 	}
-	if len(user.Groups) > 0 {
-		libboxUser.SetGroups(newIterator(common.Map(user.Groups, func(g int) int32 { return int32(g) })))
-	}
-	session, err := w.iif.OpenShellSession(libboxUser, command, newIterator(environ), term, rows, cols)
+	session, err := w.iif.OpenShellSession(libboxUser, command, environ, term, rows, cols)
 	if err != nil {
 		return nil, err
 	}
@@ -344,7 +342,7 @@ func (w *platformInterfaceWrapper) LookupUser(username string) (*adapter.Platfor
 		Gid:      int(platformUser.Gid),
 		HomeDir:  platformUser.HomeDir,
 		Shell:    platformUser.Shell,
-		Groups:   common.Map(iteratorToArray[int32](platformUser.Groups()), func(g int32) int { return int(g) }),
+		Groups:   common.Map(platformUser.Groups, func(g int32) int { return int(g) }),
 	}, nil
 }
 
@@ -352,13 +350,9 @@ type neighborUpdateListenerWrapper struct {
 	listener adapter.NeighborUpdateListener
 }
 
-func (w *neighborUpdateListenerWrapper) UpdateNeighborTable(entries NeighborEntryIterator) {
+func (w *neighborUpdateListenerWrapper) UpdateNeighborTable(entries []NeighborEntry) {
 	var result []adapter.NeighborEntry
-	for entries.HasNext() {
-		entry := entries.Next()
-		if entry == nil {
-			continue
-		}
+	for _, entry := range entries {
 		address, err := netip.ParseAddr(entry.Address)
 		if err != nil {
 			continue
@@ -396,8 +390,8 @@ func AvailablePort(startPort int32) (int32, error) {
 	}
 }
 
-func RandomHex(length int32) *StringBox {
+func RandomHex(length int32) string {
 	bytes := make([]byte, length)
 	common.Must1(rand.Read(bytes))
-	return wrapString(hex.EncodeToString(bytes))
+	return hex.EncodeToString(bytes)
 }

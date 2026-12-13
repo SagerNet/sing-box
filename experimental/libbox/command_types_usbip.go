@@ -10,7 +10,7 @@ import (
 
 type USBProviderHandler interface {
 	OnReady(deviceID string, busID string)
-	OnURBRequest(request *USBURBRequest)
+	OnURBRequest(request USBURBRequest)
 	OnAbort(deviceID string, endpoint int32)
 	OnError(deviceID string, message string)
 }
@@ -89,29 +89,21 @@ type USBURBRequest struct {
 	NumberOfPackets      int32
 	StartFrame           int32
 	Interval             int32
-
-	isoPackets []*daemon.USBIsoPacket
+	IsoPackets           []USBIsoPacket
 }
 
-func (r *USBURBRequest) IsoPacketCount() int32 {
-	return int32(len(r.isoPackets))
-}
-
-func (r *USBURBRequest) GetIsoPacket(index int32) *USBIsoPacket {
-	if index < 0 || int(index) >= len(r.isoPackets) {
-		return nil
+func usbURBRequestFromGRPC(request *daemon.USBURBRequest) USBURBRequest {
+	rawPackets := request.GetIsoPackets()
+	isoPackets := make([]USBIsoPacket, len(rawPackets))
+	for i, packet := range rawPackets {
+		isoPackets[i] = USBIsoPacket{
+			Offset:       packet.GetOffset(),
+			Length:       packet.GetLength(),
+			ActualLength: packet.GetActualLength(),
+			Status:       packet.GetStatus(),
+		}
 	}
-	packet := r.isoPackets[index]
-	return &USBIsoPacket{
-		Offset:       packet.GetOffset(),
-		Length:       packet.GetLength(),
-		ActualLength: packet.GetActualLength(),
-		Status:       packet.GetStatus(),
-	}
-}
-
-func usbURBRequestFromGRPC(request *daemon.USBURBRequest) *USBURBRequest {
-	return &USBURBRequest{
+	return USBURBRequest{
 		DeviceID:             request.GetDeviceId(),
 		Seq:                  int64(request.GetSeq()),
 		Endpoint:             int32(request.GetEndpoint()),
@@ -123,7 +115,7 @@ func usbURBRequestFromGRPC(request *daemon.USBURBRequest) *USBURBRequest {
 		NumberOfPackets:      request.GetNumberOfPackets(),
 		StartFrame:           request.GetStartFrame(),
 		Interval:             request.GetInterval(),
-		isoPackets:           request.GetIsoPackets(),
+		IsoPackets:           isoPackets,
 	}
 }
 

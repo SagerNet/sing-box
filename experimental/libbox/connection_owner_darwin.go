@@ -34,7 +34,7 @@ func FindConnectionOwner(ipProtocol int32, sourceAddress string, sourcePort int3
 	}
 	result := &ConnectionOwner{
 		UserId:       owner.UserId,
-		processPaths: owner.ProcessPaths,
+		ProcessPaths: owner.ProcessPaths,
 	}
 	if len(owner.ProcessPaths) > 0 {
 		result.ProcessPath = owner.ProcessPaths[0]

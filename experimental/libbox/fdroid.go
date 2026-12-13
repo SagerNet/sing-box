@@ -36,12 +36,6 @@ type FDroidPingResult struct {
 	Error     string
 }
 
-type FDroidPingResultIterator interface {
-	Len() int32
-	HasNext() bool
-	Next() *FDroidPingResult
-}
-
 type fdroidAPIResponse struct {
 	PackageName          string             `json:"packageName"`
 	SuggestedVersionCode int32              `json:"suggestedVersionCode"`
@@ -125,16 +119,16 @@ func CheckFDroidUpdate(mirrorURL, packageName string, currentVersionCode int32, 
 	return checkFDroidV2(client, mirrorURL, packageName, currentVersionCode, cachePath, cache)
 }
 
-func PingFDroidMirrors(mirrorURLs string) (FDroidPingResultIterator, error) {
+func PingFDroidMirrors(mirrorURLs string) ([]FDroidPingResult, error) {
 	urls := strings.Split(mirrorURLs, ",")
-	results := make([]*FDroidPingResult, len(urls))
+	results := make([]FDroidPingResult, len(urls))
 	var waitGroup sync.WaitGroup
 	for i, rawURL := range urls {
 		waitGroup.Add(1)
 		go func(index int, target string) {
 			defer waitGroup.Done()
 			target = strings.TrimSpace(target)
-			result := &FDroidPingResult{URL: target}
+			result := FDroidPingResult{URL: target}
 			latency, err := pingTLS(target)
 			if err != nil {
 				result.LatencyMs = -1
@@ -155,12 +149,12 @@ func PingFDroidMirrors(mirrorURLs string) (FDroidPingResultIterator, error) {
 		}
 		return results[i].LatencyMs < results[j].LatencyMs
 	})
-	return newIterator(results), nil
+	return results, nil
 }
 
-func PingFDroidMirror(mirrorURL string) *FDroidPingResult {
+func PingFDroidMirror(mirrorURL string) FDroidPingResult {
 	mirrorURL = strings.TrimSpace(mirrorURL)
-	result := &FDroidPingResult{URL: mirrorURL}
+	result := FDroidPingResult{URL: mirrorURL}
 	latency, err := pingTLS(mirrorURL)
 	if err != nil {
 		result.LatencyMs = -1

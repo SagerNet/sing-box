@@ -12,7 +12,7 @@ MAIN_PARAMS = $(PARAMS) -tags "$(TAGS)"
 MAIN = ./cmd/sing-box
 PREFIX ?= $(shell go env GOPATH)
 
-.PHONY: test release docs build schema
+.PHONY: test release docs build schema lib_android lib_apple
 
 build:
 	export GOTOOLCHAIN=local && \
@@ -252,15 +252,17 @@ test_stdio:
 	go mod tidy && \
 	go test -v -tags "$(TAGS_TEST),force_stdio" .
 
+BUILD_LIBBOX = go tool sing-ffi build experimental/libbox/ffi.json \
+	--set "VERSION=$(VERSION)" --set "OUT=$(abspath $(OUT))" $(if $(TARGET),--target $(TARGET)) $(FFI_FLAGS)
+
+lib_android lib_apple: VERSION = $(shell go run ./cmd/internal/read_tag)
+lib_android: OUT ?= $(if $(wildcard ../sing-box-for-android),../sing-box-for-android/app/libs,build/ffi)
 lib_android:
-	go run ./cmd/internal/build_libbox -target android
+	$(BUILD_LIBBOX) --platform android
 
+lib_apple: OUT ?= $(if $(wildcard ../sing-box-for-apple),../sing-box-for-apple/Frameworks,build/ffi)
 lib_apple:
-	go run ./cmd/internal/build_libbox -target apple
-
-lib_install:
-	go install -v github.com/sagernet/gomobile/cmd/gomobile@v0.1.13
-	go install -v github.com/sagernet/gomobile/cmd/gobind@v0.1.13
+	$(BUILD_LIBBOX) --platform apple
 
 docs:
 	venv/bin/mkdocs serve

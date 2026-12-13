@@ -17,17 +17,7 @@ type USBLocalDeviceInfo struct {
 	NumConfigurations  int32
 	Serial             string
 	Product            string
-
-	interfaces []*USBSharedDeviceInterface
-}
-
-func (d *USBLocalDeviceInfo) Interfaces() USBSharedDeviceInterfaceIterator {
-	return newIterator(d.interfaces)
-}
-
-type USBLocalDeviceInfoIterator interface {
-	Next() *USBLocalDeviceInfo
-	HasNext() bool
+	Interfaces         []USBSharedDeviceInterface
 }
 
 type USBLocalProvidedDevice struct {
