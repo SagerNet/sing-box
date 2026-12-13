@@ -4,6 +4,14 @@ icon: material/delete-alert
 
 # 废弃功能列表
 
+## 1.14.10
+
+#### CCM 与 OCM 服务
+
+CCM 与 OCM 服务已在 sing-box 1.14.10 中被移除。
+
+此类用法已无价值，应使用 ADE。两个服务已长期无法正常工作且存在风险。
+
 ## 1.14.0
 
 #### 旧版远程规则集 `download_detour` 选项
