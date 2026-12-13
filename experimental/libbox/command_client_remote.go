@@ -89,7 +89,7 @@ func newRemoteConnection(options *RemoteConnectionOptions) (*remoteConnection, e
 	}, nil
 }
 
-func NewRemoteCommandClient(handler CommandClientHandler, options *CommandClientOptions, remoteOptions *RemoteConnectionOptions) (*CommandClient, error) {
+func NewRemoteCommandClient(handler CommandClientHandler, options CommandClientOptions, remoteOptions *RemoteConnectionOptions) (*CommandClient, error) {
 	remote, err := newRemoteConnection(remoteOptions)
 	if err != nil {
 		return nil, err
