@@ -3,6 +3,7 @@ package libbox
 import (
 	"archive/zip"
 	"bytes"
+	"cmp"
 	"crypto/tls"
 	"encoding/json"
 	"io"
@@ -11,7 +12,7 @@ import (
 	"net/url"
 	"os"
 	"path/filepath"
-	"sort"
+	"slices"
 	"strconv"
 	"strings"
 	"sync"
@@ -119,37 +120,30 @@ func CheckFDroidUpdate(mirrorURL, packageName string, currentVersionCode int32, 
 	return checkFDroidV2(client, mirrorURL, packageName, currentVersionCode, cachePath, cache)
 }
 
-func PingFDroidMirrors(mirrorURLs string) ([]FDroidPingResult, error) {
-	urls := strings.Split(mirrorURLs, ",")
-	results := make([]FDroidPingResult, len(urls))
+func PingFDroidMirrors(mirrorURLs []string) []FDroidPingResult {
+	results := make([]FDroidPingResult, len(mirrorURLs))
 	var waitGroup sync.WaitGroup
-	for i, rawURL := range urls {
+	for i, rawURL := range mirrorURLs {
 		waitGroup.Add(1)
 		go func(index int, target string) {
 			defer waitGroup.Done()
-			target = strings.TrimSpace(target)
-			result := FDroidPingResult{URL: target}
-			latency, err := pingTLS(target)
-			if err != nil {
-				result.LatencyMs = -1
-				result.Error = err.Error()
-			} else {
-				result.LatencyMs = int32(latency.Milliseconds())
-			}
-			results[index] = result
+			results[index] = PingFDroidMirror(target)
 		}(i, rawURL)
 	}
 	waitGroup.Wait()
-	sort.Slice(results, func(i, j int) bool {
-		if results[i].LatencyMs < 0 {
-			return false
+	slices.SortFunc(results, func(a, b FDroidPingResult) int {
+		if a.LatencyMs < 0 && b.LatencyMs < 0 {
+			return 0
 		}
-		if results[j].LatencyMs < 0 {
-			return true
+		if a.LatencyMs < 0 {
+			return 1
 		}
-		return results[i].LatencyMs < results[j].LatencyMs
+		if b.LatencyMs < 0 {
+			return -1
+		}
+		return cmp.Compare(a.LatencyMs, b.LatencyMs)
 	})
-	return results, nil
+	return results
 }
 
 func PingFDroidMirror(mirrorURL string) FDroidPingResult {
