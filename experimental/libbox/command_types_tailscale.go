@@ -3,16 +3,7 @@ package libbox
 import "github.com/sagernet/sing-box/daemon"
 
 type TailscaleStatusUpdate struct {
-	endpoints []*TailscaleEndpointStatus
-}
-
-func (u *TailscaleStatusUpdate) Endpoints() TailscaleEndpointStatusIterator {
-	return newIterator(u.endpoints)
-}
-
-type TailscaleEndpointStatusIterator interface {
-	Next() *TailscaleEndpointStatus
-	HasNext() bool
+	Endpoints []TailscaleEndpointStatus
 }
 
 type TailscaleEndpointStatus struct {
@@ -22,23 +13,16 @@ type TailscaleEndpointStatus struct {
 	AuthURL            string
 	NetworkName        string
 	MagicDNSSuffix     string
-	Self               *TailscalePeer
-	ExitNode           *TailscalePeer
+	HasLocalPeer       bool
+	LocalPeer          TailscalePeer
+	HasExitNode        bool
+	ExitNode           TailscalePeer
 	KeyAuth            bool
 	CanShareFiles      bool
 	WaitingFileCount   int32
 	ReceivingFileCount int32
 	UnreadFileCount    int32
-	userGroups         []*TailscaleUserGroup
-}
-
-func (s *TailscaleEndpointStatus) UserGroups() TailscaleUserGroupIterator {
-	return newIterator(s.userGroups)
-}
-
-type TailscaleUserGroupIterator interface {
-	Next() *TailscaleUserGroup
-	HasNext() bool
+	UserGroups         []TailscaleUserGroup
 }
 
 type TailscaleUserGroup struct {
@@ -46,16 +30,7 @@ type TailscaleUserGroup struct {
 	LoginName     string
 	DisplayName   string
 	ProfilePicURL string
-	peers         []*TailscalePeer
-}
-
-func (g *TailscaleUserGroup) Peers() TailscalePeerIterator {
-	return newIterator(g.peers)
-}
-
-type TailscalePeerIterator interface {
-	Next() *TailscalePeer
-	HasNext() bool
+	Peers         []TailscalePeer
 }
 
 type TailscalePeer struct {
@@ -63,8 +38,8 @@ type TailscalePeer struct {
 	HostName        string
 	DNSName         string
 	OS              string
-	tailscaleIPs    []string
-	sshHostKeys     []string
+	TailscaleIPs    []string
+	SSHHostKeys     []string
 	Online          bool
 	ExitNode        bool
 	ExitNodeOption  bool
@@ -78,16 +53,8 @@ type TailscalePeer struct {
 	LastSeen        int64
 }
 
-func (p *TailscalePeer) TailscaleIPs() StringIterator {
-	return newIterator(p.tailscaleIPs)
-}
-
-func (p *TailscalePeer) SSHHostKeys() StringIterator {
-	return newIterator(p.sshHostKeys)
-}
-
 type TailscaleStatusHandler interface {
-	OnStatusUpdate(status *TailscaleStatusUpdate)
+	OnStatusUpdate(status TailscaleStatusUpdate)
 	OnError(message string)
 }
 
@@ -95,20 +62,20 @@ type TailscaleStatusSubscription struct {
 	streamSession
 }
 
-func tailscaleStatusUpdateFromGRPC(update *daemon.TailscaleStatusUpdate) *TailscaleStatusUpdate {
-	endpoints := make([]*TailscaleEndpointStatus, len(update.Endpoints))
+func tailscaleStatusUpdateFromGRPC(update *daemon.TailscaleStatusUpdate) TailscaleStatusUpdate {
+	endpoints := make([]TailscaleEndpointStatus, len(update.Endpoints))
 	for i, endpoint := range update.Endpoints {
 		endpoints[i] = tailscaleEndpointStatusFromGRPC(endpoint)
 	}
-	return &TailscaleStatusUpdate{endpoints: endpoints}
+	return TailscaleStatusUpdate{Endpoints: endpoints}
 }
 
-func tailscaleEndpointStatusFromGRPC(status *daemon.TailscaleEndpointStatus) *TailscaleEndpointStatus {
-	userGroups := make([]*TailscaleUserGroup, len(status.UserGroups))
+func tailscaleEndpointStatusFromGRPC(status *daemon.TailscaleEndpointStatus) TailscaleEndpointStatus {
+	userGroups := make([]TailscaleUserGroup, len(status.UserGroups))
 	for i, group := range status.UserGroups {
 		userGroups[i] = tailscaleUserGroupFromGRPC(group)
 	}
-	result := &TailscaleEndpointStatus{
+	result := TailscaleEndpointStatus{
 		EndpointTag:        status.EndpointTag,
 		BackendState:       status.BackendState,
 		StateText:          status.StateText,
@@ -120,39 +87,41 @@ func tailscaleEndpointStatusFromGRPC(status *daemon.TailscaleEndpointStatus) *Ta
 		WaitingFileCount:   status.WaitingFileCount,
 		ReceivingFileCount: status.ReceivingFileCount,
 		UnreadFileCount:    status.UnreadFileCount,
-		userGroups:         userGroups,
+		UserGroups:         userGroups,
 	}
 	if status.Self != nil {
-		result.Self = tailscalePeerFromGRPC(status.Self)
+		result.HasLocalPeer = true
+		result.LocalPeer = tailscalePeerFromGRPC(status.Self)
 	}
 	if status.ExitNode != nil {
+		result.HasExitNode = true
 		result.ExitNode = tailscalePeerFromGRPC(status.ExitNode)
 	}
 	return result
 }
 
-func tailscaleUserGroupFromGRPC(group *daemon.TailscaleUserGroup) *TailscaleUserGroup {
-	peers := make([]*TailscalePeer, len(group.Peers))
+func tailscaleUserGroupFromGRPC(group *daemon.TailscaleUserGroup) TailscaleUserGroup {
+	peers := make([]TailscalePeer, len(group.Peers))
 	for i, peer := range group.Peers {
 		peers[i] = tailscalePeerFromGRPC(peer)
 	}
-	return &TailscaleUserGroup{
+	return TailscaleUserGroup{
 		UserID:        group.UserID,
 		LoginName:     group.LoginName,
 		DisplayName:   group.DisplayName,
 		ProfilePicURL: group.ProfilePicURL,
-		peers:         peers,
+		Peers:         peers,
 	}
 }
 
-func tailscalePeerFromGRPC(peer *daemon.TailscalePeer) *TailscalePeer {
-	return &TailscalePeer{
+func tailscalePeerFromGRPC(peer *daemon.TailscalePeer) TailscalePeer {
+	return TailscalePeer{
 		StableID:        peer.StableID,
 		HostName:        peer.HostName,
 		DNSName:         peer.DnsName,
 		OS:              peer.Os,
-		tailscaleIPs:    peer.TailscaleIPs,
-		sshHostKeys:     peer.SshHostKeys,
+		TailscaleIPs:    peer.TailscaleIPs,
+		SSHHostKeys:     peer.SshHostKeys,
 		Online:          peer.Online,
 		ExitNode:        peer.ExitNode,
 		ExitNodeOption:  peer.ExitNodeOption,
