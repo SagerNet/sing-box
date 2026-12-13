@@ -41,8 +41,7 @@ type Endpoint struct {
 	pause          pause.Manager
 	pauseCallback  *list.Element[pause.Callback]
 	stateAccess    sync.Mutex
-	suspended      atomic.Bool
-	networkPaused  bool
+	idle           atomic.Bool
 }
 
 func NewEndpoint(options EndpointOptions) (*Endpoint, error) {
@@ -265,8 +264,8 @@ func (e *Endpoint) Start(postStart bool) error {
 		}
 	}
 	e.tunDevice.SetDevice(wgDevice, wgPeers)
-	e.device.Store(wgDevice)
 	e.pause = service.FromContext[pause.Manager](e.options.Context)
+	e.device.Store(wgDevice)
 	if e.pause != nil {
 		e.pauseCallback = e.pause.RegisterCallback(e.onPauseUpdated)
 	}
@@ -298,18 +297,16 @@ func (e *Endpoint) SetIdle(idle bool) {
 		return
 	}
 	if idle {
-		if e.suspended.Load() {
-			return
+		if !e.idle.Swap(true) {
+			wgDevice.Down()
 		}
-		e.suspended.Store(true)
-		wgDevice.Down()
 	} else {
 		e.resumeLocked(wgDevice)
 	}
 }
 
 func (e *Endpoint) resume() {
-	if !e.suspended.Load() {
+	if !e.idle.Load() {
 		return
 	}
 	e.stateAccess.Lock()
@@ -322,11 +319,10 @@ func (e *Endpoint) resume() {
 }
 
 func (e *Endpoint) resumeLocked(wgDevice *device.Device) {
-	if !e.suspended.Load() {
+	if !e.idle.Swap(false) {
 		return
 	}
-	e.suspended.Store(false)
-	if !e.networkPaused {
+	if e.pause == nil || !e.pause.IsNetworkPaused() {
 		wgDevice.Up()
 	}
 }
@@ -361,8 +357,10 @@ func (e *Endpoint) Lookup(address netip.Addr) *device.Peer {
 }
 
 func (e *Endpoint) BindUpdate() error {
+	e.stateAccess.Lock()
+	defer e.stateAccess.Unlock()
 	wgDevice := e.device.Load()
-	if wgDevice == nil {
+	if wgDevice == nil || e.idle.Load() || e.pause != nil && e.pause.IsNetworkPaused() {
 		return nil
 	}
 	return wgDevice.BindUpdate()
@@ -371,21 +369,20 @@ func (e *Endpoint) BindUpdate() error {
 func (e *Endpoint) onPauseUpdated(event int) {
 	switch event {
 	case pause.EventNetworkPause, pause.EventNetworkWake:
-		go e.updateNetworkPause()
+		go e.updateNetworkPause(event == pause.EventNetworkPause)
 	}
 }
 
-func (e *Endpoint) updateNetworkPause() {
+func (e *Endpoint) updateNetworkPause(paused bool) {
 	e.stateAccess.Lock()
 	defer e.stateAccess.Unlock()
 	wgDevice := e.device.Load()
-	if wgDevice == nil {
+	if wgDevice == nil || paused != e.pause.IsNetworkPaused() {
 		return
 	}
-	e.networkPaused = e.pause.IsNetworkPaused()
-	if e.networkPaused {
+	if paused {
 		wgDevice.Down()
-	} else if !e.suspended.Load() {
+	} else if !e.idle.Load() {
 		wgDevice.Up()
 	}
 }
