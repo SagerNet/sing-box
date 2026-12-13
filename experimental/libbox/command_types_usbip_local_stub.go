@@ -10,12 +10,12 @@ func (c *CommandClient) NewUSBLocalProvider(handler USBLocalProviderHandler) (*U
 	return nil, os.ErrInvalid
 }
 
-func (m *USBLocalProviderManager) ListDevices() (USBLocalDeviceInfoIterator, error) {
+func (m *USBLocalProviderManager) ListDevices() ([]USBLocalDeviceInfo, error) {
 	return nil, os.ErrInvalid
 }
 
-func (m *USBLocalProviderManager) Attach(serverTag string, localDeviceID string) (*USBLocalProvidedDevice, error) {
-	return nil, os.ErrInvalid
+func (m *USBLocalProviderManager) Attach(serverTag string, localDeviceID string) (USBLocalProvidedDevice, error) {
+	return USBLocalProvidedDevice{}, os.ErrInvalid
 }
 
 func (m *USBLocalProviderManager) Detach(deviceID string) error {

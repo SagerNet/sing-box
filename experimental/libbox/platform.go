@@ -10,7 +10,7 @@ type PlatformInterface interface {
 	FindConnectionOwner(ipProtocol int32, sourceAddress string, sourcePort int32, destinationAddress string, destinationPort int32) (*ConnectionOwner, error)
 	StartDefaultInterfaceMonitor(listener InterfaceUpdateListener) error
 	CloseDefaultInterfaceMonitor(listener InterfaceUpdateListener) error
-	GetInterfaces() (NetworkInterfaceIterator, error)
+	GetInterfaces() ([]NetworkInterface, error)
 	UnderNetworkExtension() bool
 	UnderAppStore() bool
 	IncludeAllNetworks() bool
@@ -23,7 +23,7 @@ type PlatformInterface interface {
 	RegisterMyInterface(name string)
 	UsePlatformShell() bool
 	CheckPlatformShell() error
-	OpenShellSession(user *PlatformUser, command string, environ StringIterator, term string, rows int32, cols int32) (ShellSession, error)
+	OpenShellSession(user *PlatformUser, command string, environ []string, term string, rows int32, cols int32) (ShellSession, error)
 	LookupUser(username string) (*PlatformUser, error)
 	LookupSFTPServer() (string, error)
 	ReadSystemSSHHostKey() (string, error)
@@ -70,44 +70,19 @@ type PlatformUser struct {
 	Gid      int32
 	HomeDir  string
 	Shell    string
-
-	groups []int32
-}
-
-func (u *PlatformUser) SetGroups(groups Int32Iterator) {
-	u.groups = iteratorToArray[int32](groups)
-}
-
-func (u *PlatformUser) Groups() Int32Iterator {
-	return newIterator(u.groups)
+	Groups   []int32
 }
 
 type NeighborUpdateListener interface {
-	UpdateNeighborTable(entries NeighborEntryIterator)
+	UpdateNeighborTable(entries []NeighborEntry)
 }
 
 type ConnectionOwner struct {
 	UserId              int32
 	UserName            string
 	ProcessPath         string
-	processPaths        []string
-	androidPackageNames []string
-}
-
-func (c *ConnectionOwner) SetProcessPaths(paths StringIterator) {
-	c.processPaths = iteratorToArray[string](paths)
-}
-
-func (c *ConnectionOwner) ProcessPaths() StringIterator {
-	return newIterator(c.processPaths)
-}
-
-func (c *ConnectionOwner) SetAndroidPackageNames(names StringIterator) {
-	c.androidPackageNames = iteratorToArray[string](names)
-}
-
-func (c *ConnectionOwner) AndroidPackageNames() StringIterator {
-	return newIterator(c.androidPackageNames)
+	ProcessPaths        []string
+	AndroidPackageNames []string
 }
 
 type InterfaceUpdateListener interface {
@@ -123,16 +98,15 @@ const (
 )
 
 type NetworkInterface struct {
-	Index     int32
-	MTU       int32
-	Name      string
-	Addresses StringIterator
-	Flags     int32
-
+	Index           int32
+	MTU             int32
+	Name            string
+	Addresses       []string
+	Flags           int32
 	Type            int32
-	DNSServer       StringIterator
-	DNSSearchDomain StringIterator
-	Gateway         StringIterator
+	DNSServer       []string
+	DNSSearchDomain []string
+	Gateway         []string
 	Metered         bool
 }
 
@@ -145,11 +119,6 @@ func NewWIFIState(wifiSSID string, wifiBSSID string) *WIFIState {
 	return &WIFIState{wifiSSID, wifiBSSID}
 }
 
-type NetworkInterfaceIterator interface {
-	Next() *NetworkInterface
-	HasNext() bool
-}
-
 type Notification struct {
 	Identifier string
 	TypeName   string
@@ -158,18 +127,4 @@ type Notification struct {
 	Subtitle   string
 	Body       string
 	OpenURL    string
-}
-
-type OnDemandRule interface {
-	Target() int32
-	DNSSearchDomainMatch() StringIterator
-	DNSServerAddressMatch() StringIterator
-	InterfaceTypeMatch() int32
-	SSIDMatch() StringIterator
-	ProbeURL() string
-}
-
-type OnDemandRuleIterator interface {
-	Next() OnDemandRule
-	HasNext() bool
 }

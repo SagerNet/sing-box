@@ -69,24 +69,11 @@ type ProfilePreview struct {
 	Type      int32
 }
 
-type ProfilePreviewIterator interface {
-	Next() *ProfilePreview
-	HasNext() bool
-}
-
-type ProfileEncoder struct {
-	profiles []ProfilePreview
-}
-
-func (e *ProfileEncoder) Append(profile *ProfilePreview) {
-	e.profiles = append(e.profiles, *profile)
-}
-
-func (e *ProfileEncoder) Encode() []byte {
+func EncodeProfiles(profiles []ProfilePreview) []byte {
 	var buffer bytes.Buffer
 	buffer.WriteByte(MessageTypeProfileList)
-	binary.Write(&buffer, binary.BigEndian, uint16(len(e.profiles)))
-	for _, preview := range e.profiles {
+	binary.Write(&buffer, binary.BigEndian, uint16(len(profiles)))
+	for _, preview := range profiles {
 		binary.Write(&buffer, binary.BigEndian, preview.ProfileID)
 		writeString(&buffer, preview.Name)
 		binary.Write(&buffer, binary.BigEndian, preview.Type)
@@ -94,45 +81,38 @@ func (e *ProfileEncoder) Encode() []byte {
 	return buffer.Bytes()
 }
 
-type ProfileDecoder struct {
-	profiles []*ProfilePreview
-}
-
-func (d *ProfileDecoder) Decode(data []byte) error {
+func DecodeProfiles(data []byte) ([]ProfilePreview, error) {
 	reader := bytes.NewReader(data)
 	messageType, err := reader.ReadByte()
 	if err != nil {
-		return err
+		return nil, err
 	}
 	if messageType != MessageTypeProfileList {
-		return E.New("invalid message")
+		return nil, E.New("invalid message")
 	}
 	var profileCount uint16
 	err = binary.Read(reader, binary.BigEndian, &profileCount)
 	if err != nil {
-		return err
+		return nil, err
 	}
+	profiles := make([]ProfilePreview, 0, profileCount)
 	for i := 0; i < int(profileCount); i++ {
 		var profile ProfilePreview
 		err = binary.Read(reader, binary.BigEndian, &profile.ProfileID)
 		if err != nil {
-			return err
+			return nil, err
 		}
 		profile.Name, err = readString(reader)
 		if err != nil {
-			return err
+			return nil, err
 		}
 		err = binary.Read(reader, binary.BigEndian, &profile.Type)
 		if err != nil {
-			return err
+			return nil, err
 		}
-		d.profiles = append(d.profiles, &profile)
+		profiles = append(profiles, profile)
 	}
-	return nil
-}
-
-func (d *ProfileDecoder) Iterator() ProfilePreviewIterator {
-	return newIterator(d.profiles)
+	return profiles, nil
 }
 
 type ProfileContentRequest struct {

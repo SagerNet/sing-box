@@ -36,7 +36,7 @@ func (t *NetworkQualityTest) Start(configURL string, serial bool, maxRuntimeSeco
 			MaxRuntime:           time.Duration(maxRuntimeSeconds) * time.Second,
 			Context:              t.ctx,
 			OnProgress: func(p networkquality.Progress) {
-				handler.OnProgress(&NetworkQualityProgress{
+				handler.OnProgress(NetworkQualityProgress{
 					Phase:                    int32(p.Phase),
 					DownloadCapacity:         p.DownloadCapacity,
 					UploadCapacity:           p.UploadCapacity,
@@ -55,7 +55,7 @@ func (t *NetworkQualityTest) Start(configURL string, serial bool, maxRuntimeSeco
 			handler.OnError(err.Error())
 			return
 		}
-		handler.OnResult(&NetworkQualityResult{
+		handler.OnResult(NetworkQualityResult{
 			DownloadCapacity:         result.DownloadCapacity,
 			UploadCapacity:           result.UploadCapacity,
 			DownloadRPM:              result.DownloadRPM,

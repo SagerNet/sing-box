@@ -713,25 +713,37 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - name: Set tag
+      - name: Cache Kotlin
+        id: cache-kotlin
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/kotlinc
+          key: kotlin-compiler-linux-2.4.10
+      - name: Setup Kotlin
+        if: steps.cache-kotlin.outputs.cache-hit != 'true'
+        working-directory: ${{ runner.temp }}
         run: |-
-          git ls-remote --exit-code --tags origin v${{ needs.calculate_version.outputs.version }} || echo "PUBLISHED=false" >> "$GITHUB_ENV"
-          git tag v${{ needs.calculate_version.outputs.version }} -f
+          curl -fsSL --retry 3 https://github.com/JetBrains/kotlin/releases/download/v2.4.10/kotlin-compiler-2.4.10.zip -o kotlin.zip
+          echo '473dd66c7a3ef4b182065b3da670466c1bf2773a9dbb0ed8b33a39fe9d4f876d  kotlin.zip' | sha256sum -c -
+          unzip -q kotlin.zip
+          rm kotlin.zip
+      - name: Configure Kotlin
+        working-directory: ${{ runner.temp }}
+        run: |-
+          echo "$PWD/kotlinc/bin" >> "$GITHUB_PATH"
+          echo "KOTLIN_HOME=$PWD/kotlinc" >> "$GITHUB_ENV"
       - name: Build library
-        run: |-
-          make lib_install
-          export PATH="$PATH:$(go env GOPATH)/bin"
-          go run ./cmd/internal/build_libbox -target android -platform android/${{ matrix.go_arch }}
-          mkdir -p dist/${{ matrix.go_arch }}
-          mv libbox.aar libbox-legacy.aar dist/${{ matrix.go_arch }}
+        run: make lib_android TARGET=android/${{ matrix.go_arch }} VERSION=${{ needs.calculate_version.outputs.version }} OUT=dist/${{ matrix.go_arch }}
         env:
           ANDROID_NDK_HOME: ${{ steps.setup-ndk.outputs.ndk-path }}
+          GOTOOLCHAIN: local
       - name: Upload library
         uses: actions/upload-artifact@v4
         with:
           name: libbox-android-${{ matrix.go_arch }}
           path: dist
           compression-level: 0
+          if-no-files-found: error
   build_android:
     name: Build Android (${{ matrix.variant }})
     if: (github.event_name != 'workflow_dispatch' || inputs.build == 'All' || inputs.build == 'Android') && github.ref != 'refs/heads/oldstable'
@@ -1232,7 +1244,7 @@ jobs:
           name: binary-linux-client-${{ matrix.desktop_arch }}
           path: 'dist'
   build_apple_library:
-    name: Build Apple library (${{ matrix.artifact }})
+    name: Build Apple library (${{ matrix.platform }})
     runs-on: ${{ matrix.build && 'xcode-27' || 'ubuntu-latest' }}
     if: github.event_name != 'workflow_dispatch' || inputs.build == 'All' || inputs.build == 'Apple' || inputs.build == 'Apple-release' || inputs.build == 'iOS' || inputs.build == 'macOS' || inputs.build == 'tvOS' || inputs.build == 'macOS-standalone' || inputs.build == 'iOS-jailbreak'
     needs:
@@ -1241,17 +1253,14 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - artifact: ios-arm64
-            platform: ios/arm64
+          - platform: ios
+            target: ios/arm64
             build: ${{ github.event_name != 'workflow_dispatch' || inputs.build == 'All' || inputs.build == 'Apple' || inputs.build == 'Apple-release' || inputs.build == 'iOS' || inputs.build == 'iOS-jailbreak' }}
-          - artifact: tvos-arm64
-            platform: tvos/arm64
+          - platform: tvos
+            target: tvos/arm64
             build: ${{ github.event_name == 'workflow_dispatch' && (inputs.build == 'All' || inputs.build == 'Apple' || inputs.build == 'tvOS') }}
-          - artifact: macos-arm64
-            platform: macos/arm64
-            build: ${{ github.event_name != 'workflow_dispatch' || inputs.build == 'All' || inputs.build == 'Apple' || inputs.build == 'Apple-release' || inputs.build == 'macOS' || inputs.build == 'macOS-standalone' }}
-          - artifact: macos-amd64
-            platform: macos/amd64
+          - platform: macos
+            target: macos
             build: ${{ github.event_name != 'workflow_dispatch' || inputs.build == 'All' || inputs.build == 'Apple' || inputs.build == 'Apple-release' || inputs.build == 'macOS' || inputs.build == 'macOS-standalone' }}
     steps:
       - name: Checkout
@@ -1266,7 +1275,7 @@ jobs:
           go-version: 1.27.5
           cache: false
       - name: Patch Go for iOS
-        if: matrix.build && (matrix.platform == 'ios/arm64' || matrix.platform == 'tvos/arm64')
+        if: matrix.build && (matrix.platform == 'ios' || matrix.platform == 'tvos')
         run: .github/patch_go_for_ios.sh
       - name: Cache Go modules
         if: matrix.build
@@ -1280,28 +1289,21 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/Library/Caches/go-build
-          key: libbox-go-build-${{ matrix.artifact }}-1.27.5-${{ hashFiles('go.sum') }}
-          restore-keys: libbox-go-build-${{ matrix.artifact }}-1.27.5-
-      - name: Set tag
-        if: matrix.build
-        run: git tag v${{ needs.calculate_version.outputs.version }} -f
+          key: libbox-go-build-${{ matrix.platform }}-1.27.5-${{ hashFiles('go.sum') }}
+          restore-keys: libbox-go-build-${{ matrix.platform }}-1.27.5-
       - name: Build library
         if: matrix.build
         env:
           GOTOOLCHAIN: local
-        run: |-
-          make lib_install
-          export PATH="$PATH:$(go env GOPATH)/bin"
-          go run ./cmd/internal/build_libbox -target apple -platform ${{ matrix.platform }}
-          mkdir -p dist
-          tar -cf dist/Libbox-${{ matrix.artifact }}.tar Libbox.xcframework
+        run: make lib_apple TARGET=${{ matrix.target }} VERSION=${{ needs.calculate_version.outputs.version }} OUT=dist
       - name: Upload library
         if: matrix.build
         uses: actions/upload-artifact@v4
         with:
-          name: libbox-apple-${{ matrix.artifact }}
-          path: dist
+          name: libbox-apple-${{ matrix.platform }}
+          path: dist/Libbox
           compression-level: 1
+          if-no-files-found: error
   build_apple:
     name: Build Apple release clients
     runs-on: ${{ matrix.if && 'xcode-27' || 'ubuntu-latest' }}
@@ -1318,7 +1320,6 @@ jobs:
             type: standalone
             platform: macos
             variant: all
-            library_arch: '*'
             scheme: ''
             destination: ''
             archive: ''
@@ -1330,7 +1331,6 @@ jobs:
             type: jailbreak
             platform: ios
             variant: ''
-            library_arch: ''
             scheme: ''
             destination: ''
             archive: ''
@@ -1519,24 +1519,8 @@ jobs:
         if: matrix.if
         uses: actions/download-artifact@v4
         with:
-          pattern: ${{ matrix.type == 'standalone' && format('libbox-apple-macos-{0}', matrix.library_arch) || format('libbox-apple-{0}-*', matrix.platform) }}
-          path: libbox-inputs
-          merge-multiple: true
-      - name: Prepare library
-        if: matrix.if
-        run: |-
-          mkdir -p libbox-slices
-          library_inputs=()
-          for library_archive in libbox-inputs/*.tar; do
-            slice_name=$(basename "$library_archive" .tar)
-            slice_path="libbox-slices/$slice_name"
-            mkdir -p "$slice_path"
-            tar -xf "$library_archive" -C "$slice_path"
-            library_inputs+=("$slice_path/Libbox.xcframework")
-          done
-          go run ./cmd/internal/merge_apple_xcframework \
-            -output clients/apple/Libbox.xcframework \
-            "${library_inputs[@]}"
+          name: libbox-apple-${{ matrix.platform }}
+          path: clients/apple/Frameworks/Libbox
       - name: Update project version
         if: matrix.if && matrix.type == 'app-store' && github.event_name == 'workflow_dispatch'
         run: |-
@@ -1657,7 +1641,6 @@ jobs:
             upload_extension: ipa
             altool_platform: ios
             variant: ''
-            library_arch: ''
           - name: macOS
             if: ${{ inputs.build == 'All' || inputs.build == 'Apple' || inputs.build == 'macOS' }}
             type: app-store
@@ -1669,7 +1652,6 @@ jobs:
             upload_extension: pkg
             altool_platform: macos
             variant: ''
-            library_arch: ''
           - name: tvOS
             if: ${{ inputs.build == 'All' || inputs.build == 'Apple' || inputs.build == 'tvOS' }}
             type: app-store
@@ -1681,7 +1663,6 @@ jobs:
             upload_extension: ipa
             altool_platform: appletvos
             variant: ''
-            library_arch: ''
     steps: *build_apple_steps
   upload:
     name: Upload builds
