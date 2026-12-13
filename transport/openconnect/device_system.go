@@ -241,9 +241,6 @@ func (d *systemDevice) UpdateConfiguration(configuration Configuration) error {
 	d.options.MTU = updatedMTU
 	d.options.Configuration = configuration
 	if d.device == nil {
-		if d.interfaceName != "" && !d.reconfiguring {
-			return d.startLocked()
-		}
 		inet4Address, inet6Address := firstAddresses(configuration.Addresses)
 		d.inet4Address = inet4Address
 		d.inet6Address = inet6Address
