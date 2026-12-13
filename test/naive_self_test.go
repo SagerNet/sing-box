@@ -3,8 +3,10 @@
 package main
 
 import (
+	"encoding/json"
 	"net/netip"
 	"os"
+	"path/filepath"
 	"strings"
 	"testing"
 
@@ -207,8 +209,8 @@ func TestNaiveSelfECH(t *testing.T) {
 	require.True(t, ok)
 	naiveOutbound := naiveOut.(*naive.Outbound)
 
-	netLogPath := "/tmp/naive_ech_netlog.json"
-	require.True(t, naiveOutbound.Client().Engine().StartNetLogToFile(netLogPath, true))
+	netLogPath := filepath.Join(t.TempDir(), "naive_ech_netlog.json")
+	require.True(t, naiveOutbound.Client().Engine().StartNetLogToFile(netLogPath, false))
 	defer naiveOutbound.Client().Engine().StopNetLog()
 
 	testTCP(t, clientPort, testPort)
@@ -220,7 +222,7 @@ func TestNaiveSelfECH(t *testing.T) {
 	logStr := string(logContent)
 
 	require.True(t, strings.Contains(logStr, `"encrypted_client_hello":true`),
-		"ECH should be accepted in TLS handshake. NetLog saved to: %s", netLogPath)
+		"ECH should be accepted in TLS handshake")
 }
 
 func TestNaiveSelfInsecureConcurrency(t *testing.T) {
@@ -315,28 +317,40 @@ func TestNaiveSelfInsecureConcurrency(t *testing.T) {
 	require.True(t, ok)
 	naiveOutbound := naiveOut.(*naive.Outbound)
 
-	netLogPath := "/tmp/naive_concurrency_netlog.json"
-	require.True(t, naiveOutbound.Client().Engine().StartNetLogToFile(netLogPath, true))
+	netLogPath := filepath.Join(t.TempDir(), "naive_concurrency_netlog.json")
+	require.True(t, naiveOutbound.Client().Engine().StartNetLogToFile(netLogPath, false))
 	defer naiveOutbound.Client().Engine().StopNetLog()
 
-	// Send multiple sequential connections to trigger round-robin
-	// With insecure_concurrency=3, connections will be distributed to 3 pools
 	for i := 0; i < 6; i++ {
 		testTCP(t, clientPort, testPort)
 	}
 
 	naiveOutbound.Client().Engine().StopNetLog()
 
-	// Verify NetLog contains multiple independent HTTP/2 sessions
 	logContent, err := os.ReadFile(netLogPath)
 	require.NoError(t, err)
-	logStr := string(logContent)
 
-	// Count HTTP2_SESSION_INITIALIZED events to verify connection pool isolation
-	// NetLog stores event types as numeric IDs, HTTP2_SESSION_INITIALIZED = 249
-	sessionCount := strings.Count(logStr, `"type":249`)
+	var netLog struct {
+		Constants struct {
+			LogEventTypes map[string]int `json:"logEventTypes"`
+		} `json:"constants"`
+		Events []struct {
+			Type int `json:"type"`
+		} `json:"events"`
+	}
+	require.NoError(t, json.Unmarshal(logContent, &netLog))
+
+	sessionInitType, ok := netLog.Constants.LogEventTypes["HTTP2_SESSION_INITIALIZED"]
+	require.True(t, ok)
+
+	var sessionCount int
+	for _, event := range netLog.Events {
+		if event.Type == sessionInitType {
+			sessionCount++
+		}
+	}
 	require.GreaterOrEqual(t, sessionCount, 3,
-		"Expected at least 3 HTTP/2 sessions with insecure_concurrency=3. NetLog: %s", netLogPath)
+		"Expected at least 3 HTTP/2 sessions with insecure_concurrency=3")
 }
 
 func TestNaiveSelfQUIC(t *testing.T) {
@@ -430,13 +444,14 @@ func TestNaiveSelfQUIC(t *testing.T) {
 
 func TestNaiveSelfQUICCongestionControl(t *testing.T) {
 	testCases := []struct {
-		name              string
-		congestionControl string
+		name                      string
+		inboundCongestionControl  string
+		outboundCongestionControl string
 	}{
-		{"BBR", "bbr"},
-		{"BBR2", "bbr2"},
-		{"Cubic", "cubic"},
-		{"Reno", "reno"},
+		{"BBR", "bbr", "bbr"},
+		{"BBR2", "", "bbr2"},
+		{"Cubic", "cubic", "cubic"},
+		{"Reno", "reno", "reno"},
 	}
 	for _, tc := range testCases {
 		t.Run(tc.name, func(t *testing.T) {
@@ -470,7 +485,7 @@ func TestNaiveSelfQUICCongestionControl(t *testing.T) {
 								},
 							},
 							Network:               network.NetworkUDP,
-							QUICCongestionControl: tc.congestionControl,
+							QUICCongestionControl: tc.inboundCongestionControl,
 							InboundTLSOptionsContainer: option.InboundTLSOptionsContainer{
 								TLS: &option.InboundTLSOptions{
 									Enabled:         true,
@@ -497,7 +512,7 @@ func TestNaiveSelfQUICCongestionControl(t *testing.T) {
 							Username:              "sekai",
 							Password:              "password",
 							QUIC:                  true,
-							QUICCongestionControl: tc.congestionControl,
+							QUICCongestionControl: tc.outboundCongestionControl,
 							OutboundTLSOptionsContainer: option.OutboundTLSOptionsContainer{
 								TLS: &option.OutboundTLSOptions{
 									Enabled:     true,
