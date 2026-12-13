@@ -16,7 +16,6 @@ import (
 	"github.com/sagernet/quic-go/http3"
 	"github.com/sagernet/sing-box/adapter"
 	"github.com/sagernet/sing-box/common/httpclient"
-	C "github.com/sagernet/sing-box/constant"
 	"github.com/sagernet/sing-quic"
 	E "github.com/sagernet/sing/common/exceptions"
 	M "github.com/sagernet/sing/common/metadata"
@@ -205,31 +204,22 @@ func (c *http3ClientImpl) openRequestStream(ctx context.Context, extendedConnect
 }
 
 func (c *http3ClientImpl) openStream(ctx context.Context, request *http.Request, extendedConnect bool, keepSession bool) (*http3.RequestStream, *http3Conn, error) {
-	attemptCtx := ctx
-	if c.allowFallback {
-		timeout := C.TCPTimeout
-		if deadline, ok := ctx.Deadline(); ok {
-			timeout = time.Until(deadline) / 2
-		}
-		var cancel context.CancelFunc
-		attemptCtx, cancel = context.WithTimeout(ctx, timeout)
-		defer cancel()
+	openCtx := ctx
+	var cancel context.CancelFunc
+	if deadline, ok := ctx.Deadline(); ok && c.allowFallback {
+		openCtx, cancel = context.WithTimeout(ctx, time.Until(deadline)/2)
 	}
-	stream, conn, err := c.connect(attemptCtx, request, extendedConnect, keepSession)
+	conn, stream, err := c.openRequestStream(openCtx, extendedConnect, keepSession)
+	if cancel != nil {
+		cancel()
+	}
 	if err != nil {
 		if ctx.Err() != nil {
 			return nil, nil, ctx.Err()
 		}
-		if attemptCtx.Err() == context.DeadlineExceeded && errors.Is(err, context.DeadlineExceeded) {
+		if openCtx.Err() == context.DeadlineExceeded && errors.Is(err, context.DeadlineExceeded) {
 			err = E.Cause1(ErrHTTP3Unavailable, err)
 		}
-	}
-	return stream, conn, err
-}
-
-func (c *http3ClientImpl) connect(ctx context.Context, request *http.Request, extendedConnect bool, keepSession bool) (*http3.RequestStream, *http3Conn, error) {
-	conn, stream, err := c.openRequestStream(ctx, extendedConnect, keepSession)
-	if err != nil {
 		return nil, nil, err
 	}
 	stop := context.AfterFunc(ctx, func() {
