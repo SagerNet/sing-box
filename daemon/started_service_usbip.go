@@ -114,41 +114,35 @@ func (s *StartedService) SubscribeUSBIPServerStatus(
 		return err
 	}
 	return s.followInstance(server.Context(), func(ctx context.Context, instance *Instance) error {
-		type usbipServer struct {
-			tag      string
-			provider adapter.USBIPDynamicServer
-		}
-		var servers []usbipServer
+		var servers []adapter.USBIPServer
 		if instance != nil {
 			serviceManager := service.FromContext[adapter.ServiceManager](instance.ctx)
 			for _, serverService := range serviceManager.Services() {
-				provider, isDynamic := serverService.(adapter.USBIPDynamicServer)
-				if !isDynamic {
-					continue
+				if provider, ok := serverService.(adapter.USBIPServer); ok {
+					servers = append(servers, provider)
 				}
-				servers = append(servers, usbipServer{tag: serverService.Tag(), provider: provider})
 			}
 		}
 		// sing-usbip invokes the SubscribeDevices listener with the current snapshot
 		// before registration returns, and later invocations happen while the ledger's
 		// broadcast lock is held, so the listener must never block.
-		sources := common.Map(servers, func(serverService usbipServer) taggedStatusSource[[]usbip.ControlDeviceInfo] {
+		sources := common.Map(servers, func(serverService adapter.USBIPServer) taggedStatusSource[[]usbip.ControlDeviceInfo] {
 			return taggedStatusSource[[]usbip.ControlDeviceInfo]{
-				tag: serverService.tag,
-				subscribe: func(subscribeCtx context.Context, listener func([]usbip.ControlDeviceInfo)) {
-					serverService.provider.SubscribeDevices(subscribeCtx, listener)
-				},
+				tag:       serverService.Tag(),
+				subscribe: serverService.SubscribeDevices,
 			}
 		})
 		return streamTaggedStatus(ctx, sources, func(deviceStates map[string][]usbip.ControlDeviceInfo) error {
 			protoServers := make([]*USBIPServerStatus, 0, len(servers))
 			for _, serverService := range servers {
-				devices, found := deviceStates[serverService.tag]
+				devices, found := deviceStates[serverService.Tag()]
 				if !found {
 					continue
 				}
+				_, dynamic := serverService.(adapter.USBIPDynamicServer)
 				protoServers = append(protoServers, &USBIPServerStatus{
-					ServerTag: serverService.tag,
+					ReadOnly:  !dynamic,
+					ServerTag: serverService.Tag(),
 					Devices:   usbSharedDevicesToProto(devices),
 				})
 			}

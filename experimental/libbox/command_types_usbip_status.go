@@ -8,6 +8,7 @@ type USBIPServerStatusUpdate struct {
 
 type USBIPServerStatus struct {
 	ServerTag string
+	ReadOnly  bool
 	Devices   []USBSharedDevice
 }
 
@@ -77,6 +78,7 @@ func usbipServerStatusFromGRPC(status *daemon.USBIPServerStatus) USBIPServerStat
 	}
 	return USBIPServerStatus{
 		ServerTag: status.GetServerTag(),
+		ReadOnly:  status.GetReadOnly(),
 		Devices:   devices,
 	}
 }
