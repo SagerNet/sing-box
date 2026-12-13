@@ -34,7 +34,6 @@ import (
 	"github.com/sagernet/sing-tun"
 	"github.com/sagernet/sing-tun/gtcpip/header"
 	"github.com/sagernet/sing/common"
-	"github.com/sagernet/sing/common/auth"
 	"github.com/sagernet/sing/common/bufio"
 	E "github.com/sagernet/sing/common/exceptions"
 	"github.com/sagernet/sing/common/json/badoption"
@@ -347,7 +346,7 @@ func runOpenVPNSelfToSelf(t *testing.T, testCase openVPNSelfCase) {
 		},
 		Network: testCase.protocol,
 		Address: []netip.Prefix{serverPrefix},
-		Users: []auth.User{
+		Users: []option.VPNServerUser{
 			{
 				Username: openVPNTLSUsername,
 				Password: openVPNTLSPassword,
@@ -760,7 +759,7 @@ func TestOpenVPNClientReconnectSelfToSelf(t *testing.T) {
 			PingInterval: badoption.Duration(time.Second),
 			PingRestart:  badoption.Duration(2 * time.Second),
 		},
-		Users: []auth.User{
+		Users: []option.VPNServerUser{
 			{
 				Username: openVPNTLSUsername,
 				Password: openVPNTLSPassword,
@@ -801,7 +800,7 @@ func testOpenVPNDockerOfficialClientToSingBoxServer(t *testing.T) {
 			KeyPath:               filepath.Join(workspace, "server.key"),
 			ClientCertificatePath: filepath.Join(workspace, "ca.crt"),
 		},
-		Users: []auth.User{
+		Users: []option.VPNServerUser{
 			{
 				Username: openVPNTLSUsername,
 				Password: openVPNTLSPassword,

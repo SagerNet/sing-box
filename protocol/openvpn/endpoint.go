@@ -18,7 +18,6 @@ import (
 	"github.com/sagernet/sing-tun"
 	"github.com/sagernet/sing-tun/gtcpip/header"
 	"github.com/sagernet/sing/common"
-	"github.com/sagernet/sing/common/auth"
 	"github.com/sagernet/sing/common/bufio"
 	E "github.com/sagernet/sing/common/exceptions"
 	M "github.com/sagernet/sing/common/metadata"
@@ -365,7 +364,7 @@ func packetSourceAddress(packet []byte, inet4Address netip.Addr, inet6Address ne
 	return inet4Address
 }
 
-func authenticatorFromUsers(users []auth.User) ovpn.UserPassAuthenticator {
+func authenticatorFromUsers(users []option.VPNServerUser) ovpn.UserPassAuthenticator {
 	if len(users) == 0 {
 		return nil
 	}

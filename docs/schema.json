@@ -3909,7 +3909,7 @@
             "users": {
               "type": "array",
               "items": {
-                "$ref": "#/$defs/User"
+                "$ref": "#/$defs/VPNServerUser"
               }
             },
             "client_certificate": {
@@ -4334,7 +4334,7 @@
             "users": {
               "type": "array",
               "items": {
-                "$ref": "#/$defs/User"
+                "$ref": "#/$defs/VPNServerUser"
               }
             },
             "version": {
@@ -5272,7 +5272,7 @@
             "users": {
               "type": "array",
               "items": {
-                "$ref": "#/$defs/User"
+                "$ref": "#/$defs/VPNServerUser"
               }
             },
             "static_key": {
@@ -18627,6 +18627,31 @@
         },
         "alterId": {
           "type": "integer"
+        }
+      },
+      "additionalProperties": false
+    },
+    "VPNServerUser": {
+      "type": "object",
+      "properties": {
+        "username": {
+          "type": "string"
+        },
+        "password": {
+          "type": "string"
+        },
+        "address": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/IPPrefix"
+            },
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/IPPrefix"
+              }
+            }
+          ]
         }
       },
       "additionalProperties": false

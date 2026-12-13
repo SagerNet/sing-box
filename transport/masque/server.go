@@ -28,13 +28,14 @@ type ServerHandler interface {
 }
 
 type ServerOptions struct {
-	Context         context.Context
-	Logger          logger.ContextLogger
-	Path            string
-	Address         []netip.Prefix
-	AdvertiseRoutes []netip.Prefix
-	Resolve         func(ctx context.Context, domain string) ([]netip.Addr, error)
-	Handler         ServerHandler
+	Context          context.Context
+	Logger           logger.ContextLogger
+	Path             string
+	Address          []netip.Prefix
+	UserAddressPools map[string][]netip.Prefix
+	AdvertiseRoutes  []netip.Prefix
+	Resolve          func(ctx context.Context, domain string) ([]netip.Addr, error)
+	Handler          ServerHandler
 }
 
 type Server struct {
@@ -42,6 +43,7 @@ type Server struct {
 	logger          logger.ContextLogger
 	template        *Template
 	pools           []*addressPool
+	reserved        *netipx.IPSet
 	inet4Address    netip.Addr
 	inet6Address    netip.Addr
 	advertiseRoutes *netipx.IPSet
@@ -79,6 +81,16 @@ func NewServer(options ServerOptions) (*Server, error) {
 		handler:   options.Handler,
 		addresses: make(map[netip.Addr]*serverSession),
 	}
+	var reserved netipx.IPSetBuilder
+	for _, prefixes := range options.UserAddressPools {
+		for _, prefix := range prefixes {
+			reserved.AddPrefix(prefix)
+		}
+	}
+	server.reserved, err = reserved.IPSet()
+	if err != nil {
+		return nil, E.Cause(err, "build user address pools")
+	}
 	var builder netipx.IPSetBuilder
 	for _, address := range options.Address {
 		builder.AddPrefix(address.Masked())
@@ -93,13 +105,10 @@ func NewServer(options ServerOptions) (*Server, error) {
 			}
 			server.inet6Address = address.Addr()
 		}
-		pool := newAddressPool(address)
-		probe, allocated := pool.allocate()
-		if !allocated {
-			return nil, E.New("address ", address, " leaves no addresses to assign")
+		pool, poolErr := newAddressPool(address, options.UserAddressPools, server.reserved)
+		if poolErr != nil {
+			return nil, poolErr
 		}
-		pool.release(probe)
-		pool.next = pool.prefix.Addr()
 		server.pools = append(server.pools, pool)
 	}
 	if len(options.AdvertiseRoutes) == 0 {
@@ -153,7 +162,7 @@ func (s *Server) NewTunnelRequest(ctx context.Context, request transportHTTP.Tun
 	}
 	current.user, _ = auth.UserFromContext[string](ctx)
 	for _, pool := range s.pools {
-		address, allocated := pool.allocate()
+		address, allocated := pool.allocate(current.user)
 		if !allocated {
 			continue
 		}
@@ -257,7 +266,7 @@ func (s *Server) lookup(destination netip.Addr, protocol uint8) *serverSession {
 	if loaded {
 		return current
 	}
-	if destination == s.inet4Address || destination == s.inet6Address {
+	if destination == s.inet4Address || destination == s.inet6Address || s.reserved.Contains(destination) {
 		return nil
 	}
 	for _, advertisement := range slices.Backward(s.advertisements) {
@@ -292,9 +301,22 @@ func (s *Server) Contains(address netip.Addr) bool {
 	s.access.RLock()
 	defer s.access.RUnlock()
 	_, loaded := s.addresses[address]
-	return loaded || slices.ContainsFunc(s.advertisements, func(it *serverSession) bool {
+	if loaded || s.reserved.Contains(address) {
+		return loaded
+	}
+	return slices.ContainsFunc(s.advertisements, func(it *serverSession) bool {
 		return rangesContain(it.peerRoutes, address)
 	})
+}
+
+func (s *Server) AuthenticatedUsername(sourceAddress netip.Addr) string {
+	s.access.RLock()
+	defer s.access.RUnlock()
+	current, loaded := s.addresses[sourceAddress]
+	if !loaded {
+		return ""
+	}
+	return current.user
 }
 
 func (s *Server) WritePacketBuffers(packetBuffers []*buf.Buffer, forwarded bool) error {
@@ -420,7 +442,7 @@ func (s *serverSession) handlePacket(buffer *buf.Buffer) {
 	s.server.access.RUnlock()
 	errorType := tun.ICMPErrorNoRoute
 	switch {
-	case !slices.Contains(s.addresses, source) && !rangesContain(peerRoutes, source):
+	case !slices.Contains(s.addresses, source) && (s.server.reserved.Contains(source) || !rangesContain(peerRoutes, source)):
 		errorType = tun.ICMPErrorSourcePolicy
 	case destination.IsLinkLocalUnicast() || destination.IsLinkLocalMulticast() || destination.IsInterfaceLocalMulticast():
 		buffer.Release()
