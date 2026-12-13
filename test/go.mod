@@ -156,7 +156,7 @@ require (
 	github.com/sagernet/sing-openconnect v0.1.1-0.20261203142749-a72ef1dd4ddf // indirect
 	github.com/sagernet/sing-shadowtls v0.2.2-0.20261130041900-48a23e99c5db // indirect
 	github.com/sagernet/sing-snell v0.0.0-20261130040758-408285b2f496 // indirect
-	github.com/sagernet/sing-usbip v0.0.0-20261207105222-acdb2783a594 // indirect
+	github.com/sagernet/sing-usbip v0.0.0-20261213124922-319ba1040798 // indirect
 	github.com/sagernet/sing-vmess v0.2.9-0.20261130040717-f97239c0f17e // indirect
 	github.com/sagernet/smux v1.5.50-sing-box-mod.1 // indirect
 	github.com/sagernet/tailscale v1.102.1-sing-box-1.14-mod.5.0.20261019070639-79c1732442a9 // indirect
