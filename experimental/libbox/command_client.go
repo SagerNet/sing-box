@@ -38,12 +38,8 @@ type CommandClient struct {
 }
 
 type CommandClientOptions struct {
-	commands       []int32
+	Commands       []int32
 	StatusInterval int64
-}
-
-func (o *CommandClientOptions) AddCommand(command int32) {
-	o.commands = append(o.commands, command)
 }
 
 type CommandClientHandler interface {
@@ -84,11 +80,11 @@ func NewStandaloneCommandClient() *CommandClient {
 	}
 }
 
-func NewCommandClient(handler CommandClientHandler, options *CommandClientOptions) *CommandClient {
+func NewCommandClient(handler CommandClientHandler, options CommandClientOptions) *CommandClient {
 	ctx, cancel := context.WithCancel(context.Background())
 	return &CommandClient{
 		handler: handler,
-		options: common.PtrValueOrDefault(options),
+		options: options,
 		ctx:     ctx,
 		cancel:  cancel,
 	}
@@ -314,7 +310,7 @@ func (c *CommandClient) connect(dial func(context.Context) (*grpc.ClientConn, da
 }
 
 func (c *CommandClient) dispatchCommands(client daemon.StartedServiceClient, ctx context.Context) error {
-	for _, command := range c.options.commands {
+	for _, command := range c.options.Commands {
 		switch command {
 		case CommandLog:
 			go c.handleLogStream(client, ctx)
@@ -1019,27 +1015,23 @@ func (c *CommandClient) SubscribeOpenConnectStatus(handler OpenConnectStatusHand
 	return session, nil
 }
 
-func (c *CommandClient) SubmitOpenConnectAuthResponse(endpointTag string, challengeID string, response *OpenConnectAuthResponse) error {
-	submission := &daemon.OpenConnectAuthResponseSubmission{
+func (c *CommandClient) SubmitOpenConnectAuthFormResponse(endpointTag string, challengeID string, values []OpenConnectFormValue) error {
+	return c.submitOpenConnectAuthResponse(&daemon.OpenConnectAuthResponseSubmission{
 		EndpointTag: endpointTag,
 		ChallengeID: challengeID,
-	}
-	if response.formValues != nil {
-		submission.Response = &daemon.OpenConnectAuthResponseSubmission_Form{Form: &daemon.OpenConnectAuthFormResponse{
-			Values: response.formValues.values,
-		}}
-	}
-	if response.browserResult != nil {
-		submission.Response = &daemon.OpenConnectAuthResponseSubmission_Browser{Browser: &daemon.OpenConnectBrowserResult{
-			FinalURL: response.browserResult.FinalURL,
-			Cookies: common.Map(response.browserResult.cookies, func(cookie openConnectBrowserCookie) *daemon.OpenConnectBrowserCookie {
-				return &daemon.OpenConnectBrowserCookie{Name: cookie.Name, Value: cookie.Value}
-			}),
-			Headers: common.Map(response.browserResult.headers, func(header openConnectBrowserHeader) *daemon.OpenConnectBrowserHeader {
-				return &daemon.OpenConnectBrowserHeader{Name: header.Name, Values: header.Values}
-			}),
-		}}
-	}
+		Response:    &daemon.OpenConnectAuthResponseSubmission_Form{Form: openConnectFormResponseToProto(values)},
+	})
+}
+
+func (c *CommandClient) SubmitOpenConnectBrowserAuthResponse(endpointTag string, challengeID string, result OpenConnectBrowserResult) error {
+	return c.submitOpenConnectAuthResponse(&daemon.OpenConnectAuthResponseSubmission{
+		EndpointTag: endpointTag,
+		ChallengeID: challengeID,
+		Response:    &daemon.OpenConnectAuthResponseSubmission_Browser{Browser: result.toProto()},
+	})
+}
+
+func (c *CommandClient) submitOpenConnectAuthResponse(submission *daemon.OpenConnectAuthResponseSubmission) error {
 	_, err := callWithResult(c, func(ctx context.Context, client daemon.StartedServiceClient) (*emptypb.Empty, error) {
 		return client.SubmitOpenConnectAuthResponse(ctx, submission)
 	})
@@ -1398,7 +1390,7 @@ func (c *CommandClient) SubscribeTaildropInbox(endpointTag string, handler Taild
 	return session, nil
 }
 
-func (c *CommandClient) SendTaildropFiles(options *TaildropSendOptions, handler TaildropSendHandler) (*TaildropSendSession, error) {
+func (c *CommandClient) SendTaildropFiles(options TaildropSendOptions, handler TaildropSendHandler) (*TaildropSendSession, error) {
 	client, parentCtx, err := c.getClientForCall()
 	if err != nil {
 		return nil, E.Cause(err, "send taildrop files")
@@ -1422,7 +1414,12 @@ func (c *CommandClient) SendTaildropFiles(options *TaildropSendOptions, handler 
 		Message: &daemon.TaildropSendClientMessage_Start{Start: &daemon.TaildropSendStart{
 			EndpointTag:  options.EndpointTag,
 			PeerStableID: options.PeerStableID,
-			Files:        options.files,
+			Files: common.Map(options.Files, func(file TaildropOutgoingFile) *daemon.TaildropOutgoingFile {
+				return &daemon.TaildropOutgoingFile{
+					Name: file.Name,
+					Size: file.Size,
+				}
+			}),
 		}},
 	})
 	if sendErr != nil {
