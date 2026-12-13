@@ -101,6 +101,7 @@ var mdnsResponderSupportsNoErrorSocket = func() bool {
 type systemResolver struct {
 	initOnce    sync.Once
 	connection  *dnsTransport.ConnPool[net.Conn]
+	writeAccess sync.Mutex
 	queryAccess sync.Mutex
 	queryId     uint64
 	queries     map[uint64]*systemPendingQuery
@@ -108,6 +109,7 @@ type systemResolver struct {
 
 type systemPendingQuery struct {
 	conn           net.Conn
+	id             uint64
 	name           string
 	qtype          uint16
 	qclass         uint16
@@ -167,8 +169,10 @@ func (r *systemResolver) exchangeAsync(ctx context.Context, interfaceIndex uint3
 		if created {
 			go r.recvLoop(conn)
 		}
+		r.writeAccess.Lock()
 		queryId := r.register(ctx, connCtx, conn, name, qtype, qclass, callback)
 		_, writeErr := conn.Write(buildQueryRequest(queryId, interfaceIndex, name, qtype, qclass))
+		r.writeAccess.Unlock()
 		if writeErr == nil {
 			return
 		}
@@ -273,6 +277,7 @@ func (r *systemResolver) register(ctx context.Context, connCtx context.Context, 
 	queryId := r.queryId
 	pending := &systemPendingQuery{
 		conn:     conn,
+		id:       queryId,
 		name:     name,
 		qtype:    qtype,
 		qclass:   qclass,
@@ -307,13 +312,22 @@ func (r *systemResolver) cancelQuery(queryId uint64, ctx context.Context) {
 	if pending == nil {
 		return
 	}
-	_, err := pending.conn.Write(appendResponderHeader(make([]byte, 0, mdnsResponderHeaderLength), mdnsResponderCancelRequest, 0, queryId, 0))
+	r.releaseQuery(pending)
+	pending.callback(nil, ctx.Err())
+}
+
+// DNSServiceQueryRecord keeps producing updates until the client cancels
+// the operation, even after the last reply in a batch.
+func (r *systemResolver) releaseQuery(pending *systemPendingQuery) {
+	request := appendResponderHeader(make([]byte, 0, mdnsResponderHeaderLength), mdnsResponderCancelRequest, 0, pending.id, 0)
+	r.writeAccess.Lock()
+	_, err := pending.conn.Write(request)
+	r.writeAccess.Unlock()
 	if err != nil {
 		r.connection.Invalidate(pending.conn, err)
 	} else {
 		r.connection.Release(pending.conn, true)
 	}
-	pending.callback(nil, ctx.Err())
 }
 
 func (r *systemResolver) completeConnClosed(queryId uint64, connCtx context.Context) {
@@ -327,7 +341,7 @@ func (r *systemResolver) completeConnClosed(queryId uint64, connCtx context.Cont
 func (r *systemResolver) finish(pending *systemPendingQuery, err error) {
 	pending.stopContext()
 	pending.stopConn()
-	r.connection.Release(pending.conn, true)
+	r.releaseQuery(pending)
 	if err != nil {
 		pending.callback(nil, err)
 		return
