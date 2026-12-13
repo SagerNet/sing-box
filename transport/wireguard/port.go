@@ -23,6 +23,10 @@ func (e *Endpoint) WritePackets(packets [][]byte) error {
 	if wgDevice == nil {
 		return E.New("WireGuard device is not ready")
 	}
+	err := e.resume()
+	if err != nil {
+		return err
+	}
 	packetRefs := make([]*device.InputPacketRef, 0, len(packets))
 	refs := make([]device.InputPacketRef, len(packets))
 	packetSlices := make([][]byte, len(packets))
