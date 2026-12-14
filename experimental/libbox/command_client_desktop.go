@@ -43,6 +43,42 @@ func callDesktopWithResult[T any](c *CommandClient, call func(context.Context, r
 	return call(ctx, client)
 }
 
+const (
+	DaemonOwnershipAvailable = int32(rpc.DaemonOwnership_DAEMON_OWNERSHIP_AVAILABLE)
+	DaemonOwnershipCaller    = int32(rpc.DaemonOwnership_DAEMON_OWNERSHIP_CALLER)
+	DaemonOwnershipOther     = int32(rpc.DaemonOwnership_DAEMON_OWNERSHIP_OTHER)
+)
+
+func (c *CommandClient) GetServiceOwnership() (int32, error) {
+	return callDesktopWithResult(c, func(ctx context.Context, client rpc.DesktopClient) (int32, error) {
+		info, err := client.GetDaemonInfo(ctx, &emptypb.Empty{})
+		if err != nil {
+			return 0, E.Cause(err, "get daemon info")
+		}
+		return int32(info.Ownership), nil
+	})
+}
+
+func (c *CommandClient) ClaimService() error {
+	_, err := callDesktopWithResult(c, func(ctx context.Context, client rpc.DesktopClient) (*emptypb.Empty, error) {
+		return client.ClaimService(ctx, &emptypb.Empty{})
+	})
+	if err != nil {
+		return E.Cause(err, "claim service")
+	}
+	return nil
+}
+
+func (c *CommandClient) TakeOverService() error {
+	_, err := callDesktopWithResult(c, func(ctx context.Context, client rpc.DesktopClient) (*emptypb.Empty, error) {
+		return client.TakeOverService(ctx, &emptypb.Empty{})
+	})
+	if err != nil {
+		return E.Cause(err, "take over service")
+	}
+	return nil
+}
+
 func (c *CommandClient) StartOrReloadService(configContent string) error {
 	_, err := callDesktopWithResult(c, func(ctx context.Context, client rpc.DesktopClient) (*emptypb.Empty, error) {
 		return client.StartOrReloadService(ctx, wrapperspb.String(configContent))

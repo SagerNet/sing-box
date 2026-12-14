@@ -32,7 +32,7 @@ type reportFormat struct {
 }
 
 var reportFormats = map[int32]reportFormat{
-	ReportCrash: {"crash_reports", "crashedAt", []string{"metadata.json", "native.log", "go.log", "configuration.json"}},
+	ReportCrash: {"crash_reports", "crashedAt", []string{"metadata.json", "native.log", "go.log", "managed.log", "configuration.json"}},
 	ReportOOM:   {oomkiller.ReportsDirectoryName, "recordedAt", []string{"metadata.json", "configuration.json", "go.log"}},
 	ReportPower: {powerreport.ReportsDirectoryName, "startedAt", []string{"metadata.json", "configuration.json", "timeline.jsonl", "events.jsonl", "go.log"}},
 }
@@ -63,7 +63,8 @@ func (h *windowsCommandHandler) openReport(reports *os.Root, name string) (*os.R
 		report.Close()
 		return nil, err
 	}
-	if err == nil && string(bytes.TrimSpace(owner)) != h.userID {
+	ownerID, _ := h.owner()
+	if err == nil && string(bytes.TrimSpace(owner)) != ownerID {
 		report.Close()
 		return nil, os.ErrNotExist
 	}
@@ -175,15 +176,15 @@ func (h *windowsCommandHandler) ReadReport(request *rpc.ReportRequest, stream rp
 			return err
 		}
 	}
-	if request.Kind == ReportCrash {
-		return nil
-	}
 	entries, err := fs.ReadDir(report.FS(), ".")
 	if err != nil {
 		return err
 	}
 	for _, entry := range entries {
 		if !entry.Type().IsRegular() || strings.HasPrefix(entry.Name(), ".") || slices.Contains(files, entry.Name()) {
+			continue
+		}
+		if request.Kind == ReportCrash && !strings.EqualFold(path.Ext(entry.Name()), ".dmp") {
 			continue
 		}
 		err = stream.Send(&rpc.ReportFile{Name: entry.Name(), IsProfile: true})
