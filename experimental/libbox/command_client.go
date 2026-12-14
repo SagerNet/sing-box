@@ -5,7 +5,6 @@ import (
 	"io"
 	"net"
 	"os"
-	"path/filepath"
 	"strconv"
 	"sync"
 	"time"
@@ -126,11 +125,7 @@ func dialTarget() (string, func(context.Context, string) (net.Conn, error)) {
 		}
 	}
 	if sCommandServerListenPort == 0 {
-		socketPath := filepath.Join(sBasePath, "command.sock")
-		return "passthrough:///command-socket", func(ctx context.Context, _ string) (net.Conn, error) {
-			var networkDialer net.Dialer
-			return networkDialer.DialContext(ctx, "unix", socketPath)
-		}
+		return "passthrough:///command-socket", dialCommandSocket
 	}
 	return net.JoinHostPort("127.0.0.1", strconv.Itoa(int(sCommandServerListenPort))), nil
 }
@@ -544,6 +539,9 @@ func (c *CommandClient) handleConnectionsStream(client daemon.StartedServiceClie
 		Interval: interval,
 	})
 	if err != nil {
+		if status.Code(err) == codes.Unimplemented {
+			return
+		}
 		c.handler.Disconnected(E.Cause(err, "subscribe connections").Error())
 		return
 	}
@@ -551,6 +549,9 @@ func (c *CommandClient) handleConnectionsStream(client daemon.StartedServiceClie
 	for {
 		events, err := stream.Recv()
 		if err != nil {
+			if status.Code(err) == codes.Unimplemented {
+				return
+			}
 			c.handler.Disconnected(E.Cause(err, "connections stream recv").Error())
 			return
 		}
@@ -928,7 +929,7 @@ func (c *CommandClient) StartSTUNTest(server string, outboundTag string, handler
 	return session, nil
 }
 
-func subscribeStatus[T any](c *CommandClient, session *streamSession, name string, start func(context.Context, daemon.StartedServiceClient) (grpc.ServerStreamingClient[T], error), onUpdate func(*T), onError func(string)) error {
+func subscribeStatus[T any](c *CommandClient, session *streamSession, name string, optional bool, start func(context.Context, daemon.StartedServiceClient) (grpc.ServerStreamingClient[T], error), onUpdate func(*T), onError func(string)) error {
 	client, parentCtx, err := c.getClientForCall()
 	if err != nil {
 		return E.Cause(err, "subscribe ", name)
@@ -964,7 +965,7 @@ func subscribeStatus[T any](c *CommandClient, session *streamSession, name strin
 				if session.ctx.Err() != nil {
 					return
 				}
-				if status.Code(recvErr) == codes.NotFound || status.Code(recvErr) == codes.Unavailable {
+				if optional && (status.Code(recvErr) == codes.NotFound || status.Code(recvErr) == codes.Unavailable) {
 					return
 				}
 				onError(E.Cause(recvErr, name, " recv").Error())
@@ -978,7 +979,7 @@ func subscribeStatus[T any](c *CommandClient, session *streamSession, name strin
 
 func (c *CommandClient) SubscribeTailscaleStatus(handler TailscaleStatusHandler) (*TailscaleStatusSubscription, error) {
 	session := new(TailscaleStatusSubscription)
-	err := subscribeStatus(c, &session.streamSession, "tailscale status", func(ctx context.Context, client daemon.StartedServiceClient) (grpc.ServerStreamingClient[daemon.TailscaleStatusUpdate], error) {
+	err := subscribeStatus(c, &session.streamSession, "tailscale status", true, func(ctx context.Context, client daemon.StartedServiceClient) (grpc.ServerStreamingClient[daemon.TailscaleStatusUpdate], error) {
 		return client.SubscribeTailscaleStatus(ctx, &emptypb.Empty{})
 	}, func(update *daemon.TailscaleStatusUpdate) {
 		handler.OnStatusUpdate(tailscaleStatusUpdateFromGRPC(update))
@@ -991,7 +992,7 @@ func (c *CommandClient) SubscribeTailscaleStatus(handler TailscaleStatusHandler)
 
 func (c *CommandClient) SubscribeUSBIPServerStatus(handler USBIPServerStatusHandler) (*USBIPServerStatusSubscription, error) {
 	session := new(USBIPServerStatusSubscription)
-	err := subscribeStatus(c, &session.streamSession, "usbip server status", func(ctx context.Context, client daemon.StartedServiceClient) (grpc.ServerStreamingClient[daemon.USBIPServerStatusUpdate], error) {
+	err := subscribeStatus(c, &session.streamSession, "usbip server status", true, func(ctx context.Context, client daemon.StartedServiceClient) (grpc.ServerStreamingClient[daemon.USBIPServerStatusUpdate], error) {
 		return client.SubscribeUSBIPServerStatus(ctx, &emptypb.Empty{})
 	}, func(update *daemon.USBIPServerStatusUpdate) {
 		handler.OnStatusUpdate(usbipServerStatusUpdateFromGRPC(update))
@@ -1004,7 +1005,7 @@ func (c *CommandClient) SubscribeUSBIPServerStatus(handler USBIPServerStatusHand
 
 func (c *CommandClient) SubscribeOpenConnectStatus(handler OpenConnectStatusHandler) (*OpenConnectStatusSubscription, error) {
 	session := new(OpenConnectStatusSubscription)
-	err := subscribeStatus(c, &session.streamSession, "openconnect status", func(ctx context.Context, client daemon.StartedServiceClient) (grpc.ServerStreamingClient[daemon.OpenConnectStatusUpdate], error) {
+	err := subscribeStatus(c, &session.streamSession, "openconnect status", true, func(ctx context.Context, client daemon.StartedServiceClient) (grpc.ServerStreamingClient[daemon.OpenConnectStatusUpdate], error) {
 		return client.SubscribeOpenConnectStatus(ctx, &emptypb.Empty{})
 	}, func(update *daemon.OpenConnectStatusUpdate) {
 		handler.OnStatusUpdate(openConnectStatusUpdateFromGRPC(update))
@@ -1056,7 +1057,7 @@ func (c *CommandClient) CancelOpenConnectAuthChallenge(endpointTag string, chall
 
 func (c *CommandClient) SubscribeOpenVPNStatus(handler OpenVPNStatusHandler) (*OpenVPNStatusSubscription, error) {
 	session := new(OpenVPNStatusSubscription)
-	err := subscribeStatus(c, &session.streamSession, "openvpn status", func(ctx context.Context, client daemon.StartedServiceClient) (grpc.ServerStreamingClient[daemon.OpenVPNStatusUpdate], error) {
+	err := subscribeStatus(c, &session.streamSession, "openvpn status", true, func(ctx context.Context, client daemon.StartedServiceClient) (grpc.ServerStreamingClient[daemon.OpenVPNStatusUpdate], error) {
 		return client.SubscribeOpenVPNStatus(ctx, &emptypb.Empty{})
 	}, func(update *daemon.OpenVPNStatusUpdate) {
 		handler.OnStatusUpdate(openVPNStatusUpdateFromGRPC(update))
@@ -1069,7 +1070,7 @@ func (c *CommandClient) SubscribeOpenVPNStatus(handler OpenVPNStatusHandler) (*O
 
 func (c *CommandClient) SubscribeIKEv2Status(handler IKEv2StatusHandler) (*IKEv2StatusSubscription, error) {
 	session := new(IKEv2StatusSubscription)
-	err := subscribeStatus(c, &session.streamSession, "ikev2 status", func(ctx context.Context, client daemon.StartedServiceClient) (grpc.ServerStreamingClient[daemon.IKEv2StatusUpdate], error) {
+	err := subscribeStatus(c, &session.streamSession, "ikev2 status", true, func(ctx context.Context, client daemon.StartedServiceClient) (grpc.ServerStreamingClient[daemon.IKEv2StatusUpdate], error) {
 		return client.SubscribeIKEv2Status(ctx, &emptypb.Empty{})
 	}, func(update *daemon.IKEv2StatusUpdate) {
 		handler.OnStatusUpdate(IKEv2StatusUpdate{
@@ -1379,7 +1380,7 @@ func (c *CommandClient) ProvideUSBDevices(handler USBProviderHandler) (*USBProvi
 
 func (c *CommandClient) SubscribeTaildropInbox(endpointTag string, handler TaildropInboxHandler) (*TaildropInboxSubscription, error) {
 	session := new(TaildropInboxSubscription)
-	err := subscribeStatus(c, &session.streamSession, "taildrop inbox", func(ctx context.Context, client daemon.StartedServiceClient) (grpc.ServerStreamingClient[daemon.TaildropInbox], error) {
+	err := subscribeStatus(c, &session.streamSession, "taildrop inbox", true, func(ctx context.Context, client daemon.StartedServiceClient) (grpc.ServerStreamingClient[daemon.TaildropInbox], error) {
 		return client.SubscribeTaildropInbox(ctx, &daemon.SubscribeTaildropInboxRequest{EndpointTag: endpointTag})
 	}, func(update *daemon.TaildropInbox) {
 		handler.OnInboxUpdate(taildropInboxFromGRPC(update))

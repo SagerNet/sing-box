@@ -3,7 +3,7 @@
 // Copyright (c) Tailscale Inc & contributors
 // SPDX-License-Identifier: BSD-3-Clause
 
-package main
+package desktop
 
 import (
 	"io"
@@ -30,6 +30,7 @@ const (
 	s4uCheckLogonHours  uint32 = 0x2
 	networkLogon        int32  = 3
 	tokenSourceLength          = 8
+	seTcbPrivilege             = "SeTcbPrivilege"
 	seBackupPrivilege          = "SeBackupPrivilege"
 	seRestorePrivilege         = "SeRestorePrivilege"
 )

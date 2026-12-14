@@ -116,7 +116,7 @@ func NewStartedService(options ServiceOptions) *StartedService {
 		clashModeSubscriber:     observable.NewSubscriber[struct{}](1),
 		notificationSubscriber:  observable.NewSubscriber[*NotificationEvent](notificationQueueSize),
 	}
-	s.serviceStatusObserver = observable.NewObserver(s.serviceStatusSubscriber, 2)
+	s.serviceStatusObserver = observable.NewObserver(s.serviceStatusSubscriber, 4)
 	s.logObserver = observable.NewObserver(s.logSubscriber, 64)
 	s.urlTestObserver = observable.NewObserver(s.urlTestSubscriber, 1)
 	s.clashModeObserver = observable.NewObserver(s.clashModeSubscriber, 1)
@@ -258,6 +258,7 @@ func (s *StartedService) StartOrReloadService(ctx context.Context, profileConten
 		return os.ErrClosed
 	}
 	oldInstance := s.instance
+	s.startedAt = time.Time{}
 	if oldInstance != nil {
 		s.instance = nil
 		s.updateStatus(ServiceStatus_STOPPING)
@@ -359,12 +360,15 @@ func (s *StartedService) SetError(err error) {
 }
 
 func (s *StartedService) SubscribeServiceStatus(empty *emptypb.Empty, server grpc.ServerStreamingServer[ServiceStatus]) error {
+	s.serviceAccess.RLock()
 	subscription, done, err := s.serviceStatusObserver.Subscribe()
+	currentStatus := s.serviceStatus
+	s.serviceAccess.RUnlock()
 	if err != nil {
 		return err
 	}
 	defer s.serviceStatusObserver.UnSubscribe(subscription)
-	err = server.Send(s.serviceStatus)
+	err = server.Send(currentStatus)
 	if err != nil {
 		return err
 	}
@@ -793,14 +797,10 @@ func (s *StartedService) SetGroupExpand(ctx context.Context, request *SetGroupEx
 }
 
 func (s *StartedService) SubscribeConnections(request *SubscribeConnectionsRequest, server grpc.ServerStreamingServer[ConnectionEvents]) error {
-	err := s.waitForStarted(server.Context())
+	boxService, err := s.WaitStartedInstance(server.Context())
 	if err != nil {
 		return err
 	}
-	s.serviceAccess.RLock()
-	boxService := s.instance
-	s.serviceAccess.RUnlock()
-
 	trafficManager := boxService.trafficManager
 	if trafficManager == nil {
 		return status.Error(codes.Unimplemented, "connection tracking not available")

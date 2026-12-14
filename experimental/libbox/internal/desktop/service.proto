@@ -1,0 +1,106 @@
+syntax = "proto3";
+
+package libbox.desktop;
+option go_package = "github.com/sagernet/sing-box/experimental/libbox/internal/desktop";
+
+import "google/protobuf/empty.proto";
+import "google/protobuf/wrappers.proto";
+import "daemon/started_service.proto";
+
+service Desktop {
+  rpc StartOrReloadService(google.protobuf.StringValue) returns (google.protobuf.Empty);
+  rpc GetWorkingDirectory(google.protobuf.Empty) returns (WorkingDirectoryInfo);
+  rpc DestroyWorkingDirectory(google.protobuf.Empty) returns (google.protobuf.Empty);
+  rpc GetSecuritySettings(google.protobuf.Empty) returns (SecuritySettings);
+  rpc SetInsecureModeEnabled(google.protobuf.BoolValue) returns (google.protobuf.Empty);
+  rpc GetReportSettings(google.protobuf.Empty) returns (ReportSettings);
+  rpc SetReportSettings(ReportSettings) returns (google.protobuf.Empty);
+  rpc ListReports(ReportRequest) returns (ReportList);
+  rpc ReadReport(ReportRequest) returns (stream ReportFile);
+  rpc MarkReportRead(ReportRequest) returns (google.protobuf.Empty);
+  rpc ExportReport(ReportRequest) returns (stream google.protobuf.BytesValue);
+  rpc DeleteReport(ReportRequest) returns (google.protobuf.Empty);
+  rpc DeleteAllReports(ReportRequest) returns (google.protobuf.Empty);
+  rpc ManageUSBDevices(stream USBRequest) returns (stream USBEvent);
+  rpc InstallUpdate(InstallUpdateRequest) returns (InstallUpdateResponse);
+}
+
+message WorkingDirectoryInfo {
+  string path = 1;
+  int64 size = 2;
+}
+
+message SecuritySettings {
+  bool available = 1;
+  bool insecure_mode_enabled = 2;
+}
+
+message ReportSettings {
+  bool oom_killer_enabled = 1;
+  bool oom_killer_disabled = 2;
+  int64 oom_memory_limit = 3;
+  bool power_report_enabled = 4;
+}
+
+message ReportRequest {
+  int32 kind = 1;
+  string name = 2;
+  bool with_configuration = 3;
+  bool with_log = 4;
+  bool encrypt = 5;
+}
+
+message ReportList {
+  repeated ReportEntry reports = 1;
+}
+
+message ReportEntry {
+  string name = 1;
+  int64 recorded_at = 2;
+  bool is_read = 3;
+}
+
+message ReportFile {
+  string name = 1;
+  bytes content = 2;
+  bool is_profile = 3;
+}
+
+message USBRequest {
+  enum Action {
+    LIST = 0;
+    ATTACH = 1;
+    DETACH = 2;
+  }
+  Action action = 1;
+  string server_tag = 2;
+  string device_id = 3;
+}
+
+message USBEvent {
+  enum Type {
+    REPLY = 0;
+    CHANGED = 1;
+    DETACHED = 2;
+  }
+  Type type = 1;
+  repeated daemon.USBSharedDevice devices = 2;
+  string server_tag = 3;
+  string device_id = 4;
+  string error = 5;
+}
+
+message InstallUpdateRequest {
+  string installer_path = 1;
+}
+
+message InstallUpdateResponse {
+  InstallUpdateResult result = 1;
+}
+
+enum InstallUpdateResult {
+  INSTALL_UPDATE_RESULT_UNSPECIFIED = 0;
+  INSTALL_UPDATE_RESULT_STARTED = 1;
+  INSTALL_UPDATE_RESULT_SIGNER_MISMATCH = 2;
+  INSTALL_UPDATE_RESULT_NOT_NEWER = 3;
+}
