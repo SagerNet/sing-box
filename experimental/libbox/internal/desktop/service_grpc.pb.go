@@ -16,6 +16,9 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
+	Desktop_GetDaemonInfo_FullMethodName           = "/libbox.desktop.Desktop/GetDaemonInfo"
+	Desktop_ClaimService_FullMethodName            = "/libbox.desktop.Desktop/ClaimService"
+	Desktop_TakeOverService_FullMethodName         = "/libbox.desktop.Desktop/TakeOverService"
 	Desktop_StartOrReloadService_FullMethodName    = "/libbox.desktop.Desktop/StartOrReloadService"
 	Desktop_GetWorkingDirectory_FullMethodName     = "/libbox.desktop.Desktop/GetWorkingDirectory"
 	Desktop_DestroyWorkingDirectory_FullMethodName = "/libbox.desktop.Desktop/DestroyWorkingDirectory"
@@ -37,6 +40,9 @@ const (
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type DesktopClient interface {
+	GetDaemonInfo(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*DaemonInfo, error)
+	ClaimService(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	TakeOverService(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	StartOrReloadService(ctx context.Context, in *wrapperspb.StringValue, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	GetWorkingDirectory(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*WorkingDirectoryInfo, error)
 	DestroyWorkingDirectory(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*emptypb.Empty, error)
@@ -60,6 +66,36 @@ type desktopClient struct {
 
 func NewDesktopClient(cc grpc.ClientConnInterface) DesktopClient {
 	return &desktopClient{cc}
+}
+
+func (c *desktopClient) GetDaemonInfo(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*DaemonInfo, error) {
+	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
+	out := new(DaemonInfo)
+	err := c.cc.Invoke(ctx, Desktop_GetDaemonInfo_FullMethodName, in, out, cOpts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *desktopClient) ClaimService(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, Desktop_ClaimService_FullMethodName, in, out, cOpts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *desktopClient) TakeOverService(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, Desktop_TakeOverService_FullMethodName, in, out, cOpts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
 }
 
 func (c *desktopClient) StartOrReloadService(ctx context.Context, in *wrapperspb.StringValue, opts ...grpc.CallOption) (*emptypb.Empty, error) {
@@ -237,6 +273,9 @@ func (c *desktopClient) InstallUpdate(ctx context.Context, in *InstallUpdateRequ
 // All implementations must embed UnimplementedDesktopServer
 // for forward compatibility.
 type DesktopServer interface {
+	GetDaemonInfo(context.Context, *emptypb.Empty) (*DaemonInfo, error)
+	ClaimService(context.Context, *emptypb.Empty) (*emptypb.Empty, error)
+	TakeOverService(context.Context, *emptypb.Empty) (*emptypb.Empty, error)
 	StartOrReloadService(context.Context, *wrapperspb.StringValue) (*emptypb.Empty, error)
 	GetWorkingDirectory(context.Context, *emptypb.Empty) (*WorkingDirectoryInfo, error)
 	DestroyWorkingDirectory(context.Context, *emptypb.Empty) (*emptypb.Empty, error)
@@ -261,6 +300,18 @@ type DesktopServer interface {
 // NOTE: this should be embedded by value instead of pointer to avoid a nil
 // pointer dereference when methods are called.
 type UnimplementedDesktopServer struct{}
+
+func (UnimplementedDesktopServer) GetDaemonInfo(context.Context, *emptypb.Empty) (*DaemonInfo, error) {
+	return nil, status.Error(codes.Unimplemented, "method GetDaemonInfo not implemented")
+}
+
+func (UnimplementedDesktopServer) ClaimService(context.Context, *emptypb.Empty) (*emptypb.Empty, error) {
+	return nil, status.Error(codes.Unimplemented, "method ClaimService not implemented")
+}
+
+func (UnimplementedDesktopServer) TakeOverService(context.Context, *emptypb.Empty) (*emptypb.Empty, error) {
+	return nil, status.Error(codes.Unimplemented, "method TakeOverService not implemented")
+}
 
 func (UnimplementedDesktopServer) StartOrReloadService(context.Context, *wrapperspb.StringValue) (*emptypb.Empty, error) {
 	return nil, status.Error(codes.Unimplemented, "method StartOrReloadService not implemented")
@@ -340,6 +391,60 @@ func RegisterDesktopServer(s grpc.ServiceRegistrar, srv DesktopServer) {
 		t.testEmbeddedByValue()
 	}
 	s.RegisterService(&Desktop_ServiceDesc, srv)
+}
+
+func _Desktop_GetDaemonInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(emptypb.Empty)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DesktopServer).GetDaemonInfo(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: Desktop_GetDaemonInfo_FullMethodName,
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DesktopServer).GetDaemonInfo(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Desktop_ClaimService_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(emptypb.Empty)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DesktopServer).ClaimService(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: Desktop_ClaimService_FullMethodName,
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DesktopServer).ClaimService(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Desktop_TakeOverService_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(emptypb.Empty)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DesktopServer).TakeOverService(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: Desktop_TakeOverService_FullMethodName,
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DesktopServer).TakeOverService(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
 }
 
 func _Desktop_StartOrReloadService_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
@@ -594,6 +699,18 @@ var Desktop_ServiceDesc = grpc.ServiceDesc{
 	ServiceName: "libbox.desktop.Desktop",
 	HandlerType: (*DesktopServer)(nil),
 	Methods: []grpc.MethodDesc{
+		{
+			MethodName: "GetDaemonInfo",
+			Handler:    _Desktop_GetDaemonInfo_Handler,
+		},
+		{
+			MethodName: "ClaimService",
+			Handler:    _Desktop_ClaimService_Handler,
+		},
+		{
+			MethodName: "TakeOverService",
+			Handler:    _Desktop_TakeOverService_Handler,
+		},
 		{
 			MethodName: "StartOrReloadService",
 			Handler:    _Desktop_StartOrReloadService_Handler,

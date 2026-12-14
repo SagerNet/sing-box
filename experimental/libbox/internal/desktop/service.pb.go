@@ -20,6 +20,58 @@ const (
 	_ = protoimpl.EnforceVersion(protoimpl.MaxVersion - 20)
 )
 
+type DaemonOwnership int32
+
+const (
+	DaemonOwnership_DAEMON_OWNERSHIP_UNSPECIFIED DaemonOwnership = 0
+	DaemonOwnership_DAEMON_OWNERSHIP_AVAILABLE   DaemonOwnership = 1
+	DaemonOwnership_DAEMON_OWNERSHIP_CALLER      DaemonOwnership = 2
+	DaemonOwnership_DAEMON_OWNERSHIP_OTHER       DaemonOwnership = 3
+)
+
+// Enum value maps for DaemonOwnership.
+var (
+	DaemonOwnership_name = map[int32]string{
+		0: "DAEMON_OWNERSHIP_UNSPECIFIED",
+		1: "DAEMON_OWNERSHIP_AVAILABLE",
+		2: "DAEMON_OWNERSHIP_CALLER",
+		3: "DAEMON_OWNERSHIP_OTHER",
+	}
+	DaemonOwnership_value = map[string]int32{
+		"DAEMON_OWNERSHIP_UNSPECIFIED": 0,
+		"DAEMON_OWNERSHIP_AVAILABLE":   1,
+		"DAEMON_OWNERSHIP_CALLER":      2,
+		"DAEMON_OWNERSHIP_OTHER":       3,
+	}
+)
+
+func (x DaemonOwnership) Enum() *DaemonOwnership {
+	p := new(DaemonOwnership)
+	*p = x
+	return p
+}
+
+func (x DaemonOwnership) String() string {
+	return protoimpl.X.EnumStringOf(x.Descriptor(), protoreflect.EnumNumber(x))
+}
+
+func (DaemonOwnership) Descriptor() protoreflect.EnumDescriptor {
+	return file_experimental_libbox_internal_desktop_service_proto_enumTypes[0].Descriptor()
+}
+
+func (DaemonOwnership) Type() protoreflect.EnumType {
+	return &file_experimental_libbox_internal_desktop_service_proto_enumTypes[0]
+}
+
+func (x DaemonOwnership) Number() protoreflect.EnumNumber {
+	return protoreflect.EnumNumber(x)
+}
+
+// Deprecated: Use DaemonOwnership.Descriptor instead.
+func (DaemonOwnership) EnumDescriptor() ([]byte, []int) {
+	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{0}
+}
+
 type InstallUpdateResult int32
 
 const (
@@ -56,11 +108,11 @@ func (x InstallUpdateResult) String() string {
 }
 
 func (InstallUpdateResult) Descriptor() protoreflect.EnumDescriptor {
-	return file_experimental_libbox_internal_desktop_service_proto_enumTypes[0].Descriptor()
+	return file_experimental_libbox_internal_desktop_service_proto_enumTypes[1].Descriptor()
 }
 
 func (InstallUpdateResult) Type() protoreflect.EnumType {
-	return &file_experimental_libbox_internal_desktop_service_proto_enumTypes[0]
+	return &file_experimental_libbox_internal_desktop_service_proto_enumTypes[1]
 }
 
 func (x InstallUpdateResult) Number() protoreflect.EnumNumber {
@@ -69,7 +121,7 @@ func (x InstallUpdateResult) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use InstallUpdateResult.Descriptor instead.
 func (InstallUpdateResult) EnumDescriptor() ([]byte, []int) {
-	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{0}
+	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{1}
 }
 
 type USBRequest_Action int32
@@ -105,11 +157,11 @@ func (x USBRequest_Action) String() string {
 }
 
 func (USBRequest_Action) Descriptor() protoreflect.EnumDescriptor {
-	return file_experimental_libbox_internal_desktop_service_proto_enumTypes[1].Descriptor()
+	return file_experimental_libbox_internal_desktop_service_proto_enumTypes[2].Descriptor()
 }
 
 func (USBRequest_Action) Type() protoreflect.EnumType {
-	return &file_experimental_libbox_internal_desktop_service_proto_enumTypes[1]
+	return &file_experimental_libbox_internal_desktop_service_proto_enumTypes[2]
 }
 
 func (x USBRequest_Action) Number() protoreflect.EnumNumber {
@@ -118,7 +170,7 @@ func (x USBRequest_Action) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use USBRequest_Action.Descriptor instead.
 func (USBRequest_Action) EnumDescriptor() ([]byte, []int) {
-	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{7, 0}
+	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{8, 0}
 }
 
 type USBEvent_Type int32
@@ -154,11 +206,11 @@ func (x USBEvent_Type) String() string {
 }
 
 func (USBEvent_Type) Descriptor() protoreflect.EnumDescriptor {
-	return file_experimental_libbox_internal_desktop_service_proto_enumTypes[2].Descriptor()
+	return file_experimental_libbox_internal_desktop_service_proto_enumTypes[3].Descriptor()
 }
 
 func (USBEvent_Type) Type() protoreflect.EnumType {
-	return &file_experimental_libbox_internal_desktop_service_proto_enumTypes[2]
+	return &file_experimental_libbox_internal_desktop_service_proto_enumTypes[3]
 }
 
 func (x USBEvent_Type) Number() protoreflect.EnumNumber {
@@ -167,7 +219,51 @@ func (x USBEvent_Type) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use USBEvent_Type.Descriptor instead.
 func (USBEvent_Type) EnumDescriptor() ([]byte, []int) {
-	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{8, 0}
+	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{9, 0}
+}
+
+type DaemonInfo struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Ownership     DaemonOwnership        `protobuf:"varint,1,opt,name=ownership,proto3,enum=libbox.desktop.DaemonOwnership" json:"ownership,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *DaemonInfo) Reset() {
+	*x = DaemonInfo{}
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[0]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *DaemonInfo) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*DaemonInfo) ProtoMessage() {}
+
+func (x *DaemonInfo) ProtoReflect() protoreflect.Message {
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[0]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use DaemonInfo.ProtoReflect.Descriptor instead.
+func (*DaemonInfo) Descriptor() ([]byte, []int) {
+	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{0}
+}
+
+func (x *DaemonInfo) GetOwnership() DaemonOwnership {
+	if x != nil {
+		return x.Ownership
+	}
+	return DaemonOwnership_DAEMON_OWNERSHIP_UNSPECIFIED
 }
 
 type WorkingDirectoryInfo struct {
@@ -180,7 +276,7 @@ type WorkingDirectoryInfo struct {
 
 func (x *WorkingDirectoryInfo) Reset() {
 	*x = WorkingDirectoryInfo{}
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[0]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -192,7 +288,7 @@ func (x *WorkingDirectoryInfo) String() string {
 func (*WorkingDirectoryInfo) ProtoMessage() {}
 
 func (x *WorkingDirectoryInfo) ProtoReflect() protoreflect.Message {
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[0]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -205,7 +301,7 @@ func (x *WorkingDirectoryInfo) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use WorkingDirectoryInfo.ProtoReflect.Descriptor instead.
 func (*WorkingDirectoryInfo) Descriptor() ([]byte, []int) {
-	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{0}
+	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *WorkingDirectoryInfo) GetPath() string {
@@ -232,7 +328,7 @@ type SecuritySettings struct {
 
 func (x *SecuritySettings) Reset() {
 	*x = SecuritySettings{}
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[1]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[2]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -244,7 +340,7 @@ func (x *SecuritySettings) String() string {
 func (*SecuritySettings) ProtoMessage() {}
 
 func (x *SecuritySettings) ProtoReflect() protoreflect.Message {
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[1]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[2]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -257,7 +353,7 @@ func (x *SecuritySettings) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use SecuritySettings.ProtoReflect.Descriptor instead.
 func (*SecuritySettings) Descriptor() ([]byte, []int) {
-	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{1}
+	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *SecuritySettings) GetAvailable() bool {
@@ -286,7 +382,7 @@ type ReportSettings struct {
 
 func (x *ReportSettings) Reset() {
 	*x = ReportSettings{}
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[2]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[3]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -298,7 +394,7 @@ func (x *ReportSettings) String() string {
 func (*ReportSettings) ProtoMessage() {}
 
 func (x *ReportSettings) ProtoReflect() protoreflect.Message {
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[2]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[3]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -311,7 +407,7 @@ func (x *ReportSettings) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReportSettings.ProtoReflect.Descriptor instead.
 func (*ReportSettings) Descriptor() ([]byte, []int) {
-	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{2}
+	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{3}
 }
 
 func (x *ReportSettings) GetOomKillerEnabled() bool {
@@ -355,7 +451,7 @@ type ReportRequest struct {
 
 func (x *ReportRequest) Reset() {
 	*x = ReportRequest{}
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[3]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[4]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -367,7 +463,7 @@ func (x *ReportRequest) String() string {
 func (*ReportRequest) ProtoMessage() {}
 
 func (x *ReportRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[3]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[4]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -380,7 +476,7 @@ func (x *ReportRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReportRequest.ProtoReflect.Descriptor instead.
 func (*ReportRequest) Descriptor() ([]byte, []int) {
-	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{3}
+	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{4}
 }
 
 func (x *ReportRequest) GetKind() int32 {
@@ -427,7 +523,7 @@ type ReportList struct {
 
 func (x *ReportList) Reset() {
 	*x = ReportList{}
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[4]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[5]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -439,7 +535,7 @@ func (x *ReportList) String() string {
 func (*ReportList) ProtoMessage() {}
 
 func (x *ReportList) ProtoReflect() protoreflect.Message {
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[4]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[5]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -452,7 +548,7 @@ func (x *ReportList) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReportList.ProtoReflect.Descriptor instead.
 func (*ReportList) Descriptor() ([]byte, []int) {
-	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{4}
+	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *ReportList) GetReports() []*ReportEntry {
@@ -473,7 +569,7 @@ type ReportEntry struct {
 
 func (x *ReportEntry) Reset() {
 	*x = ReportEntry{}
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[5]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[6]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -485,7 +581,7 @@ func (x *ReportEntry) String() string {
 func (*ReportEntry) ProtoMessage() {}
 
 func (x *ReportEntry) ProtoReflect() protoreflect.Message {
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[5]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[6]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -498,7 +594,7 @@ func (x *ReportEntry) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReportEntry.ProtoReflect.Descriptor instead.
 func (*ReportEntry) Descriptor() ([]byte, []int) {
-	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{5}
+	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{6}
 }
 
 func (x *ReportEntry) GetName() string {
@@ -533,7 +629,7 @@ type ReportFile struct {
 
 func (x *ReportFile) Reset() {
 	*x = ReportFile{}
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[6]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[7]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -545,7 +641,7 @@ func (x *ReportFile) String() string {
 func (*ReportFile) ProtoMessage() {}
 
 func (x *ReportFile) ProtoReflect() protoreflect.Message {
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[6]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[7]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -558,7 +654,7 @@ func (x *ReportFile) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReportFile.ProtoReflect.Descriptor instead.
 func (*ReportFile) Descriptor() ([]byte, []int) {
-	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{6}
+	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{7}
 }
 
 func (x *ReportFile) GetName() string {
@@ -593,7 +689,7 @@ type USBRequest struct {
 
 func (x *USBRequest) Reset() {
 	*x = USBRequest{}
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[7]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[8]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -605,7 +701,7 @@ func (x *USBRequest) String() string {
 func (*USBRequest) ProtoMessage() {}
 
 func (x *USBRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[7]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[8]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -618,7 +714,7 @@ func (x *USBRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use USBRequest.ProtoReflect.Descriptor instead.
 func (*USBRequest) Descriptor() ([]byte, []int) {
-	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{7}
+	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{8}
 }
 
 func (x *USBRequest) GetAction() USBRequest_Action {
@@ -655,7 +751,7 @@ type USBEvent struct {
 
 func (x *USBEvent) Reset() {
 	*x = USBEvent{}
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[8]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[9]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -667,7 +763,7 @@ func (x *USBEvent) String() string {
 func (*USBEvent) ProtoMessage() {}
 
 func (x *USBEvent) ProtoReflect() protoreflect.Message {
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[8]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[9]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -680,7 +776,7 @@ func (x *USBEvent) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use USBEvent.ProtoReflect.Descriptor instead.
 func (*USBEvent) Descriptor() ([]byte, []int) {
-	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{8}
+	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{9}
 }
 
 func (x *USBEvent) GetType() USBEvent_Type {
@@ -727,7 +823,7 @@ type InstallUpdateRequest struct {
 
 func (x *InstallUpdateRequest) Reset() {
 	*x = InstallUpdateRequest{}
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[9]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[10]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -739,7 +835,7 @@ func (x *InstallUpdateRequest) String() string {
 func (*InstallUpdateRequest) ProtoMessage() {}
 
 func (x *InstallUpdateRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[9]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[10]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -752,7 +848,7 @@ func (x *InstallUpdateRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use InstallUpdateRequest.ProtoReflect.Descriptor instead.
 func (*InstallUpdateRequest) Descriptor() ([]byte, []int) {
-	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{9}
+	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{10}
 }
 
 func (x *InstallUpdateRequest) GetInstallerPath() string {
@@ -771,7 +867,7 @@ type InstallUpdateResponse struct {
 
 func (x *InstallUpdateResponse) Reset() {
 	*x = InstallUpdateResponse{}
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[10]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[11]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -783,7 +879,7 @@ func (x *InstallUpdateResponse) String() string {
 func (*InstallUpdateResponse) ProtoMessage() {}
 
 func (x *InstallUpdateResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[10]
+	mi := &file_experimental_libbox_internal_desktop_service_proto_msgTypes[11]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -796,7 +892,7 @@ func (x *InstallUpdateResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use InstallUpdateResponse.ProtoReflect.Descriptor instead.
 func (*InstallUpdateResponse) Descriptor() ([]byte, []int) {
-	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{10}
+	return file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP(), []int{11}
 }
 
 func (x *InstallUpdateResponse) GetResult() InstallUpdateResult {
@@ -810,7 +906,10 @@ var File_experimental_libbox_internal_desktop_service_proto protoreflect.FileDes
 
 const file_experimental_libbox_internal_desktop_service_proto_rawDesc = "" +
 	"\n" +
-	"2experimental/libbox/internal/desktop/service.proto\x12\x0elibbox.desktop\x1a\x1bgoogle/protobuf/empty.proto\x1a\x1egoogle/protobuf/wrappers.proto\x1a\x1cdaemon/started_service.proto\">\n" +
+	"2experimental/libbox/internal/desktop/service.proto\x12\x0elibbox.desktop\x1a\x1bgoogle/protobuf/empty.proto\x1a\x1egoogle/protobuf/wrappers.proto\x1a\x1cdaemon/started_service.proto\"K\n" +
+	"\n" +
+	"DaemonInfo\x12=\n" +
+	"\townership\x18\x01 \x01(\x0e2\x1f.libbox.desktop.DaemonOwnershipR\townership\">\n" +
 	"\x14WorkingDirectoryInfo\x12\x12\n" +
 	"\x04path\x18\x01 \x01(\tR\x04path\x12\x12\n" +
 	"\x04size\x18\x02 \x01(\x03R\x04size\"d\n" +
@@ -868,13 +967,22 @@ const file_experimental_libbox_internal_desktop_service_proto_rawDesc = "" +
 	"\x14InstallUpdateRequest\x12%\n" +
 	"\x0einstaller_path\x18\x01 \x01(\tR\rinstallerPath\"T\n" +
 	"\x15InstallUpdateResponse\x12;\n" +
-	"\x06result\x18\x01 \x01(\x0e2#.libbox.desktop.InstallUpdateResultR\x06result*\xaf\x01\n" +
+	"\x06result\x18\x01 \x01(\x0e2#.libbox.desktop.InstallUpdateResultR\x06result*\x8c\x01\n" +
+	"\x0fDaemonOwnership\x12 \n" +
+	"\x1cDAEMON_OWNERSHIP_UNSPECIFIED\x10\x00\x12\x1e\n" +
+	"\x1aDAEMON_OWNERSHIP_AVAILABLE\x10\x01\x12\x1b\n" +
+	"\x17DAEMON_OWNERSHIP_CALLER\x10\x02\x12\x1a\n" +
+	"\x16DAEMON_OWNERSHIP_OTHER\x10\x03*\xaf\x01\n" +
 	"\x13InstallUpdateResult\x12%\n" +
 	"!INSTALL_UPDATE_RESULT_UNSPECIFIED\x10\x00\x12!\n" +
 	"\x1dINSTALL_UPDATE_RESULT_STARTED\x10\x01\x12)\n" +
 	"%INSTALL_UPDATE_RESULT_SIGNER_MISMATCH\x10\x02\x12#\n" +
-	"\x1fINSTALL_UPDATE_RESULT_NOT_NEWER\x10\x032\x9a\t\n" +
-	"\aDesktop\x12L\n" +
+	"\x1fINSTALL_UPDATE_RESULT_NOT_NEWER\x10\x032\xe2\n" +
+	"\n" +
+	"\aDesktop\x12C\n" +
+	"\rGetDaemonInfo\x12\x16.google.protobuf.Empty\x1a\x1a.libbox.desktop.DaemonInfo\x12>\n" +
+	"\fClaimService\x12\x16.google.protobuf.Empty\x1a\x16.google.protobuf.Empty\x12A\n" +
+	"\x0fTakeOverService\x12\x16.google.protobuf.Empty\x1a\x16.google.protobuf.Empty\x12L\n" +
 	"\x14StartOrReloadService\x12\x1c.google.protobuf.StringValue\x1a\x16.google.protobuf.Empty\x12S\n" +
 	"\x13GetWorkingDirectory\x12\x16.google.protobuf.Empty\x1a$.libbox.desktop.WorkingDirectoryInfo\x12I\n" +
 	"\x17DestroyWorkingDirectory\x12\x16.google.protobuf.Empty\x1a\x16.google.protobuf.Empty\x12O\n" +
@@ -905,72 +1013,81 @@ func file_experimental_libbox_internal_desktop_service_proto_rawDescGZIP() []byt
 }
 
 var (
-	file_experimental_libbox_internal_desktop_service_proto_enumTypes = make([]protoimpl.EnumInfo, 3)
-	file_experimental_libbox_internal_desktop_service_proto_msgTypes  = make([]protoimpl.MessageInfo, 11)
+	file_experimental_libbox_internal_desktop_service_proto_enumTypes = make([]protoimpl.EnumInfo, 4)
+	file_experimental_libbox_internal_desktop_service_proto_msgTypes  = make([]protoimpl.MessageInfo, 12)
 	file_experimental_libbox_internal_desktop_service_proto_goTypes   = []any{
-		InstallUpdateResult(0),         // 0: libbox.desktop.InstallUpdateResult
-		USBRequest_Action(0),           // 1: libbox.desktop.USBRequest.Action
-		USBEvent_Type(0),               // 2: libbox.desktop.USBEvent.Type
-		(*WorkingDirectoryInfo)(nil),   // 3: libbox.desktop.WorkingDirectoryInfo
-		(*SecuritySettings)(nil),       // 4: libbox.desktop.SecuritySettings
-		(*ReportSettings)(nil),         // 5: libbox.desktop.ReportSettings
-		(*ReportRequest)(nil),          // 6: libbox.desktop.ReportRequest
-		(*ReportList)(nil),             // 7: libbox.desktop.ReportList
-		(*ReportEntry)(nil),            // 8: libbox.desktop.ReportEntry
-		(*ReportFile)(nil),             // 9: libbox.desktop.ReportFile
-		(*USBRequest)(nil),             // 10: libbox.desktop.USBRequest
-		(*USBEvent)(nil),               // 11: libbox.desktop.USBEvent
-		(*InstallUpdateRequest)(nil),   // 12: libbox.desktop.InstallUpdateRequest
-		(*InstallUpdateResponse)(nil),  // 13: libbox.desktop.InstallUpdateResponse
-		(*daemon.USBSharedDevice)(nil), // 14: daemon.USBSharedDevice
-		(*wrapperspb.StringValue)(nil), // 15: google.protobuf.StringValue
-		(*emptypb.Empty)(nil),          // 16: google.protobuf.Empty
-		(*wrapperspb.BoolValue)(nil),   // 17: google.protobuf.BoolValue
-		(*wrapperspb.BytesValue)(nil),  // 18: google.protobuf.BytesValue
+		DaemonOwnership(0),             // 0: libbox.desktop.DaemonOwnership
+		InstallUpdateResult(0),         // 1: libbox.desktop.InstallUpdateResult
+		USBRequest_Action(0),           // 2: libbox.desktop.USBRequest.Action
+		USBEvent_Type(0),               // 3: libbox.desktop.USBEvent.Type
+		(*DaemonInfo)(nil),             // 4: libbox.desktop.DaemonInfo
+		(*WorkingDirectoryInfo)(nil),   // 5: libbox.desktop.WorkingDirectoryInfo
+		(*SecuritySettings)(nil),       // 6: libbox.desktop.SecuritySettings
+		(*ReportSettings)(nil),         // 7: libbox.desktop.ReportSettings
+		(*ReportRequest)(nil),          // 8: libbox.desktop.ReportRequest
+		(*ReportList)(nil),             // 9: libbox.desktop.ReportList
+		(*ReportEntry)(nil),            // 10: libbox.desktop.ReportEntry
+		(*ReportFile)(nil),             // 11: libbox.desktop.ReportFile
+		(*USBRequest)(nil),             // 12: libbox.desktop.USBRequest
+		(*USBEvent)(nil),               // 13: libbox.desktop.USBEvent
+		(*InstallUpdateRequest)(nil),   // 14: libbox.desktop.InstallUpdateRequest
+		(*InstallUpdateResponse)(nil),  // 15: libbox.desktop.InstallUpdateResponse
+		(*daemon.USBSharedDevice)(nil), // 16: daemon.USBSharedDevice
+		(*emptypb.Empty)(nil),          // 17: google.protobuf.Empty
+		(*wrapperspb.StringValue)(nil), // 18: google.protobuf.StringValue
+		(*wrapperspb.BoolValue)(nil),   // 19: google.protobuf.BoolValue
+		(*wrapperspb.BytesValue)(nil),  // 20: google.protobuf.BytesValue
 	}
 )
 
 var file_experimental_libbox_internal_desktop_service_proto_depIdxs = []int32{
-	8,  // 0: libbox.desktop.ReportList.reports:type_name -> libbox.desktop.ReportEntry
-	1,  // 1: libbox.desktop.USBRequest.action:type_name -> libbox.desktop.USBRequest.Action
-	2,  // 2: libbox.desktop.USBEvent.type:type_name -> libbox.desktop.USBEvent.Type
-	14, // 3: libbox.desktop.USBEvent.devices:type_name -> daemon.USBSharedDevice
-	0,  // 4: libbox.desktop.InstallUpdateResponse.result:type_name -> libbox.desktop.InstallUpdateResult
-	15, // 5: libbox.desktop.Desktop.StartOrReloadService:input_type -> google.protobuf.StringValue
-	16, // 6: libbox.desktop.Desktop.GetWorkingDirectory:input_type -> google.protobuf.Empty
-	16, // 7: libbox.desktop.Desktop.DestroyWorkingDirectory:input_type -> google.protobuf.Empty
-	16, // 8: libbox.desktop.Desktop.GetSecuritySettings:input_type -> google.protobuf.Empty
-	17, // 9: libbox.desktop.Desktop.SetInsecureModeEnabled:input_type -> google.protobuf.BoolValue
-	16, // 10: libbox.desktop.Desktop.GetReportSettings:input_type -> google.protobuf.Empty
-	5,  // 11: libbox.desktop.Desktop.SetReportSettings:input_type -> libbox.desktop.ReportSettings
-	6,  // 12: libbox.desktop.Desktop.ListReports:input_type -> libbox.desktop.ReportRequest
-	6,  // 13: libbox.desktop.Desktop.ReadReport:input_type -> libbox.desktop.ReportRequest
-	6,  // 14: libbox.desktop.Desktop.MarkReportRead:input_type -> libbox.desktop.ReportRequest
-	6,  // 15: libbox.desktop.Desktop.ExportReport:input_type -> libbox.desktop.ReportRequest
-	6,  // 16: libbox.desktop.Desktop.DeleteReport:input_type -> libbox.desktop.ReportRequest
-	6,  // 17: libbox.desktop.Desktop.DeleteAllReports:input_type -> libbox.desktop.ReportRequest
-	10, // 18: libbox.desktop.Desktop.ManageUSBDevices:input_type -> libbox.desktop.USBRequest
-	12, // 19: libbox.desktop.Desktop.InstallUpdate:input_type -> libbox.desktop.InstallUpdateRequest
-	16, // 20: libbox.desktop.Desktop.StartOrReloadService:output_type -> google.protobuf.Empty
-	3,  // 21: libbox.desktop.Desktop.GetWorkingDirectory:output_type -> libbox.desktop.WorkingDirectoryInfo
-	16, // 22: libbox.desktop.Desktop.DestroyWorkingDirectory:output_type -> google.protobuf.Empty
-	4,  // 23: libbox.desktop.Desktop.GetSecuritySettings:output_type -> libbox.desktop.SecuritySettings
-	16, // 24: libbox.desktop.Desktop.SetInsecureModeEnabled:output_type -> google.protobuf.Empty
-	5,  // 25: libbox.desktop.Desktop.GetReportSettings:output_type -> libbox.desktop.ReportSettings
-	16, // 26: libbox.desktop.Desktop.SetReportSettings:output_type -> google.protobuf.Empty
-	7,  // 27: libbox.desktop.Desktop.ListReports:output_type -> libbox.desktop.ReportList
-	9,  // 28: libbox.desktop.Desktop.ReadReport:output_type -> libbox.desktop.ReportFile
-	16, // 29: libbox.desktop.Desktop.MarkReportRead:output_type -> google.protobuf.Empty
-	18, // 30: libbox.desktop.Desktop.ExportReport:output_type -> google.protobuf.BytesValue
-	16, // 31: libbox.desktop.Desktop.DeleteReport:output_type -> google.protobuf.Empty
-	16, // 32: libbox.desktop.Desktop.DeleteAllReports:output_type -> google.protobuf.Empty
-	11, // 33: libbox.desktop.Desktop.ManageUSBDevices:output_type -> libbox.desktop.USBEvent
-	13, // 34: libbox.desktop.Desktop.InstallUpdate:output_type -> libbox.desktop.InstallUpdateResponse
-	20, // [20:35] is the sub-list for method output_type
-	5,  // [5:20] is the sub-list for method input_type
-	5,  // [5:5] is the sub-list for extension type_name
-	5,  // [5:5] is the sub-list for extension extendee
-	0,  // [0:5] is the sub-list for field type_name
+	0,  // 0: libbox.desktop.DaemonInfo.ownership:type_name -> libbox.desktop.DaemonOwnership
+	10, // 1: libbox.desktop.ReportList.reports:type_name -> libbox.desktop.ReportEntry
+	2,  // 2: libbox.desktop.USBRequest.action:type_name -> libbox.desktop.USBRequest.Action
+	3,  // 3: libbox.desktop.USBEvent.type:type_name -> libbox.desktop.USBEvent.Type
+	16, // 4: libbox.desktop.USBEvent.devices:type_name -> daemon.USBSharedDevice
+	1,  // 5: libbox.desktop.InstallUpdateResponse.result:type_name -> libbox.desktop.InstallUpdateResult
+	17, // 6: libbox.desktop.Desktop.GetDaemonInfo:input_type -> google.protobuf.Empty
+	17, // 7: libbox.desktop.Desktop.ClaimService:input_type -> google.protobuf.Empty
+	17, // 8: libbox.desktop.Desktop.TakeOverService:input_type -> google.protobuf.Empty
+	18, // 9: libbox.desktop.Desktop.StartOrReloadService:input_type -> google.protobuf.StringValue
+	17, // 10: libbox.desktop.Desktop.GetWorkingDirectory:input_type -> google.protobuf.Empty
+	17, // 11: libbox.desktop.Desktop.DestroyWorkingDirectory:input_type -> google.protobuf.Empty
+	17, // 12: libbox.desktop.Desktop.GetSecuritySettings:input_type -> google.protobuf.Empty
+	19, // 13: libbox.desktop.Desktop.SetInsecureModeEnabled:input_type -> google.protobuf.BoolValue
+	17, // 14: libbox.desktop.Desktop.GetReportSettings:input_type -> google.protobuf.Empty
+	7,  // 15: libbox.desktop.Desktop.SetReportSettings:input_type -> libbox.desktop.ReportSettings
+	8,  // 16: libbox.desktop.Desktop.ListReports:input_type -> libbox.desktop.ReportRequest
+	8,  // 17: libbox.desktop.Desktop.ReadReport:input_type -> libbox.desktop.ReportRequest
+	8,  // 18: libbox.desktop.Desktop.MarkReportRead:input_type -> libbox.desktop.ReportRequest
+	8,  // 19: libbox.desktop.Desktop.ExportReport:input_type -> libbox.desktop.ReportRequest
+	8,  // 20: libbox.desktop.Desktop.DeleteReport:input_type -> libbox.desktop.ReportRequest
+	8,  // 21: libbox.desktop.Desktop.DeleteAllReports:input_type -> libbox.desktop.ReportRequest
+	12, // 22: libbox.desktop.Desktop.ManageUSBDevices:input_type -> libbox.desktop.USBRequest
+	14, // 23: libbox.desktop.Desktop.InstallUpdate:input_type -> libbox.desktop.InstallUpdateRequest
+	4,  // 24: libbox.desktop.Desktop.GetDaemonInfo:output_type -> libbox.desktop.DaemonInfo
+	17, // 25: libbox.desktop.Desktop.ClaimService:output_type -> google.protobuf.Empty
+	17, // 26: libbox.desktop.Desktop.TakeOverService:output_type -> google.protobuf.Empty
+	17, // 27: libbox.desktop.Desktop.StartOrReloadService:output_type -> google.protobuf.Empty
+	5,  // 28: libbox.desktop.Desktop.GetWorkingDirectory:output_type -> libbox.desktop.WorkingDirectoryInfo
+	17, // 29: libbox.desktop.Desktop.DestroyWorkingDirectory:output_type -> google.protobuf.Empty
+	6,  // 30: libbox.desktop.Desktop.GetSecuritySettings:output_type -> libbox.desktop.SecuritySettings
+	17, // 31: libbox.desktop.Desktop.SetInsecureModeEnabled:output_type -> google.protobuf.Empty
+	7,  // 32: libbox.desktop.Desktop.GetReportSettings:output_type -> libbox.desktop.ReportSettings
+	17, // 33: libbox.desktop.Desktop.SetReportSettings:output_type -> google.protobuf.Empty
+	9,  // 34: libbox.desktop.Desktop.ListReports:output_type -> libbox.desktop.ReportList
+	11, // 35: libbox.desktop.Desktop.ReadReport:output_type -> libbox.desktop.ReportFile
+	17, // 36: libbox.desktop.Desktop.MarkReportRead:output_type -> google.protobuf.Empty
+	20, // 37: libbox.desktop.Desktop.ExportReport:output_type -> google.protobuf.BytesValue
+	17, // 38: libbox.desktop.Desktop.DeleteReport:output_type -> google.protobuf.Empty
+	17, // 39: libbox.desktop.Desktop.DeleteAllReports:output_type -> google.protobuf.Empty
+	13, // 40: libbox.desktop.Desktop.ManageUSBDevices:output_type -> libbox.desktop.USBEvent
+	15, // 41: libbox.desktop.Desktop.InstallUpdate:output_type -> libbox.desktop.InstallUpdateResponse
+	24, // [24:42] is the sub-list for method output_type
+	6,  // [6:24] is the sub-list for method input_type
+	6,  // [6:6] is the sub-list for extension type_name
+	6,  // [6:6] is the sub-list for extension extendee
+	0,  // [0:6] is the sub-list for field type_name
 }
 
 func init() { file_experimental_libbox_internal_desktop_service_proto_init() }
@@ -983,8 +1100,8 @@ func file_experimental_libbox_internal_desktop_service_proto_init() {
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: unsafe.Slice(unsafe.StringData(file_experimental_libbox_internal_desktop_service_proto_rawDesc), len(file_experimental_libbox_internal_desktop_service_proto_rawDesc)),
-			NumEnums:      3,
-			NumMessages:   11,
+			NumEnums:      4,
+			NumMessages:   12,
 			NumExtensions: 0,
 			NumServices:   1,
 		},

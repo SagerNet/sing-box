@@ -16,8 +16,16 @@ import (
 	"google.golang.org/protobuf/types/known/wrapperspb"
 )
 
+const (
+	windowsSettingsFileName       = "settings.json"
+	windowsLegacySecurityFileName = "security.json"
+)
+
 func (h *windowsCommandHandler) insecureModeEnabled() bool {
-	content, err := os.ReadFile(filepath.Join(sBasePath, "settings.json"))
+	content, err := os.ReadFile(filepath.Join(h.root, windowsSettingsFileName))
+	if os.IsNotExist(err) {
+		content, err = os.ReadFile(filepath.Join(h.root, windowsLegacySecurityFileName))
+	}
 	if err != nil {
 		return false
 	}
@@ -41,7 +49,7 @@ func (h *windowsCommandHandler) SetInsecureModeEnabled(ctx context.Context, requ
 		return nil, os.ErrClosed
 	}
 	enabled := h.insecureModeEnabled()
-	err := atomicfile.WriteFile(filepath.Join(sBasePath, "settings.json"), []byte(`{"insecure_mode_enabled":false}`), 0o600)
+	err := atomicfile.WriteFile(filepath.Join(h.root, windowsSettingsFileName), []byte(`{"insecure_mode_enabled":false}`), 0o600)
 	if err != nil {
 		return nil, err
 	}
@@ -109,8 +117,12 @@ func (h *windowsCommandHandler) DestroyWorkingDirectory(ctx context.Context, _ *
 	return &emptypb.Empty{}, nil
 }
 
+func defaultWindowsReportSettings() ReportSettings {
+	return ReportSettings{OomKillerDisabled: true, OomMemoryLimit: 50 * 1024 * 1024}
+}
+
 func (h *windowsCommandHandler) loadReportSettings() error {
-	h.reports = ReportSettings{OomKillerDisabled: true, OomMemoryLimit: 50 * 1024 * 1024}
+	h.reports = defaultWindowsReportSettings()
 	content, err := os.ReadFile(filepath.Join(sBasePath, "start_options.json"))
 	if err == nil {
 		err = json.Unmarshal(content, &h.reports)

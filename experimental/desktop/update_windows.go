@@ -34,7 +34,17 @@ const (
 	UpdateNotNewer
 )
 
+const stagedUpdateName = "update.exe"
+
+func RemoveStagedUpdate(stagingDirectory string) {
+	_ = os.Remove(filepath.Join(stagingDirectory, stagedUpdateName))
+}
+
 func (p *WindowsPlatform) InstallUpdate(installerPath string, sessionID uint32, serviceSigner []byte) (int32, error) {
+	return p.installUpdate(installerPath, sessionID, serviceSigner, nil)
+}
+
+func (p *WindowsPlatform) installUpdate(installerPath string, sessionID uint32, serviceSigner []byte, exited func()) (int32, error) {
 	if installerPath == "" {
 		return 0, status.Error(codes.InvalidArgument, "missing update installer path")
 	}
@@ -89,6 +99,9 @@ func (p *WindowsPlatform) InstallUpdate(installerPath string, sessionID uint32, 
 	go func() {
 		defer windows.CloseHandle(installerProcess)
 		_, _ = windows.WaitForSingleObject(installerProcess, windows.INFINITE)
+		if exited != nil {
+			exited()
+		}
 		p.updateInProgress.Store(false)
 	}()
 	return UpdateStarted, nil
@@ -135,7 +148,7 @@ func (p *WindowsPlatform) InstallOwnerUpdate(source string, stagingDirectory str
 	if !info.Mode().IsRegular() || info.Size() <= 0 || info.Size() > 1<<30 {
 		return 0, status.Error(codes.InvalidArgument, "invalid update installer file")
 	}
-	path := filepath.Join(stagingDirectory, "update.exe")
+	path := filepath.Join(stagingDirectory, stagedUpdateName)
 	staged, err := os.Create(path)
 	if err != nil {
 		return 0, E.Cause(err, "create update installer")
@@ -146,9 +159,11 @@ func (p *WindowsPlatform) InstallOwnerUpdate(source string, stagingDirectory str
 		os.Remove(path)
 		return 0, E.Cause(err, "stage update installer")
 	}
-	result, err := p.InstallUpdate(path, p.sessionID, signer)
+	result, err := p.installUpdate(path, p.sessionID, signer, func() {
+		RemoveStagedUpdate(stagingDirectory)
+	})
 	if result != UpdateStarted {
-		os.Remove(path)
+		RemoveStagedUpdate(stagingDirectory)
 	}
 	return result, err
 }
