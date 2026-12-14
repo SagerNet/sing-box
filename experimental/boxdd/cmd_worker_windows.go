@@ -11,6 +11,7 @@ import (
 	"sync"
 	"sync/atomic"
 
+	"github.com/sagernet/sing-box/experimental/desktop"
 	E "github.com/sagernet/sing/common/exceptions"
 
 	"github.com/tailscale/go-winio"
@@ -81,7 +82,7 @@ func prepareWorkerParent(parentProcessID uint32) (workerParent, error) {
 	if err != nil {
 		return nil, E.Cause(err, "query worker parent executable")
 	}
-	parentImage, err := openLockedExecutable(parentImagePath)
+	parentImage, err := desktop.OpenLockedExecutable(parentImagePath)
 	if err != nil {
 		return nil, err
 	}
@@ -95,7 +96,7 @@ func prepareWorkerParent(parentProcessID uint32) (workerParent, error) {
 	if err != nil {
 		return nil, err
 	}
-	workerExecutable, err := openLockedExecutable(workerExecutablePath)
+	workerExecutable, err := desktop.OpenLockedExecutable(workerExecutablePath)
 	if err != nil {
 		return nil, err
 	}
@@ -105,7 +106,7 @@ func prepareWorkerParent(parentProcessID uint32) (workerParent, error) {
 			windows.CloseHandle(workerExecutable)
 		}
 	}()
-	workerFinalPath, err := finalWindowsPath(workerExecutable)
+	workerFinalPath, err := desktop.FinalWindowsPath(workerExecutable)
 	if err != nil {
 		return nil, err
 	}
@@ -113,16 +114,16 @@ func prepareWorkerParent(parentProcessID uint32) (workerParent, error) {
 	if err != nil {
 		return nil, err
 	}
-	expectedApplication, err := openLockedExecutable(expectedApplicationPath)
+	expectedApplication, err := desktop.OpenLockedExecutable(expectedApplicationPath)
 	if err != nil {
 		return nil, err
 	}
 	defer windows.CloseHandle(expectedApplication)
-	parentFinalPath, err := finalWindowsPath(parentImage)
+	parentFinalPath, err := desktop.FinalWindowsPath(parentImage)
 	if err != nil {
 		return nil, err
 	}
-	expectedApplicationFinalPath, err := finalWindowsPath(expectedApplication)
+	expectedApplicationFinalPath, err := desktop.FinalWindowsPath(expectedApplication)
 	if err != nil {
 		return nil, err
 	}
@@ -140,11 +141,11 @@ func prepareWorkerParent(parentProcessID uint32) (workerParent, error) {
 	if err != nil {
 		return nil, err
 	}
-	workerSigner, err := authenticodeSigner(workerFinalPath, workerExecutable)
+	workerSigner, err := desktop.AuthenticodeSigner(workerFinalPath, workerExecutable)
 	if err != nil {
 		return nil, err
 	}
-	parentSigner, err := authenticodeSigner(parentFinalPath, parentImage)
+	parentSigner, err := desktop.AuthenticodeSigner(parentFinalPath, parentImage)
 	if err != nil {
 		return nil, err
 	}
@@ -369,7 +370,7 @@ func (r *windowsWorkerDaemonRelay) connectDaemon() (net.Conn, error) {
 	if err != nil {
 		return nil, E.Cause(err, "query daemon named pipe server executable")
 	}
-	processImage, err := openLockedExecutable(processImagePath)
+	processImage, err := desktop.OpenLockedExecutable(processImagePath)
 	if err != nil {
 		return nil, E.Cause(err, "open daemon named pipe server executable")
 	}
@@ -379,7 +380,7 @@ func (r *windowsWorkerDaemonRelay) connectDaemon() (net.Conn, error) {
 			windows.CloseHandle(processImage)
 		}
 	}()
-	processImageFinalPath, err := finalWindowsPath(processImage)
+	processImageFinalPath, err := desktop.FinalWindowsPath(processImage)
 	if err != nil {
 		return nil, err
 	}
@@ -393,7 +394,7 @@ func (r *windowsWorkerDaemonRelay) connectDaemon() (net.Conn, error) {
 	if !sameExecutable {
 		return nil, E.New("named pipe server daemon executable was replaced")
 	}
-	signer, err := authenticodeSigner(processImageFinalPath, processImage)
+	signer, err := desktop.AuthenticodeSigner(processImageFinalPath, processImage)
 	if err != nil {
 		return nil, E.Cause(err, "authenticate daemon named pipe server")
 	}

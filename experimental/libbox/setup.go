@@ -88,15 +88,19 @@ func applySetupOptions(options *SetupOptions) {
 }
 
 func ReloadSetupOptions(options *SetupOptions) {
-	sOOMKillerEnabled = options.OomKillerEnabled
-	sOOMKillerDisabled = options.OomKillerDisabled
-	sOOMMemoryLimit = options.OomMemoryLimit
+	applyOOMOptions(options.OomKillerEnabled, options.OomKillerDisabled, options.OomMemoryLimit)
 	sPowerReportEnabled = options.PowerReportEnabled
 	if json.Valid([]byte(options.PlatformMetadata)) {
 		sPlatformMetadata = []byte(options.PlatformMetadata)
 	} else {
 		sPlatformMetadata = nil
 	}
+}
+
+func applyOOMOptions(enabled bool, disabled bool, limit int64) {
+	sOOMKillerEnabled = enabled
+	sOOMKillerDisabled = disabled
+	sOOMMemoryLimit = limit
 	if sOOMKillerEnabled {
 		if sOOMMemoryLimit == 0 && C.IsIos {
 			sOOMMemoryLimit = oomkiller.DefaultAppleNetworkExtensionMemoryLimit

@@ -14,6 +14,7 @@ import (
 	"unicode/utf16"
 	"unsafe"
 
+	"github.com/sagernet/sing-box/experimental/desktop"
 	E "github.com/sagernet/sing/common/exceptions"
 
 	"github.com/tailscale/go-winio"
@@ -27,12 +28,12 @@ const (
 )
 
 func secureWindowsInstallation(executablePath string, allowUnsafeInstallation bool) (string, error) {
-	daemonExecutable, err := openLockedExecutable(executablePath)
+	daemonExecutable, err := desktop.OpenLockedExecutable(executablePath)
 	if err != nil {
 		return "", err
 	}
 	defer windows.CloseHandle(daemonExecutable)
-	daemonPath, err := finalWindowsPath(daemonExecutable)
+	daemonPath, err := desktop.FinalWindowsPath(daemonExecutable)
 	if err != nil {
 		return "", err
 	}
@@ -40,20 +41,20 @@ func secureWindowsInstallation(executablePath string, allowUnsafeInstallation bo
 	if err != nil {
 		return "", err
 	}
-	applicationExecutable, err := openLockedExecutable(applicationPath)
+	applicationExecutable, err := desktop.OpenLockedExecutable(applicationPath)
 	if err != nil {
 		return "", E.Cause(err, "open installed application")
 	}
 	defer windows.CloseHandle(applicationExecutable)
-	daemonSigner, err := authenticodeSigner(daemonPath, daemonExecutable)
+	daemonSigner, err := desktop.AuthenticodeSigner(daemonPath, daemonExecutable)
 	if err != nil {
 		return "", E.Cause(err, "authenticate installed daemon")
 	}
-	applicationFinalPath, err := finalWindowsPath(applicationExecutable)
+	applicationFinalPath, err := desktop.FinalWindowsPath(applicationExecutable)
 	if err != nil {
 		return "", err
 	}
-	applicationSigner, err := authenticodeSigner(applicationFinalPath, applicationExecutable)
+	applicationSigner, err := desktop.AuthenticodeSigner(applicationFinalPath, applicationExecutable)
 	if err != nil {
 		return "", E.Cause(err, "authenticate installed application")
 	}

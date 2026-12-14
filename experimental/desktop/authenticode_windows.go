@@ -1,10 +1,11 @@
 //go:build windows
 
-package main
+package desktop
 
 import (
 	"bytes"
 	"crypto/x509"
+	"strings"
 	"time"
 	"unsafe"
 
@@ -25,7 +26,7 @@ type cryptProviderCertificate struct {
 	certificateContext *windows.CertContext
 }
 
-func authenticodeSigner(path string, file windows.Handle) ([]byte, error) {
+func AuthenticodeSigner(path string, file windows.Handle) ([]byte, error) {
 	pathPointer, err := windows.UTF16PtrFromString(path)
 	if err != nil {
 		return nil, err
@@ -128,4 +129,41 @@ func validateUntrustedSelfSignedCertificate(certificate *x509.Certificate, curre
 		return E.New("untrusted Authenticode signer certificate is not currently valid")
 	}
 	return nil
+}
+
+func OpenLockedExecutable(path string) (windows.Handle, error) {
+	pathPointer, err := windows.UTF16PtrFromString(path)
+	if err != nil {
+		return 0, err
+	}
+	return windows.CreateFile(
+		pathPointer,
+		windows.GENERIC_READ,
+		windows.FILE_SHARE_READ,
+		nil,
+		windows.OPEN_EXISTING,
+		windows.FILE_ATTRIBUTE_NORMAL|windows.FILE_FLAG_SEQUENTIAL_SCAN,
+		0,
+	)
+}
+
+func FinalWindowsPath(file windows.Handle) (string, error) {
+	buffer := make([]uint16, windows.MAX_LONG_PATH)
+	for {
+		length, err := windows.GetFinalPathNameByHandle(file, &buffer[0], uint32(len(buffer)), 0)
+		if err != nil {
+			return "", err
+		}
+		if length < uint32(len(buffer)) {
+			return normalizeWindowsPath(windows.UTF16ToString(buffer[:length])), nil
+		}
+		buffer = make([]uint16, length+1)
+	}
+}
+
+func normalizeWindowsPath(path string) string {
+	if strings.HasPrefix(path, `\\?\UNC\`) {
+		return `\\` + path[len(`\\?\UNC\`):]
+	}
+	return strings.TrimPrefix(path, `\\?\`)
 }
