@@ -12,7 +12,7 @@ require (
 	github.com/gofrs/uuid/v5 v5.5.1
 	github.com/opencontainers/image-spec v1.1.0
 	github.com/sagernet/quic-go v0.61.0-sing-box-mod.16
-	github.com/sagernet/sing v0.9.7-0.20261213143948-a04fd3e97e84
+	github.com/sagernet/sing v0.9.7-0.20261214002419-ed0a126fcbb2
 	github.com/sagernet/sing-openvpn v0.1.1-0.20261213145456-81b5ce22be5f
 	github.com/sagernet/sing-quic v0.7.2-0.20261207120018-a512d1004402
 	github.com/sagernet/sing-shadowsocks v0.2.9-0.20261213143948-b7c69cd26154
