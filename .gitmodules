@@ -7,3 +7,6 @@
 [submodule "clients/desktop"]
 	path = clients/desktop
 	url = https://github.com/SagerNet/sing-box-for-desktop.git
+[submodule "clients/windows"]
+	path = clients/windows
+	url = https://github.com/SagerNet/sing-box-for-windows.git

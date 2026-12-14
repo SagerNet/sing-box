@@ -961,33 +961,20 @@ jobs:
         env:
           ANDROID_NDK_HOME: ${{ steps.setup-ndk.outputs.ndk-path }}
           LOCAL_PROPERTIES: ${{ secrets.LOCAL_PROPERTIES }}
-  build_windows_client:
-    name: Build Windows client (${{ matrix.desktop_arch }})
+  build_windows_library:
+    name: Build Windows library
     if: (github.event_name != 'workflow_dispatch' || inputs.build == 'All' || inputs.build == 'Windows') && github.ref != 'refs/heads/oldstable'
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     needs:
       - calculate_version
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - { desktop_arch: x64, rust_target: x86_64-pc-windows-msvc }
-          - { desktop_arch: arm64, rust_target: aarch64-pc-windows-msvc }
     steps:
       - name: Checkout
         uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5
-        with:
-          fetch-depth: 1
-      - name: Checkout desktop client
-        run: git submodule update --init clients/desktop
-      - name: Checkout main branch
-        if: github.ref == 'refs/heads/stable' && github.event_name != 'workflow_dispatch'
-        run: git -C clients/desktop checkout main
+      - name: Checkout Windows client
+        run: git submodule update --init clients/windows
       - name: Checkout dev branch
         if: github.ref == 'refs/heads/testing'
-        run: git -C clients/desktop checkout dev
-      - name: Checkout desktop submodules
-        run: git -C clients/desktop submodule update --init --recursive
+        run: git -C clients/windows checkout dev
       - name: Setup Go
         uses: actions/setup-go@v5
         with:
@@ -997,48 +984,62 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/go/pkg/mod
-          key: go-mod-desktop-windows-${{ hashFiles('go.sum') }}
-          restore-keys: go-mod-desktop-windows-
-      - name: Setup Rust
-        uses: dtolnay/rust-toolchain@1.88.0
+          key: go-mod-linux-${{ hashFiles('go.sum') }}
+          restore-keys: go-mod-linux-
+      - name: Setup Zig
+        uses: mlugg/setup-zig@v2
         with:
-          targets: ${{ matrix.rust_target }}
-      - name: Cache Windows sharing module
-        uses: actions/cache@v4
+          version: 0.17.1
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v5
         with:
-          path: |
-            ~/.cargo/git
-            ~/.cargo/registry
-            clients/desktop/bin/windows-share-toolchain/cargo-target
-          key: windows-share-${{ matrix.rust_target }}-${{ hashFiles('clients/desktop/native/windows-share/Cargo.lock') }}
-          restore-keys: windows-share-${{ matrix.rust_target }}-
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v6.1.1
-        with:
-          package_json_file: clients/desktop/package.json
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version-file: clients/desktop/package.json
-          cache: pnpm
-          cache-dependency-path: |
-            clients/desktop/pnpm-lock.yaml
-            clients/desktop/dashboard/pnpm-lock.yaml
+          dotnet-version: 11.0.x
       - name: Set tag
         run: |-
-          git ls-remote --exit-code --tags origin v${{ needs.calculate_version.outputs.version }}
-          if ($LASTEXITCODE -ne 0) {
-            "PUBLISHED=false" >> $env:GITHUB_ENV
-          }
           git tag v${{ needs.calculate_version.outputs.version }} -f
       - name: Update version
         if: github.event_name == 'workflow_dispatch'
         run: |-
-          go run -v ./cmd/internal/update_desktop_version --ci
+          go run -v ./cmd/internal/update_windows_version --ci
       - name: Update nightly version
         if: github.event_name != 'workflow_dispatch'
         run: |-
-          go run -v ./cmd/internal/update_desktop_version --ci --nightly
+          go run -v ./cmd/internal/update_windows_version --ci --nightly
+      - name: Build libbox and collect Windows dependencies
+        run: make -C clients/windows libbox
+      - name: Upload Windows client and library
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-client
+          path: clients/windows
+          compression-level: 0
+          if-no-files-found: error
+  build_windows_client:
+    name: Build Windows client (${{ matrix.arch }})
+    runs-on: windows-2025-vs2026
+    needs:
+      - calculate_version
+      - build_windows_library
+    strategy:
+      fail-fast: false
+      matrix:
+        arch: [x64, arm64]
+    steps:
+      - name: Download Windows client and library
+        uses: actions/download-artifact@v4
+        with:
+          name: windows-client
+          path: clients/windows
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 11.0.x
+      - name: Install packaging tools
+        run: |-
+          choco install make nsis -y --no-progress
+          "${env:ProgramFiles(x86)}\NSIS" >> $env:GITHUB_PATH
+      - name: Publish client and service
+        run: ./clients/windows/Build.ps1 -Architecture ${{ matrix.arch }}
       - name: Setup signing
         run: |-
           $certificatePath = Join-Path $env:RUNNER_TEMP "windows-signing.p12"
@@ -1048,31 +1049,19 @@ jobs:
               certificateFile = $certificatePath
               certificatePassword = $env:WINDOWS_P12_PASSWORD
             }
-          } | ConvertTo-Json -Depth 3 | Set-Content -Encoding utf8NoBOM clients/desktop/signing.local.json
+          } | ConvertTo-Json -Depth 3 | Set-Content -Encoding utf8NoBOM clients/windows/signing.local.json
         env:
           WINDOWS_CERTIFICATES_P12: ${{ secrets.WINDOWS_CERTIFICATES_P12 }}
           WINDOWS_P12_PASSWORD: ${{ secrets.WINDOWS_P12_PASSWORD }}
-      - name: Install dependencies
-        run: |-
-          pnpm -C clients/desktop install
-      - name: Build
-        run: |-
-          pnpm -C clients/desktop package:win -- ${{ matrix.desktop_arch }}
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Prepare upload
-        run: |-
-          $artifacts = @(Get-ChildItem clients/desktop/release/SFW-*.exe -File)
-          if ($artifacts.Count -ne 1) {
-            throw "expected 1 Windows installer for ${{ matrix.desktop_arch }}, found $($artifacts.Count)"
-          }
-          New-Item -ItemType Directory -Force dist | Out-Null
-          Copy-Item $artifacts.FullName dist
+      - name: Sign and package
+        shell: bash
+        run: make -C clients/windows setup ARCH=${{ matrix.arch }}
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: binary-windows-client-${{ matrix.desktop_arch }}
-          path: 'dist'
+          name: binary-windows-client-${{ matrix.arch }}
+          path: clients/windows/build/SFW-${{ needs.calculate_version.outputs.version }}-${{ matrix.arch }}.exe
+          if-no-files-found: error
   build_linux_client:
     name: Build Linux client (${{ matrix.desktop_arch }})
     if: (github.event_name != 'workflow_dispatch' || inputs.build == 'All' || inputs.build == 'Linux') && github.ref != 'refs/heads/oldstable'
@@ -1680,6 +1669,7 @@ jobs:
       - build_windows
       - build_android_library
       - build_android
+      - build_windows_library
       - build_windows_client
       - build_linux_client
       - build_apple_library
@@ -1744,6 +1734,7 @@ jobs:
       - build_windows
       - build_android_library
       - build_android
+      - build_windows_library
       - build_windows_client
       - build_linux_client
       - build_apple_library
