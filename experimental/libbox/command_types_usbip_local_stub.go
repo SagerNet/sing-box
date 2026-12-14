@@ -1,4 +1,4 @@
-//go:build !with_usbip || !darwin || ios || !cgo
+//go:build !with_usbip || (!windows && (!darwin || ios || !cgo))
 
 package libbox
 
