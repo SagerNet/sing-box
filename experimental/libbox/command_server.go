@@ -31,15 +31,12 @@ import (
 
 type CommandServer struct {
 	*daemon.StartedService
-	ctx               context.Context
-	managedService    *daemon.ManagedService
-	handler           CommandServerHandler
-	platformInterface PlatformInterface
-	platformWrapper   *platformInterfaceWrapper
-	powerManager      *powerreport.Manager
-	oomRecorder       *oomkiller.Recorder
-	grpcServer        *grpc.Server
-	listener          net.Listener
+	ctx            context.Context
+	managedService *daemon.ManagedService
+	powerManager   *powerreport.Manager
+	oomRecorder    *oomkiller.Recorder
+	grpcServer     *grpc.Server
+	listener       net.Listener
 }
 
 type CommandServerHandler interface {
@@ -54,41 +51,41 @@ type CommandServerHandler interface {
 
 func NewCommandServer(handler CommandServerHandler, platformInterface PlatformInterface) (*CommandServer, error) {
 	ctx := baseContext(platformInterface)
+	server := newCommandServer(ctx, &platformHandler{handler})
+	service.MustRegister[adapter.PlatformInterface](ctx, &platformInterfaceWrapper{
+		iif:          platformInterface,
+		powerManager: server.powerManager,
+	})
+	return server, nil
+}
+
+type commandHandler interface {
+	daemon.PlatformHandler
+	daemon.ManagedHandler
+}
+
+func newCommandServer(ctx context.Context, handler commandHandler, options ...grpc.ServerOption) *CommandServer {
 	powerManager := powerreport.NewManager()
 	service.MustRegister[*powerreport.Manager](ctx, powerManager)
-	platformWrapper := &platformInterfaceWrapper{
-		iif:          platformInterface,
+	server := &CommandServer{
+		ctx:          ctx,
 		powerManager: powerManager,
 	}
-	service.MustRegister[adapter.PlatformInterface](ctx, platformWrapper)
-	server := &CommandServer{
-		ctx:               ctx,
-		handler:           handler,
-		platformInterface: platformInterface,
-		platformWrapper:   platformWrapper,
-		powerManager:      powerManager,
-	}
 	server.StartedService = daemon.NewStartedService(daemon.ServiceOptions{
-		Context: ctx,
-		// Platform:         platformWrapper,
-		Handler:           (*platformHandler)(server),
+		Context:           ctx,
+		Handler:           handler,
 		Debug:             sDebug,
 		LogMaxLines:       sLogMaxLines,
 		OOMKillerEnabled:  sOOMKillerEnabled,
 		OOMKillerDisabled: sOOMKillerDisabled,
 		OOMMemoryLimit:    uint64(sOOMMemoryLimit),
-		// WorkingDirectory: sWorkingPath,
-		// TempDirectory:    sTempPath,
-		// UserID:           sUserID,
-		// GroupID:          sGroupID,
-		// SystemProxyEnabled: false,
 	})
 	oomRecorder := oomkiller.NewRecorder(OOMRecorderOptions(server.StartedService))
 	service.MustRegister[*oomkiller.Recorder](ctx, oomRecorder)
 	oomRecorder.Start()
 	server.oomRecorder = oomRecorder
 	server.managedService = daemon.NewManagedService(daemon.ManagedServiceOptions{
-		Handler:     (*platformHandler)(server),
+		Handler:     handler,
 		Debug:       sDebug,
 		OOMRecorder: oomRecorder,
 	})
@@ -98,7 +95,18 @@ func NewCommandServer(handler CommandServerHandler, platformInterface PlatformIn
 			log.StdLogger().Error(E.Cause(err, "start power report recorder"))
 		}
 	}
-	return server, nil
+	serverOptions := []grpc.ServerOption{
+		grpc.ChainUnaryInterceptor(unaryAuthInterceptor, daemon.UnaryLocaleInterceptor),
+		grpc.ChainStreamInterceptor(streamAuthInterceptor, daemon.StreamLocaleInterceptor),
+	}
+	server.grpcServer = grpc.NewServer(append(serverOptions, options...)...)
+	daemon.RegisterStartedServiceServer(server.grpcServer, server.StartedService)
+	daemon.RegisterManagedServiceServer(server.grpcServer, server.managedService)
+	healthServer := health.NewServer()
+	healthServer.SetServingStatus(daemon.StartedService_ServiceDesc.ServiceName, grpc_health_v1.HealthCheckResponse_SERVING)
+	healthServer.SetServingStatus(daemon.ManagedService_ServiceDesc.ServiceName, grpc_health_v1.HealthCheckResponse_SERVING)
+	grpc_health_v1.RegisterHealthServer(server.grpcServer, healthServer)
+	return server
 }
 
 func unaryAuthInterceptor(ctx context.Context, req any, info *grpc.UnaryServerInfo, handler grpc.UnaryHandler) (any, error) {
@@ -166,20 +174,13 @@ func (s *CommandServer) Start() error {
 			return E.Cause(err, "listen command server")
 		}
 	}
-	s.listener = listener
-	serverOptions := []grpc.ServerOption{
-		grpc.ChainUnaryInterceptor(unaryAuthInterceptor, daemon.UnaryLocaleInterceptor),
-		grpc.ChainStreamInterceptor(streamAuthInterceptor, daemon.StreamLocaleInterceptor),
-	}
-	s.grpcServer = grpc.NewServer(serverOptions...)
-	daemon.RegisterStartedServiceServer(s.grpcServer, s.StartedService)
-	daemon.RegisterManagedServiceServer(s.grpcServer, s.managedService)
-	healthServer := health.NewServer()
-	healthServer.SetServingStatus(daemon.StartedService_ServiceDesc.ServiceName, grpc_health_v1.HealthCheckResponse_SERVING)
-	healthServer.SetServingStatus(daemon.ManagedService_ServiceDesc.ServiceName, grpc_health_v1.HealthCheckResponse_SERVING)
-	grpc_health_v1.RegisterHealthServer(s.grpcServer, healthServer)
-	go s.grpcServer.Serve(listener)
+	s.serve(listener)
 	return nil
+}
+
+func (s *CommandServer) serve(listener net.Listener) {
+	s.listener = listener
+	go s.grpcServer.Serve(listener)
 }
 
 func (s *CommandServer) Close() {
@@ -388,18 +389,16 @@ func (c *routedConn) Upstream() any {
 	return c.Conn
 }
 
-type platformHandler CommandServer
-
-func (h *platformHandler) ServiceStop() error {
-	return (*CommandServer)(h).handler.ServiceStop()
+type platformHandler struct {
+	CommandServerHandler
 }
 
 func (h *platformHandler) ServiceReload(ctx context.Context) error {
-	return (*CommandServer)(h).handler.ServiceReload()
+	return h.CommandServerHandler.ServiceReload()
 }
 
 func (h *platformHandler) SystemProxyStatus() (*daemon.SystemProxyStatus, error) {
-	status, err := (*CommandServer)(h).handler.GetSystemProxyStatus()
+	status, err := h.CommandServerHandler.GetSystemProxyStatus()
 	if err != nil {
 		return nil, E.Cause(err, "get system proxy status")
 	}
@@ -407,22 +406,6 @@ func (h *platformHandler) SystemProxyStatus() (*daemon.SystemProxyStatus, error)
 		Enabled:   status.Enabled,
 		Available: status.Available,
 	}, nil
-}
-
-func (h *platformHandler) SetSystemProxyEnabled(enabled bool) error {
-	return (*CommandServer)(h).handler.SetSystemProxyEnabled(enabled)
-}
-
-func (h *platformHandler) TriggerNativeCrash() error {
-	return (*CommandServer)(h).handler.TriggerNativeCrash()
-}
-
-func (h *platformHandler) WriteDebugMessage(message string) {
-	(*CommandServer)(h).handler.WriteDebugMessage(message)
-}
-
-func (h *platformHandler) ConnectSSHAgent() (int32, error) {
-	return (*CommandServer)(h).handler.ConnectSSHAgent()
 }
 
 var (

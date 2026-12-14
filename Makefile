@@ -12,7 +12,7 @@ MAIN_PARAMS = $(PARAMS) -tags "$(TAGS)"
 MAIN = ./cmd/sing-box
 PREFIX ?= $(shell go env GOPATH)
 
-.PHONY: test release build schema lib_android lib_apple
+.PHONY: test release build schema lib_android lib_apple lib_windows
 
 build:
 	export GOTOOLCHAIN=local && \
@@ -252,7 +252,7 @@ test_stdio:
 BUILD_LIBBOX = go tool sing-ffi build experimental/libbox/ffi.json \
 	--set "VERSION=$(VERSION)" --set "OUT=$(abspath $(OUT))" $(if $(TARGET),--target $(TARGET)) $(FFI_FLAGS)
 
-lib_android lib_apple: VERSION = $(shell go run ./cmd/internal/read_tag)
+lib_android lib_apple lib_windows: VERSION = $(shell go run ./cmd/internal/read_tag)
 lib_android: OUT ?= $(if $(wildcard ../sing-box-for-android),../sing-box-for-android/app/libs,build/ffi)
 lib_android:
 	$(BUILD_LIBBOX) --platform android
@@ -260,6 +260,10 @@ lib_android:
 lib_apple: OUT ?= $(if $(wildcard ../sing-box-for-apple),../sing-box-for-apple/Frameworks,build/ffi)
 lib_apple:
 	$(BUILD_LIBBOX) --platform apple
+
+lib_windows: OUT ?= build/ffi
+lib_windows:
+	$(BUILD_LIBBOX) --platform windows
 
 clean:
 	rm -rf bin dist sing-box

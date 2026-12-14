@@ -13,6 +13,7 @@ import (
 	"sync"
 	"unsafe"
 
+	"github.com/sagernet/sing-box/experimental/desktop"
 	E "github.com/sagernet/sing/common/exceptions"
 
 	winioProcess "github.com/tailscale/go-winio/pkg/process"
@@ -108,7 +109,7 @@ func (c *windowsTransportCredentials) serverHandshake(rawConnection net.Conn) (n
 	if err != nil {
 		return nil, nil, E.Cause(err, "query named pipe client executable")
 	}
-	processImage, err := openLockedExecutable(workerImagePath)
+	processImage, err := desktop.OpenLockedExecutable(workerImagePath)
 	if err != nil {
 		return nil, nil, E.Cause(err, "open named pipe client executable")
 	}
@@ -118,7 +119,7 @@ func (c *windowsTransportCredentials) serverHandshake(rawConnection net.Conn) (n
 			windows.CloseHandle(processImage)
 		}
 	}()
-	processImageFinalPath, err := finalWindowsPath(processImage)
+	processImageFinalPath, err := desktop.FinalWindowsPath(processImage)
 	if err != nil {
 		return nil, nil, E.Cause(err, "resolve named pipe client executable")
 	}
@@ -132,7 +133,7 @@ func (c *windowsTransportCredentials) serverHandshake(rawConnection net.Conn) (n
 	if !sameExecutable {
 		return nil, nil, E.New("named pipe client worker executable was replaced")
 	}
-	workerSigner, err := authenticodeSigner(processImageFinalPath, processImage)
+	workerSigner, err := desktop.AuthenticodeSigner(processImageFinalPath, processImage)
 	if err != nil {
 		return nil, nil, E.Cause(err, "authenticate sing-box worker")
 	}
@@ -179,7 +180,7 @@ func (c *windowsTransportCredentials) serverHandshake(rawConnection net.Conn) (n
 	if err != nil {
 		return nil, nil, E.Cause(err, "query sing-box worker parent executable")
 	}
-	parentProcessImage, err := openLockedExecutable(parentImagePath)
+	parentProcessImage, err := desktop.OpenLockedExecutable(parentImagePath)
 	if err != nil {
 		return nil, nil, E.Cause(err, "open sing-box worker parent executable")
 	}
@@ -189,16 +190,16 @@ func (c *windowsTransportCredentials) serverHandshake(rawConnection net.Conn) (n
 			windows.CloseHandle(parentProcessImage)
 		}
 	}()
-	expectedApplication, err := openLockedExecutable(c.expectedApplicationPath)
+	expectedApplication, err := desktop.OpenLockedExecutable(c.expectedApplicationPath)
 	if err != nil {
 		return nil, nil, E.Cause(err, "open installed application executable")
 	}
 	defer windows.CloseHandle(expectedApplication)
-	parentImageFinalPath, err := finalWindowsPath(parentProcessImage)
+	parentImageFinalPath, err := desktop.FinalWindowsPath(parentProcessImage)
 	if err != nil {
 		return nil, nil, E.Cause(err, "resolve sing-box worker parent executable")
 	}
-	expectedApplicationFinalPath, err := finalWindowsPath(expectedApplication)
+	expectedApplicationFinalPath, err := desktop.FinalWindowsPath(expectedApplication)
 	if err != nil {
 		return nil, nil, E.Cause(err, "resolve installed application executable")
 	}
@@ -216,7 +217,7 @@ func (c *windowsTransportCredentials) serverHandshake(rawConnection net.Conn) (n
 	if err != nil {
 		return nil, nil, err
 	}
-	applicationSigner, err := authenticodeSigner(parentImageFinalPath, parentProcessImage)
+	applicationSigner, err := desktop.AuthenticodeSigner(parentImageFinalPath, parentProcessImage)
 	if err != nil {
 		return nil, nil, E.Cause(err, "authenticate sing-box application")
 	}
@@ -281,7 +282,7 @@ func (c *windowsTransportCredentials) initializeServerIdentity() error {
 	if err != nil {
 		return E.Cause(err, "locate daemon executable")
 	}
-	executable, err := openLockedExecutable(executablePath)
+	executable, err := desktop.OpenLockedExecutable(executablePath)
 	if err != nil {
 		return E.Cause(err, "open daemon executable")
 	}
@@ -291,7 +292,7 @@ func (c *windowsTransportCredentials) initializeServerIdentity() error {
 			windows.CloseHandle(executable)
 		}
 	}()
-	finalPath, err := finalWindowsPath(executable)
+	finalPath, err := desktop.FinalWindowsPath(executable)
 	if err != nil {
 		return E.Cause(err, "resolve daemon executable")
 	}
@@ -302,7 +303,7 @@ func (c *windowsTransportCredentials) initializeServerIdentity() error {
 	c.daemonExecutable = executable
 	c.expectedWorkerPath = finalPath
 	c.expectedApplicationPath = applicationPath
-	c.daemonSigner, err = authenticodeSigner(finalPath, executable)
+	c.daemonSigner, err = desktop.AuthenticodeSigner(finalPath, executable)
 	if err != nil {
 		return E.Cause(err, "authenticate daemon executable")
 	}
@@ -435,7 +436,7 @@ func processParentIsApplication(process windows.Handle, expectedApplication wind
 	if err != nil {
 		return false, E.Cause(err, "query named pipe client parent executable")
 	}
-	parentImage, err := openLockedExecutable(parentImagePath)
+	parentImage, err := desktop.OpenLockedExecutable(parentImagePath)
 	if err != nil {
 		return false, err
 	}
@@ -461,43 +462,6 @@ func processParentID(process windows.Handle) (uint32, error) {
 		return 0, nil
 	}
 	return parentProcessID, nil
-}
-
-func openLockedExecutable(path string) (windows.Handle, error) {
-	pathPointer, err := windows.UTF16PtrFromString(path)
-	if err != nil {
-		return 0, err
-	}
-	return windows.CreateFile(
-		pathPointer,
-		windows.GENERIC_READ,
-		windows.FILE_SHARE_READ,
-		nil,
-		windows.OPEN_EXISTING,
-		windows.FILE_ATTRIBUTE_NORMAL|windows.FILE_FLAG_SEQUENTIAL_SCAN,
-		0,
-	)
-}
-
-func finalWindowsPath(file windows.Handle) (string, error) {
-	buffer := make([]uint16, windows.MAX_LONG_PATH)
-	for {
-		length, err := windows.GetFinalPathNameByHandle(file, &buffer[0], uint32(len(buffer)), 0)
-		if err != nil {
-			return "", err
-		}
-		if length < uint32(len(buffer)) {
-			return normalizeWindowsPath(windows.UTF16ToString(buffer[:length])), nil
-		}
-		buffer = make([]uint16, length+1)
-	}
-}
-
-func normalizeWindowsPath(path string) string {
-	if strings.HasPrefix(path, `\\?\UNC\`) {
-		return `\\` + path[len(`\\?\UNC\`):]
-	}
-	return strings.TrimPrefix(path, `\\?\`)
 }
 
 func sameWindowsFile(first windows.Handle, second windows.Handle) (bool, error) {
@@ -527,7 +491,7 @@ func (c *windowsAuthenticatedConnection) duplicateImpersonationToken() (windows.
 		return 0, E.Cause(err, "open application token")
 	}
 	defer processToken.Close()
-	return duplicateImpersonationToken(processToken)
+	return desktop.DuplicateImpersonationToken(processToken)
 }
 
 func (d *Daemon) duplicatePeerImpersonationToken(identity peerIdentity) (windows.Token, error) {
