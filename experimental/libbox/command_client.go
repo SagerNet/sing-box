@@ -424,12 +424,7 @@ func (c *CommandClient) handleLogStream(client daemon.StartedServiceClient, ctx 
 		c.handler.Disconnected(E.Cause(err, "subscribe log").Error())
 		return
 	}
-	defaultLogLevel, err := client.GetDefaultLogLevel(ctx, &emptypb.Empty{})
-	if err != nil {
-		c.handler.Disconnected(E.Cause(err, "get default log level").Error())
-		return
-	}
-	c.handler.SetDefaultLogLevel(int32(defaultLogLevel.Level))
+	go c.watchDefaultLogLevel(client, ctx)
 	for {
 		logMessage, err := stream.Recv()
 		if err != nil {
@@ -447,6 +442,33 @@ func (c *CommandClient) handleLogStream(client daemon.StartedServiceClient, ctx 
 			})
 		}
 		c.handler.WriteLogs(messages)
+	}
+}
+
+func (c *CommandClient) watchDefaultLogLevel(client daemon.StartedServiceClient, ctx context.Context) {
+	stream, err := client.SubscribeServiceStatus(ctx, &emptypb.Empty{})
+	if err != nil {
+		return
+	}
+	fetched := false
+	for {
+		serviceStatus, err := stream.Recv()
+		if err != nil {
+			return
+		}
+		switch serviceStatus.Status {
+		case daemon.ServiceStatus_STARTING, daemon.ServiceStatus_STARTED:
+			if fetched {
+				continue
+			}
+			defaultLogLevel, err := client.GetDefaultLogLevel(ctx, &emptypb.Empty{})
+			if err == nil {
+				fetched = true
+				c.handler.SetDefaultLogLevel(int32(defaultLogLevel.Level))
+			}
+		default:
+			fetched = false
+		}
 	}
 }
 
