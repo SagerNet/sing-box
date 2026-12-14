@@ -8,6 +8,9 @@ import "google/protobuf/wrappers.proto";
 import "daemon/started_service.proto";
 
 service Desktop {
+  rpc GetDaemonInfo(google.protobuf.Empty) returns (DaemonInfo);
+  rpc ClaimService(google.protobuf.Empty) returns (google.protobuf.Empty);
+  rpc TakeOverService(google.protobuf.Empty) returns (google.protobuf.Empty);
   rpc StartOrReloadService(google.protobuf.StringValue) returns (google.protobuf.Empty);
   rpc GetWorkingDirectory(google.protobuf.Empty) returns (WorkingDirectoryInfo);
   rpc DestroyWorkingDirectory(google.protobuf.Empty) returns (google.protobuf.Empty);
@@ -23,6 +26,17 @@ service Desktop {
   rpc DeleteAllReports(ReportRequest) returns (google.protobuf.Empty);
   rpc ManageUSBDevices(stream USBRequest) returns (stream USBEvent);
   rpc InstallUpdate(InstallUpdateRequest) returns (InstallUpdateResponse);
+}
+
+message DaemonInfo {
+  DaemonOwnership ownership = 1;
+}
+
+enum DaemonOwnership {
+  DAEMON_OWNERSHIP_UNSPECIFIED = 0;
+  DAEMON_OWNERSHIP_AVAILABLE = 1;
+  DAEMON_OWNERSHIP_CALLER = 2;
+  DAEMON_OWNERSHIP_OTHER = 3;
 }
 
 message WorkingDirectoryInfo {
