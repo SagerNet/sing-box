@@ -2,12 +2,15 @@ package libbox
 
 import (
 	"context"
+	"crypto/sha256"
+	"encoding/hex"
 	"encoding/json"
 	"errors"
 	"fmt"
 	"os"
 	"path/filepath"
 	"sync"
+	"time"
 	"unsafe"
 
 	"github.com/sagernet/sing-box/adapter"
@@ -16,14 +19,27 @@ import (
 	rpc "github.com/sagernet/sing-box/experimental/libbox/internal/desktop"
 	"github.com/sagernet/sing-box/service/powerreport"
 	E "github.com/sagernet/sing/common/exceptions"
+	"github.com/sagernet/sing/common/rw"
 	"github.com/sagernet/sing/service"
 	"github.com/sagernet/tailscale/atomicfile"
 
 	"github.com/tailscale/go-winio"
 	"golang.org/x/sys/windows"
 	"google.golang.org/grpc"
+	"google.golang.org/grpc/codes"
+	"google.golang.org/grpc/status"
 	"google.golang.org/protobuf/types/known/emptypb"
 	"google.golang.org/protobuf/types/known/wrapperspb"
+)
+
+const (
+	windowsOwnerFileName       = "owner.json"
+	windowsLegacyUsersDirName  = "users"
+	windowsStartOptionsName    = "start_options.json"
+	windowsServiceStateName    = "service.json"
+	windowsWorkingDirectory    = "working"
+	windowsTemporaryDirectory  = "temp"
+	windowsCommandPipeSDDLBase = "D:P(A;;GA;;;SY)(A;;GA;;;BA)(A;;0x%x;;;AU)"
 )
 
 type WindowsCommandServer struct {
@@ -33,12 +49,20 @@ type WindowsCommandServer struct {
 type windowsCommandHandler struct {
 	*desktop.WindowsPlatform
 	rpc.UnimplementedDesktopServer
-	server  *CommandServer
-	userID  string
+	server *CommandServer
+	root   string
+
 	access  sync.Mutex
 	closed  bool
 	state   windowsServiceState
 	reports ReportSettings
+
+	ownerAccess  sync.RWMutex
+	ownerID      string
+	ownerSession uint32
+
+	peerAccess sync.Mutex
+	peers      map[*windowsPeerConnection]struct{}
 }
 
 type windowsServiceState struct {
@@ -46,73 +70,67 @@ type windowsServiceState struct {
 	SystemProxyEnabled bool `json:"system_proxy_enabled"`
 }
 
-func NewWindowsCommandServer(userSID string) (*WindowsCommandServer, error) {
-	sid, err := windows.StringToSid(userSID)
-	if err != nil {
-		return nil, E.Cause(err, "parse service owner SID")
+type windowsOwnerState struct {
+	UserID string `json:"user_id"`
+}
+
+func NewWindowsCommandServer(root string) (*WindowsCommandServer, error) {
+	handler := &windowsCommandHandler{
+		root:  root,
+		state: windowsServiceState{SystemProxyEnabled: true},
+		peers: make(map[*windowsPeerConnection]struct{}),
 	}
-	handler := &windowsCommandHandler{userID: sid.String(), state: windowsServiceState{SystemProxyEnabled: true}}
-	content, err := os.ReadFile(filepath.Join(sBasePath, "service.json"))
-	if err == nil {
-		err = json.Unmarshal(content, &handler.state)
-		if err != nil {
-			return nil, E.Cause(err, "decode service state")
-		}
-	} else if !os.IsNotExist(err) {
-		return nil, E.Cause(err, "read service state")
-	}
-	err = handler.loadReportSettings()
-	if err != nil {
-		return nil, E.Cause(err, "read report settings")
-	}
+	handler.reports = defaultWindowsReportSettings()
+	applyOOMOptions(handler.reports.OomKillerEnabled, handler.reports.OomKillerDisabled, handler.reports.OomMemoryLimit)
 	platform, err := desktop.NewWindowsPlatform(true, func() *daemon.StartedService {
 		return handler.server.StartedService
 	})
 	if err != nil {
 		return nil, err
 	}
-	platform.SetSystemProxyPreference(handler.state.SystemProxyEnabled)
 	handler.WindowsPlatform = platform
 	ctx := baseContext(nil)
 	service.MustRegister[adapter.PlatformInterface](ctx, platform)
 	desktop.RegisterSecurityPolicy(ctx, handler.insecureModeEnabled)
-	handler.server = newCommandServer(ctx, handler, grpc.WaitForHandlers(true))
+	handler.server = newCommandServer(ctx, handler,
+		grpc.WaitForHandlers(true),
+		grpc.Creds(&windowsPeerCredentials{handler: handler}),
+		grpc.ChainUnaryInterceptor(handler.authorizeUnary),
+		grpc.ChainStreamInterceptor(handler.authorizeStream),
+	)
 	rpc.RegisterDesktopServer(handler.server.grpcServer, handler)
+	owner, err := loadWindowsOwner(root)
+	if err != nil && !os.IsNotExist(err) {
+		return nil, E.Cause(err, "load service owner")
+	}
+	if owner.UserID != "" {
+		err = handler.configureOwnerLocked(owner.UserID)
+		if err != nil {
+			return nil, E.Cause(err, "restore service owner")
+		}
+		handler.setOwner(owner.UserID, 0)
+	}
 	return &WindowsCommandServer{handler: handler}, nil
 }
 
 func (s *WindowsCommandServer) Start() error {
 	h := s.handler
-	var sessions *windows.WTS_SESSION_INFO
-	var count uint32
-	err := windows.WTSEnumerateSessions(0, 0, 1, &sessions, &count)
-	if err != nil {
-		return E.Cause(err, "enumerate user sessions")
-	}
-	defer windows.WTSFreeMemory(uintptr(unsafe.Pointer(sessions)))
-	for _, session := range unsafe.Slice(sessions, count) {
-		if session.State == windows.WTSActive {
-			_, matched, err := h.HandleSessionChange(windows.WTS_SESSION_LOGON, session.SessionID, h.userID)
-			if errors.Is(err, windows.ERROR_NO_TOKEN) {
-				continue
-			}
-			if err != nil {
-				return E.Cause(err, "initialize user session")
-			}
-			if matched {
-				break
-			}
+	ownerID, _ := h.owner()
+	if ownerID != "" {
+		err := h.restoreOwnerSession(ownerID)
+		if err != nil {
+			return err
 		}
 	}
 	listener, err := winio.ListenPipe(commandPipePath, &winio.PipeConfig{
-		SecurityDescriptor: fmt.Sprintf("D:P(A;;GA;;;SY)(A;;0x%x;;;%s)", commandPipeAccess, h.userID),
+		SecurityDescriptor: fmt.Sprintf(windowsCommandPipeSDDLBase, commandPipeAccess),
 		InputBufferSize:    65536,
 		OutputBufferSize:   65536,
 	})
 	if err != nil {
 		return E.Cause(err, "listen command pipe")
 	}
-	if h.state.WasRunning {
+	if ownerID != "" && h.state.WasRunning {
 		h.access.Lock()
 		go func() {
 			defer h.access.Unlock()
@@ -129,6 +147,32 @@ func (s *WindowsCommandServer) Start() error {
 	return nil
 }
 
+func (h *windowsCommandHandler) restoreOwnerSession(ownerID string) error {
+	var sessions *windows.WTS_SESSION_INFO
+	var count uint32
+	err := windows.WTSEnumerateSessions(0, 0, 1, &sessions, &count)
+	if err != nil {
+		return E.Cause(err, "enumerate user sessions")
+	}
+	defer windows.WTSFreeMemory(uintptr(unsafe.Pointer(sessions)))
+	for _, session := range unsafe.Slice(sessions, count) {
+		if session.State == windows.WTSActive {
+			sessionID, matched, err := h.HandleSessionChange(windows.WTS_SESSION_LOGON, session.SessionID, ownerID)
+			if errors.Is(err, windows.ERROR_NO_TOKEN) {
+				continue
+			}
+			if err != nil {
+				return E.Cause(err, "initialize user session")
+			}
+			if matched {
+				h.setOwner(ownerID, sessionID)
+				break
+			}
+		}
+	}
+	return nil
+}
+
 func (s *WindowsCommandServer) SessionChanged(sessionID int32, loggedIn bool) error {
 	h := s.handler
 	h.access.Lock()
@@ -136,12 +180,22 @@ func (s *WindowsCommandServer) SessionChanged(sessionID int32, loggedIn bool) er
 	if h.closed {
 		return os.ErrClosed
 	}
+	ownerID, _ := h.owner()
+	if ownerID == "" {
+		return nil
+	}
 	event := uint32(windows.WTS_SESSION_LOGOFF)
 	if loggedIn {
 		event = windows.WTS_SESSION_LOGON
 	}
-	_, _, err := h.HandleSessionChange(event, uint32(sessionID), h.userID)
-	return err
+	newSessionID, changed, err := h.HandleSessionChange(event, uint32(sessionID), ownerID)
+	if err != nil {
+		return err
+	}
+	if changed {
+		h.setOwner(ownerID, newSessionID)
+	}
+	return nil
 }
 
 func (s *WindowsCommandServer) Close() error {
@@ -154,12 +208,245 @@ func (s *WindowsCommandServer) Close() error {
 	return E.Errors(err, h.WindowsPlatform.Close())
 }
 
+func (s *WindowsCommandServer) BasePath() string {
+	return sBasePath
+}
+
+func (s *WindowsCommandServer) WorkingPath() string {
+	return sWorkingPath
+}
+
+func (h *windowsCommandHandler) owner() (string, uint32) {
+	h.ownerAccess.RLock()
+	defer h.ownerAccess.RUnlock()
+	return h.ownerID, h.ownerSession
+}
+
+func (h *windowsCommandHandler) setOwner(userID string, sessionID uint32) {
+	h.ownerAccess.Lock()
+	defer h.ownerAccess.Unlock()
+	h.ownerID = userID
+	h.ownerSession = sessionID
+}
+
+func loadWindowsOwner(root string) (windowsOwnerState, error) {
+	content, err := os.ReadFile(filepath.Join(root, windowsOwnerFileName))
+	if err != nil {
+		return windowsOwnerState{}, err
+	}
+	var state windowsOwnerState
+	err = json.Unmarshal(content, &state)
+	if err != nil {
+		return windowsOwnerState{}, E.Cause(err, "decode service owner")
+	}
+	return state, nil
+}
+
+func (h *windowsCommandHandler) saveOwner() error {
+	userID, _ := h.owner()
+	content, err := json.Marshal(windowsOwnerState{UserID: userID})
+	if err != nil {
+		return err
+	}
+	return atomicfile.WriteFile(filepath.Join(h.root, windowsOwnerFileName), content, 0o600)
+}
+
+func (h *windowsCommandHandler) prepareOwnerLocked(connection *windowsPeerConnection) error {
+	identity := connection.identity
+	err := h.PrepareOwner(identity.UserID, identity.SessionID, connection.duplicateImpersonationToken)
+	if err != nil {
+		return err
+	}
+	h.setOwner(identity.UserID, identity.SessionID)
+	return nil
+}
+
+func (h *windowsCommandHandler) claimLocked(connection *windowsPeerConnection) error {
+	err := h.configureOwnerLocked(connection.identity.UserID)
+	if err != nil {
+		return err
+	}
+	h.setOwner(connection.identity.UserID, 0)
+	err = h.prepareOwnerLocked(connection)
+	if err != nil {
+		return err
+	}
+	return h.saveOwner()
+}
+
+func (h *windowsCommandHandler) configureOwnerLocked(userID string) error {
+	directory, working, err := prepareWindowsUserDirectory(h.root, userID)
+	if err != nil {
+		return E.Cause(err, "prepare user data directory")
+	}
+	temporary := filepath.Join(directory, windowsTemporaryDirectory)
+	err = os.MkdirAll(temporary, 0o700)
+	if err != nil {
+		return err
+	}
+	err = os.Chdir(working)
+	if err != nil {
+		return err
+	}
+	sBasePath = directory
+	sWorkingPath = working
+	sTempPath = temporary
+	desktop.RemoveStagedUpdate(temporary)
+	err = redirectStderr(filepath.Join(working, "CrashReport-"+sCrashReportSource+".log"))
+	if err != nil {
+		return E.Cause(err, "redirect crash output")
+	}
+	savePlatformSnapshot()
+	h.server.oomRecorder.Relocate(working)
+	DiscardPowerReportDraft()
+	h.state = windowsServiceState{SystemProxyEnabled: true}
+	content, err := os.ReadFile(filepath.Join(directory, windowsServiceStateName))
+	if err == nil {
+		err = json.Unmarshal(content, &h.state)
+		if err != nil {
+			return E.Cause(err, "decode service state")
+		}
+	} else if !os.IsNotExist(err) {
+		return E.Cause(err, "read service state")
+	}
+	err = h.loadReportSettings()
+	if err != nil {
+		return E.Cause(err, "read report settings")
+	}
+	h.server.SetOOMKillerOptions(h.reports.OomKillerEnabled, h.reports.OomKillerDisabled, uint64(h.reports.OomMemoryLimit))
+	h.SetSystemProxyPreference(h.state.SystemProxyEnabled)
+	_, _ = h.server.StartedService.ClearLogs(context.Background(), &emptypb.Empty{})
+	return nil
+}
+
+func prepareWindowsUserDirectory(root string, userID string) (string, string, error) {
+	directory := filepath.Join(root, userID)
+	digest := sha256.Sum256([]byte(userID))
+	legacyWorking := filepath.Join(root, windowsLegacyUsersDirName, hex.EncodeToString(digest[:]))
+	working := filepath.Join(directory, windowsWorkingDirectory)
+	if !rw.IsDir(working) && rw.IsDir(legacyWorking) && rw.IsFile(filepath.Join(directory, windowsStartOptionsName)) {
+		return directory, legacyWorking, nil
+	}
+	err := os.MkdirAll(working, 0o700)
+	if err != nil {
+		return "", "", err
+	}
+	return directory, working, nil
+}
+
+func (h *windowsCommandHandler) authorizeUnary(ctx context.Context, request any, info *grpc.UnaryServerInfo, handler grpc.UnaryHandler) (any, error) {
+	connection, err := h.authorize(ctx, info.FullMethod)
+	if err != nil {
+		return nil, err
+	}
+	if connection != nil {
+		h.access.Lock()
+		if !h.closed {
+			err = h.prepareOwnerLocked(connection)
+		}
+		h.access.Unlock()
+		if err != nil {
+			return nil, err
+		}
+	}
+	return handler(ctx, request)
+}
+
+func (h *windowsCommandHandler) authorizeStream(server any, stream grpc.ServerStream, info *grpc.StreamServerInfo, handler grpc.StreamHandler) error {
+	_, err := h.authorize(stream.Context(), info.FullMethod)
+	if err != nil {
+		return err
+	}
+	return handler(server, stream)
+}
+
+func (h *windowsCommandHandler) authorize(ctx context.Context, method string) (*windowsPeerConnection, error) {
+	connection, err := windowsPeerFromContext(ctx)
+	if err != nil {
+		return nil, err
+	}
+	switch method {
+	case rpc.Desktop_GetDaemonInfo_FullMethodName,
+		rpc.Desktop_ClaimService_FullMethodName,
+		rpc.Desktop_TakeOverService_FullMethodName,
+		daemon.StartedService_GetStartedAt_FullMethodName:
+		return nil, nil
+	}
+	ownerID, ownerSession := h.owner()
+	if ownerID != connection.identity.UserID {
+		return nil, status.Error(codes.PermissionDenied, "the caller does not own the service")
+	}
+	if ownerSession != connection.identity.SessionID {
+		return connection, nil
+	}
+	return nil, nil
+}
+
+func (h *windowsCommandHandler) GetDaemonInfo(ctx context.Context, _ *emptypb.Empty) (*rpc.DaemonInfo, error) {
+	connection, err := windowsPeerFromContext(ctx)
+	if err != nil {
+		return nil, err
+	}
+	ownership := rpc.DaemonOwnership_DAEMON_OWNERSHIP_AVAILABLE
+	ownerID, _ := h.owner()
+	if ownerID == connection.identity.UserID {
+		ownership = rpc.DaemonOwnership_DAEMON_OWNERSHIP_CALLER
+	} else if ownerID != "" {
+		ownership = rpc.DaemonOwnership_DAEMON_OWNERSHIP_OTHER
+	}
+	return &rpc.DaemonInfo{Ownership: ownership}, nil
+}
+
+func (h *windowsCommandHandler) ClaimService(ctx context.Context, _ *emptypb.Empty) (*emptypb.Empty, error) {
+	connection, err := windowsPeerFromContext(ctx)
+	if err != nil {
+		return nil, err
+	}
+	h.access.Lock()
+	defer h.access.Unlock()
+	if h.closed {
+		return nil, os.ErrClosed
+	}
+	ownerID, _ := h.owner()
+	if ownerID != "" {
+		return nil, status.Error(codes.Aborted, "the service was claimed by another user")
+	}
+	return &emptypb.Empty{}, h.claimLocked(connection)
+}
+
+func (h *windowsCommandHandler) TakeOverService(ctx context.Context, _ *emptypb.Empty) (*emptypb.Empty, error) {
+	connection, err := windowsPeerFromContext(ctx)
+	if err != nil {
+		return nil, err
+	}
+	h.access.Lock()
+	defer h.access.Unlock()
+	if h.closed {
+		return nil, os.ErrClosed
+	}
+	err = h.stop()
+	if err != nil {
+		return nil, err
+	}
+	err = h.ReleaseOwner()
+	if err != nil {
+		return nil, err
+	}
+	h.setOwner("", 0)
+	err = h.claimLocked(connection)
+	if err != nil {
+		return nil, err
+	}
+	h.disconnectPeersExcept(connection.identity.UserID)
+	return &emptypb.Empty{}, nil
+}
+
 func (h *windowsCommandHandler) saveState() error {
 	content, err := json.Marshal(h.state)
 	if err != nil {
 		return err
 	}
-	return atomicfile.WriteFile(filepath.Join(sBasePath, "service.json"), content, 0o600)
+	return atomicfile.WriteFile(filepath.Join(sBasePath, windowsServiceStateName), content, 0o600)
 }
 
 func (h *windowsCommandHandler) StartOrReloadService(ctx context.Context, request *wrapperspb.StringValue) (*emptypb.Empty, error) {
@@ -248,7 +535,15 @@ func (h *windowsCommandHandler) SetSystemProxyEnabled(enabled bool) error {
 }
 
 func (h *windowsCommandHandler) TriggerNativeCrash() error {
-	return os.ErrInvalid
+	raiseFailFast := windows.NewLazySystemDLL("kernel32.dll").NewProc("RaiseFailFastException")
+	err := raiseFailFast.Find()
+	if err != nil {
+		return err
+	}
+	time.AfterFunc(200*time.Millisecond, func() {
+		_, _, _ = raiseFailFast.Call(0, 0, 0)
+	})
+	return nil
 }
 
 func (h *windowsCommandHandler) ConnectSSHAgent() (int32, error) {
