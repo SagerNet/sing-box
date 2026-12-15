@@ -9,10 +9,7 @@ import (
 	E "github.com/sagernet/sing/common/exceptions"
 )
 
-func NewBridgeService(options *BridgeOptions) (BridgeSession, error) {
-	if options == nil {
-		return nil, E.New("missing bridge options")
-	}
+func NewBridgeService(options BridgeOptions) (BridgeSession, error) {
 	serviceOptions := bridge.ServiceOptions{
 		MTU:       int(options.MTU),
 		Interface: options.Interface,

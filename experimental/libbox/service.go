@@ -61,11 +61,11 @@ func (w *platformInterfaceWrapper) OpenInterface(options *tun.Options, platformO
 	if len(options.IncludeAndroidUser) > 0 {
 		return nil, E.New("platform: unsupported android_user option")
 	}
-	routeRanges, err := options.BuildAutoRouteRanges(true)
+	tunOptions, err := newTunOptions(options, platformOptions)
 	if err != nil {
 		return nil, err
 	}
-	tunFd, err := w.iif.OpenTun(&tunOptions{options, routeRanges, platformOptions})
+	tunFd, err := w.iif.OpenTun(tunOptions)
 	if err != nil {
 		return nil, err
 	}
@@ -182,11 +182,7 @@ func (w *platformInterfaceWrapper) UsePlatformWIFIMonitor() bool {
 }
 
 func (w *platformInterfaceWrapper) ReadWIFIState(ctx context.Context) adapter.WIFIState {
-	wifiState := w.iif.ReadWIFIState()
-	if wifiState == nil {
-		return adapter.WIFIState{}
-	}
-	return adapter.WIFIState(*wifiState)
+	return adapter.WIFIState(w.iif.ReadWIFIState())
 }
 
 func (w *platformInterfaceWrapper) UsePlatformConnectionOwnerFinder() bool {
@@ -219,7 +215,7 @@ func (w *platformInterfaceWrapper) UsePlatformNotification() bool {
 }
 
 func (w *platformInterfaceWrapper) SendNotification(notification *adapter.Notification) error {
-	return w.iif.SendNotification((*Notification)(notification))
+	return w.iif.SendNotification(Notification(*notification))
 }
 
 func (w *platformInterfaceWrapper) CancelNotification(identifier string, typeID int32) error {
@@ -247,7 +243,7 @@ func (w *platformInterfaceWrapper) CheckPlatformShell() error {
 }
 
 func (w *platformInterfaceWrapper) OpenShellSession(user *adapter.PlatformUser, command string, environ []string, term string, rows int32, cols int32) (adapter.ShellSession, error) {
-	libboxUser := &PlatformUser{
+	libboxUser := PlatformUser{
 		Username: user.Username,
 		Uid:      int32(user.Uid),
 		Gid:      int32(user.Gid),
@@ -283,7 +279,7 @@ func (w *platformInterfaceWrapper) UsePlatformBridge() bool {
 }
 
 func (w *platformInterfaceWrapper) CreateBridge(options adapter.BridgeOptions) (adapter.BridgeSession, error) {
-	bridgeOptions := &BridgeOptions{
+	bridgeOptions := BridgeOptions{
 		BridgeName: options.BridgeName,
 		MTU:        int32(options.MTU),
 		Interface:  options.Interface,
