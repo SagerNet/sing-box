@@ -424,7 +424,6 @@ func (c *CommandClient) handleLogStream(client daemon.StartedServiceClient, ctx 
 		c.handler.Disconnected(E.Cause(err, "subscribe log").Error())
 		return
 	}
-	go c.watchDefaultLogLevel(client, ctx)
 	for {
 		logMessage, err := stream.Recv()
 		if err != nil {
@@ -434,6 +433,9 @@ func (c *CommandClient) handleLogStream(client daemon.StartedServiceClient, ctx 
 		if logMessage.Reset_ {
 			c.handler.ClearLogs()
 		}
+		if logMessage.DefaultLevel != nil {
+			c.handler.SetDefaultLogLevel(int32(*logMessage.DefaultLevel))
+		}
 		messages := make([]LogEntry, 0, len(logMessage.Messages))
 		for _, msg := range logMessage.Messages {
 			messages = append(messages, LogEntry{
@@ -442,33 +444,6 @@ func (c *CommandClient) handleLogStream(client daemon.StartedServiceClient, ctx 
 			})
 		}
 		c.handler.WriteLogs(messages)
-	}
-}
-
-func (c *CommandClient) watchDefaultLogLevel(client daemon.StartedServiceClient, ctx context.Context) {
-	stream, err := client.SubscribeServiceStatus(ctx, &emptypb.Empty{})
-	if err != nil {
-		return
-	}
-	fetched := false
-	for {
-		serviceStatus, err := stream.Recv()
-		if err != nil {
-			return
-		}
-		switch serviceStatus.Status {
-		case daemon.ServiceStatus_STARTING, daemon.ServiceStatus_STARTED:
-			if fetched {
-				continue
-			}
-			defaultLogLevel, err := client.GetDefaultLogLevel(ctx, &emptypb.Empty{})
-			if err == nil {
-				fetched = true
-				c.handler.SetDefaultLogLevel(int32(defaultLogLevel.Level))
-			}
-		default:
-			fetched = false
-		}
 	}
 }
 
@@ -562,6 +537,7 @@ func (c *CommandClient) handleConnectionsStream(client daemon.StartedServiceClie
 	})
 	if err != nil {
 		if status.Code(err) == codes.Unimplemented {
+			c.handler.WriteConnectionEvents(&ConnectionEvents{batch: &daemon.ConnectionEvents{Reset_: true}})
 			return
 		}
 		c.handler.Disconnected(E.Cause(err, "subscribe connections").Error())
@@ -572,6 +548,7 @@ func (c *CommandClient) handleConnectionsStream(client daemon.StartedServiceClie
 		events, err := stream.Recv()
 		if err != nil {
 			if status.Code(err) == codes.Unimplemented {
+				c.handler.WriteConnectionEvents(&ConnectionEvents{batch: &daemon.ConnectionEvents{Reset_: true}})
 				return
 			}
 			c.handler.Disconnected(E.Cause(err, "connections stream recv").Error())
