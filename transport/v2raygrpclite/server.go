@@ -50,7 +50,7 @@ func NewServer(ctx context.Context, logger logger.ContextLogger, options option.
 			return log.ContextWithNewID(ctx)
 		},
 	}
-	badhttp.ConfigureHTTP2(server.httpServer, false)
+	badhttp.ConfigureHTTP2(server.httpServer)
 	return server, nil
 }
 
