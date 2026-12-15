@@ -122,9 +122,7 @@ func (s *TaildropSendSession) FinishFile() error {
 }
 
 // grpc-go reports the RPC status only through RecvMsg; a Send on a stream
-// terminated by the server returns bare io.EOF. Wait for the receive
-// goroutine to deliver the status through OnFinish, then return a sentinel
-// the caller does not report.
+// terminated by the server returns bare io.EOF.
 func (s *TaildropSendSession) finishSend() error {
 	<-s.closeDone
 	return os.ErrClosed
