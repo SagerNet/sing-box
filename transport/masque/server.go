@@ -313,10 +313,18 @@ func (s *Server) AuthenticatedUsername(sourceAddress netip.Addr) string {
 	s.access.RLock()
 	defer s.access.RUnlock()
 	current, loaded := s.addresses[sourceAddress]
-	if !loaded {
+	if loaded {
+		return current.user
+	}
+	if s.reserved.Contains(sourceAddress) {
 		return ""
 	}
-	return current.user
+	for _, advertisement := range slices.Backward(s.advertisements) {
+		if rangesContain(advertisement.peerRoutes, sourceAddress) {
+			return advertisement.user
+		}
+	}
+	return ""
 }
 
 func (s *Server) WritePacketBuffers(packetBuffers []*buf.Buffer, forwarded bool) error {
