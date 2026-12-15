@@ -34,6 +34,7 @@ type CommandClient struct {
 	clientAccess      sync.RWMutex
 	connectAccess     sync.Mutex
 	standalone        bool
+	standaloneCalls   int
 }
 
 type CommandClientOptions struct {
@@ -338,27 +339,29 @@ func (c *CommandClient) Disconnect() error {
 }
 
 func (c *CommandClient) getClientForCall() (daemon.StartedServiceClient, context.Context, error) {
-	c.clientAccess.RLock()
+	c.clientAccess.Lock()
 	if c.grpcClient != nil {
-		defer c.clientAccess.RUnlock()
+		defer c.clientAccess.Unlock()
+		c.standaloneCalls++
 		return c.grpcClient, c.ctx, nil
 	}
 	ctx := c.ctx
-	c.clientAccess.RUnlock()
+	c.clientAccess.Unlock()
 
 	c.connectAccess.Lock()
 	defer c.connectAccess.Unlock()
 
-	c.clientAccess.RLock()
+	c.clientAccess.Lock()
 	if ctx.Err() != nil {
-		c.clientAccess.RUnlock()
+		c.clientAccess.Unlock()
 		return nil, nil, ctx.Err()
 	}
 	if c.grpcClient != nil {
-		defer c.clientAccess.RUnlock()
+		defer c.clientAccess.Unlock()
+		c.standaloneCalls++
 		return c.grpcClient, ctx, nil
 	}
-	c.clientAccess.RUnlock()
+	c.clientAccess.Unlock()
 
 	connection, client, err := c.establishConnection(ctx)
 	if err != nil {
@@ -373,12 +376,20 @@ func (c *CommandClient) getClientForCall() (daemon.StartedServiceClient, context
 	c.grpcConn = connection
 	c.grpcClient = client
 	c.grpcManagedClient = daemon.NewManagedServiceClient(connection)
+	c.standaloneCalls++
 	c.clientAccess.Unlock()
 	return client, ctx, nil
 }
 
 func (c *CommandClient) closeConnection() {
 	c.clientAccess.Lock()
+	if c.standalone {
+		c.standaloneCalls--
+		if c.standaloneCalls > 0 {
+			c.clientAccess.Unlock()
+			return
+		}
+	}
 	connection := c.grpcConn
 	c.grpcConn = nil
 	c.grpcClient = nil
@@ -1349,12 +1360,10 @@ func (c *CommandClient) ProvideUSBDevices(handler USBProviderHandler) (*USBProvi
 		defer close(session.closeDone)
 		for {
 			message, recvErr := stream.Recv()
-			if recvErr == io.EOF {
-				cancel()
-				break
-			}
 			if recvErr != nil {
-				handler.OnError("", E.Cause(recvErr, "usb provider recv").Error())
+				if streamCtx.Err() == nil {
+					handler.OnError("", E.Cause(recvErr, "usb provider recv").Error())
+				}
 				cancel()
 				break
 			}
