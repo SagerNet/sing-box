@@ -117,7 +117,7 @@ type routerDialer struct {
 }
 
 // cloudflared cancels the dial context as soon as DialContext/ListenPacket returns
-// (router_pipe.go dialRouterTCPWithMetadata, origin_dial.go dialWarpPacketConnection), while the
+// (router_pipe.go dialRouterTCP, origin_dial.go dialWarpPacketConnection), while the
 // routing and the outbound dial behind the pipe are still in progress, so only its deadline is
 // honoured, and only until the outbound handshake is reported.
 func (d *routerDialer) routeContext(ctx context.Context) (context.Context, func(), N.CloseHandlerFunc) {
