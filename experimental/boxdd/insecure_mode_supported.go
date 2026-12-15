@@ -9,7 +9,10 @@ import (
 )
 
 func registerSecurityPolicy(ctx context.Context, daemon *Daemon) {
-	desktop.RegisterSecurityPolicy(ctx, daemon.insecureModeEnabled)
+	policy := desktop.RegisterSecurityPolicy(ctx, workingDirectory, workingDirectory, daemon.insecureModeEnabled)
+	daemon.setRestrictedDirectory = func(directory string) {
+		policy.SetDirectories(directory, directory)
+	}
 }
 
 func insecureModeAvailable() bool {
