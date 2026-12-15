@@ -52,9 +52,6 @@ func (c *statedConn) ConnectionState() tls.ConnectionState {
 func (s *Server) serveHTTP2(ctx context.Context, conn net.Conn, reader *Reader, handler Handler, source M.Socksaddr, onClose N.CloseHandlerFunc) {
 	serveConn := reader.cachedConn(conn)
 	stater, isStater := conn.(connectionStater)
-	if isStater && handler != nil {
-		serveConn = newHTTP2ProxyConn(serveConn)
-	}
 	if isStater && serveConn != conn {
 		serveConn = &statedConn{Conn: serveConn, stater: stater}
 	}
@@ -64,10 +61,9 @@ func (s *Server) serveHTTP2(ctx context.Context, conn net.Conn, reader *Reader, 
 			MaxHeaderBytes: maxHeaderBytes,
 		},
 		Handler: &httpHandler{
-			server:    s,
-			handler:   handler,
-			source:    source,
-			plaintext: !isStater,
+			server:  s,
+			handler: handler,
+			source:  source,
 		},
 	})
 	if onClose != nil {
@@ -76,10 +72,9 @@ func (s *Server) serveHTTP2(ctx context.Context, conn net.Conn, reader *Reader, 
 }
 
 type httpHandler struct {
-	server    *Server
-	handler   Handler
-	source    M.Socksaddr
-	plaintext bool
+	server  *Server
+	handler Handler
+	source  M.Socksaddr
 }
 
 func (h *httpHandler) ServeHTTP(writer http.ResponseWriter, request *http.Request) {
@@ -159,12 +154,7 @@ func (h *httpHandler) serveConnect(ctx context.Context, writer http.ResponseWrit
 
 func (h *httpHandler) serveForward(ctx context.Context, writer http.ResponseWriter, request *http.Request, source M.Socksaddr) {
 	if request.ProtoMajor == 2 {
-		if h.plaintext {
-			h.server.logger.ErrorContext(ctx, "process connection from ", source, ": forward request over cleartext HTTP/2")
-			writer.WriteHeader(http.StatusBadRequest)
-			return
-		}
-		request.URL.Scheme = takeHTTP2Scheme(request.Header)
+		request.URL.Scheme = "http"
 	} else if request.URL.Scheme == "" {
 		// quic-go/http3 clears Request.TLS for :scheme=http.
 		if request.TLS != nil {
