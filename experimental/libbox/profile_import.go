@@ -33,28 +33,28 @@ type ErrorMessage struct {
 	Message string
 }
 
-func (e *ErrorMessage) Encode() []byte {
+func EncodeErrorMessage(message ErrorMessage) []byte {
 	var buffer bytes.Buffer
 	buffer.WriteByte(MessageTypeError)
-	writeString(&buffer, e.Message)
+	writeString(&buffer, message.Message)
 	return buffer.Bytes()
 }
 
-func DecodeErrorMessage(data []byte) (*ErrorMessage, error) {
+func DecodeErrorMessage(data []byte) (ErrorMessage, error) {
 	reader := bytes.NewReader(data)
 	messageType, err := reader.ReadByte()
 	if err != nil {
-		return nil, err
+		return ErrorMessage{}, err
 	}
 	if messageType != MessageTypeError {
-		return nil, E.New("invalid message")
+		return ErrorMessage{}, E.New("invalid message")
 	}
 	var message ErrorMessage
 	message.Message, err = readString(reader)
 	if err != nil {
-		return nil, err
+		return ErrorMessage{}, err
 	}
-	return &message, nil
+	return message, nil
 }
 
 const (
@@ -119,28 +119,28 @@ type ProfileContentRequest struct {
 	ProfileID int64
 }
 
-func (r *ProfileContentRequest) Encode() []byte {
+func EncodeProfileContentRequest(request ProfileContentRequest) []byte {
 	var buffer bytes.Buffer
 	buffer.WriteByte(MessageTypeProfileContentRequest)
-	binary.Write(&buffer, binary.BigEndian, r.ProfileID)
+	binary.Write(&buffer, binary.BigEndian, request.ProfileID)
 	return buffer.Bytes()
 }
 
-func DecodeProfileContentRequest(data []byte) (*ProfileContentRequest, error) {
+func DecodeProfileContentRequest(data []byte) (ProfileContentRequest, error) {
 	reader := bytes.NewReader(data)
 	messageType, err := reader.ReadByte()
 	if err != nil {
-		return nil, err
+		return ProfileContentRequest{}, err
 	}
 	if messageType != MessageTypeProfileContentRequest {
-		return nil, E.New("invalid message")
+		return ProfileContentRequest{}, E.New("invalid message")
 	}
 	var request ProfileContentRequest
 	err = binary.Read(reader, binary.BigEndian, &request.ProfileID)
 	if err != nil {
-		return nil, err
+		return ProfileContentRequest{}, err
 	}
-	return &request, nil
+	return request, nil
 }
 
 type ProfileContent struct {
@@ -153,22 +153,22 @@ type ProfileContent struct {
 	LastUpdated        int64
 }
 
-func (c *ProfileContent) Encode() []byte {
+func EncodeProfileContent(content ProfileContent) []byte {
 	buffer := new(bytes.Buffer)
 	buffer.WriteByte(MessageTypeProfileContent)
 	buffer.WriteByte(1)
 	gWriter := gzip.NewWriter(buffer)
 	writer := bufio.NewWriter(gWriter)
-	writeStringBuffered(writer, c.Name)
-	binary.Write(writer, binary.BigEndian, c.Type)
-	writeStringBuffered(writer, c.Config)
-	if c.Type != ProfileTypeLocal {
-		writeStringBuffered(writer, c.RemotePath)
+	writeStringBuffered(writer, content.Name)
+	binary.Write(writer, binary.BigEndian, content.Type)
+	writeStringBuffered(writer, content.Config)
+	if content.Type != ProfileTypeLocal {
+		writeStringBuffered(writer, content.RemotePath)
 	}
-	if c.Type == ProfileTypeRemote {
-		binary.Write(writer, binary.BigEndian, c.AutoUpdate)
-		binary.Write(writer, binary.BigEndian, c.AutoUpdateInterval)
-		binary.Write(writer, binary.BigEndian, c.LastUpdated)
+	if content.Type == ProfileTypeRemote {
+		binary.Write(writer, binary.BigEndian, content.AutoUpdate)
+		binary.Write(writer, binary.BigEndian, content.AutoUpdateInterval)
+		binary.Write(writer, binary.BigEndian, content.LastUpdated)
 	}
 	writer.Flush()
 	gWriter.Flush()
@@ -176,60 +176,60 @@ func (c *ProfileContent) Encode() []byte {
 	return buffer.Bytes()
 }
 
-func DecodeProfileContent(data []byte) (*ProfileContent, error) {
+func DecodeProfileContent(data []byte) (ProfileContent, error) {
 	reader := bytes.NewReader(data)
 	messageType, err := reader.ReadByte()
 	if err != nil {
-		return nil, err
+		return ProfileContent{}, err
 	}
 	if messageType != MessageTypeProfileContent {
-		return nil, E.New("invalid message")
+		return ProfileContent{}, E.New("invalid message")
 	}
 	version, err := reader.ReadByte()
 	if err != nil {
-		return nil, err
+		return ProfileContent{}, err
 	}
 	gReader, err := gzip.NewReader(reader)
 	if err != nil {
-		return nil, E.Cause(err, "unsupported profile")
+		return ProfileContent{}, E.Cause(err, "unsupported profile")
 	}
 	bReader := varbin.StubReader(gReader)
 	var content ProfileContent
 	content.Name, err = readString(bReader)
 	if err != nil {
-		return nil, err
+		return ProfileContent{}, err
 	}
 	err = binary.Read(bReader, binary.BigEndian, &content.Type)
 	if err != nil {
-		return nil, err
+		return ProfileContent{}, err
 	}
 	content.Config, err = readString(bReader)
 	if err != nil {
-		return nil, err
+		return ProfileContent{}, err
 	}
 	if content.Type != ProfileTypeLocal {
 		content.RemotePath, err = readString(bReader)
 		if err != nil {
-			return nil, err
+			return ProfileContent{}, err
 		}
 	}
 	if content.Type == ProfileTypeRemote || (version == 0 && content.Type != ProfileTypeLocal) {
 		err = binary.Read(bReader, binary.BigEndian, &content.AutoUpdate)
 		if err != nil {
-			return nil, err
+			return ProfileContent{}, err
 		}
 		if version >= 1 {
 			err = binary.Read(bReader, binary.BigEndian, &content.AutoUpdateInterval)
 			if err != nil {
-				return nil, err
+				return ProfileContent{}, err
 			}
 		}
 		err = binary.Read(bReader, binary.BigEndian, &content.LastUpdated)
 		if err != nil {
-			return nil, err
+			return ProfileContent{}, err
 		}
 	}
-	return &content, nil
+	return content, nil
 }
 
 func readString(reader io.ByteReader) (string, error) {

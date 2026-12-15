@@ -10,14 +10,14 @@ import (
 	F "github.com/sagernet/sing/common/format"
 )
 
-func FindConnectionOwner(ipProtocol int32, sourceAddress string, sourcePort int32, destinationAddress string, destinationPort int32) (*ConnectionOwner, error) {
+func FindConnectionOwner(ipProtocol int32, sourceAddress string, sourcePort int32, destinationAddress string, destinationPort int32) (ConnectionOwner, error) {
 	source, err := parseConnectionOwnerAddrPort(sourceAddress, sourcePort)
 	if err != nil {
-		return nil, E.Cause(err, "parse source")
+		return ConnectionOwner{}, E.Cause(err, "parse source")
 	}
 	destination, err := parseConnectionOwnerAddrPort(destinationAddress, destinationPort)
 	if err != nil {
-		return nil, E.Cause(err, "parse destination")
+		return ConnectionOwner{}, E.Cause(err, "parse destination")
 	}
 	var network string
 	switch ipProtocol {
@@ -26,13 +26,13 @@ func FindConnectionOwner(ipProtocol int32, sourceAddress string, sourcePort int3
 	case syscall.IPPROTO_UDP:
 		network = "udp"
 	default:
-		return nil, E.New("unknown protocol: ", ipProtocol)
+		return ConnectionOwner{}, E.New("unknown protocol: ", ipProtocol)
 	}
 	owner, err := process.FindDarwinConnectionOwner(network, source, destination)
 	if err != nil {
-		return nil, err
+		return ConnectionOwner{}, err
 	}
-	result := &ConnectionOwner{
+	result := ConnectionOwner{
 		UserId:       owner.UserId,
 		ProcessPaths: owner.ProcessPaths,
 	}

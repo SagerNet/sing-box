@@ -194,7 +194,7 @@ func (d *Daemon) configureWorkingDirectoryLocked(directory string) error {
 		return err
 	}
 	d.setRestrictedDirectory(directory)
-	err = libbox.Setup(&libbox.SetupOptions{
+	err = libbox.Setup(libbox.SetupOptions{
 		BasePath:          directory,
 		WorkingPath:       directory,
 		TempPath:          directory,
@@ -217,7 +217,7 @@ func (d *Daemon) startServiceLocked(ctx context.Context, ownerUserID string, con
 		return err
 	}
 	_ = os.WriteFile(filepath.Join(directory, configSnapshotFileName), []byte(configContent), 0o600)
-	libbox.ReloadSetupOptions(&libbox.SetupOptions{
+	libbox.ReloadSetupOptions(libbox.SetupOptions{
 		OomKillerEnabled:   options.OOMKillerEnabled,
 		OomKillerDisabled:  options.OOMKillerDisabled,
 		OomMemoryLimit:     options.OOMMemoryLimit,
