@@ -57,25 +57,28 @@ type StartedService struct {
 	// userID           int
 	// groupID          int
 	// systemProxyEnabled      bool
-	lifecycleAccess         sync.Mutex
-	serviceAccess           sync.RWMutex
-	closed                  bool
-	startInterrupted        bool
-	serviceStatus           *ServiceStatus
-	serviceStatusSubscriber *observable.Subscriber[*ServiceStatus]
-	serviceStatusObserver   *observable.Observer[*ServiceStatus]
-	logAccess               sync.RWMutex
-	logLines                logRing
-	logSubscriber           *observable.Subscriber[*log.Entry]
-	logObserver             *observable.Observer[*log.Entry]
-	instance                *Instance
-	startedAt               time.Time
-	urlTestSubscriber       *observable.Subscriber[struct{}]
-	urlTestObserver         *observable.Observer[struct{}]
-	clashModeSubscriber     *observable.Subscriber[struct{}]
-	clashModeObserver       *observable.Observer[struct{}]
-	notificationSubscriber  *observable.Subscriber[*NotificationEvent]
-	notificationObserver    *observable.Observer[*NotificationEvent]
+	lifecycleAccess           sync.Mutex
+	serviceAccess             sync.RWMutex
+	closed                    bool
+	startInterrupted          bool
+	serviceStatus             *ServiceStatus
+	serviceStatusSubscriber   *observable.Subscriber[struct{}]
+	serviceStatusObserver     *observable.Observer[struct{}]
+	logAccess                 sync.RWMutex
+	logLines                  logRing
+	logSubscriber             *observable.Subscriber[*log.Entry]
+	logObserver               *observable.Observer[*log.Entry]
+	defaultLogLevel           log.Level
+	defaultLogLevelSubscriber *observable.Subscriber[struct{}]
+	defaultLogLevelObserver   *observable.Observer[struct{}]
+	instance                  *Instance
+	startedAt                 time.Time
+	urlTestSubscriber         *observable.Subscriber[struct{}]
+	urlTestObserver           *observable.Observer[struct{}]
+	clashModeSubscriber       *observable.Subscriber[struct{}]
+	clashModeObserver         *observable.Observer[struct{}]
+	notificationSubscriber    *observable.Subscriber[*NotificationEvent]
+	notificationObserver      *observable.Observer[*NotificationEvent]
 }
 
 type ServiceOptions struct {
@@ -109,15 +112,18 @@ func NewStartedService(options ServiceOptions) *StartedService {
 		// userID:           options.UserID,
 		// groupID:          options.GroupID,
 		// systemProxyEnabled:      options.SystemProxyEnabled,
-		serviceStatus:           &ServiceStatus{Status: ServiceStatus_IDLE},
-		serviceStatusSubscriber: observable.NewSubscriber[*ServiceStatus](4),
-		logSubscriber:           observable.NewSubscriber[*log.Entry](128),
-		urlTestSubscriber:       observable.NewSubscriber[struct{}](1),
-		clashModeSubscriber:     observable.NewSubscriber[struct{}](1),
-		notificationSubscriber:  observable.NewSubscriber[*NotificationEvent](notificationQueueSize),
+		serviceStatus:             &ServiceStatus{Status: ServiceStatus_IDLE},
+		serviceStatusSubscriber:   observable.NewSubscriber[struct{}](1),
+		logSubscriber:             observable.NewSubscriber[*log.Entry](128),
+		defaultLogLevel:           log.LevelInfo,
+		defaultLogLevelSubscriber: observable.NewSubscriber[struct{}](1),
+		urlTestSubscriber:         observable.NewSubscriber[struct{}](1),
+		clashModeSubscriber:       observable.NewSubscriber[struct{}](1),
+		notificationSubscriber:    observable.NewSubscriber[*NotificationEvent](notificationQueueSize),
 	}
-	s.serviceStatusObserver = observable.NewObserver(s.serviceStatusSubscriber, 4)
+	s.serviceStatusObserver = observable.NewObserver(s.serviceStatusSubscriber, 1)
 	s.logObserver = observable.NewObserver(s.logSubscriber, 64)
+	s.defaultLogLevelObserver = observable.NewObserver(s.defaultLogLevelSubscriber, 1)
 	s.urlTestObserver = observable.NewObserver(s.urlTestSubscriber, 1)
 	s.clashModeObserver = observable.NewObserver(s.clashModeSubscriber, 1)
 	s.notificationObserver = observable.NewObserver(s.notificationSubscriber, notificationQueueSize)
@@ -147,15 +153,20 @@ func (s *StartedService) resetLogs() {
 }
 
 func (s *StartedService) updateStatus(newStatus ServiceStatus_Type) {
-	statusObject := &ServiceStatus{Status: newStatus}
-	s.serviceStatusSubscriber.Emit(statusObject)
-	s.serviceStatus = statusObject
+	s.serviceStatus = &ServiceStatus{Status: newStatus}
+	s.serviceStatusSubscriber.Emit(struct{}{})
 }
 
 func (s *StartedService) updateStatusError(err error) {
-	statusObject := &ServiceStatus{Status: ServiceStatus_FATAL, ErrorMessage: err.Error()}
-	s.serviceStatusSubscriber.Emit(statusObject)
-	s.serviceStatus = statusObject
+	s.serviceStatus = &ServiceStatus{Status: ServiceStatus_FATAL, ErrorMessage: err.Error()}
+	s.serviceStatusSubscriber.Emit(struct{}{})
+}
+
+func (s *StartedService) updateDefaultLogLevel(level log.Level) {
+	s.logAccess.Lock()
+	s.defaultLogLevel = level
+	s.logAccess.Unlock()
+	s.defaultLogLevelSubscriber.Emit(struct{}{})
 }
 
 func (s *StartedService) interruptStart() {
@@ -167,43 +178,54 @@ func (s *StartedService) interruptStart() {
 	s.serviceAccess.Unlock()
 }
 
-func (s *StartedService) waitForStarted(ctx context.Context) error {
-	s.serviceAccess.RLock()
-	currentStatus := s.serviceStatus.Status
-	s.serviceAccess.RUnlock()
-
-	switch currentStatus {
-	case ServiceStatus_STARTED:
-		return nil
-	case ServiceStatus_STARTING:
-	default:
-		return os.ErrInvalid
+func (s *StartedService) waitForTransition(ctx context.Context) (*Instance, *ServiceStatus, error) {
+	var (
+		subscription observable.Subscription[struct{}]
+		done         <-chan struct{}
+	)
+	for {
+		s.serviceAccess.RLock()
+		currentStatus := s.serviceStatus
+		instance := s.instance
+		s.serviceAccess.RUnlock()
+		switch currentStatus.Status {
+		case ServiceStatus_STARTING, ServiceStatus_STOPPING:
+		default:
+			return instance, currentStatus, nil
+		}
+		if subscription == nil {
+			var err error
+			subscription, done, err = s.serviceStatusObserver.Subscribe()
+			if err != nil {
+				return nil, nil, err
+			}
+			defer s.serviceStatusObserver.UnSubscribe(subscription)
+			continue
+		}
+		select {
+		case <-ctx.Done():
+			return nil, nil, ctx.Err()
+		case <-s.ctx.Done():
+			return nil, nil, s.ctx.Err()
+		case <-subscription:
+		case <-done:
+			return nil, nil, os.ErrClosed
+		}
 	}
+}
 
-	subscription, done, err := s.serviceStatusObserver.Subscribe()
+func (s *StartedService) waitForStarted(ctx context.Context) error {
+	_, currentStatus, err := s.waitForTransition(ctx)
 	if err != nil {
 		return err
 	}
-	defer s.serviceStatusObserver.UnSubscribe(subscription)
-
-	for {
-		select {
-		case <-ctx.Done():
-			return ctx.Err()
-		case <-s.ctx.Done():
-			return s.ctx.Err()
-		case statusUpdate := <-subscription:
-			switch statusUpdate.Status {
-			case ServiceStatus_STARTED:
-				return nil
-			case ServiceStatus_FATAL:
-				return status.Error(codes.FailedPrecondition, statusUpdate.ErrorMessage)
-			case ServiceStatus_IDLE, ServiceStatus_STOPPING:
-				return os.ErrInvalid
-			}
-		case <-done:
-			return os.ErrClosed
-		}
+	switch currentStatus.Status {
+	case ServiceStatus_STARTED:
+		return nil
+	case ServiceStatus_FATAL:
+		return status.Error(codes.FailedPrecondition, currentStatus.ErrorMessage)
+	default:
+		return os.ErrInvalid
 	}
 }
 
@@ -323,6 +345,7 @@ func (s *StartedService) Close() {
 	s.serviceAccess.Unlock()
 	s.serviceStatusSubscriber.Close()
 	s.logSubscriber.Close()
+	s.defaultLogLevelSubscriber.Close()
 	s.urlTestSubscriber.Close()
 	s.clashModeSubscriber.Close()
 	s.notificationSubscriber.Close()
@@ -360,29 +383,29 @@ func (s *StartedService) SetError(err error) {
 }
 
 func (s *StartedService) SubscribeServiceStatus(empty *emptypb.Empty, server grpc.ServerStreamingServer[ServiceStatus]) error {
-	s.serviceAccess.RLock()
 	subscription, done, err := s.serviceStatusObserver.Subscribe()
-	currentStatus := s.serviceStatus
-	s.serviceAccess.RUnlock()
 	if err != nil {
 		return err
 	}
 	defer s.serviceStatusObserver.UnSubscribe(subscription)
-	err = server.Send(currentStatus)
-	if err != nil {
-		return err
-	}
+	var sentStatus *ServiceStatus
 	for {
+		s.serviceAccess.RLock()
+		currentStatus := s.serviceStatus
+		s.serviceAccess.RUnlock()
+		if currentStatus != sentStatus {
+			err = server.Send(currentStatus)
+			if err != nil {
+				return err
+			}
+			sentStatus = currentStatus
+		}
 		select {
 		case <-s.ctx.Done():
 			return s.ctx.Err()
 		case <-server.Context().Done():
 			return server.Context().Err()
-		case newStatus := <-subscription:
-			err = server.Send(newStatus)
-			if err != nil {
-				return err
-			}
+		case <-subscription:
 		case <-done:
 			return nil
 		}
@@ -390,8 +413,14 @@ func (s *StartedService) SubscribeServiceStatus(empty *emptypb.Empty, server grp
 }
 
 func (s *StartedService) SubscribeLog(empty *emptypb.Empty, server grpc.ServerStreamingServer[Log]) error {
+	levelSubscription, levelDone, err := s.defaultLogLevelObserver.Subscribe()
+	if err != nil {
+		return err
+	}
+	defer s.defaultLogLevelObserver.UnSubscribe(levelSubscription)
 	s.logAccess.Lock()
 	savedLines := s.logLines.array()
+	sentLevel := s.defaultLogLevel
 	subscription, done, err := s.logObserver.Subscribe()
 	s.logAccess.Unlock()
 	if err != nil {
@@ -405,19 +434,21 @@ func (s *StartedService) SubscribeLog(empty *emptypb.Empty, server grpc.ServerSt
 				Message: it.Message,
 			}
 		}),
-		Reset_: true,
+		Reset_:       true,
+		DefaultLevel: new(LogLevel(sentLevel)),
 	})
 	if err != nil {
 		return err
 	}
 	for {
+		var rawMessage Log
 		select {
 		case <-s.ctx.Done():
 			return s.ctx.Err()
 		case <-server.Context().Done():
 			return server.Context().Err()
+		case <-levelSubscription:
 		case message := <-subscription:
-			var rawMessage Log
 			if message == nil {
 				rawMessage.Reset_ = true
 			} else {
@@ -443,24 +474,31 @@ func (s *StartedService) SubscribeLog(empty *emptypb.Empty, server grpc.ServerSt
 					break fetch
 				}
 			}
-			err = server.Send(&rawMessage)
-			if err != nil {
-				return err
-			}
 		case <-done:
 			return nil
+		case <-levelDone:
+			return nil
+		}
+		s.logAccess.RLock()
+		currentLevel := s.defaultLogLevel
+		s.logAccess.RUnlock()
+		if rawMessage.Reset_ || currentLevel != sentLevel {
+			rawMessage.DefaultLevel = new(LogLevel(currentLevel))
+			sentLevel = currentLevel
+		} else if len(rawMessage.Messages) == 0 {
+			continue
+		}
+		err = server.Send(&rawMessage)
+		if err != nil {
+			return err
 		}
 	}
 }
 
 func (s *StartedService) GetDefaultLogLevel(ctx context.Context, empty *emptypb.Empty) (*DefaultLogLevel, error) {
-	s.serviceAccess.RLock()
-	boxService := s.instance
-	s.serviceAccess.RUnlock()
-	if boxService == nil {
-		return nil, os.ErrInvalid
-	}
-	return &DefaultLogLevel{Level: LogLevel(boxService.logFactory.Level())}, nil
+	s.logAccess.RLock()
+	defer s.logAccess.RUnlock()
+	return &DefaultLogLevel{Level: LogLevel(s.defaultLogLevel)}, nil
 }
 
 func (s *StartedService) ClearLogs(ctx context.Context, empty *emptypb.Empty) (*emptypb.Empty, error) {
@@ -640,13 +678,14 @@ func (s *StartedService) readGroups() *Groups {
 }
 
 func (s *StartedService) GetClashModeStatus(ctx context.Context, empty *emptypb.Empty) (*ClashModeStatus, error) {
-	s.serviceAccess.RLock()
-	if s.serviceStatus.Status != ServiceStatus_STARTED {
-		s.serviceAccess.RUnlock()
-		return nil, os.ErrInvalid
+	instance, currentStatus, err := s.waitForTransition(ctx)
+	if err != nil {
+		return nil, err
 	}
-	clashMode := s.instance.clashMode
-	s.serviceAccess.RUnlock()
+	if currentStatus.Status != ServiceStatus_STARTED {
+		return &ClashModeStatus{}, nil
+	}
+	clashMode := instance.clashMode
 	if clashMode == nil {
 		return nil, status.Error(codes.NotFound, "clash mode not available")
 	}
@@ -2191,33 +2230,16 @@ func (s *StartedService) Instance() *Instance {
 }
 
 func (s *StartedService) WaitStartedInstance(ctx context.Context) (*Instance, error) {
-	subscription, done, err := s.serviceStatusObserver.Subscribe()
+	instance, currentStatus, err := s.waitForTransition(ctx)
 	if err != nil {
 		return nil, err
 	}
-	defer s.serviceStatusObserver.UnSubscribe(subscription)
-	for {
-		s.serviceAccess.RLock()
-		currentStatus := s.serviceStatus
-		instance := s.instance
-		s.serviceAccess.RUnlock()
-		switch currentStatus.Status {
-		case ServiceStatus_STARTED:
-			return instance, nil
-		case ServiceStatus_STARTING, ServiceStatus_STOPPING:
-		case ServiceStatus_FATAL:
-			return nil, E.New(currentStatus.ErrorMessage)
-		default:
-			return nil, os.ErrInvalid
-		}
-		select {
-		case <-ctx.Done():
-			return nil, ctx.Err()
-		case <-s.ctx.Done():
-			return nil, s.ctx.Err()
-		case <-subscription:
-		case <-done:
-			return nil, os.ErrClosed
-		}
+	switch currentStatus.Status {
+	case ServiceStatus_STARTED:
+		return instance, nil
+	case ServiceStatus_FATAL:
+		return nil, E.New(currentStatus.ErrorMessage)
+	default:
+		return nil, os.ErrInvalid
 	}
 }

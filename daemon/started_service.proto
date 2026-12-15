@@ -90,6 +90,7 @@ enum LogLevel {
 message Log {
   repeated Message messages = 1;
   bool reset = 2;
+  optional LogLevel defaultLevel = 3;
   message Message {
     LogLevel level = 1;
     string message = 2;
