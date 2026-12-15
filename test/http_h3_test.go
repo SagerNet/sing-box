@@ -297,6 +297,7 @@ func TestHTTPOutboundHTTP3Fallback(t *testing.T) {
 	startHTTP3Outbound(t, certPem, false)
 	origin := newForwardOrigin(t)
 	client := proxyClient(t, clientPort)
+	client.Timeout += C.TCPConnectTimeout
 	request, err := http.NewRequest(http.MethodGet, origin.url("/hello"), nil)
 	require.NoError(t, err)
 	request.Header.Set("User-Agent", "")
