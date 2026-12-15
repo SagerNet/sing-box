@@ -109,7 +109,7 @@ func (n *Inbound) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 				return n.ctx
 			},
 		}
-		badhttp.ConfigureHTTP2(n.httpServer, true)
+		badhttp.ConfigureHTTP2(n.httpServer)
 		listener := net.Listener(tcpListener)
 		if n.tlsConfig != nil {
 			if len(n.tlsConfig.NextProtos()) == 0 {
