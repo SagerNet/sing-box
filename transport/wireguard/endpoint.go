@@ -40,7 +40,6 @@ type Endpoint struct {
 	pause          pause.Manager
 	pauseCallback  *list.Element[pause.Callback]
 	stateAccess    sync.Mutex
-	resumeErr      common.TypedValue[error]
 }
 
 func NewEndpoint(options EndpointOptions) (*Endpoint, error) {
@@ -267,9 +266,6 @@ func (e *Endpoint) DialContext(ctx context.Context, network string, destination 
 	if !destination.Addr.IsValid() {
 		return nil, E.Cause(os.ErrInvalid, "invalid non-IP destination")
 	}
-	if err := e.resumeErr.Load(); err != nil {
-		return nil, err
-	}
 	return e.tunDevice.DialContext(ctx, network, destination)
 }
 
@@ -277,16 +273,7 @@ func (e *Endpoint) ListenPacket(ctx context.Context, destination M.Socksaddr) (n
 	if !destination.Addr.IsValid() {
 		return nil, E.Cause(os.ErrInvalid, "invalid non-IP destination")
 	}
-	if err := e.resumeErr.Load(); err != nil {
-		return nil, err
-	}
 	return e.tunDevice.ListenPacket(ctx, destination)
-}
-
-func (e *Endpoint) upLocked() error {
-	err := e.device.Up()
-	e.resumeErr.Store(err)
-	return err
 }
 
 func (e *Endpoint) Close() error {
@@ -322,9 +309,6 @@ func (e *Endpoint) BindUpdate() error {
 	if e.device == nil || e.pause != nil && e.pause.IsNetworkPaused() {
 		return nil
 	}
-	if e.resumeErr.Load() != nil {
-		return e.upLocked()
-	}
 	return e.device.BindUpdate()
 }
 
@@ -344,7 +328,7 @@ func (e *Endpoint) updateNetworkPause(paused bool) {
 	if paused {
 		e.device.Down()
 	} else {
-		e.upLocked()
+		e.device.Up()
 	}
 }
 
