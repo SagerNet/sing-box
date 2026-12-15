@@ -200,13 +200,3 @@ func connectionFromGRPC(conn *daemon.Connection) *Connection {
 	}
 	return libboxConn
 }
-
-func systemProxyStatusFromGRPC(status *daemon.SystemProxyStatus) *SystemProxyStatus {
-	if status == nil {
-		return nil
-	}
-	return &SystemProxyStatus{
-		Available: status.Available,
-		Enabled:   status.Enabled,
-	}
-}

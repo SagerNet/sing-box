@@ -7,29 +7,29 @@ type PlatformInterface interface {
 	UsePlatformAutoDetectInterfaceControl() bool
 	AutoDetectInterfaceControl(fd int32) error
 	OpenTun(options TunOptions) (int32, error)
-	FindConnectionOwner(ipProtocol int32, sourceAddress string, sourcePort int32, destinationAddress string, destinationPort int32) (*ConnectionOwner, error)
+	FindConnectionOwner(ipProtocol int32, sourceAddress string, sourcePort int32, destinationAddress string, destinationPort int32) (ConnectionOwner, error)
 	StartDefaultInterfaceMonitor(listener InterfaceUpdateListener) error
 	CloseDefaultInterfaceMonitor(listener InterfaceUpdateListener) error
 	GetInterfaces() ([]NetworkInterface, error)
 	UnderNetworkExtension() bool
 	UnderAppStore() bool
 	IncludeAllNetworks() bool
-	ReadWIFIState() *WIFIState
+	ReadWIFIState() WIFIState
 	ClearDNSCache()
-	SendNotification(notification *Notification) error
+	SendNotification(notification Notification) error
 	CancelNotification(identifier string, typeID int32) error
 	StartNeighborMonitor(listener NeighborUpdateListener) error
 	CloseNeighborMonitor(listener NeighborUpdateListener) error
 	RegisterMyInterface(name string)
 	UsePlatformShell() bool
 	CheckPlatformShell() error
-	OpenShellSession(user *PlatformUser, command string, environ []string, term string, rows int32, cols int32) (ShellSession, error)
-	LookupUser(username string) (*PlatformUser, error)
+	OpenShellSession(user PlatformUser, command string, environ []string, term string, rows int32, cols int32) (ShellSession, error)
+	LookupUser(username string) (PlatformUser, error)
 	LookupSFTPServer() (string, error)
 	ReadSystemSSHHostKey() (string, error)
 	TailscaleHostname() string
 	UsePlatformBridge() bool
-	CreateBridge(options *BridgeOptions) (BridgeSession, error)
+	CreateBridge(options BridgeOptions) (BridgeSession, error)
 	UsePlatformAutoRedirect() bool
 	CreateAutoRedirect(options []byte, handler AutoRedirectHandler) (AutoRedirectSession, error)
 }
@@ -113,10 +113,6 @@ type NetworkInterface struct {
 type WIFIState struct {
 	SSID  string
 	BSSID string
-}
-
-func NewWIFIState(wifiSSID string, wifiBSSID string) *WIFIState {
-	return &WIFIState{wifiSSID, wifiBSSID}
 }
 
 type Notification struct {

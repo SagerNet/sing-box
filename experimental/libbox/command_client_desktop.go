@@ -119,10 +119,8 @@ func (c *CommandClient) SubscribeServiceStatus(handler ServiceStatusHandler) (*S
 	return session, nil
 }
 
-type ServiceNotification Notification
-
 type NotificationHandler interface {
-	OnNotification(notification ServiceNotification)
+	OnNotification(notification Notification)
 	OnCancel(identifier string, typeID int32)
 	OnError(message string)
 }
@@ -139,7 +137,7 @@ func (c *CommandClient) SubscribeNotifications(handler NotificationHandler) (*No
 		switch event := update.Event.(type) {
 		case *daemon.NotificationEvent_Send:
 			n := event.Send
-			handler.OnNotification(ServiceNotification{
+			handler.OnNotification(Notification{
 				Identifier: n.Identifier,
 				TypeName:   n.TypeName,
 				TypeID:     n.TypeID,
