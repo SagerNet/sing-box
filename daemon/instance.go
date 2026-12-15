@@ -140,6 +140,7 @@ func (s *StartedService) newInstance(ctx context.Context, profileContent string,
 	i.cacheFile = service.FromContext[adapter.CacheFile](ctx)
 	i.outboundManager = service.FromContext[adapter.OutboundManager](ctx)
 	i.logFactory = boxInstance.LogFactory()
+	s.updateDefaultLogLevel(i.logFactory.Level())
 	return i, nil
 }
 
