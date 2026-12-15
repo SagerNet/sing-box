@@ -1,3 +1,5 @@
+//go:build android
+
 package libbox
 
 import (
@@ -106,7 +108,7 @@ type fdroidCache struct {
 	IsV1      bool   `json:"isV1,omitempty"`
 }
 
-func CheckFDroidUpdate(mirrorURL, packageName string, currentVersionCode int32, cachePath string) (*FDroidUpdateInfo, error) {
+func CheckFDroidUpdate(mirrorURL, packageName string, currentVersionCode int32, cachePath string) (FDroidUpdateInfo, error) {
 	mirrorURL = strings.TrimRight(mirrorURL, "/")
 	if strings.Contains(mirrorURL, "f-droid.org") {
 		return checkFDroidAPI(mirrorURL, packageName, currentVersionCode)
@@ -174,35 +176,35 @@ func newFDroidRequest(requestURL string) (*http.Request, error) {
 	return request, nil
 }
 
-func checkFDroidAPI(mirrorURL, packageName string, currentVersionCode int32) (*FDroidUpdateInfo, error) {
+func checkFDroidAPI(mirrorURL, packageName string, currentVersionCode int32) (FDroidUpdateInfo, error) {
 	client := newFDroidHTTPClient()
 	defer client.CloseIdleConnections()
 
 	apiURL := "https://f-droid.org/api/v1/packages/" + packageName
 	request, err := newFDroidRequest(apiURL)
 	if err != nil {
-		return nil, err
+		return FDroidUpdateInfo{}, err
 	}
 
 	response, err := client.Do(request)
 	if err != nil {
-		return nil, err
+		return FDroidUpdateInfo{}, err
 	}
 	defer response.Body.Close()
 
 	if response.StatusCode != http.StatusOK {
-		return nil, E.New("HTTP ", response.Status)
+		return FDroidUpdateInfo{}, E.New("HTTP ", response.Status)
 	}
 
 	body, err := io.ReadAll(response.Body)
 	if err != nil {
-		return nil, err
+		return FDroidUpdateInfo{}, err
 	}
 
 	var apiResponse fdroidAPIResponse
 	err = json.Unmarshal(body, &apiResponse)
 	if err != nil {
-		return nil, err
+		return FDroidUpdateInfo{}, err
 	}
 
 	var bestCode int32
@@ -215,21 +217,21 @@ func checkFDroidAPI(mirrorURL, packageName string, currentVersionCode int32) (*F
 	}
 
 	if bestCode == 0 {
-		return nil, nil
+		return FDroidUpdateInfo{}, nil
 	}
 
-	return &FDroidUpdateInfo{
+	return FDroidUpdateInfo{
 		VersionCode: bestCode,
 		VersionName: bestName,
 		DownloadURL: "https://f-droid.org/repo/" + packageName + "_" + strconv.FormatInt(int64(bestCode), 10) + ".apk",
 	}, nil
 }
 
-func checkFDroidV2(client *http.Client, mirrorURL, packageName string, currentVersionCode int32, cachePath string, cache *fdroidCache) (*FDroidUpdateInfo, error) {
+func checkFDroidV2(client *http.Client, mirrorURL, packageName string, currentVersionCode int32, cachePath string, cache *fdroidCache) (FDroidUpdateInfo, error) {
 	entryURL := mirrorURL + "/entry.jar"
 	request, err := newFDroidRequest(entryURL)
 	if err != nil {
-		return nil, err
+		return FDroidUpdateInfo{}, err
 	}
 	if cache != nil && cache.ETag != "" {
 		request.Header.Set("If-None-Match", cache.ETag)
@@ -237,40 +239,40 @@ func checkFDroidV2(client *http.Client, mirrorURL, packageName string, currentVe
 
 	response, err := client.Do(request)
 	if err != nil {
-		return nil, err
+		return FDroidUpdateInfo{}, err
 	}
 	defer response.Body.Close()
 
 	if response.StatusCode == http.StatusNotModified {
-		return nil, nil
+		return FDroidUpdateInfo{}, nil
 	}
 	if response.StatusCode == http.StatusNotFound {
 		writeFDroidCache(cachePath, mirrorURL, 0, "", true)
 		return checkFDroidV1(client, mirrorURL, packageName, currentVersionCode, cachePath, nil)
 	}
 	if response.StatusCode != http.StatusOK {
-		return nil, E.New("HTTP ", response.Status, ": ", entryURL)
+		return FDroidUpdateInfo{}, E.New("HTTP ", response.Status, ": ", entryURL)
 	}
 
 	jarData, err := io.ReadAll(response.Body)
 	if err != nil {
-		return nil, err
+		return FDroidUpdateInfo{}, err
 	}
 	etag := response.Header.Get("ETag")
 
 	var entry fdroidEntry
 	err = readJSONFromJar(jarData, "entry.json", &entry)
 	if err != nil {
-		return nil, E.Cause(err, "read entry.jar")
+		return FDroidUpdateInfo{}, E.Cause(err, "read entry.jar")
 	}
 
 	if entry.Timestamp == 0 {
-		return nil, E.New("entry.json not found in entry.jar")
+		return FDroidUpdateInfo{}, E.New("entry.json not found in entry.jar")
 	}
 
 	if cache != nil && cache.Timestamp == entry.Timestamp {
 		writeFDroidCache(cachePath, mirrorURL, entry.Timestamp, etag, false)
-		return nil, nil
+		return FDroidUpdateInfo{}, nil
 	}
 
 	var indexURL string
@@ -286,35 +288,35 @@ func checkFDroidV2(client *http.Client, mirrorURL, packageName string, currentVe
 
 	indexRequest, err := newFDroidRequest(indexURL)
 	if err != nil {
-		return nil, err
+		return FDroidUpdateInfo{}, err
 	}
 
 	indexResponse, err := client.Do(indexRequest)
 	if err != nil {
-		return nil, err
+		return FDroidUpdateInfo{}, err
 	}
 	defer indexResponse.Body.Close()
 
 	if indexResponse.StatusCode != http.StatusOK {
-		return nil, E.New("HTTP ", indexResponse.Status, ": ", indexURL)
+		return FDroidUpdateInfo{}, E.New("HTTP ", indexResponse.Status, ": ", indexURL)
 	}
 
 	indexData, err := io.ReadAll(indexResponse.Body)
 	if err != nil {
-		return nil, err
+		return FDroidUpdateInfo{}, err
 	}
 
 	var index fdroidIndexV2
 	err = json.Unmarshal(indexData, &index)
 	if err != nil {
-		return nil, err
+		return FDroidUpdateInfo{}, err
 	}
 
 	writeFDroidCache(cachePath, mirrorURL, entry.Timestamp, etag, false)
 
 	pkg, ok := index.Packages[packageName]
 	if !ok {
-		return nil, nil
+		return FDroidUpdateInfo{}, nil
 	}
 
 	var bestCode int32
@@ -327,10 +329,10 @@ func checkFDroidV2(client *http.Client, mirrorURL, packageName string, currentVe
 	}
 
 	if bestCode == 0 {
-		return nil, nil
+		return FDroidUpdateInfo{}, nil
 	}
 
-	return &FDroidUpdateInfo{
+	return FDroidUpdateInfo{
 		VersionCode: bestCode,
 		VersionName: bestVersion.Manifest.VersionName,
 		DownloadURL: mirrorURL + "/" + bestVersion.File.Name,
@@ -339,12 +341,12 @@ func checkFDroidV2(client *http.Client, mirrorURL, packageName string, currentVe
 	}, nil
 }
 
-func checkFDroidV1(client *http.Client, mirrorURL, packageName string, currentVersionCode int32, cachePath string, cache *fdroidCache) (*FDroidUpdateInfo, error) {
+func checkFDroidV1(client *http.Client, mirrorURL, packageName string, currentVersionCode int32, cachePath string, cache *fdroidCache) (FDroidUpdateInfo, error) {
 	indexURL := mirrorURL + "/index-v1.jar"
 
 	request, err := newFDroidRequest(indexURL)
 	if err != nil {
-		return nil, err
+		return FDroidUpdateInfo{}, err
 	}
 	if cache != nil && cache.ETag != "" {
 		request.Header.Set("If-None-Match", cache.ETag)
@@ -352,34 +354,34 @@ func checkFDroidV1(client *http.Client, mirrorURL, packageName string, currentVe
 
 	response, err := client.Do(request)
 	if err != nil {
-		return nil, err
+		return FDroidUpdateInfo{}, err
 	}
 	defer response.Body.Close()
 
 	if response.StatusCode == http.StatusNotModified {
-		return nil, nil
+		return FDroidUpdateInfo{}, nil
 	}
 	if response.StatusCode != http.StatusOK {
-		return nil, E.New("HTTP ", response.Status, ": ", indexURL)
+		return FDroidUpdateInfo{}, E.New("HTTP ", response.Status, ": ", indexURL)
 	}
 
 	jarData, err := io.ReadAll(response.Body)
 	if err != nil {
-		return nil, err
+		return FDroidUpdateInfo{}, err
 	}
 	etag := response.Header.Get("ETag")
 
 	var index fdroidIndexV1
 	err = readJSONFromJar(jarData, "index-v1.json", &index)
 	if err != nil {
-		return nil, E.Cause(err, "read index-v1.jar")
+		return FDroidUpdateInfo{}, E.Cause(err, "read index-v1.jar")
 	}
 
 	writeFDroidCache(cachePath, mirrorURL, 0, etag, true)
 
 	packages, ok := index.Packages[packageName]
 	if !ok {
-		return nil, nil
+		return FDroidUpdateInfo{}, nil
 	}
 
 	var bestCode int32
@@ -392,10 +394,10 @@ func checkFDroidV1(client *http.Client, mirrorURL, packageName string, currentVe
 	}
 
 	if bestCode == 0 {
-		return nil, nil
+		return FDroidUpdateInfo{}, nil
 	}
 
-	return &FDroidUpdateInfo{
+	return FDroidUpdateInfo{
 		VersionCode: bestCode,
 		VersionName: bestPackage.VersionName,
 		DownloadURL: mirrorURL + "/" + bestPackage.ApkName,
