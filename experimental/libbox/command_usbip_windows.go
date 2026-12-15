@@ -3,6 +3,7 @@
 package libbox
 
 import (
+	"context"
 	"errors"
 	"io"
 	"os"
@@ -18,13 +19,21 @@ import (
 	"github.com/sagernet/sing/service"
 )
 
+const windowsUSBReenumerationGracePeriod = 5 * time.Second
+
+type windowsUSBDeviceKey struct {
+	serverTag string
+	busID     string
+}
+
 type windowsUSBDevice struct {
-	tag      string
-	provider adapter.USBIPDynamicServer
-	local    usbip.LocalDevice
-	access   sync.Mutex
-	closed   bool
-	pending  map[uint8]int
+	provider     adapter.USBIPDynamicServer
+	local        usbip.LocalDevice
+	stableID     string
+	missingSince time.Time
+	access       sync.Mutex
+	closed       bool
+	pending      map[uint8]int
 }
 
 func (d *windowsUSBDevice) Submit(request usbip.URBRequest) usbip.URBResponse {
@@ -54,8 +63,7 @@ func (d *windowsUSBDevice) AbortEndpoint(endpoint uint8) error {
 	return d.local.AbortEndpoint(endpoint)
 }
 
-func (d *windowsUSBDevice) close(busID string) {
-	d.provider.RemoveDevice(busID)
+func (d *windowsUSBDevice) close() {
 	d.access.Lock()
 	d.closed = true
 	for len(d.pending) > 0 {
@@ -79,11 +87,106 @@ func localUSBDescriptor(device usbip.LocalDeviceInfo) *daemon.USBSharedDevice {
 }
 
 type windowsUSBSession struct {
-	manager adapter.ServiceManager
-	devices map[string]*windowsUSBDevice
+	server   *CommandServer
+	stream   rpc.Desktop_ManageUSBDevicesServer
+	instance *daemon.Instance
+	devices  map[windowsUSBDeviceKey]*windowsUSBDevice
+	recheck  *time.Timer
 }
 
-func (s *windowsUSBSession) request(request *rpc.USBRequest) ([]*daemon.USBSharedDevice, error) {
+func dynamicUSBIPServer(instance *daemon.Instance, serverTag string) (adapter.USBIPDynamicServer, error) {
+	manager := service.FromContext[adapter.ServiceManager](instance.Context())
+	if manager == nil {
+		return nil, E.New("missing service manager")
+	}
+	item, found := manager.Get(serverTag)
+	if !found {
+		return nil, E.New("usbip-server not found: ", serverTag)
+	}
+	provider, ok := item.(adapter.USBIPDynamicServer)
+	if !ok {
+		return nil, E.New("service ", serverTag, " is not a dynamic usbip-server")
+	}
+	return provider, nil
+}
+
+func (s *windowsUSBSession) provide(instance *daemon.Instance, serverTag string, device *windowsUSBDevice) (string, error) {
+	provider, err := dynamicUSBIPServer(instance, serverTag)
+	if err != nil {
+		return "", err
+	}
+	entry := device.local.Entry()
+	busID, err := provider.AddDevice(usbip.ProvidedDeviceInfo{Entry: entry, StableID: entry.Info.BusIDString()}, device)
+	if err != nil {
+		return "", err
+	}
+	device.provider = provider
+	return busID, nil
+}
+
+func (s *windowsUSBSession) drop(key windowsUSBDeviceKey, message string) error {
+	device := s.devices[key]
+	delete(s.devices, key)
+	device.close()
+	return s.stream.Send(&rpc.USBEvent{Type: rpc.USBEvent_DETACHED, ServerTag: key.serverTag, DeviceId: key.busID, Error: message})
+}
+
+func (s *windowsUSBSession) bind(instance *daemon.Instance) error {
+	s.instance = instance
+	for key, device := range s.devices {
+		if instance == nil {
+			err := s.drop(key, "service stopped")
+			if err != nil {
+				return err
+			}
+			continue
+		}
+		_, err := s.provide(instance, key.serverTag, device)
+		if err != nil {
+			err = s.drop(key, err.Error())
+			if err != nil {
+				return err
+			}
+		}
+	}
+	return nil
+}
+
+func (s *windowsUSBSession) reconcile() error {
+	if len(s.devices) == 0 {
+		return nil
+	}
+	devices, err := usbip.ListLocalDevices()
+	if err != nil {
+		return E.Cause(err, "list local USB devices")
+	}
+	now := time.Now()
+	var missing bool
+	for key, device := range s.devices {
+		if common.Any(devices, func(it usbip.LocalDeviceInfo) bool { return it.Entry.Info.BusIDString() == key.busID }) {
+			device.missingSince = time.Time{}
+			continue
+		}
+		if device.missingSince.IsZero() {
+			device.missingSince = now
+		}
+		if now.Sub(device.missingSince) < windowsUSBReenumerationGracePeriod {
+			missing = true
+			continue
+		}
+		device.provider.RemoveDevice(key.busID)
+		err = s.drop(key, "local USB device disconnected")
+		if err != nil {
+			return err
+		}
+	}
+	if missing {
+		s.recheck.Reset(windowsUSBReenumerationGracePeriod)
+	}
+	return nil
+}
+
+func (s *windowsUSBSession) request(ctx context.Context, request *rpc.USBRequest) ([]*daemon.USBSharedDevice, error) {
 	switch request.Action {
 	case rpc.USBRequest_LIST:
 		devices, err := usbip.ListLocalDevices()
@@ -92,37 +195,46 @@ func (s *windowsUSBSession) request(request *rpc.USBRequest) ([]*daemon.USBShare
 		}
 		return common.Map(devices, localUSBDescriptor), nil
 	case rpc.USBRequest_ATTACH:
-		item, found := s.manager.Get(request.ServerTag)
-		if !found {
-			return nil, E.New("usbip-server not found: ", request.ServerTag)
+		for key, device := range s.devices {
+			if device.stableID == request.DeviceId || key.busID == request.DeviceId {
+				return nil, E.New("USB device already shared")
+			}
 		}
-		provider, ok := item.(adapter.USBIPDynamicServer)
-		if !ok {
-			return nil, E.New("service ", request.ServerTag, " is not a dynamic usbip-server")
+		instance, err := s.server.WaitStartedInstance(ctx)
+		if err != nil {
+			return nil, E.Cause(err, "wait for service")
 		}
-		if _, exists := s.devices[request.DeviceId]; exists {
-			return nil, E.New("USB device already shared")
+		if instance != s.instance {
+			err = s.bind(instance)
+			if err != nil {
+				return nil, err
+			}
+		}
+		_, err = dynamicUSBIPServer(instance, request.ServerTag)
+		if err != nil {
+			return nil, err
 		}
 		local, err := usbip.OpenLocalDevice(request.DeviceId, true)
 		if err != nil {
 			return nil, err
 		}
-		entry := local.Entry()
-		device := &windowsUSBDevice{tag: request.ServerTag, provider: provider, local: local, pending: make(map[uint8]int)}
-		busID, err := provider.AddDevice(usbip.ProvidedDeviceInfo{Entry: entry, StableID: entry.Info.BusIDString()}, device)
+		device := &windowsUSBDevice{local: local, stableID: local.StableID(), pending: make(map[uint8]int)}
+		busID, err := s.provide(instance, request.ServerTag, device)
 		if err != nil {
 			_ = local.Close()
 			return nil, err
 		}
-		s.devices[busID] = device
-		return []*daemon.USBSharedDevice{localUSBDescriptor(usbip.LocalDeviceInfo{StableID: busID, Backend: usbip.BackendIDWindowsVBoxUSB, Entry: entry})}, nil
+		s.devices[windowsUSBDeviceKey{request.ServerTag, busID}] = device
+		return []*daemon.USBSharedDevice{localUSBDescriptor(usbip.LocalDeviceInfo{StableID: busID, Backend: usbip.BackendIDWindowsVBoxUSB, Entry: local.Entry()})}, nil
 	case rpc.USBRequest_DETACH:
-		device, ok := s.devices[request.DeviceId]
+		key := windowsUSBDeviceKey{request.ServerTag, request.DeviceId}
+		device, ok := s.devices[key]
 		if !ok {
 			return nil, E.New("USB device is not shared: ", request.DeviceId)
 		}
-		delete(s.devices, request.DeviceId)
-		device.close(request.DeviceId)
+		delete(s.devices, key)
+		device.provider.RemoveDevice(key.busID)
+		device.close()
 		return nil, nil
 	default:
 		return nil, E.New("invalid USB device action")
@@ -131,22 +243,22 @@ func (s *windowsUSBSession) request(request *rpc.USBRequest) ([]*daemon.USBShare
 
 func (h *windowsCommandHandler) ManageUSBDevices(stream rpc.Desktop_ManageUSBDevicesServer) error {
 	ctx := stream.Context()
-	instance, err := h.server.WaitStartedInstance(ctx)
-	if err != nil {
-		return err
+	session := windowsUSBSession{
+		server:  h.server,
+		stream:  stream,
+		devices: make(map[windowsUSBDeviceKey]*windowsUSBDevice),
+		recheck: time.NewTimer(windowsUSBReenumerationGracePeriod),
 	}
-	manager := service.FromContext[adapter.ServiceManager](instance.Context())
-	if manager == nil {
-		return E.New("missing service manager")
-	}
-	session := windowsUSBSession{manager: manager, devices: make(map[string]*windowsUSBDevice)}
+	session.recheck.Stop()
 	defer func() {
-		for busID, device := range session.devices {
-			device.close(busID)
+		session.recheck.Stop()
+		for key, device := range session.devices {
+			device.provider.RemoveDevice(key.busID)
+			device.close()
 		}
 	}()
 	changed := make(chan struct{}, 1)
-	err = usbip.WatchLocalDevices(ctx, func() {
+	err := usbip.WatchLocalDevices(ctx, func() {
 		select {
 		case changed <- struct{}{}:
 		default:
@@ -172,18 +284,29 @@ func (h *windowsCommandHandler) ManageUSBDevices(stream rpc.Desktop_ManageUSBDev
 		}
 	}()
 	for {
+		var instanceDone <-chan struct{}
+		if len(session.devices) > 0 {
+			instanceDone = session.instance.Context().Done()
+		}
 		select {
 		case <-ctx.Done():
 			return ctx.Err()
-		case <-instance.Context().Done():
-			return nil
+		case <-instanceDone:
+			instance, _ := h.server.WaitStartedInstance(ctx)
+			if ctx.Err() != nil {
+				return ctx.Err()
+			}
+			err = session.bind(instance)
+			if err != nil {
+				return err
+			}
 		case err := <-done:
 			if errors.Is(err, io.EOF) {
 				return nil
 			}
 			return err
 		case request := <-requests:
-			devices, err := session.request(request)
+			devices, err := session.request(ctx, request)
 			reply := &rpc.USBEvent{Type: rpc.USBEvent_REPLY, Devices: devices}
 			if err != nil {
 				reply.Error = err.Error()
@@ -193,24 +316,16 @@ func (h *windowsCommandHandler) ManageUSBDevices(stream rpc.Desktop_ManageUSBDev
 				return err
 			}
 		case <-changed:
-			if len(session.devices) > 0 {
-				devices, err := usbip.ListLocalDevices()
-				if err != nil {
-					return E.Cause(err, "list local USB devices")
-				}
-				for busID, device := range session.devices {
-					if common.Any(devices, func(it usbip.LocalDeviceInfo) bool { return it.Entry.Info.BusIDString() == busID }) {
-						continue
-					}
-					delete(session.devices, busID)
-					device.close(busID)
-					err = stream.Send(&rpc.USBEvent{Type: rpc.USBEvent_DETACHED, ServerTag: device.tag, DeviceId: busID, Error: "local USB device disconnected"})
-					if err != nil {
-						return err
-					}
-				}
+			err = session.reconcile()
+			if err != nil {
+				return err
 			}
 			err = stream.Send(&rpc.USBEvent{Type: rpc.USBEvent_CHANGED})
+			if err != nil {
+				return err
+			}
+		case <-session.recheck.C:
+			err = session.reconcile()
 			if err != nil {
 				return err
 			}
