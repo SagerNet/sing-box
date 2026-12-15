@@ -1,0 +1,432 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openconnect","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ko","slug":["configuration","endpoint","openconnect"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ko","docs","configuration","endpoint","openconnect",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ko","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T6673,<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<aside data-type="info" data-title="sing-box 1.15.0의 변경 사항">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<p><strong>클라이언트 전용</strong></p>
+<h2 id="구조">구조</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openconnect&quot;,
+  &quot;tag&quot;: &quot;oc-client&quot;,
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+
+  ... // UDP NAT 필드
+
+  &quot;server&quot;: &quot;vpn.example.com&quot;,
+  &quot;flavor&quot;: &quot;anyconnect&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_group&quot;: &quot;&quot;,
+  &quot;cookie&quot;: &quot;&quot;,
+  &quot;token&quot;: {
+    &quot;mode&quot;: &quot;&quot;,
+    &quot;secret&quot;: &quot;&quot;,
+    &quot;secret_path&quot;: &quot;&quot;,
+    &quot;pin&quot;: &quot;&quot;,
+    &quot;password&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;counter&quot;: 0
+  },
+  &quot;reported_os&quot;: &quot;&quot;,
+  &quot;user_agent&quot;: &quot;&quot;,
+  &quot;version&quot;: &quot;&quot;,
+  &quot;local_hostname&quot;: &quot;&quot;,
+  &quot;mobile&quot;: {
+    &quot;platform_version&quot;: &quot;&quot;,
+    &quot;device_type&quot;: &quot;&quot;,
+    &quot;device_unique_id&quot;: &quot;&quot;
+  },
+  &quot;csd&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;hip&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;tncc&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;user_agent&quot;: &quot;&quot;,
+    &quot;machine_identification_enabled&quot;: false,
+    &quot;certificates&quot;: [
+      {
+        &quot;certificate&quot;: [],
+        &quot;certificate_path&quot;: &quot;&quot;
+      }
+    ]
+  },
+  &quot;fortinet_host_check&quot;: {
+    &quot;hostcheck&quot;: &quot;&quot;,
+    &quot;check_virtual_desktop&quot;: &quot;&quot;
+  },
+  &quot;no_udp&quot;: false,
+  &quot;dtls_local_port&quot;: 0,
+  &quot;compression_disabled&quot;: false,
+  &quot;compression_mode&quot;: &quot;&quot;,
+  &quot;ipv6_disabled&quot;: false,
+  &quot;http_keepalive_disabled&quot;: false,
+  &quot;xml_post_disabled&quot;: false,
+  &quot;external_auth_disabled&quot;: false,
+  &quot;password_authentication_disabled&quot;: false,
+  &quot;tcp_keep_alive_enabled&quot;: false,
+  &quot;pfs&quot;: false,
+  &quot;mtu&quot;: 0,
+  &quot;base_mtu&quot;: 0,
+  &quot;dpd_interval&quot;: &quot;&quot;,
+  &quot;reconnect_timeout&quot;: &quot;&quot;,
+  &quot;trojan_interval&quot;: &quot;&quot;,
+  &quot;queue_length&quot;: 0,
+  &quot;allow_insecure_crypto&quot;: false,
+  &quot;tls&quot;: {
+    &quot;insecure&quot;: false,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;system_trust_disabled&quot;: false,
+    &quot;certificate_authority&quot;: [],
+    &quot;certificate_authority_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;client_key_password&quot;: &quot;&quot;,
+    &quot;mca_certificate&quot;: [],
+    &quot;mca_certificate_path&quot;: &quot;&quot;,
+    &quot;mca_key&quot;: [],
+    &quot;mca_key_path&quot;: &quot;&quot;,
+    &quot;mca_key_password&quot;: &quot;&quot;
+  },
+  &quot;form_entries&quot;: [
+    {
+      &quot;form_id&quot;: &quot;&quot;,
+      &quot;submission_key&quot;: &quot;&quot;,
+      &quot;name&quot;: &quot;&quot;,
+      &quot;value&quot;: &quot;&quot;,
+      &quot;promote&quot;: false
+    }
+  ],
+  &quot;on_demand&quot;: false,
+
+  ... // 다이얼 필드
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>내용이 하나뿐인 경우 JSON 배열 []을 생략할 수 있습니다.</p>
+</aside>
+<h2 id="필드">필드</h2>
+<h3 id="system">system</h3>
+<p>시스템 인터페이스를 사용합니다.</p>
+<p>권한이 필요하며 기존 시스템 인터페이스와 충돌하지 않아야 합니다.</p>
+<p>비활성화하면 sing-box는 내부 네트워크 스택을 사용합니다.</p>
+<h3 id="name">name</h3>
+<p>시스템 인터페이스의 사용자 지정 인터페이스 이름입니다.</p>
+<p>기본적으로 자동 생성된 <code>oc</code> 인터페이스 이름이 사용됩니다.</p>
+<h3 id="server">server</h3>
+<p><strong>필수</strong></p>
+<p>OpenConnect VPN 서버의 HTTPS URL입니다.</p>
+<p>생략하면 <code>https://</code> 스킴이 추가됩니다. URL의 사용자 정보, 쿼리 및 프래그먼트는 지원되지 않습니다.</p>
+<h3 id="flavor">flavor</h3>
+<p>OpenConnect 프로토콜 플레이버로, <code>anyconnect</code>, <code>gp</code>, <code>fortinet</code>, <code>f5</code>, <code>pulse</code>, <code>nc</code> 중 하나입니다.</p>
+<p>기본값은 <code>anyconnect</code>입니다.</p>
+<h3 id="username">username</h3>
+<p>일치하는 인증 양식 필드를 채우는 데 사용되는 사용자 이름입니다.</p>
+<h3 id="password">password</h3>
+<p>일치하는 인증 양식 필드를 채우는 데 사용되는 암호입니다.</p>
+<h3 id="auth_group">auth_group</h3>
+<p>선택한 플레이버가 지원하는 경우, 일치하는 그룹, 렐름, 도메인 또는 게이트웨이 선택 항목을 미리 선택하는 데 사용되는 인증 그룹입니다.</p>
+<h3 id="cookie">cookie</h3>
+<p>자격 증명을 먼저 묻지 않고 연결하는 데 사용되는 기존 인증 세션입니다.</p>
+<p>허용되는 형식은 <code>flavor</code>에 따라 다릅니다.</p>
+<ul>
+<li><code>anyconnect</code>: <code>webvpn</code> 값, 또는 <code>webvpn</code>을 포함하는 세미콜론으로 구분된 쿠키 목록.</li>
+<li><code>gp</code>: GlobalProtect 인증에서 반환된 인증된 쿼리 문자열 전체.</li>
+<li><code>nc</code>: <code>DSID</code> 값, 또는 <code>DSID</code>를 포함하는 세미콜론으로 구분된 쿠키 목록.</li>
+<li><code>pulse</code>: Pulse 인증 쿠키의 원시 값.</li>
+<li><code>f5</code>: <code>MRHSession</code> 값, 또는 <code>MRHSession</code>과 선택적으로 <code>F5_ST</code>를 포함하는 세미콜론으로 구분된 쿠키 목록.</li>
+<li><code>fortinet</code>: <code>SVPNCOOKIE</code> 값, 또는 <code>SVPNCOOKIE</code>를 포함하는 세미콜론으로 구분된 쿠키 목록.</li>
+</ul>
+<p>서버가 제공된 세션을 거부하면 일반 인증을 시도합니다.</p>
+<h3 id="token">token</h3>
+<p>일치하는 토큰 필드 또는 HTTP Bearer 인증에 자동으로 응답하기 위한 토큰 구성입니다.</p>
+<p><code>token.secret</code> 또는 <code>token.secret_path</code> 중 하나가 필요합니다.</p>
+<h3 id="tokenmode">token.mode</h3>
+<p><strong>필수</strong></p>
+<p>토큰 모드로, 다음 중 하나입니다.</p>
+<ul>
+<li><code>totp</code>: 시간 기반 일회용 암호.</li>
+<li><code>hotp</code>: HMAC 기반 일회용 암호.</li>
+<li><code>stoken</code>: RSA SecurID 소프트웨어 토큰.</li>
+<li><code>oidc</code>: HTTP Bearer 인증에 사용되는 OIDC 액세스 토큰.</li>
+</ul>
+<h3 id="tokensecret">token.secret</h3>
+<p>소프트웨어 토큰 시크릿입니다.</p>
+<p><code>totp</code> 및 <code>hotp</code>의 경우 Base32 시크릿, <code>base32:</code> 접두사가 붙은 시크릿 또는 일치하는 유형의 <code>otpauth://</code> URI를 사용할 수 있습니다.</p>
+<p><code>stoken</code>의 경우 인코딩된 RSA SecurID CTF 토큰 내용입니다.</p>
+<p><code>oidc</code>의 경우 액세스 토큰 값입니다.</p>
+<p><code>token.secret_path</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tokensecret_path">token.secret_path</h3>
+<p>소프트웨어 토큰 시크릿 또는 OIDC 액세스 토큰의 경로입니다.</p>
+<p><code>token.secret</code>과 함께 사용할 수 없습니다.</p>
+<h3 id="tokenpin">token.pin</h3>
+<p><code>stoken</code> 모드에서 사용하는 RSA SecurID PIN입니다.</p>
+<h3 id="tokenpassword">token.password</h3>
+<p><code>stoken</code> 모드에서 암호로 보호된 RSA SecurID 토큰을 복호화하기 위한 암호입니다.</p>
+<h3 id="tokendevice_id">token.device_id</h3>
+<p><code>stoken</code> 모드에서 기기에 바인딩된 RSA SecurID 토큰을 복호화하기 위한 기기 ID입니다.</p>
+<h3 id="tokencounter">token.counter</h3>
+<p><code>hotp</code> 모드의 초기 카운터입니다.</p>
+<p>0이면 <code>otpauth://</code> URI에 카운터가 있는 경우 그 값을 사용하고, 없으면 카운터가 0부터 시작합니다.</p>
+<h3 id="reported_os">reported_os</h3>
+<p>선택한 플레이버가 지원하는 경우 VPN 서버에 보고되는 운영 체제 식별 정보입니다.</p>
+<p><code>anyconnect</code>, <code>gp</code>, <code>pulse</code>의 경우 지원되는 값은 <code>linux</code>, <code>linux-64</code>, <code>win</code>, <code>mac-intel</code>, <code>android</code>, <code>apple-ios</code>입니다.</p>
+<p>기본값은 시스템 플랫폼에 따라 선택됩니다. Windows에서는 <code>win</code>, macOS에서는 <code>mac-intel</code>, Android에서는 <code>android</code>, iOS에서는 <code>apple-ios</code>, 기타 64비트 또는 32비트 시스템에서는 <code>linux-64</code> 또는 <code>linux</code>입니다.</p>
+<h3 id="user_agent">user_agent</h3>
+<p>선택한 플레이버가 지원하는 경우 VPN 서버에 보고되는 사용자 에이전트입니다.</p>
+<p>기본값은 플레이버마다 다릅니다. AnyConnect, Network Connect, Pulse 및 F5는 <code>AnyConnect-compatible OpenConnect VPN Agent v9.21</code>, GlobalProtect는 <code>PAN GlobalProtect</code>, Fortinet은 <code>Mozilla/5.0 SV1</code>을 사용합니다.</p>
+<h3 id="version">version</h3>
+<p>선택한 플레이버가 지원하는 경우 <code>user_agent</code>와 별도로 보고되는 클라이언트 버전입니다.</p>
+<p>기본값은 <code>v9.21</code>입니다.</p>
+<h3 id="local_hostname">local_hostname</h3>
+<p>선택한 플레이버가 지원하는 경우 VPN 서버에 보고되는 로컬 호스트 이름입니다.</p>
+<p>기본적으로 시스템 호스트 이름이 사용되며, 이를 사용할 수 없으면 <code>localhost</code>가 사용됩니다.</p>
+<h3 id="mobile">mobile</h3>
+<p>AnyConnect 모바일 클라이언트 식별 정보입니다. 구성하는 경우 세 필드 모두 필수입니다.</p>
+<h3 id="mobileplatform_version">mobile.platform_version</h3>
+<p>AnyConnect 서버에 보고되는 모바일 운영 체제 버전입니다.</p>
+<h3 id="mobiledevice_type">mobile.device_type</h3>
+<p>AnyConnect 서버에 보고되는 모바일 기기 모델 또는 유형입니다.</p>
+<h3 id="mobiledevice_unique_id">mobile.device_unique_id</h3>
+<p>AnyConnect 서버에 보고되는 모바일 기기 식별자입니다.</p>
+<h3 id="csd">csd</h3>
+<p>AnyConnect CSD/호스트 스캔 규정 준수 옵션입니다.</p>
+<p>기본적으로 서버가 요청하면 내장 CSD 처리가 사용됩니다.</p>
+<h3 id="csdwrapper_path">csd.wrapper_path</h3>
+<p>외부 AnyConnect CSD 래퍼 실행 파일의 경로입니다.</p>
+<p>비어 있으면 내장 CSD 처리가 사용됩니다.</p>
+<h3 id="hip">hip</h3>
+<p>GlobalProtect HIP 검사 및 보고 옵션입니다.</p>
+<p>기본적으로 서버가 요청하면 내장 HIP 보고가 사용됩니다.</p>
+<h3 id="hipwrapper_path">hip.wrapper_path</h3>
+<p>외부 GlobalProtect HIP 보고 래퍼 실행 파일의 경로입니다.</p>
+<p>비어 있으면 내장 HIP 보고가 사용됩니다.</p>
+<h3 id="tncc">tncc</h3>
+<p>Network Connect TNCC 규정 준수 옵션입니다.</p>
+<p>기본적으로 서버가 요청하면 내장 TNCC 처리가 사용됩니다.</p>
+<h3 id="tnccwrapper_path">tncc.wrapper_path</h3>
+<p>외부 Network Connect TNCC 래퍼 실행 파일의 경로입니다.</p>
+<p>비어 있으면 내장 TNCC 처리가 사용됩니다.</p>
+<p><code>tncc.device_id</code>, <code>tncc.user_agent</code>, <code>tncc.machine_identification_enabled</code> 및 <code>tncc.certificates</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tnccdevice_id">tncc.device_id</h3>
+<p>내장 TNCC 핸들러가 보고하는 기기 ID입니다.</p>
+<p><code>tncc.wrapper_path</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tnccuser_agent">tncc.user_agent</h3>
+<p>내장 TNCC 핸들러가 사용하는 사용자 에이전트입니다.</p>
+<p>기본값은 <code>Neoteris HC Http</code>입니다.</p>
+<p><code>tncc.wrapper_path</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tnccmachine_identification_enabled">tncc.machine_identification_enabled</h3>
+<p>플랫폼, 호스트 이름 및 감지된 MAC 주소를 포함한 내장 TNCC 기기 식별을 활성화합니다.</p>
+<p><code>tncc.wrapper_path</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tncccertificates">tncc.certificates</h3>
+<p>내장 TNCC 핸들러가 인증서 요청에 응답하는 데 사용하는 기기 인증서입니다.</p>
+<p><code>tncc.machine_identification_enabled</code>가 필요합니다.</p>
+<p><code>tncc.wrapper_path</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tncccertificatescertificate">tncc.certificates.certificate</h3>
+<p>PEM 형식의 TNCC 기기 인증서 내용입니다.</p>
+<p><code>tncc.certificates.certificate_path</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tncccertificatescertificate_path">tncc.certificates.certificate_path</h3>
+<p>PEM 형식의 TNCC 기기 인증서 경로입니다.</p>
+<p><code>tncc.certificates.certificate</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="fortinet_host_check">fortinet_host_check</h3>
+<p>서버가 요청할 때 제출되는 Fortinet 호스트 검사 결과 재정의입니다.</p>
+<p><code>fortinet_host_check.hostcheck</code>가 비어 있으면 비활성화됩니다.</p>
+<p>일부 Fortinet 서버는 인식된 FortiClient 사용자 에이전트에만 호스트 검사를 요청합니다. 서버 정책에서 필요한 경우 <code>user_agent</code>를 구성하십시오.</p>
+<h3 id="fortinet_host_checkhostcheck">fortinet_host_check.hostcheck</h3>
+<p>Fortinet 호스트 검사 결과 문자열입니다.</p>
+<p>일반적인 형식은 <code>&lt;security-status&gt;,&lt;os-version&gt;</code>이며, 예를 들어 <code>0100,10.0.19042</code>입니다. <code>security-status</code>는 <code>0</code> 또는 <code>1</code> 문자 4개로 구성되며, 순서대로 타사 방화벽, 타사 바이러스 백신, FortiClient 방화벽, FortiClient 바이러스 백신을 나타냅니다.</p>
+<h3 id="fortinet_host_checkcheck_virtual_desktop">fortinet_host_check.check_virtual_desktop</h3>
+<p>Fortinet 가상 데스크톱 검사 결과 문자열입니다.</p>
+<p>FortiClient는 일반적으로 콜론으로 구분된 MAC 주소를 <code>|</code>로 연결하여 보냅니다. 예: <code>74:78:27:4d:81:93|84:1b:77:3a:95:84</code></p>
+<h3 id="no_udp">no_udp</h3>
+<p>DTLS 또는 ESP 보조 데이터 채널을 비활성화하고 TLS 데이터 채널만 사용합니다.</p>
+<h3 id="dtls_local_port">dtls_local_port</h3>
+<p>직접 DTLS 또는 ESP 보조 데이터 채널에서 사용하는 로컬 UDP 포트입니다.</p>
+<p>기본적으로 자동으로 선택된 임시 포트가 사용됩니다.</p>
+<h3 id="compression_disabled">compression_disabled</h3>
+<p>AnyConnect 압축 협상을 비활성화합니다.</p>
+<p>기본적으로 서버가 지원하는 경우 CSTP 및 DTLS에 대해 스테이트리스 <code>oc-lz4</code> 및 <code>lzs</code> 압축이 협상됩니다.</p>
+<p><code>compression_mode</code>를 <code>all</code>로 설정하는 것과 함께 사용할 수 없습니다.</p>
+<h3 id="compression_mode">compression_mode</h3>
+<p>AnyConnect 압축 모드로, 다음 중 하나입니다.</p>
+<ul>
+<li><code>stateless</code>: 스테이트리스 <code>oc-lz4</code> 및 <code>lzs</code> 압축을 알립니다.</li>
+<li><code>all</code>: 추가로 CSTP에 대해 스테이트풀 <code>deflate</code> 압축을 알립니다.</li>
+</ul>
+<p>기본값은 <code>stateless</code>입니다.</p>
+<h3 id="ipv6_disabled">ipv6_disabled</h3>
+<p>IPv6 터널 구성의 요청 및 사용을 비활성화합니다.</p>
+<h3 id="http_keepalive_disabled">http_keepalive_disabled</h3>
+<p>인증 및 구성 요청 중 HTTP 연결 재사용을 비활성화합니다.</p>
+<h3 id="xml_post_disabled">xml_post_disabled</h3>
+<p>AnyConnect XML POST 인증을 비활성화하고 레거시 GET 흐름으로 인증을 시작합니다.</p>
+<h3 id="external_auth_disabled">external_auth_disabled</h3>
+<p>AnyConnect, GlobalProtect 및 Fortinet에서 SSO, SAML 등의 외부 브라우저 인증을 비활성화합니다.</p>
+<h3 id="password_authentication_disabled">password_authentication_disabled</h3>
+<p>서버가 성공이 아닌 인증 양식을 반환하면 AnyConnect 인증을 중단합니다. OpenConnect의 <code>--no-passwd</code> 동작과 같습니다.</p>
+<h3 id="tcp_keep_alive_enabled">tcp_keep_alive_enabled</h3>
+<p>VPN 서버에 대한 직접 연결에서 TCP keep alive를 활성화합니다.</p>
+<p><code>tcp_keep_alive</code> 또는 <code>tcp_keep_alive_interval</code>을 설정해도 활성화됩니다. 두 기간을 모두 지정하지 않고 활성화하면 운영 체제 기본값이 사용됩니다.</p>
+<p><code>disable_tcp_keep_alive</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="pfs">pfs</h3>
+<p>TLS 1.2 이하에서 순방향 보안(forward secrecy)을 제공하는 TLS 암호화 스위트를 요구합니다.</p>
+<h3 id="mtu">mtu</h3>
+<p>선호하는 터널 MTU입니다.</p>
+<p>협상된 MTU는 이 값으로 제한됩니다.</p>
+<p><code>576</code> 미만의 0이 아닌 값은 <code>576</code>으로 처리됩니다. 최댓값은 <code>65535</code>입니다.</p>
+<h3 id="base_mtu">base_mtu</h3>
+<p>외부 IP, 전송 및 프로토콜 오버헤드를 제외한 AnyConnect, GlobalProtect, F5 및 Fortinet 터널 MTU를 계산하는 데 사용되는 기본 경로 MTU입니다.</p>
+<p>기본값은 <code>1406</code>입니다.</p>
+<p>이 플레이버들은 <code>1280</code> 미만의 값을 <code>1280</code>으로 처리합니다. 최댓값은 <code>65535</code>입니다.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Dead Peer Detection 간격을 재정의합니다.</p>
+<p>기본적으로 서버가 제공한 간격 또는 플레이버별 간격이 사용됩니다.</p>
+<p><code>2s</code> 미만의 양수 값은 <code>2s</code>로 처리됩니다. 음수 값은 사용할 수 없습니다.</p>
+<h3 id="reconnect_timeout">reconnect_timeout</h3>
+<p>재연결 시도가 실패한 후 누적되는 최대 백오프 시간입니다.</p>
+<p>기본값은 <code>300s</code>입니다.</p>
+<p>음수 값은 사용할 수 없습니다.</p>
+<h3 id="trojan_interval">trojan_interval</h3>
+<p>GlobalProtect HIP 보고 또는 Network Connect TNCC 검사 간격을 재정의합니다.</p>
+<p>기본적으로 서버가 제공한 간격이 사용됩니다. 서버가 간격을 제공하지 않으면 GlobalProtect는 <code>1h</code>를 사용합니다.</p>
+<p>음수 값은 사용할 수 없습니다.</p>
+<h3 id="queue_length">queue_length</h3>
+<p>VPN 전송과 터널 인터페이스 사이의 인바운드 및 아웃바운드 패킷 큐 길이입니다.</p>
+<p>기본값은 <code>32</code>입니다.</p>
+<h3 id="allow_insecure_crypto">allow_insecure_crypto</h3>
+<p>레거시 VPN 서버에 필요한 취약한 TLS 및 DTLS 암호화 스위트와 TLS 1.0 호환성을 활성화합니다.</p>
+<p>기본적으로 비활성화되어 있습니다. 비활성화된 경우 1.2 미만의 TLS 버전은 거부됩니다.</p>
+<h3 id="tls">tls</h3>
+<p>OpenConnect TLS 구성입니다.</p>
+<h3 id="tlsinsecure">tls.insecure</h3>
+<p>VPN 서버 인증서 및 호스트 이름 검증을 비활성화합니다.</p>
+<p>기본적으로 비활성화되어 있습니다. 가능하면 <code>tls.certificate_authority</code> 또는 <code>tls.peer_fingerprint</code>를 사용하십시오.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>TLS SNI 및 인증서 호스트 이름 검증에 사용되는 서버 이름입니다.</p>
+<p>기본적으로 <code>server</code>의 호스트 이름이 사용됩니다.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>허용되는 서버 인증서 지문입니다. 단일 문자열 또는 목록을 지정할 수 있습니다.</p>
+<p>지원되는 형식:</p>
+<ul>
+<li>접두사가 없는 SHA-1 인증서 지문(OpenConnect <code>--servercert</code>와 호환).</li>
+<li><code>sha1:&lt;hex&gt;</code>: SHA-1 SPKI 지문.</li>
+<li><code>sha256:&lt;hex&gt;</code>: SHA-256 SPKI 지문.</li>
+<li><code>pin-sha256:&lt;base64&gt;</code>: Base64로 인코딩된 SHA-256 SPKI 핀.</li>
+</ul>
+<p>모든 형식에서 인코딩된 지문은 최소 4자 이상의 접두사로 축약할 수 있습니다. 구성된 경우 피어 인증서는 이 지문 중 하나와 일치해야 합니다. 일치하면 원래 신뢰되지 않는 인증서도 허용될 수 있습니다.</p>
+<h3 id="tlssystem_trust_disabled">tls.system_trust_disabled</h3>
+<p>시스템 CA 인증서 풀을 비활성화합니다.</p>
+<p>활성화한 경우 <code>tls.certificate_authority</code> 또는 <code>tls.peer_fingerprint</code>를 사용하여 신뢰를 설정하십시오.</p>
+<h3 id="tlscertificate_authority">tls.certificate_authority</h3>
+<p>PEM 형식의 추가 신뢰 CA 인증서 내용입니다.</p>
+<p>인증서는 시스템 인증서 풀에 추가됩니다.</p>
+<p><code>tls.certificate_authority_path</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tlscertificate_authority_path">tls.certificate_authority_path</h3>
+<p>PEM 형식의 추가 신뢰 CA 인증서 경로입니다.</p>
+<p>인증서는 시스템 인증서 풀에 추가됩니다.</p>
+<p><code>tls.certificate_authority</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>PEM 형식의 클라이언트 인증서 체인 내용입니다.</p>
+<p><code>tls.client_certificate_path</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>PEM 형식의 클라이언트 인증서 체인 경로입니다.</p>
+<p><code>tls.client_certificate</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>PEM 형식의 클라이언트 개인 키 내용입니다.</p>
+<p><code>tls.client_key_path</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>PEM 형식의 클라이언트 개인 키 경로입니다.</p>
+<p><code>tls.client_key</code>와 함께 사용할 수 없습니다.</p>
+<p>클라이언트 인증서와 키는 둘 다 설정하거나 둘 다 비워 두어야 합니다.</p>
+<h3 id="tlsclient_key_password">tls.client_key_password</h3>
+<p>암호화된 클라이언트 개인 키의 암호입니다.</p>
+<h3 id="tlsmca_certificate">tls.mca_certificate</h3>
+<p>PEM 형식의 AnyConnect 다중 인증서 인증(MCA) 인증서 체인 내용입니다.</p>
+<p><code>tls.mca_certificate_path</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tlsmca_certificate_path">tls.mca_certificate_path</h3>
+<p>PEM 형식의 AnyConnect 다중 인증서 인증(MCA) 인증서 체인 경로입니다.</p>
+<p><code>tls.mca_certificate</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tlsmca_key">tls.mca_key</h3>
+<p>PEM 형식의 AnyConnect 다중 인증서 인증(MCA) 개인 키 내용입니다.</p>
+<p><code>tls.mca_key_path</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tlsmca_key_path">tls.mca_key_path</h3>
+<p>PEM 형식의 AnyConnect 다중 인증서 인증(MCA) 개인 키 경로입니다.</p>
+<p><code>tls.mca_key</code>와 함께 사용할 수 없습니다.</p>
+<p>MCA 인증서와 키는 둘 다 설정하거나 둘 다 비워 두어야 합니다.</p>
+<h3 id="tlsmca_key_password">tls.mca_key_password</h3>
+<p>암호화된 MCA 개인 키의 암호입니다.</p>
+<h3 id="form_entries">form_entries</h3>
+<p>인증 양식 필드 재정의입니다.</p>
+<p>항목은 <code>submission_key</code>가 설정된 경우 이를 기준으로, 그렇지 않으면 <code>form_id</code>와 <code>name</code>의 조합으로 일치합니다. 나중에 일치하는 항목이 우선합니다.</p>
+<h3 id="form_entriesform_id">form_entries.form_id</h3>
+<p><code>form_entries.submission_key</code>가 비어 있을 때 <code>form_entries.name</code>과 함께 사용되는 인증 양식 식별자입니다.</p>
+<h3 id="form_entriessubmission_key">form_entries.submission_key</h3>
+<p>인증 필드 제출 키입니다.</p>
+<p><code>form_entries.submission_key</code>, 또는 <code>form_entries.form_id</code>와 <code>form_entries.name</code> 둘 다 중 하나가 필요합니다.</p>
+<h3 id="form_entriesname">form_entries.name</h3>
+<p><code>form_entries.submission_key</code>가 비어 있을 때 <code>form_entries.form_id</code>와 함께 사용되는 인증 필드 이름입니다.</p>
+<h3 id="form_entriesvalue">form_entries.value</h3>
+<p>일치하는 인증 필드에 자동으로 제공되는 값입니다.</p>
+<p><code>form_entries.promote</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="form_entriespromote">form_entries.promote</h3>
+<p>자동 값을 제공하는 대신 일치하는 인증 필드를 대화형으로 묻습니다.</p>
+<p><code>form_entries.value</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="sing-box 1.15.0부터"></aside>
+<p>필요할 때 엔드포인트의 연결 해제를 허용합니다.</p>
+<h2 id="udp-nat-필드">UDP NAT 필드</h2>
+<p>자세한 내용은 <a href="/ko/docs/configuration/shared/udp-nat/">UDP NAT 필드</a>를 참조하십시오.</p>
+<h2 id="다이얼-필드">다이얼 필드</h2>
+<p>자세한 내용은 <a href="/ko/docs/configuration/shared/dial/">다이얼 필드</a>를 참조하십시오.</p>
+<h2 id="대화형-인증">대화형 인증</h2>
+<p>sing-box 대시보드 또는 모든 sing-box GUI 클라이언트의 <code>도구</code> &gt; <code>엔드포인트</code>에서 엔드포인트를 인증하고 관리하십시오.</p>
+<h2 id="dns">DNS</h2>
+<p>푸시된 DNS 설정을 사용하려면 <a href="/ko/docs/configuration/dns/server/openconnect/">OpenConnect DNS 서버</a>를 구성하십시오.</p>
+14:["$","$L23",null,{"lang":"ko","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenConnect 클라이언트","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"OpenConnect 클라이언트 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ko/docs/configuration/endpoint/openconnect/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

@@ -1,0 +1,417 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T5b4d,<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Perubahan di sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#usersaddress">users.address</a></li>
+</ul>
+</aside>
+<h2 id="structure">Struktur</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-server&quot;,
+  &quot;tag&quot;: &quot;ovpn-server&quot;,
+
+  ... // Field Listen
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;remote&quot;: &quot;&quot;,
+  &quot;remote_port&quot;: 0,
+  &quot;max_clients&quot;: 1024,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;subnet&quot;,
+  &quot;duplicate_cn&quot;: false,
+  &quot;users&quot;: [
+    {
+      &quot;username&quot;: &quot;&quot;,
+      &quot;password&quot;: &quot;&quot;,
+      &quot;address&quot;: []
+    }
+  ],
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;key&quot;: [],
+    &quot;key_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;verify_client_certificate&quot;: &quot;require&quot;,
+    &quot;client_name&quot;: &quot;&quot;,
+    &quot;client_name_type&quot;: &quot;name&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;tls_crypt&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;,
+      &quot;force_cookie&quot;: false
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;push&quot;: {
+    &quot;routes&quot;: [],
+    &quot;dns&quot;: [],
+    &quot;dns_servers&quot;: [],
+    &quot;search_domains&quot;: [],
+    &quot;dhcp_options&quot;: [],
+    &quot;redirect_gateway&quot;: false,
+    &quot;redirect_gateway_flags&quot;: [],
+    &quot;block_outside_dns&quot;: false,
+    &quot;ping_interval&quot;: &quot;&quot;,
+    &quot;ping_restart&quot;: &quot;&quot;
+  },
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;handshake_window&quot;: &quot;1m&quot;,
+
+  ... // Field UDP NAT
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Jika hanya ada satu item, tanda kurung siku <code>[]</code> pada larik JSON dapat dihilangkan.</p>
+</aside>
+<h2 id="listen-fields">Field Listen</h2>
+<p>Lihat <a href="/id/docs/configuration/shared/listen/">Field Listen</a> untuk detailnya. <code>udp_timeout</code> adalah bagian dari <a href="#udp-nat-fields">Field UDP NAT</a> di bawah.</p>
+<h2 id="fields">Field</h2>
+<h3 id="system">system</h3>
+<p>Menggunakan antarmuka sistem.</p>
+<p>Memerlukan hak akses dan tidak boleh bertentangan dengan antarmuka sistem yang ada.</p>
+<p>Jika dinonaktifkan, sing-box menggunakan stack jaringan internal.</p>
+<h3 id="name">name</h3>
+<p>Nama antarmuka kustom untuk antarmuka sistem.</p>
+<p>Nama antarmuka <code>ovpn</code> yang dibuat otomatis digunakan secara default.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU antarmuka OpenVPN.</p>
+<p><code>1500</code> akan digunakan secara default.</p>
+<h3 id="mode">mode</h3>
+<p>Mode sesi OpenVPN, salah satu dari <code>tls</code> atau <code>static_key</code>.</p>
+<p><code>tls</code> digunakan secara default.</p>
+<p><code>static_key</code> melayani satu peer tanpa saluran kontrol TLS atau forward secrecy.</p>
+<h3 id="network">network</h3>
+<p>Jaringan transport OpenVPN, salah satu dari <code>udp</code> atau <code>tcp</code>.</p>
+<p><code>udp</code> akan digunakan secara default.</p>
+<p>Hanya satu jaringan transport yang dilayani per endpoint; untuk melayani TCP dan UDP sekaligus,
+konfigurasikan dua endpoint dengan subnet <code>address</code> terpisah.</p>
+<h3 id="remote">remote</h3>
+<p>Alamat peer jarak jauh tetap untuk server <code>static_key</code> UDP.</p>
+<p>Wajib bersama <code>remote_port</code> dalam mode <code>static_key</code> UDP.</p>
+<h3 id="remote_port">remote_port</h3>
+<p>Port peer jarak jauh tetap untuk server <code>static_key</code> UDP.</p>
+<p>Wajib bersama <code>remote</code> dalam mode <code>static_key</code> UDP.</p>
+<h3 id="max_clients">max_clients</h3>
+<p>Jumlah maksimum sesi klien TLS yang sudah terbentuk dan sedang menunggu.</p>
+<p><code>1024</code> digunakan secara default. Nilai maksimumnya adalah <code>16777215</code>.</p>
+<p>Harus <code>0</code> atau <code>1</code> dalam mode <code>static_key</code>.</p>
+<h3 id="address">address</h3>
+<p><strong>Wajib</strong></p>
+<p>Daftar prefiks alamat server OpenVPN.</p>
+<p>Maksimal satu prefiks IPv4 dan satu prefiks IPv6 yang didukung.</p>
+<p>Alamat prefiks ditetapkan ke antarmuka server. Prefiks yang dimask digunakan sebagai kumpulan alamat klien dan rute.</p>
+<p>Alamat prefiks IPv4 dan IPv6 pertama digunakan sebagai alamat lokal endpoint.</p>
+<p>Dalam mode <code>static_key</code>, ini adalah prefiks terowongan lokal, bukan kumpulan alamat.</p>
+<h3 id="peer_address">peer_address</h3>
+<p>Alamat peer terowongan IPv4.</p>
+<p>Wajib saat <code>address</code> IPv4 dikonfigurasi dalam mode <code>static_key</code>.</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>Alamat peer terowongan IPv6.</p>
+<p>Wajib saat <code>address</code> IPv6 dikonfigurasi dalam mode <code>static_key</code>.</p>
+<h3 id="topology">topology</h3>
+<p>Topologi OpenVPN yang didorong ke klien, salah satu dari <code>subnet</code>, <code>p2p</code>, atau <code>net30</code>.</p>
+<p><code>subnet</code> digunakan secara default dalam mode TLS. <code>p2p</code> digunakan secara default dalam
+mode <code>static_key</code>.</p>
+<h3 id="duplicate_cn">duplicate_cn</h3>
+<p>Mengizinkan beberapa klien aktif dengan common name sertifikat atau nama pengguna terautentikasi yang sama.</p>
+<p>Saat dinonaktifkan, sesi yang baru diautentikasi menggantikan sesi yang ada dengan identitas yang sama dan menggunakan kembali alamat terowongannya jika tersedia.</p>
+<p>Dinonaktifkan secara default.</p>
+<p>Hanya tersedia dalam mode TLS.</p>
+<h3 id="users">users</h3>
+<p>Daftar pengguna nama pengguna/kata sandi OpenVPN.</p>
+<p>Jika diatur, klien harus lolos autentikasi nama pengguna/kata sandi di samping kebijakan sertifikat apa pun yang dikonfigurasi oleh <code>tls.verify_client_certificate</code>.</p>
+<p>Hanya tersedia dalam mode TLS.</p>
+<h3 id="usersusername">users.username</h3>
+<p>Nama pengguna.</p>
+<h3 id="userspassword">users.password</h3>
+<p>Kata sandi.</p>
+<h3 id="usersaddress">users.address</h3>
+<aside data-type="info" data-title="Sejak sing-box 1.15.0"></aside>
+<p>Daftar prefiks IP dalam <a href="#address">address</a> yang dicadangkan untuk pengguna.</p>
+<h3 id="static_key">static_key</h3>
+<p>Konten kunci statis OpenVPN.</p>
+<p>Wajib dalam mode <code>static_key</code>.</p>
+<p>Bertentangan dengan <code>static_key_path</code>.</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>Jalur kunci statis OpenVPN.</p>
+<p>Wajib dalam mode <code>static_key</code> apabila <code>static_key</code> tidak diatur.</p>
+<p>Bertentangan dengan <code>static_key</code>.</p>
+<h3 id="key_direction">key_direction</h3>
+<p>Arah kunci statis, salah satu dari <code>server</code> atau <code>client</code>.</p>
+<p>Kunci digunakan dua arah jika kosong. Secara konvensional server menggunakan
+<code>server</code> dan peer menggunakan <code>client</code>.</p>
+<p>Hanya tersedia dalam mode <code>static_key</code>.</p>
+<h3 id="tls">tls</h3>
+<p>Wajib dalam mode TLS.</p>
+<p>Konfigurasi TLS saluran kontrol OpenVPN.</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>Konten sertifikat server TLS.</p>
+<p>Salah satu dari <code>tls.certificate</code> atau <code>tls.certificate_path</code> wajib diisi.</p>
+<p>Bertentangan dengan <code>tls.certificate_path</code>.</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>Jalur sertifikat server TLS.</p>
+<p>Salah satu dari <code>tls.certificate</code> atau <code>tls.certificate_path</code> wajib diisi.</p>
+<p>Bertentangan dengan <code>tls.certificate</code>.</p>
+<h3 id="tlskey">tls.key</h3>
+<p>Konten kunci privat server TLS.</p>
+<p>Salah satu dari <code>tls.key</code> atau <code>tls.key_path</code> wajib diisi.</p>
+<p>Bertentangan dengan <code>tls.key_path</code>.</p>
+<h3 id="tlskey_path">tls.key_path</h3>
+<p>Jalur kunci privat server TLS.</p>
+<p>Salah satu dari <code>tls.key</code> atau <code>tls.key_path</code> wajib diisi.</p>
+<p>Bertentangan dengan <code>tls.key</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Konten sertifikat CA TLS, digunakan untuk memverifikasi sertifikat klien.</p>
+<p>Salah satu dari <code>tls.client_certificate</code>, <code>tls.client_certificate_path</code>, atau <code>tls.peer_fingerprint</code> wajib diisi saat <code>tls.verify_client_certificate</code> bernilai <code>require</code> atau <code>optional</code>.</p>
+<p>Bertentangan dengan <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Jalur sertifikat CA TLS, digunakan untuk memverifikasi sertifikat klien.</p>
+<p>Salah satu dari <code>tls.client_certificate</code>, <code>tls.client_certificate_path</code>, atau <code>tls.peer_fingerprint</code> wajib diisi saat <code>tls.verify_client_certificate</code> bernilai <code>require</code> atau <code>optional</code>.</p>
+<p>Bertentangan dengan <code>tls.client_certificate</code>.</p>
+<h3 id="tlsverify_client_certificate">tls.verify_client_certificate</h3>
+<p>Kebijakan sertifikat klien OpenVPN, salah satu dari <code>require</code>, <code>optional</code>, atau <code>none</code>.</p>
+<p><code>require</code> akan digunakan secara default.</p>
+<p>Jika diatur ke <code>optional</code>, sertifikat klien diverifikasi bila diberikan, tetapi klien tanpa sertifikat tetap diizinkan.</p>
+<p>Jika diatur ke <code>none</code>, sertifikat klien tidak diminta.</p>
+<h3 id="tlsclient_name">tls.client_name</h3>
+<p>Nama sertifikat klien yang diharapkan. Dinonaktifkan jika kosong.</p>
+<h3 id="tlsclient_name_type">tls.client_name_type</h3>
+<p>Field sertifikat yang dicocokkan oleh <code>tls.client_name</code>, salah satu dari <code>subject</code>, <code>name</code>, atau <code>name-prefix</code>.</p>
+<p><code>name</code> digunakan secara default saat <code>tls.client_name</code> dikonfigurasi.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Sidik jari SHA-256 yang diizinkan untuk sertifikat leaf klien. Verifikasi berbasis sidik jari saja dapat digunakan tanpa CA klien.</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>Jalur ke daftar pencabutan sertifikat (CRL) yang digunakan untuk menolak sertifikat klien yang dicabut.</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>Masker key usage sertifikat klien yang diwajibkan dalam format <code>remote-cert-ku</code> OpenVPN.</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>Extended key usage sertifikat klien yang diwajibkan. Bertentangan dengan <code>tls.remote_certificate_tls</code> yang dikonfigurasi secara eksplisit.</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>Pemeriksaan tujuan sertifikat klien, salah satu dari <code>server</code>, <code>client</code>, atau <code>none</code>. <code>client</code> digunakan secara default.</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>Profil sertifikat, salah satu dari <code>insecure</code>, <code>legacy</code>, <code>preferred</code>, atau <code>suiteb</code>.</p>
+<p><code>legacy</code> digunakan secara default.</p>
+<p><code>insecure</code> menerima rantai sertifikat bertanda tangan MD5 dan SHA-1 serta kunci lama
+yang lebih kecil demi kompatibilitas dengan peer yang tidak dapat diubah. Gunakan hanya jika peer tidak dapat
+ditingkatkan. <code>legacy</code> menerima SHA-1 tetapi menolak tanda tangan MD5; <code>preferred</code>
+mewajibkan tanda tangan dan kunci yang lebih kuat.</p>
+<p>Saat <code>suiteb</code> dipilih, daftar cipher TLS 1.2 default ke suite Suite B ECDHE-ECDSA AES-GCM jika <code>tls.cipher</code> kosong, dan grup TLS default ke <code>secp256r1</code> dan <code>secp384r1</code> jika <code>tls.groups</code> kosong.</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>Pemeriksaan jenis sertifikat Netscape lama, salah satu dari <code>server</code> atau <code>client</code>.</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>Versi TLS minimum. <code>1.2</code> digunakan secara default.</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>Versi TLS maksimum. Versi maksimum yang didukung digunakan secara default.</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>Nama cipher suite OpenSSL atau IANA yang dipisahkan titik dua untuk TLS 1.2 dan yang lebih lama, seperti <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> atau <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>. Urutan daftar diabaikan.</p>
+<p>Cipher suite TLS default digunakan jika kosong.</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>Grup pertukaran kunci TLS yang dipisahkan titik dua. Urutan daftar diabaikan.</p>
+<p>Grup yang didukung adalah <code>X25519</code>, <code>X25519MLKEM768</code>, <code>secp256r1</code>, <code>secp384r1</code>, dan <code>secp521r1</code>, termasuk alias umum OpenSSL dan NIST-nya. Nama tidak peka huruf besar/kecil.</p>
+<p>Grup TLS default digunakan jika kosong.</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>Pembungkusan saluran kontrol OpenVPN.</p>
+<p>Setara dengan <code>tls-auth</code>, <code>tls-crypt</code>, dan <code>tls-crypt-v2</code> di OpenVPN.</p>
+<p>Dinonaktifkan secara default.</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p><strong>Wajib</strong></p>
+<p>Jenis pembungkusan saluran kontrol, salah satu dari <code>tls_auth</code>, <code>tls_crypt</code>, atau <code>tls_crypt_v2</code>.</p>
+<p>Untuk <code>tls_crypt_v2</code>, kuncinya adalah kunci server.</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>Konten kunci pembungkusan saluran kontrol.</p>
+<p>Salah satu dari <code>tls.control_wrap.key</code> atau <code>tls.control_wrap.key_path</code> wajib diisi.</p>
+<p>Bertentangan dengan <code>tls.control_wrap.key_path</code>.</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>Jalur kunci pembungkusan saluran kontrol.</p>
+<p>Salah satu dari <code>tls.control_wrap.key</code> atau <code>tls.control_wrap.key_path</code> wajib diisi.</p>
+<p>Bertentangan dengan <code>tls.control_wrap.key</code>.</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p>Arah kunci <code>tls-auth</code> OpenVPN, salah satu dari <code>server</code> atau <code>client</code>.</p>
+<p>Hanya tersedia saat <code>tls.control_wrap.type</code> adalah <code>tls_auth</code>.</p>
+<p><code>server</code> dipetakan ke arah kunci OpenVPN <code>0</code>, dan <code>client</code> dipetakan ke <code>1</code>; secara konvensional server menggunakan <code>0</code> dan klien menggunakan <code>1</code>.</p>
+<p>Jika kosong, kunci digunakan dua arah, sama seperti menghilangkan <code>key-direction</code> pada kedua peer.</p>
+<h3 id="tlscontrol_wrapforce_cookie">tls.control_wrap.force_cookie</h3>
+<p>Mewajibkan klien <code>tls-crypt-v2</code> melalui UDP untuk mendukung cookie sesi stateless.</p>
+<p>Hanya tersedia saat <code>tls.control_wrap.type</code> adalah <code>tls_crypt_v2</code>. Jika dinonaktifkan,
+klien tanpa dukungan cookie diterima menggunakan perilaku <code>allow-noncookie</code> upstream.</p>
+<p>Dinonaktifkan secara default.</p>
+<h3 id="cipher">cipher</h3>
+<p>Cipher saluran data yang digunakan dalam mode <code>static_key</code>.</p>
+<p>Default static-key upstream <code>BF-CBC</code> digunakan jika kosong. Cipher static-key yang didukung
+adalah keluarga AES-CBC, ARIA-CBC, Camellia-CBC, DES-CBC,
+Blowfish-CBC, CAST5-CBC, <code>SEED-CBC</code>, <code>SM4-CBC</code>, serta <code>NONE</code>.</p>
+<p>Hanya tersedia dalam mode <code>static_key</code>.</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>Cipher saluran data OpenVPN yang diizinkan.</p>
+<p><code>AES-256-GCM</code>, <code>AES-128-GCM</code>, dan <code>CHACHA20-POLY1305</code> digunakan secara default.</p>
+<p>Keluarga AES-GCM mencakup <code>AES-192-GCM</code>. Cipher yang dipertahankan meliputi bentuk CBC,
+CFB, dan OFB dari AES, ARIA, Camellia, DES, Blowfish, dan CAST5, bentuk CBC,
+CFB, dan OFB dari SEED dan SM4, serta <code>NONE</code>. CFB dan OFB hanya tersedia
+dalam mode TLS.</p>
+<p>Hanya tersedia dalam mode TLS.</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>Cipher saluran data OpenVPN untuk klien lama yang tidak mendukung negosiasi cipher.</p>
+<p>Setara dengan <code>data-ciphers-fallback</code> di OpenVPN.</p>
+<p>Dinonaktifkan secara default.</p>
+<p>Hanya tersedia dalam mode TLS.</p>
+<h3 id="auth">auth</h3>
+<p>Digest autentikasi saluran data OpenVPN.</p>
+<p><code>SHA1</code> akan digunakan secara default. Hanya berlaku untuk cipher data non-AEAD dan <code>tls_auth</code>.</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>Ukuran paket terenkapsulasi maksimum yang digunakan untuk membatasi MSS TCP. Perhitungan default upstream menggunakan <code>1492</code> dengan MTU default.</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>Menonaktifkan pembatasan MSS, termasuk pembatasan default.</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>Mode perhitungan untuk <code>mss_fix</code> eksplisit, salah satu dari <code>mtu</code> atau <code>fixed</code>. Memerlukan <code>mss_fix</code>.</p>
+<h3 id="replay_window">replay_window</h3>
+<p>Ukuran jendela replay saluran data UDP. <code>64</code> digunakan secara default.</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>Durasi jendela replay UDP. <code>15s</code> digunakan secara default. Nilai harus menggunakan detik bulat.</p>
+<h3 id="push">push</h3>
+<p>Opsi yang didorong ke klien.</p>
+<h3 id="pushroutes">push.routes</h3>
+<p>Rute yang didorong ke klien.</p>
+<p>Prefiks IPv4 dan IPv6 dapat dicampur.</p>
+<h3 id="pushdns">push.dns</h3>
+<p>Alamat server DNS yang didorong ke klien.</p>
+<p>Menggunakan <code>dhcp-option DNS</code>/<code>DNS6</code> lama. Grup server DNS modern yang didorong menimpa alamat ini pada klien yang kompatibel.</p>
+<h3 id="pushdns_servers">push.dns_servers</h3>
+<p>Grup server DNS OpenVPN modern untuk didorong. Setiap entri berisi <code>priority</code>, <code>addresses</code>, opsional <code>resolve_domains</code>, <code>dnssec</code>, <code>transport</code>, dan <code>sni</code>.</p>
+<p>Alamat menerima alamat IP atau <code>IP:port</code> (port IPv6 menggunakan <code>[IPv6]:port</code>). <code>transport</code> adalah salah satu dari <code>plain</code>, <code>dot</code>, atau <code>doh</code>; <code>dnssec</code> adalah salah satu dari <code>yes</code>, <code>optional</code>, atau <code>no</code>. Klien OpenVPN hanya menerapkan grup dengan nomor prioritas terendah.</p>
+<h3 id="pushsearch_domains">push.search_domains</h3>
+<p>Domain pencarian OpenVPN modern untuk didorong.</p>
+<h3 id="pushdhcp_options">push.dhcp_options</h3>
+<p>Nilai <code>dhcp-option</code> lama tambahan untuk didorong, tanpa awalan <code>dhcp-option</code>.</p>
+<h3 id="pushredirect_gateway">push.redirect_gateway</h3>
+<p>Mendorong <code>redirect-gateway</code> ke klien, yang merutekan lalu lintas klien melalui VPN sesuai <code>push.redirect_gateway_flags</code>.</p>
+<p>Jika <code>push.redirect_gateway_flags</code> kosong, <code>def1</code> digunakan secara default.</p>
+<h3 id="pushredirect_gateway_flags">push.redirect_gateway_flags</h3>
+<p>Flag <code>redirect-gateway</code> OpenVPN yang didorong ke klien.</p>
+<p>Hanya tersedia saat <code>push.redirect_gateway</code> diaktifkan.</p>
+<p><code>def1</code> digunakan secara default.</p>
+<h3 id="pushblock_outside_dns">push.block_outside_dns</h3>
+<p>Mendorong <code>block-outside-dns</code> ke klien, yang memblokir kueri DNS di luar VPN pada klien Windows.</p>
+<h3 id="pushping_interval">push.ping_interval</h3>
+<p>Interval <code>ping</code> OpenVPN yang didorong ke klien.</p>
+<p>Setelah interval berlalu tanpa mengirim paket, klien mengirim ping saluran data ke server.</p>
+<p>Nilai harus menggunakan detik bulat.</p>
+<p>Dinonaktifkan secara default.</p>
+<h3 id="pushping_restart">push.ping_restart</h3>
+<p>Batas waktu <code>ping-restart</code> OpenVPN yang didorong ke klien.</p>
+<p>Setelah batas waktu berlalu tanpa menerima paket, klien menyambung ulang ke server.</p>
+<p>Nilai harus menggunakan detik bulat.</p>
+<p>Dinonaktifkan secara default.</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>Interval setelahnya server mengirim ping saluran data jika tidak ada paket yang dikirim ke klien.</p>
+<p>Nilai ini berlaku untuk server. Gunakan <code>push.ping_interval</code> untuk mengonfigurasi klien.</p>
+<p>Nilai harus menggunakan detik bulat.</p>
+<p>Dinonaktifkan secara default.</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>Waktu tanpa menerima paket setelahnya server menutup sesi klien.</p>
+<p>Nilai ini berlaku untuk server. Gunakan <code>push.ping_restart</code> untuk mengonfigurasi klien.</p>
+<p>Nilai harus menggunakan detik bulat.</p>
+<p>Dinonaktifkan secara default.</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>Interval negosiasi ulang TLS OpenVPN.</p>
+<p>Jika kosong, default OpenVPN <code>1h</code> digunakan.</p>
+<p>Hanya tersedia dalam mode TLS.</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>Menonaktifkan negosiasi ulang TLS berbasis waktu, termasuk interval default.</p>
+<p>Hanya tersedia dalam mode TLS.</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>Menegosiasikan ulang kunci saluran data setelah jumlah byte ini. <code>0</code> menggunakan default OpenVPN yang bergantung pada cipher.</p>
+<p>Hanya tersedia dalam mode TLS.</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>Menegosiasikan ulang kunci saluran data setelah jumlah paket ini. <code>0</code> menggunakan default OpenVPN yang bergantung pada cipher.</p>
+<p>Hanya tersedia dalam mode TLS.</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>Waktu maksimum yang diizinkan untuk jabat tangan TLS awal dan setiap negosiasi ulang TLS.</p>
+<p><code>1m</code> digunakan secara default.</p>
+<p>Hanya tersedia dalam mode TLS.</p>
+<h2 id="udp-nat-fields">Field UDP NAT</h2>
+<p>Field ini mengonfigurasi sesi UDP untuk lalu lintas melalui antarmuka OpenVPN.</p>
+<p>Lihat <a href="/id/docs/configuration/shared/udp-nat/">Field UDP NAT</a> untuk detailnya.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"id","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Server OpenVPN","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-server","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"id","slug":["configuration","endpoint","openvpn-server"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"id","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"id","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Server OpenVPN · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/id/docs/configuration/endpoint/openvpn-server/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,139 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T3a02,<h2 id="1150">1.15.0</h2>
+<h4 id="tun-stack-option">Επιλογή TUN <code>stack</code></h4>
+<p>Η επιλογή TUN <code>stack</code> είναι παρωχημένη και θα αφαιρεθεί στο sing-box 1.17.0.</p>
+<p>Από την έκδοση 1.15.0, το sing-tun χρησιμοποιεί τη δική του στοίβα TCP/IP, με ουσιαστικές βελτιώσεις έναντι όλων των προηγούμενων υλοποιήσεων σε μέγιστη απόδοση, ενεργειακή αποδοτικότητα και χρήση μνήμης.
+Αφαιρέστε την επιλογή <code>stack</code> για να τη χρησιμοποιήσετε· δείτε <a href="/el/docs/migration/#migrate-tun-stack">Μετεγκατάσταση</a>.</p>
+<p>Η <a href="/el/docs/installation/build-from-source/#build-tags">ετικέτα μεταγλώττισης</a> <code>with_gvisor</code> δεν περιλαμβάνεται πλέον από προεπιλογή· η διαμόρφωση <code>gvisor</code> ή <code>mixed</code> χωρίς αυτήν προκαλεί προειδοποίηση παρωχημένης επιλογής και επανέρχεται στη δική της στοίβα TCP/IP του sing-tun.</p>
+<h4 id="numeric-fallback_delay-in-route-rule-actions">Αριθμητικό <code>fallback_delay</code> στις ενέργειες κανόνων δρομολόγησης</h4>
+<p>Το αριθμητικό <code>fallback_delay</code> στις ενέργειες κανόνων δρομολόγησης είναι παρωχημένο· χρησιμοποιήστε αντ’ αυτού μια συμβολοσειρά διάρκειας (όπως <code>&quot;300ms&quot;</code>).</p>
+<p>Η παλιά μορφή θα αφαιρεθεί στο sing-box 1.17.0.</p>
+<h2 id="11410">1.14.10</h2>
+<h4 id="υπηρεσίες-ccm-και-ocm">Υπηρεσίες CCM και OCM</h4>
+<p>Οι υπηρεσίες CCM και OCM αφαιρέθηκαν στο sing-box 1.14.10.</p>
+<p>Αυτή η χρήση δεν έχει καμία αξία· χρησιμοποιήστε αντ’ αυτού το ADE. Και οι δύο υπηρεσίες εδώ και καιρό δεν μπορούν να λειτουργήσουν σωστά και ενέχουν κινδύνους.</p>
+<h2 id="1140">1.14.0</h2>
+<h4 id="legacy-download_detour-remote-rule-set-option">Παλιά επιλογή <code>download_detour</code> απομακρυσμένου συνόλου κανόνων</h4>
+<p>Η παλιά επιλογή <code>download_detour</code> απομακρυσμένου συνόλου κανόνων είναι παρωχημένη· χρησιμοποιήστε αντ’ αυτού το <code>http_client</code>.</p>
+<p>Το παλιό πεδίο θα αφαιρεθεί στο sing-box 1.16.0.</p>
+<h4 id="implicit-default-http-client">Σιωπηρό προεπιλεγμένο πρόγραμμα-πελάτης HTTP</h4>
+<p>Το σιωπηρό προεπιλεγμένο πρόγραμμα-πελάτης HTTP που χρησιμοποιεί το προεπιλεγμένο outbound για απομακρυσμένα σύνολα κανόνων είναι παρωχημένο.
+Διαμορφώστε ρητά τα <code>http_clients</code> και <code>route.default_http_client</code>.</p>
+<p>Η παλιά συμπεριφορά θα αφαιρεθεί στο sing-box 1.16.0.</p>
+<h4 id="inline-acme-options-in-tls">Ενσωματωμένες επιλογές ACME στο TLS</h4>
+<p>Οι ενσωματωμένες επιλογές ACME (<code>tls.acme</code>) είναι παρωχημένες και μπορούν να αντικατασταθούν από τον πάροχο πιστοποιητικών ACME· δείτε <a href="/el/docs/migration/#migrate-inline-acme-to-certificate-provider">Μετεγκατάσταση</a>.</p>
+<p>Τα παλιά πεδία θα αφαιρεθούν στο sing-box 1.16.0.</p>
+<h4 id="legacy-strategy-dns-rule-action-option">Παλιά επιλογή ενέργειας κανόνα DNS <code>strategy</code></h4>
+<p>Η παλιά επιλογή ενέργειας κανόνα DNS <code>strategy</code> είναι παρωχημένη.</p>
+<p>Τα παλιά πεδία θα αφαιρεθούν στο sing-box 1.16.0.</p>
+<h4 id="legacy-rule_set_ip_cidr_accept_empty-dns-rule-item">Παλιό στοιχείο κανόνα DNS <code>rule_set_ip_cidr_accept_empty</code></h4>
+<p>Το παλιό στοιχείο κανόνα DNS <code>rule_set_ip_cidr_accept_empty</code> είναι παρωχημένο· δείτε <a href="/el/docs/migration/#migrate-address-filter-fields-to-response-matching">Μετεγκατάσταση</a>.</p>
+<p>Τα παλιά πεδία θα αφαιρεθούν στο sing-box 1.16.0.</p>
+<h4 id="independent_cache-dns-option">Επιλογή DNS <code>independent_cache</code></h4>
+<p>Η επιλογή DNS <code>independent_cache</code> είναι παρωχημένη· δείτε <a href="/el/docs/migration/#migrate-independent-dns-cache">Μετεγκατάσταση</a>.</p>
+<p>Τα παλιά πεδία θα αφαιρεθούν στο sing-box 1.16.0.</p>
+<h4 id="store_rdrc-cache-file-option">Επιλογή αρχείου προσωρινής μνήμης <code>store_rdrc</code></h4>
+<p>Η επιλογή αρχείου προσωρινής μνήμης <code>store_rdrc</code> είναι παρωχημένη· δείτε <a href="/el/docs/migration/#migrate-store_rdrc">Μετεγκατάσταση</a>.</p>
+<p>Τα παλιά πεδία θα αφαιρεθούν στο sing-box 1.16.0.</p>
+<h4 id="legacy-address-filter-fields-in-dns-rules">Παλιά πεδία φιλτραρίσματος διευθύνσεων σε κανόνες DNS</h4>
+<p>Τα Παλιά πεδία φιλτραρίσματος διευθύνσεων (<code>ip_cidr</code>, <code>ip_is_private</code> χωρίς <code>match_response</code>) στους κανόνες DNS είναι παρωχημένα· δείτε <a href="/el/docs/migration/#migrate-address-filter-fields-to-response-matching">Μετεγκατάσταση</a>.</p>
+<p>Η παλιά συμπεριφορά θα αφαιρεθεί στο sing-box 1.16.0.</p>
+<h2 id="1120">1.12.0</h2>
+<h4 id="legacy-dns-server-formats">Παλιές μορφές διακομιστή DNS</h4>
+<p>Οι διακομιστές DNS έχουν ανασχεδιαστεί· δείτε <a href="/el/docs/migration/#migrate-to-new-dns-server-formats">Μετεγκατάσταση</a>.</p>
+<p>Οι παλιές μορφές αφαιρέθηκαν στο sing-box 1.14.0.</p>
+<h4 id="outbound-dns-rule-item">Στοιχείο κανόνα DNS <code>outbound</code></h4>
+<p>Οι παλιοί κανόνες DNS <code>outbound</code> είναι παρωχημένοι και μπορούν να αντικατασταθούν από πεδία dial· δείτε <a href="/el/docs/migration/#migrate-outbound-dns-rule-items-to-domain-resolver">Μετεγκατάσταση</a>.</p>
+<h4 id="legacy-ech-fields">Παλιά πεδία ECH</h4>
+<p>Η υποστήριξη ECH μεταφέρθηκε στη χρήση stdlib στο sing-box 1.12.0, η οποία δεν περιλαμβάνει υποστήριξη για σχήματα υπογραφής PQ, επομένως το <code>pq_signature_schemes_enabled</code> κατέστη παρωχημένο και δεν λειτουργεί πλέον.</p>
+<p>Επίσης, το <code>dynamic_record_sizing_disabled</code> δεν έχει καμία σχέση με το ECH, προστέθηκε κατά λάθος, κατέστη παρωχημένο και δεν λειτουργεί πλέον.</p>
+<p>Αυτά τα πεδία αφαιρέθηκαν στο sing-box 1.13.0.</p>
+<h2 id="1110">1.11.0</h2>
+<h4 id="legacy-special-outbounds">Παλιά ειδικά outbounds</h4>
+<p>Τα παλιά ειδικά outbounds (<code>block</code> / <code>dns</code>) είναι παρωχημένα και μπορούν να αντικατασταθούν από ενέργειες κανόνων· δείτε <a href="/el/docs/migration/#migrate-legacy-special-outbounds-to-rule-actions">Μετεγκατάσταση</a>.</p>
+<p>Τα παλιά πεδία αφαιρέθηκαν στο sing-box 1.13.0.</p>
+<h4 id="legacy-inbound-fields">Παλιά πεδία inbound</h4>
+<p>Τα παλιά πεδία inbound (<code>inbound.&lt;sniff/domain_strategy/...&gt;</code>) είναι παρωχημένα και μπορούν να αντικατασταθούν από ενέργειες κανόνων· δείτε <a href="/el/docs/migration/#migrate-legacy-inbound-fields-to-rule-actions">Μετεγκατάσταση</a>.</p>
+<p>Τα παλιά πεδία αφαιρέθηκαν στο sing-box 1.13.0.</p>
+<h4 id="destination-override-fields-in-direct-outbound">Πεδία παράκαμψης προορισμού στο outbound direct</h4>
+<p>Τα πεδία παράκαμψης προορισμού (<code>override_address</code> / <code>override_port</code>) στο outbound direct είναι παρωχημένα και μπορούν να αντικατασταθούν από ενέργειες κανόνων· δείτε <a href="/el/docs/migration/#migrate-destination-override-fields-to-route-options">Μετεγκατάσταση</a>.</p>
+<p>Τα παλιά πεδία αφαιρέθηκαν στο sing-box 1.13.0.</p>
+<h4 id="wireguard-outbound">Outbound WireGuard</h4>
+<p>Το outbound WireGuard είναι παρωχημένο και μπορεί να αντικατασταθεί από endpoint· δείτε <a href="/el/docs/migration/#migrate-wireguard-outbound-to-endpoint">Μετεγκατάσταση</a>.</p>
+<p>Το παλιό outbound αφαιρέθηκε στο sing-box 1.13.0.</p>
+<h4 id="gso-option-in-tun">Επιλογή GSO στο TUN</h4>
+<p>Το GSO δεν έχει πλεονεκτήματα για σενάρια διαφανούς διακομιστή μεσολάβησης, είναι παρωχημένο και δεν λειτουργεί πλέον στο TUN.</p>
+<p>Τα παλιά πεδία αφαιρέθηκαν στο sing-box 1.13.0.</p>
+<h2 id="1100">1.10.0</h2>
+<h4 id="tun-address-fields-are-merged">Συγχώνευση πεδίων διεύθυνσης TUN</h4>
+<p>Τα <code>inet4_address</code> και <code>inet6_address</code> συγχωνεύτηκαν στο <code>address</code>, τα <code>inet4_route_address</code> και <code>inet6_route_address</code> συγχωνεύτηκαν στο <code>route_address</code>, και τα <code>inet4_route_exclude_address</code> και <code>inet6_route_exclude_address</code> συγχωνεύτηκαν στο <code>route_exclude_address</code>.</p>
+<p>Τα παλιά πεδία αφαιρέθηκαν στο sing-box 1.12.0.</p>
+<h4 id="match-source-rule-items-are-renamed">Μετονομασία στοιχείων κανόνα αντιστοίχισης προέλευσης</h4>
+<p>Τα στοιχεία κανόνα δρομολόγησης και DNS <code>rule_set_ipcidr_match_source</code> μετονομάστηκαν σε <code>rule_set_ip_cidr_match_source</code> και αφαιρέθηκαν στο sing-box 1.11.0.</p>
+<h4 id="drop-support-for-go118-and-go119">Κατάργηση υποστήριξης για go1.18 και go1.19</h4>
+<p>Λόγω δυσκολιών συντήρησης, το sing-box 1.10.0 απαιτεί τουλάχιστον Go 1.20 για μεταγλώττιση.</p>
+<h2 id="180">1.8.0</h2>
+<h4 id="cache-file-and-related-features-in-clash-api">Αρχείο προσωρινής μνήμης και σχετικές λειτουργίες στο Clash API</h4>
+<p>Το <code>cache_file</code> και οι σχετικές λειτουργίες στο Clash API μεταφέρθηκαν στις ανεξάρτητες επιλογές <code>cache_file</code>· δείτε <a href="/el/docs/migration/#migrate-cache-file-from-clash-api-to-independent-options">Μετεγκατάσταση</a>.</p>
+<h4 id="geoip">GeoIP</h4>
+<p>Το GeoIP είναι παρωχημένο και αφαιρέθηκε στο sing-box 1.12.0.</p>
+<p>Η βάση δεδομένων MaxMind GeoIP National Database, ως βάση ταξινόμησης IP, δεν είναι απολύτως κατάλληλη για παράκαμψη κίνησης και όλες οι υπάρχουσες υλοποιήσεις παρουσιάζουν υψηλή χρήση μνήμης και δύσκολη διαχείριση.</p>
+<p>Το sing-box 1.8.0 εισάγει τα <a href="/el/docs/configuration/rule-set/">σύνολα κανόνων</a>, τα οποία μπορούν να αντικαταστήσουν πλήρως το GeoIP· δείτε <a href="/el/docs/migration/#migrate-geoip-to-rule-sets">Μετεγκατάσταση</a>.</p>
+<h4 id="geosite">Geosite</h4>
+<p>Το Geosite είναι παρωχημένο και αφαιρέθηκε στο sing-box 1.12.0.</p>
+<p>Το Geosite, το έργο <code>domain-list-community</code> που συντηρείται από το V2Ray ως πρώιμη λύση παράκαμψης κίνησης, αντιμετωπίζει διάφορα προβλήματα, όπως έλλειψη συντήρησης, ανακριβείς κανόνες και δύσκολη διαχείριση.</p>
+<p>Το sing-box 1.8.0 εισάγει τα <a href="/el/docs/configuration/rule-set/">σύνολα κανόνων</a>, τα οποία μπορούν να αντικαταστήσουν πλήρως το Geosite· δείτε <a href="/el/docs/migration/#migrate-geosite-to-rule-sets">Μετεγκατάσταση</a>.</p>
+<h2 id="160">1.6.0</h2>
+<p>Οι ακόλουθες λειτουργίες θα επισημανθούν ως παρωχημένες στην 1.5.0 και θα αφαιρεθούν εντελώς στην 1.6.0.</p>
+<h4 id="shadowsocksr">ShadowsocksR</h4>
+<p>Η υποστήριξη ShadowsocksR δεν ήταν ποτέ ενεργοποιημένη από προεπιλογή· καθώς το πιο διαδεδομένο πάνελ πώλησης διακομιστών μεσολάβησης στην παράνομη βιομηχανία σταμάτησε να χρησιμοποιεί αυτό το πρωτόκολλο, δεν έχει νόημα η συνέχιση της συντήρησής του.</p>
+<h4 id="proxy-protocol">Proxy Protocol</h4>
+<p>Το Proxy Protocol προστέθηκε μέσω Pull Request, παρουσιάζει προβλήματα, χρησιμοποιείται μόνο από το backend πολυπλεκτών HTTP όπως το nginx, είναι παρεμβατικό και δεν έχει νόημα για σκοπούς διακομιστή μεσολάβησης.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"el","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Λίστα παρωχημένων λειτουργιών","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"deprecated","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"el","slug":["deprecated"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"el","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"el","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Λίστα παρωχημένων λειτουργιών · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/el/docs/deprecated/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

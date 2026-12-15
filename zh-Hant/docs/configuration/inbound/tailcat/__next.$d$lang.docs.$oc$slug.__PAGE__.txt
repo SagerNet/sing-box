@@ -1,0 +1,105 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:Ta45,<aside data-type="info" data-title="自 sing-box 1.15.0 起"></aside>
+<h3 id="結構">結構</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;tailcat&quot;,
+  &quot;tag&quot;: &quot;tailcat-in&quot;,
+
+  &quot;private_key&quot;: &quot;&quot;,
+  &quot;pre_shared_key&quot;: &quot;&quot;,
+  &quot;users&quot;: [
+    {
+      &quot;name&quot;: &quot;&quot;,
+      &quot;public_key&quot;: &quot;&quot;
+    }
+  ],
+  &quot;derp_map_url&quot;: &quot;&quot;,
+  &quot;derp_region&quot;: 0,
+  &quot;derp_servers&quot;: [],
+  &quot;http_client&quot;: {},
+
+  ... // 撥號欄位
+}
+</code></pre>
+<h3 id="欄位">欄位</h3>
+<h4 id="private_key">private_key</h4>
+<p><strong>必填</strong></p>
+<p>私密金鑰。</p>
+<p>使用 <code>sing-box generate tailcat-keypair</code> 產生。</p>
+<h4 id="pre_shared_key">pre_shared_key</h4>
+<p>預先共用金鑰。</p>
+<h4 id="users">users</h4>
+<p>Tailcat 使用者。</p>
+<p>若為空則不驗證用戶端。</p>
+<p>若要搭配用戶端驗證使用 DERP 伺服器，請在 <a href="/zh-Hant/docs/configuration/service/derp/#verify_client_inbound">DERP 服務</a>中設定 <code>verify_client_inbound</code> 或 <code>verify_client_key</code>，且用戶端必須使用固定的私密金鑰。</p>
+<h4 id="userspublic_key">users.public_key</h4>
+<p><strong>必填</strong></p>
+<p>用戶端公開金鑰。</p>
+<h4 id="derp_map_url">derp_map_url</h4>
+<p><a href="https://pkg.go.dev/tailscale.com/tailcfg#DERPMap">DERP 區域對應表</a> 的 URL。</p>
+<p>預設使用 <code>https://tailcat.dev/derpmap.json</code>。</p>
+<h4 id="derp_region">derp_region</h4>
+<p>DERP 區域對應表 中的 DERP 區域 ID。</p>
+<p>與 <code>derp_servers</code> 衝突。</p>
+<h4 id="derp_servers">derp_servers</h4>
+<p>自訂 DERP 伺服器，採用 <a href="https://pkg.go.dev/tailscale.com/tailcfg#DERPNode">DERPNode</a> 格式，欄位名稱使用 snake_case。</p>
+<p>與 <code>derp_map_url</code> 和 <code>derp_region</code> 衝突。</p>
+<p>將陣列值設為字串 <code>__HOST__</code>，等同於設定：</p>
+<pre><code class="language-json">{ &quot;host&quot;: __HOST__ }
+</code></pre>
+<h4 id="http_client">http_client</h4>
+<p>用於取得 DERP 區域對應表 的 HTTP 用戶端。</p>
+<p>請參閱 <a href="/zh-Hant/docs/configuration/shared/http-client/">HTTP 用戶端</a>了解詳情。</p>
+<h3 id="撥號欄位">撥號欄位</h3>
+<aside data-type="info" data-title="">
+<p>Tailcat 入站中的撥號欄位僅控制其如何連線至 DERP 伺服器，與實際連線無關。</p>
+</aside>
+<p>請參閱<a href="/zh-Hant/docs/configuration/shared/dial/">撥號欄位</a>了解詳情。</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"zh-Hant","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Tailcat","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/tailcat","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"zh-Hant","slug":["configuration","inbound","tailcat"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"zh-Hant","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"zh-Hant","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tailcat · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-Hant/docs/configuration/inbound/tailcat/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+23:"$undefined"
+16:"$undefined"

@@ -1,0 +1,171 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/service/ocm","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"th","slug":["configuration","service","ocm"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"th","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","th","docs","configuration","service","ocm",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"th","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T1f64,<aside data-type="error" data-title="ถูกลบใน sing-box 1.14.10">
+<p>บริการ OCM ถูกลบออกแล้วใน sing-box 1.14.10 การใช้งานลักษณะนี้ไม่มีคุณค่า ให้ใช้ ADE แทน บริการนี้ไม่สามารถทำงานได้อย่างถูกต้องมานานแล้วและมีความเสี่ยง</p>
+</aside>
+<p>บริการ OCM (OpenAI Codex Multiplexer) เป็นบริการมัลติเพล็กซ์ที่ช่วยให้คุณเข้าถึงการสมัครใช้งาน OpenAI Codex ในเครื่องของคุณจากระยะไกลผ่านโทเคนแบบกำหนดเอง</p>
+<p>บริการจะจัดการการยืนยันตัวตน OAuth กับ API ของ OpenAI บนเครื่องของคุณ ในขณะที่อนุญาตให้ไคลเอนต์จากระยะไกลยืนยันตัวตนด้วยโทเคนแบบกำหนดเอง</p>
+<h3 id="structure">โครงสร้าง</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ocm&quot;,
+
+  ... // ฟิลด์ Listen
+
+  &quot;credential_path&quot;: &quot;&quot;,
+  &quot;usages_path&quot;: &quot;&quot;,
+  &quot;users&quot;: [],
+  &quot;headers&quot;: {},
+  &quot;detour&quot;: &quot;&quot;,
+  &quot;tls&quot;: {}
+}
+</code></pre>
+<h3 id="listen-fields">ฟิลด์ Listen</h3>
+<p>ดูรายละเอียดที่<a href="/th/docs/configuration/shared/listen/">ฟิลด์ Listen</a></p>
+<h3 id="fields">ฟิลด์</h3>
+<h4 id="credential_path">credential_path</h4>
+<p>พาธไปยังไฟล์ข้อมูลประจำตัว OAuth ของ OpenAI</p>
+<p>หากไม่ได้ระบุ จะใช้ค่าเริ่มต้นดังนี้:</p>
+<ul>
+<li><code>$CODEX_HOME/auth.json</code> หากตั้งค่าตัวแปรสภาพแวดล้อม <code>CODEX_HOME</code></li>
+<li><code>~/.codex/auth.json</code> ในกรณีอื่น</li>
+</ul>
+<p>โทเคนที่รีเฟรชแล้วจะถูกเขียนกลับไปยังตำแหน่งเดิมโดยอัตโนมัติ</p>
+<h4 id="usages_path">usages_path</h4>
+<p>พาธไปยังไฟล์สำหรับจัดเก็บสถิติการใช้งาน API แบบรวม</p>
+<p>หากไม่ได้ระบุจะปิดใช้งานการติดตามการใช้งาน</p>
+<p>เมื่อเปิดใช้งาน บริการจะติดตามและบันทึกสถิติอย่างครบถ้วน ได้แก่:</p>
+<ul>
+<li>จำนวนคำขอ</li>
+<li>การใช้งานโทเคน (อินพุต เอาต์พุต แคช)</li>
+<li>ค่าใช้จ่ายที่คำนวณเป็นดอลลาร์สหรัฐตามอัตราค่าบริการของ OpenAI API</li>
+</ul>
+<p>สถิติจะถูกจัดหมวดหมู่ตามโมเดลและแยกตามผู้ใช้เมื่อเปิดใช้งานการยืนยันตัวตน</p>
+<p>ไฟล์สถิติจะถูกบันทึกโดยอัตโนมัติทุกนาทีและเมื่อปิดบริการ</p>
+<h4 id="users">users</h4>
+<p>รายการผู้ใช้ที่ได้รับอนุญาตสำหรับการยืนยันตัวตนด้วยโทเคน</p>
+<p>หากว่างเปล่าจะไม่จำเป็นต้องยืนยันตัวตน</p>
+<p>รูปแบบออบเจ็กต์:</p>
+<pre><code class="language-json">{
+  &quot;name&quot;: &quot;&quot;,
+  &quot;token&quot;: &quot;&quot;
+}
+</code></pre>
+<p>ฟิลด์ของออบเจ็กต์:</p>
+<ul>
+<li><code>name</code>: ชื่อผู้ใช้สำหรับวัตถุประสงค์ในการติดตาม</li>
+<li><code>token</code>: Bearer token สำหรับการยืนยันตัวตน ไคลเอนต์ยืนยันตัวตนโดยตั้งค่าส่วนหัว <code>Authorization: Bearer &lt;token&gt;</code></li>
+</ul>
+<h4 id="headers">headers</h4>
+<p>ส่วนหัว HTTP แบบกำหนดเองที่จะส่งไปยัง OpenAI API</p>
+<p>ส่วนหัวเหล่านี้จะแทนที่ส่วนหัวที่มีอยู่แล้วซึ่งมีชื่อเดียวกัน</p>
+<h4 id="detour">detour</h4>
+<p>tag ของ outbound สำหรับเชื่อมต่อกับ OpenAI API</p>
+<h4 id="tls">tls</h4>
+<p>การกำหนดค่า TLS ดู <a href="/th/docs/configuration/shared/tls/#inbound">TLS</a></p>
+<h3 id="example">ตัวอย่าง</h3>
+<h4 id="server">เซิร์ฟเวอร์</h4>
+<pre><code class="language-json">{
+  &quot;services&quot;: [
+    {
+      &quot;type&quot;: &quot;ocm&quot;,
+      &quot;listen&quot;: &quot;127.0.0.1&quot;,
+      &quot;listen_port&quot;: 8080
+    }
+  ]
+}
+</code></pre>
+<h4 id="client">ไคลเอนต์</h4>
+<p>เพิ่มลงใน <code>~/.codex/config.toml</code>:</p>
+<pre><code class="language-toml"># profile = &quot;ocm&quot;                # ตั้งเป็นโปรไฟล์เริ่มต้น
+
+[model_providers.ocm]
+name = &quot;OCM Proxy&quot;
+base_url = &quot;http://127.0.0.1:8080/v1&quot;
+supports_websockets = true
+
+[profiles.ocm]
+model_provider = &quot;ocm&quot;
+# model = &quot;gpt-5.4&quot;              # หากยังไม่ได้เปิดให้บุคคลทั่วไปใช้โมเดลล่าสุด
+# model_reasoning_effort = &quot;xhigh&quot;
+</code></pre>
+<p>จากนั้นรัน:</p>
+<pre><code class="language-bash">codex --profile ocm
+</code></pre>
+<h3 id="example-with-authentication">ตัวอย่างพร้อมการยืนยันตัวตน</h3>
+<h4 id="server-1">เซิร์ฟเวอร์</h4>
+<pre><code class="language-json">{
+  &quot;services&quot;: [
+    {
+      &quot;type&quot;: &quot;ocm&quot;,
+      &quot;listen&quot;: &quot;0.0.0.0&quot;,
+      &quot;listen_port&quot;: 8080,
+      &quot;usages_path&quot;: &quot;./codex-usages.json&quot;,
+      &quot;users&quot;: [
+        {
+          &quot;name&quot;: &quot;alice&quot;,
+          &quot;token&quot;: &quot;sk-ocm-hello-world&quot;
+        },
+        {
+          &quot;name&quot;: &quot;bob&quot;,
+          &quot;token&quot;: &quot;sk-ocm-hello-bob&quot;
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+<h4 id="client-1">ไคลเอนต์</h4>
+<p>เพิ่มลงใน <code>~/.codex/config.toml</code>:</p>
+<pre><code class="language-toml"># profile = &quot;ocm&quot;                # ตั้งเป็นโปรไฟล์เริ่มต้น
+
+[model_providers.ocm]
+name = &quot;OCM Proxy&quot;
+base_url = &quot;http://127.0.0.1:8080/v1&quot;
+supports_websockets = true
+experimental_bearer_token = &quot;sk-ocm-hello-world&quot;
+
+[profiles.ocm]
+model_provider = &quot;ocm&quot;
+# model = &quot;gpt-5.4&quot;              # หากยังไม่ได้เปิดให้บุคคลทั่วไปใช้โมเดลล่าสุด
+# model_reasoning_effort = &quot;xhigh&quot;
+</code></pre>
+<p>จากนั้นรัน:</p>
+<pre><code class="language-bash">codex --profile ocm
+</code></pre>
+14:["$","$L23",null,{"lang":"th","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OCM","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"OCM · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/th/docs/configuration/service/ocm/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

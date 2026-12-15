@@ -1,0 +1,629 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T6e28,<aside data-type="info" data-title="Změny v sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#certificate_sha256">certificate_sha256</a></li>
+<li>➕ <a href="#client_certificate_sha256">client_certificate_sha256</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Změny v sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#certificate_provider">certificate_provider</a></li>
+<li>➕ <a href="#handshake_timeout">handshake_timeout</a></li>
+<li>➕ <a href="#spoof">spoof</a></li>
+<li>➕ <a href="#spoof_method">spoof_method</a></li>
+<li>➕ <a href="#engine">engine</a></li>
+<li>⏳ <a href="#acme-fields">acme</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Změny v sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#kernel_tx">kernel_tx</a></li>
+<li>➕ <a href="#kernel_rx">kernel_rx</a></li>
+<li>➕ <a href="#curve_preferences">curve_preferences</a></li>
+<li>➕ <a href="#certificate_public_key_sha256">certificate_public_key_sha256</a></li>
+<li>➕ <a href="#client_certificate">client_certificate</a></li>
+<li>➕ <a href="#client_certificate_path">client_certificate_path</a></li>
+<li>➕ <a href="#client_key">client_key</a></li>
+<li>➕ <a href="#client_key_path">client_key_path</a></li>
+<li>➕ <a href="#client_authentication">client_authentication</a></li>
+<li>➕ <a href="#client_certificate_public_key_sha256">client_certificate_public_key_sha256</a></li>
+<li>➕ <a href="#query_server_name">ech.query_server_name</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Změny v sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#fragment">fragment</a></li>
+<li>➕ <a href="#fragment_fallback_delay">fragment_fallback_delay</a></li>
+<li>➕ <a href="#record_fragment">record_fragment</a></li>
+<li>⏳ <a href="#pq_signature_schemes_enabled">ech.pq_signature_schemes_enabled</a></li>
+<li>⏳ <a href="#dynamic_record_sizing_disabled">ech.dynamic_record_sizing_disabled</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Změny v sing-box 1.10.0">
+<ul>
+<li>⚠️ <a href="#utls">utls</a></li>
+</ul>
+</aside>
+<h3 id="inbound">Příchozí spojení</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;client_authentication&quot;: &quot;&quot;,
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: [],
+  &quot;client_certificate_sha256&quot;: [],
+  &quot;client_certificate_public_key_sha256&quot;: [],
+  &quot;key&quot;: [],
+  &quot;key_path&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;certificate_provider&quot;: &quot;&quot;,
+
+  // Zastaralé
+
+  &quot;acme&quot;: {
+    &quot;domain&quot;: [],
+    &quot;data_directory&quot;: &quot;&quot;,
+    &quot;default_server_name&quot;: &quot;&quot;,
+    &quot;email&quot;: &quot;&quot;,
+    &quot;provider&quot;: &quot;&quot;,
+    &quot;disable_http_challenge&quot;: false,
+    &quot;disable_tls_alpn_challenge&quot;: false,
+    &quot;alternative_http_port&quot;: 0,
+    &quot;alternative_tls_port&quot;: 0,
+    &quot;external_account&quot;: {
+      &quot;key_id&quot;: &quot;&quot;,
+      &quot;mac_key&quot;: &quot;&quot;
+    },
+    &quot;dns01_challenge&quot;: {}
+  },
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;key&quot;: [],
+    &quot;key_path&quot;: &quot;&quot;,
+
+    // Zastaralé
+    
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;handshake&quot;: {
+      &quot;server&quot;: &quot;google.com&quot;,
+      &quot;server_port&quot;: 443,
+
+      ... // Pole vytáčení
+    },
+    &quot;private_key&quot;: &quot;UuMBgl7MXTPx9inmQp2UC7Jcnwc6XYbwDNebonM-FCc&quot;,
+    &quot;short_id&quot;: [
+      &quot;0123456789abcdef&quot;
+    ],
+    &quot;max_time_difference&quot;: &quot;1m&quot;
+  }
+}
+</code></pre>
+<h3 id="outbound">Odchozí spojení</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;engine&quot;: &quot;&quot;,
+  &quot;disable_sni&quot;: false,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;insecure&quot;: false,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: &quot;&quot;,
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;certificate_sha256&quot;: [],
+  &quot;certificate_public_key_sha256&quot;: [],
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;client_key&quot;: [],
+  &quot;client_key_path&quot;: &quot;&quot;,
+  &quot;fragment&quot;: false,
+  &quot;fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;record_fragment&quot;: false,
+  &quot;spoof&quot;: &quot;&quot;,
+  &quot;spoof_method&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;config&quot;: [],
+    &quot;config_path&quot;: &quot;&quot;,
+    &quot;query_server_name&quot;: &quot;&quot;,
+
+    // Zastaralé
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;utls&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;fingerprint&quot;: &quot;&quot;
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;public_key&quot;: &quot;jNXHt1yRo0vDuchQlIP6Z0ZvjT3KtzVI-T4E7RoLJS0&quot;,
+    &quot;short_id&quot;: &quot;0123456789abcdef&quot;
+  }
+}
+</code></pre>
+<p>Hodnoty verze TLS:</p>
+<ul>
+<li><code>1.0</code></li>
+<li><code>1.1</code></li>
+<li><code>1.2</code></li>
+<li><code>1.3</code></li>
+</ul>
+<p>Hodnoty šifrovacích sad:</p>
+<ul>
+<li><code>TLS_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p>Pokud obsah obsahuje jen jednu položku, můžete vynechat závorky pole JSON []</p>
+</aside>
+<h3 id="fields">Pole</h3>
+<h4 id="enabled">enabled</h4>
+<p>Povolí TLS.</p>
+<h4 id="engine">engine</h4>
+<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<p><strong>Pouze klient</strong></p>
+<p>Použitý engine TLS.</p>
+<p>Hodnoty:</p>
+<ul>
+<li><code>go</code> (výchozí)</li>
+<li><code>apple</code></li>
+<li><code>windows</code></li>
+</ul>
+<p>Podporovaná pole:</p>
+<ul>
+<li><code>server_name</code></li>
+<li><code>insecure</code></li>
+<li><code>alpn</code></li>
+<li><code>min_version</code></li>
+<li><code>max_version</code></li>
+<li><code>certificate</code> / <code>certificate_path</code></li>
+<li><code>certificate_sha256</code></li>
+<li><code>certificate_public_key_sha256</code></li>
+<li><code>handshake_timeout</code></li>
+</ul>
+<p>Nepodporovaná pole:</p>
+<ul>
+<li><code>disable_sni</code></li>
+<li><code>cipher_suites</code></li>
+<li><code>curve_preferences</code></li>
+<li><code>client_certificate</code> / <code>client_certificate_path</code> / <code>client_key</code> / <code>client_key_path</code></li>
+<li><code>fragment</code> / <code>record_fragment</code></li>
+<li><code>kernel_tx</code> / <code>kernel_rx</code></li>
+<li><code>ech</code></li>
+<li><code>utls</code></li>
+<li><code>reality</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p><code>windows</code> používá Schannel přes SSPI. K dispozici pouze ve Windows sestavení 17763 nebo novějším (Windows 10 verze 1809, Windows Server 2019 nebo novější).</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>TLS 1.3 se vyjednává pouze ve Windows 11 nebo Windows Server 2022 a novějších.</p>
+</aside>
+<p>Výchozí rozsah verzí je TLS 1.2 až TLS 1.3, stejně jako u enginu <code>go</code>.</p>
+<h4 id="disable_sni">disable_sni</h4>
+<p><strong>Pouze klient</strong></p>
+<p>Neodesílá název serveru v ClientHello.</p>
+<h4 id="server_name">server_name</h4>
+<p>Slouží k ověření názvu hostitele ve vrácených certifikátech, pokud není zadáno insecure.</p>
+<p>Je také součástí handshaku klienta pro podporu virtuálního hostingu, pokud nejde o IP adresu.</p>
+<h4 id="insecure">insecure</h4>
+<p><strong>Pouze klient</strong></p>
+<p>Přijme jakýkoli certifikát serveru.</p>
+<h4 id="alpn">alpn</h4>
+<p>Seznam podporovaných protokolů aplikační vrstvy v pořadí preference.</p>
+<p>Pokud obě strany podporují ALPN, vybraný protokol bude jeden z tohoto seznamu, a pokud neexistuje
+protokol podporovaný oběma stranami, spojení selže.</p>
+<p>Viz <a href="https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation">Application-Layer Protocol Negotiation</a>.</p>
+<h4 id="min_version">min_version</h4>
+<p>Minimální přijatelná verze TLS.</p>
+<p>Ve výchozím stavu se používá TLS 1.2.</p>
+<h4 id="max_version">max_version</h4>
+<p>Maximální přijatelná verze TLS.</p>
+<p>Ve výchozím stavu je maximální verzí aktuálně TLS 1.3.</p>
+<h4 id="cipher_suites">cipher_suites</h4>
+<p>Seznam povolených šifrovacích sad TLS 1.0–1.2. Pořadí v seznamu se ignoruje.
+Šifrovací sady TLS 1.3 nelze konfigurovat.</p>
+<p>Pokud je prázdný, použije se bezpečný výchozí seznam. Výchozí šifrovací sady se mohou časem měnit.</p>
+<h4 id="curve_preferences">curve_preferences</h4>
+<p>Sada podporovaných mechanismů výměny klíčů. Pořadí v seznamu se ignoruje a mechanismy výměny klíčů se vybírají
+z tohoto seznamu podle interního pořadí preferencí Golang.</p>
+<p>Dostupné hodnoty, zároveň výchozí seznam:</p>
+<ul>
+<li><code>P256</code></li>
+<li><code>P384</code></li>
+<li><code>P521</code></li>
+<li><code>X25519</code></li>
+<li><code>X25519MLKEM768</code></li>
+</ul>
+<h4 id="certificate">certificate</h4>
+<p>Pole řádků řetězu certifikátů serveru ve formátu PEM.</p>
+<h4 id="certificate_path">certificate_path</h4>
+<aside data-type="info" data-title="">
+<p>Při změně souboru se automaticky znovu načte.</p>
+</aside>
+<p>Cesta k řetězu certifikátů serveru ve formátu PEM.</p>
+<h4 id="certificate_sha256">certificate_sha256</h4>
+<aside data-type="info" data-title="Od sing-box 1.15.0"></aside>
+<p><strong>Pouze klient</strong></p>
+<p>Seznam hashů SHA-256 certifikátů serveru ve formátu base64.</p>
+<p>Hash se počítá z celého certifikátu kódovaného v DER. Chcete-li připnout pouze veřejný klíč, použijte <code>certificate_public_key_sha256</code>.</p>
+<p>Hash SHA-256 certifikátu vygenerujete následujícími příkazy:</p>
+<pre><code class="language-bash"># Pro soubor s certifikátem
+openssl x509 -in certificate.pem -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# Pro certifikát ze vzdáleného serveru
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="certificate_public_key_sha256">certificate_public_key_sha256</h4>
+<p><strong>Pouze klient</strong></p>
+<p>Seznam hashů SHA-256 veřejných klíčů certifikátů serveru ve formátu base64.</p>
+<p>Hash SHA-256 veřejného klíče certifikátu vygenerujete následujícími příkazy:</p>
+<pre><code class="language-bash"># Pro soubor s certifikátem
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# Pro certifikát ze vzdáleného serveru
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="client_certificate">client_certificate</h4>
+<p><strong>Pouze klient</strong></p>
+<p>Pole řádků řetězu certifikátů klienta ve formátu PEM.</p>
+<h4 id="client_certificate_path">client_certificate_path</h4>
+<p><strong>Pouze klient</strong></p>
+<p>Cesta k řetězu certifikátů klienta ve formátu PEM.</p>
+<h4 id="client_key">client_key</h4>
+<p><strong>Pouze klient</strong></p>
+<p>Pole řádků soukromého klíče klienta ve formátu PEM.</p>
+<h4 id="client_key_path">client_key_path</h4>
+<p><strong>Pouze klient</strong></p>
+<p>Cesta k soukromému klíči klienta ve formátu PEM.</p>
+<h4 id="key">key</h4>
+<p><strong>Pouze server</strong></p>
+<p>Pole řádků soukromého klíče serveru ve formátu PEM.</p>
+<h4 id="key_path">key_path</h4>
+<p><strong>Pouze server</strong></p>
+<aside data-type="info" data-title="">
+<p>Při změně souboru se automaticky znovu načte.</p>
+</aside>
+<p>Cesta k soukromému klíči serveru ve formátu PEM.</p>
+<h4 id="client_authentication">client_authentication</h4>
+<p><strong>Pouze server</strong></p>
+<p>Použitý typ ověřování klienta.</p>
+<p>Dostupné hodnoty:</p>
+<ul>
+<li><code>no</code> (výchozí)</li>
+<li><code>request</code></li>
+<li><code>require-any</code></li>
+<li><code>verify-if-given</code></li>
+<li><code>require-and-verify</code></li>
+</ul>
+<p>Pokud má tato volba hodnotu <code>verify-if-given</code> nebo <code>require-and-verify</code>, je vyžadována jedna z hodnot <code>client_certificate</code>, <code>client_certificate_path</code>, <code>client_certificate_sha256</code> nebo <code>client_certificate_public_key_sha256</code>.</p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p><strong>Pouze server</strong></p>
+<p>Pole řádků řetězu certifikátů klienta ve formátu PEM.</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p><strong>Pouze server</strong></p>
+<aside data-type="info" data-title="">
+<p>Při změně souboru se automaticky znovu načte.</p>
+</aside>
+<p>Seznam cest k řetězům certifikátů klienta ve formátu PEM.</p>
+<h4 id="client_certificate_sha256">client_certificate_sha256</h4>
+<aside data-type="info" data-title="Od sing-box 1.15.0"></aside>
+<p><strong>Pouze server</strong></p>
+<p>Seznam hashů SHA-256 certifikátů klienta ve formátu base64.</p>
+<p>Hash se počítá z celého certifikátu kódovaného v DER, viz <a href="#certificate_sha256">certificate_sha256</a>.</p>
+<h4 id="client_certificate_public_key_sha256">client_certificate_public_key_sha256</h4>
+<p><strong>Pouze server</strong></p>
+<p>Seznam hashů SHA-256 veřejných klíčů certifikátů klienta ve formátu base64.</p>
+<p>Hash SHA-256 veřejného klíče certifikátu vygenerujete následujícími příkazy:</p>
+<pre><code class="language-bash"># Pro soubor s certifikátem
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# Pro certifikát ze vzdáleného serveru
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="kernel_tx">kernel_tx</h4>
+<aside data-type="info" data-title="">
+<p>Podporováno pouze v Linuxu 5.1+, pokud možno použijte novější jádro.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Podporováno je pouze TLS 1.3.</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>kTLS TX může zlepšit výkon pouze tehdy, je-li k dispozici <code>splice(2)</code> (oba konce musí být TCP nebo TLS bez dalších protokolů po handshaku); jinak výkon určitě zhorší.</p>
+</aside>
+<p>Povolí podporu odesílání přes kernel TLS.</p>
+<h4 id="kernel_rx">kernel_rx</h4>
+<aside data-type="info" data-title="">
+<p>Podporováno pouze v Linuxu 5.1+, pokud možno použijte novější jádro.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Podporováno je pouze TLS 1.3.</p>
+</aside>
+<aside data-type="error" data-title="">
+<p>kTLS RX výkon určitě zhorší i při použití <code>splice(2)</code>, proto se jeho povolení nedoporučuje.</p>
+</aside>
+<p>Povolí podporu příjmu přes kernel TLS.</p>
+<h4 id="handshake_timeout">handshake_timeout</h4>
+<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<p>Časový limit handshaku TLS ve formátu Duration jazyka Go.</p>
+<p>Ve výchozím stavu se používá <code>15s</code>.</p>
+<h4 id="certificate_provider">certificate_provider</h4>
+<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<p><strong>Pouze server</strong></p>
+<p>Řetězec nebo objekt.</p>
+<p>V případě řetězce jde o tag sdíleného <a href="/cs/docs/configuration/shared/certificate-provider/">poskytovatele certifikátů</a>.</p>
+<p>V případě objektu jde o vložený poskytovatel certifikátů. Dostupné typy a pole viz <a href="/cs/docs/configuration/shared/certificate-provider/">Poskytovatel certifikátů</a>.</p>
+<h2 id="custom-tls-support">Podpora vlastního TLS</h2>
+<aside data-type="info" data-title="Podpora QUIC">
+<p>V QUIC je podporováno pouze ECH.</p>
+</aside>
+<h4 id="utls">utls</h4>
+<p><strong>Pouze klient</strong></p>
+<aside data-type="error" data-title="Nedoporučeno">
+<p>Výzkumníci v uTLS opakovaně objevili zranitelnosti umožňující rozpoznání otisku.</p>
+<p>uTLS je knihovna Go, která se snaží napodobit otisky TLS prohlížečů kopírováním
+struktury ClientHello. Prohlížeče však používají zcela odlišné zásobníky TLS
+(Chrome používá BoringSSL, Firefox používá NSS) s odlišným chováním implementace,
+které nelze napodobit pouhým zkopírováním formátu handshaku, takže detekce je možná.
+Knihovna navíc není aktivně udržována a má nekvalitní kód,
+a proto se nehodí k obcházení cenzury.</p>
+<p>Pro odolnost vůči rozpoznání otisku TLS použijte místo toho <a href="/cs/docs/configuration/inbound/naive/">NaiveProxy</a>.</p>
+</aside>
+<p>uTLS je fork &quot;crypto/tls&quot;, který poskytuje odolnost vůči rozpoznání otisku ClientHello.</p>
+<p>Dostupné hodnoty otisků:</p>
+<aside data-type="warn" data-title="Odstraněno od sing-box 1.10.0">
+<p>Některé starší otisky chrome byly odstraněny a nahradí je chrome:</p>
+<ul>
+<li>❌ chrome_psk</li>
+<li>❌ chrome_psk_shuffle</li>
+<li>❌ chrome_padding_psk_shuffle</li>
+<li>❌ chrome_pq</li>
+<li>❌ chrome_pq_psk</li>
+</ul>
+</aside>
+<ul>
+<li>chrome</li>
+<li>firefox</li>
+<li>edge</li>
+<li>safari</li>
+<li>360</li>
+<li>qq</li>
+<li>ios</li>
+<li>android</li>
+<li>random</li>
+<li>randomized</li>
+</ul>
+<p>Pokud je prázdné, použije se otisk Chrome.</p>
+<h3 id="ech-fields">Pole ECH</h3>
+<p>ECH (Encrypted Client Hello) je rozšíření TLS, které klientovi umožňuje zašifrovat první část zprávy
+ClientHello.</p>
+<p>Klíč a konfiguraci ECH lze vygenerovat příkazem <code>sing-box generate ech-keypair</code>.</p>
+<h4 id="pq_signature_schemes_enabled">pq_signature_schemes_enabled</h4>
+<aside data-type="error" data-title="Zastaralé v sing-box 1.12.0">
+<p><code>pq_signature_schemes_enabled</code> je v sing-box 1.12.0 zastaralé a v sing-box 1.13.0 odstraněno.</p>
+</aside>
+<p>Povolí podporu postkvantových podpisových schémat certifikátů protistrany.</p>
+<h4 id="dynamic_record_sizing_disabled">dynamic_record_sizing_disabled</h4>
+<aside data-type="error" data-title="Zastaralé v sing-box 1.12.0">
+<p><code>dynamic_record_sizing_disabled</code> je v sing-box 1.12.0 zastaralé a v sing-box 1.13.0 odstraněno.</p>
+</aside>
+<p>Zakáže adaptivní velikost záznamů TLS.</p>
+<p>Při true se vždy použije největší možná velikost záznamu TLS.<br />
+Při false se velikost záznamů TLS může upravovat ve snaze zlepšit latenci.</p>
+<h4 id="key-1">key</h4>
+<p><strong>Pouze server</strong></p>
+<p>Pole řádků klíče ECH ve formátu PEM.</p>
+<h4 id="key_path-1">key_path</h4>
+<p><strong>Pouze server</strong></p>
+<aside data-type="info" data-title="">
+<p>Při změně souboru se automaticky znovu načte.</p>
+</aside>
+<p>Cesta ke klíči ECH ve formátu PEM.</p>
+<h4 id="config">config</h4>
+<p><strong>Pouze klient</strong></p>
+<p>Pole řádků konfigurace ECH ve formátu PEM.</p>
+<p>Pokud je prázdné, pokusí se ji načíst z DNS.</p>
+<h4 id="config_path">config_path</h4>
+<p><strong>Pouze klient</strong></p>
+<p>Cesta ke konfiguraci ECH ve formátu PEM.</p>
+<p>Pokud je prázdné, pokusí se ji načíst z DNS.</p>
+<h4 id="query_server_name">query_server_name</h4>
+<p><strong>Pouze klient</strong></p>
+<p>Přepíše doménové jméno používané pro dotazy na záznamy HTTPS pro ECH.</p>
+<p>Pokud je prázdné, pro dotazy se použije <code>server_name</code>.</p>
+<h4 id="fragment">fragment</h4>
+<p><strong>Pouze klient</strong></p>
+<p>Fragmentuje handshake TLS za účelem obejití firewallů.</p>
+<p>Tato funkce je určena k obcházení jednoduchých firewallů založených na <strong>porovnávání paketů v otevřeném textu</strong>
+a neměla by se používat k obcházení skutečné cenzury.</p>
+<p>Kvůli slabému výkonu nejprve vyzkoušejte <code>record_fragment</code> a používejte ji pouze pro názvy serverů, o kterých je známo, že jsou blokovány.</p>
+<p>V Linuxu, na platformách Apple a (s oprávněními správce) ve Windows
+lze dobu čekání zjistit automaticky. Jinak se přejde na
+čekání po pevnou dobu určenou v <code>fragment_fallback_delay</code>.</p>
+<p>Pokud je navíc skutečná doba čekání kratší než 20 ms, také se přejde na čekání po pevnou dobu,
+protože cíl je považován za místní nebo za transparentní proxy.</p>
+<h4 id="fragment_fallback_delay">fragment_fallback_delay</h4>
+<p><strong>Pouze klient</strong></p>
+<p>Záložní hodnota, která se použije, když segmentace TLS nedokáže automaticky určit dobu čekání.</p>
+<p>Ve výchozím stavu se používá <code>500ms</code>.</p>
+<h4 id="record_fragment">record_fragment</h4>
+<p><strong>Pouze klient</strong></p>
+<p>Fragmentuje handshake TLS do více záznamů TLS za účelem obejití firewallů.</p>
+<h4 id="spoof">spoof</h4>
+<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<p><strong>Pouze klient</strong></p>
+<aside data-type="info" data-title="">
+<p>Podporováno pouze v Linuxu, macOS a Windows; vyžaduje zvýšená oprávnění.</p>
+</aside>
+<p>Před skutečný ClientHello vloží podvržený TLS ClientHello se SNI z bílé listiny,
+aby oklamal prostředníky filtrující SNI, kteří propouštějí konkrétní názvy hostitelů.</p>
+<p>Vyžaduje <code>CAP_NET_RAW</code> a <code>CAP_NET_ADMIN</code> v Linuxu, root v macOS a
+oprávnění správce ve Windows. Windows na ARM64 není podporováno.</p>
+<h4 id="spoof_method">spoof_method</h4>
+<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<p><strong>Pouze klient</strong></p>
+<p>Způsob, jakým skutečný server podvržený segment odmítne.</p>
+<table>
+<thead>
+<tr><th>Hodnota</th><th>Chování</th></tr>
+</thead>
+<tbody>
+<tr><td><code>wrong-sequence</code> (výchozí)</td><td>Pořadové číslo TCP podvrženého segmentu je umístěno před přijímací okno serveru.</td></tr>
+<tr><td><code>wrong-checksum</code></td><td>Kontrolní součet TCP podvrženého segmentu je záměrně neplatný.</td></tr>
+<tr><td><code>wrong-ack</code></td><td>Číslo potvrzení TCP podvrženého segmentu je umístěno před vysílací okno serveru.</td></tr>
+<tr><td><code>wrong-md5</code></td><td>Podvržený segment obsahuje volbu podpisu TCP-MD5.</td></tr>
+<tr><td><code>wrong-timestamp</code></td><td>Podvržený segment obsahuje zpětně datované časové razítko TCP. Pouze Linux/Windows; v macOS nepodporováno.</td></tr>
+</tbody>
+</table>
+<h3 id="acme-fields">Pole ACME</h3>
+<aside data-type="error" data-title="Zastaralé v sing-box 1.14.0">
+<p>Vložené volby ACME jsou v sing-box 1.14.0 zastaralé a budou odstraněny v sing-box 1.16.0, viz <a href="/cs/docs/migration/#migrate-inline-acme-to-certificate-provider">Migrace</a>.</p>
+</aside>
+<h4 id="domain">domain</h4>
+<p>Seznam domén.</p>
+<p>Pokud je prázdný, ACME je zakázáno.</p>
+<h4 id="data_directory">data_directory</h4>
+<p>Adresář pro ukládání dat ACME.</p>
+<p>Pokud je prázdné, použije se <code>$XDG_DATA_HOME/certmagic|$HOME/.local/share/certmagic</code>.</p>
+<h4 id="default_server_name">default_server_name</h4>
+<p>Název serveru, který se použije při výběru certifikátu, pokud je pole ServerName v ClientHello prázdné.</p>
+<h4 id="email">email</h4>
+<p>E-mailová adresa používaná při vytváření nebo výběru existujícího účtu na serveru ACME</p>
+<h4 id="provider">provider</h4>
+<p>Použitý poskytovatel ACME CA.</p>
+<table>
+<thead>
+<tr><th>Hodnota</th><th>Poskytovatel</th></tr>
+</thead>
+<tbody>
+<tr><td><code>letsencrypt</code> (výchozí)</td><td>Let's Encrypt</td></tr>
+<tr><td><code>zerossl</code></td><td>ZeroSSL</td></tr>
+<tr><td><code>https://...</code></td><td>Vlastní</td></tr>
+</tbody>
+</table>
+<h4 id="disable_http_challenge">disable_http_challenge</h4>
+<p>Zakáže všechny výzvy HTTP.</p>
+<h4 id="disable_tls_alpn_challenge">disable_tls_alpn_challenge</h4>
+<p>Zakáže všechny výzvy TLS-ALPN</p>
+<h4 id="alternative_http_port">alternative_http_port</h4>
+<p>Alternativní port pro výzvu ACME HTTP; pokud není prázdný, použije se místo portu 80 ke spuštění
+naslouchání pro výzvu HTTP.</p>
+<h4 id="alternative_tls_port">alternative_tls_port</h4>
+<p>Alternativní port pro výzvu ACME TLS-ALPN; aby výzva uspěla, musí systém přesměrovat port 443 na tento
+port.</p>
+<h4 id="external_account">external_account</h4>
+<p>EAB (External Account Binding) obsahuje informace potřebné k navázání nebo namapování účtu ACME na jiný účet, který
+CA zná.</p>
+<p>Vazby externích účtů slouží k přiřazení účtu ACME k existujícímu účtu v systému mimo ACME, například
+v zákaznické databázi CA.</p>
+<p>Chcete-li povolit vazbu účtu ACME, musí CA provozující server ACME poskytnout klientovi ACME klíč MAC a
+identifikátor klíče prostřednictvím mechanismu mimo ACME. §7.3.4</p>
+<h4 id="external_accountkey_id">external_account.key_id</h4>
+<p>Identifikátor klíče.</p>
+<h4 id="external_accountmac_key">external_account.mac_key</h4>
+<p>Klíč MAC.</p>
+<h4 id="dns01_challenge">dns01_challenge</h4>
+<p>Pole výzvy ACME DNS01. Pokud je nakonfigurováno, ostatní metody výzev budou zakázány.</p>
+<p>Podrobnosti viz <a href="/cs/docs/configuration/shared/dns01_challenge/">Pole výzvy DNS01</a>.</p>
+<h3 id="reality-fields">Pole Reality</h3>
+<h4 id="handshake">handshake</h4>
+<p><strong>Pouze server</strong></p>
+<p><strong>Povinné</strong></p>
+<p>Adresa serveru pro handshake a <a href="/cs/docs/configuration/shared/dial/">pole vytáčení</a>.</p>
+<h4 id="private_key">private_key</h4>
+<p><strong>Pouze server</strong></p>
+<p><strong>Povinné</strong></p>
+<p>Soukromý klíč vygenerovaný příkazem <code>sing-box generate reality-keypair</code>.</p>
+<h4 id="public_key">public_key</h4>
+<p><strong>Pouze klient</strong></p>
+<p><strong>Povinné</strong></p>
+<p>Veřejný klíč vygenerovaný příkazem <code>sing-box generate reality-keypair</code>.</p>
+<h4 id="short_id">short_id</h4>
+<p><strong>Povinné</strong></p>
+<p>Šestnáctkový řetězec s nula až osmi číslicemi.</p>
+<h4 id="max_time_difference">max_time_difference</h4>
+<p><strong>Pouze server</strong></p>
+<p>Maximální časový rozdíl mezi serverem a klientem.</p>
+<p>Pokud je prázdné, kontrola je zakázána.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"cs","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"TLS","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/tls","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"cs","slug":["configuration","shared","tls"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"cs","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"cs","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"TLS · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/cs/docs/configuration/shared/tls/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,102 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T150e,<aside data-type="info" data-title="sing-box 1.14.0 मधील बदल">
+<ul>
+<li>⚠️ <a href="#route">route</a></li>
+<li>➕ <a href="#sniff">sniff</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0 मधील बदल">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+</ul>
+</aside>
+<p>प्री-मॅच ही कनेक्शन प्रस्थापित होण्यापूर्वी चालणारी नियम जुळणी आहे.</p>
+<h3 id="how-it-works">हे कसे काम करते</h3>
+<p>जेव्हा L3 इनबाउंडला (TUN, WireGuard, किंवा Tailscale) कनेक्शन विनंती मिळते, तेव्हा कनेक्शन अद्याप प्रस्थापित झालेले नसते :
+TCP कनेक्शनसाठी कोणताही कनेक्शन डेटा उपलब्ध नसतो, तर UDP कनेक्शनसाठी फक्त पहिले पॅकेट उपलब्ध असते.
+या टप्प्यात, sing-box प्री-मॅच मोडमध्ये रूटिंग नियम चालवतो.</p>
+<p>जेव्हा एखादा नियम उपलब्ध डेटापेक्षा अधिक कनेक्शन डेटा आवश्यक असलेल्या ॲक्शनशी जुळतो, तेव्हा प्री-मॅच त्या नियमावर थांबतो.</p>
+<h3 id="supported-actions">समर्थित ॲक्शन</h3>
+<h4 id="reject">reject</h4>
+<p>TCP RST / ICMP unreachable ने नाकारा.</p>
+<p>तपशीलांसाठी <a href="/mr/docs/configuration/route/rule_action/#reject">reject</a> पहा.</p>
+<h4 id="route">route</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 मधील बदल">
+<p>sing-box 1.14.0 पासून, TCP आणि UDP कनेक्शन देखील L3 वर फॉरवर्ड करता येतात;
+यापूर्वी फक्त ICMP कनेक्शन समर्थित होती.</p>
+</aside>
+<p>L3 ते L4 रूपांतरणातून न जाता,
+कनेक्शन थेट L3 वर निर्दिष्ट आउटबाउंडकडे फॉरवर्ड करा.</p>
+<p>समर्थित लक्ष्ये :</p>
+<ul>
+<li>ICMP कनेक्शन : Direct आणि Bridge आउटबाउंड, आणि WireGuard / Tailscale एंडपॉइंट.</li>
+<li>TCP आणि UDP कनेक्शन : Bridge आउटबाउंड, आणि WireGuard / Tailscale एंडपॉइंट.</li>
+</ul>
+<p>कोणताही नियम न जुळल्यास आणि डिफॉल्ट आउटबाउंड समर्थित लक्ष्य असल्यासही L3 फॉरवर्डिंग लागू होते;
+आउटबाउंड ग्रुपसाठी सध्या निवडलेला आउटबाउंड वापरला जातो.</p>
+<p>FakeIP गंतव्यांसाठी प्री-मॅचमध्ये <code>resolve</code> ॲक्शन करणे आवश्यक आहे,
+अन्यथा कनेक्शन नाकारली जातील.</p>
+<p>तपशीलांसाठी <a href="/mr/docs/configuration/route/rule_action/#route">route</a> पहा.</p>
+<h4 id="sniff">sniff</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 पासून"></aside>
+<p>UDP कनेक्शनसाठी, पहिल्या पॅकेटवर स्निफिंग चालते आणि स्निफ केलेल्या मेटाडेटासह नियम जुळणी सुरू राहते.</p>
+<p>स्निफरना अधिक डेटा हवा असल्यास (उदा. फ्रॅगमेंटेड QUIC Client Hello), प्री-मॅच त्या नियमावर थांबतो.</p>
+<p>TCP कनेक्शनसाठी, प्री-मॅच नेहमी त्या नियमावर थांबतो.</p>
+<p>तपशीलांसाठी <a href="/mr/docs/configuration/route/rule_action/#sniff">sniff</a> पहा.</p>
+<h4 id="bypass">bypass</h4>
+<aside data-type="info" data-title="">
+<p>फक्त <code>auto_redirect</code> सक्षम असलेल्या Linux वर समर्थित.</p>
+</aside>
+<p>sing-box ला बायपास करा आणि कर्नेल स्तरावर थेट कनेक्ट करा.</p>
+<p><code>outbound</code> नमूद नसल्यास, नियम फक्त auto redirect मधून येणाऱ्या प्री-मॅचमध्येच जुळतो,
+आणि इतर संदर्भांमध्ये वगळला जाईल.</p>
+<p>इतर सर्व संदर्भांमध्ये, <code>outbound</code> सह bypass हे <code>route</code> ॲक्शनसारखेच वागते.</p>
+<p>तपशीलांसाठी <a href="/mr/docs/configuration/route/rule_action/#bypass">bypass</a> पहा.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"mr","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"प्री-मॅच","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/pre-match","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"mr","slug":["configuration","shared","pre-match"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"mr","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"mr","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"प्री-मॅच · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/mr/docs/configuration/shared/pre-match/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

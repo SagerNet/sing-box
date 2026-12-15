@@ -1,0 +1,458 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T6549,<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Perubahan dalam sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<h2 id="structure">Struktur</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-client&quot;,
+  &quot;tag&quot;: &quot;ovpn-client&quot;,
+
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1194,
+  &quot;servers&quot;: [
+    {
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 1194,
+      &quot;network&quot;: &quot;udp&quot;
+    }
+  ],
+  &quot;remote_random&quot;: false,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_retry&quot;: &quot;none&quot;,
+  &quot;static_challenge&quot;: &quot;&quot;,
+  &quot;static_challenge_echo&quot;: false,
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;server_name_type&quot;: &quot;name&quot;,
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;fragment&quot;: 0,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;compression&quot;: &quot;&quot;,
+  &quot;compression_lzo&quot;: &quot;&quot;,
+  &quot;allow_compression&quot;: &quot;no&quot;,
+  &quot;route_no_pull&quot;: false,
+  &quot;pull_filters&quot;: [
+    {
+      &quot;action&quot;: &quot;ignore&quot;,
+      &quot;text&quot;: &quot;route &quot;
+    }
+  ],
+  &quot;routes&quot;: [],
+  &quot;route_gateway&quot;: &quot;&quot;,
+  &quot;route_metric&quot;: 0,
+  &quot;redirect_gateway&quot;: false,
+  &quot;redirect_gateway_flags&quot;: [],
+  &quot;redirect_private&quot;: false,
+  &quot;block_ipv6&quot;: false,
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;ping_restart_disabled&quot;: false,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;tls_timeout&quot;: &quot;&quot;,
+  &quot;handshake_window&quot;: &quot;&quot;,
+  &quot;explicit_exit_notify&quot;: 0,
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;on_demand&quot;: false,
+
+  ... // Medan UDP NAT
+
+  ... // Medan Dail
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Jika hanya ada satu item, tanda kurung siku <code>[]</code> pada tatasusunan JSON boleh diabaikan.</p>
+</aside>
+<h2 id="fields">Medan</h2>
+<h3 id="mode">mode</h3>
+<p>Mod sesi OpenVPN, salah satu daripada <code>tls</code> atau <code>static_key</code>.</p>
+<p><code>tls</code> digunakan secara lalai.</p>
+<p><code>static_key</code> ialah mod OpenVPN yang ditamatkan tanpa saluran kawalan TLS atau kerahsiaan ke hadapan.</p>
+<h3 id="server">server</h3>
+<p>Alamat pelayan OpenVPN.</p>
+<p>Sama ada <code>server</code> atau <code>servers</code> adalah wajib.</p>
+<p>Bercanggah dengan <code>servers</code>.</p>
+<h3 id="server_port">server_port</h3>
+<p>Port pelayan OpenVPN.</p>
+<p>Wajib apabila <code>server</code> ditetapkan.</p>
+<h3 id="servers">servers</h3>
+<p>Senarai pelayan OpenVPN.</p>
+<p>Klien mencuba pelayan mengikut turutan dan beralih ke pelayan seterusnya apabila sambungan gagal.</p>
+<p>Sama ada <code>server</code> atau <code>servers</code> adalah wajib.</p>
+<p>Bercanggah dengan <code>server</code>.</p>
+<h3 id="serversserver">servers.server</h3>
+<p><strong>Wajib</strong></p>
+<p>Alamat pelayan OpenVPN.</p>
+<h3 id="serversserver_port">servers.server_port</h3>
+<p><strong>Wajib</strong></p>
+<p>Port pelayan OpenVPN.</p>
+<h3 id="serversnetwork">servers.network</h3>
+<p>Rangkaian pengangkutan OpenVPN untuk pelayan ini, salah satu daripada <code>udp</code> atau <code>tcp</code>.</p>
+<p><code>network</code> peringkat atas digunakan secara lalai.</p>
+<h3 id="remote_random">remote_random</h3>
+<p>Rawakkan susunan <code>servers</code> sebelum menyambung.</p>
+<p>Dinyahaktifkan secara lalai.</p>
+<h3 id="network">network</h3>
+<p>Rangkaian pengangkutan OpenVPN lalai, salah satu daripada <code>udp</code> atau <code>tcp</code>.</p>
+<p><code>udp</code> digunakan secara lalai.</p>
+<p>Nilai ini terpakai kepada <code>server</code> dan entri <code>servers</code> yang tidak mempunyai <code>network</code> sendiri.</p>
+<h3 id="address">address</h3>
+<p>Awalan terowong IPv4 dan IPv6 setempat.</p>
+<p>Sekurang-kurangnya satu alamat wajib dalam mod <code>static_key</code>. Dalam mod TLS, alamat ini adalah pilihan dan boleh digantikan oleh alamat yang ditarik daripada pelayan.</p>
+<h3 id="peer_address">peer_address</h3>
+<p>Alamat rakan terowong IPv4 dan gerbang VPN.</p>
+<p>Wajib apabila <code>address</code> IPv4 dikonfigurasi dalam mod <code>static_key</code>.</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>Alamat rakan terowong IPv6 dan gerbang VPN.</p>
+<p>Wajib apabila <code>address</code> IPv6 dikonfigurasi dalam mod <code>static_key</code>.</p>
+<h3 id="topology">topology</h3>
+<p>Topologi terowong, salah satu daripada <code>net30</code>, <code>p2p</code> atau <code>subnet</code>.</p>
+<p>Topologi yang ditarik daripada pelayan digunakan apabila kosong dalam mod TLS.</p>
+<h3 id="username">username</h3>
+<p>Nama pengguna untuk pengesahan nama pengguna/kata laluan OpenVPN.</p>
+<p>Hanya tersedia dalam mod TLS.</p>
+<h3 id="password">password</h3>
+<p>Kata laluan untuk pengesahan nama pengguna/kata laluan OpenVPN.</p>
+<h3 id="auth_retry">auth_retry</h3>
+<p>Tingkah laku selepas pengesahan nama pengguna/kata laluan gagal, salah satu daripada <code>none</code>, <code>nointeract</code> atau <code>interact</code>.</p>
+<p><code>none</code> digunakan secara lalai dan menganggap kegagalan pengesahan kekal sebagai penamat.</p>
+<p><code>nointeract</code> dan <code>interact</code> membenarkan percubaan semula pengesahan.</p>
+<h3 id="static_challenge">static_challenge</h3>
+<p>Teks cabaran statik yang ditunjukkan apabila meminta respons pengesahan.</p>
+<h3 id="static_challenge_echo">static_challenge_echo</h3>
+<p>Tunjukkan respons cabaran statik sebagai teks biasa.</p>
+<h3 id="static_key">static_key</h3>
+<p>Kandungan kunci statik OpenVPN.</p>
+<p>Wajib dalam mod <code>static_key</code>.</p>
+<p>Bercanggah dengan <code>static_key_path</code>.</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>Laluan kunci statik OpenVPN.</p>
+<p>Wajib dalam mod <code>static_key</code> apabila <code>static_key</code> tidak ditetapkan.</p>
+<p>Bercanggah dengan <code>static_key</code>.</p>
+<h3 id="key_direction">key_direction</h3>
+<p>Arah kunci statik, salah satu daripada <code>server</code> atau <code>client</code>.</p>
+<p>Kunci digunakan secara dua hala jika kosong. Hanya tersedia dalam mod <code>static_key</code>.</p>
+<h3 id="tls">tls</h3>
+<p>Wajib dalam mod TLS.</p>
+<p>Konfigurasi TLS saluran kawalan OpenVPN.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>Nama sijil pelayan yang dijangka.</p>
+<p>Pengesahan nama sijil dinyahaktifkan jika kosong.</p>
+<h3 id="tlsserver_name_type">tls.server_name_type</h3>
+<p>Medan sijil yang dipadankan oleh <code>tls.server_name</code>, salah satu daripada <code>subject</code>, <code>name</code> atau <code>name-prefix</code>.</p>
+<p><code>name</code> digunakan secara lalai apabila <code>tls.server_name</code> ditetapkan.</p>
+<p><code>subject</code> memadankan subjek sijil penuh, <code>name</code> memadankan nama umum dengan tepat dan <code>name-prefix</code> memadankan awalan nama umum.</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>Kandungan sijil CA dipercayai.</p>
+<p>Salah satu daripada <code>tls.certificate</code>, <code>tls.certificate_path</code> atau <code>tls.peer_fingerprint</code> adalah wajib.</p>
+<p>Bercanggah dengan <code>tls.certificate_path</code>.</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>Laluan sijil CA dipercayai.</p>
+<p>Salah satu daripada <code>tls.certificate</code>, <code>tls.certificate_path</code> atau <code>tls.peer_fingerprint</code> adalah wajib.</p>
+<p>Bercanggah dengan <code>tls.certificate</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Kandungan sijil klien.</p>
+<p>Bercanggah dengan <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Laluan sijil klien.</p>
+<p>Bercanggah dengan <code>tls.client_certificate</code>.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>Kandungan kunci peribadi klien.</p>
+<p>Bercanggah dengan <code>tls.client_key_path</code>.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>Laluan kunci peribadi klien.</p>
+<p>Bercanggah dengan <code>tls.client_key</code>.</p>
+<p>Sijil dan kunci klien mesti kedua-duanya ditetapkan atau kedua-duanya kosong.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Cap jari SHA-256 yang dibenarkan bagi sijil daun pelayan.</p>
+<p>Setiap cap jari mestilah 64 aksara perenambelasan huruf kecil tanpa pemisah.</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>Laluan ke senarai pembatalan sijil PEM atau DER yang digunakan untuk menolak sijil pelayan yang dibatalkan.</p>
+<p>Dinyahaktifkan secara lalai.</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>Topeng penggunaan kunci sijil pelayan yang diperlukan, ditulis sebagai nilai perenambelasan dalam format <code>remote-cert-ku</code> OpenVPN.</p>
+<p>Sijil mesti mengandungi semua bit daripada sekurang-kurangnya satu topeng yang dikonfigurasi.</p>
+<p>Dinyahaktifkan secara lalai.</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>Penggunaan kunci lanjutan sijil pelayan yang diperlukan.</p>
+<p>Nama OpenSSL, pengecam objek serta alias <code>server</code> dan <code>client</code> diterima.</p>
+<p>Apabila ditetapkan, medan ini menggantikan semakan <code>tls.remote_certificate_tls</code> lalai.</p>
+<p>Bercanggah dengan <code>tls.remote_certificate_tls</code> yang dikonfigurasi secara eksplisit.</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>Semakan tujuan sijil rakan, salah satu daripada <code>server</code>, <code>client</code> atau <code>none</code>.</p>
+<p><code>server</code> digunakan secara lalai.</p>
+<p><code>none</code> menyahaktifkan semakan tujuan sijil.</p>
+<p>Bercanggah dengan <code>tls.remote_certificate_eku</code>.</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>Profil sijil, salah satu daripada <code>insecure</code>, <code>legacy</code>, <code>preferred</code> atau <code>suiteb</code>.</p>
+<p><code>legacy</code> digunakan secara lalai.</p>
+<p><code>insecure</code> menerima rantaian sijil yang ditandatangani MD5 dan SHA-1 serta kunci legasi yang lebih kecil untuk keserasian dengan rakan yang tidak boleh diubah. Gunakan ia hanya apabila rakan tidak dapat dinaik taraf. <code>legacy</code> menerima SHA-1 tetapi menolak tandatangan MD5; <code>preferred</code> memerlukan tandatangan dan kunci yang lebih kuat.</p>
+<p>Apabila <code>suiteb</code> dipilih, senarai sifer TLS 1.2 ditetapkan secara lalai kepada suit Suite B ECDHE-ECDSA AES-GCM apabila <code>tls.cipher</code> kosong, dan kumpulan TLS ditetapkan secara lalai kepada <code>secp256r1</code> dan <code>secp384r1</code> apabila <code>tls.groups</code> kosong.</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>Semakan jenis sijil Netscape yang ditamatkan, salah satu daripada <code>server</code> atau <code>client</code>.</p>
+<p>Dinyahaktifkan secara lalai. Utamakan <code>tls.remote_certificate_tls</code>.</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>Versi TLS minimum, salah satu daripada <code>1.0</code>, <code>1.1</code>, <code>1.2</code> atau <code>1.3</code>.</p>
+<p><code>1.2</code> digunakan secara lalai.</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>Versi TLS maksimum, salah satu daripada <code>1.0</code>, <code>1.1</code>, <code>1.2</code> atau <code>1.3</code>.</p>
+<p>Versi maksimum yang disokong digunakan secara lalai.</p>
+<p>Nilai tidak boleh lebih rendah daripada <code>tls.version_min</code>.</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>Nama suit sifer OpenSSL atau IANA yang dipisahkan titik bertindih yang dibenarkan untuk TLS 1.2 dan lebih awal, seperti <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> atau <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>. Susunan senarai diabaikan.</p>
+<p>Suit sifer TLS lalai digunakan apabila kosong.</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>Kumpulan pertukaran kunci TLS yang dipisahkan titik bertindih. Susunan senarai diabaikan.</p>
+<p>Kumpulan yang disokong ialah <code>X25519</code>, <code>X25519MLKEM768</code>, <code>secp256r1</code>, <code>secp384r1</code> dan <code>secp521r1</code>, termasuk alias OpenSSL dan NIST lazimnya. Nama tidak peka huruf besar/kecil.</p>
+<p>Kumpulan TLS lalai digunakan apabila kosong.</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>Pembalutan saluran kawalan OpenVPN.</p>
+<p>Bersamaan dengan <code>tls-auth</code>, <code>tls-crypt</code> dan <code>tls-crypt-v2</code> OpenVPN.</p>
+<p>Dinyahaktifkan jika kosong.</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p>Jenis pembalutan saluran kawalan, salah satu daripada <code>tls_auth</code>, <code>tls_crypt</code> atau <code>tls_crypt_v2</code>.</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>Kandungan kunci pembalutan saluran kawalan.</p>
+<p>Bercanggah dengan <code>tls.control_wrap.key_path</code>.</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>Laluan kunci pembalutan saluran kawalan.</p>
+<p>Bercanggah dengan <code>tls.control_wrap.key</code>.</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p>Arah kunci <code>tls-auth</code>, salah satu daripada <code>server</code> atau <code>client</code>.</p>
+<p>Hanya tersedia apabila <code>tls.control_wrap.type</code> ialah <code>tls_auth</code>. Kunci digunakan secara dua hala jika kosong.</p>
+<h3 id="cipher">cipher</h3>
+<p>Sifer saluran data yang digunakan dalam mod <code>static_key</code>.</p>
+<p>Lalai kunci statik huluan <code>BF-CBC</code> digunakan apabila kosong. Sifer kunci statik termasuk <code>BF-CBC</code>,
+<code>CAST5-CBC</code>, <code>DES-CBC</code>, <code>DES-EDE-CBC</code>, <code>DES-EDE3-CBC</code>, keluarga AES-CBC,
+ARIA-CBC dan Camellia-CBC, <code>SEED-CBC</code>, <code>SM4-CBC</code> dan <code>NONE</code>.</p>
+<p>Hanya tersedia dalam mod <code>static_key</code>.</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>Sifer saluran data OpenVPN yang dibenarkan.</p>
+<p>Hanya tersedia dalam mod TLS.</p>
+<p><code>AES-256-GCM</code>, <code>AES-128-GCM</code> dan <code>CHACHA20-POLY1305</code> digunakan secara lalai.</p>
+<p>Keluarga AES-GCM merangkumi <code>AES-192-GCM</code>. Sifer yang dikekalkan termasuk bentuk CBC,
+CFB dan OFB bagi AES, ARIA, Camellia, DES, Blowfish dan CAST5, bentuk CBC,
+CFB dan OFB bagi SEED dan SM4 serta <code>NONE</code>. CFB dan OFB hanya tersedia
+dalam mod TLS.</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>Sifer saluran data untuk rakan yang tidak menyokong perundingan sifer.</p>
+<p>Dinyahaktifkan secara lalai.</p>
+<p>Hanya tersedia dalam mod TLS.</p>
+<h3 id="auth">auth</h3>
+<p>Ringkasan pengesahan saluran data OpenVPN.</p>
+<p><code>SHA1</code> digunakan secara lalai. Ia hanya terpakai kepada sifer data bukan AEAD dan <code>tls_auth</code>.</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>Saiz paket UDP OpenVPN maksimum yang digunakan untuk mengehadkan MSS sambungan TCP yang dihantar melalui terowong.</p>
+<p>Apabila kosong, lalai OpenVPN huluan digunakan: <code>fragment</code> apabila dikonfigurasi,
+jika tidak <code>1492</code> untuk MTU terowong lalai atau MTU terowong yang dikonfigurasi.</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>Nyahaktifkan pengehadan MSS, termasuk pengehadan lalai.</p>
+<p>Bercanggah dengan <code>mss_fix</code> dan <code>mss_fix_mode</code>.</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>Mod pengiraan MSS OpenVPN untuk <code>mss_fix</code> eksplisit, salah satu daripada <code>mtu</code> atau <code>fixed</code>.</p>
+<p>Nilai kosong menggunakan pengiraan biasa OpenVPN yang mengambil kira pengkapsulan. <code>mtu</code> turut mengambil kira pengepala IP luaran dan pengangkutan UDP/TCP. <code>fixed</code> menganggap <code>mss_fix</code> sebagai saiz paket IPv4 dalaman.</p>
+<p>Memerlukan <code>mss_fix</code>.</p>
+<h3 id="fragment">fragment</h3>
+<p>Saiz paket UDP OpenVPN maksimum yang digunakan untuk pemecahan saluran data OpenVPN.</p>
+<p>Dinyahaktifkan apabila <code>0</code>. Nilai bukan sifar mestilah sekurang-kurangnya <code>68</code>.</p>
+<p>Bercanggah dengan pengangkutan TCP.</p>
+<h3 id="replay_window">replay_window</h3>
+<p>Saiz tetingkap ulangan saluran data UDP. <code>64</code> digunakan secara lalai. Nilai maksimum ialah <code>65536</code>.</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>Tempoh tetingkap ulangan saluran data UDP. <code>15s</code> digunakan secara lalai dan nilai maksimum ialah <code>10m</code>.</p>
+<p>Nilai mesti menggunakan saat bulat.</p>
+<h3 id="compression">compression</h3>
+<p>Mod pembingkaian <code>compress</code> OpenVPN, salah satu daripada <code>none</code>, <code>no</code>, <code>lz4</code>, <code>lz4-v2</code>, <code>stub</code>, <code>stub-v2</code>, <code>disabled</code> atau <code>off</code>.</p>
+<p>Dinyahaktifkan secara lalai.</p>
+<h3 id="compression_lzo">compression_lzo</h3>
+<p>Mod <code>comp-lzo</code> OpenVPN, salah satu daripada <code>none</code>, <code>no</code>, <code>yes</code>, <code>adaptive</code>, <code>asym</code>, <code>disabled</code> atau <code>off</code>.</p>
+<p>Dinyahaktifkan secara lalai.</p>
+<h3 id="allow_compression">allow_compression</h3>
+<p>Dasar untuk pemampatan yang ditolak oleh pelayan, salah satu daripada <code>no</code>, <code>asym</code> atau <code>yes</code>.</p>
+<p><code>no</code> digunakan secara lalai dan hanya membenarkan pembingkaian stub pemampatan. <code>asym</code> menerima paket mampat daripada pelayan tetapi tidak memampatkan paket keluar. <code>yes</code> ialah alias legasi untuk <code>asym</code>.</p>
+<p>Bercanggah dengan pemampatan bukan stub yang didayakan oleh <code>compression</code> atau <code>compression_lzo</code> apabila ditetapkan kepada <code>no</code>.</p>
+<h3 id="route_no_pull">route_no_pull</h3>
+<p>Abaikan laluan, tetapan DNS dan DHCP, metrik laluan, <code>redirect-gateway</code>,
+<code>redirect-private</code>, <code>block-ipv6</code> dan <code>block-outside-dns</code> yang ditolak oleh pelayan.</p>
+<p>Dinyahaktifkan secara lalai.</p>
+<h3 id="pull_filters">pull_filters</h3>
+<p>Penapis berurutan untuk pilihan yang ditolak oleh pelayan.</p>
+<p>Penapis pertama yang <code>text</code>-nya ialah awalan peka huruf besar/kecil bagi pilihan ditolak yang lengkap akan digunakan. Pilihan yang tidak sepadan dengan mana-mana penapis akan diterima.</p>
+<h3 id="pull_filtersaction">pull_filters.action</h3>
+<p><strong>Wajib</strong></p>
+<p>Tindakan penapis, salah satu daripada <code>accept</code>, <code>ignore</code> atau <code>reject</code>.</p>
+<p><code>accept</code> menggunakan pilihan tersebut, <code>ignore</code> membuangnya dan <code>reject</code> menamatkan sambungan.</p>
+<h3 id="pull_filterstext">pull_filters.text</h3>
+<p><strong>Wajib</strong></p>
+<p>Awalan peka huruf besar/kecil untuk dipadankan dengan nama dan nilai pilihan yang ditolak.</p>
+<p>Contohnya, <code>route </code> memadankan pilihan laluan IPv4 yang ditolak tanpa memadankan <code>route-gateway</code>.</p>
+<h3 id="routes">routes</h3>
+<p>Awalan IPv4 dan IPv6 yang diutamakan oleh penghalaan sing-box untuk titik akhir OpenVPN ini.</p>
+<p>Laluan ini digunakan sebagai tambahan kepada laluan yang diterima daripada pelayan.</p>
+<h3 id="route_gateway">route_gateway</h3>
+<p>Gerbang IPv4 untuk laluan melalui titik akhir OpenVPN.</p>
+<p>Apabila kosong, gerbang VPN yang diterima daripada pelayan digunakan.</p>
+<h3 id="route_metric">route_metric</h3>
+<p>Metrik lalai untuk laluan melalui titik akhir OpenVPN.</p>
+<p>Lalai platform digunakan apabila <code>0</code>.</p>
+<h3 id="redirect_gateway">redirect_gateway</h3>
+<p>Utamakan titik akhir OpenVPN untuk semua destinasi IPv4 dalam penghalaan sing-box.</p>
+<p>Dinyahaktifkan secara lalai.</p>
+<h3 id="redirect_gateway_flags">redirect_gateway_flags</h3>
+<p>Bendera <code>redirect-gateway</code> OpenVPN.</p>
+<p><code>!ipv4</code> menyahaktifkan keutamaan IPv4, <code>def1</code> mewakilinya dengan dua awalan <code>/1</code>
+dan <code>ipv6</code> turut mengutamakan awalan IPv6 khusus huluan.
+<code>local</code>, <code>autolocal</code>, <code>bypass-dhcp</code> dan <code>bypass-dns</code> tiada kesan.
+<code>block-local</code> tidak disokong.</p>
+<p>Kosong secara lalai.</p>
+<h3 id="redirect_private">redirect_private</h3>
+<p>Terima <code>redirect_gateway_flags</code> tanpa menambah keutamaan laluan lalai.</p>
+<p>Dinyahaktifkan secara lalai.</p>
+<h3 id="block_ipv6">block_ipv6</h3>
+<p>Tolak trafik IPv6 secara setempat dan bukannya menghantarnya melalui VPN.</p>
+<p>Dinyahaktifkan secara lalai.</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>Selang selepas itu klien menghantar ping saluran data apabila tiada paket dihantar kepada pelayan.</p>
+<p>Nilai <code>ping</code> OpenVPN yang ditolak oleh pelayan menulis ganti nilai ini.</p>
+<p>Nilai mesti menggunakan saat bulat.</p>
+<p>Dinyahaktifkan secara lalai.</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>Masa tanpa menerima paket selepas itu klien menyambung semula kepada pelayan.</p>
+<p>Nilai <code>ping-restart</code> OpenVPN yang ditolak oleh pelayan menulis ganti nilai ini.</p>
+<p>Nilai mesti menggunakan saat bulat.</p>
+<p>Apabila kosong, <code>120s</code> digunakan untuk sambungan UDP dengan pull didayakan sehingga pelayan menolak nilai lain. Tiada masa tamat terima lalai digunakan untuk TCP.</p>
+<h3 id="ping_restart_disabled">ping_restart_disabled</h3>
+<p>Nyahaktifkan masa tamat pull UDP awal <code>120s</code> dan sebarang masa tamat mula semula ping yang dikonfigurasi secara setempat.</p>
+<p>Bercanggah dengan <code>ping_restart</code>.</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>Selang perundingan semula TLS OpenVPN.</p>
+<p>Apabila kosong, lalai OpenVPN <code>1h</code> digunakan.</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>Nyahaktifkan perundingan semula TLS berasaskan masa, termasuk selang lalai.</p>
+<p>Bercanggah dengan <code>renegotiate_interval</code>.</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>Runding semula kunci saluran data selepas sebanyak ini bait. <code>0</code> menggunakan lalai OpenVPN bergantung pada sifer.</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>Runding semula kunci saluran data selepas sebanyak ini paket. <code>0</code> menggunakan lalai OpenVPN bergantung pada sifer.</p>
+<h3 id="tls_timeout">tls_timeout</h3>
+<p>Masa tamat penghantaran semula awal untuk paket kawalan TLS. Lalai OpenVPN <code>2s</code> digunakan apabila kosong.</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>Masa maksimum yang dibenarkan untuk jabat tangan TLS awal dan setiap perundingan semula. Lalai OpenVPN <code>1m</code> digunakan apabila kosong.</p>
+<h3 id="explicit_exit_notify">explicit_exit_notify</h3>
+<p>Bilangan pemberitahuan keluar OpenVPN yang dihantar apabila menutup sambungan UDP.</p>
+<p>Pemberitahuan dihantar berselang satu saat. Dinyahaktifkan apabila <code>0</code>.</p>
+<h3 id="system">system</h3>
+<p>Gunakan antara muka sistem.</p>
+<p>Memerlukan keistimewaan dan tidak boleh bercanggah dengan antara muka sistem sedia ada.</p>
+<p>Jika dinyahaktifkan, sing-box menggunakan tindanan rangkaian dalaman.</p>
+<h3 id="name">name</h3>
+<p>Nama antara muka tersuai untuk antara muka sistem.</p>
+<p>Nama antara muka <code>ovpn</code> yang dijana secara automatik digunakan secara lalai.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU antara muka OpenVPN.</p>
+<p>Apabila kosong, <code>1500</code> digunakan sehingga MTU yang ditolak oleh pelayan diterima.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="Sejak sing-box 1.15.0"></aside>
+<p>Benarkan titik akhir diputuskan sambungannya apabila perlu.</p>
+<h2 id="udp-nat-fields">Medan UDP NAT</h2>
+<p>Lihat <a href="/ms/docs/configuration/shared/udp-nat/">Medan UDP NAT</a> untuk butiran.</p>
+<h2 id="dial-fields">Medan Dail</h2>
+<p>Lihat <a href="/ms/docs/configuration/shared/dial/">Medan Dail</a> untuk butiran.</p>
+<h2 id="interactive-authentication">Pengesahan interaktif</h2>
+<p>Gunakan <code>Alatan</code> &gt; <code>Titik Akhir</code> dalam papan pemuka sing-box atau mana-mana klien grafik sing-box untuk mengesahkan dan mengurus titik akhir.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ms","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Klien OpenVPN","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ms","slug":["configuration","endpoint","openvpn-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ms","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ms","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Klien OpenVPN · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ms/docs/configuration/endpoint/openvpn-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

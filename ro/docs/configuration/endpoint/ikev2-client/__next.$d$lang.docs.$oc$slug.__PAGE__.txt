@@ -1,0 +1,233 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2afc,<aside data-type="info" data-title="Începând cu sing-box 1.15.0"></aside>
+<p>Punctul final <code>ikev2-client</code> este un client IKEv2/IPsec (<a href="https://datatracker.ietf.org/doc/html/rfc7296">RFC 7296</a>).</p>
+<h2 id="structură">Structură</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ikev2-client&quot;,
+  &quot;tag&quot;: &quot;ikev2-client&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 500,
+  &quot;transport&quot;: &quot;udp&quot;,
+  &quot;nat_traversal_port&quot;: 4500,
+  &quot;tcp_fallback&quot;: true,
+  &quot;tcp_fallback_port&quot;: 4500,
+  &quot;local_id&quot;: &quot;&quot;,
+  &quot;remote_id&quot;: &quot;&quot;,
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;pre_shared_key&quot;: &quot;&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;client_key&quot;: [],
+  &quot;client_key_path&quot;: &quot;&quot;,
+  &quot;eap_tls&quot;: {
+    &quot;identity&quot;: &quot;&quot;,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;
+  },
+  &quot;ike_proposals&quot;: [],
+  &quot;esp_proposals&quot;: [],
+  &quot;post_quantum&quot;: &quot;&quot;,
+  &quot;dpd_interval&quot;: &quot;2m&quot;,
+  &quot;ike_lifetime&quot;: &quot;4h&quot;,
+  &quot;child_lifetime&quot;: &quot;2h&quot;,
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 0,
+  &quot;on_demand&quot;: false,
+
+  ... // Câmpuri UDP NAT
+  ... // Câmpuri de conectare
+}
+</code></pre>
+<h2 id="câmpuri">Câmpuri</h2>
+<h3 id="server">server</h3>
+<p><strong>Obligatoriu</strong></p>
+<p>Adresa serverului.</p>
+<h3 id="server_port">server_port</h3>
+<p>Portul inițial pentru transportul selectat. Implicit <code>500</code> pentru <code>udp</code> și <code>4500</code> pentru <code>udp_encapsulation</code> și <code>tcp</code>.</p>
+<h3 id="transport">transport</h3>
+<table>
+<thead>
+<tr><th>Valoare</th><th>Comportament</th></tr>
+</thead>
+<tbody>
+<tr><td><code>udp</code></td><td>Începe pe <code>server_port</code>, apoi comută la <code>nat_traversal_port</code> (<a href="https://datatracker.ietf.org/doc/html/rfc3948">RFC 3948</a>).</td></tr>
+<tr><td><code>udp_encapsulation</code></td><td>Folosește încapsularea UDP pe <code>server_port</code> de la primul mesaj.</td></tr>
+<tr><td><code>tcp</code></td><td>Folosește încapsularea TCP pe <code>server_port</code> (<a href="https://datatracker.ietf.org/doc/html/rfc9329">RFC 9329</a>).</td></tr>
+</tbody>
+</table>
+<p>Implicit <code>udp</code>.</p>
+<h3 id="nat_traversal_port">nat_traversal_port</h3>
+<p>Portul UDP pentru traversarea NAT. Disponibil doar cu <code>udp</code>. Implicit <code>4500</code>.</p>
+<p>Dacă este setat la același port ca <code>server_port</code>, încapsularea UDP începe de la primul mesaj.</p>
+<h3 id="tcp_fallback">tcp_fallback</h3>
+<p>Reîncearcă prin TCP dacă transportul <code>udp</code> sau <code>udp_encapsulation</code> eșuează în timpul stabilirii conexiunii.</p>
+<p>Dezactivat implicit.</p>
+<h3 id="tcp_fallback_port">tcp_fallback_port</h3>
+<p>Portul TCP folosit când <code>tcp_fallback</code> este activat. Implicit <code>4500</code>.</p>
+<h3 id="local_id">local_id</h3>
+<p>Identitatea IKE a clientului.</p>
+<table>
+<thead>
+<tr><th>Format</th><th>Tip de identitate</th></tr>
+</thead>
+<tbody>
+<tr><td>Adresă IP</td><td><code>ID_IPV4_ADDR</code> / <code>ID_IPV6_ADDR</code></td></tr>
+<tr><td>Nume de domeniu sau <code>@</code> urmat de un domeniu</td><td><code>ID_FQDN</code></td></tr>
+<tr><td>Adresă de e-mail sau <code>@@</code> urmat de o valoare</td><td><code>ID_RFC822_ADDR</code></td></tr>
+<tr><td><code>@#</code> urmat de cifre hexazecimale</td><td><code>ID_KEY_ID</code></td></tr>
+<tr><td><code>dn:</code> urmat de un nume distinctiv</td><td><code>ID_DER_ASN1_DN</code></td></tr>
+<tr><td><code>%null</code></td><td><code>ID_NULL</code></td></tr>
+</tbody>
+</table>
+<p>Un nume distinctiv se scrie în ordinea subiectului certificatului, așa cum este afișat de <code>openssl x509 -subject</code>, de exemplu <code>dn:C=US, O=Example, CN=client</code>.</p>
+<p>Implicit este identitatea certificatului pentru autentificarea cu certificat, identitatea EAP pentru EAP-TLS, <code>username</code> pentru EAP-MSCHAPv2 și un ID de cheie aleatoriu pentru o cheie prepartajată.</p>
+<p>La autentificarea cu certificat, trebuie să corespundă certificatului.</p>
+<h3 id="remote_id">remote_id</h3>
+<p>Identitatea IKE a serverului, în același format ca <code>local_id</code>.</p>
+<p>Când este setat, serverul trebuie să se autentifice cu această identitate.</p>
+<p>Implicit, certificatul serverului trebuie să fie valid pentru <code>server</code>.</p>
+<h3 id="certificate">certificate</h3>
+<p>Tabloul de linii ale certificatelor CA de încredere pentru verificarea certificatului serverului, în format PEM.</p>
+<p>Dacă este gol, se folosesc certificatele CA de încredere configurate în <a href="/ro/docs/configuration/certificate/">Certificat</a>.</p>
+<p>Certificatul serverului nu este verificat în cazul unei chei prepartajate.</p>
+<h3 id="certificate_path">certificate_path</h3>
+<p>Calea către certificatele CA de încredere pentru verificarea certificatului serverului, în format PEM.</p>
+<h3 id="pre_shared_key">pre_shared_key</h3>
+<p>Autentificare cu o cheie prepartajată.</p>
+<p>Serverul este autentificat cu aceeași cheie.</p>
+<p>Trebuie setat exact unul dintre <code>pre_shared_key</code>, <code>username</code>, <code>client_certificate</code> sau <code>client_certificate_path</code> și <code>eap_tls</code>.</p>
+<h3 id="username">username</h3>
+<p>Numele de utilizator EAP-MSCHAPv2.</p>
+<h3 id="password">password</h3>
+<p>Parola EAP-MSCHAPv2.</p>
+<h3 id="client_certificate">client_certificate</h3>
+<p>Tabloul de linii ale lanțului de certificate client pentru autentificarea cu certificat IKEv2, în format PEM.</p>
+<h3 id="client_certificate_path">client_certificate_path</h3>
+<p>Calea către lanțul de certificate client pentru autentificarea cu certificat IKEv2, în format PEM.</p>
+<h3 id="client_key">client_key</h3>
+<p>Tabloul de linii ale cheii private a clientului pentru autentificarea cu certificat IKEv2, în format PEM.</p>
+<h3 id="client_key_path">client_key_path</h3>
+<p>Calea către cheia privată a clientului pentru autentificarea cu certificat IKEv2, în format PEM.</p>
+<h3 id="eap_tls">eap_tls</h3>
+<p>Autentificare cu EAP-TLS.</p>
+<p>Setați în <code>eap_tls</code> fie <code>client_certificate</code>, fie <code>client_certificate_path</code> și fie <code>client_key</code>, fie <code>client_key_path</code>.</p>
+<h4 id="identity">identity</h4>
+<p>Identitatea EAP.</p>
+<p>Implicit se folosește identitatea certificatului client.</p>
+<h4 id="server_name">server_name</h4>
+<p>Numele serverului pentru verificarea certificatului serverului TLS interior.</p>
+<p>Implicit se folosește <code>remote_id</code> sau <code>server</code>.</p>
+<h4 id="certificate-1">certificate</h4>
+<p>Tabloul de linii ale certificatelor CA de încredere pentru verificarea certificatului serverului TLS interior, în format PEM.</p>
+<p>Implicit se folosesc certificatele CA de încredere exterioare.</p>
+<h4 id="certificate_path-1">certificate_path</h4>
+<p>Calea către certificatele CA de încredere pentru verificarea certificatului serverului TLS interior, în format PEM.</p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p>Tabloul de linii ale lanțului de certificate client, în format PEM.</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p>Calea către lanțul de certificate client, în format PEM.</p>
+<h4 id="client_key-1">client_key</h4>
+<p>Tabloul de linii ale cheii private a clientului, în format PEM.</p>
+<h4 id="client_key_path-1">client_key_path</h4>
+<p>Calea către cheia privată a clientului, în format PEM.</p>
+<h3 id="ike_proposals">ike_proposals</h3>
+<p>Propuneri IKE SA în format strongSwan.</p>
+<p>Pentru omologii mai vechi, propunerile IKE și ESP acceptă <code>sha1</code> și <code>modp1024</code>. Propunerile IKE acceptă și <code>prfsha1</code>. Acești algoritmi sunt dezactivați implicit.</p>
+<p>Se exclude reciproc cu <code>post_quantum</code>.</p>
+<h3 id="esp_proposals">esp_proposals</h3>
+<p>Propuneri ESP (Child SA) în format strongSwan. Metodele de schimb de chei din aceste propuneri se aplică la reînnoirea cheilor unui Child SA.</p>
+<h3 id="post_quantum">post_quantum</h3>
+<p>Folosește ML-KEM ca schimb de chei suplimentar pentru IKE SA (<a href="https://datatracker.ietf.org/doc/html/rfc9370">RFC 9370</a>).</p>
+<table>
+<thead>
+<tr><th>Valoare</th><th>Comportament</th></tr>
+</thead>
+<tbody>
+<tr><td><code>preferred</code></td><td>Preferă schimbul de chei hibrid și permite schimbul de chei clasic.</td></tr>
+<tr><td><code>required</code></td><td>Necesită schimbul de chei hibrid.</td></tr>
+</tbody>
+</table>
+<p>Dezactivat implicit. Această setare nu modifică propunerile ESP.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Intervalul de inactivitate înainte de sondarea omologului. Implicit <code>2m</code>.</p>
+<h3 id="ike_lifetime">ike_lifetime</h3>
+<p>Durata maximă de viață a unui IKE SA. Implicit <code>4h</code>.</p>
+<h3 id="child_lifetime">child_lifetime</h3>
+<p>Durata maximă de viață a unui Child SA. Implicit <code>2h</code>.</p>
+<h3 id="system">system</h3>
+<p>Folosește interfața de sistem.</p>
+<p>Necesită privilegii și nu poate intra în conflict cu interfețele de sistem existente.</p>
+<p>Punctul final configurează adresele interfeței și MTU-ul, dar nu instalează
+rute sau setări DNS ale sistemului de operare.</p>
+<p>Dacă este dezactivat, sing-box folosește stiva de rețea internă.</p>
+<h3 id="name">name</h3>
+<p>Nume personalizat pentru interfața de sistem.</p>
+<p>Implicit se folosește un nume de interfață <code>ikev2</code> generat automat.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU-ul tunelului.</p>
+<p>Când este setat, este folosit chiar dacă o cale de 1500 de octeți nu îl poate transporta (de exemplu, pe legături cu cadre jumbo) și este redus doar când se detectează un MTU de cale mai mic.</p>
+<p>Implicit, se folosește cel mai mare MTU care încape într-o cale de 1500 de octeți, redus atunci când se detectează un MTU de cale mai mic.</p>
+<h3 id="on_demand">on_demand</h3>
+<p>Permite deconectarea punctului final atunci când este necesar.</p>
+<h2 id="câmpuri-udp-nat">Câmpuri UDP NAT</h2>
+<p>Consultați <a href="/ro/docs/configuration/shared/udp-nat/">Câmpuri UDP NAT</a> pentru detalii.</p>
+<h2 id="câmpuri-de-conectare">Câmpuri de conectare</h2>
+<p>Consultați <a href="/ro/docs/configuration/shared/dial/">Câmpuri de conectare</a> pentru detalii.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ro","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Client IKEv2","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/ikev2-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ro","slug":["configuration","endpoint","ikev2-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ro","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ro","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Client IKEv2 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ro/docs/configuration/endpoint/ikev2-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

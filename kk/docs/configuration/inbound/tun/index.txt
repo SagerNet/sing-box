@@ -1,0 +1,540 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/tun","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"kk","slug":["configuration","inbound","tun"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"kk","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","kk","docs","configuration","inbound","tun",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"kk","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T8d1b,<aside data-type="info" data-title="sing-box 1.15.0 нұсқасындағы өзгерістер">
+<ul>
+<li>➕ <a href="#multi_queue">multi_queue</a></li>
+<li>⏳ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0 нұсқасындағы өзгерістер">
+<ul>
+<li>➕ <a href="#include_mac_address">include_mac_address</a></li>
+<li>➕ <a href="#exclude_mac_address">exclude_mac_address</a></li>
+<li>➕ <a href="#dns_mode">dns_mode</a></li>
+<li>➕ <a href="#dns_address">dns_address</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+<li>➕ <a href="/kk/docs/configuration/shared/udp-nat/#udp_mapping">udp_mapping</a></li>
+<li>➕ <a href="/kk/docs/configuration/shared/udp-nat/#udp_filtering">udp_filtering</a></li>
+<li>➕ <a href="/kk/docs/configuration/shared/udp-nat/#udp_nat_max">udp_nat_max</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.3 нұсқасындағы өзгерістер">
+<ul>
+<li>⚠️ <a href="#strict_route">strict_route</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0 нұсқасындағы өзгерістер">
+<ul>
+<li>➕ <a href="#auto_redirect_reset_mark">auto_redirect_reset_mark</a></li>
+<li>➕ <a href="#auto_redirect_nfqueue">auto_redirect_nfqueue</a></li>
+<li>➕ <a href="#exclude_mptcp">exclude_mptcp</a></li>
+<li>➕ <a href="#auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 нұсқасындағы өзгерістер">
+<ul>
+<li>➕ <a href="#loopback_address">loopback_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0 нұсқасындағы өзгерістер">
+<ul>
+<li>🗑️ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#route_address_set">route_address_set</a></li>
+<li>⚠️ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.10.0 нұсқасындағы өзгерістер">
+<ul>
+<li>➕ <a href="#address">address</a></li>
+<li>⏳ <a href="#inet4_address">inet4_address</a></li>
+<li>⏳ <a href="#inet6_address">inet6_address</a></li>
+<li>➕ <a href="#route_address">route_address</a></li>
+<li>⏳ <a href="#inet4_route_address">inet4_route_address</a></li>
+<li>⏳ <a href="#inet6_route_address">inet6_route_address</a></li>
+<li>➕ <a href="#route_exclude_address">route_exclude_address</a></li>
+<li>⏳ <a href="#inet4_route_exclude_address">inet4_route_exclude_address</a></li>
+<li>⏳ <a href="#inet6_route_exclude_address">inet6_route_exclude_address</a></li>
+<li>➕ <a href="#iproute2_table_index">iproute2_table_index</a></li>
+<li>➕ <a href="#iproute2_rule_index">iproute2_rule_index</a></li>
+<li>➕ <a href="#auto_redirect">auto_redirect</a></li>
+<li>➕ <a href="#auto_redirect_input_mark">auto_redirect_input_mark</a></li>
+<li>➕ <a href="#auto_redirect_output_mark">auto_redirect_output_mark</a></li>
+<li>➕ <a href="#route_address_set">route_address_set</a></li>
+<li>➕ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.9.0 нұсқасындағы өзгерістер">
+<ul>
+<li>➕ <a href="#platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</a></li>
+<li>➕ <a href="#platformhttp_proxymatch_domain">platform.http_proxy.match_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0 нұсқасындағы өзгерістер">
+<ul>
+<li>➕ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="">
+<p>Тек Linux, Windows және macOS жүйелерінде қолдау көрсетіледі.</p>
+</aside>
+<h3 id="structure">Құрылым</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;tun&quot;,
+  &quot;tag&quot;: &quot;tun-in&quot;,
+  &quot;interface_name&quot;: &quot;tun0&quot;,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;address&quot;: [
+    &quot;172.18.0.1/30&quot;,
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;mtu&quot;: 9000,
+  &quot;dns_mode&quot;: &quot;hijack&quot;,
+  &quot;dns_address&quot;: [
+    &quot;172.18.0.2&quot;,
+    &quot;fdfe:dcba:9876::2&quot;
+  ],
+  &quot;auto_route&quot;: true,
+  &quot;iproute2_table_index&quot;: 2022,
+  &quot;iproute2_rule_index&quot;: 9000,
+  &quot;auto_redirect&quot;: true,
+  &quot;auto_redirect_input_mark&quot;: &quot;0x2023&quot;,
+  &quot;auto_redirect_output_mark&quot;: &quot;0x2024&quot;,
+  &quot;auto_redirect_reset_mark&quot;: &quot;0x2025&quot;,
+  &quot;auto_redirect_nfqueue&quot;: 100,
+  &quot;auto_redirect_iproute2_fallback_rule_index&quot;: 32768,
+  &quot;exclude_mptcp&quot;: false,
+  &quot;loopback_address&quot;: [
+    &quot;10.7.0.1&quot;
+  ],
+  &quot;strict_route&quot;: true,
+  &quot;route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;,
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;,
+    &quot;fc00::/7&quot;
+  ],
+  &quot;route_address_set&quot;: [
+    &quot;geoip-cloudflare&quot;
+  ],
+  &quot;route_exclude_address_set&quot;: [
+    &quot;geoip-cn&quot;
+  ],
+  &quot;endpoint_independent_nat&quot;: false,
+
+  ... // UDP NAT өрістері
+
+  &quot;multi_queue&quot;: false,
+  &quot;include_interface&quot;: [
+    &quot;lan0&quot;
+  ],
+  &quot;exclude_interface&quot;: [
+    &quot;lan1&quot;
+  ],
+  &quot;include_uid&quot;: [
+    0
+  ],
+  &quot;include_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;exclude_uid&quot;: [
+    1000
+  ],
+  &quot;exclude_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;include_android_user&quot;: [
+    0,
+    10
+  ],
+  &quot;include_package&quot;: [
+    &quot;com.android.chrome&quot;
+  ],
+  &quot;exclude_package&quot;: [
+    &quot;com.android.captiveportallogin&quot;
+  ],
+  &quot;include_mac_address&quot;: [
+    &quot;00:11:22:33:44:55&quot;
+  ],
+  &quot;exclude_mac_address&quot;: [
+    &quot;66:77:88:99:aa:bb&quot;
+  ],
+  &quot;platform&quot;: {
+    &quot;http_proxy&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 8080,
+      &quot;bypass_domain&quot;: [],
+      &quot;match_domain&quot;: []
+    }
+  },
+  // Ескірген
+  &quot;stack&quot;: &quot;system&quot;,
+  &quot;gso&quot;: false,
+  &quot;inet4_address&quot;: [
+    &quot;172.19.0.1/30&quot;
+  ],
+  &quot;inet6_address&quot;: [
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;inet4_route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;
+  ],
+  &quot;inet6_route_address&quot;: [
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;inet4_route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;
+  ],
+  &quot;inet6_route_exclude_address&quot;: [
+    &quot;fc00::/7&quot;
+  ]
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Мазмұн бір ғана элементтен тұрса, JSON массивінің [] белгісін жазбауға болады</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>Егер tun артықшылықсыз режимде жұмыс істесе, мекенжайлар мен MTU автоматты түрде бапталмайды; параметрлердің дұрыстығына көз жеткізіңіз.</p>
+</aside>
+<h3 id="fields">Өрістер</h3>
+<h4 id="interface_name">interface_name</h4>
+<p>Виртуалды құрылғы атауы; бос болса, автоматты түрде таңдалады.</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 нұсқасынан бастап"></aside>
+<aside data-type="info" data-title="">
+<p>Тек Linux жүйесінде қолдау көрсетіледі.</p>
+</aside>
+<p>tun интерфейсін көрсетілген желілік атаулар кеңістігінде жасау: <a href="/kk/docs/configuration/network-namespace/">желілік атаулар кеңістігінің</a> атауы, жолы немесе тегі.</p>
+<p>Орнатылғанда <code>auto_route</code> және <code>auto_redirect</code> атаулар кеңістігінің ішінде жұмыс істейді, ал атаулар кеңістігі ағымдағы пайдаланушыға тиесілі болса, root артықшылығы қажет емес.</p>
+<p><code>platform</code> өрісімен үйлеспейді.</p>
+<h4 id="address">address</h4>
+<p>tun интерфейсіне арналған IPv4 және IPv6 префиксі.</p>
+<h4 id="inet4_address">inet4_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 нұсқасында ескірді">
+<p><code>inet4_address</code> <code>address</code> өрісіне біріктірілді және sing-box 1.12.0 нұсқасында жойылады.</p>
+</aside>
+<p>tun интерфейсіне арналған IPv4 префиксі.</p>
+<h4 id="inet6_address">inet6_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 нұсқасында ескірді">
+<p><code>inet6_address</code> <code>address</code> өрісіне біріктірілді және sing-box 1.12.0 нұсқасында жойылады.</p>
+</aside>
+<p>tun интерфейсіне арналған IPv6 префиксі.</p>
+<h4 id="mtu">mtu</h4>
+<p>Максималды тасымалдау бірлігі (MTU).</p>
+<h4 id="dns_mode">dns_mode</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 нұсқасынан бастап"></aside>
+<p>TUN интерфейсінде DNS қалай өңделетіні.</p>
+<table>
+<thead>
+<tr><th>Режим</th><th>Сипаттама</th></tr>
+</thead>
+<tbody>
+<tr><td><code>disabled</code></td><td>Жүйелік DNS баптамайды және DNS трафигін ұстап қалмайды.</td></tr>
+<tr><td><code>native</code></td><td>Мүмкін болғанда платформаның жүйелік интерфейс DNS-ін орнатады: Windows және Apple платформаларында интерфейс бойынша DNS, Linux жүйесінде <code>systemd-resolved</code> интерфейс DNS-і.</td></tr>
+<tr><td><code>hijack</code></td><td><code>native</code> сияқты, бірақ төменде сипатталған 53-портты қосымша ұстап қалумен.</td></tr>
+</tbody>
+</table>
+<p><a href="#auto_route"><code>auto_route</code></a> қосулы кезде әдепкі бойынша <code>hijack</code>, әйтпесе <code>disabled</code> қолданылады.</p>
+<p><code>hijack</code> режимі <code>native</code> үстіне мынаны қосады:</p>
+<p><em>Linux жүйесінде</em>: Хосттың өзі өз интерфейстеріндегі мекенжайларға (мысалы, <code>127.0.0.53</code> немесе хосттың LAN жағындағы IP) жіберген DNS ұстап қалынбайды.</p>
+<ul>
+<li><code>auto_redirect</code> болмағанда, тікелей қосылған ішкі желілерге баратын 53-порт трафигі де TUN арқылы маршрутталады. Басқа құрылғылар хост интерфейстеріндегі мекенжайларға (мысалы, шлюздің LAN жағындағы IP-ін DNS сервері ретінде пайдаланатын LAN клиенттері) жіберген DNS ұстап қалынбайды.</li>
+<li><code>auto_redirect</code> қосулы кезде, басқа құрылғылар хост интерфейстеріндегі мекенжайларға жіберген DNS-ті қоса алғанда, 53-порт трафигі <a href="#dns_address"><code>dns_address</code></a> мекенжайына қайта бағытталады.</li>
+</ul>
+<p><em><a href="#strict_route"><code>strict_route</code></a> қосулы Windows жүйесінде</em>: TUN-нан басқа интерфейстер арқылы өтетін 53-порт трафигі бұғатталады.</p>
+<h4 id="dns_address">dns_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 нұсқасынан бастап"></aside>
+<p><a href="#dns_mode"><code>dns_mode</code></a> пайдаланатын DNS сервер мекенжайларының тізімі.</p>
+<p>Орнатылмаған кезде <a href="#address"><code>address</code></a> ішіндегі бірінші IPv4 және IPv6 жазбасынан кейінгі мекенжай пайдаланылады, ал оған жасалған қосылымдар <a href="/kk/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a> маршрут әрекеті ретінде өңделеді.</p>
+<p>Орнатылған кезде осы мекенжайларға баратын DNS трафигін өңдеу үшін <a href="/kk/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a> маршрут ережесін баптаңыз.</p>
+<h4 id="gso">gso</h4>
+<aside data-type="error" data-title="sing-box 1.11.0 нұсқасында ескірді">
+<p>GSO мөлдір прокси сценарийлерінде ешқандай артықшылық бермейді, ескірген, бұдан былай жұмыс істемейді және sing-box 1.12.0 нұсқасында жойылады.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Тек <code>auto_route</code> қосулы Linux жүйесінде қолдау көрсетіледі.</p>
+</aside>
+<p>Жалпы сегменттеу жүктемесін түсіруді (GSO) қосу.</p>
+<h4 id="auto_route">auto_route</h4>
+<p>Әдепкі маршрутты Tun интерфейсіне орнату.</p>
+<aside data-type="info" data-title="">
+<p>Трафик тұйықталуын болдырмау үшін <code>route.auto_detect_interface</code>, <code>route.default_interface</code> немесе <code>outbound.bind_interface</code> орнатыңыз.</p>
+</aside>
+<aside data-type="info" data-title="Android VPN-мен бірге пайдалану">
+<p>Әдепкі бойынша VPN tun-нан жоғары басымдыққа ие. tun трафигі VPN арқылы өтуі үшін <code>route.override_android_vpn</code> қосыңыз.</p>
+</aside>
+<aside data-type="info" data-title="auto_redirect параметрін де қосыңыз">
+<p>Linux жүйесінде <code>auto_redirect</code> әрқашан ұсынылады: ол жақсырақ маршруттауды, жоғарырақ өнімділікті (tproxy-ден жоғары) қамтамасыз етеді және TUN мен Docker көпір желілері арасындағы қайшылықтарды болдырмайды.</p>
+</aside>
+<h4 id="iproute2_table_index">iproute2_table_index</h4>
+<p><code>auto_route</code> жасайтын Linux iproute2 кесте индексі.</p>
+<p>Әдепкі бойынша <code>2022</code> қолданылады.</p>
+<h4 id="iproute2_rule_index">iproute2_rule_index</h4>
+<p><code>auto_route</code> жасайтын Linux iproute2 ережелерінің бастапқы индексі.</p>
+<p>Әдепкі бойынша <code>9000</code> қолданылады.</p>
+<h4 id="auto_redirect">auto_redirect</h4>
+<aside data-type="info" data-title="">
+<p>Тек <code>auto_route</code> қосулы Linux жүйесінде қолдау көрсетіледі.</p>
+</aside>
+<p>nftables пайдаланып TUN маршруттауын және өнімділігін жақсарту.</p>
+<p>Linux жүйесінде <code>auto_redirect</code> әрқашан ұсынылады: ол жақсырақ маршруттауды, жоғарырақ өнімділікті (tproxy-ден жоғары) қамтамасыз етеді және TUN мен Docker көпір желілері арасындағы қайшылықтарды болдырмайды.</p>
+<p>Алдын ала сәйкестендіру ядрода nfqueue қолдауын (<code>nfnetlink_queue</code>) қажет етеді.</p>
+<p><code>auto_redirect</code> Android жүйесінде графикалық клиенттің root қызметі немесе root қабығы арқылы бағытталған трафикті (кіру нүктесі, қайталағыш) қоса алғанда толық қолдалады.</p>
+<p><code>auto_redirect</code> сондай-ақ OpenWrt fw4 кестесіне үйлесімділік ережелерін автоматты түрде енгізеді, яғни маршрутизаторларда қосымша баптаусыз жұмыс істейді.</p>
+<p><code>route.default_mark</code> және <code>[dialOptions].routing_mark</code> өрістерімен үйлеспейді.</p>
+<h4 id="auto_redirect_input_mark">auto_redirect_input_mark</h4>
+<p><code>auto_redirect</code> пайдаланатын қосылым кіріс белгісі.</p>
+<p>Әдепкі бойынша <code>0x2023</code> қолданылады (Android жүйесінде <code>0x400000</code>).</p>
+<h4 id="auto_redirect_output_mark">auto_redirect_output_mark</h4>
+<p><code>auto_redirect</code> пайдаланатын қосылым шығыс белгісі.</p>
+<p>Әдепкі бойынша <code>0x2024</code> қолданылады (Android жүйесінде <code>0x200000</code>).</p>
+<h4 id="auto_redirect_reset_mark">auto_redirect_reset_mark</h4>
+<p><code>auto_redirect</code> алдын ала сәйкестендіруі пайдаланатын қосылымды қалпына келтіру белгісі.</p>
+<p>Әдепкі бойынша <code>0x2025</code> қолданылады (Android жүйесінде <code>0x600000</code>).</p>
+<h4 id="auto_redirect_nfqueue">auto_redirect_nfqueue</h4>
+<p><code>auto_redirect</code> алдын ала сәйкестендіруі пайдаланатын NFQueue нөмірі.</p>
+<p>Әдепкі бойынша <code>100</code> қолданылады.</p>
+<h4 id="auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</h4>
+<p><code>auto_redirect</code> жасайтын Linux iproute2 қосалқы ереже индексі.</p>
+<p>Бұл ереже жүйелік әдепкі ережелерден кейін (32766: main, 32767: default) тексеріліп, жүйелік кестелерде маршрут табылмағанда ғана трафикті sing-box кестесіне бағыттайды.</p>
+<p>Әдепкі бойынша <code>32768</code> қолданылады.</p>
+<h4 id="exclude_mptcp">exclude_mptcp</h4>
+<aside data-type="info" data-title="">
+<p>Тек nftables бар Linux жүйесінде қолдау көрсетіледі және <code>auto_route</code> мен <code>auto_redirect</code> қосулы болуын қажет етеді.</p>
+</aside>
+<p>Протокол шектеулеріне байланысты MPTCP трафигін мөлдір проксилеу мүмкін емес.</p>
+<p>Мұндай трафикті әдетте Apple жүйелері жасайды.</p>
+<p>Қосылған кезде MPTCP қосылымдары sing-box-ты айналып өтіп тікелей қосылады, әйтпесе қателерді болдырмау үшін әдепкі бойынша қабылданбайды.</p>
+<h4 id="loopback_address">loopback_address</h4>
+<p>Кері ілмек (loopback) мекенжайлары көрсетілген мекенжайға жасалған TCP қосылымдарын бастапқы мекенжайға қосады.</p>
+<p>Параметр мәнін <code>10.7.0.1</code> етіп орнату SideStore/StosVPN сияқты мінез-құлық береді.</p>
+<p><code>auto_redirect</code> қосулы кезде шлюз ретінде LAN құрылғылары (тек жергілікті ғана емес) үшін де дәл осындай мінез-құлыққа қол жеткізуге болады.</p>
+<h4 id="strict_route">strict_route</h4>
+<p><code>auto_route</code> қосулы кезде қатаң маршруттау ережелерін қолдану:</p>
+<p><em>Linux жүйесінде</em>:</p>
+<ul>
+<li>Қолдау көрсетілмейтін желілерді қолжетімсіз ету.</li>
+<li>Тарихи себептерге байланысты <code>strict_route</code> да, <code>auto_redirect</code> те қосулы болмағанда, барлық ICMP трафигі TUN арқылы өтпейді.</li>
+<li><code>auto_redirect</code> қосулы кезде <code>strict_route</code> <code>SO_BINDTODEVICE</code> трафигіне де әсер етеді:
+<ul>
+<li>Қосулы: <code>SO_BINDTODEVICE</code> трафигі sing-box арқылы бағытталады.</li>
+<li>Өшірулі: <code>SO_BINDTODEVICE</code> трафигі sing-box-ты айналып өтеді.</li>
+</ul>
+</li>
+</ul>
+<p><em>Windows жүйесінде</em>:</p>
+<ul>
+<li>Қолдау көрсетілмейтін желілерді қолжетімсіз ету.</li>
+<li>Windows жүйесінің <a href="https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd197552%28v%3Dws.10%29">көп интерфейсті кәдімгі DNS шешу мінез-құлқынан</a> туындайтын DNS ағып кетуін болдырмау.</li>
+</ul>
+<p>Кейбір жағдайларда кейбір Windows қолданбаларының (мысалы, VirtualBox) дұрыс жұмыс істеуіне кедергі келтіруі мүмкін.</p>
+<h4 id="route_address">route_address</h4>
+<p><code>auto_route</code> қосулы кезде әдепкі маршруттың орнына теңшелетін маршруттарды пайдалану.</p>
+<h4 id="inet4_route_address">inet4_route_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 нұсқасында ескірді">
+<p><code>inet4_route_address</code> ескірген және sing-box 1.12.0 нұсқасында жойылады; оның орнына <a href="#route_address">route_address</a> пайдаланыңыз.</p>
+</aside>
+<p><code>auto_route</code> қосулы кезде әдепкі маршруттың орнына теңшелетін маршруттарды пайдалану.</p>
+<h4 id="inet6_route_address">inet6_route_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 нұсқасында ескірді">
+<p><code>inet6_route_address</code> ескірген және sing-box 1.12.0 нұсқасында жойылады; оның орнына <a href="#route_address">route_address</a> пайдаланыңыз.</p>
+</aside>
+<p><code>auto_route</code> қосулы кезде әдепкі маршруттың орнына теңшелетін маршруттарды пайдалану.</p>
+<h4 id="route_exclude_address">route_exclude_address</h4>
+<p><code>auto_route</code> қосулы кезде теңшелетін маршруттарды алып тастау.</p>
+<h4 id="inet4_route_exclude_address">inet4_route_exclude_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 нұсқасында ескірді">
+<p><code>inet4_route_exclude_address</code> ескірген және sing-box 1.12.0 нұсқасында жойылады; оның орнына <a href="#route_exclude_address">route_exclude_address</a> пайдаланыңыз.</p>
+</aside>
+<p><code>auto_route</code> қосулы кезде теңшелетін маршруттарды алып тастау.</p>
+<h4 id="inet6_route_exclude_address">inet6_route_exclude_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 нұсқасында ескірді">
+<p><code>inet6_route_exclude_address</code> ескірген және sing-box 1.12.0 нұсқасында жойылады; оның орнына <a href="#route_exclude_address">route_exclude_address</a> пайдаланыңыз.</p>
+</aside>
+<p><code>auto_route</code> қосулы кезде теңшелетін маршруттарды алып тастау.</p>
+<h4 id="route_address_set">route_address_set</h4>
+<section>
+<section data-tab="auto_redirect қосулы кезде">
+<aside data-type="info" data-title="">
+<p>Тек Linux жүйесінде қолдау көрсетіледі және <code>auto_route</code> мен <code>auto_redirect</code> қосулы болуын қажет етеді.</p>
+</aside>
+<p>Алдын ала сәйкестендіру кезінде көрсетілген ережелер жинағындағы мақсатты IP CIDR ережелерін сәйкестендіру.
+Сәйкес келмеген трафик sing-box маршруттарын айналып өтеді.</p>
+<p><code>route.default_mark</code> және <code>[dialOptions].routing_mark</code> өрістерімен үйлеспейді.</p>
+</section>
+<section data-tab="auto_redirect өшірулі кезде">
+<p>Көрсетілген ережелер жинағындағы мақсатты IP CIDR ережелерін маршруттарға қосу (<code>route_address</code> өрісіне қосуға баламалы).
+Сәйкес келмеген трафик sing-box маршруттарын айналып өтеді.</p>
+<p>Ол көптеген маршруттарды өңдей алмайтындықтан <strong>Android және Apple графикалық клиенттерінде жұмыс істемейтінін</strong>, бірақ барлық командалық жол клиенттерінде және Linux пен Windows графикалық клиенттерінде қалыпты жұмыс істейтінін ескеріңіз.</p>
+</section>
+</section>
+<h4 id="route_exclude_address_set">route_exclude_address_set</h4>
+<section>
+<section data-tab="auto_redirect қосулы кезде">
+<aside data-type="info" data-title="">
+<p>Тек Linux жүйесінде қолдау көрсетіледі және <code>auto_route</code> мен <code>auto_redirect</code> қосулы болуын қажет етеді.</p>
+</aside>
+<p>Алдын ала сәйкестендіру кезінде көрсетілген ережелер жинағындағы мақсатты IP CIDR ережелерін сәйкестендіру.
+Сәйкес келген трафик sing-box маршруттарын айналып өтеді.</p>
+</section>
+<section data-tab="auto_redirect өшірулі кезде">
+<p>Көрсетілген ережелер жинағындағы мақсатты IP CIDR ережелерін маршруттарға қосу (<code>route_exclude_address</code> өрісіне қосуға баламалы).
+Сәйкес келген трафик sing-box маршруттарын айналып өтеді.</p>
+<p>Ол көптеген маршруттарды өңдей алмайтындықтан <strong>Android және Apple графикалық клиенттерінде жұмыс істемейтінін</strong>, бірақ барлық командалық жол клиенттерінде және Linux пен Windows графикалық клиенттерінде қалыпты жұмыс істейтінін ескеріңіз.</p>
+</section>
+</section>
+<h4 id="endpoint_independent_nat">endpoint_independent_nat</h4>
+<p>Бұл параметрдің ешқандай әсері жоқ және оны конфигурациядан алып тастауға болады.</p>
+<p>sing-box 1.14.0 нұсқасынан бастап сәйкестендіру және сүзгілеу мінез-құлқын теңшеу үшін <a href="/kk/docs/configuration/shared/udp-nat/">UDP NAT өрістерін</a> пайдаланыңыз.</p>
+<h4 id="stack">stack</h4>
+<aside data-type="error" data-title="sing-box 1.15.0 нұсқасында ескірді">
+<p><code>stack</code> ескірген және sing-box 1.17.0 нұсқасында жойылады.
+sing-tun жүйесінің өз TCP/IP стегін пайдалану үшін <code>stack</code> параметрін алып тастаңыз.
+Қараңыз: <a href="/kk/docs/migration/#migrate-tun-stack">Көшіру</a>.</p>
+</aside>
+<aside data-type="info" data-title="sing-box 1.15.0 нұсқасындағы өзгерістер">
+<p>1.15.0 нұсқасынан бастап sing-tun ең жоғары өнімділік, энергия тиімділігі және жадты пайдалану бойынша алдыңғы барлық іске асырулардан айтарлықтай асып түсетін өз TCP/IP стегін пайдаланады.</p>
+<p>⚠️ <code>with_gvisor</code> <a href="/kk/docs/installation/build-from-source/#build-tags">құрастыру тегі</a> енді әдепкі бойынша қосылмайды; онсыз <code>gvisor</code> немесе <code>mixed</code> баптау ескіру туралы ескерту тудырып, sing-tun жүйесінің өз TCP/IP стегіне қайта оралады.</p>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0 нұсқасындағы өзгерістер">
+<p>🗑️ Ескі LWIP стегі ескіріп, жойылды.</p>
+</aside>
+<p>TCP/IP стегі.</p>
+<table>
+<thead>
+<tr><th>Стек</th><th>Сипаттама</th></tr>
+</thead>
+<tbody>
+<tr><td><code>system</code></td><td>Жүйелік желі стегін пайдаланып L3-тен L4-ке аудару</td></tr>
+<tr><td><code>gvisor</code></td><td><a href="https://github.com/google/gvisor">gVisor</a> виртуалды желі стегін пайдаланып L3-тен L4-ке аудару</td></tr>
+<tr><td><code>mixed</code></td><td>Аралас <code>system</code> TCP стегі және <code>gvisor</code> UDP стегі</td></tr>
+</tbody>
+</table>
+<h4 id="multi_queue">multi_queue</h4>
+<aside data-type="info" data-title="">
+<p>Тек Linux жүйесінде қолдау көрсетіледі және sing-tun жүйесінің өз TCP/IP стегін қажет етеді.</p>
+</aside>
+<p>Өткізу қабілетін CPU ядроларының санына қарай масштабтауға мүмкіндік беретін <code>IFF_MULTI_QUEUE</code> негізіндегі көп кезекті қолдауды қосу.</p>
+<h4 id="include_interface">include_interface</h4>
+<aside data-type="info" data-title="">
+<p>Интерфейс ережелері тек Linux жүйесінде қолдау көрсетіледі және auto_route қажет етеді.</p>
+</aside>
+<p>Маршруттағы интерфейстерді шектеу. Әдепкі бойынша шектелмейді.</p>
+<p><code>exclude_interface</code> өрісімен үйлеспейді.</p>
+<h4 id="exclude_interface">exclude_interface</h4>
+<aside data-type="warn" data-title="">
+<p><code>strict_route</code> қосулы кезде алынып тасталған интерфейстерге қайтатын трафик автоматты түрде алынып тасталмайды, сондықтан оларды да қосыңыз (мысалы: <code>br-lan</code> және <code>pppoe-wan</code>).</p>
+</aside>
+<p>Маршруттағы интерфейстерді алып тастау.</p>
+<p><code>include_interface</code> өрісімен үйлеспейді.</p>
+<h4 id="include_uid">include_uid</h4>
+<aside data-type="info" data-title="">
+<p>UID ережелері тек Linux жүйесінде қолдау көрсетіледі және auto_route қажет етеді.</p>
+</aside>
+<p>Маршруттағы пайдаланушыларды шектеу. Әдепкі бойынша шектелмейді.</p>
+<h4 id="include_uid_range">include_uid_range</h4>
+<p>Маршруттағы пайдаланушыларды ауқым бойынша шектеу.</p>
+<h4 id="exclude_uid">exclude_uid</h4>
+<p>Маршруттағы пайдаланушыларды алып тастау.</p>
+<h4 id="exclude_uid_range">exclude_uid_range</h4>
+<p>Маршруттағы пайдаланушыларды ауқым бойынша алып тастау.</p>
+<h4 id="include_android_user">include_android_user</h4>
+<aside data-type="info" data-title="">
+<p>Android пайдаланушы және пакет ережелері тек Android жүйесінде қолдау көрсетіледі және auto_route қажет етеді.</p>
+</aside>
+<p>Маршруттағы Android пайдаланушыларын шектеу.</p>
+<table>
+<thead>
+<tr><th>Негізгі пайдаланушы</th><th>ID</th></tr>
+</thead>
+<tbody>
+<tr><td>Негізгі</td><td>0</td></tr>
+<tr><td>Жұмыс профилі</td><td>10</td></tr>
+</tbody>
+</table>
+<h4 id="include_package">include_package</h4>
+<p>Маршруттағы Android пакеттерін шектеу.</p>
+<h4 id="exclude_package">exclude_package</h4>
+<p>Маршруттағы Android пакеттерін алып тастау.</p>
+<h4 id="include_mac_address">include_mac_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 нұсқасынан бастап"></aside>
+<aside data-type="info" data-title="">
+<p>Тек <code>auto_route</code> және <code>auto_redirect</code> қосулы Linux жүйесінде қолдау көрсетіледі.</p>
+</aside>
+<p>Маршруттағы MAC мекенжайларын шектеу. Әдепкі бойынша шектелмейді.</p>
+<p><code>exclude_mac_address</code> өрісімен үйлеспейді.</p>
+<h4 id="exclude_mac_address">exclude_mac_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 нұсқасынан бастап"></aside>
+<aside data-type="info" data-title="">
+<p>Тек <code>auto_route</code> және <code>auto_redirect</code> қосулы Linux жүйесінде қолдау көрсетіледі.</p>
+</aside>
+<p>Маршруттағы MAC мекенжайларын алып тастау.</p>
+<p><code>include_mac_address</code> өрісімен үйлеспейді.</p>
+<h4 id="platform">platform</h4>
+<p>Клиент қолданбалары ұсынатын платформаға тән параметрлер.</p>
+<h4 id="platformhttp_proxy">platform.http_proxy</h4>
+<p>Жүйелік HTTP прокси параметрлері.</p>
+<h4 id="platformhttp_proxyenabled">platform.http_proxy.enabled</h4>
+<p>Жүйелік HTTP проксиін қосу.</p>
+<h4 id="platformhttp_proxyserver">platform.http_proxy.server</h4>
+<p><strong>Міндетті</strong></p>
+<p>HTTP прокси серверінің мекенжайы.</p>
+<h4 id="platformhttp_proxyserver_port">platform.http_proxy.server_port</h4>
+<p><strong>Міндетті</strong></p>
+<p>HTTP прокси серверінің порты.</p>
+<h4 id="platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</h4>
+<aside data-type="info" data-title="">
+<p>Apple платформаларында <code>bypass_domain</code> элементтері хост атауының <strong>жұрнақтарымен (suffixes)</strong> сәйкестендіріледі.</p>
+</aside>
+<p>HTTP проксиін айналып өтетін хост атаулары.</p>
+<h4 id="platformhttp_proxymatch_domain">platform.http_proxy.match_domain</h4>
+<aside data-type="info" data-title="">
+<p>Тек Apple платформаларындағы графикалық клиенттерде қолдау көрсетіледі.</p>
+</aside>
+<p>HTTP проксиін пайдаланатын хост атаулары.</p>
+<h3 id="udp-nat-fields">UDP NAT өрістері</h3>
+<p>Толығырақ: <a href="/kk/docs/configuration/shared/udp-nat/">UDP NAT өрістері</a>.</p>
+14:["$","$L23",null,{"lang":"kk","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Tun","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Tun · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/kk/docs/configuration/inbound/tun/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

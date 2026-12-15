@@ -1,0 +1,432 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openconnect","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ur","slug":["configuration","endpoint","openconnect"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ur","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ur","docs","configuration","endpoint","openconnect",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ur","dir":"rtl","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T778b,<aside data-type="info" data-title="sing-box 1.14.0 سے"></aside>
+<aside data-type="info" data-title="sing-box 1.15.0 میں تبدیلیاں">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<p><strong>صرف کلائنٹ</strong></p>
+<h2 id="structure">ساخت</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openconnect&quot;,
+  &quot;tag&quot;: &quot;oc-client&quot;,
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+
+  ... // UDP NAT فیلڈز
+
+  &quot;server&quot;: &quot;vpn.example.com&quot;,
+  &quot;flavor&quot;: &quot;anyconnect&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_group&quot;: &quot;&quot;,
+  &quot;cookie&quot;: &quot;&quot;,
+  &quot;token&quot;: {
+    &quot;mode&quot;: &quot;&quot;,
+    &quot;secret&quot;: &quot;&quot;,
+    &quot;secret_path&quot;: &quot;&quot;,
+    &quot;pin&quot;: &quot;&quot;,
+    &quot;password&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;counter&quot;: 0
+  },
+  &quot;reported_os&quot;: &quot;&quot;,
+  &quot;user_agent&quot;: &quot;&quot;,
+  &quot;version&quot;: &quot;&quot;,
+  &quot;local_hostname&quot;: &quot;&quot;,
+  &quot;mobile&quot;: {
+    &quot;platform_version&quot;: &quot;&quot;,
+    &quot;device_type&quot;: &quot;&quot;,
+    &quot;device_unique_id&quot;: &quot;&quot;
+  },
+  &quot;csd&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;hip&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;tncc&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;user_agent&quot;: &quot;&quot;,
+    &quot;machine_identification_enabled&quot;: false,
+    &quot;certificates&quot;: [
+      {
+        &quot;certificate&quot;: [],
+        &quot;certificate_path&quot;: &quot;&quot;
+      }
+    ]
+  },
+  &quot;fortinet_host_check&quot;: {
+    &quot;hostcheck&quot;: &quot;&quot;,
+    &quot;check_virtual_desktop&quot;: &quot;&quot;
+  },
+  &quot;no_udp&quot;: false,
+  &quot;dtls_local_port&quot;: 0,
+  &quot;compression_disabled&quot;: false,
+  &quot;compression_mode&quot;: &quot;&quot;,
+  &quot;ipv6_disabled&quot;: false,
+  &quot;http_keepalive_disabled&quot;: false,
+  &quot;xml_post_disabled&quot;: false,
+  &quot;external_auth_disabled&quot;: false,
+  &quot;password_authentication_disabled&quot;: false,
+  &quot;tcp_keep_alive_enabled&quot;: false,
+  &quot;pfs&quot;: false,
+  &quot;mtu&quot;: 0,
+  &quot;base_mtu&quot;: 0,
+  &quot;dpd_interval&quot;: &quot;&quot;,
+  &quot;reconnect_timeout&quot;: &quot;&quot;,
+  &quot;trojan_interval&quot;: &quot;&quot;,
+  &quot;queue_length&quot;: 0,
+  &quot;allow_insecure_crypto&quot;: false,
+  &quot;tls&quot;: {
+    &quot;insecure&quot;: false,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;system_trust_disabled&quot;: false,
+    &quot;certificate_authority&quot;: [],
+    &quot;certificate_authority_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;client_key_password&quot;: &quot;&quot;,
+    &quot;mca_certificate&quot;: [],
+    &quot;mca_certificate_path&quot;: &quot;&quot;,
+    &quot;mca_key&quot;: [],
+    &quot;mca_key_path&quot;: &quot;&quot;,
+    &quot;mca_key_password&quot;: &quot;&quot;
+  },
+  &quot;form_entries&quot;: [
+    {
+      &quot;form_id&quot;: &quot;&quot;,
+      &quot;submission_key&quot;: &quot;&quot;,
+      &quot;name&quot;: &quot;&quot;,
+      &quot;value&quot;: &quot;&quot;,
+      &quot;promote&quot;: false
+    }
+  ],
+  &quot;on_demand&quot;: false,
+
+  ... // ڈائل فیلڈز
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>اگر صرف ایک آئٹم ہو تو آپ JSON ایرے کے مربع بریکٹ <code>[]</code> چھوڑ سکتے ہیں۔</p>
+</aside>
+<h2 id="fields">فیلڈز</h2>
+<h3 id="system">system</h3>
+<p>سسٹم انٹرفیس استعمال کریں۔</p>
+<p>خصوصی اختیارات درکار ہیں اور موجودہ سسٹم انٹرفیسز سے تصادم نہیں ہو سکتا۔</p>
+<p>غیر فعال ہونے پر sing-box اندرونی نیٹ ورک اسٹیک استعمال کرتا ہے۔</p>
+<h3 id="name">name</h3>
+<p>سسٹم انٹرفیس کے لیے کسٹم انٹرفیس نام۔</p>
+<p>ڈیفالٹ طور پر خودکار طور پر تیار کردہ <code>oc</code> انٹرفیس نام استعمال ہوتا ہے۔</p>
+<h3 id="server">server</h3>
+<p><strong>لازمی</strong></p>
+<p>OpenConnect VPN سرور HTTPS URL۔</p>
+<p>اگر چھوڑ دیا جائے تو <code>https://</code> اسکیم شامل کر دی جاتی ہے۔ URL صارف کی معلومات، کیوریز اور فریگمنٹس کی حمایت نہیں کی جاتی۔</p>
+<h3 id="flavor">flavor</h3>
+<p>OpenConnect پروٹوکول فلیور، <code>anyconnect</code>، <code>gp</code>، <code>fortinet</code>، <code>f5</code>، <code>pulse</code> یا <code>nc</code> میں سے کوئی ایک۔</p>
+<p>ڈیفالٹ طور پر <code>anyconnect</code> استعمال ہوتا ہے۔</p>
+<h3 id="username">username</h3>
+<p>مطابقت رکھنے والے توثیقی فارم فیلڈز کو پُر کرنے کے لیے استعمال ہونے والا صارف نام۔</p>
+<h3 id="password">password</h3>
+<p>مطابقت رکھنے والے توثیقی فارم فیلڈز کو پُر کرنے کے لیے استعمال ہونے والا پاس ورڈ۔</p>
+<h3 id="auth_group">auth_group</h3>
+<p>منتخب فلیور کی جانب سے حمایت یافتہ ہونے پر مطابقت رکھنے والے گروپ، ریئلم، ڈومین یا گیٹ وے کے انتخاب کو پہلے سے منتخب کرنے کے لیے استعمال ہونے والا توثیقی گروپ۔</p>
+<h3 id="cookie">cookie</h3>
+<p>پہلے اسناد کا مطالبہ کیے بغیر منسلک ہونے کے لیے استعمال ہونے والا موجودہ توثیقی سیشن۔</p>
+<p>قبول کردہ فارمیٹ <code>flavor</code> پر منحصر ہے:</p>
+<ul>
+<li><code>anyconnect</code>: ایک <code>webvpn</code> قدر، یا <code>webvpn</code> پر مشتمل سیمی کولن سے جدا کردہ کوکی فہرست۔</li>
+<li><code>gp</code>: GlobalProtect توثیق کی جانب سے واپس کی گئی مکمل توثیق شدہ کیوری اسٹرنگ۔</li>
+<li><code>nc</code>: ایک <code>DSID</code> قدر، یا <code>DSID</code> پر مشتمل سیمی کولن سے جدا کردہ کوکی فہرست۔</li>
+<li><code>pulse</code>: خام Pulse توثیقی کوکی قدر۔</li>
+<li><code>f5</code>: ایک <code>MRHSession</code> قدر، یا <code>MRHSession</code> اور اختیاری طور پر <code>F5_ST</code> پر مشتمل سیمی کولن سے جدا کردہ کوکی فہرست۔</li>
+<li><code>fortinet</code>: ایک <code>SVPNCOOKIE</code> قدر، یا <code>SVPNCOOKIE</code> پر مشتمل سیمی کولن سے جدا کردہ کوکی فہرست۔</li>
+</ul>
+<p>اگر سرور فراہم کردہ سیشن کو مسترد کر دے تو معمول کی توثیق کی کوشش کی جاتی ہے۔</p>
+<h3 id="token">token</h3>
+<p>مطابقت رکھنے والے ٹوکن فیلڈز یا HTTP Bearer توثیق کا خودکار جواب دینے کے لیے ٹوکن کنفیگریشن۔</p>
+<p><code>token.secret</code> یا <code>token.secret_path</code> میں سے ایک لازمی ہے۔</p>
+<h3 id="tokenmode">token.mode</h3>
+<p><strong>لازمی</strong></p>
+<p>ٹوکن موڈ، ان میں سے کوئی ایک:</p>
+<ul>
+<li><code>totp</code>: وقت پر مبنی ون ٹائم پاس ورڈ۔</li>
+<li><code>hotp</code>: HMAC پر مبنی ون ٹائم پاس ورڈ۔</li>
+<li><code>stoken</code>: RSA SecurID سافٹ ویئر ٹوکن۔</li>
+<li><code>oidc</code>: HTTP Bearer توثیق کے لیے استعمال ہونے والا OIDC ایکسیس ٹوکن۔</li>
+</ul>
+<h3 id="tokensecret">token.secret</h3>
+<p>سافٹ ویئر ٹوکن سیکرٹ۔</p>
+<p><code>totp</code> اور <code>hotp</code> کے لیے، یہ Base32 سیکرٹ، <code>base32:</code> پریفکس والا سیکرٹ، یا مماثل قسم کا <code>otpauth://</code> URI ہو سکتا ہے۔</p>
+<p><code>stoken</code> کے لیے، یہ انکوڈ شدہ RSA SecurID CTF ٹوکن مواد ہے۔</p>
+<p><code>oidc</code> کے لیے، یہ ایکسیس ٹوکن کی قدر ہے۔</p>
+<p><code>token.secret_path</code> کے ساتھ متصادم۔</p>
+<h3 id="tokensecret_path">token.secret_path</h3>
+<p>سافٹ ویئر ٹوکن سیکرٹ یا OIDC ایکسیس ٹوکن کا پاتھ۔</p>
+<p><code>token.secret</code> کے ساتھ متصادم۔</p>
+<h3 id="tokenpin">token.pin</h3>
+<p><code>stoken</code> موڈ کے لیے RSA SecurID PIN۔</p>
+<h3 id="tokenpassword">token.password</h3>
+<p><code>stoken</code> موڈ میں پاس ورڈ سے محفوظ RSA SecurID ٹوکن کو ڈیکرپٹ کرنے کا پاس ورڈ۔</p>
+<h3 id="tokendevice_id">token.device_id</h3>
+<p><code>stoken</code> موڈ میں ڈیوائس سے منسلک RSA SecurID ٹوکن کو ڈیکرپٹ کرنے کی ڈیوائس ID۔</p>
+<h3 id="tokencounter">token.counter</h3>
+<p><code>hotp</code> موڈ کے لیے ابتدائی کاؤنٹر۔</p>
+<p>اگر صفر ہو تو موجود ہونے پر <code>otpauth://</code> URI سے کاؤنٹر استعمال ہوتا ہے؛ بصورت دیگر کاؤنٹر صفر سے شروع ہوتا ہے۔</p>
+<h3 id="reported_os">reported_os</h3>
+<p>منتخب فلیور کی جانب سے حمایت یافتہ ہونے پر VPN سرور کو رپورٹ کی جانے والی آپریٹنگ سسٹم کی شناخت۔</p>
+<p><code>anyconnect</code>، <code>gp</code> اور <code>pulse</code> کے لیے حمایت یافتہ اقدار <code>linux</code>، <code>linux-64</code>، <code>win</code>، <code>mac-intel</code>، <code>android</code> اور <code>apple-ios</code> ہیں۔</p>
+<p>ڈیفالٹ سسٹم پلیٹ فارم سے منتخب کیا جاتا ہے: Windows پر <code>win</code>، macOS پر <code>mac-intel</code>، Android پر <code>android</code>، iOS پر <code>apple-ios</code>، اور دیگر 64 بٹ یا 32 بٹ سسٹمز پر <code>linux-64</code> یا <code>linux</code>۔</p>
+<h3 id="user_agent">user_agent</h3>
+<p>منتخب فلیور کی جانب سے حمایت یافتہ ہونے پر VPN سرور کو رپورٹ کیا جانے والا یوزر ایجنٹ۔</p>
+<p>ڈیفالٹ فلیور کے مطابق ہوتا ہے۔ AnyConnect، Network Connect، Pulse اور F5 <code>AnyConnect-compatible OpenConnect VPN Agent v9.21</code> استعمال کرتے ہیں؛ GlobalProtect <code>PAN GlobalProtect</code> استعمال کرتا ہے؛ Fortinet <code>Mozilla/5.0 SV1</code> استعمال کرتا ہے۔</p>
+<h3 id="version">version</h3>
+<p>منتخب فلیور کی جانب سے حمایت یافتہ ہونے پر <code>user_agent</code> سے الگ رپورٹ کیا جانے والا کلائنٹ ورژن۔</p>
+<p>ڈیفالٹ طور پر <code>v9.21</code> استعمال ہوتا ہے۔</p>
+<h3 id="local_hostname">local_hostname</h3>
+<p>منتخب فلیور کی جانب سے حمایت یافتہ ہونے پر VPN سرور کو رپورٹ کیا جانے والا مقامی ہوسٹ نام۔</p>
+<p>ڈیفالٹ طور پر سسٹم کا ہوسٹ نام استعمال ہوتا ہے، یا دستیاب نہ ہونے پر <code>localhost</code>۔</p>
+<h3 id="mobile">mobile</h3>
+<p>AnyConnect موبائل کلائنٹ کی شناخت۔ کنفیگر ہونے پر تینوں فیلڈز لازمی ہیں۔</p>
+<h3 id="mobileplatform_version">mobile.platform_version</h3>
+<p>AnyConnect سرور کو رپورٹ کیا جانے والا موبائل آپریٹنگ سسٹم ورژن۔</p>
+<h3 id="mobiledevice_type">mobile.device_type</h3>
+<p>AnyConnect سرور کو رپورٹ کیا جانے والا موبائل ڈیوائس ماڈل یا قسم۔</p>
+<h3 id="mobiledevice_unique_id">mobile.device_unique_id</h3>
+<p>AnyConnect سرور کو رپورٹ کیا جانے والا موبائل ڈیوائس شناخت کنندہ۔</p>
+<h3 id="csd">csd</h3>
+<p>AnyConnect CSD/ہوسٹ اسکین تعمیل کے اختیارات۔</p>
+<p>سرور کی درخواست پر ڈیفالٹ طور پر بلٹ ان CSD ہینڈلنگ استعمال ہوتی ہے۔</p>
+<h3 id="csdwrapper_path">csd.wrapper_path</h3>
+<p>بیرونی AnyConnect CSD ریپر ایگزیکیوٹیبل کا پاتھ۔</p>
+<p>خالی ہونے پر بلٹ ان CSD ہینڈلنگ استعمال ہوتی ہے۔</p>
+<h3 id="hip">hip</h3>
+<p>GlobalProtect HIP جانچ اور رپورٹ کے اختیارات۔</p>
+<p>سرور کی درخواست پر ڈیفالٹ طور پر بلٹ ان HIP رپورٹنگ استعمال ہوتی ہے۔</p>
+<h3 id="hipwrapper_path">hip.wrapper_path</h3>
+<p>بیرونی GlobalProtect HIP رپورٹ ریپر ایگزیکیوٹیبل کا پاتھ۔</p>
+<p>خالی ہونے پر بلٹ ان HIP رپورٹنگ استعمال ہوتی ہے۔</p>
+<h3 id="tncc">tncc</h3>
+<p>Network Connect TNCC تعمیل کے اختیارات۔</p>
+<p>سرور کی درخواست پر ڈیفالٹ طور پر بلٹ ان TNCC ہینڈلنگ استعمال ہوتی ہے۔</p>
+<h3 id="tnccwrapper_path">tncc.wrapper_path</h3>
+<p>بیرونی Network Connect TNCC ریپر ایگزیکیوٹیبل کا پاتھ۔</p>
+<p>خالی ہونے پر بلٹ ان TNCC ہینڈلنگ استعمال ہوتی ہے۔</p>
+<p><code>tncc.device_id</code>، <code>tncc.user_agent</code>، <code>tncc.machine_identification_enabled</code> اور <code>tncc.certificates</code> کے ساتھ متصادم۔</p>
+<h3 id="tnccdevice_id">tncc.device_id</h3>
+<p>بلٹ ان TNCC ہینڈلر کی جانب سے رپورٹ کردہ ڈیوائس ID۔</p>
+<p><code>tncc.wrapper_path</code> کے ساتھ متصادم۔</p>
+<h3 id="tnccuser_agent">tncc.user_agent</h3>
+<p>بلٹ ان TNCC ہینڈلر کی جانب سے استعمال کردہ یوزر ایجنٹ۔</p>
+<p>ڈیفالٹ طور پر <code>Neoteris HC Http</code> استعمال ہوتا ہے۔</p>
+<p><code>tncc.wrapper_path</code> کے ساتھ متصادم۔</p>
+<h3 id="tnccmachine_identification_enabled">tncc.machine_identification_enabled</h3>
+<p>بلٹ ان TNCC مشین کی شناخت فعال کریں، بشمول پلیٹ فارم، ہوسٹ نام اور مشاہدہ شدہ MAC پتے۔</p>
+<p><code>tncc.wrapper_path</code> کے ساتھ متصادم۔</p>
+<h3 id="tncccertificates">tncc.certificates</h3>
+<p>سرٹیفکیٹ درخواستوں کا جواب دینے کے لیے بلٹ ان TNCC ہینڈلر کے زیر استعمال مشین سرٹیفکیٹس۔</p>
+<p><code>tncc.machine_identification_enabled</code> درکار ہے۔</p>
+<p><code>tncc.wrapper_path</code> کے ساتھ متصادم۔</p>
+<h3 id="tncccertificatescertificate">tncc.certificates.certificate</h3>
+<p>PEM فارمیٹ میں TNCC مشین سرٹیفکیٹ مواد۔</p>
+<p><code>tncc.certificates.certificate_path</code> کے ساتھ متصادم۔</p>
+<h3 id="tncccertificatescertificate_path">tncc.certificates.certificate_path</h3>
+<p>PEM فارمیٹ میں TNCC مشین سرٹیفکیٹ پاتھ۔</p>
+<p><code>tncc.certificates.certificate</code> کے ساتھ متصادم۔</p>
+<h3 id="fortinet_host_check">fortinet_host_check</h3>
+<p>Fortinet hostcheck نتیجہ اوور رائیڈ، سرور کی درخواست پر جمع کرایا جاتا ہے۔</p>
+<p>اگر <code>fortinet_host_check.hostcheck</code> خالی ہو تو غیر فعال۔</p>
+<p>کچھ Fortinet سرورز صرف تسلیم شدہ FortiClient یوزر ایجنٹس سے hostcheck کی درخواست کرتے ہیں۔ سرور پالیسی کے تقاضے پر <code>user_agent</code> کنفیگر کریں۔</p>
+<h3 id="fortinet_host_checkhostcheck">fortinet_host_check.hostcheck</h3>
+<p>Fortinet hostcheck نتیجہ اسٹرنگ۔</p>
+<p>روایتی فارمیٹ <code>&lt;security-status&gt;,&lt;os-version&gt;</code> ہے، مثال کے طور پر <code>0100,10.0.19042</code>۔ <code>security-status</code> میں چار <code>0</code> یا <code>1</code> حروف ہوتے ہیں جو بالترتیب تھرڈ پارٹی فائر وال، تھرڈ پارٹی اینٹی وائرس، FortiClient فائر وال، اور FortiClient اینٹی وائرس کی نمائندگی کرتے ہیں۔</p>
+<h3 id="fortinet_host_checkcheck_virtual_desktop">fortinet_host_check.check_virtual_desktop</h3>
+<p>Fortinet ورچوئل ڈیسک ٹاپ جانچ نتیجہ اسٹرنگ۔</p>
+<p>FortiClient روایتی طور پر <code>|</code> سے جڑے کولن سے جدا کردہ MAC پتے بھیجتا ہے، مثال کے طور پر <code>74:78:27:4d:81:93|84:1b:77:3a:95:84</code>۔</p>
+<h3 id="no_udp">no_udp</h3>
+<p>DTLS یا ESP ثانوی ڈیٹا چینل غیر فعال کریں اور صرف TLS ڈیٹا چینل استعمال کریں۔</p>
+<h3 id="dtls_local_port">dtls_local_port</h3>
+<p>براہ راست DTLS یا ESP ثانوی ڈیٹا چینل کے زیر استعمال مقامی UDP پورٹ۔</p>
+<p>ڈیفالٹ طور پر خودکار طور پر منتخب کردہ عارضی پورٹ استعمال ہوتا ہے۔</p>
+<h3 id="compression_disabled">compression_disabled</h3>
+<p>AnyConnect کمپریشن مذاکرات غیر فعال کریں۔</p>
+<p>ڈیفالٹ طور پر، سرور کی حمایت ہونے پر CSTP اور DTLS کے لیے اسٹیٹ لیس <code>oc-lz4</code> اور <code>lzs</code> کمپریشن طے کی جاتی ہے۔</p>
+<p><code>all</code> پر سیٹ کردہ <code>compression_mode</code> کے ساتھ متصادم۔</p>
+<h3 id="compression_mode">compression_mode</h3>
+<p>AnyConnect کمپریشن موڈ، ان میں سے کوئی ایک:</p>
+<ul>
+<li><code>stateless</code>: اسٹیٹ لیس <code>oc-lz4</code> اور <code>lzs</code> کمپریشن مشتہر کریں۔</li>
+<li><code>all</code>: CSTP کے لیے اضافی طور پر اسٹیٹ فل <code>deflate</code> کمپریشن مشتہر کریں۔</li>
+</ul>
+<p>ڈیفالٹ طور پر <code>stateless</code> استعمال ہوتا ہے۔</p>
+<h3 id="ipv6_disabled">ipv6_disabled</h3>
+<p>IPv6 ٹنل کنفیگریشن کی درخواست اور استعمال غیر فعال کریں۔</p>
+<h3 id="http_keepalive_disabled">http_keepalive_disabled</h3>
+<p>توثیق اور کنفیگریشن درخواستوں کے دوران HTTP کنکشن کا دوبارہ استعمال غیر فعال کریں۔</p>
+<h3 id="xml_post_disabled">xml_post_disabled</h3>
+<p>AnyConnect XML POST توثیق غیر فعال کریں اور پرانے GET بہاؤ سے توثیق شروع کریں۔</p>
+<h3 id="external_auth_disabled">external_auth_disabled</h3>
+<p>AnyConnect، GlobalProtect اور Fortinet کے لیے بیرونی براؤزر توثیق جیسے SSO اور SAML غیر فعال کریں۔</p>
+<h3 id="password_authentication_disabled">password_authentication_disabled</h3>
+<p>اگر سرور غیر کامیاب توثیقی فارم واپس کرے تو OpenConnect <code>--no-passwd</code> رویے کے مطابق AnyConnect توثیق منسوخ کر دیں۔</p>
+<h3 id="tcp_keep_alive_enabled">tcp_keep_alive_enabled</h3>
+<p>براہ راست VPN سرور کنکشنز کے لیے TCP کیپ الائیو فعال کریں۔</p>
+<p><code>tcp_keep_alive</code> یا <code>tcp_keep_alive_interval</code> سیٹ کرنے سے بھی یہ فعال ہو جاتا ہے۔ کسی بھی مدت کے بغیر فعال ہونے پر آپریٹنگ سسٹم کے ڈیفالٹس استعمال ہوتے ہیں۔</p>
+<p><code>disable_tcp_keep_alive</code> کے ساتھ متصادم۔</p>
+<h3 id="pfs">pfs</h3>
+<p>TLS 1.2 اور اس سے قبل کے ورژنز کے لیے فارورڈ سیکرٹ TLS سائفر سوئٹس لازمی قرار دیں۔</p>
+<h3 id="mtu">mtu</h3>
+<p>ترجیحی ٹنل MTU۔</p>
+<p>طے شدہ MTU اس قدر تک محدود رہتا ہے۔</p>
+<p><code>576</code> سے کم غیر صفر اقدار کو <code>576</code> سمجھا جاتا ہے۔ زیادہ سے زیادہ قدر <code>65535</code> ہے۔</p>
+<h3 id="base_mtu">base_mtu</h3>
+<p>بیرونی IP، ٹرانسپورٹ اور پروٹوکول اوور ہیڈ کے بعد AnyConnect، GlobalProtect، F5 اور Fortinet ٹنل MTU کا حساب لگانے کے لیے استعمال ہونے والا بنیادی پاتھ MTU۔</p>
+<p>ڈیفالٹ طور پر <code>1406</code> استعمال ہوتا ہے۔</p>
+<p>یہ فلیورز <code>1280</code> سے کم اقدار کو <code>1280</code> سمجھتے ہیں۔ زیادہ سے زیادہ قدر <code>65535</code> ہے۔</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Dead Peer Detection وقفے کو اوور رائیڈ کریں۔</p>
+<p>ڈیفالٹ طور پر سرور کی جانب سے فراہم کردہ یا فلیور کے مطابق وقفہ استعمال ہوتا ہے۔</p>
+<p><code>2s</code> سے کم مثبت اقدار کو <code>2s</code> سمجھا جاتا ہے۔ قدر منفی نہیں ہونی چاہیے۔</p>
+<h3 id="reconnect_timeout">reconnect_timeout</h3>
+<p>ناکام دوبارہ کنکشن کی کوششوں کے بعد زیادہ سے زیادہ مجموعی بیک آف وقت۔</p>
+<p>ڈیفالٹ طور پر <code>300s</code> استعمال ہوتا ہے۔</p>
+<p>قدر منفی نہیں ہونی چاہیے۔</p>
+<h3 id="trojan_interval">trojan_interval</h3>
+<p>GlobalProtect HIP رپورٹس یا Network Connect TNCC جانچوں کے درمیان وقفے کو اوور رائیڈ کریں۔</p>
+<p>ڈیفالٹ طور پر سرور کی جانب سے فراہم کردہ وقفہ استعمال ہوتا ہے۔ سرور کی جانب سے فراہم نہ ہونے پر GlobalProtect <code>1h</code> استعمال کرتا ہے۔</p>
+<p>قدر منفی نہیں ہونی چاہیے۔</p>
+<h3 id="queue_length">queue_length</h3>
+<p>VPN ٹرانسپورٹ اور ٹنل انٹرفیس کے درمیان ان باؤنڈ اور آؤٹ باؤنڈ پیکٹ قطار کی لمبائی۔</p>
+<p>ڈیفالٹ طور پر <code>32</code> استعمال ہوتا ہے۔</p>
+<h3 id="allow_insecure_crypto">allow_insecure_crypto</h3>
+<p>پرانے VPN سرورز کے لیے درکار کمزور TLS اور DTLS سائفر سوئٹس اور TLS 1.0 مطابقت فعال کریں۔</p>
+<p>ڈیفالٹ طور پر غیر فعال؛ بصورت دیگر 1.2 سے کم TLS ورژنز مسترد کر دیے جاتے ہیں۔</p>
+<h3 id="tls">tls</h3>
+<p>OpenConnect TLS کنفیگریشن۔</p>
+<h3 id="tlsinsecure">tls.insecure</h3>
+<p>VPN سرور سرٹیفکیٹ اور ہوسٹ نام کی توثیق غیر فعال کریں۔</p>
+<p>ڈیفالٹ طور پر غیر فعال۔ ممکن ہو تو <code>tls.certificate_authority</code> یا <code>tls.peer_fingerprint</code> کو ترجیح دیں۔</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>TLS SNI اور سرٹیفکیٹ ہوسٹ نام کی توثیق کے لیے استعمال ہونے والا سرور نام۔</p>
+<p>ڈیفالٹ طور پر <code>server</code> سے ہوسٹ نام استعمال ہوتا ہے۔</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>مجاز سرور سرٹیفکیٹ فنگر پرنٹس۔ ایک اسٹرنگ یا فہرست متعین کی جا سکتی ہے۔</p>
+<p>حمایت یافتہ فارمیٹس:</p>
+<ul>
+<li>OpenConnect <code>--servercert</code> کے موافق بغیر پریفکس SHA-1 سرٹیفکیٹ فنگر پرنٹ۔</li>
+<li><code>sha1:&lt;hex&gt;</code>: SHA-1 SPKI فنگر پرنٹ۔</li>
+<li><code>sha256:&lt;hex&gt;</code>: SHA-256 SPKI فنگر پرنٹ۔</li>
+<li><code>pin-sha256:&lt;base64&gt;</code>: Base64 انکوڈ شدہ SHA-256 SPKI پن۔</li>
+</ul>
+<p>ہر فارمیٹ میں انکوڈ شدہ فنگر پرنٹ کو کم از کم چار حروف کے پریفکس تک مختصر کیا جا سکتا ہے۔ کنفیگر ہونے پر پیئر سرٹیفکیٹ کا ان فنگر پرنٹس میں سے کسی ایک سے مطابقت رکھنا لازمی ہے؛ مطابقت ایسے سرٹیفکیٹ کو مجاز بنا سکتی ہے جو بصورت دیگر قابل اعتماد نہ ہو۔</p>
+<h3 id="tlssystem_trust_disabled">tls.system_trust_disabled</h3>
+<p>سسٹم CA سرٹیفکیٹ پول غیر فعال کریں۔</p>
+<p>فعال ہونے پر اعتماد قائم کرنے کے لیے <code>tls.certificate_authority</code> یا <code>tls.peer_fingerprint</code> استعمال کریں۔</p>
+<h3 id="tlscertificate_authority">tls.certificate_authority</h3>
+<p>PEM فارمیٹ میں اضافی قابل اعتماد CA سرٹیفکیٹ مواد۔</p>
+<p>سرٹیفکیٹس سسٹم سرٹیفکیٹ پول میں شامل کر دیے جاتے ہیں۔</p>
+<p><code>tls.certificate_authority_path</code> کے ساتھ متصادم۔</p>
+<h3 id="tlscertificate_authority_path">tls.certificate_authority_path</h3>
+<p>PEM فارمیٹ میں اضافی قابل اعتماد CA سرٹیفکیٹس کا پاتھ۔</p>
+<p>سرٹیفکیٹس سسٹم سرٹیفکیٹ پول میں شامل کر دیے جاتے ہیں۔</p>
+<p><code>tls.certificate_authority</code> کے ساتھ متصادم۔</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>PEM فارمیٹ میں کلائنٹ سرٹیفکیٹ چین مواد۔</p>
+<p><code>tls.client_certificate_path</code> کے ساتھ متصادم۔</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>PEM فارمیٹ میں کلائنٹ سرٹیفکیٹ چین پاتھ۔</p>
+<p><code>tls.client_certificate</code> کے ساتھ متصادم۔</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>PEM فارمیٹ میں کلائنٹ نجی کلید مواد۔</p>
+<p><code>tls.client_key_path</code> کے ساتھ متصادم۔</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>PEM فارمیٹ میں کلائنٹ نجی کلید پاتھ۔</p>
+<p><code>tls.client_key</code> کے ساتھ متصادم۔</p>
+<p>کلائنٹ سرٹیفکیٹ اور کلید دونوں سیٹ ہونے چاہئیں یا دونوں خالی ہونے چاہئیں۔</p>
+<h3 id="tlsclient_key_password">tls.client_key_password</h3>
+<p>انکرپٹ شدہ کلائنٹ نجی کلید کا پاس ورڈ۔</p>
+<h3 id="tlsmca_certificate">tls.mca_certificate</h3>
+<p>PEM فارمیٹ میں AnyConnect ملٹی پل سرٹیفکیٹ توثیق (MCA) سرٹیفکیٹ چین مواد۔</p>
+<p><code>tls.mca_certificate_path</code> کے ساتھ متصادم۔</p>
+<h3 id="tlsmca_certificate_path">tls.mca_certificate_path</h3>
+<p>PEM فارمیٹ میں AnyConnect ملٹی پل سرٹیفکیٹ توثیق (MCA) سرٹیفکیٹ چین پاتھ۔</p>
+<p><code>tls.mca_certificate</code> کے ساتھ متصادم۔</p>
+<h3 id="tlsmca_key">tls.mca_key</h3>
+<p>PEM فارمیٹ میں AnyConnect ملٹی پل سرٹیفکیٹ توثیق (MCA) نجی کلید مواد۔</p>
+<p><code>tls.mca_key_path</code> کے ساتھ متصادم۔</p>
+<h3 id="tlsmca_key_path">tls.mca_key_path</h3>
+<p>PEM فارمیٹ میں AnyConnect ملٹی پل سرٹیفکیٹ توثیق (MCA) نجی کلید پاتھ۔</p>
+<p><code>tls.mca_key</code> کے ساتھ متصادم۔</p>
+<p>MCA سرٹیفکیٹ اور کلید دونوں سیٹ ہونے چاہئیں یا دونوں خالی ہونے چاہئیں۔</p>
+<h3 id="tlsmca_key_password">tls.mca_key_password</h3>
+<p>انکرپٹ شدہ MCA نجی کلید کا پاس ورڈ۔</p>
+<h3 id="form_entries">form_entries</h3>
+<p>توثیقی فارم فیلڈ اوور رائیڈز۔</p>
+<p>ایک اندراج سیٹ ہونے پر <code>submission_key</code> سے، یا <code>form_id</code> اور <code>name</code> کے امتزاج سے میچ ہوتا ہے۔ بعد کے میچ ہونے والے اندراجات کو ترجیح ملتی ہے۔</p>
+<h3 id="form_entriesform_id">form_entries.form_id</h3>
+<p>جب <code>form_entries.submission_key</code> خالی ہو تو <code>form_entries.name</code> کے ساتھ استعمال ہونے والا توثیقی فارم شناخت کنندہ۔</p>
+<h3 id="form_entriessubmission_key">form_entries.submission_key</h3>
+<p>توثیقی فیلڈ سبمشن کلید۔</p>
+<p>یا تو <code>form_entries.submission_key</code> یا پھر <code>form_entries.form_id</code> اور <code>form_entries.name</code> دونوں لازمی ہیں۔</p>
+<h3 id="form_entriesname">form_entries.name</h3>
+<p>جب <code>form_entries.submission_key</code> خالی ہو تو <code>form_entries.form_id</code> کے ساتھ استعمال ہونے والا توثیقی فیلڈ نام۔</p>
+<h3 id="form_entriesvalue">form_entries.value</h3>
+<p>مطابقت رکھنے والے توثیقی فیلڈ کے لیے خودکار طور پر فراہم کی جانے والی قدر۔</p>
+<p><code>form_entries.promote</code> کے ساتھ متصادم۔</p>
+<h3 id="form_entriespromote">form_entries.promote</h3>
+<p>خودکار قدر فراہم کرنے کے بجائے مطابقت رکھنے والے توثیقی فیلڈ کے لیے انٹرایکٹو طور پر پوچھیں۔</p>
+<p><code>form_entries.value</code> کے ساتھ متصادم۔</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="sing-box 1.15.0 سے"></aside>
+<p>ضرورت پڑنے پر اینڈ پوائنٹ کو منقطع ہونے کی اجازت دیں۔</p>
+<h2 id="udp-nat-fields">UDP NAT فیلڈز</h2>
+<p>تفصیلات کے لیے <a href="/ur/docs/configuration/shared/udp-nat/">UDP NAT فیلڈز</a> دیکھیں۔</p>
+<h2 id="dial-fields">ڈائل فیلڈز</h2>
+<p>تفصیلات کے لیے <a href="/ur/docs/configuration/shared/dial/">ڈائل فیلڈز</a> دیکھیں۔</p>
+<h2 id="interactive-authentication">انٹرایکٹو توثیق</h2>
+<p>اینڈ پوائنٹ کی توثیق اور انتظام کے لیے sing-box ڈیش بورڈ یا کسی بھی sing-box گرافیکل کلائنٹ میں <code>ٹولز</code> &gt; <code>اینڈ پوائنٹس</code> استعمال کریں۔</p>
+<h2 id="dns">DNS</h2>
+<p>پُش کی گئی DNS سیٹنگز استعمال کرنے کے لیے ایک <a href="/ur/docs/configuration/dns/server/openconnect/">OpenConnect DNS سرور</a> کنفیگر کریں۔</p>
+14:["$","$L23",null,{"lang":"ur","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenConnect کلائنٹ","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"OpenConnect کلائنٹ · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ur/docs/configuration/endpoint/openconnect/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

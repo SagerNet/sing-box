@@ -1,0 +1,1383 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:Tab2d,<h2 id="1150">1.15.0</h2>
+<h3 id="migrate-tun-stack">TUN اسٹیک منتقل کریں</h3>
+<p>1.15.0 سے، sing-tun اپنا TCP/IP اسٹیک استعمال کرتا ہے، جس میں اعلیٰ ترین کارکردگی، توانائی کی بچت اور میموری کے استعمال میں
+پچھلے تمام نفاذات کے مقابلے میں نمایاں بہتری ہے۔
+اسے استعمال کرنے کے لیے <code>stack</code> اختیار ہٹائیں۔</p>
+<p><code>stack</code> اختیار sing-box 1.15.0 میں فرسودہ ہو چکا ہے اور sing-box 1.17.0 میں ہٹا دیا جائے گا۔</p>
+<p><code>with_gvisor</code> <a href="/ur/docs/installation/build-from-source/#build-tags">بلڈ ٹیگ</a> اب ڈیفالٹ طور پر شامل نہیں ہے؛
+اس کے بغیر <code>gvisor</code> یا <code>mixed</code> کنفیگر کرنے پر فرسودگی کا انتباہ آتا ہے اور sing-tun کے اپنے TCP/IP اسٹیک پر فال بیک ہو جاتا ہے۔</p>
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.18.0.1/30&quot;],
+      &quot;stack&quot;: &quot;system&quot;
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="منتقل شدہ">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.18.0.1/30&quot;]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1140">1.14.0</h2>
+<h3 id="migrate-the-macos-standalone-client-data">macOS اسٹینڈ الون کلائنٹ ڈیٹا منتقل کریں</h3>
+<p>Apple پلیٹ فارم کلائنٹس نئے Apple ڈویلپر اکاؤنٹ پر منتقل ہو گئے ہیں، اس لیے macOS اسٹینڈ الون کلائنٹ
+ایک نئی ایپلیکیشن ہے، اور پروفائلز اور سیٹنگز خودکار طور پر وراثت میں نہیں ملتیں۔</p>
+<p>sing-box 1.14.0-rc.2 یا اس کے بعد کا ورژن شروع کرنے سے پہلے، انہیں درج ذیل کمانڈز کے ذریعے منتقل کیا جا سکتا ہے:</p>
+<pre><code class="language-bash">mv ~/Library/Group\ Containers/287TTNZF8L.io.nekohasekai.sfavt \
+  ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+xattr -c ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+rm ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt/.com.apple.containermanagerd.metadata.plist
+</code></pre>
+<p>اگر آپ اس کمانڈ کے پچھلے ورژن سے پہلے ہی منتقل کر چکے ہیں اور آغاز پر اجازت کا پرامپٹ
+ظاہر ہوتا ہے تو درج ذیل کمانڈز چلائیں اور ایپلیکیشن دوبارہ شروع کریں:</p>
+<pre><code class="language-bash">xattr -c ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+rm ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt/.com.apple.containermanagerd.metadata.plist
+tccutil reset All io.nekohasekai.sfamt.standalone
+</code></pre>
+<h3 id="migrate-inline-acme-to-certificate-provider">ان لائن ACME کو سرٹیفکیٹ فراہم کنندہ میں منتقل کریں</h3>
+<p>TLS میں ان لائن ACME اختیارات فرسودہ ہو چکے ہیں اور انہیں سرٹیفکیٹ فراہم کنندگان سے تبدیل کیا جا سکتا ہے۔</p>
+<p>زیادہ تر <code>tls.acme</code> فیلڈز کو بغیر تبدیلی کے ACME سرٹیفکیٹ فراہم کنندہ میں منتقل کیا جا سکتا ہے۔
+sing-box 1.14.0 میں نئے شامل کردہ فیلڈز کے لیے <a href="/ur/docs/configuration/shared/certificate-provider/acme/">ACME</a> دیکھیں۔</p>
+<aside data-type="info" data-title="حوالہ جات">
+<p><a href="/ur/docs/configuration/shared/tls/#certificate_provider">TLS</a> /
+<a href="/ur/docs/configuration/shared/certificate-provider/">سرٹیفکیٹ فراہم کنندہ</a></p>
+</aside>
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;acme&quot;: {
+          &quot;domain&quot;: [&quot;example.com&quot;],
+          &quot;email&quot;: &quot;admin@example.com&quot;
+        }
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="ان لائن">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;certificate_provider&quot;: {
+          &quot;type&quot;: &quot;acme&quot;,
+          &quot;domain&quot;: [&quot;example.com&quot;],
+          &quot;email&quot;: &quot;admin@example.com&quot;
+        }
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="مشترکہ">
+<pre><code class="language-json">{
+  &quot;certificate_providers&quot;: [
+    {
+      &quot;type&quot;: &quot;acme&quot;,
+      &quot;tag&quot;: &quot;my-cert&quot;,
+      &quot;domain&quot;: [&quot;example.com&quot;],
+      &quot;email&quot;: &quot;admin@example.com&quot;
+    }
+  ],
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;certificate_provider&quot;: &quot;my-cert&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-address-filter-fields-to-response-matching">ایڈریس فلٹر فیلڈز کو جواب میچنگ میں منتقل کریں</h3>
+<p>DNS اصولوں میں پرانے ایڈریس فلٹر فیلڈز (<code>match_response</code> کے بغیر <code>ip_cidr</code>، <code>ip_is_private</code>)،
+اور پرانا <code>rule_set_ip_cidr_accept_empty</code> DNS اصول آئٹم فرسودہ ہو چکے ہیں۔ جب DNS اصول sing-box 1.14.0 میں شامل کردہ خصوصیات،
+جیسے <code>evaluate</code>، <code>match_response</code> یا <code>ip_version</code> استعمال کرتے ہیں، تو <code>match_response</code> کے بغیر صرف <code>ip_cidr</code> آئٹمز پر مشتمل
+رول سیٹ (مثال کے طور پر GeoIP رول سیٹ) کا حوالہ دینے والا DNS اصول بھی آغاز پر مسترد کر دیا جاتا ہے۔</p>
+<p>sing-box 1.14.0 میں، DNS جواب حاصل کرنے کے لیے <a href="/ur/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> ایکشن استعمال کریں،
+پھر <code>match_response</code> کے ساتھ واضح طور پر اس سے میچ کریں۔</p>
+<aside data-type="info" data-title="حوالہ جات">
+<p><a href="/ur/docs/configuration/dns/rule/">DNS اصول</a> /
+<a href="/ur/docs/configuration/dns/rule_action/#evaluate">DNS اصول ایکشن</a></p>
+</aside>
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      },
+      {
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;evaluate&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      },
+      {
+        &quot;match_response&quot;: true,
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      },
+      {
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-independent-dns-cache">آزاد DNS کیش منتقل کریں</h3>
+<p><code>independent_cache</code> فرسودہ ہو چکا ہے، فیلڈ ہٹائیں۔</p>
+<aside data-type="info" data-title="حوالہ جات">
+<p><a href="/ur/docs/configuration/dns/">DNS</a></p>
+</aside>
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;independent_cache&quot;: true
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {}
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-store_rdrc">store_rdrc منتقل کریں</h3>
+<p><code>store_rdrc</code> فرسودہ ہو چکا ہے اور اسے <code>store_dns</code> سے تبدیل کیا جا سکتا ہے،
+جو مکمل DNS کیش کو کیش فائل میں برقرار رکھتا ہے۔</p>
+<aside data-type="info" data-title="حوالہ جات">
+<p><a href="/ur/docs/configuration/experimental/cache-file/">کیش فائل</a></p>
+</aside>
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;store_rdrc&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;store_dns&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="ip_version-and-query_type-behavior-changes-in-dns-rules">DNS اصولوں میں ip_version اور query_type رویے کی تبدیلیاں</h3>
+<p>sing-box 1.14.0 میں، DNS اصولوں میں <a href="/ur/docs/configuration/dns/rule/#ip_version"><code>ip_version</code></a> اور
+<a href="/ur/docs/configuration/dns/rule/#query_type"><code>query_type</code></a>، نیز حوالہ شدہ رول سیٹس میں
+<a href="/ur/docs/configuration/rule-set/headless-rule/#query_type"><code>query_type</code></a> کا رویہ دو طریقوں سے تبدیل ہوتا ہے۔</p>
+<p>پہلا، یہ فیلڈز اب اس وقت بھی مؤثر ہوتے ہیں جب کوئی DNS اصول کسی مخصوص DNS سرور کو ہدف نہ بنانے والے
+اندرونی ڈومین حل سے میچ ہو، جیسے <code>server</code> سیٹ کیے بغیر
+<a href="/ur/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a> روٹ اصول ایکشن۔</p>
+<p>دوسرا، کسی DNS اصول میں <code>ip_version</code> یا <code>query_type</code> سیٹ کرنا، یا <code>query_type</code> پر مشتمل رول سیٹ کا حوالہ دینا،
+اب ایک ہی DNS کنفیگریشن میں DNS اصولوں کے پرانے ایڈریس فلٹر فیلڈز، پرانے <code>strategy</code> DNS اصول ایکشن اختیار،
+یا پرانے <code>rule_set_ip_cidr_accept_empty</code> DNS اصول آئٹم کے ساتھ موافق نہیں ہے۔ ایسی کنفیگریشن آغاز پر مسترد کر دی جائے گی۔
+ان فیلڈز کو ایڈریس پر مبنی فلٹرنگ کے ساتھ جوڑنے کے لیے، <a href="/ur/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> ایکشن اور
+<a href="/ur/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> کے ذریعے جواب میچنگ میں منتقل کریں،
+<a href="#migrate-address-filter-fields-to-response-matching">ایڈریس فلٹر فیلڈز کو جواب میچنگ میں منتقل کریں</a> دیکھیں۔</p>
+<aside data-type="info" data-title="حوالہ جات">
+<p><a href="/ur/docs/configuration/dns/rule/">DNS اصول</a> /
+<a href="/ur/docs/configuration/rule-set/headless-rule/">ہیڈلیس اصول</a> /
+<a href="/ur/docs/configuration/route/rule_action/#resolve">روٹ اصول ایکشن</a></p>
+</aside>
+<h2 id="1120">1.12.0</h2>
+<h3 id="migrate-to-new-dns-server-formats">نئے DNS سرور فارمیٹس میں منتقل کریں</h3>
+<p>بہتر کارکردگی اور وسعت پذیری کے لیے DNS سرورز کی نئی تشکیل کی گئی ہے۔</p>
+<aside data-type="info" data-title="حوالہ جات">
+<p><a href="/ur/docs/configuration/dns/server/">DNS سرور</a> /
+<a href="/ur/docs/configuration/dns/server/legacy/">پرانا DNS سرور</a></p>
+</aside>
+<section>
+<section data-tab="مقامی">
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="TCP">
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;tcp://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;tcp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="UDP">
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="TLS">
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;tls://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;tls&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="HTTPS">
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;https://1.1.1.1/dns-query&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;https&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="QUIC">
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;quic://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;quic&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="HTTP3">
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;h3://1.1.1.1/dns-query&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;h3&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="DHCP">
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;dhcp://auto&quot;
+      },
+      {
+        &quot;address&quot;: &quot;dhcp://en0&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;dhcp&quot;,
+      },
+      {
+        &quot;type&quot;: &quot;dhcp&quot;,
+        &quot;interface&quot;: &quot;en0&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="FakeIP">
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;address&quot;: &quot;fakeip&quot;,
+        &quot;tag&quot;: &quot;fakeip&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;AAAA&quot;
+        ],
+        &quot;server&quot;: &quot;fakeip&quot;
+      }
+    ],
+    &quot;fakeip&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;inet4_range&quot;: &quot;198.18.0.0/15&quot;,
+      &quot;inet6_range&quot;: &quot;2001:2::/48&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;fakeip&quot;,
+        &quot;tag&quot;: &quot;fakeip&quot;,
+        &quot;inet4_range&quot;: &quot;198.18.0.0/15&quot;,
+        &quot;inet6_range&quot;: &quot;2001:2::/48&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;AAAA&quot;
+        ],
+        &quot;server&quot;: &quot;fakeip&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="RCode">
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;rcode://refused&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: [
+          &quot;example.com&quot;
+        ],
+        // دیگر قواعد
+
+        &quot;action&quot;: &quot;predefined&quot;,
+        &quot;rcode&quot;: &quot;REFUSED&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="ڈومین پتے والے سرورز">
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;https://dns.google/dns-query&quot;,
+        &quot;address_resolver&quot;: &quot;google&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;https&quot;,
+        &quot;server&quot;: &quot;dns.google&quot;,
+        &quot;domain_resolver&quot;: &quot;google&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="حکمت عملی والے سرورز">
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;,
+        &quot;strategy&quot;: &quot;ipv4_only&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;8.8.8.8&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv6&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv6&quot;
+      }
+    ],
+    &quot;strategy&quot;: &quot;ipv4_only&quot;
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="کلائنٹ سب نیٹ والے سرورز">
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;8.8.8.8&quot;,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+</section>
+<h3 id="migrate-outbound-dns-rule-items-to-domain-resolver">آؤٹ باؤنڈ DNS اصول آئٹمز کو ڈومین ریزالور میں منتقل کریں</h3>
+<p>پرانے آؤٹ باؤنڈ DNS اصول فرسودہ ہو چکے ہیں اور انہیں نئے ڈومین ریزالور اختیارات سے تبدیل کیا جا سکتا ہے۔</p>
+<aside data-type="info" data-title="حوالہ جات">
+<p><a href="/ur/docs/configuration/dns/rule/#outbound">DNS اصول</a> /
+<a href="/ur/docs/configuration/shared/dial/#domain_resolver">ڈائل فیلڈز</a> /
+<a href="/ur/docs/configuration/route/#default_domain_resolver">روٹنگ</a></p>
+</aside>
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;outbound&quot;: &quot;any&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_resolver&quot;: {
+        &quot;server&quot;: &quot;local&quot;,
+        &quot;rewrite_ttl&quot;: 60,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      },
+      // یا &quot;domain_resolver&quot;: &quot;local&quot;,
+    }
+  ],
+
+  // یا
+
+  &quot;route&quot;: {
+    &quot;default_domain_resolver&quot;: {
+      &quot;server&quot;: &quot;local&quot;,
+      &quot;rewrite_ttl&quot;: 60,
+      &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-outbound-domain-strategy-option-to-domain-resolver">آؤٹ باؤنڈ ڈومین حکمت عملی اختیار کو ڈومین ریزالور میں منتقل کریں</h3>
+<aside data-type="info" data-title="حوالہ جات">
+<p><a href="/ur/docs/configuration/shared/dial/#domain_strategy">ڈائل فیلڈز</a></p>
+</aside>
+<p>ڈائل فیلڈز میں <code>domain_strategy</code> اختیار فرسودہ ہو چکا ہے اور اسے نئے ڈومین ریزالور اختیار سے تبدیل کیا جا سکتا ہے۔</p>
+<p>نوٹ کریں کہ sing-box 1.12 میں متعارف کرائے گئے بعض نئے DNS سرورز کی جانب سے ڈائل فیلڈز کے استعمال کے باعث،
+کچھ لوگ غلطی سے سمجھتے ہیں کہ <code>domain_strategy</code> پرانے DNS سرورز جیسی خصوصیت ہے۔</p>
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_strategy&quot;: &quot;prefer_ipv4&quot;,
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json"> {
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_resolver&quot;: {
+        &quot;server&quot;: &quot;local&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv4&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1110">1.11.0</h2>
+<h3 id="migrate-legacy-special-outbounds-to-rule-actions">پرانے خصوصی آؤٹ باؤنڈز کو اصول ایکشنز میں منتقل کریں</h3>
+<p>پرانے خصوصی آؤٹ باؤنڈز فرسودہ ہو چکے ہیں اور انہیں اصول ایکشنز سے تبدیل کیا جا سکتا ہے۔</p>
+<aside data-type="info" data-title="حوالہ جات">
+<p><a href="/ur/docs/configuration/route/rule_action/">اصول ایکشن</a> / 
+<a href="/ur/docs/configuration/outbound/block/">بلاک</a> / 
+<a href="/ur/docs/configuration/outbound/dns/">DNS</a></p>
+</aside>
+<section>
+<section data-tab="بلاک">
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;block&quot;,
+      &quot;tag&quot;: &quot;block&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        ...,
+
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        ...,
+
+        &quot;action&quot;: &quot;reject&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="DNS">
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;inbound&quot;: [
+    {
+      ...,
+
+      &quot;sniff&quot;: true
+    }
+  ],
+  &quot;outbounds&quot;: [
+    {
+      &quot;tag&quot;: &quot;dns&quot;,
+      &quot;type&quot;: &quot;dns&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;outbound&quot;: &quot;dns&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;sniff&quot;
+      },
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;action&quot;: &quot;hijack-dns&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+</section>
+<h3 id="migrate-legacy-inbound-fields-to-rule-actions">پرانے ان باؤنڈ فیلڈز کو اصول ایکشنز میں منتقل کریں</h3>
+<p>ان باؤنڈ فیلڈز فرسودہ ہو چکے ہیں اور انہیں اصول ایکشنز سے تبدیل کیا جا سکتا ہے۔</p>
+<aside data-type="info" data-title="حوالہ جات">
+<p><a href="/ur/docs/configuration/shared/listen/">لسن فیلڈز</a> /
+<a href="/ur/docs/configuration/route/rule/">اصول</a> / 
+<a href="/ur/docs/configuration/route/rule_action/">اصول ایکشن</a> / 
+<a href="/ur/docs/configuration/dns/rule/">DNS اصول</a> / 
+<a href="/ur/docs/configuration/dns/rule_action/">DNS اصول ایکشن</a></p>
+</aside>
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;mixed&quot;,
+      &quot;sniff&quot;: true,
+      &quot;sniff_timeout&quot;: &quot;1s&quot;,
+      &quot;domain_strategy&quot;: &quot;prefer_ipv4&quot;
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;mixed&quot;,
+      &quot;tag&quot;: &quot;in&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;inbound&quot;: &quot;in&quot;,
+        &quot;action&quot;: &quot;resolve&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv4&quot;
+      },
+      {
+        &quot;inbound&quot;: &quot;in&quot;,
+        &quot;action&quot;: &quot;sniff&quot;,
+        &quot;timeout&quot;: &quot;1s&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-destination-override-fields-to-route-options">منزل اوور رائیڈ فیلڈز کو روٹ اختیارات میں منتقل کریں</h3>
+<p>ڈائریکٹ آؤٹ باؤنڈ میں منزل اوور رائیڈ فیلڈز فرسودہ ہو چکے ہیں اور انہیں روٹ اختیارات سے تبدیل کیا جا سکتا ہے۔</p>
+<aside data-type="info" data-title="حوالہ جات">
+<p><a href="/ur/docs/configuration/route/rule_action/">اصول ایکشن</a> /
+<a href="/ur/docs/configuration/outbound/direct/">ڈائریکٹ</a></p>
+</aside>
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;direct&quot;,
+      &quot;override_address&quot;: &quot;1.1.1.1&quot;,
+      &quot;override_port&quot;: 443
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;route-options&quot;, // یا route
+        &quot;override_address&quot;: &quot;1.1.1.1&quot;,
+        &quot;override_port&quot;: 443
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-wireguard-outbound-to-endpoint">WireGuard آؤٹ باؤنڈ کو اینڈ پوائنٹ میں منتقل کریں</h3>
+<p>WireGuard آؤٹ باؤنڈ فرسودہ ہو چکا ہے اور اسے اینڈ پوائنٹ سے تبدیل کیا جا سکتا ہے۔</p>
+<aside data-type="info" data-title="حوالہ جات">
+<p><a href="/ur/docs/configuration/endpoint/">اینڈ پوائنٹ</a> /
+<a href="/ur/docs/configuration/endpoint/wireguard/">WireGuard اینڈ پوائنٹ</a> /
+<a href="/ur/docs/configuration/outbound/wireguard/">WireGuard آؤٹ باؤنڈ</a></p>
+</aside>
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;wireguard&quot;,
+      &quot;tag&quot;: &quot;wg-out&quot;,
+
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 10001,
+      &quot;system_interface&quot;: true,
+      &quot;gso&quot;: true,
+      &quot;interface_name&quot;: &quot;wg0&quot;,
+      &quot;local_address&quot;: [
+        &quot;10.0.0.1/32&quot;
+      ],
+      &quot;private_key&quot;: &quot;&lt;private_key&gt;&quot;,
+      &quot;peer_public_key&quot;: &quot;&lt;peer_public_key&gt;&quot;,
+      &quot;pre_shared_key&quot;: &quot;&lt;pre_shared_key&gt;&quot;,
+      &quot;reserved&quot;: [0, 0, 0],
+      &quot;mtu&quot;: 1408
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;endpoints&quot;: [
+    {
+      &quot;type&quot;: &quot;wireguard&quot;,
+      &quot;tag&quot;: &quot;wg-ep&quot;,
+      &quot;system&quot;: true,
+      &quot;name&quot;: &quot;wg0&quot;,
+      &quot;mtu&quot;: 1408,
+      &quot;address&quot;: [
+        &quot;10.0.0.2/32&quot;
+      ],
+      &quot;private_key&quot;: &quot;&lt;private_key&gt;&quot;,
+      &quot;listen_port&quot;: 10000,
+      &quot;peers&quot;: [
+        {
+          &quot;address&quot;: &quot;127.0.0.1&quot;,
+          &quot;port&quot;: 10001,
+          &quot;public_key&quot;: &quot;&lt;peer_public_key&gt;&quot;,
+          &quot;pre_shared_key&quot;: &quot;&lt;pre_shared_key&gt;&quot;,
+          &quot;allowed_ips&quot;: [
+            &quot;0.0.0.0/0&quot;
+          ],
+          &quot;persistent_keepalive_interval&quot;: 30,
+          &quot;reserved&quot;: [0, 0, 0]
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1100">1.10.0</h2>
+<h3 id="tun-address-fields-are-merged">TUN ایڈریس فیلڈز ضم کر دیے گئے ہیں</h3>
+<p><code>inet4_address</code> اور <code>inet6_address</code> کو <code>address</code> میں ضم کر دیا گیا ہے،
+<code>inet4_route_address</code> اور <code>inet6_route_address</code> کو <code>route_address</code> میں ضم کر دیا گیا ہے،
+<code>inet4_route_exclude_address</code> اور <code>inet6_route_exclude_address</code> کو <code>route_exclude_address</code> میں ضم کر دیا گیا ہے۔</p>
+<aside data-type="info" data-title="حوالہ جات">
+<p><a href="/ur/docs/configuration/inbound/tun/">TUN</a></p>
+</aside>
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;inet4_address&quot;: &quot;172.19.0.1/30&quot;,
+      &quot;inet6_address&quot;: &quot;fdfe:dcba:9876::1/126&quot;,
+      &quot;inet4_route_address&quot;: [
+        &quot;0.0.0.0/1&quot;,
+        &quot;128.0.0.0/1&quot;
+      ],
+      &quot;inet6_route_address&quot;: [
+        &quot;::/1&quot;,
+        &quot;8000::/1&quot;
+      ],
+      &quot;inet4_route_exclude_address&quot;: [
+        &quot;192.168.0.0/16&quot;
+      ],
+      &quot;inet6_route_exclude_address&quot;: [
+        &quot;fc00::/7&quot;
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [
+        &quot;172.19.0.1/30&quot;,
+        &quot;fdfe:dcba:9876::1/126&quot;
+      ],
+      &quot;route_address&quot;: [
+        &quot;0.0.0.0/1&quot;,
+        &quot;128.0.0.0/1&quot;,
+        &quot;::/1&quot;,
+        &quot;8000::/1&quot;
+      ],
+      &quot;route_exclude_address&quot;: [
+        &quot;192.168.0.0/16&quot;,
+        &quot;fc00::/7&quot;
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="195">1.9.5</h2>
+<h3 id="bundle-identifier-updates-in-apple-platform-clients">Apple پلیٹ فارم کلائنٹس میں Bundle Identifier اپ ڈیٹس</h3>
+<p>ہمارے پرانے Apple ڈویلپر اکاؤنٹ کے مسائل کے باعث،
+ہم sing-box ایپس کو دوبارہ درج کرنے کے لیے صرف Bundle Identifiers تبدیل کر سکتے ہیں،
+جس کا مطلب ہے کہ ڈیٹا خودکار طور پر وراثت میں نہیں ملے گا۔</p>
+<p>iOS کے لیے، آپ کو اپنے پرانے ڈیٹا کا خود بیک اپ لینا ہوگا (اگر آپ کو اب بھی اس تک رسائی حاصل ہے)؛<br />
+tvOS کے لیے، آپ کو اپنے iPhone یا iPad سے پروفائلز دوبارہ درآمد کرنی ہوں گی یا دستی طور پر بنانی ہوں گی؛<br />
+macOS کے لیے، آپ درج ذیل کمانڈ کا استعمال کر کے ڈیٹا فولڈر منتقل کر سکتے ہیں:</p>
+<pre><code class="language-bash">cd ~/Library/Group\ Containers &amp;&amp; \ 
+  mv group.io.nekohasekai.sfa group.io.nekohasekai.sfavt
+</code></pre>
+<h2 id="190">1.9.0</h2>
+<h3 id="domain_suffix-behavior-update"><code>domain_suffix</code> رویے کی اپ ڈیٹ</h3>
+<p>sing-box 1.9.0 سے پہلے، <code>domain_suffix</code> لفظی لاحقوں سے میچ ہوتا تھا۔</p>
+<p>sing-box 1.9.0 <code>domain_suffix</code> کے رویے میں تبدیلی کرتا ہے: اگر اصول کی قدر کے شروع میں <code>.</code> ہو،
+تو رویہ برقرار رہتا ہے، بصورت دیگر یہ <code>(domain|.+\.domain)</code> سے میچ ہوتا ہے۔</p>
+<h3 id="process_path-format-update-on-windows">Windows پر <code>process_path</code> فارمیٹ اپ ڈیٹ</h3>
+<p>sing-box کا <code>process_path</code> اصول Clash سے وراثت میں ملا ہے،
+اصل کوڈ مقامی سسٹم کا پاتھ فارمیٹ (مثلاً <code>\Device\HarddiskVolume1\folder\program.exe</code>) استعمال کرتا ہے،
+لیکن جب آلے میں متعدد ڈسکس ہوں تو HarddiskVolume سیریل نمبر مستحکم نہیں رہتا۔</p>
+<p>sing-box 1.9.0 QueryFullProcessImageNameW سے Win32 پاتھ (جیسے <code>C:\folder\program.exe</code>) آؤٹ پٹ کرواتا ہے،
+جو Windows میں موجودہ <code>process_path</code> کے استعمالات کو متاثر کرے گا۔</p>
+<h2 id="180">1.8.0</h2>
+<h3 id="migrate-cache-file-from-clash-api-to-independent-options">Clash API سے کیش فائل کو آزاد اختیارات میں منتقل کریں</h3>
+<aside data-type="info" data-title="حوالہ جات">
+<p><a href="/ur/docs/configuration/experimental/clash-api/">Clash API</a> / 
+<a href="/ur/docs/configuration/experimental/cache-file/">کیش فائل</a></p>
+</aside>
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;clash_api&quot;: {
+      &quot;cache_file&quot;: &quot;cache.db&quot;, // ڈیفالٹ قدر
+      &quot;cahce_id&quot;: &quot;my_profile2&quot;,
+      &quot;store_mode&quot;: true,
+      &quot;store_selected&quot;: true,
+      &quot;store_fakeip&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;experimental&quot;  : {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;path&quot;: &quot;cache.db&quot;, // ڈیفالٹ قدر
+      &quot;cache_id&quot;: &quot;my_profile2&quot;,
+      &quot;store_fakeip&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-geoip-to-rule-sets">GeoIP کو رول سیٹس میں منتقل کریں</h3>
+<aside data-type="info" data-title="حوالہ جات">
+<p><a href="/ur/docs/configuration/route/geoip/">GeoIP</a> / 
+<a href="/ur/docs/configuration/route/">روٹنگ</a> / 
+<a href="/ur/docs/configuration/route/rule/">روٹ اصول</a> / 
+<a href="/ur/docs/configuration/dns/rule/">DNS اصول</a> / 
+<a href="/ur/docs/configuration/rule-set/">رول سیٹ</a></p>
+</aside>
+<aside data-type="idea" data-title="">
+<p><code>sing-box geoip</code> کمانڈز آپ کو کسٹم GeoIP کو رول سیٹس میں تبدیل کرنے میں مدد کر سکتی ہیں۔</p>
+</aside>
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;geoip&quot;: &quot;private&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;geoip&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;source_geoip&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ],
+    &quot;geoip&quot;: {
+      &quot;download_detour&quot;: &quot;proxy&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;ip_is_private&quot;: true,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;rule_set&quot;: &quot;geoip-us&quot;,
+        &quot;rule_set_ipcidr_match_source&quot;: true,
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ],
+    &quot;rule_set&quot;: [
+      {
+        &quot;tag&quot;: &quot;geoip-cn&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;geoip-us&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-us.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      }
+    ]
+  },
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true // رول سیٹ کا کیش محفوظ کرنے کے لیے ضروری ہے
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-geosite-to-rule-sets">Geosite کو رول سیٹس میں منتقل کریں</h3>
+<aside data-type="info" data-title="حوالہ جات">
+<p><a href="/ur/docs/configuration/route/geosite/">Geosite</a> / 
+<a href="/ur/docs/configuration/route/">روٹنگ</a> / 
+<a href="/ur/docs/configuration/route/rule/">روٹ اصول</a> / 
+<a href="/ur/docs/configuration/dns/rule/">DNS اصول</a> / 
+<a href="/ur/docs/configuration/rule-set/">رول سیٹ</a></p>
+</aside>
+<aside data-type="idea" data-title="">
+<p><code>sing-box geosite</code> کمانڈز آپ کو کسٹم Geosite کو رول سیٹس میں تبدیل کرنے میں مدد کر سکتی ہیں۔</p>
+</aside>
+<section>
+<section data-tab="فرسودہ">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;geosite&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;geosite&quot;: {
+      &quot;download_detour&quot;: &quot;proxy&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="نیا">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;rule_set&quot;: &quot;geosite-cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;rule_set&quot;: [
+      {
+        &quot;tag&quot;: &quot;geosite-cn&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      }
+    ]
+  },
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true // رول سیٹ کا کیش محفوظ کرنے کے لیے ضروری ہے
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ur","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"منتقلی","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"migration","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ur","slug":["migration"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ur","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ur","dir":"rtl","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"منتقلی · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ur/docs/migration/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,276 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T462e,<aside data-type="info" data-title="การเปลี่ยนแปลงใน sing-box 1.14.0">
+<ul>
+<li>⏳ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#evaluate">evaluate</a></li>
+<li>➕ <a href="#respond">respond</a></li>
+<li>➕ <a href="#disable_optimistic_cache">disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">timeout</a></li>
+<li>➕ <a href="#race">race</a></li>
+<li>➕ <a href="#speculative">speculative</a></li>
+<li>➕ <a href="#remove_client_subnet">remove_client_subnet</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="การเปลี่ยนแปลงใน sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#predefined">predefined</a></li>
+</ul>
+</aside>
+<h3 id="โครงสร้าง">โครงสร้าง</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;&quot;,
+  &quot;race&quot;: false,
+
+  ... // ฟิลด์การดำเนินการ
+}
+</code></pre>
+<h4 id="action">action</h4>
+<p>การดำเนินการที่จะทำ ใช้ <code>route</code> โดยค่าเริ่มต้น</p>
+<h4 id="race">race</h4>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.14.0"></aside>
+<p>ใช้ได้เฉพาะกับการดำเนินการ <code>route</code>, <code>respond</code>, <code>reject</code> และ <code>predefined</code></p>
+<p>ต้องใช้ <a href="/th/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> (สำหรับกฎเชิงตรรกะ ให้ใช้ในกฎย่อย)
+ขัดแย้งกับ <code>speculative</code></p>
+<p>โดยค่าเริ่มต้น กฎจะถูกจับคู่ทีละข้อตามลำดับในรายการ: กฎที่มี <code>match_response</code>
+จะรอการตอบกลับที่อ้างอิง และจะไม่มีการจับคู่กฎถัดไปจนกว่ากฎนั้นจะได้รับการตัดสิน</p>
+<p>กฎที่เปิดใช้งาน <code>race</code> จะไม่รักษาลำดับนี้: การจับคู่กฎจะดำเนินต่อผ่านกฎนั้นไปขณะที่
+การตอบกลับที่อ้างอิงยังรออยู่ ดังนั้นการจับคู่กฎ race จึงทำงานแบบขนาน — ทั้งระหว่างกันเอง
+และกับกฎที่อยู่ถัดไป กฎ race แต่ละข้อจะได้รับการตัดสินเมื่อการตอบกลับที่อ้างอิง
+พร้อมใช้งาน และกฎ race ข้อแรกที่ตรงกันจะยุติการประเมินกฎ
+ทันที คำขอที่เหลือจะถูกยกเลิก</p>
+<p>กฎที่ไม่มี <code>race</code> ยังคงมีผลตามลำดับในรายการอย่างเคร่งครัด: ขณะที่กฎ race ก่อนหน้า
+ยังไม่ได้รับการตัดสิน การดำเนินการของกฎอื่นที่ตรงกันจะถูกระงับไว้จนกว่าจะไม่มีกฎ race ใด
+ตรงกัน</p>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;,  // ค่าเริ่มต้น
+  &quot;server&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route</code> สืบทอดพฤติกรรมของกฎแบบดั้งเดิมในการกำหนดเส้นทางคำขอ DNS ไปยังเซิร์ฟเวอร์ที่ระบุ</p>
+<h4 id="server">server</h4>
+<p><strong>จำเป็น</strong></p>
+<p>tag ของเซิร์ฟเวอร์เป้าหมาย</p>
+<h4 id="speculative">speculative</h4>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.14.0"></aside>
+<p>ขัดแย้งกับ <code>race</code> ไม่มีผลหากไม่มีกฎ <code>race</code> ก่อนหน้า</p>
+<p>โดยค่าเริ่มต้น จะไม่มีการส่งคำขอแบบขนานกับกฎ race ที่รออยู่: การดำเนินการ <code>route</code> ที่ตรงกัน
+จะระงับคำขอไว้จนกว่าจะไม่มีกฎ race ใดตรงกัน</p>
+<p>เมื่อเปิดใช้งาน <code>speculative</code> คำขอจะถูกส่งทันทีที่กฎตรงกัน แบบขนานกับ
+กฎ race ที่รออยู่ การตอบกลับจะถูกใช้หลังจากไม่มีกฎ race ใดตรงกันเท่านั้น</p>
+<h4 id="strategy">strategy</h4>
+<aside data-type="error" data-title="เลิกใช้ใน sing-box 1.14.0">
+<p><code>strategy</code> เลิกใช้แล้วใน sing-box 1.14.0 และจะถูกลบออกใน sing-box 1.16.0</p>
+</aside>
+<p>ตั้งค่ากลยุทธ์โดเมนสำหรับคำขอนี้</p>
+<p>หนึ่งใน <code>prefer_ipv4</code> <code>prefer_ipv6</code> <code>ipv4_only</code> <code>ipv6_only</code></p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>ปิดใช้งานแคชและการบันทึกแคชในคำขอนี้</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.14.0"></aside>
+<p>ปิดใช้งานแคช DNS แบบ optimistic ในคำขอนี้</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>เขียน TTL ในการตอบกลับ DNS ใหม่</p>
+<h4 id="timeout">timeout</h4>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.14.0"></aside>
+<p>แทนที่ timeout ของคำขอ DNS สำหรับคำขอที่ตรงกัน</p>
+<p>จะแทนที่ <code>dns.timeout</code></p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>เพิ่มเรคคอร์ดเสริม OPT <code>edns0-subnet</code> พร้อมพรีฟิกซ์ IP ที่ระบุในทุกคำขอโดยค่าเริ่มต้น</p>
+<p>หากค่าเป็นที่อยู่ IP แทนที่จะเป็นพรีฟิกซ์ จะเพิ่ม <code>/32</code> หรือ <code>/128</code> ให้โดยอัตโนมัติ</p>
+<p>จะแทนที่ <code>dns.client_subnet</code></p>
+<h4 id="remove_client_subnet">remove_client_subnet</h4>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.14.0"></aside>
+<p>ลบเรคคอร์ดเสริม OPT <code>edns0-subnet</code> ออกจากคำขอ และระงับ <code>dns.client_subnet</code></p>
+<p>ขัดแย้งกับ <code>client_subnet</code></p>
+<h3 id="evaluate">evaluate</h3>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.14.0"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;evaluate&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;tag&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>evaluate</code> ส่งคำขอ DNS ไปยังเซิร์ฟเวอร์ที่ระบุ และบันทึกการตอบกลับที่ประเมินแล้วเพื่อให้กฎถัดไป
+จับคู่ได้โดยใช้ <a href="/th/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> และฟิลด์การตอบกลับ
+ต่างจาก <code>route</code> ตรงที่การดำเนินการนี้<strong>ไม่</strong>ยุติการประเมินกฎ</p>
+<p>อนุญาตเฉพาะในกฎ DNS ระดับบนสุด (ไม่ใช่ภายในกฎย่อยเชิงตรรกะ)
+กฎที่ใช้ <a href="/th/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> หรือฟิลด์จับคู่การตอบกลับ
+ต้องมีกฎระดับบนสุดก่อนหน้าที่ใช้การดำเนินการ <code>evaluate</code></p>
+<h4 id="server-1">server</h4>
+<p><strong>จำเป็น</strong></p>
+<p>tag ของเซิร์ฟเวอร์เป้าหมาย</p>
+<h4 id="tag">tag</h4>
+<p>tag ของการตอบกลับที่ประเมินแล้ว</p>
+<p>การตอบกลับที่มี tag จะถูกอ้างอิงผ่าน <a href="/th/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> ด้วย tag นั้นเท่านั้น
+<code>match_response: true</code> อ้างอิงการตอบกลับของการดำเนินการ <code>evaluate</code> ล่าสุดที่ไม่มี <code>tag</code></p>
+<h4 id="speculative-1">speculative</h4>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.14.0"></aside>
+<p>ไม่มีผลหากไม่มีกฎ <code>race</code> ก่อนหน้า</p>
+<p>โดยค่าเริ่มต้น จะไม่มีการส่งคำขอแบบขนานกับกฎ race ที่รออยู่: การดำเนินการ <code>evaluate</code> ที่ตรงกัน
+จะระงับคำขอไว้ และการจับคู่กฎจะหยุดที่นั่น จนกว่าจะไม่มีกฎ race ใดตรงกัน</p>
+<p>เมื่อเปิดใช้งาน <code>speculative</code> คำขอจะถูกส่งทันทีที่กฎตรงกัน แบบขนานกับ
+กฎ race ที่รออยู่ และการจับคู่กฎจะดำเนินต่อโดยไม่ต้องรอ</p>
+<h4 id="disable_cache-1">disable_cache</h4>
+<p>ปิดใช้งานแคชและการบันทึกแคชในคำขอนี้</p>
+<h4 id="disable_optimistic_cache-1">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.14.0"></aside>
+<p>ปิดใช้งานแคช DNS แบบ optimistic ในคำขอนี้</p>
+<h4 id="rewrite_ttl-1">rewrite_ttl</h4>
+<p>เขียน TTL ในการตอบกลับ DNS ใหม่</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.14.0"></aside>
+<p>แทนที่ timeout ของคำขอ DNS สำหรับคำขอที่ตรงกัน</p>
+<p>จะแทนที่ <code>dns.timeout</code></p>
+<h4 id="client_subnet-1">client_subnet</h4>
+<p>เพิ่มเรคคอร์ดเสริม OPT <code>edns0-subnet</code> พร้อมพรีฟิกซ์ IP ที่ระบุในทุกคำขอโดยค่าเริ่มต้น</p>
+<p>หากค่าเป็นที่อยู่ IP แทนที่จะเป็นพรีฟิกซ์ จะเพิ่ม <code>/32</code> หรือ <code>/128</code> ให้โดยอัตโนมัติ</p>
+<p>จะแทนที่ <code>dns.client_subnet</code></p>
+<h4 id="remove_client_subnet-1">remove_client_subnet</h4>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.14.0"></aside>
+<p>ลบเรคคอร์ดเสริม OPT <code>edns0-subnet</code> ออกจากคำขอ และระงับ <code>dns.client_subnet</code></p>
+<p>ขัดแย้งกับ <code>client_subnet</code></p>
+<h3 id="respond">respond</h3>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.14.0"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;respond&quot;
+}
+</code></pre>
+<p><code>respond</code> ยุติการประเมินกฎและส่งคืนการตอบกลับที่ประเมินแล้วจากการดำเนินการ <a href="/th/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> ก่อนหน้า</p>
+<p>อนุญาตเฉพาะหลังจากกฎ <code>evaluate</code> ระดับบนสุดก่อนหน้า หากมาถึงการดำเนินการนี้โดยไม่มีการตอบกลับที่ประเมินแล้วขณะรันไทม์ คำขอจะล้มเหลวพร้อมข้อผิดพลาด แทนที่จะส่งต่อไปยังกฎถัดไป</p>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route-options</code> ตั้งค่าตัวเลือกสำหรับการกำหนดเส้นทาง</p>
+<h3 id="reject">reject</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;&quot;,
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code> ปฏิเสธคำขอ DNS</p>
+<h4 id="method">method</h4>
+<ul>
+<li><code>default</code>: ตอบกลับด้วย REFUSED</li>
+<li><code>drop</code>: ทิ้งคำขอ</li>
+</ul>
+<p>ใช้ <code>default</code> โดยค่าเริ่มต้น</p>
+<h4 id="no_drop">no_drop</h4>
+<p>หากไม่เปิดใช้งาน <code>method</code> จะถูกเขียนทับเป็น <code>drop</code> ชั่วคราวหลังจากถูกทริกเกอร์ 50 ครั้งภายใน 30 วินาที</p>
+<p>ใช้ไม่ได้เมื่อตั้งค่า <code>method</code> เป็น drop</p>
+<h3 id="predefined">predefined</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;predefined&quot;,
+  &quot;rcode&quot;: &quot;&quot;,
+  &quot;answer&quot;: [],
+  &quot;ns&quot;: [],
+  &quot;extra&quot;: []
+}
+</code></pre>
+<p><code>predefined</code> ตอบกลับด้วยเรคคอร์ด DNS ที่กำหนดไว้ล่วงหน้า</p>
+<h4 id="rcode">rcode</h4>
+<p>รหัสการตอบกลับ</p>
+<table>
+<thead>
+<tr><th>ค่า</th><th>ค่าในเซิร์ฟเวอร์ rcode แบบเดิม</th><th>คำอธิบาย</th></tr>
+</thead>
+<tbody>
+<tr><td><code>NOERROR</code></td><td><code>success</code></td><td>สำเร็จ</td></tr>
+<tr><td><code>FORMERR</code></td><td><code>format_error</code></td><td>คำขอไม่ถูกต้อง</td></tr>
+<tr><td><code>SERVFAIL</code></td><td><code>server_failure</code></td><td>เซิร์ฟเวอร์ล้มเหลว</td></tr>
+<tr><td><code>NXDOMAIN</code></td><td><code>name_error</code></td><td>ไม่พบ</td></tr>
+<tr><td><code>NOTIMP</code></td><td><code>not_implemented</code></td><td>ยังไม่ได้ใช้งาน</td></tr>
+<tr><td><code>REFUSED</code></td><td><code>refused</code></td><td>ถูกปฏิเสธ</td></tr>
+</tbody>
+</table>
+<p>ใช้ <code>NOERROR</code> โดยค่าเริ่มต้น</p>
+<h4 id="answer">answer</h4>
+<p>รายการเรคคอร์ด DNS แบบข้อความที่จะตอบกลับเป็นคำตอบ</p>
+<p>ตัวอย่าง:</p>
+<table>
+<thead>
+<tr><th>ประเภทเรคคอร์ด</th><th>ตัวอย่าง</th></tr>
+</thead>
+<tbody>
+<tr><td><code>A</code></td><td><code>localhost. IN A 127.0.0.1</code></td></tr>
+<tr><td><code>AAAA</code></td><td><code>localhost. IN AAAA ::1</code></td></tr>
+<tr><td><code>TXT</code></td><td><code>localhost. IN TXT \&quot;Hello\&quot;</code></td></tr>
+</tbody>
+</table>
+<h4 id="ns">ns</h4>
+<p>รายการเรคคอร์ด DNS แบบข้อความที่จะตอบกลับเป็นเนมเซิร์ฟเวอร์</p>
+<h4 id="extra">extra</h4>
+<p>รายการเรคคอร์ด DNS แบบข้อความที่จะตอบกลับเป็นเรคคอร์ดเสริม</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"th","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"การดำเนินการของกฎ DNS","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/rule_action","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"th","slug":["configuration","dns","rule_action"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"th","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"th","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"การดำเนินการของกฎ DNS · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/th/docs/configuration/dns/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

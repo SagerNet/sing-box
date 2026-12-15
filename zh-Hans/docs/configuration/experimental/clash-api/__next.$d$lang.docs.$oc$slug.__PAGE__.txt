@@ -1,0 +1,163 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T15ce,<aside data-type="info" data-title="sing-box 1.10.0 中的更改">
+<ul>
+<li>➕ <a href="#access_control_allow_origin">access_control_allow_origin</a></li>
+<li>➕ <a href="#access_control_allow_private_network">access_control_allow_private_network</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0 中的更改">
+<ul>
+<li>🗑️ <a href="#store_mode">store_mode</a></li>
+<li>🗑️ <a href="#store_selected">store_selected</a></li>
+<li>🗑️ <a href="#store_fakeip">store_fakeip</a></li>
+<li>🗑️ <a href="#cache_file">cache_file</a></li>
+<li>🗑️ <a href="#cache_id">cache_id</a></li>
+</ul>
+</aside>
+<h3 id="结构">结构</h3>
+<section>
+<section data-tab="结构">
+<pre><code class="language-json">{
+  &quot;external_controller&quot;: &quot;127.0.0.1:9090&quot;,
+  &quot;external_ui&quot;: &quot;&quot;,
+  &quot;external_ui_download_url&quot;: &quot;&quot;,
+  &quot;external_ui_download_detour&quot;: &quot;&quot;,
+  &quot;secret&quot;: &quot;&quot;,
+  &quot;default_mode&quot;: &quot;&quot;,
+  &quot;access_control_allow_origin&quot;: [],
+  &quot;access_control_allow_private_network&quot;: false,
+
+  // 已废弃
+
+  &quot;store_mode&quot;: false,
+  &quot;store_selected&quot;: false,
+  &quot;store_fakeip&quot;: false,
+  &quot;cache_file&quot;: &quot;&quot;,
+  &quot;cache_id&quot;: &quot;&quot;
+}
+</code></pre>
+</section>
+<section data-tab="示例 (在线)">
+<pre><code class="language-json">{
+  &quot;external_controller&quot;: &quot;127.0.0.1:9090&quot;,
+  &quot;access_control_allow_origin&quot;: [
+    &quot;http://127.0.0.1&quot;,
+    &quot;http://yacd.haishan.me&quot;
+  ],
+  &quot;access_control_allow_private_network&quot;: true
+}
+</code></pre>
+</section>
+<section data-tab="示例 (下载)">
+<pre><code class="language-json">{
+  &quot;external_controller&quot;: &quot;0.0.0.0:9090&quot;,
+  &quot;external_ui&quot;: &quot;dashboard&quot;
+  // &quot;external_ui_download_detour&quot;: &quot;direct&quot;
+}
+</code></pre>
+</section>
+</section>
+<aside data-type="info" data-title="">
+<p>当内容只有一项时，可以忽略 JSON 数组 [] 标签</p>
+</aside>
+<h3 id="fields">字段</h3>
+<h4 id="external_controller">external_controller</h4>
+<p>RESTful web API 监听地址。如果为空，则禁用 Clash API。</p>
+<h4 id="external_ui">external_ui</h4>
+<p>存放静态网页资源的目录，可以是相对于配置目录的相对路径或绝对路径。sing-box 会在 <code>http://{{external-controller}}/ui</code> 下提供它。</p>
+<h4 id="external_ui_download_url">external_ui_download_url</h4>
+<p>静态网页资源的 ZIP 下载 URL，如果指定的 <code>external_ui</code> 目录为空，将使用。</p>
+<p>默认使用 <code>https://github.com/MetaCubeX/Yacd-meta/archive/gh-pages.zip</code>。</p>
+<h4 id="external_ui_download_detour">external_ui_download_detour</h4>
+<p>用于下载静态网页资源的出站的标签。</p>
+<p>如果为空，将使用默认出站。</p>
+<h4 id="secret">secret</h4>
+<p>RESTful API 的密钥（可选）
+通过指定 HTTP 标头 <code>Authorization: Bearer ${secret}</code> 进行身份验证
+如果 RESTful API 正在监听 0.0.0.0，请始终设置一个密钥。</p>
+<h4 id="default_mode">default_mode</h4>
+<p>Clash 中的默认模式，默认使用 <code>Rule</code>。</p>
+<p>此设置没有直接影响，但可以通过 <code>clash_mode</code> 规则项在路由和 DNS 规则中使用。</p>
+<h4 id="access_control_allow_origin">access_control_allow_origin</h4>
+<p>允许的 CORS 来源，默认使用 <code>*</code>。</p>
+<p>要从公共网站访问私有网络上的 Clash API，必须在 <code>access_control_allow_origin</code> 中明确指定它而不是使用 <code>*</code>。</p>
+<h4 id="access_control_allow_private_network">access_control_allow_private_network</h4>
+<p>允许从私有网络访问。</p>
+<p>要从公共网站访问私有网络上的 Clash API，必须启用 <code>access_control_allow_private_network</code>。</p>
+<h4 id="store_mode">store_mode</h4>
+<aside data-type="error" data-title="已在 sing-box 1.8.0 废弃">
+<p><code>store_mode</code> 已在 Clash API 中废弃，且默认启用当 <code>cache_file.enabled</code>。</p>
+</aside>
+<p>将 Clash 模式存储在缓存文件中。</p>
+<h4 id="store_selected">store_selected</h4>
+<aside data-type="error" data-title="已在 sing-box 1.8.0 废弃">
+<p><code>store_selected</code> 已在 Clash API 中废弃，且默认启用当 <code>cache_file.enabled</code>。</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>必须为目标出站设置标签。</p>
+</aside>
+<p>将 <code>Selector</code> 中出站的选定的目标出站存储在缓存文件中。</p>
+<h4 id="store_fakeip">store_fakeip</h4>
+<aside data-type="error" data-title="已在 sing-box 1.8.0 废弃">
+<p><code>store_fakeip</code> 已在 Clash API 中废弃，且已迁移到 <code>cache_file.store_fakeip</code>。</p>
+</aside>
+<p>将 fakeip 存储在缓存文件中。</p>
+<h4 id="cache_file">cache_file</h4>
+<aside data-type="error" data-title="已在 sing-box 1.8.0 废弃">
+<p><code>cache_file</code> 已在 Clash API 中废弃，且已迁移到 <code>cache_file.enabled</code> 和 <code>cache_file.path</code>。</p>
+</aside>
+<p>缓存文件路径，默认使用<code>cache.db</code>。</p>
+<h4 id="cache_id">cache_id</h4>
+<aside data-type="error" data-title="已在 sing-box 1.8.0 废弃">
+<p><code>cache_id</code> 已在 Clash API 中废弃，且已迁移到 <code>cache_file.cache_id</code>。</p>
+</aside>
+<p>缓存 ID。</p>
+<p>如果不为空，配置特定的数据将使用由其键控的单独存储。</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"zh-Hans","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Clash API","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/experimental/clash-api","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"zh-Hans","slug":["configuration","experimental","clash-api"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"zh-Hans","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"zh-Hans","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Clash API · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-Hans/docs/configuration/experimental/clash-api/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

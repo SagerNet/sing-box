@@ -1,0 +1,166 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/route","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"pt-PT","slug":["configuration","route"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"pt-PT","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","pt-PT","docs","configuration","route",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"pt-PT","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T1b1e,<aside data-type="info" data-title="Alterações no sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#default_http_client">default_http_client</a></li>
+<li>➕ <a href="#find_neighbor">find_neighbor</a></li>
+<li>➕ <a href="#dhcp_lease_files">dhcp_lease_files</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Alterações no sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#default_domain_resolver">default_domain_resolver</a></li>
+<li>🗑️ <a href="/pt-PT/docs/configuration/route/geoip/">geoip</a></li>
+<li>🗑️ <a href="/pt-PT/docs/configuration/route/geosite/">geosite</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Alterações no sing-box 1.11.0">
+<ul>
+<li>➕ <a href="#default_network_strategy">default_network_strategy</a></li>
+<li>➕ <a href="#default_network_type">default_network_type</a></li>
+<li>➕ <a href="#default_fallback_network_type">default_fallback_network_type</a></li>
+<li>➕ <a href="#default_fallback_delay">default_fallback_delay</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Alterações no sing-box 1.8.0">
+<ul>
+<li>➕ <a href="#rule_set">rule_set</a></li>
+<li>⏳ <a href="/pt-PT/docs/configuration/route/geoip/">geoip</a></li>
+<li>⏳ <a href="/pt-PT/docs/configuration/route/geosite/">geosite</a></li>
+</ul>
+</aside>
+<h3 id="estrutura">Estrutura</h3>
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [],
+    &quot;rule_set&quot;: [],
+    &quot;final&quot;: &quot;&quot;,
+    &quot;auto_detect_interface&quot;: false,
+    &quot;override_android_vpn&quot;: false,
+    &quot;default_interface&quot;: &quot;&quot;,
+    &quot;default_mark&quot;: 0,
+    &quot;find_process&quot;: false,
+    &quot;find_neighbor&quot;: false,
+    &quot;dhcp_lease_files&quot;: [],
+    &quot;default_http_client&quot;: &quot;&quot;,
+    &quot;default_domain_resolver&quot;: &quot;&quot;, // ou {}
+    &quot;default_network_strategy&quot;: &quot;&quot;,
+    &quot;default_network_type&quot;: [],
+    &quot;default_fallback_network_type&quot;: [],
+    &quot;default_fallback_delay&quot;: &quot;&quot;,
+    
+    // Removido
+
+    &quot;geoip&quot;: {},
+    &quot;geosite&quot;: {}
+  }
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Pode omitir os parênteses retos de array JSON [] quando o conteúdo tiver apenas um item</p>
+</aside>
+<h3 id="campos">Campos</h3>
+<h4 id="rules">rules</h4>
+<p>Lista de <a href="/pt-PT/docs/configuration/route/rule/">regras de encaminhamento</a></p>
+<h4 id="rule_set">rule_set</h4>
+<p>Lista de <a href="/pt-PT/docs/configuration/rule-set/">conjuntos de regras</a></p>
+<h4 id="final">final</h4>
+<p>Etiqueta da saída predefinida. Se estiver vazia, é utilizada a primeira saída.</p>
+<h4 id="auto_detect_interface">auto_detect_interface</h4>
+<aside data-type="info" data-title="">
+<p>Suportado apenas em Linux, Windows e macOS.</p>
+</aside>
+<p>Associa por predefinição as ligações de saída à NIC predefinida para evitar ciclos de encaminhamento com TUN.</p>
+<p>Não tem efeito se <code>outbound.bind_interface</code> estiver definido.</p>
+<h4 id="override_android_vpn">override_android_vpn</h4>
+<aside data-type="info" data-title="">
+<p>Suportado apenas em Android.</p>
+</aside>
+<p>Aceita a VPN do Android como NIC a montante quando <code>auto_detect_interface</code> está ativado.</p>
+<h4 id="default_interface">default_interface</h4>
+<aside data-type="info" data-title="">
+<p>Suportado apenas em Linux, Windows e macOS.</p>
+</aside>
+<p>Associa por predefinição as ligações de saída à NIC especificada para evitar ciclos de encaminhamento com TUN.</p>
+<p>Não tem efeito se <code>auto_detect_interface</code> estiver definido.</p>
+<h4 id="default_mark">default_mark</h4>
+<aside data-type="info" data-title="">
+<p>Suportado apenas em Linux.</p>
+</aside>
+<p>Define a marca de encaminhamento por predefinição.</p>
+<p>Não tem efeito se <code>outbound.routing_mark</code> estiver definido.</p>
+<h4 id="find_process">find_process</h4>
+<aside data-type="info" data-title="">
+<p>Suportado apenas em Linux, Windows e macOS.</p>
+</aside>
+<p>Ativa a pesquisa do caminho do processo para o registo.</p>
+<p>A pesquisa do caminho do processo é ativada automaticamente quando existem regras <code>process_name</code>, <code>process_path</code> ou <code>process_path_regex</code>.</p>
+<h4 id="find_neighbor">find_neighbor</h4>
+<aside data-type="info" data-title="Desde o sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Suportado apenas em Linux e macOS.</p>
+</aside>
+<p>Ativa a resolução de vizinhos para o registo quando não existem regras <code>source_mac_address</code> nem <code>source_hostname</code>.</p>
+<p>Consulte <a href="/pt-PT/docs/configuration/shared/neighbor/">Resolução de vizinhos</a> para configurar.</p>
+<h4 id="dhcp_lease_files">dhcp_lease_files</h4>
+<aside data-type="info" data-title="Desde o sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Suportado apenas em Linux e macOS.</p>
+</aside>
+<p>Caminhos personalizados de ficheiros de concessões DHCP para resolver nomes de anfitrião e endereços MAC.</p>
+<p>Se estiver vazio, são detetados automaticamente a partir de servidores DHCP comuns (dnsmasq, odhcpd, ISC dhcpd, Kea).</p>
+<h4 id="default_http_client">default_http_client</h4>
+<aside data-type="info" data-title="Desde o sing-box 1.14.0"></aside>
+<p>Etiqueta do <a href="/pt-PT/docs/configuration/shared/http-client/">cliente HTTP</a> predefinido utilizado pelos conjuntos de regras remotos.</p>
+<p>Se estiver vazio e <code>http_clients</code> estiver definido, é utilizado o primeiro cliente HTTP.</p>
+<h4 id="default_domain_resolver">default_domain_resolver</h4>
+<p>Consulte <a href="/pt-PT/docs/configuration/shared/dial/#domain_resolver">Campos de marcação</a> para obter mais detalhes.</p>
+<p>Pode ser substituído por <code>outbound.domain_resolver</code>.</p>
+<h4 id="default_network_strategy">default_network_strategy</h4>
+<p>Consulte <a href="/pt-PT/docs/configuration/shared/dial/#network_strategy">Campos de marcação</a> para obter mais detalhes.</p>
+<p>Não tem efeito se <code>outbound.bind_interface</code>, <code>outbound.inet4_bind_address</code> ou <code>outbound.inet6_bind_address</code> estiver definido.</p>
+<p>Pode ser substituído por <code>outbound.network_strategy</code>.</p>
+<p>Entra em conflito com <code>default_interface</code>.</p>
+<h4 id="default_network_type">default_network_type</h4>
+<p>Consulte <a href="/pt-PT/docs/configuration/shared/dial/#network_type">Campos de marcação</a> para obter mais detalhes.</p>
+<h4 id="default_fallback_network_type">default_fallback_network_type</h4>
+<p>Consulte <a href="/pt-PT/docs/configuration/shared/dial/#fallback_network_type">Campos de marcação</a> para obter mais detalhes.</p>
+<h4 id="default_fallback_delay">default_fallback_delay</h4>
+<p>Consulte <a href="/pt-PT/docs/configuration/shared/dial/#fallback_delay">Campos de marcação</a> para obter mais detalhes.</p>
+14:["$","$L23",null,{"lang":"pt-PT","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Encaminhamento","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Encaminhamento · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/pt-PT/docs/configuration/route/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

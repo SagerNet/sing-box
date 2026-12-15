@@ -1,0 +1,116 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/masque-server","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"vi","slug":["configuration","endpoint","masque-server"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"vi","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","vi","docs","configuration","endpoint","masque-server",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"vi","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T1124,<aside data-type="info" data-title="Kể từ sing-box 1.15.0"></aside>
+<p>Điểm cuối <code>masque-server</code> là máy chủ proxy IP qua HTTP (<a href="https://datatracker.ietf.org/doc/html/rfc9484">RFC 9484</a>, CONNECT-IP).</p>
+<h2 id="structure">Cấu trúc</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;masque-server&quot;,
+  &quot;tag&quot;: &quot;masque-server&quot;,
+
+  ... // Trường Listen
+
+  &quot;version&quot;: [],
+  &quot;users&quot;: [
+    {
+      &quot;username&quot;: &quot;&quot;,
+      &quot;password&quot;: &quot;&quot;,
+      &quot;address&quot;: []
+    }
+  ],
+  &quot;tls&quot;: {},
+  &quot;path&quot;: &quot;&quot;,
+  &quot;address&quot;: [],
+  &quot;advertise_routes&quot;: [],
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1280,
+
+  ... // Trường HTTP2 / Trường QUIC
+  ... // Trường UDP NAT
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Bạn có thể bỏ qua dấu mảng JSON <code>[]</code> khi nội dung chỉ có một mục.</p>
+</aside>
+<h2 id="listen-fields">Trường Listen</h2>
+<p>Xem <a href="/vi/docs/configuration/shared/listen/">Trường Listen</a> để biết chi tiết. <code>udp_timeout</code> là một phần của <a href="#udp-nat-fields">Trường UDP NAT</a> bên dưới.</p>
+<h2 id="fields">Các trường</h2>
+<h3 id="version">version</h3>
+<p>Danh sách các phiên bản HTTP cần phục vụ.</p>
+<p>Các giá trị khả dụng: <code>1</code>, <code>2</code>, <code>3</code>.</p>
+<p>Mặc định sử dụng tất cả các phiên bản.</p>
+<p>Bắt buộc có TLS cho <code>3</code>.</p>
+<h3 id="users">users</h3>
+<p>Người dùng HTTP, được xác minh bằng tiêu đề <code>Authorization</code>.</p>
+<p>Không yêu cầu xác thực nếu để trống.</p>
+<h3 id="usersaddress">users.address</h3>
+<p>Danh sách các tiền tố IP trong <a href="#address">address</a> được dành riêng cho người dùng.</p>
+<h3 id="tls">tls</h3>
+<p>Cấu hình TLS, xem <a href="/vi/docs/configuration/shared/tls/#inbound">TLS</a>.</p>
+<p>Proxy IP phải được vận hành qua TLS hoặc QUIC. Chỉ tắt khi máy chủ được đặt phía sau một trung gian HTTP xử lý kết thúc TLS.</p>
+<h3 id="path">path</h3>
+<p>Đường dẫn mẫu URI của tài nguyên proxy IP, có thể chứa các biến <code>target</code> và <code>ipproto</code>.</p>
+<p>Mặc định sử dụng <code>/.well-known/masque/ip/{target}/{ipproto}/</code>.</p>
+<h3 id="address">address</h3>
+<p><strong>Bắt buộc</strong></p>
+<p>Danh sách các tiền tố IP của mạng đường hầm, tối đa một tiền tố cho mỗi phiên bản IP.</p>
+<p>Địa chỉ của tiền tố được chính máy chủ sử dụng, các địa chỉ khác trong tiền tố được cấp cho ứng dụng khách.</p>
+<h3 id="advertise_routes">advertise_routes</h3>
+<p>Danh sách các tiền tố IP để quảng bá tới ứng dụng khách, bên cạnh mạng đường hầm.</p>
+<p>Lưu lượng từ ứng dụng khách tới các đích khác sẽ bị từ chối.</p>
+<p>Mặc định quảng bá tất cả các địa chỉ.</p>
+<h3 id="system">system</h3>
+<p>Sử dụng giao diện hệ thống.</p>
+<p>Yêu cầu quyền nâng cao và không thể xung đột với các giao diện hệ thống hiện có.</p>
+<p>Nếu tắt, sing-box sử dụng ngăn xếp mạng nội bộ.</p>
+<h3 id="name">name</h3>
+<p>Tên giao diện tùy chỉnh cho giao diện hệ thống.</p>
+<p>Mặc định sử dụng tên giao diện <code>masque</code> được tạo tự động.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU của đường hầm.</p>
+<p>Mặc định sử dụng <code>1280</code>.</p>
+<h2 id="http2-fields">Trường HTTP2</h2>
+<p>Khi <code>version</code> chứa <code>2</code>.</p>
+<p>Xem <a href="/vi/docs/configuration/shared/http2/">Trường HTTP2</a> để biết chi tiết.</p>
+<h2 id="quic-fields">Trường QUIC</h2>
+<p>Khi <code>version</code> chứa <code>3</code> (mặc định), <a href="#http2-fields">Trường HTTP2</a> được thay thế bằng Trường QUIC.</p>
+<p>Xem <a href="/vi/docs/configuration/shared/quic/">Trường QUIC</a> để biết chi tiết.</p>
+<h2 id="udp-nat-fields">Trường UDP NAT</h2>
+<p>Xem <a href="/vi/docs/configuration/shared/udp-nat/">Trường UDP NAT</a> để biết chi tiết.</p>
+14:["$","$L23",null,{"lang":"vi","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Máy chủ MASQUE","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Máy chủ MASQUE · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/vi/docs/configuration/endpoint/masque-server/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

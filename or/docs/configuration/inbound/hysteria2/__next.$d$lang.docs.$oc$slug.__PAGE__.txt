@@ -1,0 +1,231 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T363e,<aside data-type="info" data-title="sing-box 1.14.0 ରେ ପରିବର୍ତ୍ତନ">
+<ul>
+<li>➕ <a href="#bbr_profile">bbr_profile</a></li>
+<li>➕ <a href="#realm">realm</a></li>
+<li>⚠️ <a href="#obfstype">obfs</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0 ରେ ପରିବର୍ତ୍ତନ">
+<ul>
+<li>⚠️ <a href="#masquerade">masquerade</a></li>
+<li>⚠️ <a href="#ignore_client_bandwidth">ignore_client_bandwidth</a></li>
+</ul>
+</aside>
+<h3 id="ଗଠନ">ଗଠନ</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;hysteria2&quot;,
+  &quot;tag&quot;: &quot;hy2-in&quot;,
+  
+  ... // ଶୁଣିବା ଫିଲ୍ଡଗୁଡ଼ିକ
+
+  &quot;up_mbps&quot;: 100,
+  &quot;down_mbps&quot;: 100,
+  &quot;obfs&quot;: {
+    &quot;type&quot;: &quot;salamander&quot;,
+    &quot;password&quot;: &quot;cry_me_a_r1ver&quot;
+  },
+  &quot;users&quot;: [
+    {
+      &quot;name&quot;: &quot;tobyxdd&quot;,
+      &quot;password&quot;: &quot;goofy_ahh_password&quot;
+    }
+  ],
+  &quot;ignore_client_bandwidth&quot;: false,
+  &quot;tls&quot;: {},
+
+  ... // QUIC ଫିଲ୍ଡଗୁଡ଼ିକ
+
+  &quot;masquerade&quot;: &quot;&quot;, // କିମ୍ବା {}
+  &quot;bbr_profile&quot;: &quot;&quot;,
+  &quot;brutal_debug&quot;: false,
+  &quot;realm&quot;: {
+    &quot;server_url&quot;: &quot;https://realm.example.com&quot;,
+    &quot;token&quot;: &quot;&quot;,
+    &quot;realm_id&quot;: &quot;&quot;,
+    &quot;stun_servers&quot;: [],
+    &quot;stun_domain_resolver&quot;: &quot;&quot;, // କିମ୍ବା {}
+    &quot;ip_version&quot;: 0,
+    &quot;port_mapping&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;timeout&quot;: &quot;&quot;,
+      &quot;lifetime&quot;: &quot;&quot;
+    },
+    &quot;http_client&quot;: {}
+  }
+}
+</code></pre>
+<aside data-type="warn" data-title="ଆନୁଷ୍ଠାନିକ Hysteria2 ଠାରୁ ପାର୍ଥକ୍ୟ">
+<p>ଆନୁଷ୍ଠାନିକ ପ୍ରୋଗ୍ରାମ୍ <strong>userpass</strong> ନାମକ ଏକ ପ୍ରମାଣୀକରଣ ପଦ୍ଧତି ସମର୍ଥନ କରେ,
+ଯାହା ମୂଳତଃ ପ୍ରକୃତ ପାସୱାର୍ଡ ଭାବରେ <code>&lt;username&gt;:&lt;password&gt;</code> ର ମିଶ୍ରଣ ବ୍ୟବହାର କରେ,
+ଯେତେବେଳେ କି sing-box ଏହି ଉପନାମ ପ୍ରଦାନ କରେ ନାହିଁ।
+ଆନୁଷ୍ଠାନିକ ପ୍ରୋଗ୍ରାମ୍ ସହ sing-box ବ୍ୟବହାର କରିବାକୁ, ଆପଣଙ୍କୁ ପ୍ରକୃତ ପାସୱାର୍ଡ ଭାବରେ ସେହି ମିଶ୍ରଣ ପୂରଣ କରିବାକୁ ପଡ଼ିବ।</p>
+</aside>
+<h3 id="ଶୁଣିବା-ଫିଲ୍ଡଗୁଡ଼ିକ">ଶୁଣିବା ଫିଲ୍ଡଗୁଡ଼ିକ</h3>
+<p>ବିବରଣୀ ପାଇଁ <a href="/or/docs/configuration/shared/listen/">ଶୁଣିବା ଫିଲ୍ଡଗୁଡ଼ିକ</a> ଦେଖନ୍ତୁ।</p>
+<h3 id="ଫିଲ୍ଡଗୁଡ଼ିକ">ଫିଲ୍ଡଗୁଡ଼ିକ</h3>
+<h4 id="up_mbps-down_mbps">up_mbps, down_mbps</h4>
+<p>ସର୍ବାଧିକ ବ୍ୟାଣ୍ଡୱିଡ୍ଥ, Mbps ରେ।</p>
+<p>ଖାଲି ଥିଲେ ସୀମିତ ନୁହେଁ।</p>
+<p><code>ignore_client_bandwidth</code> ସହ ବିରୋଧ କରେ।</p>
+<h4 id="obfstype">obfs.type</h4>
+<p>QUIC ଟ୍ରାଫିକ୍ ଅବଫସ୍କେଟର୍ ପ୍ରକାର, <code>salamander</code> <code>gecko</code> ମଧ୍ୟରୁ ଗୋଟିଏ।</p>
+<p>ଖାଲି ଥିଲେ ଅକ୍ଷମ।</p>
+<h4 id="obfspassword">obfs.password</h4>
+<p>QUIC ଟ୍ରାଫିକ୍ ଅବଫସ୍କେଟର୍ ପାସୱାର୍ଡ।</p>
+<h4 id="obfsmin_packet_size">obfs.min_packet_size</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 ଠାରୁ"></aside>
+<p>ବାଇଟ୍‌ରେ ସର୍ବନିମ୍ନ ଅନ-ୱାୟାର୍ ପ୍ୟାକେଟ୍ ଆକାର। କେବଳ Gecko।</p>
+<p>ଡିଫଲ୍ଟ ଭାବରେ <code>512</code> ବ୍ୟବହୃତ ହୁଏ।</p>
+<h4 id="obfsmax_packet_size">obfs.max_packet_size</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 ଠାରୁ"></aside>
+<p>ବାଇଟ୍‌ରେ ସର୍ବାଧିକ ଅନ-ୱାୟାର୍ ପ୍ୟାକେଟ୍ ଆକାର। କେବଳ Gecko।</p>
+<p>ଡିଫଲ୍ଟ ଭାବରେ <code>1200</code> ବ୍ୟବହୃତ ହୁଏ।</p>
+<h4 id="users">users</h4>
+<p>Hysteria2 ବ୍ୟବହାରକାରୀ</p>
+<h4 id="userspassword">users.password</h4>
+<p>ପ୍ରମାଣୀକରଣ ପାସୱାର୍ଡ</p>
+<h4 id="ignore_client_bandwidth">ignore_client_bandwidth</h4>
+<p><em>ଯେତେବେଳେ <code>up_mbps</code> ଏବଂ <code>down_mbps</code> ସେଟ୍ ନଥାଏ</em>:</p>
+<p>କ୍ଲାଏଣ୍ଟଗୁଡ଼ିକୁ Hysteria CC ବଦଳରେ BBR CC ବ୍ୟବହାର କରିବାକୁ ନିର୍ଦ୍ଦେଶ ଦିଏ।</p>
+<p><em>ଯେତେବେଳେ <code>up_mbps</code> ଏବଂ <code>down_mbps</code> ସେଟ୍ ଥାଏ</em>:</p>
+<p>କ୍ଲାଏଣ୍ଟଗୁଡ଼ିକୁ BBR CC ବ୍ୟବହାର କରିବାକୁ ମନା କରେ।</p>
+<h4 id="tls">tls</h4>
+<p><strong>ଆବଶ୍ୟକ</strong></p>
+<p>TLS କନଫିଗରେସନ୍, <a href="/or/docs/configuration/shared/tls/#%E0%AC%87%E0%AC%A8%E0%AC%AC%E0%AC%BE%E0%AC%89%E0%AC%A3%E0%AD%8D%E0%AC%A1">TLS</a> ଦେଖନ୍ତୁ।</p>
+<h3 id="quic-ଫିଲ୍ଡଗୁଡ଼ିକ">QUIC ଫିଲ୍ଡଗୁଡ଼ିକ</h3>
+<p>ବିବରଣୀ ପାଇଁ <a href="/or/docs/configuration/shared/quic/">QUIC ଫିଲ୍ଡଗୁଡ଼ିକ</a> ଦେଖନ୍ତୁ।</p>
+<h4 id="masquerade">masquerade</h4>
+<p>ପ୍ରମାଣୀକରଣ ବିଫଳ ହେଲେ HTTP3 ସର୍ଭର ଆଚରଣ (URL ଷ୍ଟ୍ରିଂ କନଫିଗରେସନ୍)।</p>
+<table>
+<thead>
+<tr><th>ସ୍କିମ୍</th><th>ଉଦାହରଣ</th><th>ବିବରଣୀ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>file</code></td><td><code>file:///var/www</code></td><td>ଏକ ଫାଇଲ୍ ସର୍ଭର ଭାବରେ</td></tr>
+<tr><td><code>http/https</code></td><td><code>http://127.0.0.1:8080</code></td><td>ଏକ ରିଭର୍ସ ପ୍ରକ୍ସି ଭାବରେ</td></tr>
+</tbody>
+</table>
+<p><code>masquerade.type</code> ସହ ବିରୋଧ କରେ।</p>
+<p>masquerade କନଫିଗର୍ ହୋଇନଥିଲେ ଏକ 404 ପୃଷ୍ଠା ଫେରସ୍ତ ହେବ।</p>
+<h4 id="masqueradetype">masquerade.type</h4>
+<p>ପ୍ରମାଣୀକରଣ ବିଫଳ ହେଲେ HTTP3 ସର୍ଭର ଆଚରଣ (ଅବଜେକ୍ଟ କନଫିଗରେସନ୍)।</p>
+<table>
+<thead>
+<tr><th>ପ୍ରକାର</th><th>ବିବରଣୀ</th><th>ଫିଲ୍ଡଗୁଡ଼ିକ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>file</code></td><td>ଏକ ଫାଇଲ୍ ସର୍ଭର ଭାବରେ</td><td><code>directory</code></td></tr>
+<tr><td><code>proxy</code></td><td>ଏକ ରିଭର୍ସ ପ୍ରକ୍ସି ଭାବରେ</td><td><code>url</code>, <code>rewrite_host</code></td></tr>
+<tr><td><code>string</code></td><td>ଏକ ସ୍ଥିର ଉତ୍ତର ସହ ଉତ୍ତର ଦିଅନ୍ତୁ</td><td><code>status_code</code>, <code>headers</code>, <code>content</code></td></tr>
+</tbody>
+</table>
+<p><code>masquerade</code> ସହ ବିରୋଧ କରେ।</p>
+<p>masquerade କନଫିଗର୍ ହୋଇନଥିଲେ ଏକ 404 ପୃଷ୍ଠା ଫେରସ୍ତ ହେବ।</p>
+<h4 id="masqueradedirectory">masquerade.directory</h4>
+<p>ଫାଇଲ୍ ସର୍ଭର ରୁଟ୍ ଡିରେକ୍ଟୋରୀ।</p>
+<h4 id="masqueradeurl">masquerade.url</h4>
+<p>ରିଭର୍ସ ପ୍ରକ୍ସି ଲକ୍ଷ୍ୟ URL।</p>
+<h4 id="masqueraderewrite_host">masquerade.rewrite_host</h4>
+<p><code>Host</code> ହେଡର୍‌କୁ ଲକ୍ଷ୍ୟ URL ରେ ପୁନଃଲେଖନ କରନ୍ତୁ।</p>
+<h4 id="masqueradestatus_code">masquerade.status_code</h4>
+<p>ସ୍ଥିର ଉତ୍ତର ସ୍ଥିତି କୋଡ୍।</p>
+<h4 id="masqueradeheaders">masquerade.headers</h4>
+<p>ସ୍ଥିର ଉତ୍ତର ହେଡର୍।</p>
+<h4 id="masqueradecontent">masquerade.content</h4>
+<p>ସ୍ଥିର ଉତ୍ତର ବିଷୟବସ୍ତୁ।</p>
+<h4 id="bbr_profile">bbr_profile</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 ଠାରୁ"></aside>
+<p>BBR କଞ୍ଜେସନ୍ ନିୟନ୍ତ୍ରଣ ଆଲଗୋରିଦମ୍ ପ୍ରୋଫାଇଲ୍, <code>conservative</code> <code>standard</code> <code>aggressive</code> ମଧ୍ୟରୁ ଗୋଟିଏ।</p>
+<p>ଡିଫଲ୍ଟ ଭାବରେ <code>standard</code> ବ୍ୟବହୃତ ହୁଏ।</p>
+<h4 id="brutal_debug">brutal_debug</h4>
+<p>Hysteria Brutal CC ପାଇଁ ଡିବଗ୍ ସୂଚନା ଲଗିଂ ସକ୍ଷମ କରନ୍ତୁ।</p>
+<h4 id="realm">realm</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 ଠାରୁ"></aside>
+<p>NAT ଟ୍ରାଭର୍ସାଲ୍ ସକ୍ଷମ କରିବା ପାଇଁ ଏହି ଇନବାଉଣ୍ଡକୁ ଏକ Hysteria Realm ରେଣ୍ଡେଭ୍ୟୁ ସେବାରେ ପଞ୍ଜୀକରଣ କରନ୍ତୁ।</p>
+<p>ରେଣ୍ଡେଭ୍ୟୁ ସେବା ପାଇଁ <a href="/or/docs/configuration/service/hysteria-realm/">Hysteria Realm</a> ଦେଖନ୍ତୁ।</p>
+<h4 id="realmserver_url">realm.server_url</h4>
+<p><strong>ଆବଶ୍ୟକ</strong></p>
+<p>Realm ରେଣ୍ଡେଭ୍ୟୁ ସେବା URL।</p>
+<h4 id="realmtoken">realm.token</h4>
+<p>realm ପାଇଁ ବିଅରର୍ ଟୋକେନ୍। realm ରେ କନଫିଗର୍ ହୋଇଥିବା <code>users[].token</code> ମଧ୍ୟରୁ ଗୋଟିଏ ସହ ମେଳ ଖାଇବା ଆବଶ୍ୟକ।</p>
+<h4 id="realmrealm_id">realm.realm_id</h4>
+<p><strong>ଆବଶ୍ୟକ</strong></p>
+<p>realm ରେ ସ୍ଲଟ୍ ପରିଚୟକ।</p>
+<p>1–64 ଅକ୍ଷର, <code>^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$</code> ସହ ମେଳ ଖାଇବା ଆବଶ୍ୟକ।</p>
+<p>ଏହି ସର୍ଭରକୁ ଖୋଜିବା ପାଇଁ ଆଉଟବାଉଣ୍ଡଗୁଡ଼ିକ ସମାନ <code>realm_id</code> ବ୍ୟବହାର କରିବା ଆବଶ୍ୟକ।</p>
+<h4 id="realmstun_servers">realm.stun_servers</h4>
+<p><strong>ଆବଶ୍ୟକ</strong></p>
+<p>ସାର୍ବଜନୀନ ଠିକଣା ଆବିଷ୍କାର ପାଇଁ ବ୍ୟବହୃତ STUN ସର୍ଭର (<code>host</code> କିମ୍ବା <code>host:port</code>) ର ତାଲିକା।</p>
+<h4 id="realmstun_domain_resolver">realm.stun_domain_resolver</h4>
+<p>STUN ସର୍ଭର ଡୋମେନ୍ ନାମ ସମାଧାନ ପାଇଁ ବ୍ୟବହାର କରିବାକୁ ଥିବା ଡୋମେନ୍ ରିଜଲ୍ଭର୍ ସେଟ୍ କରନ୍ତୁ।</p>
+<p>ଏହି ବିକଳ୍ପ <code>action</code> ଫିଲ୍ଡ ବିନା <a href="/or/docs/configuration/dns/rule_action/#route">route DNS ନିୟମ କାର୍ଯ୍ୟ</a> ସହ ସମାନ ଫର୍ମାଟ୍ ବ୍ୟବହାର କରେ।</p>
+<p>ଏହି ବିକଳ୍ପକୁ ସିଧାସଳଖ ଏକ ଷ୍ଟ୍ରିଂରେ ସେଟ୍ କରିବା ଏହି ବିକଳ୍ପର <code>server</code> ସେଟ୍ କରିବା ସହ ସମାନ।</p>
+<p>ଖାଲି ଥିଲେ, ଡିଫଲ୍ଟ ଡୋମେନ୍ ରିଜଲ୍ଭର୍ ବ୍ୟବହୃତ ହୁଏ।</p>
+<h4 id="realmip_version">realm.ip_version</h4>
+<p>realm ସଂଯୋଗଗୁଡ଼ିକୁ (STUN, ହୋଲ୍ ପଞ୍ଚିଂ ଏବଂ ପରିଣାମସ୍ୱରୂପ QUIC ପାଥ୍) ଏକକ IP ସଂସ୍କରଣରେ ସୀମିତ କରନ୍ତୁ।</p>
+<p><code>4</code> କିମ୍ବା <code>6</code>। ଖାଲି ଥିଲେ ଉଭୟ ବ୍ୟବହୃତ ହୁଏ।</p>
+<p><code>listen</code> ଠିକଣା ଚୟନିତ ସଂସ୍କରଣ ସହ ସୁସଙ୍ଗତ ହେବା ଆବଶ୍ୟକ।</p>
+<h4 id="realmport_mapping">realm.port_mapping</h4>
+<p>UPnP କିମ୍ବା NAT-PMP ମାଧ୍ୟମରେ ସ୍ଥାନୀୟ ଗେଟୱେରେ ଏକ UDP ପୋର୍ଟ ମ୍ୟାପିଂ ବଜାୟ ରଖନ୍ତୁ।</p>
+<p>ଏହାକୁ ସମର୍ଥନ କରୁଥିବା ଗେଟୱେ ପଛରେ ହୋଲ୍-ପଞ୍ଚିଂ ବିଶ୍ୱସନୀୟତା ଉନ୍ନତ କରେ।</p>
+<p>IPv4 ଆବଶ୍ୟକ: <code>&quot;ip_version&quot;: 6</code> ସହ ବିରୋଧ କରେ।</p>
+<h4 id="realmport_mappingenabled">realm.port_mapping.enabled</h4>
+<p>ପୋର୍ଟ ମ୍ୟାପିଂ ସକ୍ଷମ କରନ୍ତୁ।</p>
+<h4 id="realmport_mappingtimeout">realm.port_mapping.timeout</h4>
+<p>ଗେଟୱେ ଆବିଷ୍କାର ଏବଂ ମ୍ୟାପିଂ କାର୍ଯ୍ୟ ପାଇଁ ଟାଇମଆଉଟ୍।</p>
+<p>ଡିଫଲ୍ଟ ଭାବରେ <code>10s</code> ବ୍ୟବହୃତ ହୁଏ।</p>
+<h4 id="realmport_mappinglifetime">realm.port_mapping.lifetime</h4>
+<p>ମ୍ୟାପିଂର ଲିଜ୍ ଜୀବନକାଳ।</p>
+<p>ଡିଫଲ୍ଟ ଭାବରେ <code>10m</code> ବ୍ୟବହୃତ ହୁଏ।</p>
+<h4 id="realmhttp_client">realm.http_client</h4>
+<p>realm ସହ ଯୋଗାଯୋଗ କରିବା ପାଇଁ ବ୍ୟବହୃତ HTTP କ୍ଲାଏଣ୍ଟ।</p>
+<p>ବିବରଣୀ ପାଇଁ <a href="/or/docs/configuration/shared/http-client/">HTTP କ୍ଲାଏଣ୍ଟ</a> ଦେଖନ୍ତୁ।</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"or","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Hysteria2","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/hysteria2","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"or","slug":["configuration","inbound","hysteria2"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"or","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"or","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hysteria2 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/or/docs/configuration/inbound/hysteria2/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

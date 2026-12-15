@@ -1,0 +1,95 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/service/api","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"kn","slug":["configuration","service","api"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"kn","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","kn","docs","configuration","service","api",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"kn","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T14f3,<aside data-type="info" data-title="sing-box 1.14.0 ರಿಂದ"></aside>
+<p>sing-box API ಸೇವೆಯು ಚಾಲನೆಯಲ್ಲಿರುವ sing-box ಇನ್‌ಸ್ಟನ್ಸ್ ಅನ್ನು ಗಮನಿಸಲು ಮತ್ತು ನಿಯಂತ್ರಿಸಲು ಒಂದು gRPC ಸರ್ವರ್ ಆಗಿದೆ.</p>
+<p>ಇದನ್ನು iOS, macOS ಮತ್ತು Android ಗಾಗಿ <a href="/kn/docs/clients/">sing-box ಗ್ರಾಫಿಕಲ್ ಕ್ಲೈಂಟ್‌ಗಳು</a> (ರಿಮೋಟ್ ಕಂಟ್ರೋಲ್ ವೈಶಿಷ್ಟ್ಯದ ಮೂಲಕ), ಅಥವಾ <a href="https://github.com/SagerNet/sing-box-dashboard">sing-box ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</a> ಮೂಲಕ ಪ್ರವೇಶಿಸಬಹುದು.</p>
+<p>ಸರ್ವರ್ <a href="https://github.com/grpc/grpc/blob/master/doc/PROTOCOL-WEB.md">gRPC-Web</a> ವಿನಂತಿಗಳನ್ನೂ ಸ್ವೀಕರಿಸುತ್ತದೆ.</p>
+<h3 id="structure">ರಚನೆ</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;api&quot;,
+  
+  ... // ಲಿಸನ್ ಕ್ಷೇತ್ರಗಳು
+  
+  &quot;secret&quot;: &quot;&quot;,
+  &quot;access_control_allow_origin&quot;: [],
+  &quot;access_control_allow_private_network&quot;: false,
+  &quot;dashboard&quot;: {
+    &quot;enabled&quot;: true,
+    &quot;path&quot;: &quot;&quot;,
+    &quot;download_url&quot;: &quot;&quot;,
+    &quot;http_client&quot;: &quot;&quot;, // ಅಥವಾ {}
+    &quot;update_interval&quot;: &quot;&quot;
+  },
+  &quot;tls&quot;: {}
+}
+</code></pre>
+<h3 id="listen-fields">ಲಿಸನ್ ಕ್ಷೇತ್ರಗಳು</h3>
+<p>ವಿವರಗಳಿಗಾಗಿ <a href="/kn/docs/configuration/shared/listen/">ಲಿಸನ್ ಕ್ಷೇತ್ರಗಳು</a> ನೋಡಿ.</p>
+<h3 id="fields">ಕ್ಷೇತ್ರಗಳು</h3>
+<h4 id="secret">secret</h4>
+<p>API ಗಾಗಿ ಸೀಕ್ರೆಟ್.</p>
+<p>ಕ್ಲೈಂಟ್‌ಗಳು ಪ್ರಮಾಣಿತ <code>authorization: Bearer &lt;secret&gt;</code> gRPC ಮೆಟಾಡೇಟಾ ಹೆಡರ್‌ನೊಂದಿಗೆ ದೃಢೀಕರಿಸುತ್ತವೆ.</p>
+<p>ಖಾಲಿಯಾಗಿದ್ದರೆ, ದೃಢೀಕರಣವನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗುತ್ತದೆ.</p>
+<h4 id="access_control_allow_origin">access_control_allow_origin</h4>
+<p>CORS ಅನುಮತಿಸಲಾದ ಮೂಲಗಳು, ಖಾಲಿಯಾಗಿದ್ದರೆ <code>*</code> ಬಳಸಲಾಗುತ್ತದೆ.</p>
+<h4 id="access_control_allow_private_network">access_control_allow_private_network</h4>
+<p>ಖಾಸಗಿ ನೆಟ್‌ವರ್ಕ್‌ನಿಂದ ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿ.</p>
+<h4 id="dashboard">dashboard</h4>
+<p>API ಲಿಸನರ್‌ನಲ್ಲಿ <code>/dashboard/</code> ನಲ್ಲಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಮತ್ತು ಒದಗಿಸಲಾದ ವೆಬ್ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್; ಇತರ ಬ್ರೌಸರ್ ವಿನಂತಿಗಳನ್ನು ಇದಕ್ಕೆ ಮರುನಿರ್ದೇಶಿಸಲಾಗುತ್ತದೆ.</p>
+<aside data-type="info" data-title="">
+<p>ಆಬ್ಜೆಕ್ಟ್ ಅನ್ನು ಬೂಲಿಯನ್ ಮೌಲ್ಯದಿಂದ (<code>{ &quot;enabled&quot;: &lt;bool&gt; }</code> ಗೆ ಸಮಾನ), ಅಥವಾ ಸ್ಟ್ರಿಂಗ್ ಮಾರ್ಗದಿಂದ (<code>{ &quot;enabled&quot;: true, &quot;path&quot;: &quot;&lt;string&gt;&quot; }</code> ಗೆ ಸಮಾನ) ಬದಲಾಯಿಸಬಹುದು.</p>
+</aside>
+<h5 id="enabled">enabled</h5>
+<p>ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ಸಕ್ರಿಯಗೊಳಿಸಿ.</p>
+<h5 id="path">path</h5>
+<p>ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ಫೈಲ್‌ಗಳನ್ನು ಸಂಗ್ರಹಿಸುವ ಡೈರೆಕ್ಟರಿ.</p>
+<p>ಡೀಫಾಲ್ಟ್ ಆಗಿ ವರ್ಕಿಂಗ್ ಡೈರೆಕ್ಟರಿಯಲ್ಲಿನ <code>dashboard</code> ಬಳಸಲಾಗುತ್ತದೆ.</p>
+<p>ಡೈರೆಕ್ಟರಿಯಲ್ಲಿ sing-box ಡೌನ್‌ಲೋಡ್ ಮಾಡದ ಫೈಲ್‌ಗಳಿದ್ದರೆ, ಅವುಗಳನ್ನು ಇದ್ದಂತೆಯೇ ಒದಗಿಸಲಾಗುತ್ತದೆ.</p>
+<h5 id="download_url">download_url</h5>
+<p>ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ಆರ್ಕೈವ್ (zip) ನ ಡೌನ್‌ಲೋಡ್ URL.</p>
+<p>ಡೀಫಾಲ್ಟ್ ಆಗಿ <code>https://github.com/SagerNet/sing-box-dashboard/archive/refs/heads/gh-pages.zip</code> ಬಳಸಲಾಗುತ್ತದೆ.</p>
+<h5 id="http_client">http_client</h5>
+<p>ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಬಳಸುವ HTTP ಕ್ಲೈಂಟ್.</p>
+<p>ವಿವರಗಳಿಗಾಗಿ <a href="/kn/docs/configuration/shared/http-client/">HTTP ಕ್ಲೈಂಟ್ ಕ್ಷೇತ್ರಗಳು</a> ನೋಡಿ.</p>
+<h5 id="update_interval">update_interval</h5>
+<p>ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ನ ನವೀಕರಣ ಮಧ್ಯಂತರ.</p>
+<p>ಡೀಫಾಲ್ಟ್ ಆಗಿ <code>1d</code> ಬಳಸಲಾಗುತ್ತದೆ.</p>
+<h4 id="tls">tls</h4>
+<p>TLS ಕಾನ್ಫಿಗರೇಶನ್, <a href="/kn/docs/configuration/shared/tls/#inbound">TLS</a> ನೋಡಿ.</p>
+14:["$","$L23",null,{"lang":"kn","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"sing-box API","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"sing-box API · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/kn/docs/configuration/service/api/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

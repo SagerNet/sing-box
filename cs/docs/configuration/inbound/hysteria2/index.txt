@@ -1,0 +1,221 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/hysteria2","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"cs","slug":["configuration","inbound","hysteria2"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"cs","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","cs","docs","configuration","inbound","hysteria2",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"cs","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T235c,<aside data-type="info" data-title="Změny v sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#bbr_profile">bbr_profile</a></li>
+<li>➕ <a href="#realm">realm</a></li>
+<li>⚠️ <a href="#obfstype">obfs</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Změny v sing-box 1.11.0">
+<ul>
+<li>⚠️ <a href="#masquerade">masquerade</a></li>
+<li>⚠️ <a href="#ignore_client_bandwidth">ignore_client_bandwidth</a></li>
+</ul>
+</aside>
+<h3 id="structure">Struktura</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;hysteria2&quot;,
+  &quot;tag&quot;: &quot;hy2-in&quot;,
+  
+  ... // Pole naslouchání
+
+  &quot;up_mbps&quot;: 100,
+  &quot;down_mbps&quot;: 100,
+  &quot;obfs&quot;: {
+    &quot;type&quot;: &quot;salamander&quot;,
+    &quot;password&quot;: &quot;cry_me_a_r1ver&quot;
+  },
+  &quot;users&quot;: [
+    {
+      &quot;name&quot;: &quot;tobyxdd&quot;,
+      &quot;password&quot;: &quot;goofy_ahh_password&quot;
+    }
+  ],
+  &quot;ignore_client_bandwidth&quot;: false,
+  &quot;tls&quot;: {},
+
+  ... // Pole QUIC
+
+  &quot;masquerade&quot;: &quot;&quot;, // nebo {}
+  &quot;bbr_profile&quot;: &quot;&quot;,
+  &quot;brutal_debug&quot;: false,
+  &quot;realm&quot;: {
+    &quot;server_url&quot;: &quot;https://realm.example.com&quot;,
+    &quot;token&quot;: &quot;&quot;,
+    &quot;realm_id&quot;: &quot;&quot;,
+    &quot;stun_servers&quot;: [],
+    &quot;stun_domain_resolver&quot;: &quot;&quot;, // nebo {}
+    &quot;ip_version&quot;: 0,
+    &quot;port_mapping&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;timeout&quot;: &quot;&quot;,
+      &quot;lifetime&quot;: &quot;&quot;
+    },
+    &quot;http_client&quot;: {}
+  }
+}
+</code></pre>
+<aside data-type="warn" data-title="Rozdíl oproti oficiálnímu Hysteria2">
+<p>Oficiální program podporuje metodu ověřování nazvanou <strong>userpass</strong>,
+která jako skutečné heslo v podstatě používá kombinaci <code>&lt;username&gt;:&lt;password&gt;</code>,
+zatímco sing-box tento alias neposkytuje.
+Chcete-li sing-box používat s oficiálním programem, zadejte tuto kombinaci jako skutečné heslo.</p>
+</aside>
+<h3 id="listen-fields">Pole naslouchání</h3>
+<p>Podrobnosti viz <a href="/cs/docs/configuration/shared/listen/">Pole naslouchání</a>.</p>
+<h3 id="fields">Pole</h3>
+<h4 id="up_mbps-down_mbps">up_mbps, down_mbps</h4>
+<p>Maximální šířka pásma v Mbps.</p>
+<p>Pokud je prázdné, není omezena.</p>
+<p>Koliduje s <code>ignore_client_bandwidth</code>.</p>
+<h4 id="obfstype">obfs.type</h4>
+<p>Typ obfuskace provozu QUIC, jeden z <code>salamander</code> <code>gecko</code>.</p>
+<p>Pokud je prázdné, je zakázáno.</p>
+<h4 id="obfspassword">obfs.password</h4>
+<p>Heslo obfuskace provozu QUIC.</p>
+<h4 id="obfsmin_packet_size">obfs.min_packet_size</h4>
+<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<p>Minimální velikost paketu na síti v bajtech. Pouze Gecko.</p>
+<p>Ve výchozím stavu se používá <code>512</code>.</p>
+<h4 id="obfsmax_packet_size">obfs.max_packet_size</h4>
+<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<p>Maximální velikost paketu na síti v bajtech. Pouze Gecko.</p>
+<p>Ve výchozím stavu se používá <code>1200</code>.</p>
+<h4 id="users">users</h4>
+<p>Uživatelé Hysteria2</p>
+<h4 id="userspassword">users.password</h4>
+<p>Ověřovací heslo</p>
+<h4 id="ignore_client_bandwidth">ignore_client_bandwidth</h4>
+<p><em>Pokud <code>up_mbps</code> a <code>down_mbps</code> nejsou nastaveny</em>:</p>
+<p>Nařídí klientům používat BBR CC místo Hysteria CC.</p>
+<p><em>Pokud jsou <code>up_mbps</code> a <code>down_mbps</code> nastaveny</em>:</p>
+<p>Zakáže klientům používat BBR CC.</p>
+<h4 id="tls">tls</h4>
+<p><strong>Povinné</strong></p>
+<p>Konfigurace TLS, viz <a href="/cs/docs/configuration/shared/tls/#inbound">TLS</a>.</p>
+<h3 id="quic-fields">Pole QUIC</h3>
+<p>Podrobnosti viz <a href="/cs/docs/configuration/shared/quic/">Pole QUIC</a>.</p>
+<h4 id="masquerade">masquerade</h4>
+<p>Chování serveru HTTP3 (konfigurace řetězcem URL) při neúspěšném ověření.</p>
+<table>
+<thead>
+<tr><th>Schéma</th><th>Příklad</th><th>Popis</th></tr>
+</thead>
+<tbody>
+<tr><td><code>file</code></td><td><code>file:///var/www</code></td><td>Jako souborový server</td></tr>
+<tr><td><code>http/https</code></td><td><code>http://127.0.0.1:8080</code></td><td>Jako reverzní proxy</td></tr>
+</tbody>
+</table>
+<p>Koliduje s <code>masquerade.type</code>.</p>
+<p>Pokud masquerade není nakonfigurováno, vrátí se stránka 404.</p>
+<h4 id="masqueradetype">masquerade.type</h4>
+<p>Chování serveru HTTP3 (konfigurace objektem) při neúspěšném ověření.</p>
+<table>
+<thead>
+<tr><th>Typ</th><th>Popis</th><th>Pole</th></tr>
+</thead>
+<tbody>
+<tr><td><code>file</code></td><td>Jako souborový server</td><td><code>directory</code></td></tr>
+<tr><td><code>proxy</code></td><td>Jako reverzní proxy</td><td><code>url</code>, <code>rewrite_host</code></td></tr>
+<tr><td><code>string</code></td><td>Odpověď s pevným obsahem</td><td><code>status_code</code>, <code>headers</code>, <code>content</code></td></tr>
+</tbody>
+</table>
+<p>Koliduje s <code>masquerade</code>.</p>
+<p>Pokud masquerade není nakonfigurováno, vrátí se stránka 404.</p>
+<h4 id="masqueradedirectory">masquerade.directory</h4>
+<p>Kořenový adresář souborového serveru.</p>
+<h4 id="masqueradeurl">masquerade.url</h4>
+<p>Cílová URL reverzní proxy.</p>
+<h4 id="masqueraderewrite_host">masquerade.rewrite_host</h4>
+<p>Přepíše hlavičku <code>Host</code> na cílovou URL.</p>
+<h4 id="masqueradestatus_code">masquerade.status_code</h4>
+<p>Stavový kód pevné odpovědi.</p>
+<h4 id="masqueradeheaders">masquerade.headers</h4>
+<p>Hlavičky pevné odpovědi.</p>
+<h4 id="masqueradecontent">masquerade.content</h4>
+<p>Obsah pevné odpovědi.</p>
+<h4 id="bbr_profile">bbr_profile</h4>
+<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<p>Profil algoritmu řízení zahlcení BBR, jeden z <code>conservative</code> <code>standard</code> <code>aggressive</code>.</p>
+<p>Ve výchozím stavu se používá <code>standard</code>.</p>
+<h4 id="brutal_debug">brutal_debug</h4>
+<p>Povolí protokolování ladicích informací pro Hysteria Brutal CC.</p>
+<h4 id="realm">realm</h4>
+<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<p>Zaregistruje toto příchozí spojení u zprostředkující služby Hysteria Realm a umožní tak průchod přes NAT.</p>
+<p>Zprostředkující službu popisuje <a href="/cs/docs/configuration/service/hysteria-realm/">Hysteria Realm</a>.</p>
+<h4 id="realmserver_url">realm.server_url</h4>
+<p><strong>Povinné</strong></p>
+<p>URL zprostředkující služby Realm.</p>
+<h4 id="realmtoken">realm.token</h4>
+<p>Token Bearer pro Realm. Musí odpovídat jednomu z <code>users[].token</code> nakonfigurovaných v Realm.</p>
+<h4 id="realmrealm_id">realm.realm_id</h4>
+<p><strong>Povinné</strong></p>
+<p>Identifikátor slotu v Realm.</p>
+<p>1–64 znaků, musí odpovídat <code>^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$</code>.</p>
+<p>Odchozí spojení musí použít stejné <code>realm_id</code>, aby tento server našla.</p>
+<h4 id="realmstun_servers">realm.stun_servers</h4>
+<p><strong>Povinné</strong></p>
+<p>Seznam serverů STUN (<code>host</code> nebo <code>host:port</code>) používaných ke zjištění veřejných adres.</p>
+<h4 id="realmstun_domain_resolver">realm.stun_domain_resolver</h4>
+<p>Nastaví resolver domén pro překlad doménových jmen serverů STUN.</p>
+<p>Tato volba používá stejný formát jako <a href="/cs/docs/configuration/dns/rule_action/#route">akce pravidla DNS route</a>, bez pole <code>action</code>.</p>
+<p>Nastavení této volby přímo na řetězec je ekvivalentní nastavení jejího pole <code>server</code>.</p>
+<p>Pokud je prázdné, použije se výchozí resolver domén.</p>
+<h4 id="realmip_version">realm.ip_version</h4>
+<p>Omezí spojení Realm (STUN, hole punching a výslednou cestu QUIC) na jedinou verzi IP.</p>
+<p><code>4</code> nebo <code>6</code>. Pokud je prázdné, použijí se obě.</p>
+<p>Adresa <code>listen</code> musí být kompatibilní se zvolenou verzí.</p>
+<h4 id="realmport_mapping">realm.port_mapping</h4>
+<p>Udržuje mapování portu UDP na místní bráně pomocí UPnP nebo NAT-PMP.</p>
+<p>Zvyšuje spolehlivost hole punchingu za branami, které to podporují.</p>
+<p>Vyžaduje IPv4: koliduje s <code>&quot;ip_version&quot;: 6</code>.</p>
+<h4 id="realmport_mappingenabled">realm.port_mapping.enabled</h4>
+<p>Povolí mapování portů.</p>
+<h4 id="realmport_mappingtimeout">realm.port_mapping.timeout</h4>
+<p>Časový limit pro zjišťování brány a operace mapování.</p>
+<p>Ve výchozím stavu se používá <code>10s</code>.</p>
+<h4 id="realmport_mappinglifetime">realm.port_mapping.lifetime</h4>
+<p>Doba pronájmu mapování.</p>
+<p>Ve výchozím stavu se používá <code>10m</code>.</p>
+<h4 id="realmhttp_client">realm.http_client</h4>
+<p>Klient HTTP používaný ke komunikaci s Realm.</p>
+<p>Podrobnosti viz <a href="/cs/docs/configuration/shared/http-client/">Klient HTTP</a>.</p>
+14:["$","$L23",null,{"lang":"cs","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Hysteria2","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Hysteria2 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/cs/docs/configuration/inbound/hysteria2/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

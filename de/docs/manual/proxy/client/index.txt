@@ -1,0 +1,681 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"manual/proxy/client","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"de","slug":["manual","proxy","client"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"de","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","de","docs","manual","proxy","client",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"de","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T9488,<h3 id="introduction">Einführung</h3>
+<p>Lange Zeit wurden die moderne Nutzung und die Funktionsprinzipien von Proxy-Clients
+für grafische Betriebssysteme nicht klar beschrieben.
+Wir können sie jedoch in drei Arten einteilen:
+System-Proxy, Firewall-Umleitung und virtuelle Schnittstelle.</p>
+<h3 id="system-proxy">System-Proxy</h3>
+<p>Nahezu alle grafischen Umgebungen unterstützen Proxys auf Systemebene,
+die im Grunde gewöhnliche HTTP-Proxys sind und nur TCP unterstützen.</p>
+<table>
+<thead>
+<tr><th align="left">Betriebssystem / Desktop-Umgebung</th><th align="left">System-Proxy</th><th align="left">Anwendungsunterstützung</th></tr>
+</thead>
+<tbody>
+<tr><td align="left">Windows</td><td align="left">✅</td><td align="left">✅</td></tr>
+<tr><td align="left">macOS</td><td align="left">✅</td><td align="left">✅</td></tr>
+<tr><td align="left">GNOME/KDE</td><td align="left">✅</td><td align="left">✅</td></tr>
+<tr><td align="left">Android</td><td align="left">ROOT oder adb (Berechtigung) erforderlich</td><td align="left">✅</td></tr>
+<tr><td align="left">Android/iOS (mit grafischem sing-box-Client)</td><td align="left">über <code>tun.platform.http_proxy</code></td><td align="left">✅</td></tr>
+</tbody>
+</table>
+<p>Als eine der bekanntesten Proxy-Methoden hat sie viele Schwächen:
+Viele TCP-Clients, die nicht auf HTTP basieren, prüfen und verwenden den System-Proxy nicht.
+Außerdem umgeht UDP- und ICMP-Datenverkehr den Proxy.</p>
+<div dir="ltr" class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 639.552 275.32500000000005" width="639.552" height="275.32500000000005" style="--bg:var(--color-fd-card);--fg:var(--color-fd-foreground);--accent:var(--color-fd-primary);background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=system-ui:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'system-ui', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="dns" data-to="proxy" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="HTTP-Anfrage?" points="324.191,216.175 469.279,216.175 469.279,93.525 481.279,93.525" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="dns" data-to="leak" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="324.191,210.02499999999998 354.19899999999996,210.02499999999998 354.19899999999996,145.125 384.207,145.125" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="tcp" data-to="proxy" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="HTTP-Anfrage?" points="181.985,71 217.985,71 217.985,51 469.279,51 469.279,75.07499999999999 481.279,75.07499999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="tcp" data-to="proxy" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="HTTP CONNECT prüfen und verwenden?" points="181.985,80.225 217.985,80.225 217.985,84.30000000000001 481.279,84.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="tcp" data-to="leak" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="181.985,80.225 354.19899999999996,80.225 354.19899999999996,145.125 384.207,145.125" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="udp" data-to="leak" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="205.985,145.125 354.19899999999996,145.125 354.19899999999996,145.125 384.207,145.125" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="dns" data-to="proxy" data-label="HTTP-Anfrage?">
+  <rect x="368.19100000000003" y="200.175" width="93.08800000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="414.735" y="215.32500000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">HTTP-Anfrage?</text>
+</g>
+<g class="edge-label" data-from="tcp" data-to="proxy" data-label="HTTP-Anfrage?">
+  <rect x="344.19100000000003" y="35" width="93.08800000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="390.735" y="50.15" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">HTTP-Anfrage?</text>
+</g>
+<g class="edge-label" data-from="tcp" data-to="proxy" data-label="HTTP CONNECT prüfen und verwenden?">
+  <rect x="225.985" y="68.30000000000001" width="211.29399999999998" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="331.632" y="83.45000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">HTTP CONNECT prüfen und verwenden?</text>
+</g>
+<g class="node" data-id="dns" data-label="DNS-Anfrage" data-shape="rectangle">
+  <rect x="204.43599999999998" y="191.575" width="119.755" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="264.3135" y="210.02499999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">DNS-Anfrage</text>
+</g>
+<g class="node" data-id="proxy" data-label="HTTP-Proxy" data-shape="rectangle">
+  <rect x="481.279" y="65.85" width="118.273" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="540.4155" y="84.3" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">HTTP-Proxy</text>
+</g>
+<g class="node" data-id="leak" data-label="Leck" data-shape="rectangle">
+  <rect x="384.207" y="126.675" width="73.072" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="420.743" y="145.125" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Leck</text>
+</g>
+<g class="node" data-id="tcp" data-label="TCP-Verbindung" data-shape="rectangle">
+  <rect x="40" y="61.775" width="141.985" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="110.9925" y="80.225" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">TCP-Verbindung</text>
+</g>
+<g class="node" data-id="udp" data-label="UDP-Paket" data-shape="rectangle">
+  <rect x="99.56800000000001" y="126.675" width="106.417" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="152.7765" y="145.125" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">UDP-Paket</text>
+</g>
+</svg></div>
+<h3 id="firewall-redirection">Firewall-Umleitung</h3>
+<p>Diese Art der Nutzung stützt sich in der Regel auf die Firewall- oder Hook-Schnittstelle des Betriebssystems,
+etwa WFP unter Windows, redirect, TProxy und eBPF unter Linux sowie pf unter macOS.
+Obwohl sie invasiv und umständlich zu konfigurieren ist,
+bleibt sie in der Community quelloffener Amateur-Proxy-Projekte wie V2Ray beliebt,
+weil sie nur geringe technische Anforderungen an die Software stellt.</p>
+<h3 id="virtual-interface">Virtuelle Schnittstelle</h3>
+<p>Alle L2/L3-Proxys (VPNs im engeren Sinne, etwa OpenVPN oder WireGuard) basieren auf virtuellen Netzwerkschnittstellen,
+die zugleich die einzige Möglichkeit sind, wie L4-Proxys auf mobilen Plattformen wie Android oder iOS als VPN arbeiten können.</p>
+<p>sing-box übernimmt und entwickelt das TUN-Inbound von clash-premium (Umsetzung von L3 auf L4) weiter,
+als vernünftigste Methode für transparentes Proxying.</p>
+<div dir="ltr" class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 572.5569999999998 1119.1" width="572.5569999999998" height="1119.1" style="--bg:var(--color-fd-card);--fg:var(--color-fd-foreground);--accent:var(--color-fd-primary);background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=system-ui:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'system-ui', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="packet" data-to="windows" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="369.32841666666656,76.9 369.32841666666656,100.9 298.13568333333325,100.9 298.13568333333325,124.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="packet" data-to="linux" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="369.32841666666656,76.9 369.32841666666656,100.9 436.25768333333326,100.9 436.25768333333326,124.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="windows" data-to="tun" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="Route" points="298.13568333333325,161.8 298.13568333333325,266.1 345.41724999999997,266.1 345.41724999999997,278.1" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="linux" data-to="tun" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="iproute2 Route/Regel" points="436.2576833333333,161.8 436.2576833333332,266.1 393.2395833333333,266.1 393.2395833333333,278.1" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="tun" data-to="stack" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="369.3284166666666,315 369.3284166666666,363" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="stack" data-to="assemble" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="369.3284166666666,399.9 369.32841666666656,447.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="assemble" data-to="conn" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="369.32841666666656,484.79999999999995 369.3284166666666,532.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="conn" data-to="router" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="369.3284166666666,569.6999999999999 369.3284166666666,617.6999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="router" data-to="direct" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="328.2890166666666,654.5999999999999 328.2890166666666,678.6 108.7695,678.6 108.7695,702.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="router" data-to="proxy" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="355.6486166666666,654.5999999999999 355.6486166666666,690.6 278.75449999999995,690.6 278.75449999999995,702.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="router" data-to="dns_out" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="DNS-Hijacking" points="383.0082166666666,654.5999999999999 383.0082166666666,690.5999999999999 439.43616666666657,690.5999999999999 439.43616666666657,779.1999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="dns_out" data-to="dns_router" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="439.43616666666657,816.0999999999999 439.43616666666657,843.7999999999998 457.6603333333332,843.7999999999998 457.6603333333332,864.0999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="dns_router" data-to="router" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="495.1086666666666,864.0999999999999 495.1086666666666,843.7999999999998 513.7596666666666,843.7999999999998 513.7596666666666,678.5999999999999 410.3678166666666,678.5999999999999 410.3678166666666,654.5999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="direct" data-to="adi" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="108.7695,739.5 108.7695,759.3499999999999 191.87199999999996,759.3499999999999 191.87199999999996,779.1999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="proxy" data-to="adi" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="278.7545,739.5 278.7545,759.3499999999999 191.87199999999996,759.3499999999999 191.87199999999996,779.1999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="adi" data-to="default" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="191.87199999999996,816.0999999999999 191.87199999999996,864.0999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="default" data-to="destination" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="191.87199999999996,900.9999999999999 191.87199999999996,929.1499999999999 175.09436666666664,929.1499999999999 175.09436666666664,1042.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="default" data-to="proxy_server" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="191.87199999999996,900.9999999999999 191.87199999999996,929.1499999999999 227.49599999999992,929.1499999999999 227.49599999999992,957.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="proxy_server" data-to="destination" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="227.49599999999992,994.1999999999999 227.49599999999992,1030.2 192.7070333333333,1030.2 192.7070333333333,1042.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="windows" data-to="tun" data-label="Route">
+  <rect x="275.63568333333325" y="204.8" width="44.974" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="298.12268333333327" y="219.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Route</text>
+</g>
+<g class="edge-label" data-from="linux" data-to="tun" data-label="iproute2 Route/Regel">
+  <rect x="377.7576833333332" y="204.8" width="116.25399999999999" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="435.8846833333332" y="219.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">iproute2 Route/Regel</text>
+</g>
+<g class="edge-label" data-from="router" data-to="dns_out" data-label="DNS-Hijacking">
+  <rect x="396.43616666666657" y="697.5999999999999" width="85.96000000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="439.4161666666666" y="712.7499999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">DNS-Hijacking</text>
+</g>
+<g class="node" data-id="packet" data-label="IP-Paket" data-shape="rectangle">
+  <rect x="323.52991666666657" y="40" width="91.59700000000001" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="369.32841666666656" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">IP-Paket</text>
+</g>
+<g class="node" data-id="windows" data-label="Windows / macOS" data-shape="rectangle">
+  <rect x="226.03168333333326" y="124.9" width="144.20799999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="298.13568333333325" y="143.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Windows / macOS</text>
+</g>
+<g class="node" data-id="linux" data-label="Linux" data-shape="rectangle">
+  <rect x="398.2396833333333" y="124.9" width="76.036" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="436.25768333333326" y="143.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Linux</text>
+</g>
+<g class="node" data-id="tun" data-label="TUN-Schnittstelle" data-shape="rectangle">
+  <rect x="297.5949166666666" y="278.1" width="143.467" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="369.3284166666666" y="296.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">TUN-Schnittstelle</text>
+</g>
+<g class="node" data-id="stack" data-label="sing-tun-TCP/IP-Stack" data-shape="rectangle">
+  <rect x="283.1454166666666" y="363" width="172.36599999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="369.3284166666666" y="381.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">sing-tun-TCP/IP-Stack</text>
+</g>
+<g class="node" data-id="assemble" data-label="Zusammensetzung von L3 zu L4" data-shape="stadium">
+  <rect x="253.50541666666658" y="447.9" width="231.64600000000002" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="369.3284166666666" y="466.34999999999997" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Zusammensetzung von L3 zu L4</text>
+</g>
+<g class="node" data-id="conn" data-label="TCP- und UDP-Verbindungen" data-shape="rectangle">
+  <rect x="262.39741666666663" y="532.8" width="213.86199999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="369.3284166666666" y="551.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">TCP- und UDP-Verbindungen</text>
+</g>
+<g class="node" data-id="router" data-label="sing-box-Router" data-shape="rectangle">
+  <rect x="300.9294166666666" y="617.6999999999999" width="136.798" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="369.3284166666666" y="636.15" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">sing-box-Router</text>
+</g>
+<g class="node" data-id="direct" data-label="Direct-Outbound" data-shape="rectangle">
+  <rect x="40" y="702.6" width="137.539" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="108.7695" y="721.0500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Direct-Outbound</text>
+</g>
+<g class="node" data-id="proxy" data-label="Proxy-Outbounds" data-shape="rectangle">
+  <rect x="205.539" y="702.6" width="146.43099999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="278.7545" y="721.0500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Proxy-Outbounds</text>
+</g>
+<g class="node" data-id="dns_out" data-label="DNS-Outbound" data-shape="rectangle">
+  <rect x="375.1126666666666" y="779.1999999999999" width="128.647" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="439.4361666666666" y="797.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">DNS-Outbound</text>
+</g>
+<g class="node" data-id="dns_router" data-label="DNS-Router" data-shape="rectangle">
+  <rect x="420.2119999999999" y="864.0999999999999" width="112.345" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="476.3844999999999" y="882.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">DNS-Router</text>
+</g>
+<g class="node" data-id="adi" data-label="Automatische Schnittstellenerkennung" data-shape="stadium">
+  <rect x="58.635499999999965" y="779.1999999999999" width="266.47299999999996" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="191.87199999999996" y="797.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Automatische Schnittstellenerkennung</text>
+</g>
+<g class="node" data-id="default" data-label="Standard-Netzwerkschnittstelle des Systems" data-shape="rectangle">
+  <rect x="40.11049999999996" y="864.0999999999999" width="303.52299999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="191.87199999999996" y="882.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Standard-Netzwerkschnittstelle des Systems</text>
+</g>
+<g class="node" data-id="destination" data-label="Zielserver" data-shape="rectangle">
+  <rect x="122.25636666666666" y="1042.2" width="105.67599999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="175.09436666666664" y="1060.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Zielserver</text>
+</g>
+<g class="node" data-id="proxy_server" data-label="Proxyserver" data-shape="rectangle">
+  <rect x="167.24799999999993" y="957.3" width="120.49600000000001" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="227.49599999999992" y="975.75" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Proxyserver</text>
+</g>
+</svg></div>
+<h2 id="examples">Beispiele</h2>
+<h3 id="basic-tun-usage-for-chinese-users">Grundlegende TUN-Nutzung für Benutzer:innen in China</h3>
+<section>
+<section data-tab="Nur IPv4">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;type&quot;: &quot;tls&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;local&quot;,
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;223.5.5.5&quot;
+      }
+    ],
+    &quot;strategy&quot;: &quot;ipv4_only&quot;
+  },
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.19.0.1/30&quot;],
+      &quot;auto_route&quot;: true,
+      // &quot;auto_redirect&quot;: true, // Unter Linux
+      &quot;strict_route&quot;: true
+    }
+  ],
+  &quot;outbounds&quot;: [
+    // ...
+    {
+      &quot;type&quot;: &quot;direct&quot;,
+      &quot;tag&quot;: &quot;direct&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;sniff&quot;
+      },
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;action&quot;: &quot;hijack-dns&quot;
+      },
+      {
+        &quot;ip_is_private&quot;: true,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;default_domain_resolver&quot;: &quot;local&quot;,
+    &quot;auto_detect_interface&quot;: true
+  }
+}
+</code></pre>
+</section>
+<section data-tab="IPv4 und IPv6">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;type&quot;: &quot;tls&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;local&quot;,
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;223.5.5.5&quot;
+      }
+    ]
+  },
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.19.0.1/30&quot;, &quot;fdfe:dcba:9876::1/126&quot;],
+      &quot;auto_route&quot;: true,
+      // &quot;auto_redirect&quot;: true, // Unter Linux
+      &quot;strict_route&quot;: true
+    }
+  ],
+  &quot;outbounds&quot;: [
+    // ...
+    {
+      &quot;type&quot;: &quot;direct&quot;,
+      &quot;tag&quot;: &quot;direct&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;sniff&quot;
+      },
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;action&quot;: &quot;hijack-dns&quot;
+      },
+      {
+        &quot;ip_is_private&quot;: true,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;default_domain_resolver&quot;: &quot;local&quot;,
+    &quot;auto_detect_interface&quot;: true
+  }
+}
+</code></pre>
+</section>
+<section data-tab="FakeIP">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;type&quot;: &quot;tls&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;local&quot;,
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;223.5.5.5&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;remote&quot;,
+        &quot;type&quot;: &quot;fakeip&quot;,
+        &quot;inet4_range&quot;: &quot;198.18.0.0/15&quot;,
+        &quot;inet6_range&quot;: &quot;2001:2::/48&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;AAAA&quot;
+        ],
+        &quot;server&quot;: &quot;remote&quot;
+      }
+    ],
+    &quot;independent_cache&quot;: true
+  },
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.19.0.1/30&quot;,&quot;fdfe:dcba:9876::1/126&quot;],
+      &quot;auto_route&quot;: true,
+      // &quot;auto_redirect&quot;: true, // Unter Linux
+      &quot;strict_route&quot;: true
+    }
+  ],
+  &quot;outbounds&quot;: [
+    // ...
+    {
+      &quot;type&quot;: &quot;direct&quot;,
+      &quot;tag&quot;: &quot;direct&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;sniff&quot;
+      },
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;action&quot;: &quot;hijack-dns&quot;
+      },
+      {
+        &quot;ip_is_private&quot;: true,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;default_domain_resolver&quot;: &quot;local&quot;,
+    &quot;auto_detect_interface&quot;: true
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="traffic-bypass-usage-for-chinese-users">Umgehung von Datenverkehr für Benutzer:innen in China</h3>
+<section>
+<section data-tab="DNS-Regeln">
+<section>
+<section data-tab="Mit DNS-Lecks">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;type&quot;: &quot;tls&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;local&quot;,
+        &quot;type&quot;: &quot;https&quot;,
+        &quot;server&quot;: &quot;223.5.5.5&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;rule_set&quot;: &quot;geosite-geolocation-cn&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;and&quot;,
+        &quot;rules&quot;: [
+          {
+            &quot;rule_set&quot;: &quot;geosite-geolocation-!cn&quot;,
+            &quot;invert&quot;: true
+          },
+          {
+            &quot;rule_set&quot;: &quot;geoip-cn&quot;
+          }
+        ],
+        &quot;server&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;route&quot;: {
+    &quot;default_domain_resolver&quot;: &quot;local&quot;,
+    &quot;rule_set&quot;: [
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geosite-geolocation-cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs&quot;
+      },
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geosite-geolocation-!cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-!cn.srs&quot;
+      },
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geoip-cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs&quot;
+      }
+    ]
+  },
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;store_rdrc&quot;: true
+    },
+    &quot;clash_api&quot;: {
+      &quot;default_mode&quot;: &quot;Enhanced&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Ohne DNS-Lecks, aber langsamer">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;type&quot;: &quot;tls&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;local&quot;,
+        &quot;type&quot;: &quot;https&quot;,
+        &quot;server&quot;: &quot;223.5.5.5&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;rule_set&quot;: &quot;geosite-geolocation-cn&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;and&quot;,
+        &quot;rules&quot;: [
+          {
+            &quot;rule_set&quot;: &quot;geosite-geolocation-!cn&quot;,
+            &quot;invert&quot;: true
+          },
+          {
+            &quot;rule_set&quot;: &quot;geoip-cn&quot;
+          }
+        ],
+        &quot;server&quot;: &quot;google&quot;,
+        &quot;client_subnet&quot;: &quot;114.114.114.114/24&quot; // Beliebige IP-Adresse eines Clients in China
+      }
+    ]
+  },
+  &quot;route&quot;: {
+    &quot;default_domain_resolver&quot;: &quot;local&quot;,
+    &quot;rule_set&quot;: [
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geosite-geolocation-cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs&quot;
+      },
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geosite-geolocation-!cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-!cn.srs&quot;
+      },
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geoip-cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs&quot;
+      }
+    ]
+  },
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;store_rdrc&quot;: true
+    },
+    &quot;clash_api&quot;: {
+      &quot;default_mode&quot;: &quot;Enhanced&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="Routing-Regeln">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;direct&quot;,
+      &quot;tag&quot;: &quot;direct&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;sniff&quot;
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;or&quot;,
+        &quot;rules&quot;: [
+          {
+            &quot;protocol&quot;: &quot;dns&quot;
+          },
+          {
+            &quot;port&quot;: 53
+          }
+        ],
+        &quot;action&quot;: &quot;hijack-dns&quot;
+      },
+      {
+        &quot;ip_is_private&quot;: true,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;or&quot;,
+        &quot;rules&quot;: [
+          {
+            &quot;port&quot;: 853
+          },
+          {
+            &quot;network&quot;: &quot;udp&quot;,
+            &quot;port&quot;: 443
+          },
+          {
+            &quot;protocol&quot;: &quot;stun&quot;
+          }
+        ],
+        &quot;action&quot;: &quot;reject&quot;
+      },
+      {
+        &quot;rule_set&quot;: &quot;geosite-geolocation-cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;and&quot;,
+        &quot;rules&quot;: [
+          {
+            &quot;rule_set&quot;: &quot;geoip-cn&quot;
+          },
+          {
+            &quot;rule_set&quot;: &quot;geosite-geolocation-!cn&quot;,
+            &quot;invert&quot;: true
+          }
+        ],
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;rule_set&quot;: [
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geoip-cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs&quot;
+      },
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geosite-geolocation-cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs&quot;
+      },
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geosite-geolocation-!cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-!cn.srs&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+14:["$","$L23",null,{"lang":"de","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Client","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Client · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/de/docs/manual/proxy/client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

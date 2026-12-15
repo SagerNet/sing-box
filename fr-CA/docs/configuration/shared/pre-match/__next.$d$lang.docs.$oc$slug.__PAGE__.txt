@@ -1,0 +1,102 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:Te2c,<aside data-type="info" data-title="Modifications dans sing-box 1.14.0">
+<ul>
+<li>⚠️ <a href="#route">route</a></li>
+<li>➕ <a href="#sniff">sniff</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Modifications dans sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+</ul>
+</aside>
+<p>La pré-correspondance est une évaluation des règles effectuée avant l’établissement de la connexion.</p>
+<h3 id="how-it-works">Fonctionnement</h3>
+<p>Lorsqu’un entrant L3 (TUN, WireGuard ou Tailscale) reçoit une demande de connexion, la connexion n’est pas encore établie :
+pour les connexions TCP, aucune donnée de connexion n’est disponible, tandis que pour les connexions UDP, seul le premier paquet l’est.
+Dans cette phase, sing-box exécute les règles de routage en mode pré-correspondance.</p>
+<p>Lorsqu’une règle correspond à une action qui nécessite plus de données de connexion que celles disponibles, la pré-correspondance s’arrête à cette règle.</p>
+<h3 id="supported-actions">Actions prises en charge</h3>
+<h4 id="reject">reject</h4>
+<p>Rejette avec un TCP RST ou un ICMP unreachable.</p>
+<p>Voir <a href="/fr-CA/docs/configuration/route/rule_action/#reject">reject</a> pour plus de détails.</p>
+<h4 id="route">route</h4>
+<aside data-type="info" data-title="Modifications dans sing-box 1.14.0">
+<p>Depuis sing-box 1.14.0, les connexions TCP et UDP peuvent aussi être transférées en L3;
+auparavant, seules les connexions ICMP étaient prises en charge.</p>
+</aside>
+<p>Transfère les connexions directement en L3 vers le sortant indiqué,
+sans passer par la traduction de L3 vers L4.</p>
+<p>Cibles prises en charge :</p>
+<ul>
+<li>Connexions ICMP : sortants Direct et Bridge, et points de terminaison WireGuard / Tailscale.</li>
+<li>Connexions TCP et UDP : sortants Bridge, et points de terminaison WireGuard / Tailscale.</li>
+</ul>
+<p>Le transfert L3 s’applique aussi lorsqu’aucune règle ne correspond et que le sortant par défaut est une cible
+prise en charge; pour les groupes de sortants, le sortant actuellement sélectionné est utilisé.</p>
+<p>Les destinations FakeIP nécessitent une action <code>resolve</code> effectuée lors de la pré-correspondance,
+sinon les connexions sont rejetées.</p>
+<p>Voir <a href="/fr-CA/docs/configuration/route/rule_action/#route">route</a> pour plus de détails.</p>
+<h4 id="sniff">sniff</h4>
+<aside data-type="info" data-title="Depuis sing-box 1.14.0"></aside>
+<p>Pour les connexions UDP, la détection s’exécute sur le premier paquet et l’évaluation des règles se poursuit avec les métadonnées détectées.</p>
+<p>Lorsque les détecteurs ont besoin de plus de données (comme un Client Hello QUIC fragmenté), la pré-correspondance s’arrête à cette règle.</p>
+<p>Pour les connexions TCP, la pré-correspondance s’arrête toujours à cette règle.</p>
+<p>Voir <a href="/fr-CA/docs/configuration/route/rule_action/#sniff">sniff</a> pour plus de détails.</p>
+<h4 id="bypass">bypass</h4>
+<aside data-type="info" data-title="">
+<p>Pris en charge uniquement sous Linux avec <code>auto_redirect</code> activé.</p>
+</aside>
+<p>Contourne sing-box et se connecte directement au niveau du noyau.</p>
+<p>Si <code>outbound</code> n’est pas indiqué, la règle ne correspond que lors de la pré-correspondance d’auto redirect
+et est ignorée dans les autres contextes.</p>
+<p>Dans tous les autres contextes, bypass avec <code>outbound</code> se comporte comme l’action <code>route</code>.</p>
+<p>Voir <a href="/fr-CA/docs/configuration/route/rule_action/#bypass">bypass</a> pour plus de détails.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"fr-CA","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Pré-correspondance","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/pre-match","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"fr-CA","slug":["configuration","shared","pre-match"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"fr-CA","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"fr-CA","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Pré-correspondance · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/fr-CA/docs/configuration/shared/pre-match/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

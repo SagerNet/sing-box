@@ -1,0 +1,24 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>sing-box</title>
+<link rel="canonical" href="https://sing-box.sagernet.org/zh-Hans/docs/clients/general/">
+<script>
+let target = "/zh-Hans/docs/clients/general/";
+let hash = location.hash;
+const aliases = {"general":"通用","profile":"配置文件","local":"本地","icloud-on-ios-and-macos":"icloudios-和-macos","remote":"远程","dashboard":"仪表板","status":"状态","mode":"模式","groups":"分组","chore":"杂项","core":"核心"};
+try {
+  const key = decodeURIComponent(hash.slice(1));
+  if (Object.hasOwn(aliases, key)) {
+    const alias = aliases[key];
+    if (alias.startsWith("/")) {
+      target = alias;
+      hash = "";
+    } else {
+      hash = "#" + alias;
+    }
+  }
+} catch {}
+location.replace(target + location.search + hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=/zh-Hans/docs/clients/general/"></noscript>
+<a href="/zh-Hans/docs/clients/general/">sing-box</a>

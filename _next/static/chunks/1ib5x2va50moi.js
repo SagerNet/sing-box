@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,8627,a=>{"use strict";var b=a.i(54195),c=a.i(79654);a.S([b,"Sidebar,_,SidebarCollapseTrigger,o,SidebarProvider,$",0,c,"SidebarTabsDropdown,f",0,b,"SidebarTrigger,x,useSidebar,i"])},32781,function(a){a.n(a.i(8627))}]);

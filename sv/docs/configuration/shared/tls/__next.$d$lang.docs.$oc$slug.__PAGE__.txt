@@ -1,0 +1,630 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T6eb5,<aside data-type="info" data-title="Ändringar i sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#certificate_sha256">certificate_sha256</a></li>
+<li>➕ <a href="#client_certificate_sha256">client_certificate_sha256</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Ändringar i sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#certificate_provider">certificate_provider</a></li>
+<li>➕ <a href="#handshake_timeout">handshake_timeout</a></li>
+<li>➕ <a href="#spoof">spoof</a></li>
+<li>➕ <a href="#spoof_method">spoof_method</a></li>
+<li>➕ <a href="#engine">engine</a></li>
+<li>⏳ <a href="#acme-fields">acme</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Ändringar i sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#kernel_tx">kernel_tx</a></li>
+<li>➕ <a href="#kernel_rx">kernel_rx</a></li>
+<li>➕ <a href="#curve_preferences">curve_preferences</a></li>
+<li>➕ <a href="#certificate_public_key_sha256">certificate_public_key_sha256</a></li>
+<li>➕ <a href="#client_certificate">client_certificate</a></li>
+<li>➕ <a href="#client_certificate_path">client_certificate_path</a></li>
+<li>➕ <a href="#client_key">client_key</a></li>
+<li>➕ <a href="#client_key_path">client_key_path</a></li>
+<li>➕ <a href="#client_authentication">client_authentication</a></li>
+<li>➕ <a href="#client_certificate_public_key_sha256">client_certificate_public_key_sha256</a></li>
+<li>➕ <a href="#query_server_name">ech.query_server_name</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Ändringar i sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#fragment">fragment</a></li>
+<li>➕ <a href="#fragment_fallback_delay">fragment_fallback_delay</a></li>
+<li>➕ <a href="#record_fragment">record_fragment</a></li>
+<li>⏳ <a href="#pq_signature_schemes_enabled">ech.pq_signature_schemes_enabled</a></li>
+<li>⏳ <a href="#dynamic_record_sizing_disabled">ech.dynamic_record_sizing_disabled</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Ändringar i sing-box 1.10.0">
+<ul>
+<li>⚠️ <a href="#utls">utls</a></li>
+</ul>
+</aside>
+<h3 id="inbound">Inkommande</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;client_authentication&quot;: &quot;&quot;,
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: [],
+  &quot;client_certificate_sha256&quot;: [],
+  &quot;client_certificate_public_key_sha256&quot;: [],
+  &quot;key&quot;: [],
+  &quot;key_path&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;certificate_provider&quot;: &quot;&quot;,
+
+  // Föråldrat
+
+  &quot;acme&quot;: {
+    &quot;domain&quot;: [],
+    &quot;data_directory&quot;: &quot;&quot;,
+    &quot;default_server_name&quot;: &quot;&quot;,
+    &quot;email&quot;: &quot;&quot;,
+    &quot;provider&quot;: &quot;&quot;,
+    &quot;disable_http_challenge&quot;: false,
+    &quot;disable_tls_alpn_challenge&quot;: false,
+    &quot;alternative_http_port&quot;: 0,
+    &quot;alternative_tls_port&quot;: 0,
+    &quot;external_account&quot;: {
+      &quot;key_id&quot;: &quot;&quot;,
+      &quot;mac_key&quot;: &quot;&quot;
+    },
+    &quot;dns01_challenge&quot;: {}
+  },
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;key&quot;: [],
+    &quot;key_path&quot;: &quot;&quot;,
+
+    // Föråldrat
+    
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;handshake&quot;: {
+      &quot;server&quot;: &quot;google.com&quot;,
+      &quot;server_port&quot;: 443,
+
+      ... // Dial-fält
+    },
+    &quot;private_key&quot;: &quot;UuMBgl7MXTPx9inmQp2UC7Jcnwc6XYbwDNebonM-FCc&quot;,
+    &quot;short_id&quot;: [
+      &quot;0123456789abcdef&quot;
+    ],
+    &quot;max_time_difference&quot;: &quot;1m&quot;
+  }
+}
+</code></pre>
+<h3 id="outbound">Utgående</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;engine&quot;: &quot;&quot;,
+  &quot;disable_sni&quot;: false,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;insecure&quot;: false,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: &quot;&quot;,
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;certificate_sha256&quot;: [],
+  &quot;certificate_public_key_sha256&quot;: [],
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;client_key&quot;: [],
+  &quot;client_key_path&quot;: &quot;&quot;,
+  &quot;fragment&quot;: false,
+  &quot;fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;record_fragment&quot;: false,
+  &quot;spoof&quot;: &quot;&quot;,
+  &quot;spoof_method&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;config&quot;: [],
+    &quot;config_path&quot;: &quot;&quot;,
+    &quot;query_server_name&quot;: &quot;&quot;,
+
+    // Föråldrat
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;utls&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;fingerprint&quot;: &quot;&quot;
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;public_key&quot;: &quot;jNXHt1yRo0vDuchQlIP6Z0ZvjT3KtzVI-T4E7RoLJS0&quot;,
+    &quot;short_id&quot;: &quot;0123456789abcdef&quot;
+  }
+}
+</code></pre>
+<p>Värden för TLS-version:</p>
+<ul>
+<li><code>1.0</code></li>
+<li><code>1.1</code></li>
+<li><code>1.2</code></li>
+<li><code>1.3</code></li>
+</ul>
+<p>Värden för chiffersviter:</p>
+<ul>
+<li><code>TLS_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p>Du kan utelämna JSON-arrayens [] när innehållet bara består av ett element</p>
+</aside>
+<h3 id="fields">Fält</h3>
+<h4 id="enabled">enabled</h4>
+<p>Aktivera TLS.</p>
+<h4 id="engine">engine</h4>
+<aside data-type="info" data-title="Sedan sing-box 1.14.0"></aside>
+<p><strong>Endast klient</strong></p>
+<p>TLS-motorn som ska användas.</p>
+<p>Värden:</p>
+<ul>
+<li><code>go</code> (standard)</li>
+<li><code>apple</code></li>
+<li><code>windows</code></li>
+</ul>
+<p>Fält som stöds:</p>
+<ul>
+<li><code>server_name</code></li>
+<li><code>insecure</code></li>
+<li><code>alpn</code></li>
+<li><code>min_version</code></li>
+<li><code>max_version</code></li>
+<li><code>certificate</code> / <code>certificate_path</code></li>
+<li><code>certificate_sha256</code></li>
+<li><code>certificate_public_key_sha256</code></li>
+<li><code>handshake_timeout</code></li>
+</ul>
+<p>Fält som inte stöds:</p>
+<ul>
+<li><code>disable_sni</code></li>
+<li><code>cipher_suites</code></li>
+<li><code>curve_preferences</code></li>
+<li><code>client_certificate</code> / <code>client_certificate_path</code> / <code>client_key</code> / <code>client_key_path</code></li>
+<li><code>fragment</code> / <code>record_fragment</code></li>
+<li><code>kernel_tx</code> / <code>kernel_rx</code></li>
+<li><code>ech</code></li>
+<li><code>utls</code></li>
+<li><code>reality</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p><code>windows</code> använder Schannel via SSPI. Endast tillgängligt i Windows version 17763 eller senare (Windows 10 version 1809, Windows Server 2019 eller senare).</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>TLS 1.3 förhandlas endast på Windows 11 eller Windows Server 2022 och senare.</p>
+</aside>
+<p>Standardintervallet för versioner är TLS 1.2 till TLS 1.3, samma som för motorn <code>go</code>.</p>
+<h4 id="disable_sni">disable_sni</h4>
+<p><strong>Endast klient</strong></p>
+<p>Skicka inte servernamnet i ClientHello.</p>
+<h4 id="server_name">server_name</h4>
+<p>Används för att verifiera värdnamnet i de returnerade certifikaten om inte insecure anges.</p>
+<p>Det inkluderas även i klientens handskakning för att stödja virtuella värdar, om det inte är en IP-adress.</p>
+<h4 id="insecure">insecure</h4>
+<p><strong>Endast klient</strong></p>
+<p>Accepterar alla servercertifikat.</p>
+<h4 id="alpn">alpn</h4>
+<p>Lista över protokoll på applikationsnivå som stöds, i prioritetsordning.</p>
+<p>Om båda parter stöder ALPN väljs ett protokoll från den här listan, och anslutningen misslyckas om det inte finns
+något protokoll som båda stöder.</p>
+<p>Se <a href="https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation">Application-Layer Protocol Negotiation</a>.</p>
+<h4 id="min_version">min_version</h4>
+<p>Den lägsta TLS-version som accepteras.</p>
+<p>TLS 1.2 används som standard.</p>
+<h4 id="max_version">max_version</h4>
+<p>Den högsta TLS-version som accepteras.</p>
+<p>Som standard är den högsta versionen för närvarande TLS 1.3.</p>
+<h4 id="cipher_suites">cipher_suites</h4>
+<p>Lista över aktiverade chiffersviter för TLS 1.0–1.2. Listans ordning ignoreras.
+Observera att chiffersviter för TLS 1.3 inte går att konfigurera.</p>
+<p>Om fältet är tomt används en säker standardlista. Standardchiffersviterna kan ändras med tiden.</p>
+<h4 id="curve_preferences">curve_preferences</h4>
+<p>Uppsättning nyckelutbytesmekanismer som stöds. Listans ordning ignoreras, och nyckelutbytesmekanismer väljs
+från listan enligt Golangs interna prioritetsordning.</p>
+<p>Tillgängliga värden, som även utgör standardlistan:</p>
+<ul>
+<li><code>P256</code></li>
+<li><code>P384</code></li>
+<li><code>P521</code></li>
+<li><code>X25519</code></li>
+<li><code>X25519MLKEM768</code></li>
+</ul>
+<h4 id="certificate">certificate</h4>
+<p>Servercertifikatkedjan som en radmatris i PEM-format.</p>
+<h4 id="certificate_path">certificate_path</h4>
+<aside data-type="info" data-title="">
+<p>Läses in automatiskt igen om filen ändras.</p>
+</aside>
+<p>Sökvägen till servercertifikatkedjan i PEM-format.</p>
+<h4 id="certificate_sha256">certificate_sha256</h4>
+<aside data-type="info" data-title="Sedan sing-box 1.15.0"></aside>
+<p><strong>Endast klient</strong></p>
+<p>Lista över SHA-256-hashar för servercertifikat i base64-format.</p>
+<p>Hashen beräknas över hela det DER-kodade certifikatet. Använd <code>certificate_public_key_sha256</code> för att endast fästa den offentliga nyckeln.</p>
+<p>Använd följande kommandon för att generera SHA-256-hashen för ett certifikat:</p>
+<pre><code class="language-bash"># För en certifikatfil
+openssl x509 -in certificate.pem -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# För ett certifikat från en fjärrserver
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="certificate_public_key_sha256">certificate_public_key_sha256</h4>
+<p><strong>Endast klient</strong></p>
+<p>Lista över SHA-256-hashar för servercertifikatens offentliga nycklar i base64-format.</p>
+<p>Använd följande kommandon för att generera SHA-256-hashen för ett certifikats offentliga nyckel:</p>
+<pre><code class="language-bash"># För en certifikatfil
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# För ett certifikat från en fjärrserver
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="client_certificate">client_certificate</h4>
+<p><strong>Endast klient</strong></p>
+<p>Klientcertifikatkedjan som en radmatris i PEM-format.</p>
+<h4 id="client_certificate_path">client_certificate_path</h4>
+<p><strong>Endast klient</strong></p>
+<p>Sökvägen till klientcertifikatkedjan i PEM-format.</p>
+<h4 id="client_key">client_key</h4>
+<p><strong>Endast klient</strong></p>
+<p>Klientens privata nyckel som en radmatris i PEM-format.</p>
+<h4 id="client_key_path">client_key_path</h4>
+<p><strong>Endast klient</strong></p>
+<p>Sökvägen till klientens privata nyckel i PEM-format.</p>
+<h4 id="key">key</h4>
+<p><strong>Endast server</strong></p>
+<p>Serverns privata nyckel som en radmatris i PEM-format.</p>
+<h4 id="key_path">key_path</h4>
+<p><strong>Endast server</strong></p>
+<aside data-type="info" data-title="">
+<p>Läses in automatiskt igen om filen ändras.</p>
+</aside>
+<p>Sökvägen till serverns privata nyckel i PEM-format.</p>
+<h4 id="client_authentication">client_authentication</h4>
+<p><strong>Endast server</strong></p>
+<p>Typen av klientautentisering som ska användas.</p>
+<p>Tillgängliga värden:</p>
+<ul>
+<li><code>no</code> (standard)</li>
+<li><code>request</code></li>
+<li><code>require-any</code></li>
+<li><code>verify-if-given</code></li>
+<li><code>require-and-verify</code></li>
+</ul>
+<p>Ett av <code>client_certificate</code>, <code>client_certificate_path</code>, <code>client_certificate_sha256</code> eller <code>client_certificate_public_key_sha256</code> krävs
+om det här alternativet är inställt på <code>verify-if-given</code> eller <code>require-and-verify</code>.</p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p><strong>Endast server</strong></p>
+<p>Klientcertifikatkedjan som en radmatris i PEM-format.</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p><strong>Endast server</strong></p>
+<aside data-type="info" data-title="">
+<p>Läses in automatiskt igen om filen ändras.</p>
+</aside>
+<p>Lista över sökvägar till klientcertifikatkedjor i PEM-format.</p>
+<h4 id="client_certificate_sha256">client_certificate_sha256</h4>
+<aside data-type="info" data-title="Sedan sing-box 1.15.0"></aside>
+<p><strong>Endast server</strong></p>
+<p>Lista över SHA-256-hashar för klientcertifikat i base64-format.</p>
+<p>Hashen beräknas över hela det DER-kodade certifikatet, se <a href="#certificate_sha256">certificate_sha256</a>.</p>
+<h4 id="client_certificate_public_key_sha256">client_certificate_public_key_sha256</h4>
+<p><strong>Endast server</strong></p>
+<p>Lista över SHA-256-hashar för klientcertifikatens offentliga nycklar i base64-format.</p>
+<p>Använd följande kommandon för att generera SHA-256-hashen för ett certifikats offentliga nyckel:</p>
+<pre><code class="language-bash"># För en certifikatfil
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# För ett certifikat från en fjärrserver
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="kernel_tx">kernel_tx</h4>
+<aside data-type="info" data-title="">
+<p>Stöds endast på Linux 5.1+. Använd en nyare kärna om möjligt.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Endast TLS 1.3 stöds.</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>kTLS TX kan endast förbättra prestandan när <code>splice(2)</code> är tillgängligt (båda ändar måste vara TCP eller TLS utan ytterligare protokoll efter handskakningen); annars försämras prestandan med säkerhet.</p>
+</aside>
+<p>Aktivera stöd för sändning med kernel-TLS.</p>
+<h4 id="kernel_rx">kernel_rx</h4>
+<aside data-type="info" data-title="">
+<p>Stöds endast på Linux 5.1+. Använd en nyare kärna om möjligt.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Endast TLS 1.3 stöds.</p>
+</aside>
+<aside data-type="error" data-title="">
+<p>kTLS RX försämrar prestandan med säkerhet även om <code>splice(2)</code> används, så det rekommenderas inte att aktivera det.</p>
+</aside>
+<p>Aktivera stöd för mottagning med kernel-TLS.</p>
+<h4 id="handshake_timeout">handshake_timeout</h4>
+<aside data-type="info" data-title="Sedan sing-box 1.14.0"></aside>
+<p>Tidsgräns för TLS-handskakning i Golangs Duration-format.</p>
+<p><code>15s</code> används som standard.</p>
+<h4 id="certificate_provider">certificate_provider</h4>
+<aside data-type="info" data-title="Sedan sing-box 1.14.0"></aside>
+<p><strong>Endast server</strong></p>
+<p>En sträng eller ett objekt.</p>
+<p>Som sträng: taggen för en delad <a href="/sv/docs/configuration/shared/certificate-provider/">certifikatleverantör</a>.</p>
+<p>Som objekt: en inbäddad certifikatleverantör. Se <a href="/sv/docs/configuration/shared/certificate-provider/">Certifikatleverantör</a> för tillgängliga typer och fält.</p>
+<h2 id="custom-tls-support">Stöd för anpassad TLS</h2>
+<aside data-type="info" data-title="QUIC-stöd">
+<p>Endast ECH stöds i QUIC.</p>
+</aside>
+<h4 id="utls">utls</h4>
+<p><strong>Endast klient</strong></p>
+<aside data-type="error" data-title="Rekommenderas inte">
+<p>Forskare har upprepade gånger upptäckt sårbarheter för fingeravtryck i uTLS.</p>
+<p>uTLS är ett Go-bibliotek som försöker efterlikna webbläsares TLS-fingeravtryck genom att kopiera
+ClientHello-strukturen. Webbläsare använder dock helt andra TLS-stackar
+(Chrome använder BoringSSL, Firefox använder NSS) med egna implementeringsbeteenden
+som inte kan återskapas genom att bara kopiera handskakningsformatet, vilket gör det möjligt att upptäcka det.
+Dessutom underhålls biblioteket inte aktivt och har dålig kodkvalitet,
+vilket gör det olämpligt för att kringgå censur.</p>
+<p>Använd i stället <a href="/sv/docs/configuration/inbound/naive/">NaiveProxy</a> för motstånd mot TLS-fingeravtryck.</p>
+</aside>
+<p>uTLS är en förgrening av ”crypto/tls” som ger motstånd mot fingeravtryck av ClientHello.</p>
+<p>Tillgängliga värden för fingeravtryck:</p>
+<aside data-type="warn" data-title="Borttaget sedan sing-box 1.10.0">
+<p>Vissa äldre chrome-fingeravtryck har tagits bort och faller tillbaka till chrome:</p>
+<ul>
+<li>❌ chrome_psk</li>
+<li>❌ chrome_psk_shuffle</li>
+<li>❌ chrome_padding_psk_shuffle</li>
+<li>❌ chrome_pq</li>
+<li>❌ chrome_pq_psk</li>
+</ul>
+</aside>
+<ul>
+<li>chrome</li>
+<li>firefox</li>
+<li>edge</li>
+<li>safari</li>
+<li>360</li>
+<li>qq</li>
+<li>ios</li>
+<li>android</li>
+<li>random</li>
+<li>randomized</li>
+</ul>
+<p>Om fältet är tomt används Chrome-fingeravtrycket.</p>
+<h3 id="ech-fields">ECH-fält</h3>
+<p>ECH (Encrypted Client Hello) är ett TLS-tillägg som låter en klient kryptera den första delen av sitt ClientHello-
+meddelande.</p>
+<p>ECH-nyckeln och konfigurationen kan genereras med <code>sing-box generate ech-keypair</code>.</p>
+<h4 id="pq_signature_schemes_enabled">pq_signature_schemes_enabled</h4>
+<aside data-type="error" data-title="Föråldrat i sing-box 1.12.0">
+<p><code>pq_signature_schemes_enabled</code> är föråldrat i sing-box 1.12.0 och borttaget i sing-box 1.13.0.</p>
+</aside>
+<p>Aktivera stöd för postkvantsignaturscheman för motpartens certifikat.</p>
+<h4 id="dynamic_record_sizing_disabled">dynamic_record_sizing_disabled</h4>
+<aside data-type="error" data-title="Föråldrat i sing-box 1.12.0">
+<p><code>dynamic_record_sizing_disabled</code> är föråldrat i sing-box 1.12.0 och borttaget i sing-box 1.13.0.</p>
+</aside>
+<p>Inaktiverar adaptiv storleksanpassning av TLS-poster.</p>
+<p>Om true används alltid största möjliga storlek på TLS-poster.<br />
+Om false kan storleken på TLS-poster justeras för att försöka förbättra latensen.</p>
+<h4 id="key-1">key</h4>
+<p><strong>Endast server</strong></p>
+<p>ECH-nyckeln som en radmatris i PEM-format.</p>
+<h4 id="key_path-1">key_path</h4>
+<p><strong>Endast server</strong></p>
+<aside data-type="info" data-title="">
+<p>Läses in automatiskt igen om filen ändras.</p>
+</aside>
+<p>Sökvägen till ECH-nyckeln i PEM-format.</p>
+<h4 id="config">config</h4>
+<p><strong>Endast klient</strong></p>
+<p>ECH-konfigurationen som en radmatris i PEM-format.</p>
+<p>Om fältet är tomt görs ett försök att läsa in från DNS.</p>
+<h4 id="config_path">config_path</h4>
+<p><strong>Endast klient</strong></p>
+<p>Sökvägen till ECH-konfigurationen i PEM-format.</p>
+<p>Om fältet är tomt görs ett försök att läsa in från DNS.</p>
+<h4 id="query_server_name">query_server_name</h4>
+<p><strong>Endast klient</strong></p>
+<p>Åsidosätter domännamnet som används för frågor efter ECH HTTPS-poster.</p>
+<p>Om fältet är tomt används <code>server_name</code> för frågorna.</p>
+<h4 id="fragment">fragment</h4>
+<p><strong>Endast klient</strong></p>
+<p>Fragmentera TLS-handskakningar för att kringgå brandväggar.</p>
+<p>Den här funktionen är avsedd att kringgå enkla brandväggar baserade på <strong>matchning av klartextpaket</strong>
+och bör inte användas för att kringgå verklig censur.</p>
+<p>På grund av dålig prestanda bör du först prova <code>record_fragment</code> och endast tillämpa detta på servernamn som är kända för att blockeras.</p>
+<p>På Linux, Apple-plattformar och (administratörsbehörighet krävs) Windows
+kan väntetiden identifieras automatiskt. Annars faller den tillbaka till
+att vänta en fast tid som anges av <code>fragment_fallback_delay</code>.</p>
+<p>Om den faktiska väntetiden är kortare än 20 ms faller den dessutom tillbaka till att vänta en fast tid,
+eftersom målet då anses vara lokalt eller bakom en transparent proxy.</p>
+<h4 id="fragment_fallback_delay">fragment_fallback_delay</h4>
+<p><strong>Endast klient</strong></p>
+<p>Reservvärdet som används när TLS-segmenteringen inte automatiskt kan avgöra väntetiden.</p>
+<p><code>500ms</code> används som standard.</p>
+<h4 id="record_fragment">record_fragment</h4>
+<p><strong>Endast klient</strong></p>
+<p>Fragmentera TLS-handskakningen i flera TLS-poster för att kringgå brandväggar.</p>
+<h4 id="spoof">spoof</h4>
+<aside data-type="info" data-title="Sedan sing-box 1.14.0"></aside>
+<p><strong>Endast klient</strong></p>
+<aside data-type="info" data-title="">
+<p>Stöds endast på Linux, macOS och Windows och kräver utökad behörighet.</p>
+</aside>
+<p>Injicera ett förfalskat TLS ClientHello med ett tillåtet SNI före det riktiga
+för att lura SNI-filtrerande mellanliggande enheter som tillåter specifika värdnamn.</p>
+<p>Kräver <code>CAP_NET_RAW</code> och <code>CAP_NET_ADMIN</code> på Linux, root på macOS och
+administratör på Windows. Windows på ARM64 stöds inte.</p>
+<h4 id="spoof_method">spoof_method</h4>
+<aside data-type="info" data-title="Sedan sing-box 1.14.0"></aside>
+<p><strong>Endast klient</strong></p>
+<p>Hur det förfalskade segmentet avvisas av den riktiga servern.</p>
+<table>
+<thead>
+<tr><th>Värde</th><th>Beteende</th></tr>
+</thead>
+<tbody>
+<tr><td><code>wrong-sequence</code> (standard)</td><td>Det förfalskade segmentets TCP-sekvensnummer placeras före serverns mottagningsfönster.</td></tr>
+<tr><td><code>wrong-checksum</code></td><td>Det förfalskade segmentets TCP-kontrollsumma är avsiktligt ogiltig.</td></tr>
+<tr><td><code>wrong-ack</code></td><td>Det förfalskade segmentets TCP-kvitteringsnummer placeras före serverns sändningsfönster.</td></tr>
+<tr><td><code>wrong-md5</code></td><td>Det förfalskade segmentet innehåller ett TCP-MD5-signaturalternativ.</td></tr>
+<tr><td><code>wrong-timestamp</code></td><td>Det förfalskade segmentet innehåller en bakåtdaterad TCP-tidsstämpel. Endast Linux/Windows; stöds inte på macOS.</td></tr>
+</tbody>
+</table>
+<h3 id="acme-fields">ACME-fält</h3>
+<aside data-type="error" data-title="Föråldrat i sing-box 1.14.0">
+<p>Inbäddade ACME-alternativ är föråldrade i sing-box 1.14.0 och tas bort i sing-box 1.16.0, se <a href="/sv/docs/migration/#migrate-inline-acme-to-certificate-provider">Migrering</a>.</p>
+</aside>
+<h4 id="domain">domain</h4>
+<p>Lista med domäner.</p>
+<p>Om fältet är tomt inaktiveras ACME.</p>
+<h4 id="data_directory">data_directory</h4>
+<p>Katalogen där ACME-data lagras.</p>
+<p>Om fältet är tomt används <code>$XDG_DATA_HOME/certmagic|$HOME/.local/share/certmagic</code>.</p>
+<h4 id="default_server_name">default_server_name</h4>
+<p>Servernamnet som används vid val av certifikat om fältet ServerName i ClientHello är tomt.</p>
+<h4 id="email">email</h4>
+<p>E-postadressen som används när ett ACME-serverkonto skapas eller ett befintligt väljs</p>
+<h4 id="provider">provider</h4>
+<p>ACME-CA-leverantören som ska användas.</p>
+<table>
+<thead>
+<tr><th>Värde</th><th>Leverantör</th></tr>
+</thead>
+<tbody>
+<tr><td><code>letsencrypt</code> (standard)</td><td>Let's Encrypt</td></tr>
+<tr><td><code>zerossl</code></td><td>ZeroSSL</td></tr>
+<tr><td><code>https://...</code></td><td>Anpassad</td></tr>
+</tbody>
+</table>
+<h4 id="disable_http_challenge">disable_http_challenge</h4>
+<p>Inaktivera alla HTTP-utmaningar.</p>
+<h4 id="disable_tls_alpn_challenge">disable_tls_alpn_challenge</h4>
+<p>Inaktivera alla TLS-ALPN-utmaningar</p>
+<h4 id="alternative_http_port">alternative_http_port</h4>
+<p>Alternativ port för ACME:s HTTP-utmaning; om den inte är tom används den här porten i stället för 80 för att starta en
+lyssnare för HTTP-utmaningen.</p>
+<h4 id="alternative_tls_port">alternative_tls_port</h4>
+<p>Alternativ port för ACME:s TLS-ALPN-utmaning; systemet måste vidarebefordra 443 till den här porten för att utmaningen ska
+lyckas.</p>
+<h4 id="external_account">external_account</h4>
+<p>EAB (External Account Binding) innehåller den information som krävs för att binda eller mappa ett ACME-konto till ett annat
+konto som CA:n känner till.</p>
+<p>Externa kontobindningar ”används för att koppla ett ACME-konto till ett befintligt konto i ett system utanför ACME, t.ex.
+en kunddatabas hos en CA.</p>
+<p>För att aktivera ACME-kontobindning måste den CA som driver ACME-servern ge ACME-klienten en MAC-nyckel och en
+nyckelidentifierare via någon mekanism utanför ACME. §7.3.4</p>
+<h4 id="external_accountkey_id">external_account.key_id</h4>
+<p>Nyckelidentifieraren.</p>
+<h4 id="external_accountmac_key">external_account.mac_key</h4>
+<p>MAC-nyckeln.</p>
+<h4 id="dns01_challenge">dns01_challenge</h4>
+<p>Fält för ACME:s DNS01-utmaning. Om det är konfigurerat inaktiveras andra utmaningsmetoder.</p>
+<p>Se <a href="/sv/docs/configuration/shared/dns01_challenge/">Fält för DNS01-utmaning</a> för mer information.</p>
+<h3 id="reality-fields">Reality-fält</h3>
+<h4 id="handshake">handshake</h4>
+<p><strong>Endast server</strong></p>
+<p><strong>Obligatoriskt</strong></p>
+<p>Adress till handskakningsservern och <a href="/sv/docs/configuration/shared/dial/">Dial-fält</a>.</p>
+<h4 id="private_key">private_key</h4>
+<p><strong>Endast server</strong></p>
+<p><strong>Obligatoriskt</strong></p>
+<p>Privat nyckel, genererad med <code>sing-box generate reality-keypair</code>.</p>
+<h4 id="public_key">public_key</h4>
+<p><strong>Endast klient</strong></p>
+<p><strong>Obligatoriskt</strong></p>
+<p>Offentlig nyckel, genererad med <code>sing-box generate reality-keypair</code>.</p>
+<h4 id="short_id">short_id</h4>
+<p><strong>Obligatoriskt</strong></p>
+<p>En hexadecimal sträng med noll till åtta siffror.</p>
+<h4 id="max_time_difference">max_time_difference</h4>
+<p><strong>Endast server</strong></p>
+<p>Den största tillåtna tidsskillnaden mellan servern och klienten.</p>
+<p>Om fältet är tomt inaktiveras kontrollen.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"sv","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"TLS","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/tls","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"sv","slug":["configuration","shared","tls"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"sv","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"sv","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"TLS · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/sv/docs/configuration/shared/tls/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

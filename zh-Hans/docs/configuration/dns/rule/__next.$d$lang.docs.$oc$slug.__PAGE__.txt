@@ -1,0 +1,625 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T6c5d,<aside data-type="info" data-title="sing-box 1.15.0 中的更改">
+<ul>
+<li>➕ <a href="#dns_server_address">dns_server_address</a></li>
+<li>➕ <a href="#dns_search_domain">dns_search_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0 中的更改">
+<ul>
+<li>➕ <a href="#source_mac_address">source_mac_address</a></li>
+<li>➕ <a href="#source_hostname">source_hostname</a></li>
+<li>➕ <a href="#preferred_by">preferred_by</a></li>
+<li>➕ <a href="#match_response">match_response</a></li>
+<li>⏳ <a href="#rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</a></li>
+<li>➕ <a href="#response_rcode">response_rcode</a></li>
+<li>➕ <a href="#response_answer">response_answer</a></li>
+<li>➕ <a href="#response_ns">response_ns</a></li>
+<li>➕ <a href="#response_extra">response_extra</a></li>
+<li>➕ <a href="#package_name_regex">package_name_regex</a></li>
+<li>➕ <a href="#query_client_subnet">query_client_subnet</a></li>
+<li>➕ <a href="#query_dnssec">query_dnssec</a></li>
+<li>⚠️ <a href="#ip_version">ip_version</a></li>
+<li>⚠️ <a href="#query_type">query_type</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0 中的更改">
+<ul>
+<li>➕ <a href="#interface_address">interface_address</a></li>
+<li>➕ <a href="#network_interface_address">network_interface_address</a></li>
+<li>➕ <a href="#default_interface_address">default_interface_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 中的更改">
+<ul>
+<li>➕ <a href="#ip_accept_any">ip_accept_any</a></li>
+<li>⏳ <a href="#outbound">outbound</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0 中的更改">
+<ul>
+<li>➕ <a href="#action">action</a></li>
+<li>⚠️ <a href="#server">server</a></li>
+<li>⚠️ <a href="#disable_cache">disable_cache</a></li>
+<li>⚠️ <a href="#rewrite_ttl">rewrite_ttl</a></li>
+<li>⚠️ <a href="#client_subnet">client_subnet</a></li>
+<li>➕ <a href="#network_type">network_type</a></li>
+<li>➕ <a href="#network_is_expensive">network_is_expensive</a></li>
+<li>➕ <a href="#network_is_constrained">network_is_constrained</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.10.0 中的更改">
+<ul>
+<li>⏳ <a href="#rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</a></li>
+<li>➕ <a href="#rule_set_ip_cidr_match_source">rule_set_ip_cidr_match_source</a></li>
+<li>➕ <a href="#rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</a></li>
+<li>➕ <a href="#process_path_regex">process_path_regex</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.9.0 中的更改">
+<ul>
+<li>➕ <a href="#geoip">geoip</a></li>
+<li>➕ <a href="#ip_cidr">ip_cidr</a></li>
+<li>➕ <a href="#ip_is_private">ip_is_private</a></li>
+<li>➕ <a href="#client_subnet">client_subnet</a></li>
+<li>➕ <a href="#rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0 中的更改">
+<ul>
+<li>➕ <a href="#rule_set">rule_set</a></li>
+<li>➕ <a href="#source_ip_is_private">source_ip_is_private</a></li>
+<li>⏳ <a href="#geoip">geoip</a></li>
+<li>⏳ <a href="#geosite">geosite</a></li>
+</ul>
+</aside>
+<h3 id="结构">结构</h3>
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;inbound&quot;: [
+          &quot;mixed-in&quot;
+        ],
+        &quot;ip_version&quot;: 6,
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;HTTPS&quot;,
+          32768
+        ],
+        &quot;query_client_subnet&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;query_dnssec&quot;: false,
+        &quot;network&quot;: &quot;tcp&quot;,
+        &quot;auth_user&quot;: [
+          &quot;usera&quot;,
+          &quot;userb&quot;
+        ],
+        &quot;protocol&quot;: [
+          &quot;tls&quot;,
+          &quot;http&quot;,
+          &quot;quic&quot;
+        ],
+        &quot;domain&quot;: [
+          &quot;test.com&quot;
+        ],
+        &quot;domain_suffix&quot;: [
+          &quot;.cn&quot;
+        ],
+        &quot;domain_keyword&quot;: [
+          &quot;test&quot;
+        ],
+        &quot;domain_regex&quot;: [
+          &quot;^stun\\..+&quot;
+        ],
+        &quot;source_ip_cidr&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;source_ip_is_private&quot;: false,
+        &quot;source_port&quot;: [
+          12345
+        ],
+        &quot;source_port_range&quot;: [
+          &quot;1000:2000&quot;,
+          &quot;:3000&quot;,
+          &quot;4000:&quot;
+        ],
+        &quot;port&quot;: [
+          80,
+          443
+        ],
+        &quot;port_range&quot;: [
+          &quot;1000:2000&quot;,
+          &quot;:3000&quot;,
+          &quot;4000:&quot;
+        ],
+        &quot;process_name&quot;: [
+          &quot;curl&quot;
+        ],
+        &quot;process_path&quot;: [
+          &quot;/usr/bin/curl&quot;
+        ],
+        &quot;process_path_regex&quot;: [
+          &quot;^/usr/bin/.+&quot;
+        ],
+        &quot;package_name&quot;: [
+          &quot;com.termux&quot;
+        ],
+        &quot;package_name_regex&quot;: [
+          &quot;^com\\.termux.*&quot;
+        ],
+        &quot;user&quot;: [
+          &quot;sekai&quot;
+        ],
+        &quot;user_id&quot;: [
+          1000
+        ],
+        &quot;clash_mode&quot;: &quot;direct&quot;,
+        &quot;network_type&quot;: [
+          &quot;wifi&quot;
+        ],
+        &quot;network_is_expensive&quot;: false,
+        &quot;network_is_constrained&quot;: false,
+        &quot;interface_address&quot;: {
+          &quot;en0&quot;: [
+            &quot;2000::/3&quot;
+          ]
+        },
+        &quot;network_interface_address&quot;: {
+          &quot;wifi&quot;: [
+            &quot;2000::/3&quot;
+          ]
+        },
+        &quot;default_interface_address&quot;: [
+          &quot;2000::/3&quot;
+        ],
+        &quot;source_mac_address&quot;: [
+          &quot;00:11:22:33:44:55&quot;
+        ],
+        &quot;source_hostname&quot;: [
+          &quot;my-device&quot;
+        ],
+        &quot;preferred_by&quot;: [
+          &quot;local&quot;,
+          &quot;ts-dns&quot;
+        ],
+        &quot;dns_server_address&quot;: {
+          &quot;local&quot;: [
+            &quot;192.168.1.1/32&quot;
+          ]
+        },
+        &quot;dns_search_domain&quot;: {
+          &quot;ts-dns&quot;: [
+            &quot;example.ts.net&quot;
+          ]
+        },
+        &quot;wifi_ssid&quot;: [
+          &quot;My WIFI&quot;
+        ],
+        &quot;wifi_bssid&quot;: [
+          &quot;00:00:00:00:00:00&quot;
+        ],
+        &quot;rule_set&quot;: [
+          &quot;geoip-cn&quot;,
+          &quot;geosite-cn&quot;
+        ],
+        &quot;rule_set_ip_cidr_match_source&quot;: false,
+        &quot;match_response&quot;: false,
+        &quot;ip_cidr&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;ip_is_private&quot;: false,
+        &quot;ip_accept_any&quot;: false,
+        &quot;response_rcode&quot;: &quot;&quot;,
+        &quot;response_answer&quot;: [],
+        &quot;response_ns&quot;: [],
+        &quot;response_extra&quot;: [],
+        &quot;invert&quot;: false,
+        &quot;outbound&quot;: [
+          &quot;direct&quot;
+        ],
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;,
+
+        // 已弃用
+
+        &quot;rule_set_ip_cidr_accept_empty&quot;: false,
+        &quot;rule_set_ipcidr_match_source&quot;: false,
+        &quot;geosite&quot;: [
+          &quot;cn&quot;
+        ],
+        &quot;source_geoip&quot;: [
+          &quot;private&quot;
+        ],
+        &quot;geoip&quot;: [
+          &quot;cn&quot;
+        ]
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;and&quot;,
+        &quot;rules&quot;: [],
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+
+</code></pre>
+<aside data-type="info" data-title="">
+<p>当内容只有一项时，可以忽略 JSON 数组 [] 标签</p>
+</aside>
+<h3 id="默认字段">默认字段</h3>
+<aside data-type="info" data-title="">
+<p>默认规则使用以下匹配逻辑:<br />
+(<code>domain</code> || <code>domain_suffix</code> || <code>domain_keyword</code> || <code>domain_regex</code> || <code>geosite</code> || <code>ip_cidr</code> || <code>ip_is_private</code> || <code>ip_accept_any</code>) &amp;&amp;<br />
+(<code>port</code> || <code>port_range</code>) &amp;&amp;<br />
+(<code>source_geoip</code> || <code>source_ip_cidr</code> || <code>source_ip_is_private</code>) &amp;&amp;<br />
+(<code>source_port</code> || <code>source_port_range</code>) &amp;&amp;<br />
+<code>其他字段</code></p>
+<p>当规则集仅包含一条默认规则且非 invert 时，其中字段视为按以上规则与外层规则合并；否则，作为一条 <code>其他字段</code> 匹配；不同规则集之间始终保持 or。</p>
+</aside>
+<h4 id="inbound">inbound</h4>
+<p><a href="/zh-Hans/docs/configuration/inbound/">入站</a> 标签.</p>
+<h4 id="ip_version">ip_version</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 中的更改">
+<p>此字段现在也会在 DNS 规则被未指定具体 DNS 服务器的内部域名解析匹配时生效，
+例如未设置 <code>server</code> 的 <a href="/zh-Hans/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a> 路由规则动作。参阅
+<a href="/zh-Hans/docs/migration/#dns-%E8%A7%84%E5%88%99%E4%B8%AD%E7%9A%84-ip_version-%E5%92%8C-query_type-%E8%A1%8C%E4%B8%BA%E6%9B%B4%E6%94%B9">迁移指南</a>。</p>
+<p>在 DNS 规则中设置此字段后，该 DNS 规则在同一 DNS 配置中不能与
+旧版地址筛选字段 (DNS 规则)、旧版 DNS 规则动作 <code>strategy</code> 选项，
+或旧版 <code>rule_set_ip_cidr_accept_empty</code> DNS 规则项共存。如需与
+基于地址的筛选组合，请使用 <a href="/zh-Hans/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> 动作和
+<a href="#match_response"><code>match_response</code></a>。</p>
+</aside>
+<p>4 (A DNS 查询) 或 6 (AAAA DNS 查询)。</p>
+<p>默认不限制。</p>
+<h4 id="query_type">query_type</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 中的更改">
+<p>此字段现在也会在 DNS 规则被未指定具体 DNS 服务器的内部域名解析匹配时生效，
+例如未设置 <code>server</code> 的 <a href="/zh-Hans/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a> 路由规则动作。参阅
+<a href="/zh-Hans/docs/migration/#dns-%E8%A7%84%E5%88%99%E4%B8%AD%E7%9A%84-ip_version-%E5%92%8C-query_type-%E8%A1%8C%E4%B8%BA%E6%9B%B4%E6%94%B9">迁移指南</a>。</p>
+<p>在 DNS 规则中设置此字段后，该 DNS 规则在同一 DNS 配置中不能与
+旧版地址筛选字段 (DNS 规则)、旧版 DNS 规则动作 <code>strategy</code> 选项，
+或旧版 <code>rule_set_ip_cidr_accept_empty</code> DNS 规则项共存。如需与
+基于地址的筛选组合，请使用 <a href="/zh-Hans/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> 动作和
+<a href="#match_response"><code>match_response</code></a>。</p>
+</aside>
+<p>DNS 查询类型。值可以为整数或者类型名称字符串。</p>
+<h4 id="query_client_subnet">query_client_subnet</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>匹配查询中的 <code>edns0-subnet</code> OPT 附加记录（EDNS 客户端子网）。</p>
+<p>列出的前缀在不比收到的客户端子网更具体、且包含其地址时匹配。</p>
+<p>如果值是 IP 地址而不是前缀，则会自动附加 <code>/32</code> 或 <code>/128</code>。</p>
+<h4 id="query_dnssec">query_dnssec</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>匹配设置了 DNSSEC OK (<code>DO</code>) 位的查询。</p>
+<h4 id="network">network</h4>
+<p><code>tcp</code> 或 <code>udp</code>。</p>
+<h4 id="auth_user">auth_user</h4>
+<p>认证用户名，参阅入站设置。</p>
+<h4 id="protocol">protocol</h4>
+<p>探测到的协议, 参阅 <a href="/zh-Hans/docs/configuration/route/sniff/">协议探测</a>。</p>
+<h4 id="domain">domain</h4>
+<p>匹配完整域名。</p>
+<h4 id="domain_suffix">domain_suffix</h4>
+<p>匹配域名后缀。</p>
+<h4 id="domain_keyword">domain_keyword</h4>
+<p>匹配域名关键字。</p>
+<h4 id="domain_regex">domain_regex</h4>
+<p>匹配域名正则表达式。</p>
+<h4 id="geosite">geosite</h4>
+<aside data-type="error" data-title="已在 sing-box 1.12.0 中被移除">
+<p>GeoSite 已在 sing-box 1.8.0 废弃且在 sing-box 1.12.0 中被移除，参阅 <a href="/zh-Hans/docs/migration/#%E8%BF%81%E7%A7%BB-geosite-%E5%88%B0%E8%A7%84%E5%88%99%E9%9B%86">迁移指南</a>。</p>
+</aside>
+<p>匹配 Geosite。</p>
+<h4 id="source_geoip">source_geoip</h4>
+<aside data-type="error" data-title="已在 sing-box 1.12.0 中被移除">
+<p>GeoIP 已在 sing-box 1.8.0 废弃且在 sing-box 1.12.0 中被移除，参阅 <a href="/zh-Hans/docs/migration/#%E8%BF%81%E7%A7%BB-geoip-%E5%88%B0%E8%A7%84%E5%88%99%E9%9B%86">迁移指南</a>。</p>
+</aside>
+<p>匹配源 GeoIP。</p>
+<h4 id="source_ip_cidr">source_ip_cidr</h4>
+<p>匹配源 IP CIDR。</p>
+<h4 id="source_ip_is_private">source_ip_is_private</h4>
+<p>匹配非公开源 IP。</p>
+<h4 id="source_port">source_port</h4>
+<p>匹配源端口。</p>
+<h4 id="source_port_range">source_port_range</h4>
+<p>匹配源端口范围。</p>
+<h4 id="port">port</h4>
+<p>匹配端口。</p>
+<h4 id="port_range">port_range</h4>
+<p>匹配端口范围。</p>
+<h4 id="process_name">process_name</h4>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux、Windows 和 macOS.</p>
+</aside>
+<p>匹配进程名称。</p>
+<h4 id="process_path">process_path</h4>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux、Windows 和 macOS.</p>
+</aside>
+<p>匹配进程路径。</p>
+<h4 id="process_path_regex">process_path_regex</h4>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux、Windows 和 macOS.</p>
+</aside>
+<p>使用正则表达式匹配进程路径。</p>
+<h4 id="package_name">package_name</h4>
+<p>匹配 Android 应用包名。</p>
+<h4 id="package_name_regex">package_name_regex</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>使用正则表达式匹配 Android 应用包名。</p>
+<h4 id="user">user</h4>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux。</p>
+</aside>
+<p>匹配用户名。</p>
+<h4 id="user_id">user_id</h4>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux。</p>
+</aside>
+<p>匹配用户 ID。</p>
+<h4 id="clash_mode">clash_mode</h4>
+<p>匹配 Clash 模式。</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p>仅在 Android 与 Apple 平台图形客户端中支持。</p>
+</aside>
+<p>匹配网络类型。</p>
+<p>可用值：<code>wifi</code>、<code>cellular</code>、<code>ethernet</code> 和 <code>other</code>。</p>
+<h4 id="network_is_expensive">network_is_expensive</h4>
+<aside data-type="info" data-title="">
+<p>仅在 Android 与 Apple 平台图形客户端中支持。</p>
+</aside>
+<p>匹配如果网络被视为计费 (在 Android) 或被视为昂贵，
+像蜂窝网络或个人热点 (在 Apple 平台)。</p>
+<h4 id="network_is_constrained">network_is_constrained</h4>
+<aside data-type="info" data-title="">
+<p>仅在 Apple 平台图形客户端中支持。</p>
+</aside>
+<p>匹配如果网络在低数据模式下。</p>
+<h4 id="interface_address">interface_address</h4>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux、Windows 和 macOS.</p>
+</aside>
+<p>匹配接口地址。</p>
+<h4 id="network_interface_address">network_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>仅在 Android 与 Apple 平台图形客户端中支持。</p>
+</aside>
+<p>匹配网络接口（可用值同 <code>network_type</code>）地址。</p>
+<h4 id="default_interface_address">default_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux、Windows 和 macOS.</p>
+</aside>
+<p>匹配默认接口地址。</p>
+<h4 id="source_mac_address">source_mac_address</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux、macOS，或在 Android 和 macOS 图形客户端中支持。参阅 <a href="/zh-Hans/docs/configuration/shared/neighbor/">邻居解析</a> 了解设置方法。</p>
+</aside>
+<p>匹配源设备 MAC 地址。</p>
+<h4 id="source_hostname">source_hostname</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux、macOS，或在 Android 和 macOS 图形客户端中支持。参阅 <a href="/zh-Hans/docs/configuration/shared/neighbor/">邻居解析</a> 了解设置方法。</p>
+</aside>
+<p>匹配源设备从 DHCP 租约获取的主机名。</p>
+<h4 id="preferred_by">preferred_by</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>匹配指定 DNS 服务器的首选域名。</p>
+<table>
+<thead>
+<tr><th>类型</th><th>匹配</th></tr>
+</thead>
+<tbody>
+<tr><td><code>hosts</code></td><td>匹配预定义条目和 hosts 文件中的条目</td></tr>
+<tr><td><code>local</code></td><td>匹配 hosts 中的条目、邻居解析得到的主机名以及 mDNS 本地域名</td></tr>
+<tr><td><code>mdns</code></td><td>匹配 mDNS 本地域名（<code>*.local.</code> 以及 IPv4/IPv6 链路本地反向区域）</td></tr>
+<tr><td><code>tailscale</code></td><td>匹配 MagicDNS 主机和 DNS 路由后缀</td></tr>
+<tr><td><code>openvpn</code></td><td>匹配 VPN 服务器推送的分流 DNS 和搜索域</td></tr>
+<tr><td><code>openconnect</code></td><td>匹配 VPN 服务器推送的分流 DNS 和搜索域</td></tr>
+<tr><td><code>ikev2</code></td><td>匹配 VPN 服务器推送的分流 DNS 域名</td></tr>
+<tr><td><code>resolved</code></td><td>匹配 systemd-resolved 链路中的分流域名和搜索域</td></tr>
+</tbody>
+</table>
+<h4 id="dns_server_address">dns_server_address</h4>
+<aside data-type="info" data-title="自 sing-box 1.15.0 起"></aside>
+<p>匹配指定 DNS 服务器的服务器地址。</p>
+<table>
+<thead>
+<tr><th>类型</th><th>匹配</th></tr>
+</thead>
+<tbody>
+<tr><td><code>local</code></td><td>匹配系统 DNS 服务器</td></tr>
+<tr><td><code>dhcp</code></td><td>匹配通过 DHCP 获取的 DNS 服务器</td></tr>
+<tr><td><code>resolved</code></td><td>匹配 systemd-resolved 链路中的 DNS 服务器</td></tr>
+<tr><td><code>tailscale</code></td><td>匹配 tailnet 的 DNS 解析器</td></tr>
+<tr><td><code>openvpn</code></td><td>匹配 VPN 服务器推送的 DNS 服务器</td></tr>
+<tr><td><code>openconnect</code></td><td>匹配 VPN 服务器推送的 DNS 服务器</td></tr>
+<tr><td><code>ikev2</code></td><td>匹配 VPN 服务器推送的 DNS 服务器</td></tr>
+</tbody>
+</table>
+<h4 id="dns_search_domain">dns_search_domain</h4>
+<aside data-type="info" data-title="自 sing-box 1.15.0 起"></aside>
+<p>匹配指定 DNS 服务器的搜索域。</p>
+<table>
+<thead>
+<tr><th>类型</th><th>匹配</th></tr>
+</thead>
+<tbody>
+<tr><td><code>local</code></td><td>匹配系统搜索域</td></tr>
+<tr><td><code>dhcp</code></td><td>匹配通过 DHCP 获取的搜索域</td></tr>
+<tr><td><code>resolved</code></td><td>匹配 systemd-resolved 链路中的搜索域</td></tr>
+<tr><td><code>tailscale</code></td><td>匹配 tailnet 的搜索域</td></tr>
+<tr><td><code>openvpn</code></td><td>匹配 VPN 服务器推送的搜索域</td></tr>
+<tr><td><code>openconnect</code></td><td>匹配 VPN 服务器推送的搜索域</td></tr>
+<tr><td><code>ikev2</code></td><td>匹配 VPN 服务器推送的分流 DNS 域名</td></tr>
+</tbody>
+</table>
+<h4 id="wifi_ssid">wifi_ssid</h4>
+<aside data-type="info" data-title="">
+<p>仅在 Android 与 Apple 平台图形客户端和 Linux 中支持。</p>
+</aside>
+<p>匹配 WiFi SSID。</p>
+<h4 id="wifi_bssid">wifi_bssid</h4>
+<aside data-type="info" data-title="">
+<p>仅在 Android 与 Apple 平台图形客户端和 Linux 中支持。</p>
+</aside>
+<p>匹配 WiFi BSSID。</p>
+<h4 id="rule_set">rule_set</h4>
+<p>匹配<a href="/zh-Hans/docs/configuration/route/#rule_set">规则集</a>。</p>
+<h4 id="rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</h4>
+<aside data-type="error" data-title="已在 sing-box 1.10.0 废弃">
+<p><code>rule_set_ipcidr_match_source</code> 已重命名为 <code>rule_set_ip_cidr_match_source</code> 且将在 sing-box 1.11.0 中被移除。</p>
+</aside>
+<p>使规则集中的 <code>ip_cidr</code> 规则匹配源 IP。</p>
+<h4 id="rule_set_ip_cidr_match_source">rule_set_ip_cidr_match_source</h4>
+<p>使规则集中的 <code>ip_cidr</code> 规则匹配源 IP。</p>
+<h4 id="match_response">match_response</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>启用响应匹配。启用后，此规则将匹配已评估的响应（由前序 <a href="/zh-Hans/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> 动作设置），而不仅是匹配原始查询。</p>
+<p>可以为 <code>true</code> 或 <code>evaluate</code> 动作的 <code>tag</code>：<code>true</code> 匹配最近一条无 <code>tag</code> 的 <code>evaluate</code> 动作的响应；标签则匹配对应 <code>evaluate</code> 动作的响应。</p>
+<p>该已评估的响应也可以被后续的 <a href="/zh-Hans/docs/configuration/dns/rule_action/#respond"><code>respond</code></a> 动作直接返回；在带 <code>match_response</code> 标签的规则中，<code>respond</code> 返回该标签的响应。</p>
+<p>响应匹配字段（<code>response_rcode</code>、<code>response_answer</code>、<code>response_ns</code>、<code>response_extra</code>）需要此选项。
+当与 <code>evaluate</code> 或响应匹配字段一起使用时，<code>ip_cidr</code>、<code>ip_is_private</code> 和 <code>ip_accept_any</code> 也需要此选项。</p>
+<h4 id="ip_accept_any">ip_accept_any</h4>
+<p>当 DNS 查询响应包含至少一个地址时匹配。</p>
+<h4 id="invert">invert</h4>
+<p>反选匹配结果。</p>
+<h4 id="outbound">outbound</h4>
+<aside data-type="error" data-title="已在 sing-box 1.12.0 废弃">
+<p><code>outbound</code> 规则项已废弃且将在 sing-box 1.14.0 中被移除，参阅 <a href="/zh-Hans/docs/migration/#%E8%BF%81%E7%A7%BB-outbound-dns-%E8%A7%84%E5%88%99%E9%A1%B9%E5%88%B0%E5%9F%9F%E8%A7%A3%E6%9E%90%E9%80%89%E9%A1%B9">迁移指南</a>。</p>
+</aside>
+<p>匹配出站。</p>
+<p><code>any</code> 可作为值用于匹配任意出站。</p>
+<h4 id="action">action</h4>
+<p><strong>必填</strong></p>
+<p>参阅 <a href="/zh-Hans/docs/configuration/dns/rule_action/">规则动作</a>。</p>
+<h4 id="server">server</h4>
+<aside data-type="error" data-title="已在 sing-box 1.11.0 废弃">
+<p>已移动到 <a href="/zh-Hans/docs/configuration/dns/rule_action/#route">DNS 规则动作</a>.</p>
+</aside>
+<h4 id="disable_cache">disable_cache</h4>
+<aside data-type="error" data-title="已在 sing-box 1.11.0 废弃">
+<p>已移动到 <a href="/zh-Hans/docs/configuration/dns/rule_action/#route">DNS 规则动作</a>.</p>
+</aside>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<aside data-type="error" data-title="已在 sing-box 1.11.0 废弃">
+<p>已移动到 <a href="/zh-Hans/docs/configuration/dns/rule_action/#route">DNS 规则动作</a>.</p>
+</aside>
+<h4 id="client_subnet">client_subnet</h4>
+<aside data-type="error" data-title="已在 sing-box 1.11.0 废弃">
+<p>已移动到 <a href="/zh-Hans/docs/configuration/dns/rule_action/#route">DNS 规则动作</a>.</p>
+</aside>
+<h3 id="旧版地址筛选字段">旧版地址筛选字段</h3>
+<aside data-type="error" data-title="已在 sing-box 1.14.0 废弃">
+<p>旧版地址筛选字段已废弃，且将在 sing-box 1.16.0 中被移除，
+参阅<a href="/zh-Hans/docs/migration/#%E8%BF%81%E7%A7%BB%E5%9C%B0%E5%9D%80%E7%AD%9B%E9%80%89%E5%AD%97%E6%AE%B5%E5%88%B0%E5%93%8D%E5%BA%94%E5%8C%B9%E9%85%8D">迁移指南</a>。</p>
+</aside>
+<p>仅对地址请求 (A/AAAA/HTTPS) 生效。 当查询结果与地址筛选规则项不匹配时，将跳过当前规则。</p>
+<aside data-type="info" data-title="">
+<p>引用的规则集中的 <code>ip_cidr</code> 项也作为地址筛选字段生效。</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>启用 <code>experimental.cache_file.store_rdrc</code> 以缓存结果。</p>
+</aside>
+<h4 id="geoip">geoip</h4>
+<aside data-type="error" data-title="已在 sing-box 1.12.0 中被移除">
+<p>GeoIP 已在 sing-box 1.8.0 废弃且在 sing-box 1.12.0 中被移除，参阅 <a href="/zh-Hans/docs/migration/#%E8%BF%81%E7%A7%BB-geoip-%E5%88%B0%E8%A7%84%E5%88%99%E9%9B%86">迁移指南</a>。</p>
+</aside>
+<p>与查询响应匹配 GeoIP。</p>
+<h4 id="ip_cidr">ip_cidr</h4>
+<p>与查询响应匹配 IP CIDR。</p>
+<p>作为旧版地址筛选字段已废弃。请改为配合 <code>match_response</code> 使用，
+参阅<a href="/zh-Hans/docs/migration/#%E8%BF%81%E7%A7%BB%E5%9C%B0%E5%9D%80%E7%AD%9B%E9%80%89%E5%AD%97%E6%AE%B5%E5%88%B0%E5%93%8D%E5%BA%94%E5%8C%B9%E9%85%8D">迁移指南</a>。</p>
+<h4 id="ip_is_private">ip_is_private</h4>
+<p>与查询响应匹配非公开 IP。</p>
+<p>作为旧版地址筛选字段已废弃。请改为配合 <code>match_response</code> 使用，
+参阅<a href="/zh-Hans/docs/migration/#%E8%BF%81%E7%A7%BB%E5%9C%B0%E5%9D%80%E7%AD%9B%E9%80%89%E5%AD%97%E6%AE%B5%E5%88%B0%E5%93%8D%E5%BA%94%E5%8C%B9%E9%85%8D">迁移指南</a>。</p>
+<h4 id="rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</h4>
+<aside data-type="error" data-title="已在 sing-box 1.14.0 废弃">
+<p><code>rule_set_ip_cidr_accept_empty</code> 已废弃且将在 sing-box 1.16.0 中被移除，
+参阅<a href="/zh-Hans/docs/migration/#%E8%BF%81%E7%A7%BB%E5%9C%B0%E5%9D%80%E7%AD%9B%E9%80%89%E5%AD%97%E6%AE%B5%E5%88%B0%E5%93%8D%E5%BA%94%E5%8C%B9%E9%85%8D">迁移指南</a>。</p>
+</aside>
+<p>使规则集中的 <code>ip_cidr</code> 规则接受空查询响应。</p>
+<h3 id="响应匹配字段">响应匹配字段</h3>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>已评估的响应的匹配字段。需要将 <code>match_response</code> 设为 <code>true</code>，
+且需要前序规则使用 <a href="/zh-Hans/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> 动作来填充响应。</p>
+<p>该已评估的响应也可以被后续的 <a href="/zh-Hans/docs/configuration/dns/rule_action/#respond"><code>respond</code></a> 动作直接返回。</p>
+<h4 id="response_rcode">response_rcode</h4>
+<p>匹配 DNS 响应码。</p>
+<p>接受的值与 <a href="/zh-Hans/docs/configuration/dns/rule_action/#rcode">predefined 动作 rcode</a> 中相同。</p>
+<h4 id="response_answer">response_answer</h4>
+<p>匹配 DNS 应答记录。</p>
+<p>记录格式与 <a href="/zh-Hans/docs/configuration/dns/rule_action/#answer">predefined 动作 answer</a> 中相同。</p>
+<h4 id="response_ns">response_ns</h4>
+<p>匹配 DNS 名称服务器记录。</p>
+<p>记录格式与 <a href="/zh-Hans/docs/configuration/dns/rule_action/#ns">predefined 动作 ns</a> 中相同。</p>
+<h4 id="response_extra">response_extra</h4>
+<p>匹配 DNS 额外记录。</p>
+<p>记录格式与 <a href="/zh-Hans/docs/configuration/dns/rule_action/#extra">predefined 动作 extra</a> 中相同。</p>
+<h3 id="逻辑字段">逻辑字段</h3>
+<h4 id="type">type</h4>
+<p><code>logical</code></p>
+<h4 id="mode">mode</h4>
+<p><strong>必填</strong></p>
+<p><code>and</code> 或 <code>or</code></p>
+<h4 id="rules">rules</h4>
+<p><strong>必填</strong></p>
+<p>包括的规则。</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"zh-Hans","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"DNS 规则","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/rule","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"zh-Hans","slug":["configuration","dns","rule"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"zh-Hans","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"zh-Hans","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"DNS 规则 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-Hans/docs/configuration/dns/rule/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

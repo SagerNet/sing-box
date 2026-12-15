@@ -1,0 +1,128 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:Tdad,<aside data-type="info" data-title="Des de sing-box 1.14.0"></aside>
+<h3 id="structure">Estructura</h3>
+<p>Una cadena o un objecte.</p>
+<p>Si és una cadena, és l’etiqueta d’un <a href="/ca/docs/configuration/shared/http-client/">Client HTTP</a> compartit definit al camp de nivell superior <code>http_clients</code>.</p>
+<p>Si és un objecte:</p>
+<pre><code class="language-json">{
+  &quot;engine&quot;: &quot;&quot;,
+  &quot;version&quot;: 0,
+  &quot;disable_version_fallback&quot;: false,
+  &quot;headers&quot;: {},
+
+  ... // Camps HTTP2
+
+  &quot;tls&quot;: {},
+
+  ... // Camps de connexió
+}
+</code></pre>
+<h3 id="fields">Camps</h3>
+<h4 id="engine">engine</h4>
+<p>Motor HTTP que s’utilitza.</p>
+<p>Valors:</p>
+<ul>
+<li><code>go</code> (per defecte)</li>
+<li><code>apple</code></li>
+</ul>
+<p><code>apple</code> utilitza NSURLSession i només està disponible a les plataformes d’Apple.</p>
+<aside data-type="warn" data-title="">
+<p>Només experimental: no l’utilitzis en camins crítics a iOS i tvOS.</p>
+</aside>
+<p>Camps compatibles:</p>
+<ul>
+<li><code>headers</code></li>
+<li><code>tls.server_name</code> (ha de coincidir amb l’amfitrió de la sol·licitud)</li>
+<li><code>tls.insecure</code></li>
+<li><code>tls.min_version</code> / <code>tls.max_version</code></li>
+<li><code>tls.certificate</code> / <code>tls.certificate_path</code></li>
+<li><code>tls.certificate_sha256</code></li>
+<li><code>tls.certificate_public_key_sha256</code></li>
+<li>Camps de connexió</li>
+</ul>
+<p>Camps no compatibles:</p>
+<ul>
+<li><code>version</code></li>
+<li><code>disable_version_fallback</code></li>
+<li>Camps HTTP2</li>
+<li>Camps QUIC</li>
+<li><code>tls.engine</code></li>
+<li><code>tls.alpn</code></li>
+<li><code>tls.disable_sni</code></li>
+<li><code>tls.cipher_suites</code></li>
+<li><code>tls.curve_preferences</code></li>
+<li><code>tls.client_certificate</code> / <code>tls.client_certificate_path</code> / <code>tls.client_key</code> / <code>tls.client_key_path</code></li>
+<li><code>tls.fragment</code> / <code>tls.record_fragment</code></li>
+<li><code>tls.kernel_tx</code> / <code>tls.kernel_rx</code></li>
+<li><code>tls.ech</code></li>
+<li><code>tls.utls</code></li>
+<li><code>tls.reality</code></li>
+</ul>
+<h4 id="version">version</h4>
+<p>Versió d’HTTP.</p>
+<p>Valors disponibles: <code>1</code>, <code>2</code>, <code>3</code>.</p>
+<p>Per defecte s’utilitza <code>2</code>.</p>
+<p>Amb <code>3</code>, els <a href="#http2-fields">Camps HTTP2</a> se substitueixen pels <a href="#quic-fields">Camps QUIC</a>.</p>
+<h4 id="disable_version_fallback">disable_version_fallback</h4>
+<p>Desactiva el retorn automàtic a una versió d’HTTP inferior.</p>
+<h4 id="headers">headers</h4>
+<p>Capçaleres HTTP personalitzades.</p>
+<p>La capçalera <code>Host</code> s’utilitza com a amfitrió de la sol·licitud.</p>
+<h3 id="http2-fields">Camps HTTP2</h3>
+<p>Quan <code>version</code> és <code>2</code> (per defecte).</p>
+<p>Consulta <a href="/ca/docs/configuration/shared/http2/">Camps HTTP2</a> per a més detalls.</p>
+<h3 id="quic-fields">Camps QUIC</h3>
+<p>Quan <code>version</code> és <code>3</code>.</p>
+<p>Consulta <a href="/ca/docs/configuration/shared/quic/">Camps QUIC</a> per a més detalls.</p>
+<h3 id="tls-fields">Camps TLS</h3>
+<p>Consulta <a href="/ca/docs/configuration/shared/tls/#outbound">TLS</a> per a més detalls.</p>
+<h3 id="dial-fields">Camps de connexió</h3>
+<p>Consulta <a href="/ca/docs/configuration/shared/dial/">Camps de connexió</a> per a més detalls.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ca","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Client HTTP","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/http-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ca","slug":["configuration","shared","http-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ca","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ca","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Client HTTP · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ca/docs/configuration/shared/http-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

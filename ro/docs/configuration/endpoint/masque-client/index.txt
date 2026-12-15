@@ -1,0 +1,143 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/masque-client","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ro","slug":["configuration","endpoint","masque-client"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ro","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ro","docs","configuration","endpoint","masque-client",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ro","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T16a7,<aside data-type="info" data-title="Începând cu sing-box 1.15.0"></aside>
+<p>Punctul final <code>masque-client</code> este un client de proxy IP prin HTTP (<a href="https://datatracker.ietf.org/doc/html/rfc9484">RFC 9484</a>, CONNECT-IP).</p>
+<h2 id="structură">Structură</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;masque-client&quot;,
+  &quot;tag&quot;: &quot;masque-client&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 443,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;protocol&quot;: &quot;connect-ip&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;version&quot;: 0,
+  &quot;disable_version_fallback&quot;: false,
+  &quot;http2_connect_mode&quot;: &quot;extended&quot;,
+  &quot;capsule_include_context_id&quot;: true,
+  &quot;tls&quot;: {},
+  &quot;address&quot;: [],
+  &quot;advertise_routes&quot;: [],
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1280,
+  &quot;on_demand&quot;: false,
+
+  ... // Câmpuri HTTP2 / Câmpuri QUIC
+  ... // Câmpuri UDP NAT
+  ... // Câmpuri de conectare
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Puteți omite marcajul de tablou JSON [] când conținutul are un singur element</p>
+</aside>
+<h2 id="câmpuri">Câmpuri</h2>
+<h3 id="server">server</h3>
+<p><strong>Obligatoriu</strong></p>
+<p>Adresa serverului.</p>
+<h3 id="server_port">server_port</h3>
+<p><strong>Obligatoriu</strong></p>
+<p>Portul serverului.</p>
+<h3 id="username">username</h3>
+<p>Numele de utilizator pentru autorizarea Basic.</p>
+<h3 id="password">password</h3>
+<p>Parola pentru autorizarea Basic.</p>
+<h3 id="protocol">protocol</h3>
+<p>Tokenul de protocol trimis în antetul HTTP/1.1 <code>Upgrade</code> sau în pseudo-antetul <code>:protocol</code> al Extended CONNECT pentru HTTP/2 și HTTP/3.</p>
+<p>Implicit <code>connect-ip</code>.</p>
+<h3 id="path">path</h3>
+<p>Calea șablonului URI a resursei de proxy IP; poate conține variabilele <code>target</code> și <code>ipproto</code>.</p>
+<p>Implicit se folosește <code>/.well-known/masque/ip/{target}/{ipproto}/</code>.</p>
+<h3 id="headers">headers</h3>
+<p>Antete suplimentare ale cererii HTTP.</p>
+<h3 id="version">version</h3>
+<p>Versiunea HTTP.</p>
+<p>Valori disponibile: <code>1</code>, <code>2</code>, <code>3</code>.</p>
+<p>Implicit se folosește <code>3</code>.</p>
+<p>Când este <code>2</code>, <a href="#quic-fields">câmpurile QUIC</a> sunt înlocuite de <a href="#http2-fields">câmpurile HTTP2</a>.</p>
+<h3 id="disable_version_fallback">disable_version_fallback</h3>
+<p>Dezactivează revenirea automată la o versiune HTTP inferioară.</p>
+<h3 id="http2_connect_mode">http2_connect_mode</h3>
+<p>Selectează formatul cererii CONNECT pentru HTTP/2, inclusiv la revenirea de la HTTP/3.</p>
+<ul>
+<li><code>extended</code> (implicit) folosește Extended CONNECT cu <a href="#protocol">protocol</a> și <a href="#path">path</a>.</li>
+<li><code>plain</code> trimite o cerere CONNECT obișnuită către gazdă și port. Omite <code>:protocol</code>, <code>:scheme</code> și <code>:path</code> și nu adaugă antetul <code>Capsule-Protocol</code>.
+Folosiți <a href="#headers">headers</a> pentru orice antete cerute de server.</li>
+</ul>
+<h3 id="capsule_include_context_id">capsule_include_context_id</h3>
+<p>Include Context ID 0 înaintea fiecărui pachet IP din capsulele DATAGRAM. Activat implicit.</p>
+<p>Dezactivați această opțiune pentru serverele care trimit și primesc pachete IP brute în capsule DATAGRAM.
+Datagramele HTTP/3 native includ întotdeauna Context ID.</p>
+<h3 id="tls">tls</h3>
+<p>Configurația TLS, consultați <a href="/ro/docs/configuration/shared/tls/#outbound">TLS</a>.</p>
+<p>Necesar pentru HTTP/3.</p>
+<h3 id="address">address</h3>
+<p>Adrese locale statice ale tunelului în notație CIDR, de exemplu <code>192.0.2.2/32</code> și <code>2001:db8::2/128</code>.</p>
+<p>Dacă este gol, clientul solicită adrese de la server.
+Când sunt configurate, clientul folosește aceste adrese la fiecare conexiune și ignoră atribuirile de adrese de la server.
+Clientul acceptă pachetele destinate acestor prefixe pe lângă <a href="#advertise_routes">advertise_routes</a>.</p>
+<h3 id="advertise_routes">advertise_routes</h3>
+<p>Listă de prefixe IP de anunțat serverului.</p>
+<p>Serverul va direcționa traficul pentru aceste prefixe în acest punct final, unde este tratat ca trafic de intrare.</p>
+<h3 id="system">system</h3>
+<p>Folosește interfața de sistem.</p>
+<p>Necesită privilegii și nu poate intra în conflict cu interfețele de sistem existente.</p>
+<p>Dacă este dezactivat, sing-box folosește stiva de rețea internă.</p>
+<h3 id="name">name</h3>
+<p>Nume personalizat pentru interfața de sistem.</p>
+<p>Implicit se folosește un nume de interfață <code>masque</code> generat automat.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU-ul tunelului.</p>
+<p>Implicit se folosește <code>1280</code>.</p>
+<h3 id="on_demand">on_demand</h3>
+<p>Permite deconectarea punctului final atunci când este necesar.</p>
+<h2 id="http2-fields">Câmpuri HTTP2</h2>
+<p>Când <code>version</code> este <code>2</code>.</p>
+<p>Consultați <a href="/ro/docs/configuration/shared/http2/">Câmpuri HTTP2</a> pentru detalii.</p>
+<h2 id="quic-fields">Câmpuri QUIC</h2>
+<p>Când <code>version</code> este <code>3</code> (implicit).</p>
+<p>Consultați <a href="/ro/docs/configuration/shared/quic/">Câmpuri QUIC</a> pentru detalii.</p>
+<h2 id="udp-nat-fields">Câmpuri UDP NAT</h2>
+<p>Consultați <a href="/ro/docs/configuration/shared/udp-nat/">Câmpuri UDP NAT</a> pentru detalii.</p>
+<h2 id="câmpuri-de-conectare">Câmpuri de conectare</h2>
+<p>Consultați <a href="/ro/docs/configuration/shared/dial/">Câmpuri de conectare</a> pentru detalii.</p>
+14:["$","$L23",null,{"lang":"ro","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Client MASQUE","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Client MASQUE · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ro/docs/configuration/endpoint/masque-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

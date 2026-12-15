@@ -1,0 +1,150 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T28ad,<aside data-type="info" data-title="sing-box 1.15.0 முதல்"></aside>
+<p><code>masque-client</code> எண்ட்பாயின்ட் என்பது HTTP வழியாக IP ப்ராக்ஸி செய்யும் (<a href="https://datatracker.ietf.org/doc/html/rfc9484">RFC 9484</a>, CONNECT-IP) கிளையன்ட் ஆகும்.</p>
+<h2 id="structure">கட்டமைப்பு</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;masque-client&quot;,
+  &quot;tag&quot;: &quot;masque-client&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 443,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;protocol&quot;: &quot;connect-ip&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;version&quot;: 0,
+  &quot;disable_version_fallback&quot;: false,
+  &quot;http2_connect_mode&quot;: &quot;extended&quot;,
+  &quot;capsule_include_context_id&quot;: true,
+  &quot;tls&quot;: {},
+  &quot;address&quot;: [],
+  &quot;advertise_routes&quot;: [],
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1280,
+  &quot;on_demand&quot;: false,
+
+  ... // HTTP2 புலங்கள் / QUIC புலங்கள்
+  ... // UDP NAT புலங்கள்
+  ... // டயல் புலங்கள்
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>உள்ளடக்கம் ஒரே ஒரு உருப்படியாக இருக்கும்போது JSON அணி [] குறிச்சொல்லைத் தவிர்க்கலாம்</p>
+</aside>
+<h2 id="fields">புலங்கள்</h2>
+<h3 id="server">server</h3>
+<p><strong>அவசியம்</strong></p>
+<p>சர்வர் முகவரி.</p>
+<h3 id="server_port">server_port</h3>
+<p><strong>அவசியம்</strong></p>
+<p>சர்வர் போர்ட்.</p>
+<h3 id="username">username</h3>
+<p>அடிப்படை அங்கீகாரப் பயனர்பெயர்.</p>
+<h3 id="password">password</h3>
+<p>அடிப்படை அங்கீகாரக் கடவுச்சொல்.</p>
+<h3 id="protocol">protocol</h3>
+<p>HTTP/1.1 <code>Upgrade</code> தலைப்பு அல்லது HTTP/2 மற்றும் HTTP/3 Extended CONNECT <code>:protocol</code> போலித் தலைப்பில் அனுப்பப்படும் நெறிமுறை டோக்கன்.</p>
+<p>இயல்புநிலை <code>connect-ip</code>.</p>
+<h3 id="path">path</h3>
+<p>IP ப்ராக்ஸி வளத்தின் URI வார்ப்புருப் பாதை; <code>target</code> மற்றும் <code>ipproto</code> மாறிகளைக் கொண்டிருக்கலாம்.</p>
+<p>இயல்புநிலையாக <code>/.well-known/masque/ip/{target}/{ipproto}/</code> பயன்படுத்தப்படும்.</p>
+<h3 id="headers">headers</h3>
+<p>HTTP கோரிக்கையின் கூடுதல் தலைப்புகள்.</p>
+<h3 id="version">version</h3>
+<p>HTTP பதிப்பு.</p>
+<p>கிடைக்கும் மதிப்புகள்: <code>1</code>, <code>2</code>, <code>3</code>.</p>
+<p>இயல்புநிலையாக <code>3</code> பயன்படுத்தப்படும்.</p>
+<p><code>2</code> ஆக இருக்கும்போது, <a href="#quic-fields">QUIC புலங்கள்</a> என்பதற்குப் பதிலாக <a href="#http2-fields">HTTP2 புலங்கள்</a> பயன்படுத்தப்படும்.</p>
+<h3 id="disable_version_fallback">disable_version_fallback</h3>
+<p>குறைந்த HTTP பதிப்பிற்கு தானாகத் திரும்புவதை முடக்கு.</p>
+<h3 id="http2_connect_mode">http2_connect_mode</h3>
+<p>HTTP/3 இலிருந்து திரும்புவது உட்பட, HTTP/2 க்கான CONNECT கோரிக்கை வடிவத்தைத் தேர்ந்தெடுக்கிறது.</p>
+<ul>
+<li><code>extended</code> (இயல்புநிலை) என்பது <a href="#protocol">protocol</a> மற்றும் <a href="#path">path</a> உடன் Extended CONNECT ஐப் பயன்படுத்துகிறது.</li>
+<li><code>plain</code> என்பது ஹோஸ்ட் மற்றும் போர்ட்டுக்கு வழக்கமான CONNECT கோரிக்கையை அனுப்புகிறது. இது <code>:protocol</code>, <code>:scheme</code> மற்றும் <code>:path</code> ஐத் தவிர்த்து, <code>Capsule-Protocol</code> தலைப்பைச் சேர்க்காது.
+சர்வருக்குத் தேவையான தலைப்புகளுக்கு <a href="#headers">headers</a> ஐப் பயன்படுத்தவும்.</li>
+</ul>
+<h3 id="capsule_include_context_id">capsule_include_context_id</h3>
+<p>DATAGRAM காப்சூல்களில் ஒவ்வொரு IP பாக்கெட்டுக்கும் முன் Context ID 0 ஐச் சேர். இயல்புநிலையாக இயக்கப்பட்டுள்ளது.</p>
+<p>DATAGRAM காப்சூல்களில் மூல IP பாக்கெட்டுகளை அனுப்பிப் பெறும் சர்வர்களுக்கு இந்த விருப்பத்தை முடக்கவும். இயல்பு HTTP/3 டேட்டாகிராம்கள் எப்போதும் Context ID ஐ உள்ளடக்கும்.</p>
+<h3 id="tls">tls</h3>
+<p>TLS உள்ளமைவு; <a href="/ta/docs/configuration/shared/tls/#outbound">TLS</a> ஐப் பார்க்கவும்.</p>
+<p>HTTP/3 க்கு அவசியம்.</p>
+<h3 id="address">address</h3>
+<p>CIDR குறியீட்டில் நிலையான உள்ளூர் சுரங்கப்பாதை முகவரிகள், எடுத்துக்காட்டாக <code>192.0.2.2/32</code> மற்றும் <code>2001:db8::2/128</code>.</p>
+<p>காலியாக இருந்தால், கிளையன்ட் சர்வரிடமிருந்து முகவரிகளைக் கோரும். உள்ளமைக்கப்பட்டால், கிளையன்ட் ஒவ்வொரு இணைப்பிலும் இந்த முகவரிகளைப் பயன்படுத்தி சர்வரின் முகவரி ஒதுக்கீடுகளைப் புறக்கணிக்கும். <a href="#advertise_routes">advertise_routes</a> உடன் கூடுதலாக இந்த முன்னொட்டுகளுக்கு அனுப்பப்படும் பாக்கெட்டுகளையும் கிளையன்ட் ஏற்றுக்கொள்ளும்.</p>
+<h3 id="advertise_routes">advertise_routes</h3>
+<p>சர்வருக்கு விளம்பரப்படுத்த வேண்டிய IP முன்னொட்டுகளின் பட்டியல்.</p>
+<p>இந்த முன்னொட்டுகளுக்கான போக்குவரத்தை சர்வர் இந்த எண்ட்பாயின்ட்டிற்கு வழிநடத்தும்; அங்கு அது உள்வரும் போக்குவரத்தாகக் கையாளப்படும்.</p>
+<h3 id="system">system</h3>
+<p>கணினி இடைமுகத்தைப் பயன்படுத்து.</p>
+<p>சிறப்புரிமை தேவை மற்றும் ஏற்கனவே உள்ள கணினி இடைமுகங்களுடன் முரண்படக் கூடாது.</p>
+<p>முடக்கப்பட்டால், sing-box உள்ளகப் பிணைய அடுக்கைப் (internal network stack) பயன்படுத்தும்.</p>
+<h3 id="name">name</h3>
+<p>கணினி இடைமுகத்திற்கான தனிப்பயன் இடைமுகப் பெயர்.</p>
+<p>இயல்புநிலையாக தானாக உருவாக்கப்பட்ட <code>masque</code> இடைமுகப் பெயர் பயன்படுத்தப்படும்.</p>
+<h3 id="mtu">mtu</h3>
+<p>சுரங்கப்பாதை (Tunnel) MTU.</p>
+<p>இயல்புநிலையாக <code>1280</code> பயன்படுத்தப்படும்.</p>
+<h3 id="on_demand">on_demand</h3>
+<p>தேவைப்படும்போது எண்ட்பாயின்ட் துண்டிக்கப்பட அனுமதி.</p>
+<h2 id="http2-fields">HTTP2 புலங்கள்</h2>
+<p><code>version</code> மதிப்பு <code>2</code> ஆக இருக்கும்போது.</p>
+<p>விவரங்களுக்கு <a href="/ta/docs/configuration/shared/http2/">HTTP2 புலங்கள்</a> ஐப் பார்க்கவும்.</p>
+<h2 id="quic-fields">QUIC புலங்கள்</h2>
+<p><code>version</code> மதிப்பு <code>3</code> (இயல்புநிலை) ஆக இருக்கும்போது.</p>
+<p>விவரங்களுக்கு <a href="/ta/docs/configuration/shared/quic/">QUIC புலங்கள்</a> ஐப் பார்க்கவும்.</p>
+<h2 id="udp-nat-fields">UDP NAT புலங்கள்</h2>
+<p>விவரங்களுக்கு <a href="/ta/docs/configuration/shared/udp-nat/">UDP NAT புலங்கள்</a> ஐப் பார்க்கவும்.</p>
+<h2 id="dial-fields">டயல் புலங்கள்</h2>
+<p>விவரங்களுக்கு <a href="/ta/docs/configuration/shared/dial/">டயல் புலங்கள்</a> ஐப் பார்க்கவும்.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ta","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"MASQUE கிளையன்ட்","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/masque-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ta","slug":["configuration","endpoint","masque-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ta","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ta","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"MASQUE கிளையன்ட் · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ta/docs/configuration/endpoint/masque-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,228 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T39ea,<aside data-type="info" data-title="sing-box 1.14.0 இல் மாற்றங்கள்">
+<ul>
+<li>➕ <a href="#bbr_profile">bbr_profile</a></li>
+<li>➕ <a href="#realm">realm</a></li>
+<li>⚠️ <a href="#obfstype">obfs</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0 இல் மாற்றங்கள்">
+<ul>
+<li>⚠️ <a href="#masquerade">masquerade</a></li>
+<li>⚠️ <a href="#ignore_client_bandwidth">ignore_client_bandwidth</a></li>
+</ul>
+</aside>
+<h3 id="structure">கட்டமைப்பு</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;hysteria2&quot;,
+  &quot;tag&quot;: &quot;hy2-in&quot;,
+  
+  ... // கேட்டல் புலங்கள்
+
+  &quot;up_mbps&quot;: 100,
+  &quot;down_mbps&quot;: 100,
+  &quot;obfs&quot;: {
+    &quot;type&quot;: &quot;salamander&quot;,
+    &quot;password&quot;: &quot;cry_me_a_r1ver&quot;
+  },
+  &quot;users&quot;: [
+    {
+      &quot;name&quot;: &quot;tobyxdd&quot;,
+      &quot;password&quot;: &quot;goofy_ahh_password&quot;
+    }
+  ],
+  &quot;ignore_client_bandwidth&quot;: false,
+  &quot;tls&quot;: {},
+
+  ... // QUIC புலங்கள்
+
+  &quot;masquerade&quot;: &quot;&quot;, // அல்லது {}
+  &quot;bbr_profile&quot;: &quot;&quot;,
+  &quot;brutal_debug&quot;: false,
+  &quot;realm&quot;: {
+    &quot;server_url&quot;: &quot;https://realm.example.com&quot;,
+    &quot;token&quot;: &quot;&quot;,
+    &quot;realm_id&quot;: &quot;&quot;,
+    &quot;stun_servers&quot;: [],
+    &quot;stun_domain_resolver&quot;: &quot;&quot;, // அல்லது {}
+    &quot;ip_version&quot;: 0,
+    &quot;port_mapping&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;timeout&quot;: &quot;&quot;,
+      &quot;lifetime&quot;: &quot;&quot;
+    },
+    &quot;http_client&quot;: {}
+  }
+}
+</code></pre>
+<aside data-type="warn" data-title="அதிகாரப்பூர்வ Hysteria2 இலிருந்து வேறுபாடு">
+<p>அதிகாரப்பூர்வ நிரல் <strong>userpass</strong> என்ற அங்கீகார முறையை ஆதரிக்கிறது; இது அடிப்படையில் <code>&lt;username&gt;:&lt;password&gt;</code> ஆகியவற்றின் சேர்க்கையை உண்மையான கடவுச்சொல்லாகப் பயன்படுத்துகிறது, ஆனால் sing-box இந்த மாற்றுப்பெயரை வழங்கவில்லை. அதிகாரப்பூர்வ நிரலுடன் sing-box ஐப் பயன்படுத்த, அந்தச் சேர்க்கையை உண்மையான கடவுச்சொல்லாக நிரப்ப வேண்டும்.</p>
+</aside>
+<h3 id="listen-fields">கேட்டல் புலங்கள்</h3>
+<p>விவரங்களுக்கு <a href="/ta/docs/configuration/shared/listen/">கேட்டல் புலங்கள்</a> ஐப் பார்க்கவும்.</p>
+<h3 id="fields">புலங்கள்</h3>
+<h4 id="up_mbps-down_mbps">up_mbps, down_mbps</h4>
+<p>அதிகபட்ச அலைவரிசை, Mbps இல்.</p>
+<p>காலியாக இருந்தால் வரம்பு இல்லை.</p>
+<p><code>ignore_client_bandwidth</code> உடன் முரண்படுகிறது.</p>
+<h4 id="obfstype">obfs.type</h4>
+<p>QUIC போக்குவரத்து குழப்பமாக்கி வகை; <code>salamander</code> <code>gecko</code> இல் ஒன்று.</p>
+<p>காலியாக இருந்தால் முடக்கப்படும்.</p>
+<h4 id="obfspassword">obfs.password</h4>
+<p>QUIC போக்குவரத்து குழப்பமாக்கி கடவுச்சொல்.</p>
+<h4 id="obfsmin_packet_size">obfs.min_packet_size</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<p>பைட்டுகளில் குறைந்தபட்ச ஆன்-வயர் பாக்கெட் அளவு. Gecko க்கு மட்டுமே.</p>
+<p>இயல்புநிலையாக <code>512</code> பயன்படுத்தப்படும்.</p>
+<h4 id="obfsmax_packet_size">obfs.max_packet_size</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<p>பைட்டுகளில் அதிகபட்ச ஆன்-வயர் பாக்கெட் அளவு. Gecko க்கு மட்டுமே.</p>
+<p>இயல்புநிலையாக <code>1200</code> பயன்படுத்தப்படும்.</p>
+<h4 id="users">users</h4>
+<p>Hysteria2 பயனர்கள்.</p>
+<h4 id="userspassword">users.password</h4>
+<p>அங்கீகாரக் கடவுச்சொல்.</p>
+<h4 id="ignore_client_bandwidth">ignore_client_bandwidth</h4>
+<p><em><code>up_mbps</code> மற்றும் <code>down_mbps</code> அமைக்கப்படாதபோது</em>:</p>
+<p>Hysteria CC க்குப் பதிலாக BBR CC ஐப் பயன்படுத்துமாறு கிளையன்ட்களுக்கு ஆணையிடுகிறது.</p>
+<p><em><code>up_mbps</code> மற்றும் <code>down_mbps</code> அமைக்கப்பட்டிருக்கும்போது</em>:</p>
+<p>கிளையன்ட்கள் BBR CC ஐப் பயன்படுத்துவதை மறுக்கிறது.</p>
+<h4 id="tls">tls</h4>
+<p><strong>அவசியம்</strong></p>
+<p>TLS உள்ளமைவு; <a href="/ta/docs/configuration/shared/tls/#inbound">TLS</a> ஐப் பார்க்கவும்.</p>
+<h3 id="quic-fields">QUIC புலங்கள்</h3>
+<p>விவரங்களுக்கு <a href="/ta/docs/configuration/shared/quic/">QUIC புலங்கள்</a> ஐப் பார்க்கவும்.</p>
+<h4 id="masquerade">masquerade</h4>
+<p>அங்கீகாரம் தோல்வியடையும்போது HTTP3 சர்வர் நடத்தை (URL சர உள்ளமைவு).</p>
+<table>
+<thead>
+<tr><th>திட்டம்</th><th>எடுத்துக்காட்டு</th><th>விளக்கம்</th></tr>
+</thead>
+<tbody>
+<tr><td><code>file</code></td><td><code>file:///var/www</code></td><td>கோப்பு சர்வராக</td></tr>
+<tr><td><code>http/https</code></td><td><code>http://127.0.0.1:8080</code></td><td>தலைகீழ் ப்ராக்ஸியாக</td></tr>
+</tbody>
+</table>
+<p><code>masquerade.type</code> உடன் முரண்படுகிறது.</p>
+<p>masquerade உள்ளமைக்கப்படாவிட்டால் 404 பக்கம் திருப்பி அனுப்பப்படும்.</p>
+<h4 id="masqueradetype">masquerade.type</h4>
+<p>அங்கீகாரம் தோல்வியடையும்போது HTTP3 சர்வர் நடத்தை (பொருள் உள்ளமைவு).</p>
+<table>
+<thead>
+<tr><th>வகை</th><th>விளக்கம்</th><th>புலங்கள்</th></tr>
+</thead>
+<tbody>
+<tr><td><code>file</code></td><td>கோப்பு சர்வராக</td><td><code>directory</code></td></tr>
+<tr><td><code>proxy</code></td><td>தலைகீழ் ப்ராக்ஸியாக</td><td><code>url</code>, <code>rewrite_host</code></td></tr>
+<tr><td><code>string</code></td><td>நிலையான பதிலுடன் பதிலளி</td><td><code>status_code</code>, <code>headers</code>, <code>content</code></td></tr>
+</tbody>
+</table>
+<p><code>masquerade</code> உடன் முரண்படுகிறது.</p>
+<p>masquerade உள்ளமைக்கப்படாவிட்டால் 404 பக்கம் திருப்பி அனுப்பப்படும்.</p>
+<h4 id="masqueradedirectory">masquerade.directory</h4>
+<p>கோப்பு சர்வர் மூலக் கோப்பகம்.</p>
+<h4 id="masqueradeurl">masquerade.url</h4>
+<p>தலைகீழ் ப்ராக்ஸி இலக்கு URL.</p>
+<h4 id="masqueraderewrite_host">masquerade.rewrite_host</h4>
+<p><code>Host</code> தலைப்பை இலக்கு URL ஆக மாற்றி எழுது.</p>
+<h4 id="masqueradestatus_code">masquerade.status_code</h4>
+<p>நிலையான பதில் நிலைக் குறியீடு.</p>
+<h4 id="masqueradeheaders">masquerade.headers</h4>
+<p>நிலையான பதில் தலைப்புகள்.</p>
+<h4 id="masqueradecontent">masquerade.content</h4>
+<p>நிலையான பதில் உள்ளடக்கம்.</p>
+<h4 id="bbr_profile">bbr_profile</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<p>BBR நெரிசல் கட்டுப்பாட்டு வழிமுறை சுயவிவரம்; <code>conservative</code> <code>standard</code> <code>aggressive</code> இல் ஒன்று.</p>
+<p>இயல்புநிலையாக <code>standard</code> பயன்படுத்தப்படும்.</p>
+<h4 id="brutal_debug">brutal_debug</h4>
+<p>Hysteria Brutal CC க்கான பிழைத்திருத்தத் தகவல் பதிவை இயக்கு.</p>
+<h4 id="realm">realm</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<p>NAT traversal ஐ இயக்க இந்த உள்வரும் அமைப்பை Hysteria Realm சந்திப்புச் சேவையில் பதிவு செய்.</p>
+<p>சந்திப்புச் சேவைக்கு <a href="/ta/docs/configuration/service/hysteria-realm/">Hysteria Realm</a> ஐப் பார்க்கவும்.</p>
+<h4 id="realmserver_url">realm.server_url</h4>
+<p><strong>அவசியம்</strong></p>
+<p>Realm சந்திப்புச் சேவை URL.</p>
+<h4 id="realmtoken">realm.token</h4>
+<p>realm க்கான Bearer டோக்கன். realm இல் உள்ளமைக்கப்பட்ட <code>users[].token</code> இல் ஒன்றுடன் பொருந்த வேண்டும்.</p>
+<h4 id="realmrealm_id">realm.realm_id</h4>
+<p><strong>அவசியம்</strong></p>
+<p>realm இல் உள்ள ஸ்லாட் அடையாளங்காட்டி.</p>
+<p>1–64 எழுத்துகள்; <code>^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$</code> உடன் பொருந்த வேண்டும்.</p>
+<p>இந்த சர்வரைக் கண்டறிய வெளிச்செல்லும் இணைப்புகள் அதே <code>realm_id</code> ஐப் பயன்படுத்த வேண்டும்.</p>
+<h4 id="realmstun_servers">realm.stun_servers</h4>
+<p><strong>அவசியம்</strong></p>
+<p>பொது முகவரிகளைக் கண்டறியப் பயன்படும் STUN சர்வர்களின் பட்டியல் (<code>host</code> அல்லது <code>host:port</code>).</p>
+<h4 id="realmstun_domain_resolver">realm.stun_domain_resolver</h4>
+<p>STUN சர்வர் டொமைன் பெயர்களைத் தீர்க்கப் பயன்படும் டொமைன் தீர்வியை அமை.</p>
+<p>இந்த விருப்பம் <code>action</code> புலம் இல்லாமல் <a href="/ta/docs/configuration/dns/rule_action/#route">route DNS விதிச் செயல்</a> வடிவத்தைப் போன்றே செயல்படும்.</p>
+<p>இந்த விருப்பத்தை நேரடியாக ஒரு சரமாக அமைப்பது இந்த விருப்பத்தின் <code>server</code> ஐ அமைப்பதற்குச் சமம்.</p>
+<p>காலியாக இருந்தால், இயல்புநிலை டொமைன் தீர்வி பயன்படுத்தப்படும்.</p>
+<h4 id="realmip_version">realm.ip_version</h4>
+<p>realm இணைப்புகளை (STUN, hole punching மற்றும் அதன் விளைவான QUIC பாதை) ஒரே ஒரு IP பதிப்பிற்குள் வரம்புப்படுத்து.</p>
+<p><code>4</code> அல்லது <code>6</code>. காலியாக இருந்தால் இரண்டும் பயன்படுத்தப்படும்.</p>
+<p><code>listen</code> முகவரி தேர்ந்தெடுக்கப்பட்ட பதிப்புடன் இணக்கமாக இருக்க வேண்டும்.</p>
+<h4 id="realmport_mapping">realm.port_mapping</h4>
+<p>UPnP அல்லது NAT-PMP வழியாக உள்ளூர் கேட்வேயில் UDP போர்ட் மேப்பிங்கைப் பராமரி.</p>
+<p>அதை ஆதரிக்கும் கேட்வேகளுக்குப் பின்னால் hole-punching நம்பகத்தன்மையை மேம்படுத்துகிறது.</p>
+<p>IPv4 தேவை: <code>&quot;ip_version&quot;: 6</code> உடன் முரண்படுகிறது.</p>
+<h4 id="realmport_mappingenabled">realm.port_mapping.enabled</h4>
+<p>போர்ட் மேப்பிங்கை இயக்கு.</p>
+<h4 id="realmport_mappingtimeout">realm.port_mapping.timeout</h4>
+<p>கேட்வே கண்டறிதல் மற்றும் மேப்பிங் செயல்பாடுகளுக்கான காலாவதி.</p>
+<p>இயல்புநிலையாக <code>10s</code> பயன்படுத்தப்படும்.</p>
+<h4 id="realmport_mappinglifetime">realm.port_mapping.lifetime</h4>
+<p>மேப்பிங்கின் குத்தகை ஆயுட்காலம்.</p>
+<p>இயல்புநிலையாக <code>10m</code> பயன்படுத்தப்படும்.</p>
+<h4 id="realmhttp_client">realm.http_client</h4>
+<p>realm உடன் தொடர்புகொள்ளப் பயன்படும் HTTP கிளையன்ட்.</p>
+<p>விவரங்களுக்கு <a href="/ta/docs/configuration/shared/http-client/">HTTP கிளையன்ட்</a> ஐப் பார்க்கவும்.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ta","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Hysteria2","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/hysteria2","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ta","slug":["configuration","inbound","hysteria2"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ta","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ta","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hysteria2 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ta/docs/configuration/inbound/hysteria2/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

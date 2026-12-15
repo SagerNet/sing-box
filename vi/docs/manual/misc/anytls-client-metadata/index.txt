@@ -1,0 +1,86 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"manual/misc/anytls-client-metadata","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"vi","slug":["manual","misc","anytls-client-metadata"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"vi","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","vi","docs","manual","misc","anytls-client-metadata",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"vi","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T10d0,<p>Giao thức AnyTLS có một lỗi thiết kế: khung cài đặt (settings frame) của nó yêu cầu máy khách
+gửi tên và phiên bản phần mềm của mình đến máy chủ, và đặc tả
+giao thức yêu cầu máy khách không được ngụy trang thông tin này.</p>
+<p>Trường này không phục vụ mục đích nào của giao thức — AnyTLS đã có một trường
+phiên bản riêng để thương lượng khả năng tương thích, và bản triển khai máy chủ mã nguồn mở
+không sử dụng siêu dữ liệu máy khách. Tuy nhiên, trường này cho phép các nhà cung cấp thu thập và theo dõi loại máy khách, và với
+các máy khách dành riêng cho nền tảng, có khả năng suy ra thông tin riêng tư như loại hệ điều hành và khoảng phiên bản —
+điều không nên, và người dùng cũng không mong đợi, xuất hiện trong một
+giao thức chống kiểm duyệt. Chúng tôi đã nhận được báo cáo rằng
+các nhà cung cấp proxy thương mại sử dụng thông tin này để nhận diện và chặn
+các kết nối từ thư viện chính thức mà AnyTLS cung cấp để tích hợp vào sing-box,
+được cho là vì những người dùng lạm dụng kết nối đến máy chủ của họ bằng
+sing-box hoặc bằng các máy khách sử dụng cùng thư viện chính thức đó. Điều này cho thấy
+siêu dữ liệu máy khách đang thực sự bị thu thập và sử dụng để phân biệt đối xử.</p>
+<p>Đặc tả giao thức cho rằng &quot;ngụy trang nó không có giá trị gì.&quot; Chúng tôi
+không đồng ý: tình huống này tương tự như việc các trình duyệt triển khai TLS ECH GREASE —
+nếu không có nó, các máy khách bảo vệ quyền riêng tư có thể bị nhận dạng dấu vân tay và bị đối xử
+khác biệt.</p>
+<h2 id="trạng-thái">Trạng thái</h2>
+<h3 id="2025-02-20">2025-02-20</h3>
+<p>Chúng tôi đã hợp nhất
+<a href="https://github.com/SagerNet/sing-box/pull/2615">pull request bổ sung giao thức này</a>.
+Vì siêu dữ liệu được cố định là <code>sing-anytls/&lt;library version&gt;</code> trong
+bản triển khai được cung cấp cho chúng tôi, và chúng tôi đã không xem xét kỹ
+đặc tả giao thức cũng như các bản triển khai khác, chúng tôi đã nhầm tưởng rằng đó
+không phải là thông tin riêng tư.</p>
+<h3 id="2025-04-05">2025-04-05</h3>
+<p>Tài liệu giao thức
+<a href="https://github.com/anytls/anytls-go/commit/8812aae7ab29dd88bb89067b9ca676e2e7e29171">đã bổ sung</a>
+yêu cầu các bản triển khai bên thứ ba phải điền tên và phiên bản
+phần mềm thực, với lý do &quot;ngụy trang nó không có giá trị gì&quot;.</p>
+<h3 id="2026-07-18">2026-07-18</h3>
+<p>Một <a href="https://github.com/SagerNet/sing-box/pull/4311">pull request gửi tới sing-box</a>
+bị phát hiện còn tải lên thêm tên <code>sing-box</code> và phiên bản thực;
+thay đổi này sau đó đã bị hoàn tác và chưa bao giờ được phát hành.</p>
+<h3 id="2026-08-03">2026-08-03</h3>
+<p>sing-box 1.13.16 và 1.14.0-beta.5 đã được phát hành; siêu dữ liệu máy khách trong
+các yêu cầu AnyTLS giờ đây mặc định để trống. Để đảm bảo tương thích, tùy chọn outbound
+<a href="/vi/docs/configuration/outbound/anytls/#client_metadata">client_metadata</a>
+cho phép người dùng đặt giá trị tùy chỉnh.</p>
+<p>Vì bản triển khai máy chủ mã nguồn mở không sử dụng thông tin này và
+nó không có công dụng chính đáng nào, đây không được coi là một thay đổi phá vỡ tương thích.</p>
+<h2 id="khuyến-nghị">Khuyến nghị</h2>
+<p>Chúng tôi khuyến nghị giao thức AnyTLS loại bỏ siêu dữ liệu máy khách, hoặc thay thế
+nó bằng một tùy chọn không được gửi theo mặc định và có thể được người dùng
+tùy chỉnh; đồng thời các bản triển khai máy khách khác cũng nên hành động, để cùng nhau chấm dứt
+việc thu thập thống kê và phân biệt đối xử dựa trên siêu dữ liệu máy khách.</p>
+14:["$","$L23",null,{"lang":"vi","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Siêu dữ liệu máy khách AnyTLS","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Siêu dữ liệu máy khách AnyTLS · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/vi/docs/manual/misc/anytls-client-metadata/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

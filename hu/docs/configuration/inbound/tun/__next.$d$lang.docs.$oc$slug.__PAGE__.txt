@@ -1,0 +1,555 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T72bb,<aside data-type="info" data-title="Változások a sing-box 1.15.0 verziójában">
+<ul>
+<li>➕ <a href="#multi_queue">multi_queue</a></li>
+<li>⏳ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Változások a sing-box 1.14.0 verziójában">
+<ul>
+<li>➕ <a href="#include_mac_address">include_mac_address</a></li>
+<li>➕ <a href="#exclude_mac_address">exclude_mac_address</a></li>
+<li>➕ <a href="#dns_mode">dns_mode</a></li>
+<li>➕ <a href="#dns_address">dns_address</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+<li>➕ <a href="/hu/docs/configuration/shared/udp-nat/#udp_mapping">udp_mapping</a></li>
+<li>➕ <a href="/hu/docs/configuration/shared/udp-nat/#udp_filtering">udp_filtering</a></li>
+<li>➕ <a href="/hu/docs/configuration/shared/udp-nat/#udp_nat_max">udp_nat_max</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Változások a sing-box 1.13.3 verziójában">
+<ul>
+<li>⚠️ <a href="#strict_route">strict_route</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Változások a sing-box 1.13.0 verziójában">
+<ul>
+<li>➕ <a href="#auto_redirect_reset_mark">auto_redirect_reset_mark</a></li>
+<li>➕ <a href="#auto_redirect_nfqueue">auto_redirect_nfqueue</a></li>
+<li>➕ <a href="#exclude_mptcp">exclude_mptcp</a></li>
+<li>➕ <a href="#auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Változások a sing-box 1.12.0 verziójában">
+<ul>
+<li>➕ <a href="#loopback_address">loopback_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Változások a sing-box 1.11.0 verziójában">
+<ul>
+<li>🗑️ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#route_address_set">route_address_set</a></li>
+<li>⚠️ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Változások a sing-box 1.10.0 verziójában">
+<ul>
+<li>➕ <a href="#address">address</a></li>
+<li>⏳ <a href="#inet4_address">inet4_address</a></li>
+<li>⏳ <a href="#inet6_address">inet6_address</a></li>
+<li>➕ <a href="#route_address">route_address</a></li>
+<li>⏳ <a href="#inet4_route_address">inet4_route_address</a></li>
+<li>⏳ <a href="#inet6_route_address">inet6_route_address</a></li>
+<li>➕ <a href="#route_exclude_address">route_exclude_address</a></li>
+<li>⏳ <a href="#inet4_route_exclude_address">inet4_route_exclude_address</a></li>
+<li>⏳ <a href="#inet6_route_exclude_address">inet6_route_exclude_address</a></li>
+<li>➕ <a href="#iproute2_table_index">iproute2_table_index</a></li>
+<li>➕ <a href="#iproute2_rule_index">iproute2_rule_index</a></li>
+<li>➕ <a href="#auto_redirect">auto_redirect</a></li>
+<li>➕ <a href="#auto_redirect_input_mark">auto_redirect_input_mark</a></li>
+<li>➕ <a href="#auto_redirect_output_mark">auto_redirect_output_mark</a></li>
+<li>➕ <a href="#route_address_set">route_address_set</a></li>
+<li>➕ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Változások a sing-box 1.9.0 verziójában">
+<ul>
+<li>➕ <a href="#platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</a></li>
+<li>➕ <a href="#platformhttp_proxymatch_domain">platform.http_proxy.match_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Változások a sing-box 1.8.0 verziójában">
+<ul>
+<li>➕ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="">
+<p>Csak Linux, Windows és macOS rendszeren támogatott.</p>
+</aside>
+<h3 id="structure">Szerkezet</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;tun&quot;,
+  &quot;tag&quot;: &quot;tun-in&quot;,
+  &quot;interface_name&quot;: &quot;tun0&quot;,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;address&quot;: [
+    &quot;172.18.0.1/30&quot;,
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;mtu&quot;: 9000,
+  &quot;dns_mode&quot;: &quot;hijack&quot;,
+  &quot;dns_address&quot;: [
+    &quot;172.18.0.2&quot;,
+    &quot;fdfe:dcba:9876::2&quot;
+  ],
+  &quot;auto_route&quot;: true,
+  &quot;iproute2_table_index&quot;: 2022,
+  &quot;iproute2_rule_index&quot;: 9000,
+  &quot;auto_redirect&quot;: true,
+  &quot;auto_redirect_input_mark&quot;: &quot;0x2023&quot;,
+  &quot;auto_redirect_output_mark&quot;: &quot;0x2024&quot;,
+  &quot;auto_redirect_reset_mark&quot;: &quot;0x2025&quot;,
+  &quot;auto_redirect_nfqueue&quot;: 100,
+  &quot;auto_redirect_iproute2_fallback_rule_index&quot;: 32768,
+  &quot;exclude_mptcp&quot;: false,
+  &quot;loopback_address&quot;: [
+    &quot;10.7.0.1&quot;
+  ],
+  &quot;strict_route&quot;: true,
+  &quot;route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;,
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;,
+    &quot;fc00::/7&quot;
+  ],
+  &quot;route_address_set&quot;: [
+    &quot;geoip-cloudflare&quot;
+  ],
+  &quot;route_exclude_address_set&quot;: [
+    &quot;geoip-cn&quot;
+  ],
+  &quot;endpoint_independent_nat&quot;: false,
+
+  ... // UDP NAT-mezők
+
+  &quot;multi_queue&quot;: false,
+  &quot;include_interface&quot;: [
+    &quot;lan0&quot;
+  ],
+  &quot;exclude_interface&quot;: [
+    &quot;lan1&quot;
+  ],
+  &quot;include_uid&quot;: [
+    0
+  ],
+  &quot;include_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;exclude_uid&quot;: [
+    1000
+  ],
+  &quot;exclude_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;include_android_user&quot;: [
+    0,
+    10
+  ],
+  &quot;include_package&quot;: [
+    &quot;com.android.chrome&quot;
+  ],
+  &quot;exclude_package&quot;: [
+    &quot;com.android.captiveportallogin&quot;
+  ],
+  &quot;include_mac_address&quot;: [
+    &quot;00:11:22:33:44:55&quot;
+  ],
+  &quot;exclude_mac_address&quot;: [
+    &quot;66:77:88:99:aa:bb&quot;
+  ],
+  &quot;platform&quot;: {
+    &quot;http_proxy&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 8080,
+      &quot;bypass_domain&quot;: [],
+      &quot;match_domain&quot;: []
+    }
+  },
+  // Elavult
+  &quot;stack&quot;: &quot;system&quot;,
+  &quot;gso&quot;: false,
+  &quot;inet4_address&quot;: [
+    &quot;172.19.0.1/30&quot;
+  ],
+  &quot;inet6_address&quot;: [
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;inet4_route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;
+  ],
+  &quot;inet6_route_address&quot;: [
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;inet4_route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;
+  ],
+  &quot;inet6_route_exclude_address&quot;: [
+    &quot;fc00::/7&quot;
+  ]
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>A JSON-tömb [] jelölése elhagyható, ha a tartalom csak egyetlen elemből áll.</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>Ha a tun nem privilegizált módban fut, a címek és az MTU nem kerülnek automatikusan konfigurálásra; győződjön meg arról, hogy a beállítások pontosak.</p>
+</aside>
+<h3 id="fields">Mezők</h3>
+<h4 id="interface_name">interface_name</h4>
+<p>Virtuális eszköz neve; üres érték esetén automatikusan kiválasztásra kerül.</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<aside data-type="info" data-title="">
+<p>Csak Linux rendszeren támogatott.</p>
+</aside>
+<p>A tun interfész létrehozása a megadott hálózati névtérben: név, elérési út vagy egy <a href="/hu/docs/configuration/network-namespace/">hálózati névtér</a> címkéje.</p>
+<p>Beállítása esetén az <code>auto_route</code> és az <code>auto_redirect</code> a névtéren belül működik, és nem szükséges root jogosultság, ha a névtér az aktuális felhasználó tulajdona.</p>
+<p>Ütközik a <code>platform</code> mezővel.</p>
+<h4 id="address">address</h4>
+<p>IPv4 és IPv6 előtag a tun interfészhez.</p>
+<h4 id="inet4_address">inet4_address</h4>
+<aside data-type="error" data-title="Elavulttá vált a sing-box 1.10.0 verziójában">
+<p>Az <code>inet4_address</code> beolvadt az <code>address</code> mezőbe, és a sing-box 1.12.0 verziójában eltávolításra kerül.</p>
+</aside>
+<p>IPv4 előtag a tun interfészhez.</p>
+<h4 id="inet6_address">inet6_address</h4>
+<aside data-type="error" data-title="Elavulttá vált a sing-box 1.10.0 verziójában">
+<p>Az <code>inet6_address</code> beolvadt az <code>address</code> mezőbe, és a sing-box 1.12.0 verziójában eltávolításra kerül.</p>
+</aside>
+<p>IPv6 előtag a tun interfészhez.</p>
+<h4 id="mtu">mtu</h4>
+<p>A maximális átviteli egység (MTU).</p>
+<h4 id="dns_mode">dns_mode</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>Hogyan kezeli a TUN interfész a DNS-t.</p>
+<table>
+<thead>
+<tr><th>Mód</th><th>Leírás</th></tr>
+</thead>
+<tbody>
+<tr><td><code>disabled</code></td><td>Nem konfigurál natív DNS-t, és nem téríti el a DNS-forgalmat.</td></tr>
+<tr><td><code>native</code></td><td>Beállítja a platform natív interfész-DNS-ét, ahol lehetséges: interfészenkénti DNS Windows és Apple-platformokon, valamint <code>systemd-resolved</code> interfész-DNS Linuxon.</td></tr>
+<tr><td><code>hijack</code></td><td>Ugyanaz, mint a <code>native</code>, kiegészítve az alább ismertetett 53-as port eltérítésével.</td></tr>
+</tbody>
+</table>
+<p>Ha az <a href="#auto_route"><code>auto_route</code></a> engedélyezve van, alapértelmezés szerint <code>hijack</code>, különben alapértelmezés szerint <code>disabled</code>.</p>
+<p>A <code>hijack</code> a következőket adja hozzá a <code>native</code> módhoz:</p>
+<p><em>Linuxon</em>: A gazdagép által a saját interfészeinek címeire (például <code>127.0.0.53</code> vagy a gazdagép LAN-oldali IP-címe) küldött DNS nem kerül eltérítésre.</p>
+<ul>
+<li><code>auto_redirect</code> nélkül a közvetlenül csatlakozó alhálózatok felé irányuló 53-as portú forgalom is a TUN-on keresztül halad. A más eszközök által a gazdagép interfészeinek címeire küldött DNS (például az átjáró LAN-oldali IP-címét DNS-kiszolgálóként használó LAN-kliensek esetében) nem kerül eltérítésre.</li>
+<li><code>auto_redirect</code> használatával az 53-as portú forgalom a <a href="#dns_address"><code>dns_address</code></a> címre irányítódik át, beleértve a más eszközök által a gazdagép interfészeinek címeire küldött DNS-t is.</li>
+</ul>
+<p><em>Windowson <a href="#strict_route"><code>strict_route</code></a> beállítással</em>: a TUN-on kívüli interfészeken áthaladó 53-as portú forgalom blokkolásra kerül.</p>
+<h4 id="dns_address">dns_address</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>A <a href="#dns_mode"><code>dns_mode</code></a> által használt DNS-kiszolgálócímek listája.</p>
+<p>Ha nincs megadva, az <a href="#address"><code>address</code></a> mező első IPv4 és IPv6 bejegyzése utáni következő cím kerül felhasználásra, és az oda irányuló kapcsolatok <a href="/hu/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a> útválasztási szabályműveletként kezelődnek.</p>
+<p>Ha meg van adva, konfiguráljon egy <a href="/hu/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a> útválasztási szabályt az ezekre a címekre érkező DNS-forgalom kezeléséhez.</p>
+<h4 id="gso">gso</h4>
+<aside data-type="error" data-title="Elavulttá vált a sing-box 1.11.0 verziójában">
+<p>A GSO-nak nincs előnye transzparens proxy környezetben, elavult, már nem működik, és a sing-box 1.12.0 verziójában eltávolításra kerül.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Csak Linux rendszeren támogatott, engedélyezett <code>auto_route</code> mellett.</p>
+</aside>
+<p>Általános szegmentálás-tehermentesítés (Generic Segmentation Offload) engedélyezése.</p>
+<h4 id="auto_route">auto_route</h4>
+<p>Az alapértelmezett útvonal beállítása a Tun interfészre.</p>
+<aside data-type="info" data-title="">
+<p>A forgalmi hurok elkerüléséhez állítsa be a <code>route.auto_detect_interface</code>, a <code>route.default_interface</code> vagy az <code>outbound.bind_interface</code> mezőt.</p>
+</aside>
+<aside data-type="info" data-title="Használat Android VPN-nel">
+<p>Alapértelmezés szerint a VPN elsőbbséget élvez a tun interfésszel szemben. Ahhoz, hogy a tun a VPN-en keresztül haladjon, engedélyezze a <code>route.override_android_vpn</code> beállítást.</p>
+</aside>
+<aside data-type="info" data-title="Engedélyezze az auto_redirect beállítást is">
+<p>Linuxon az <code>auto_redirect</code> mindig ajánlott: jobb útválasztást, magasabb teljesítményt (jobbat, mint a tproxy) biztosít, és elkerüli a TUN és a Docker híd-hálózatok közötti ütközéseket.</p>
+</aside>
+<h4 id="iproute2_table_index">iproute2_table_index</h4>
+<p>Az <code>auto_route</code> által generált Linux iproute2 táblaindex.</p>
+<p>Alapértelmezés szerint <code>2022</code>.</p>
+<h4 id="iproute2_rule_index">iproute2_rule_index</h4>
+<p>Az <code>auto_route</code> által generált Linux iproute2 szabály kezdőindexe.</p>
+<p>Alapértelmezés szerint <code>9000</code>.</p>
+<h4 id="auto_redirect">auto_redirect</h4>
+<aside data-type="info" data-title="">
+<p>Csak Linux rendszeren támogatott, engedélyezett <code>auto_route</code> mellett.</p>
+</aside>
+<p>A TUN útválasztás és teljesítmény javítása nftables segítségével.</p>
+<p>Linuxon az <code>auto_redirect</code> mindig ajánlott: jobb útválasztást, magasabb teljesítményt (jobbat, mint a tproxy) biztosít, és elkerüli a TUN és a Docker híd-hálózatok közötti ütközéseket.</p>
+<p>Az előillesztés (pre-matching) nfqueue támogatást igényel a kernelben (<code>nfnetlink_queue</code>).</p>
+<p>Az <code>auto_redirect</code> teljes mértékben támogatott Androidon a grafikus kliens root szolgáltatásán vagy root shellen keresztül, beleértve a továbbított forgalmat (hotspot, jelerősítő) is.</p>
+<p>Az <code>auto_redirect</code> automatikusan kompatibilitási szabályokat is beszúr az OpenWrt fw4 táblájába, így routereken minden további konfiguráció nélkül működik.</p>
+<p>Ütközik a <code>route.default_mark</code> és a <code>[dialOptions].routing_mark</code> mezőkkel.</p>
+<h4 id="auto_redirect_input_mark">auto_redirect_input_mark</h4>
+<p>Az <code>auto_redirect</code> által használt bejövő kapcsolatjelölés (mark).</p>
+<p>Alapértelmezés szerint <code>0x2023</code> (Androidon <code>0x400000</code>).</p>
+<h4 id="auto_redirect_output_mark">auto_redirect_output_mark</h4>
+<p>Az <code>auto_redirect</code> által használt kimenő kapcsolatjelölés (mark).</p>
+<p>Alapértelmezés szerint <code>0x2024</code> (Androidon <code>0x200000</code>).</p>
+<h4 id="auto_redirect_reset_mark">auto_redirect_reset_mark</h4>
+<p>Az <code>auto_redirect</code> előillesztése által használt kapcsolat-visszaállítási jelölés (reset mark).</p>
+<p>Alapértelmezés szerint <code>0x2025</code> (Androidon <code>0x600000</code>).</p>
+<h4 id="auto_redirect_nfqueue">auto_redirect_nfqueue</h4>
+<p>Az <code>auto_redirect</code> előillesztése által használt NFQueue-szám.</p>
+<p>Alapértelmezés szerint <code>100</code>.</p>
+<h4 id="auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</h4>
+<p>Az <code>auto_redirect</code> által generált Linux iproute2 tartalék szabályindex.</p>
+<p>Ezt a szabályt a rendszer alapértelmezett szabályai (32766: main, 32767: default) után ellenőrzi a rendszer, és csak akkor irányítja a forgalmat a sing-box táblába, ha a rendszertáblákban nem található útvonal.</p>
+<p>Alapértelmezés szerint <code>32768</code>.</p>
+<h4 id="exclude_mptcp">exclude_mptcp</h4>
+<aside data-type="info" data-title="">
+<p>Csak Linux rendszeren támogatott nftables használatával, valamint engedélyezett <code>auto_route</code> és <code>auto_redirect</code> mellett.</p>
+</aside>
+<p>Az MPTCP protokollkorlátok miatt nem proxizható transzparensen.</p>
+<p>Ilyen forgalmat általában Apple-rendszerek hoznak létre.</p>
+<p>Ha engedélyezve van, az MPTCP-kapcsolatok megkerülik a sing-boxot és közvetlenül csatlakoznak; egyébként a hibák elkerülése érdekében alapértelmezés szerint elutasításra kerülnek.</p>
+<h4 id="loopback_address">loopback_address</h4>
+<p>A visszacsatolási (loopback) címek a megadott címre irányuló TCP-kapcsolatokat a forráscímhez csatlakoztatják.</p>
+<p>Az opció <code>10.7.0.1</code> értékre állítása ugyanazt a viselkedést éri el, mint a SideStore/StosVPN.</p>
+<p>Ha az <code>auto_redirect</code> engedélyezve van, ugyanez a viselkedés átjáróként a LAN-eszközök számára is elérhető (nem csak helyileg).</p>
+<h4 id="strict_route">strict_route</h4>
+<p>Szigorú útválasztási szabályok kikényszerítése, ha az <code>auto_route</code> engedélyezve van:</p>
+<p><em>Linuxon</em>:</p>
+<ul>
+<li>A nem támogatott hálózatok elérhetetlenné tétele</li>
+<li>Történeti okokból, ha sem a <code>strict_route</code>, sem az <code>auto_redirect</code> nincs engedélyezve, az ICMP-forgalom nem halad át a TUN interfészen.</li>
+<li>Ha az <code>auto_redirect</code> engedélyezve van, a <code>strict_route</code> a <code>SO_BINDTODEVICE</code> forgalomra is hatással van:
+<ul>
+<li>Engedélyezve: a <code>SO_BINDTODEVICE</code> forgalom a sing-boxon keresztül irányítódik át.</li>
+<li>Letiltva: a <code>SO_BINDTODEVICE</code> forgalom megkerüli a sing-boxot.</li>
+</ul>
+</li>
+</ul>
+<p><em>Windowson</em>:</p>
+<ul>
+<li>A nem támogatott hálózatok elérhetetlenné tétele</li>
+<li>a Windows <a href="https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd197552%28v%3Dws.10%29">szokásos többhálózatos DNS-feloldási viselkedése</a> által okozott DNS-szivárgás megelőzése</li>
+</ul>
+<p>Bizonyos helyzetekben megakadályozhatja egyes Windows-alkalmazások (például a VirtualBox) megfelelő működését.</p>
+<h4 id="route_address">route_address</h4>
+<p>Egyéni útvonalak használata az alapértelmezett helyett, ha az <code>auto_route</code> engedélyezve van.</p>
+<h4 id="inet4_route_address">inet4_route_address</h4>
+<aside data-type="error" data-title="Elavulttá vált a sing-box 1.10.0 verziójában">
+<p>Az <code>inet4_route_address</code> elavult, és a sing-box 1.12.0 verziójában eltávolításra kerül; használja helyette a <a href="#route_address">route_address</a> mezőt.</p>
+</aside>
+<p>Egyéni útvonalak használata az alapértelmezett helyett, ha az <code>auto_route</code> engedélyezve van.</p>
+<h4 id="inet6_route_address">inet6_route_address</h4>
+<aside data-type="error" data-title="Elavulttá vált a sing-box 1.10.0 verziójában">
+<p>Az <code>inet6_route_address</code> elavult, és a sing-box 1.12.0 verziójában eltávolításra kerül; használja helyette a <a href="#route_address">route_address</a> mezőt.</p>
+</aside>
+<p>Egyéni útvonalak használata az alapértelmezett helyett, ha az <code>auto_route</code> engedélyezve van.</p>
+<h4 id="route_exclude_address">route_exclude_address</h4>
+<p>Egyéni útvonalak kizárása, ha az <code>auto_route</code> engedélyezve van.</p>
+<h4 id="inet4_route_exclude_address">inet4_route_exclude_address</h4>
+<aside data-type="error" data-title="Elavulttá vált a sing-box 1.10.0 verziójában">
+<p>Az <code>inet4_route_exclude_address</code> elavult, és a sing-box 1.12.0 verziójában eltávolításra kerül; használja helyette a <a href="#route_exclude_address">route_exclude_address</a> mezőt.</p>
+</aside>
+<p>Egyéni útvonalak kizárása, ha az <code>auto_route</code> engedélyezve van.</p>
+<h4 id="inet6_route_exclude_address">inet6_route_exclude_address</h4>
+<aside data-type="error" data-title="Elavulttá vált a sing-box 1.10.0 verziójában">
+<p>Az <code>inet6_route_exclude_address</code> elavult, és a sing-box 1.12.0 verziójában eltávolításra kerül; használja helyette a <a href="#route_exclude_address">route_exclude_address</a> mezőt.</p>
+</aside>
+<p>Egyéni útvonalak kizárása, ha az <code>auto_route</code> engedélyezve van.</p>
+<h4 id="route_address_set">route_address_set</h4>
+<section>
+<section data-tab="Engedélyezett auto_redirect mellett">
+<aside data-type="info" data-title="">
+<p>Csak Linux rendszeren támogatott, engedélyezett <code>auto_route</code> és <code>auto_redirect</code> mellett.</p>
+</aside>
+<p>A megadott szabálykészletekben szereplő cél IP CIDR-szabályok illesztése az előillesztés (pre-matching) során.
+A nem illeszkedő forgalom megkerüli a sing-box útvonalait.</p>
+<p>Ütközik a <code>route.default_mark</code> és a <code>[dialOptions].routing_mark</code> mezőkkel.</p>
+</section>
+<section data-tab="Letiltott auto_redirect mellett">
+<p>A megadott szabálykészletekben szereplő cél IP CIDR-szabályok hozzáadása az útvonalakhoz, ami egyenértékű a <code>route_address</code> mezőhöz való hozzáadással.
+A nem illeszkedő forgalom megkerüli a sing-box útvonalait.</p>
+<p>Megjegyzés: <strong>nem működik az Android és Apple grafikus kliensekben</strong>,
+mivel azok nem képesek nagy számú útvonal kezelésére,
+de minden parancssori kliensben, valamint a Linux és Windows grafikus kliensekben megfelelően működik.</p>
+</section>
+</section>
+<h4 id="route_exclude_address_set">route_exclude_address_set</h4>
+<section>
+<section data-tab="Engedélyezett auto_redirect mellett">
+<aside data-type="info" data-title="">
+<p>Csak Linux rendszeren támogatott, engedélyezett <code>auto_route</code> és <code>auto_redirect</code> mellett.</p>
+</aside>
+<p>A megadott szabálykészletekben szereplő cél IP CIDR-szabályok illesztése az előillesztés (pre-matching) során.
+Az illeszkedő forgalom megkerüli a sing-box útvonalait.</p>
+</section>
+<section data-tab="Letiltott auto_redirect mellett">
+<p>A megadott szabálykészletekben szereplő cél IP CIDR-szabályok hozzáadása az útvonalakhoz, ami egyenértékű a <code>route_exclude_address</code> mezőhöz való hozzáadással.
+Az illeszkedő forgalom megkerüli a sing-box útvonalait.</p>
+<p>Megjegyzés: <strong>nem működik az Android és Apple grafikus kliensekben</strong>,
+mivel azok nem képesek nagy számú útvonal kezelésére,
+de minden parancssori kliensben, valamint a Linux és Windows grafikus kliensekben megfelelően működik.</p>
+</section>
+</section>
+<h4 id="endpoint_independent_nat">endpoint_independent_nat</h4>
+<p>Ez a beállítás nincs hatással a működésre, és eltávolítható a konfigurációból.</p>
+<p>A sing-box 1.14.0 verziója óta használja az <a href="/hu/docs/configuration/shared/udp-nat/">UDP NAT-mezőket</a> a leképezési és szűrési viselkedés testreszabásához.</p>
+<h4 id="stack">stack</h4>
+<aside data-type="error" data-title="Elavulttá vált a sing-box 1.15.0 verziójában">
+<p>A <code>stack</code> elavult, és a sing-box 1.17.0 verziójában eltávolításra kerül.
+Távolítsa el a <code>stack</code> beállítást a sing-tun saját TCP/IP vermének használatához.
+Lásd: <a href="/hu/docs/migration/#migrate-tun-stack">Migráció</a>.</p>
+</aside>
+<aside data-type="info" data-title="Változások a sing-box 1.15.0 verziójában">
+<p>Az 1.15.0 verziótól a sing-tun saját TCP/IP vermet használ, amely jelentős előrelépést nyújt az összes korábbi megvalósításhoz képest csúcsteljesítmény, energiahatékonyság és memóriahasználat terén.</p>
+<p>⚠️ A <code>with_gvisor</code> <a href="/hu/docs/installation/build-from-source/#build-tags">fordítási címke</a> alapértelmezés szerint már nincs beépítve;
+a <code>gvisor</code> vagy <code>mixed</code> konfigurálása nélküle elavulási figyelmeztetést vált ki, és a sing-tun saját TCP/IP vermére esik vissza.</p>
+</aside>
+<aside data-type="info" data-title="Változások a sing-box 1.8.0 verziójában">
+<p>🗑️ A régi LWIP verem elavulttá vált és eltávolításra került.</p>
+</aside>
+<p>TCP/IP verem.</p>
+<table>
+<thead>
+<tr><th>Verem</th><th>Leírás</th></tr>
+</thead>
+<tbody>
+<tr><td><code>system</code></td><td>L3–L4 átalakítás végrehajtása a rendszer hálózati vermével</td></tr>
+<tr><td><code>gvisor</code></td><td>L3–L4 átalakítás végrehajtása a <a href="https://github.com/google/gvisor">gVisor</a> virtuális hálózati vermével</td></tr>
+<tr><td><code>mixed</code></td><td>Vegyes <code>system</code> TCP verem és <code>gvisor</code> UDP verem</td></tr>
+</tbody>
+</table>
+<h4 id="multi_queue">multi_queue</h4>
+<aside data-type="info" data-title="">
+<p>Csak Linux rendszeren támogatott, és a sing-tun saját TCP/IP vermét igényli.</p>
+</aside>
+<p>Az <code>IFF_MULTI_QUEUE</code> alapú több-soros (multi-queue) támogatás engedélyezése, amely lehetővé teszi az átviteli sebesség skálázását a CPU-magok számával.</p>
+<h4 id="include_interface">include_interface</h4>
+<aside data-type="info" data-title="">
+<p>Az interfészszabályok csak Linux rendszeren támogatottak, és igénylik az auto_route beállítást.</p>
+</aside>
+<p>Az útvonalban részt vevő interfészek korlátozása. Alapértelmezés szerint nincs korlátozva.</p>
+<p>Ütközik az <code>exclude_interface</code> mezővel.</p>
+<h4 id="exclude_interface">exclude_interface</h4>
+<aside data-type="warn" data-title="">
+<p>Engedélyezett <code>strict_route</code> mellett a kizárt interfészekre visszatérő forgalom nem kerül automatikusan kizárásra, ezért adja hozzá azokat is (például: <code>br-lan</code> és <code>pppoe-wan</code>).</p>
+</aside>
+<p>Interfészek kizárása az útvonalból.</p>
+<p>Ütközik az <code>include_interface</code> mezővel.</p>
+<h4 id="include_uid">include_uid</h4>
+<aside data-type="info" data-title="">
+<p>A UID-szabályok csak Linux rendszeren támogatottak, és igénylik az auto_route beállítást.</p>
+</aside>
+<p>Az útvonalban részt vevő felhasználók korlátozása. Alapértelmezés szerint nincs korlátozva.</p>
+<h4 id="include_uid_range">include_uid_range</h4>
+<p>Az útvonalban részt vevő felhasználók korlátozása tartomány alapján.</p>
+<h4 id="exclude_uid">exclude_uid</h4>
+<p>Felhasználók kizárása az útvonalból.</p>
+<h4 id="exclude_uid_range">exclude_uid_range</h4>
+<p>Felhasználók kizárása az útvonalból tartomány alapján.</p>
+<h4 id="include_android_user">include_android_user</h4>
+<aside data-type="info" data-title="">
+<p>Az Android felhasználói és csomagszabályok csak Android rendszeren támogatottak, és igénylik az auto_route beállítást.</p>
+</aside>
+<p>Az útvonalban részt vevő Android-felhasználók korlátozása.</p>
+<table>
+<thead>
+<tr><th>Gyakori felhasználó</th><th>Azonosító</th></tr>
+</thead>
+<tbody>
+<tr><td>Fő</td><td>0</td></tr>
+<tr><td>Munkaprofil</td><td>10</td></tr>
+</tbody>
+</table>
+<h4 id="include_package">include_package</h4>
+<p>Az útvonalban részt vevő Android-csomagok korlátozása.</p>
+<h4 id="exclude_package">exclude_package</h4>
+<p>Android-csomagok kizárása az útvonalból.</p>
+<h4 id="include_mac_address">include_mac_address</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<aside data-type="info" data-title="">
+<p>Csak Linux rendszeren támogatott, engedélyezett <code>auto_route</code> és <code>auto_redirect</code> mellett.</p>
+</aside>
+<p>Az útvonalban részt vevő MAC-címek korlátozása. Alapértelmezés szerint nincs korlátozva.</p>
+<p>Ütközik az <code>exclude_mac_address</code> mezővel.</p>
+<h4 id="exclude_mac_address">exclude_mac_address</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<aside data-type="info" data-title="">
+<p>Csak Linux rendszeren támogatott, engedélyezett <code>auto_route</code> és <code>auto_redirect</code> mellett.</p>
+</aside>
+<p>MAC-címek kizárása az útvonalból.</p>
+<p>Ütközik az <code>include_mac_address</code> mezővel.</p>
+<h4 id="platform">platform</h4>
+<p>Platformspecifikus beállítások, amelyeket a kliensalkalmazások biztosítanak.</p>
+<h4 id="platformhttp_proxy">platform.http_proxy</h4>
+<p>Rendszerszintű HTTP-proxy beállításai.</p>
+<h4 id="platformhttp_proxyenabled">platform.http_proxy.enabled</h4>
+<p>Rendszerszintű HTTP-proxy engedélyezése.</p>
+<h4 id="platformhttp_proxyserver">platform.http_proxy.server</h4>
+<p><strong>Kötelező</strong></p>
+<p>HTTP-proxyszerver címe.</p>
+<h4 id="platformhttp_proxyserver_port">platform.http_proxy.server_port</h4>
+<p><strong>Kötelező</strong></p>
+<p>HTTP-proxyszerver portja.</p>
+<h4 id="platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</h4>
+<aside data-type="info" data-title="">
+<p>Apple-platformokon a <code>bypass_domain</code> elemek állomásnév-<strong>utótagokra</strong> illeszkednek.</p>
+</aside>
+<p>A HTTP-proxyt megkerülő állomásnevek.</p>
+<h4 id="platformhttp_proxymatch_domain">platform.http_proxy.match_domain</h4>
+<aside data-type="info" data-title="">
+<p>Csak az Apple-platformok grafikus klienseiben támogatott.</p>
+</aside>
+<p>A HTTP-proxyt használó állomásnevek.</p>
+<h3 id="udp-nat-fields">UDP NAT-mezők</h3>
+<p>Részletekért lásd: <a href="/hu/docs/configuration/shared/udp-nat/">UDP NAT-mezők</a>.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"hu","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Tun","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/tun","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"hu","slug":["configuration","inbound","tun"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"hu","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"hu","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tun · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/hu/docs/configuration/inbound/tun/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

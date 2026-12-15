@@ -1,0 +1,264 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/rule_action","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"hu","slug":["configuration","dns","rule_action"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"hu","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","hu","docs","configuration","dns","rule_action",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"hu","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T3505,<aside data-type="info" data-title="Változások a sing-box 1.14.0 verziójában">
+<ul>
+<li>⏳ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#evaluate">evaluate</a></li>
+<li>➕ <a href="#respond">respond</a></li>
+<li>➕ <a href="#disable_optimistic_cache">disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">timeout</a></li>
+<li>➕ <a href="#race">race</a></li>
+<li>➕ <a href="#speculative">speculative</a></li>
+<li>➕ <a href="#remove_client_subnet">remove_client_subnet</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Változások a sing-box 1.12.0 verziójában">
+<ul>
+<li>➕ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#predefined">predefined</a></li>
+</ul>
+</aside>
+<h3 id="structure">Szerkezet</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;&quot;,
+  &quot;race&quot;: false,
+
+  ... // Műveleti mezők
+}
+</code></pre>
+<h4 id="action">action</h4>
+<p>A végrehajtandó művelet. Alapértelmezés szerint <code>route</code>.</p>
+<h4 id="race">race</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>Csak a <code>route</code>, <code>respond</code>, <code>reject</code> és <code>predefined</code> műveletekkel érhető el.</p>
+<p><a href="/hu/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> szükséges hozzá (logikai szabályoknál az alszabályokban).
+Ütközik a <code>speculative</code> beállítással.</p>
+<p>Alapértelmezés szerint a szabályok egymás után, a felsorolás sorrendjében kerülnek egyeztetésre: egy <code>match_response</code>
+beállítású szabály megvárja a hivatkozott válaszokat, és egyetlen későbbi szabály sem kerül egyeztetésre, amíg el nem bírálták.</p>
+<p>A <code>race</code> beállítású szabály nem tartja ezt a sorrendet: a szabályegyeztetés továbbhalad rajta, miközben a hivatkozott
+válaszai még függőben vannak, így a race szabályok egyeztetése párhuzamosan fut – egymással és az utánuk következő
+szabályokkal is. Minden race szabályt akkor bírálnak el, amikor a hivatkozott válaszai rendelkezésre állnak, és az első
+egyező race szabály azonnal lezárja a szabálykiértékelést; a többi lekérdezés megszakad.</p>
+<p>A <code>race</code> nélküli szabályok továbbra is szigorúan a felsorolás sorrendjében lépnek érvénybe: amíg egy korábbi race szabály
+még nincs elbírálva, minden más egyező szabály művelete visszatartásra kerül, amíg ki nem derül, hogy egyik race szabály sem egyezett.</p>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;,  // alapértelmezett
+  &quot;server&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p>A <code>route</code> a szabályok klasszikus viselkedését örökli: a DNS-kéréseket a megadott kiszolgálóhoz irányítja.</p>
+<h4 id="server">server</h4>
+<p><strong>Kötelező</strong></p>
+<p>A célkiszolgáló címkéje.</p>
+<h4 id="speculative">speculative</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>Ütközik a <code>race</code> beállítással. Megelőző <code>race</code> szabály nélkül nincs hatása.</p>
+<p>Alapértelmezés szerint a függőben lévő race szabályokkal párhuzamosan nem kerül elküldésre lekérdezés: az egyező <code>route</code>
+művelet visszatartja a lekérdezését, amíg ki nem derül, hogy egyik race szabály sem egyezett.</p>
+<p>Ha a <code>speculative</code> engedélyezve van, a lekérdezés a szabály egyezésekor azonnal elküldésre kerül, párhuzamosan a függőben
+lévő race szabályokkal; a válasza csak akkor kerül felhasználásra, ha kiderült, hogy egyik race szabály sem egyezett.</p>
+<h4 id="strategy">strategy</h4>
+<aside data-type="error" data-title="Elavulttá vált a sing-box 1.14.0 verziójában">
+<p>A <code>strategy</code> a sing-box 1.14.0 verziójában elavulttá vált, és a sing-box 1.16.0 verziójában eltávolításra kerül.</p>
+</aside>
+<p>Beállítja a tartománystratégiát ehhez a lekérdezéshez.</p>
+<p>Lehetséges értékek: <code>prefer_ipv4</code> <code>prefer_ipv6</code> <code>ipv4_only</code> <code>ipv6_only</code>.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>Letiltja a gyorsítótár olvasását és mentését ennél a lekérdezésnél.</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>Letiltja az optimista DNS-gyorsítótárazást ennél a lekérdezésnél.</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>A TTL átírása a DNS-válaszokban.</p>
+<h4 id="timeout">timeout</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>Felülbírálja a DNS-lekérdezés időkorlátját az egyező lekérdezéseknél.</p>
+<p>Felülbírálja a <code>dns.timeout</code> beállítást.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>Alapértelmezés szerint minden lekérdezéshez hozzáfűz egy <code>edns0-subnet</code> OPT kiegészítő rekordot a megadott IP-előtaggal.</p>
+<p>Ha az érték előtag helyett IP-cím, automatikusan <code>/32</code> vagy <code>/128</code> kerül hozzáfűzésre.</p>
+<p>Felülbírálja a <code>dns.client_subnet</code> beállítást.</p>
+<h4 id="remove_client_subnet">remove_client_subnet</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>Eltávolítja az <code>edns0-subnet</code> OPT kiegészítő rekordot a lekérdezésből, és figyelmen kívül hagyja a <code>dns.client_subnet</code> beállítást.</p>
+<p>Ütközik a <code>client_subnet</code> beállítással.</p>
+<h3 id="evaluate">evaluate</h3>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;evaluate&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;tag&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p>Az <code>evaluate</code> DNS-lekérdezést küld a megadott kiszolgálónak, és elmenti a kiértékelt választ, hogy a későbbi szabályok
+a <a href="/hu/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> és a válaszmezők segítségével egyeztethessenek vele.
+A <code>route</code> művelettel ellentétben <strong>nem</strong> zárja le a szabálykiértékelést.</p>
+<p>Csak legfelső szintű DNS-szabályokban engedélyezett (logikai alszabályokban nem).
+A <a href="/hu/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> beállítást vagy válaszegyeztetési mezőket használó szabályok
+előtt szerepelnie kell egy legfelső szintű, <code>evaluate</code> műveletű szabálynak.</p>
+<h4 id="server-1">server</h4>
+<p><strong>Kötelező</strong></p>
+<p>A célkiszolgáló címkéje.</p>
+<h4 id="tag">tag</h4>
+<p>A kiértékelt válasz címkéje.</p>
+<p>Címkézett válaszra csak az adott címkét tartalmazó <a href="/hu/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> hivatkozhat;
+a <code>match_response: true</code> a legutóbbi, <code>tag</code> nélküli <code>evaluate</code> művelet válaszára hivatkozik.</p>
+<h4 id="speculative-1">speculative</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>Megelőző <code>race</code> szabály nélkül nincs hatása.</p>
+<p>Alapértelmezés szerint a függőben lévő race szabályokkal párhuzamosan nem kerül elküldésre lekérdezés: az egyező <code>evaluate</code>
+művelet visszatartja a lekérdezését, és a szabályegyeztetés ott megáll, amíg ki nem derül, hogy egyik race szabály sem egyezett.</p>
+<p>Ha a <code>speculative</code> engedélyezve van, a lekérdezés a szabály egyezésekor azonnal elküldésre kerül, párhuzamosan a függőben
+lévő race szabályokkal, és a szabályegyeztetés folytatódik anélkül, hogy megvárná őket.</p>
+<h4 id="disable_cache-1">disable_cache</h4>
+<p>Letiltja a gyorsítótár olvasását és mentését ennél a lekérdezésnél.</p>
+<h4 id="disable_optimistic_cache-1">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>Letiltja az optimista DNS-gyorsítótárazást ennél a lekérdezésnél.</p>
+<h4 id="rewrite_ttl-1">rewrite_ttl</h4>
+<p>A TTL átírása a DNS-válaszokban.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>Felülbírálja a DNS-lekérdezés időkorlátját az egyező lekérdezéseknél.</p>
+<p>Felülbírálja a <code>dns.timeout</code> beállítást.</p>
+<h4 id="client_subnet-1">client_subnet</h4>
+<p>Alapértelmezés szerint minden lekérdezéshez hozzáfűz egy <code>edns0-subnet</code> OPT kiegészítő rekordot a megadott IP-előtaggal.</p>
+<p>Ha az érték előtag helyett IP-cím, automatikusan <code>/32</code> vagy <code>/128</code> kerül hozzáfűzésre.</p>
+<p>Felülbírálja a <code>dns.client_subnet</code> beállítást.</p>
+<h4 id="remove_client_subnet-1">remove_client_subnet</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>Eltávolítja az <code>edns0-subnet</code> OPT kiegészítő rekordot a lekérdezésből, és figyelmen kívül hagyja a <code>dns.client_subnet</code> beállítást.</p>
+<p>Ütközik a <code>client_subnet</code> beállítással.</p>
+<h3 id="respond">respond</h3>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;respond&quot;
+}
+</code></pre>
+<p>A <code>respond</code> lezárja a szabálykiértékelést, és visszaadja egy megelőző <a href="/hu/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> művelet kiértékelt válaszát.</p>
+<p>Csak egy megelőző, legfelső szintű <code>evaluate</code> szabály után engedélyezett. Ha futás közben a művelet kiértékelt válasz nélkül érhető el, a kérés hibával meghiúsul, ahelyett hogy továbbhaladna a későbbi szabályokhoz.</p>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p>A <code>route-options</code> az útválasztás beállításait adja meg.</p>
+<h3 id="reject">reject</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;&quot;,
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p>A <code>reject</code> elutasítja a DNS-kéréseket.</p>
+<h4 id="method">method</h4>
+<ul>
+<li><code>default</code>: Válasz REFUSED kóddal.</li>
+<li><code>drop</code>: A kérés eldobása.</li>
+</ul>
+<p>Alapértelmezés szerint <code>default</code>.</p>
+<h4 id="no_drop">no_drop</h4>
+<p>Ha nincs engedélyezve, a <code>method</code> értéke 30 másodpercen belüli 50 aktiválás után ideiglenesen <code>drop</code> értékre módosul.</p>
+<p>Nem érhető el, ha a <code>method</code> értéke drop.</p>
+<h3 id="predefined">predefined</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;predefined&quot;,
+  &quot;rcode&quot;: &quot;&quot;,
+  &quot;answer&quot;: [],
+  &quot;ns&quot;: [],
+  &quot;extra&quot;: []
+}
+</code></pre>
+<p>A <code>predefined</code> előre meghatározott DNS-rekordokkal válaszol.</p>
+<h4 id="rcode">rcode</h4>
+<p>A válaszkód.</p>
+<table>
+<thead>
+<tr><th>Érték</th><th>Érték a régi rcode-kiszolgálóban</th><th>Leírás</th></tr>
+</thead>
+<tbody>
+<tr><td><code>NOERROR</code></td><td><code>success</code></td><td>Rendben</td></tr>
+<tr><td><code>FORMERR</code></td><td><code>format_error</code></td><td>Hibás kérés</td></tr>
+<tr><td><code>SERVFAIL</code></td><td><code>server_failure</code></td><td>Kiszolgálóhiba</td></tr>
+<tr><td><code>NXDOMAIN</code></td><td><code>name_error</code></td><td>Nem található</td></tr>
+<tr><td><code>NOTIMP</code></td><td><code>not_implemented</code></td><td>Nincs megvalósítva</td></tr>
+<tr><td><code>REFUSED</code></td><td><code>refused</code></td><td>Elutasítva</td></tr>
+</tbody>
+</table>
+<p>Alapértelmezés szerint <code>NOERROR</code>.</p>
+<h4 id="answer">answer</h4>
+<p>Válaszként (answer) visszaadandó, szöveges formátumú DNS-rekordok listája.</p>
+<p>Példák:</p>
+<table>
+<thead>
+<tr><th>Rekordtípus</th><th>Példa</th></tr>
+</thead>
+<tbody>
+<tr><td><code>A</code></td><td><code>localhost. IN A 127.0.0.1</code></td></tr>
+<tr><td><code>AAAA</code></td><td><code>localhost. IN AAAA ::1</code></td></tr>
+<tr><td><code>TXT</code></td><td><code>localhost. IN TXT \&quot;Hello\&quot;</code></td></tr>
+</tbody>
+</table>
+<h4 id="ns">ns</h4>
+<p>Névkiszolgálóként visszaadandó, szöveges formátumú DNS-rekordok listája.</p>
+<h4 id="extra">extra</h4>
+<p>Kiegészítő rekordként visszaadandó, szöveges formátumú DNS-rekordok listája.</p>
+14:["$","$L23",null,{"lang":"hu","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"DNS-szabályművelet","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"DNS-szabályművelet · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/hu/docs/configuration/dns/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

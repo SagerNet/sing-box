@@ -1,0 +1,216 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T32d7,<aside data-type="info" data-title="sing-box 1.15.0 سے"></aside>
+<p><code>ikev2-server</code> اینڈ پوائنٹ ایک IKEv2/IPsec (<a href="https://datatracker.ietf.org/doc/html/rfc7296">RFC 7296</a>) سرور ہے۔</p>
+<h2 id="structure">ساخت</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ikev2-server&quot;,
+  &quot;tag&quot;: &quot;ikev2-server&quot;,
+
+  ... // لسن فیلڈز
+
+  &quot;nat_traversal_port&quot;: 4500,
+  &quot;tcp_encapsulation&quot;: false,
+  &quot;tcp_port&quot;: 4500,
+  &quot;local_id&quot;: &quot;&quot;,
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;key&quot;: [],
+  &quot;key_path&quot;: &quot;&quot;,
+  &quot;certificate_provider&quot;: &quot;&quot;,
+  &quot;pre_shared_key&quot;: &quot;&quot;,
+  &quot;users&quot;: [
+    {
+      &quot;username&quot;: &quot;&quot;,
+      &quot;password&quot;: &quot;&quot;,
+      &quot;address&quot;: []
+    }
+  ],
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;eap_tls&quot;: {
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;
+  },
+  &quot;ike_proposals&quot;: [],
+  &quot;esp_proposals&quot;: [],
+  &quot;post_quantum&quot;: &quot;&quot;,
+  &quot;dpd_interval&quot;: &quot;2m&quot;,
+  &quot;ike_lifetime&quot;: &quot;4h&quot;,
+  &quot;child_lifetime&quot;: &quot;2h&quot;,
+  &quot;address&quot;: [],
+  &quot;advertise_routes&quot;: [],
+  &quot;dns&quot;: [],
+  &quot;split_dns_domains&quot;: [],
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 0,
+
+  ... // UDP NAT فیلڈز
+}
+</code></pre>
+<h2 id="listen-fields">لسن فیلڈز</h2>
+<p>تفصیلات کے لیے <a href="/ur/docs/configuration/shared/listen/">لسن فیلڈز</a> دیکھیں۔ <code>udp_timeout</code> نیچے دیے گئے <a href="#udp-nat-fields">UDP NAT فیلڈز</a> کا حصہ ہے۔</p>
+<p><code>listen_port</code> IKE کے لیے UDP پورٹ ہے، ڈیفالٹ طور پر <code>500</code>۔</p>
+<p>مقامی IKEv2 کلائنٹس، جیسے iOS، macOS اور Windows کے، صرف ڈیفالٹ پورٹس سے منسلک ہوتے ہیں۔</p>
+<aside data-type="info" data-title="Windows">
+<p>اگر Windows صرف 1024 بٹ MODP گروپ تجویز کرے تو یہ ڈیفالٹ سرور تجاویز کے ساتھ منسلک نہیں ہو سکتا۔
+درج ذیل کمانڈ Windows کو زیادہ مضبوط گروپ استعمال کرنے کے لیے کنفیگر کرتی ہے۔</p>
+<pre><code class="language-powershell">Set-VpnConnectionIPsecConfiguration -ConnectionName &lt;name&gt; -AuthenticationTransformConstants GCMAES256 -CipherTransformConstants GCMAES256 -EncryptionMethod AES256 -IntegrityCheckMethod SHA256 -DHGroup Group14 -PfsGroup None -Force
+</code></pre>
+</aside>
+<h2 id="fields">فیلڈز</h2>
+<h3 id="nat_traversal_port">nat_traversal_port</h3>
+<p>NAT ٹریورسل (<a href="https://datatracker.ietf.org/doc/html/rfc3948">RFC 3948</a>) کے لیے UDP پورٹ۔</p>
+<p>ڈیفالٹ طور پر <code>4500</code> استعمال ہوتا ہے۔</p>
+<p>اگر <code>listen_port</code> کے برابر ہو تو صرف یہی پورٹ استعمال ہوتا ہے، اور کلائنٹس کو پہلے پیغام سے NAT ٹریورسل فریمنگ استعمال کرنا لازمی ہے۔</p>
+<h3 id="tcp_encapsulation">tcp_encapsulation</h3>
+<p>TCP (<a href="https://datatracker.ietf.org/doc/html/rfc9329">RFC 9329</a>) کے ذریعے بھی کنکشنز قبول کریں۔</p>
+<h3 id="tcp_port">tcp_port</h3>
+<p><code>tcp_encapsulation</code> کے لیے TCP پورٹ۔</p>
+<p>ڈیفالٹ طور پر <code>4500</code> استعمال ہوتا ہے۔</p>
+<h3 id="local_id">local_id</h3>
+<p>سرور کی IKE شناخت، فارمیٹ کے لیے IKEv2 کلائنٹ کا <a href="/ur/docs/configuration/endpoint/ikev2-client/#local_id">local_id</a> دیکھیں۔</p>
+<p>ڈیفالٹ طور پر سرٹیفکیٹ کی شناخت استعمال ہوتی ہے۔</p>
+<p>سرٹیفکیٹ کے بغیر، وہ مقامی پتہ ڈیفالٹ طور پر استعمال ہوتا ہے جس سے کلائنٹ منسلک ہوتا ہے۔</p>
+<p>سرٹیفکیٹ کے ساتھ، اسے سرٹیفکیٹ سے مطابقت رکھنی چاہیے۔</p>
+<p>وہ کلائنٹس جو ریموٹ شناخت متعین کرتے ہیں انہیں یہ قدر استعمال کرنا لازمی ہے۔</p>
+<h3 id="certificate">certificate</h3>
+<p>PEM فارمیٹ میں سرور سرٹیفکیٹ چین لائن ایرے۔</p>
+<h3 id="certificate_path">certificate_path</h3>
+<p>PEM فارمیٹ میں سرور سرٹیفکیٹ چین کا پاتھ۔</p>
+<h3 id="key">key</h3>
+<p>PEM فارمیٹ میں سرور نجی کلید لائن ایرے۔</p>
+<h3 id="key_path">key_path</h3>
+<p>PEM فارمیٹ میں سرور نجی کلید کا پاتھ۔</p>
+<h3 id="certificate_provider">certificate_provider</h3>
+<p>ایک اسٹرنگ یا آبجیکٹ۔</p>
+<p>اسٹرنگ ہونے پر، مشترکہ <a href="/ur/docs/configuration/shared/certificate-provider/">سرٹیفکیٹ فراہم کنندہ</a> کا ٹیگ۔</p>
+<p>آبجیکٹ ہونے پر، ایک ان لائن سرٹیفکیٹ فراہم کنندہ۔ دستیاب اقسام اور فیلڈز کے لیے <a href="/ur/docs/configuration/shared/certificate-provider/">سرٹیفکیٹ فراہم کنندہ</a> دیکھیں۔</p>
+<p><code>certificate</code>، <code>certificate_path</code>، <code>key</code> اور <code>key_path</code> کے ساتھ متصادم۔</p>
+<p>سرٹیفکیٹ کی درخواست کلائنٹ کی جانب سے درخواست کردہ ڈومین نام کی شناخت (اس کا <code>remote_id</code>) کو سرور نام کے طور پر استعمال کرتے ہوئے کی جاتی ہے۔
+جب کلائنٹ کوئی شناخت یا غیر ڈومین شناخت کی درخواست نہ کرے تو سرور کا نام خالی ہوتا ہے،
+اس لیے فراہم کنندہ کو اس کے بغیر سرٹیفکیٹ فراہم کرنا لازمی ہے، مثال کے طور پر ACME فراہم کنندہ کا <a href="/ur/docs/configuration/shared/certificate-provider/acme/#default_server_name">default_server_name</a>۔</p>
+<h3 id="pre_shared_key">pre_shared_key</h3>
+<p>اس پری شیئرڈ کلید سے توثیق شدہ کلائنٹس قبول کریں۔</p>
+<p><code>pre_shared_key</code>، <code>users</code>، <code>client_certificate</code> یا <code>client_certificate_path</code>، اور <code>eap_tls</code> میں سے کم از کم ایک سیٹ ہونا لازمی ہے۔</p>
+<h3 id="users">users</h3>
+<p>EAP-MSCHAPv2 صارفین قبول کریں۔</p>
+<p>سرور سرٹیفکیٹ درکار ہے۔</p>
+<h3 id="usersaddress">users.address</h3>
+<p>صارف کے لیے مخصوص، <a href="#address">address</a> کے اندر IP پریفکسز کی فہرست۔</p>
+<h3 id="client_certificate">client_certificate</h3>
+<p>کلائنٹ سرٹیفکیٹس کی توثیق کے لیے PEM فارمیٹ میں قابل اعتماد CA سرٹیفکیٹ لائن ایرے۔</p>
+<p>IKEv2 سرٹیفکیٹ توثیق سے توثیق شدہ کلائنٹس قبول کریں۔</p>
+<p>سرور سرٹیفکیٹ درکار ہے۔</p>
+<h3 id="client_certificate_path">client_certificate_path</h3>
+<p>کلائنٹ سرٹیفکیٹس کی توثیق کے لیے PEM فارمیٹ میں قابل اعتماد CA سرٹیفکیٹس کا پاتھ۔</p>
+<h3 id="eap_tls">eap_tls</h3>
+<p>EAP-TLS سے توثیق شدہ کلائنٹس قبول کریں۔</p>
+<p>سرور سرٹیفکیٹ کو اندرونی TLS سرور سرٹیفکیٹ کے طور پر استعمال کیا جاتا ہے۔</p>
+<p>EAP-TLS کلائنٹ سرٹیفکیٹس کی توثیق کے لیے، <code>eap_tls.client_certificate</code> یا <code>eap_tls.client_certificate_path</code> سیٹ کریں۔</p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p>کلائنٹ سرٹیفکیٹس کی توثیق کے لیے PEM فارمیٹ میں قابل اعتماد CA سرٹیفکیٹ لائن ایرے۔</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p>کلائنٹ سرٹیفکیٹس کی توثیق کے لیے PEM فارمیٹ میں قابل اعتماد CA سرٹیفکیٹس کا پاتھ۔</p>
+<h3 id="ike_proposals">ike_proposals</h3>
+<p>strongSwan فارمیٹ میں IKE SA تجاویز۔</p>
+<p>پرانے پیئرز کے لیے IKE اور ESP تجاویز <code>sha1</code> اور <code>modp1024</code> کی حمایت کرتی ہیں۔ IKE تجاویز <code>prfsha1</code> کی بھی حمایت کرتی ہیں۔ یہ الگورتھم ڈیفالٹ طور پر غیر فعال ہیں۔</p>
+<p><code>post_quantum</code> کے ساتھ متصادم۔</p>
+<h3 id="esp_proposals">esp_proposals</h3>
+<p>strongSwan فارمیٹ میں ESP (Child SA) تجاویز۔ ان تجاویز میں کلید کے تبادلے کے طریقے Child SA کی ری کلید کے وقت لاگو ہوتے ہیں۔</p>
+<h3 id="post_quantum">post_quantum</h3>
+<p>IKE SA (<a href="https://datatracker.ietf.org/doc/html/rfc9370">RFC 9370</a>) کے لیے اضافی کلید کے تبادلے کے طور پر ML-KEM استعمال کریں۔</p>
+<table>
+<thead>
+<tr><th>قدر</th><th>رویہ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>preferred</code></td><td>ہائبرڈ کلید کے تبادلے کو ترجیح دیں اور کلاسیکی کلید کے تبادلے کی اجازت دیں۔</td></tr>
+<tr><td><code>required</code></td><td>ہائبرڈ کلید کا تبادلہ لازمی قرار دیں۔</td></tr>
+</tbody>
+</table>
+<p>ڈیفالٹ طور پر غیر فعال۔ یہ سیٹنگ ESP تجاویز کو تبدیل نہیں کرتی۔</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>پیئر کی جانچ سے پہلے غیر فعال وقفہ۔ ڈیفالٹ طور پر <code>2m</code>۔</p>
+<h3 id="ike_lifetime">ike_lifetime</h3>
+<p>IKE SA کی زیادہ سے زیادہ عمر۔ ڈیفالٹ طور پر <code>4h</code>۔</p>
+<h3 id="child_lifetime">child_lifetime</h3>
+<p>Child SA کی زیادہ سے زیادہ عمر۔ ڈیفالٹ طور پر <code>2h</code>۔</p>
+<h3 id="address">address</h3>
+<p><strong>لازمی</strong></p>
+<p>ٹنل نیٹ ورک کے IP پریفکسز کی فہرست۔</p>
+<p>پریفکس کا پتہ سرور خود استعمال کرتا ہے، پریفکس کے دیگر پتے کلائنٹس کو تفویض کیے جاتے ہیں۔</p>
+<h3 id="advertise_routes">advertise_routes</h3>
+<p>ٹنل نیٹ ورک کے علاوہ کلائنٹس کو مشتہر کرنے کے لیے IP پریفکسز کی فہرست۔</p>
+<p>کلائنٹس سے دیگر مقامات کی طرف جانے والا ٹریفک مسترد کر دیا جاتا ہے۔</p>
+<p>ڈیفالٹ طور پر تمام پتے مشتہر کیے جاتے ہیں۔</p>
+<h3 id="dns">dns</h3>
+<p>کلائنٹس کو پُش کرنے کے لیے DNS سرور پتے۔</p>
+<h3 id="split_dns_domains">split_dns_domains</h3>
+<p>کلائنٹس کو پُش کرنے کے لیے اسپلٹ DNS ڈومینز کی فہرست (<a href="https://datatracker.ietf.org/doc/html/rfc8598">RFC 8598</a>)۔</p>
+<p>ان ڈومینز کے تحت نام پُش کیے گئے DNS سرورز کے ساتھ حل کیے جاتے ہیں۔</p>
+<p><code>dns</code> درکار ہے۔</p>
+<h3 id="system">system</h3>
+<p>سسٹم انٹرفیس استعمال کریں۔</p>
+<p>خصوصی اختیارات درکار ہیں اور موجودہ سسٹم انٹرفیسز سے تصادم نہیں ہو سکتا۔</p>
+<p>اینڈ پوائنٹ انٹرفیس کے پتے اور MTU کنفیگر کرتا ہے لیکن
+آپریٹنگ سسٹم کے روٹس یا DNS سیٹنگز انسٹال نہیں کرتا۔</p>
+<p>غیر فعال ہونے پر sing-box اندرونی نیٹ ورک اسٹیک استعمال کرتا ہے۔</p>
+<h3 id="name">name</h3>
+<p>سسٹم انٹرفیس کے لیے کسٹم انٹرفیس نام۔</p>
+<p>ڈیفالٹ طور پر خودکار طور پر تیار کردہ <code>ikev2</code> انٹرفیس نام استعمال ہوتا ہے۔</p>
+<h3 id="mtu">mtu</h3>
+<p>ٹنل MTU۔</p>
+<p>سیٹ ہونے پر، یہ اس صورت میں بھی استعمال ہوتا ہے جب 1500 بائٹ کا راستہ اسے نہ لے جا سکے (مثال کے طور پر جمبو فریم لنکس پر)۔</p>
+<p>ڈیفالٹ طور پر سب سے بڑا MTU جو 1500 بائٹ کے راستے میں فٹ ہو استعمال کیا جاتا ہے۔</p>
+<p>دونوں صورتوں میں، جب کسی کلائنٹ کے لیے چھوٹا پاتھ MTU دریافت ہو تو اسے صرف اسی کلائنٹ کے لیے کم کیا جاتا ہے۔</p>
+<h2 id="udp-nat-fields">UDP NAT فیلڈز</h2>
+<p>تفصیلات کے لیے <a href="/ur/docs/configuration/shared/udp-nat/">UDP NAT فیلڈز</a> دیکھیں۔</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ur","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"IKEv2 سرور","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/ikev2-server","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ur","slug":["configuration","endpoint","ikev2-server"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ur","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ur","dir":"rtl","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"IKEv2 سرور · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ur/docs/configuration/endpoint/ikev2-server/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

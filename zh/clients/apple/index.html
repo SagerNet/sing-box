@@ -1,0 +1,24 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>sing-box</title>
+<link rel="canonical" href="https://sing-box.sagernet.org/zh-Hans/docs/clients/apple/">
+<script>
+let target = "/zh-Hans/docs/clients/apple/";
+let hash = location.hash;
+const aliases = {"requirements":"要求","download":"下载","download-ios-jailbreak-version":"下载ios-越狱版本","download-macos-standalone-version":"下载macos-独立版本","source-code":"源代码"};
+try {
+  const key = decodeURIComponent(hash.slice(1));
+  if (Object.hasOwn(aliases, key)) {
+    const alias = aliases[key];
+    if (alias.startsWith("/")) {
+      target = alias;
+      hash = "";
+    } else {
+      hash = "#" + alias;
+    }
+  }
+} catch {}
+location.replace(target + location.search + hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=/zh-Hans/docs/clients/apple/"></noscript>
+<a href="/zh-Hans/docs/clients/apple/">sing-box</a>

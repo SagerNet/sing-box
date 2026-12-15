@@ -1,0 +1,234 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T362c,<aside data-type="info" data-title="Αλλαγές στο sing-box 1.14.0">
+<ul>
+<li>⚠️ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⚠️ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Αλλαγές στο sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#disable_tcp_keep_alive">disable_tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive">tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive_interval">tcp_keep_alive_interval</a></li>
+<li>➕ <a href="#bind_address_no_port">bind_address_no_port</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Αλλαγές στο sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⏳ <a href="#domain_strategy">domain_strategy</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Αλλαγές στο sing-box 1.11.0">
+<ul>
+<li>➕ <a href="#network_strategy">network_strategy</a></li>
+<li>⚠️ <a href="#fallback_delay">fallback_delay</a></li>
+<li>⚠️ <a href="#network_type">network_type</a></li>
+<li>⚠️ <a href="#fallback_network_type">fallback_network_type</a></li>
+</ul>
+</aside>
+<h3 id="structure">Δομή</h3>
+<pre><code class="language-json">{
+  &quot;detour&quot;: &quot;&quot;,
+  &quot;bind_interface&quot;: &quot;&quot;,
+  &quot;inet4_bind_address&quot;: &quot;&quot;,
+  &quot;inet6_bind_address&quot;: &quot;&quot;,
+  &quot;bind_address_no_port&quot;: false,
+  &quot;routing_mark&quot;: 0,
+  &quot;reuse_addr&quot;: false,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;connect_timeout&quot;: &quot;&quot;,
+  &quot;tcp_fast_open&quot;: false,
+  &quot;tcp_multi_path&quot;: false,
+  &quot;disable_tcp_keep_alive&quot;: false,
+  &quot;tcp_keep_alive&quot;: &quot;&quot;,
+  &quot;tcp_keep_alive_interval&quot;: &quot;&quot;,
+  &quot;udp_fragment&quot;: false,
+
+  &quot;domain_resolver&quot;: &quot;&quot;, // ή {}
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;network_type&quot;: [],
+  &quot;fallback_network_type&quot;: [],
+  &quot;fallback_delay&quot;: &quot;&quot;,
+
+  // Παρωχημένο
+  
+  &quot;domain_strategy&quot;: &quot;&quot;
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Μπορείτε να παραλείψετε τον πίνακα JSON [] όταν το περιεχόμενο είναι μόνο ένα στοιχείο</p>
+</aside>
+<h3 id="fields">Πεδία</h3>
+<h4 id="detour">detour</h4>
+<p>Η ετικέτα του ανώτερου outbound.</p>
+<p>Αν ενεργοποιηθεί, όλα τα υπόλοιπα πεδία αγνοούνται.</p>
+<h4 id="bind_interface">bind_interface</h4>
+<p>Η διεπαφή δικτύου στην οποία γίνεται δέσμευση.</p>
+<h4 id="inet4_bind_address">inet4_bind_address</h4>
+<p>Η διεύθυνση IPv4 στην οποία γίνεται δέσμευση.</p>
+<h4 id="inet6_bind_address">inet6_bind_address</h4>
+<p>Η διεύθυνση IPv6 στην οποία γίνεται δέσμευση.</p>
+<h4 id="bind_address_no_port">bind_address_no_port</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο σε Linux.</p>
+</aside>
+<p>Μη δέσμευση θύρας κατά τη δέσμευση σε διεύθυνση προέλευσης.</p>
+<p>Αυτό επιτρέπει την επαναχρησιμοποίηση της ίδιας θύρας προέλευσης για πολλαπλές συνδέσεις εφόσον η πλήρης τετράδα (IP προέλευσης, θύρα προέλευσης, IP προορισμού, θύρα προορισμού) παραμένει μοναδική.</p>
+<h4 id="routing_mark">routing_mark</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο σε Linux.</p>
+</aside>
+<p>Ορισμός σήμανσης δρομολόγησης netfilter.</p>
+<p>Υποστηρίζονται ακέραιοι (π.χ. <code>1234</code>) και δεκαεξαδικές συμβολοσειρές (π.χ. <code>&quot;0x1234&quot;</code>).</p>
+<h4 id="reuse_addr">reuse_addr</h4>
+<p>Επαναχρησιμοποίηση διεύθυνσης listener.</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο σε Linux.</p>
+</aside>
+<p>Ορισμός χώρου ονομάτων δικτύου, με όνομα ή διαδρομή.</p>
+<p>Από το sing-box 1.14.0, μπορεί επίσης να χρησιμοποιηθεί η ετικέτα ενός <a href="/el/docs/configuration/network-namespace/">χώρου ονομάτων δικτύου</a>.
+Θα πρέπει να αποφεύγεται η αναφορά σε χώρο ονομάτων δικτύου <code>unshare</code>.</p>
+<h4 id="connect_timeout">connect_timeout</h4>
+<p>Χρονικό όριο σύνδεσης, σε μορφή Duration της Go.</p>
+<p>Μια συμβολοσειρά διάρκειας είναι μια ακολουθία δεκαδικών αριθμών με προαιρετικό πρόσημο, καθένας με προαιρετικό κλασματικό μέρος και επίθημα μονάδας, όπως &quot;300ms&quot;, &quot;-1.5h&quot; ή &quot;2h45m&quot;.
+Έγκυρες μονάδες χρόνου είναι &quot;ns&quot;, &quot;us&quot; (ή &quot;µs&quot;), &quot;ms&quot;, &quot;s&quot;, &quot;m&quot;, &quot;h&quot;.</p>
+<h4 id="tcp_fast_open">tcp_fast_open</h4>
+<p>Ενεργοποίηση TCP Fast Open.</p>
+<h4 id="tcp_multi_path">tcp_multi_path</h4>
+<aside data-type="warn" data-title="">
+<p>Απαιτείται Go 1.21.</p>
+</aside>
+<p>Ενεργοποίηση TCP Multi Path.</p>
+<h4 id="disable_tcp_keep_alive">disable_tcp_keep_alive</h4>
+<p>Απενεργοποίηση TCP keep-alive.</p>
+<h4 id="tcp_keep_alive">tcp_keep_alive</h4>
+<aside data-type="info" data-title="">
+<p>Η προεπιλεγμένη τιμή άλλαξε από <code>10m</code> σε <code>5m</code>.</p>
+</aside>
+<p>Αρχική περίοδος TCP keep-alive.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>5m</code>.</p>
+<h4 id="tcp_keep_alive_interval">tcp_keep_alive_interval</h4>
+<p>Διάστημα TCP keep-alive.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>75s</code>.</p>
+<h4 id="udp_fragment">udp_fragment</h4>
+<p>Ενεργοποίηση κατακερματισμού UDP.</p>
+<h4 id="domain_resolver">domain_resolver</h4>
+<aside data-type="warn" data-title="">
+<p>Τα στοιχεία κανόνων DNS <code>outbound</code> είναι παρωχημένα και θα αφαιρεθούν στο sing-box 1.14.0, οπότε αυτό το στοιχείο θα είναι υποχρεωτικό για outbounds/endpoints που χρησιμοποιούν όνομα τομέα στη διεύθυνση διακομιστή από το sing-box 1.14.0.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Το <code>domain_resolver</code> ή το <code>route.default_domain_resolver</code> είναι προαιρετικό όταν έχει διαμορφωθεί μόνο ένας διακομιστής DNS.</p>
+</aside>
+<p>Ορισμός επιλυτή τομέων για την επίλυση ονομάτων τομέα.</p>
+<p>Αυτή η επιλογή χρησιμοποιεί την ίδια μορφή με την <a href="/el/docs/configuration/dns/rule_action/#route">ενέργεια κανόνα DNS route</a> χωρίς το πεδίο <code>action</code>.</p>
+<p>Ο απευθείας ορισμός αυτής της επιλογής σε συμβολοσειρά ισοδυναμεί με τον ορισμό του <code>server</code> αυτής της επιλογής.</p>
+<table>
+<thead>
+<tr><th>Εξερχόμενες συνδέσεις/τελικά σημεία</th><th>Επηρεαζόμενοι τομείς</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>Τομέας στο αίτημα</td></tr>
+<tr><td>άλλα</td><td>Τομέας στη διεύθυνση διακομιστή, τομέας ερωτήματος ECH</td></tr>
+</tbody>
+</table>
+<h4 id="network_strategy">network_strategy</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο στα γραφικά προγράμματα-πελάτες σε Android και πλατφόρμες Apple με ενεργοποιημένο το <code>auto_detect_interface</code>.</p>
+</aside>
+<p>Στρατηγική επιλογής διεπαφών δικτύου.</p>
+<p>Διαθέσιμες τιμές:</p>
+<ul>
+<li><code>default</code> (προεπιλογή): Σύνδεση στο προεπιλεγμένο δίκτυο ή στα δίκτυα που καθορίζονται στο <code>network_type</code> διαδοχικά.</li>
+<li><code>hybrid</code>: Σύνδεση σε όλα τα δίκτυα ή στα δίκτυα που καθορίζονται στο <code>network_type</code> ταυτόχρονα.</li>
+<li><code>fallback</code>: Σύνδεση στο προεπιλεγμένο δίκτυο ή στα προτιμώμενα δίκτυα που καθορίζονται στο <code>network_type</code> ταυτόχρονα, και δοκιμή εφεδρικών δικτύων όταν δεν είναι διαθέσιμα ή λήξει το χρονικό όριο.</li>
+</ul>
+<p>Για το <code>fallback</code>, όταν αποτύχουν ή λήξει το χρονικό όριο των προτιμώμενων διεπαφών, εισέρχεται σε κατάσταση γρήγορης εφεδρικής μετάβασης 15s (ταυτόχρονη σύνδεση σε όλα τα προτιμώμενα και εφεδρικά δίκτυα) και εξέρχεται αμέσως αν ανακάμψουν τα προτιμώμενα δίκτυα.</p>
+<p>Έρχεται σε διένεξη με τα <code>bind_interface</code>, <code>inet4_bind_address</code> και <code>inet6_bind_address</code>.</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο στα γραφικά προγράμματα-πελάτες σε Android και πλατφόρμες Apple με ενεργοποιημένο το <code>auto_detect_interface</code>.</p>
+</aside>
+<p>Τύποι δικτύου προς χρήση με τη στρατηγική δικτύου <code>default</code> ή <code>hybrid</code> ή προτιμώμενοι τύποι δικτύου με τη στρατηγική δικτύου <code>fallback</code>.</p>
+<p>Διαθέσιμες τιμές: <code>wifi</code>, <code>cellular</code>, <code>ethernet</code>, <code>other</code>.</p>
+<p>Από προεπιλογή χρησιμοποιείται το προεπιλεγμένο δίκτυο της συσκευής.</p>
+<h4 id="fallback_network_type">fallback_network_type</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο στα γραφικά προγράμματα-πελάτες σε Android και πλατφόρμες Apple με ενεργοποιημένο το <code>auto_detect_interface</code>.</p>
+</aside>
+<p>Εφεδρικοί τύποι δικτύου όταν τα προτιμώμενα δίκτυα δεν είναι διαθέσιμα ή λήξει το χρονικό όριο κατά τη χρήση της στρατηγικής δικτύου <code>fallback</code>.</p>
+<p>Από προεπιλογή χρησιμοποιούνται όλα τα άλλα δίκτυα εκτός των προτιμώμενων.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο στα γραφικά προγράμματα-πελάτες σε Android και πλατφόρμες Apple με ενεργοποιημένο το <code>auto_detect_interface</code>.</p>
+</aside>
+<p>Ο χρόνος αναμονής πριν από τη δημιουργία σύνδεσης RFC 6555 Fast Fallback.</p>
+<p>Για το <code>domain_strategy</code>, είναι ο χρόνος αναμονής για επιτυχία της σύνδεσης πριν θεωρηθεί ότι το IPv4/IPv6 έχει εσφαλμένη διαμόρφωση και γίνει εφεδρική μετάβαση στον άλλο τύπο διευθύνσεων.</p>
+<p>Για το <code>network_strategy</code>, είναι ο χρόνος αναμονής για επιτυχία της σύνδεσης πριν γίνει εφεδρική μετάβαση σε άλλες διεπαφές.</p>
+<p>Έχει αποτέλεσμα μόνο όταν έχει οριστεί το <code>domain_strategy</code> ή το <code>network_strategy</code>.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>300ms</code>.</p>
+<h4 id="domain_strategy">domain_strategy</h4>
+<aside data-type="error" data-title="Παρωχημένο στο sing-box 1.12.0">
+<p>Το <code>domain_strategy</code> είναι παρωχημένο και θα αφαιρεθεί στο sing-box 1.14.0· δείτε <a href="/el/docs/migration/#migrate-outbound-domain-strategy-option-to-domain-resolver">Μετεγκατάσταση</a>.</p>
+</aside>
+<p>Διαθέσιμες τιμές: <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>.</p>
+<p>Αν έχει οριστεί, το ζητούμενο όνομα τομέα επιλύεται σε IP πριν από τη σύνδεση.</p>
+<table>
+<thead>
+<tr><th>Εξερχόμενη σύνδεση</th><th>Επηρεαζόμενοι τομείς</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>Τομέας στο αίτημα</td></tr>
+<tr><td>άλλα</td><td>Τομέας στη διεύθυνση διακομιστή</td></tr>
+</tbody>
+</table>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"el","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Πεδία Dial","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/dial","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"el","slug":["configuration","shared","dial"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"el","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"el","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Πεδία Dial · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/el/docs/configuration/shared/dial/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

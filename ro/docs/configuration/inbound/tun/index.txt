@@ -1,0 +1,566 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/tun","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ro","slug":["configuration","inbound","tun"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ro","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ro","docs","configuration","inbound","tun",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ro","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T6b98,<aside data-type="info" data-title="Modificări în sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#multi_queue">multi_queue</a></li>
+<li>⏳ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Modificări în sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#include_mac_address">include_mac_address</a></li>
+<li>➕ <a href="#exclude_mac_address">exclude_mac_address</a></li>
+<li>➕ <a href="#dns_mode">dns_mode</a></li>
+<li>➕ <a href="#dns_address">dns_address</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+<li>➕ <a href="/ro/docs/configuration/shared/udp-nat/#udp_mapping">udp_mapping</a></li>
+<li>➕ <a href="/ro/docs/configuration/shared/udp-nat/#udp_filtering">udp_filtering</a></li>
+<li>➕ <a href="/ro/docs/configuration/shared/udp-nat/#udp_nat_max">udp_nat_max</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Modificări în sing-box 1.13.3">
+<ul>
+<li>⚠️ <a href="#strict_route">strict_route</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Modificări în sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#auto_redirect_reset_mark">auto_redirect_reset_mark</a></li>
+<li>➕ <a href="#auto_redirect_nfqueue">auto_redirect_nfqueue</a></li>
+<li>➕ <a href="#exclude_mptcp">exclude_mptcp</a></li>
+<li>➕ <a href="#auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Modificări în sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#loopback_address">loopback_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Modificări în sing-box 1.11.0">
+<ul>
+<li>🗑️ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#route_address_set">route_address_set</a></li>
+<li>⚠️ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Modificări în sing-box 1.10.0">
+<ul>
+<li>➕ <a href="#address">address</a></li>
+<li>⏳ <a href="#inet4_address">inet4_address</a></li>
+<li>⏳ <a href="#inet6_address">inet6_address</a></li>
+<li>➕ <a href="#route_address">route_address</a></li>
+<li>⏳ <a href="#inet4_route_address">inet4_route_address</a></li>
+<li>⏳ <a href="#inet6_route_address">inet6_route_address</a></li>
+<li>➕ <a href="#route_exclude_address">route_exclude_address</a></li>
+<li>⏳ <a href="#inet4_route_exclude_address">inet4_route_exclude_address</a></li>
+<li>⏳ <a href="#inet6_route_exclude_address">inet6_route_exclude_address</a></li>
+<li>➕ <a href="#iproute2_table_index">iproute2_table_index</a></li>
+<li>➕ <a href="#iproute2_rule_index">iproute2_rule_index</a></li>
+<li>➕ <a href="#auto_redirect">auto_redirect</a></li>
+<li>➕ <a href="#auto_redirect_input_mark">auto_redirect_input_mark</a></li>
+<li>➕ <a href="#auto_redirect_output_mark">auto_redirect_output_mark</a></li>
+<li>➕ <a href="#route_address_set">route_address_set</a></li>
+<li>➕ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Modificări în sing-box 1.9.0">
+<ul>
+<li>➕ <a href="#platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</a></li>
+<li>➕ <a href="#platformhttp_proxymatch_domain">platform.http_proxy.match_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Modificări în sing-box 1.8.0">
+<ul>
+<li>➕ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="">
+<p>Acceptat doar pe Linux, Windows și macOS.</p>
+</aside>
+<h3 id="structure">Structură</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;tun&quot;,
+  &quot;tag&quot;: &quot;tun-in&quot;,
+  &quot;interface_name&quot;: &quot;tun0&quot;,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;address&quot;: [
+    &quot;172.18.0.1/30&quot;,
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;mtu&quot;: 9000,
+  &quot;dns_mode&quot;: &quot;hijack&quot;,
+  &quot;dns_address&quot;: [
+    &quot;172.18.0.2&quot;,
+    &quot;fdfe:dcba:9876::2&quot;
+  ],
+  &quot;auto_route&quot;: true,
+  &quot;iproute2_table_index&quot;: 2022,
+  &quot;iproute2_rule_index&quot;: 9000,
+  &quot;auto_redirect&quot;: true,
+  &quot;auto_redirect_input_mark&quot;: &quot;0x2023&quot;,
+  &quot;auto_redirect_output_mark&quot;: &quot;0x2024&quot;,
+  &quot;auto_redirect_reset_mark&quot;: &quot;0x2025&quot;,
+  &quot;auto_redirect_nfqueue&quot;: 100,
+  &quot;auto_redirect_iproute2_fallback_rule_index&quot;: 32768,
+  &quot;exclude_mptcp&quot;: false,
+  &quot;loopback_address&quot;: [
+    &quot;10.7.0.1&quot;
+  ],
+  &quot;strict_route&quot;: true,
+  &quot;route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;,
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;,
+    &quot;fc00::/7&quot;
+  ],
+  &quot;route_address_set&quot;: [
+    &quot;geoip-cloudflare&quot;
+  ],
+  &quot;route_exclude_address_set&quot;: [
+    &quot;geoip-cn&quot;
+  ],
+  &quot;endpoint_independent_nat&quot;: false,
+
+  ... // Câmpuri UDP NAT
+
+  &quot;multi_queue&quot;: false,
+  &quot;include_interface&quot;: [
+    &quot;lan0&quot;
+  ],
+  &quot;exclude_interface&quot;: [
+    &quot;lan1&quot;
+  ],
+  &quot;include_uid&quot;: [
+    0
+  ],
+  &quot;include_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;exclude_uid&quot;: [
+    1000
+  ],
+  &quot;exclude_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;include_android_user&quot;: [
+    0,
+    10
+  ],
+  &quot;include_package&quot;: [
+    &quot;com.android.chrome&quot;
+  ],
+  &quot;exclude_package&quot;: [
+    &quot;com.android.captiveportallogin&quot;
+  ],
+  &quot;include_mac_address&quot;: [
+    &quot;00:11:22:33:44:55&quot;
+  ],
+  &quot;exclude_mac_address&quot;: [
+    &quot;66:77:88:99:aa:bb&quot;
+  ],
+  &quot;platform&quot;: {
+    &quot;http_proxy&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 8080,
+      &quot;bypass_domain&quot;: [],
+      &quot;match_domain&quot;: []
+    }
+  },
+  // Învechit
+  &quot;stack&quot;: &quot;system&quot;,
+  &quot;gso&quot;: false,
+  &quot;inet4_address&quot;: [
+    &quot;172.19.0.1/30&quot;
+  ],
+  &quot;inet6_address&quot;: [
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;inet4_route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;
+  ],
+  &quot;inet6_route_address&quot;: [
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;inet4_route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;
+  ],
+  &quot;inet6_route_exclude_address&quot;: [
+    &quot;fc00::/7&quot;
+  ]
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Puteți omite eticheta de matrice JSON <code>[]</code> atunci când conținutul are un singur element.</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>Dacă tun rulează în mod neprivilegiat, adresele și MTU nu vor fi configurate automat; asigurați-vă că setările sunt corecte.</p>
+</aside>
+<h3 id="fields">Câmpuri</h3>
+<h4 id="interface_name">interface_name</h4>
+<p>Numele dispozitivului virtual; selectat automat dacă este gol.</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="Începând cu sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Acceptat doar pe Linux.</p>
+</aside>
+<p>Creează interfața tun în spațiul de nume de rețea specificat: nume, cale sau eticheta unui
+<a href="/ro/docs/configuration/network-namespace/">spațiu de nume de rețea</a>.</p>
+<p>Când este setat, <code>auto_route</code> și <code>auto_redirect</code> funcționează în interiorul spațiului de nume și nu sunt necesare privilegii root
+dacă spațiul de nume aparține utilizatorului curent.</p>
+<p>Intră în conflict cu <code>platform</code>.</p>
+<h4 id="address">address</h4>
+<p>Prefixul IPv4 și IPv6 pentru interfața tun.</p>
+<h4 id="inet4_address">inet4_address</h4>
+<aside data-type="error" data-title="Învechit în sing-box 1.10.0">
+<p><code>inet4_address</code> este îmbinat în <code>address</code> și va fi eliminat în sing-box 1.12.0.</p>
+</aside>
+<p>Prefixul IPv4 pentru interfața tun.</p>
+<h4 id="inet6_address">inet6_address</h4>
+<aside data-type="error" data-title="Învechit în sing-box 1.10.0">
+<p><code>inet6_address</code> este îmbinat în <code>address</code> și va fi eliminat în sing-box 1.12.0.</p>
+</aside>
+<p>Prefixul IPv6 pentru interfața tun.</p>
+<h4 id="mtu">mtu</h4>
+<p>Unitatea maximă de transmisie (MTU).</p>
+<h4 id="dns_mode">dns_mode</h4>
+<aside data-type="info" data-title="Începând cu sing-box 1.14.0"></aside>
+<p>Modul de gestionare a DNS pe interfața TUN.</p>
+<table>
+<thead>
+<tr><th>Mod</th><th>Descriere</th></tr>
+</thead>
+<tbody>
+<tr><td><code>disabled</code></td><td>Nu configurează DNS nativ și nu interceptează traficul DNS.</td></tr>
+<tr><td><code>native</code></td><td>Setează DNS-ul nativ al interfeței platformei unde este posibil: DNS per interfață pe Windows și platformele Apple și DNS de interfață <code>systemd-resolved</code> pe Linux.</td></tr>
+<tr><td><code>hijack</code></td><td>La fel ca <code>native</code>, cu interceptarea suplimentară a portului 53 descrisă mai jos.</td></tr>
+</tbody>
+</table>
+<p>Implicit se folosește <code>hijack</code> atunci când <a href="#auto_route"><code>auto_route</code></a> este activat; în caz contrar se folosește implicit <code>disabled</code>.</p>
+<p><code>hijack</code> adaugă următoarele peste <code>native</code>:</p>
+<p><em>Pe Linux</em>: traficul DNS trimis de gazda însăși către adrese de pe propriile interfețe
+(cum ar fi <code>127.0.0.53</code> sau adresa IP LAN a gazdei) nu este interceptat.</p>
+<ul>
+<li>Fără <code>auto_redirect</code>, traficul pe portul 53 către subrețelele conectate direct este
+rutat de asemenea prin TUN. Traficul DNS trimis de alte dispozitive către adrese de pe
+interfețele gazdei (cum ar fi clienții LAN care folosesc adresa IP LAN a gateway-ului ca
+server DNS) nu este interceptat.</li>
+<li>Cu <code>auto_redirect</code>, traficul pe portul 53 este redirecționat către
+<a href="#dns_address"><code>dns_address</code></a>, inclusiv traficul DNS trimis de alte dispozitive către
+adrese de pe interfețele gazdei.</li>
+</ul>
+<p><em>Pe Windows cu <a href="#strict_route"><code>strict_route</code></a></em>: traficul pe portul 53 care trece
+prin alte interfețe decât TUN este blocat.</p>
+<h4 id="dns_address">dns_address</h4>
+<aside data-type="info" data-title="Începând cu sing-box 1.14.0"></aside>
+<p>Lista adreselor serverelor DNS utilizate de <a href="#dns_mode"><code>dns_mode</code></a>.</p>
+<p>Când nu este setat, se utilizează următoarea adresă după prima intrare IPv4 și IPv6 din
+<a href="#address"><code>address</code></a>, iar conexiunile către aceasta sunt tratate ca o
+acțiune de regulă de rutare <a href="/ro/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a>.</p>
+<p>Când este setat, configurați o regulă de rutare <a href="/ro/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a>
+pentru a gestiona traficul DNS către aceste adrese.</p>
+<h4 id="gso">gso</h4>
+<aside data-type="error" data-title="Învechit în sing-box 1.11.0">
+<p>GSO nu aduce avantaje în scenariile de proxy transparent, este învechit, nu mai funcționează și va fi eliminat în sing-box 1.12.0.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Acceptat doar pe Linux cu <code>auto_route</code> activat.</p>
+</aside>
+<p>Activează descărcarea generică a segmentării (GSO).</p>
+<h4 id="auto_route">auto_route</h4>
+<p>Setează ruta implicită către Tun.</p>
+<aside data-type="info" data-title="">
+<p>Pentru a evita buclele de trafic, setați <code>route.auto_detect_interface</code>, <code>route.default_interface</code> sau <code>outbound.bind_interface</code>.</p>
+</aside>
+<aside data-type="info" data-title="Utilizare cu Android VPN">
+<p>Implicit, VPN are prioritate față de tun. Pentru ca tun să treacă prin VPN, activați <code>route.override_android_vpn</code>.</p>
+</aside>
+<aside data-type="info" data-title="Activați și auto_redirect">
+<p><code>auto_redirect</code> este întotdeauna recomandat pe Linux; oferă rutare mai bună, performanță mai mare (mai bună decât tproxy) și evită conflictele dintre TUN și rețelele bridge Docker.</p>
+</aside>
+<h4 id="iproute2_table_index">iproute2_table_index</h4>
+<p>Indexul tabelului Linux iproute2 generat de <code>auto_route</code>.</p>
+<p>Implicit se folosește <code>2022</code>.</p>
+<h4 id="iproute2_rule_index">iproute2_rule_index</h4>
+<p>Indexul de început al regulilor Linux iproute2 generat de <code>auto_route</code>.</p>
+<p>Implicit se folosește <code>9000</code>.</p>
+<h4 id="auto_redirect">auto_redirect</h4>
+<aside data-type="info" data-title="">
+<p>Acceptat doar pe Linux cu <code>auto_route</code> activat.</p>
+</aside>
+<p>Îmbunătățește rutarea și performanța TUN utilizând nftables.</p>
+<p><code>auto_redirect</code> este întotdeauna recomandat pe Linux; oferă rutare mai bună,
+performanță mai mare (mai bună decât tproxy)
+și evită conflictele dintre TUN și rețelele bridge Docker.</p>
+<p>Pre-potrivirea (pre-matching) necesită suport nfqueue în nucleu (<code>nfnetlink_queue</code>).</p>
+<p><code>auto_redirect</code> este complet acceptat pe Android prin serviciul root al clientului grafic
+sau un shell root, inclusiv traficul redirecționat (hotspot, repetor).</p>
+<p><code>auto_redirect</code> inserează automat și reguli de compatibilitate
+în tabelul OpenWrt fw4, adică
+va funcționa pe routere fără nicio configurare suplimentară.</p>
+<p>Intră în conflict cu <code>route.default_mark</code> și <code>[dialOptions].routing_mark</code>.</p>
+<h4 id="auto_redirect_input_mark">auto_redirect_input_mark</h4>
+<p>Marcajul de intrare al conexiunii utilizat de <code>auto_redirect</code>.</p>
+<p>Implicit se folosește <code>0x2023</code> (<code>0x400000</code> pe Android).</p>
+<h4 id="auto_redirect_output_mark">auto_redirect_output_mark</h4>
+<p>Marcajul de ieșire al conexiunii utilizat de <code>auto_redirect</code>.</p>
+<p>Implicit se folosește <code>0x2024</code> (<code>0x200000</code> pe Android).</p>
+<h4 id="auto_redirect_reset_mark">auto_redirect_reset_mark</h4>
+<p>Marcajul de resetare a conexiunii utilizat de pre-potrivirea <code>auto_redirect</code>.</p>
+<p>Implicit se folosește <code>0x2025</code> (<code>0x600000</code> pe Android).</p>
+<h4 id="auto_redirect_nfqueue">auto_redirect_nfqueue</h4>
+<p>Numărul NFQueue utilizat de pre-potrivirea <code>auto_redirect</code>.</p>
+<p>Implicit se folosește <code>100</code>.</p>
+<h4 id="auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</h4>
+<p>Indexul regulii de rezervă Linux iproute2 generat de <code>auto_redirect</code>.</p>
+<p>Această regulă este verificată după regulile implicite ale sistemului (32766: main, 32767: default),
+rutând traficul către tabelul sing-box doar atunci când nu se găsește nicio rută în tabelele sistemului.</p>
+<p>Implicit se folosește <code>32768</code>.</p>
+<h4 id="exclude_mptcp">exclude_mptcp</h4>
+<aside data-type="info" data-title="">
+<p>Acceptat doar pe Linux cu nftables și necesită <code>auto_route</code> și <code>auto_redirect</code> activate.</p>
+</aside>
+<p>MPTCP nu poate fi trecut transparent prin proxy din cauza limitărilor protocolului.</p>
+<p>Acest tip de trafic este creat de obicei de sistemele Apple.</p>
+<p>Când este activat, conexiunile MPTCP vor ocoli sing-box și se vor conecta direct; în caz contrar, vor fi respinse implicit pentru a evita erorile.</p>
+<h4 id="loopback_address">loopback_address</h4>
+<p>Adresele loopback determină conexiunile TCP către adresa specificată să se conecteze la adresa sursă.</p>
+<p>Setarea valorii opțiunii la <code>10.7.0.1</code> obține același comportament ca SideStore/StosVPN.</p>
+<p>Când <code>auto_redirect</code> este activat, același comportament poate fi obținut pentru dispozitivele LAN (nu doar local) în rol de gateway.</p>
+<h4 id="strict_route">strict_route</h4>
+<p>Aplică reguli stricte de rutare atunci când <code>auto_route</code> este activat:</p>
+<p><em>Pe Linux</em>:</p>
+<ul>
+<li>Face rețelele neacceptate inaccesibile</li>
+<li>Din motive de compatibilitate, când nici <code>strict_route</code>, nici <code>auto_redirect</code> nu sunt activate, tot traficul ICMP nu va trece prin TUN.</li>
+<li>Când <code>auto_redirect</code> este activat, <code>strict_route</code> afectează și traficul <code>SO_BINDTODEVICE</code>:
+<ul>
+<li>Activat: traficul <code>SO_BINDTODEVICE</code> este redirecționat prin sing-box.</li>
+<li>Dezactivat: traficul <code>SO_BINDTODEVICE</code> ocolește sing-box.</li>
+</ul>
+</li>
+</ul>
+<p><em>Pe Windows</em>:</p>
+<ul>
+<li>Face rețelele neacceptate inaccesibile</li>
+<li>Previne scurgerile DNS cauzate de
+<a href="https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd197552%28v%3Dws.10%29">comportamentul obișnuit de rezolvare DNS multi-homed din Windows</a></li>
+</ul>
+<p>Poate împiedica funcționarea corectă a unor aplicații Windows (cum ar fi VirtualBox) în anumite situații.</p>
+<h4 id="route_address">route_address</h4>
+<p>Utilizează rute personalizate în locul celor implicite atunci când <code>auto_route</code> este activat.</p>
+<h4 id="inet4_route_address">inet4_route_address</h4>
+<aside data-type="error" data-title="Învechit în sing-box 1.10.0">
+<p><code>inet4_route_address</code> este învechit și va fi eliminat în sing-box 1.12.0; utilizați <a href="#route_address">route_address</a> în schimb.</p>
+</aside>
+<p>Utilizează rute personalizate în locul celor implicite atunci când <code>auto_route</code> este activat.</p>
+<h4 id="inet6_route_address">inet6_route_address</h4>
+<aside data-type="error" data-title="Învechit în sing-box 1.10.0">
+<p><code>inet6_route_address</code> este învechit și va fi eliminat în sing-box 1.12.0; utilizați <a href="#route_address">route_address</a> în schimb.</p>
+</aside>
+<p>Utilizează rute personalizate în locul celor implicite atunci când <code>auto_route</code> este activat.</p>
+<h4 id="route_exclude_address">route_exclude_address</h4>
+<p>Exclude rute personalizate atunci când <code>auto_route</code> este activat.</p>
+<h4 id="inet4_route_exclude_address">inet4_route_exclude_address</h4>
+<aside data-type="error" data-title="Învechit în sing-box 1.10.0">
+<p><code>inet4_route_exclude_address</code> este învechit și va fi eliminat în sing-box 1.12.0; utilizați <a href="#route_exclude_address">route_exclude_address</a> în schimb.</p>
+</aside>
+<p>Exclude rute personalizate atunci când <code>auto_route</code> este activat.</p>
+<h4 id="inet6_route_exclude_address">inet6_route_exclude_address</h4>
+<aside data-type="error" data-title="Învechit în sing-box 1.10.0">
+<p><code>inet6_route_exclude_address</code> este învechit și va fi eliminat în sing-box 1.12.0; utilizați <a href="#route_exclude_address">route_exclude_address</a> în schimb.</p>
+</aside>
+<p>Exclude rute personalizate atunci când <code>auto_route</code> este activat.</p>
+<h4 id="route_address_set">route_address_set</h4>
+<section>
+<section data-tab="Cu auto_redirect activat">
+<aside data-type="info" data-title="">
+<p>Acceptat doar pe Linux și necesită <code>auto_route</code> și <code>auto_redirect</code> activate.</p>
+</aside>
+<p>Potrivește regulile IP CIDR de destinație din seturile de reguli specificate în timpul pre-potrivirii.
+Traficul nepotrivit va ocoli rutele sing-box.</p>
+<p>Intră în conflict cu <code>route.default_mark</code> și <code>[dialOptions].routing_mark</code>.</p>
+</section>
+<section data-tab="Fără auto_redirect activat">
+<p>Adaugă regulile IP CIDR de destinație din seturile de reguli specificate la rute, echivalent cu adăugarea în <code>route_address</code>.
+Traficul nepotrivit va ocoli rutele sing-box.</p>
+<p>Rețineți că <strong>nu funcționează în clienții grafici pentru Android și Apple</strong>,
+deoarece aceștia nu pot gestiona un număr mare de rute,
+însă funcționează corespunzător în toți clienții din linia de comandă și în clienții grafici pentru Linux și Windows.</p>
+</section>
+</section>
+<h4 id="route_exclude_address_set">route_exclude_address_set</h4>
+<section>
+<section data-tab="Cu auto_redirect activat">
+<aside data-type="info" data-title="">
+<p>Acceptat doar pe Linux și necesită <code>auto_route</code> și <code>auto_redirect</code> activate.</p>
+</aside>
+<p>Potrivește regulile IP CIDR de destinație din seturile de reguli specificate în timpul pre-potrivirii.
+Traficul potrivit va ocoli rutele sing-box.</p>
+</section>
+<section data-tab="Fără auto_redirect activat">
+<p>Adaugă regulile IP CIDR de destinație din seturile de reguli specificate la rute, echivalent cu adăugarea în <code>route_exclude_address</code>.
+Traficul potrivit va ocoli rutele sing-box.</p>
+<p>Rețineți că <strong>nu funcționează în clienții grafici pentru Android și Apple</strong>,
+deoarece aceștia nu pot gestiona un număr mare de rute,
+însă funcționează corespunzător în toți clienții din linia de comandă și în clienții grafici pentru Linux și Windows.</p>
+</section>
+</section>
+<h4 id="endpoint_independent_nat">endpoint_independent_nat</h4>
+<p>Această opțiune nu mai are efect și poate fi eliminată din configurare.</p>
+<p>Începând cu sing-box 1.14.0, utilizați <a href="/ro/docs/configuration/shared/udp-nat/">Câmpuri UDP NAT</a>
+pentru a personaliza comportamentul de mapare și filtrare.</p>
+<h4 id="stack">stack</h4>
+<aside data-type="error" data-title="Învechit în sing-box 1.15.0">
+<p><code>stack</code> este învechit și va fi eliminat în sing-box 1.17.0.
+Eliminați opțiunea <code>stack</code> pentru a utiliza propria stivă TCP/IP a sing-tun.
+Consultați <a href="/ro/docs/migration/#migrate-tun-stack">Migrare</a>.</p>
+</aside>
+<aside data-type="info" data-title="Modificări în sing-box 1.15.0">
+<p>Începând cu 1.15.0, sing-tun utilizează propria stivă TCP/IP, cu îmbunătățiri substanțiale față de toate
+implementările anterioare privind performanța maximă, eficiența energetică și consumul de memorie.</p>
+<p>⚠️ Eticheta de compilare <code>with_gvisor</code> (<a href="/ro/docs/installation/build-from-source/#build-tags">etichete de compilare</a>) nu mai este inclusă implicit;
+configurarea <code>gvisor</code> sau <code>mixed</code> fără aceasta declanșează un avertisment de învechire și revine la stiva TCP/IP proprie a sing-tun.</p>
+</aside>
+<aside data-type="info" data-title="Modificări în sing-box 1.8.0">
+<p>🗑️ Vechea stivă LWIP a fost învechită și eliminată.</p>
+</aside>
+<p>Stiva TCP/IP.</p>
+<table>
+<thead>
+<tr><th>Stivă</th><th>Descriere</th></tr>
+</thead>
+<tbody>
+<tr><td><code>system</code></td><td>Efectuează conversia L3 la L4 utilizând stiva de rețea a sistemului</td></tr>
+<tr><td><code>gvisor</code></td><td>Efectuează conversia L3 la L4 utilizând stiva de rețea virtuală <a href="https://github.com/google/gvisor">gVisor</a></td></tr>
+<tr><td><code>mixed</code></td><td>Stivă TCP <code>system</code> combinată cu stivă UDP <code>gvisor</code></td></tr>
+</tbody>
+</table>
+<h4 id="multi_queue">multi_queue</h4>
+<aside data-type="info" data-title="">
+<p>Acceptat doar pe Linux și necesită propria stivă TCP/IP a sing-tun.</p>
+</aside>
+<p>Activează suportul multi-coadă bazat pe <code>IFF_MULTI_QUEUE</code>, permițând scalarea debitului în funcție de numărul de nuclee CPU.</p>
+<h4 id="include_interface">include_interface</h4>
+<aside data-type="info" data-title="">
+<p>Regulile de interfață sunt acceptate doar pe Linux și necesită <code>auto_route</code>.</p>
+</aside>
+<p>Limitează interfețele din rută. Nelimitat implicit.</p>
+<p>Intră în conflict cu <code>exclude_interface</code>.</p>
+<h4 id="exclude_interface">exclude_interface</h4>
+<aside data-type="warn" data-title="">
+<p>Când <code>strict_route</code> este activat, traficul de retur către interfețele excluse nu va fi exclus automat, așa că adăugați-le și pe acestea (exemplu: <code>br-lan</code> și <code>pppoe-wan</code>).</p>
+</aside>
+<p>Exclude interfețele din rută.</p>
+<p>Intră în conflict cu <code>include_interface</code>.</p>
+<h4 id="include_uid">include_uid</h4>
+<aside data-type="info" data-title="">
+<p>Regulile UID sunt acceptate doar pe Linux și necesită <code>auto_route</code>.</p>
+</aside>
+<p>Limitează utilizatorii din rută. Nelimitat implicit.</p>
+<h4 id="include_uid_range">include_uid_range</h4>
+<p>Limitează utilizatorii din rută, dar ca interval.</p>
+<h4 id="exclude_uid">exclude_uid</h4>
+<p>Exclude utilizatorii din rută.</p>
+<h4 id="exclude_uid_range">exclude_uid_range</h4>
+<p>Exclude utilizatorii din rută, dar ca interval.</p>
+<h4 id="include_android_user">include_android_user</h4>
+<aside data-type="info" data-title="">
+<p>Regulile pentru utilizatori și pachete Android sunt acceptate doar pe Android și necesită <code>auto_route</code>.</p>
+</aside>
+<p>Limitează utilizatorii Android din rută.</p>
+<table>
+<thead>
+<tr><th>Utilizator comun</th><th>ID</th></tr>
+</thead>
+<tbody>
+<tr><td>Principal</td><td>0</td></tr>
+<tr><td>Profil de serviciu</td><td>10</td></tr>
+</tbody>
+</table>
+<h4 id="include_package">include_package</h4>
+<p>Limitează pachetele Android din rută.</p>
+<h4 id="exclude_package">exclude_package</h4>
+<p>Exclude pachetele Android din rută.</p>
+<h4 id="include_mac_address">include_mac_address</h4>
+<aside data-type="info" data-title="Începând cu sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Acceptat doar pe Linux cu <code>auto_route</code> și <code>auto_redirect</code> activate.</p>
+</aside>
+<p>Limitează adresele MAC din rută. Nelimitat implicit.</p>
+<p>Intră în conflict cu <code>exclude_mac_address</code>.</p>
+<h4 id="exclude_mac_address">exclude_mac_address</h4>
+<aside data-type="info" data-title="Începând cu sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Acceptat doar pe Linux cu <code>auto_route</code> și <code>auto_redirect</code> activate.</p>
+</aside>
+<p>Exclude adresele MAC din rută.</p>
+<p>Intră în conflict cu <code>include_mac_address</code>.</p>
+<h4 id="platform">platform</h4>
+<p>Setări specifice platformei, furnizate de aplicațiile client.</p>
+<h4 id="platformhttp_proxy">platform.http_proxy</h4>
+<p>Setările proxy-ului HTTP de sistem.</p>
+<h4 id="platformhttp_proxyenabled">platform.http_proxy.enabled</h4>
+<p>Activează proxy-ul HTTP de sistem.</p>
+<h4 id="platformhttp_proxyserver">platform.http_proxy.server</h4>
+<p><strong>Obligatoriu</strong></p>
+<p>Adresa serverului proxy HTTP.</p>
+<h4 id="platformhttp_proxyserver_port">platform.http_proxy.server_port</h4>
+<p><strong>Obligatoriu</strong></p>
+<p>Portul serverului proxy HTTP.</p>
+<h4 id="platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</h4>
+<aside data-type="info" data-title="">
+<p>Pe platformele Apple, elementele <code>bypass_domain</code> potrivesc <strong>sufixe</strong> de nume de gazdă.</p>
+</aside>
+<p>Numele de gazdă care ocolesc proxy-ul HTTP.</p>
+<h4 id="platformhttp_proxymatch_domain">platform.http_proxy.match_domain</h4>
+<aside data-type="info" data-title="">
+<p>Acceptat doar în clienții grafici pe platformele Apple.</p>
+</aside>
+<p>Numele de gazdă care utilizează proxy-ul HTTP.</p>
+<h3 id="udp-nat-fields">Câmpuri UDP NAT</h3>
+<p>Consultați <a href="/ro/docs/configuration/shared/udp-nat/">Câmpuri UDP NAT</a> pentru detalii.</p>
+14:["$","$L23",null,{"lang":"ro","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Tun","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Tun · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ro/docs/configuration/inbound/tun/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

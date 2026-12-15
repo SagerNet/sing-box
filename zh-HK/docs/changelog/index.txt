@@ -1,0 +1,3866 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"changelog","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"zh-HK","slug":["changelog"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"zh-HK","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","zh-HK","docs","changelog",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"zh-HK","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T36e06,<h4 id="1150-beta1">1.15.0-beta.1</h4>
+<ul>
+<li>新增 IKEv2 用戶端及伺服器支援 <strong>1</strong></li>
+<li>改進 MASQUE 用戶端的互通性 <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/endpoint/ikev2-client/">IKEv2 用戶端</a>及 <a href="/zh-HK/docs/configuration/endpoint/ikev2-server/">IKEv2 伺服器</a>端點提供 IKEv2/IPsec VPN 支援。新增的 <a href="/zh-HK/docs/configuration/dns/server/ikev2/">IKEv2 DNS 伺服器</a>使用 VPN 伺服器提供的 DNS 設定。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/zh-HK/docs/configuration/endpoint/masque-client/">MASQUE 用戶端</a> 現支援靜態隧道地址和新的協定選項，可兼容更多伺服器。</p>
+<h4 id="1150-alpha18">1.15.0-alpha.18</h4>
+<ul>
+<li>Tailscale 端點現已支援重新認證 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>現在可以透過圖形介面用戶端、Dashboard 或 <code>sing-box api tailscale reauthenticate</code> 重新認證 <a href="/zh-HK/docs/configuration/endpoint/tailscale/">Tailscale</a> 端點，不需要先登出。</p>
+<h4 id="1149">1.14.9</h4>
+<ul>
+<li>iOS/tvOS 的 App Store 版本不再允許使用 <code>tun.loopback_address</code></li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1150-alpha17">1.15.0-alpha.17</h4>
+<ul>
+<li>將 tailscale 更新至 v1.106.3</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1148">1.14.8</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1150-alpha16">1.15.0-alpha.16</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1147">1.14.7</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1150-alpha15">1.15.0-alpha.15</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1146">1.14.6</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1150-alpha14">1.15.0-alpha.14</h4>
+<ul>
+<li>停止支援 go1.25 <strong>1</strong></li>
+<li>修正 Linux 桌面用戶端套件與 CLI 套件衝突的問題 <strong>2</strong></li>
+<li>將 quic-go 更新至 v0.66.0</li>
+<li>將 tailscale 更新至 v1.106.1</li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>由於維護不易，編譯 sing-box 1.15.0 至少需要 Go 1.26.11。</p>
+<p><strong>2</strong>:</p>
+<p>Linux <a href="/zh-HK/docs/clients/desktop/">桌面用戶端</a>（<code>SFL</code>）的套件已從 <code>sing-box</code> 更名為 <code>sfl</code>，且不再安裝 <code>/usr/bin/sing-box</code>。現有 SFL 用戶在安裝新套件前需要先解除安裝舊的 <code>sing-box</code> 套件，此操作只需執行一次（<code>/var/lib/sing-box-daemon</code> 中的背景程式資料會保留）。</p>
+<h4 id="1145">1.14.5</h4>
+<ul>
+<li>將 NaiveProxy 更新至 154.0.8037.49-2</li>
+<li>修正 Linux 桌面用戶端套件與 CLI 套件衝突的問題 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Linux <a href="/zh-HK/docs/clients/desktop/">桌面用戶端</a>（<code>SFL</code>）的套件已從 <code>sing-box</code> 更名為 <code>sfl</code>，且不再安裝 <code>/usr/bin/sing-box</code>。現有 SFL 用戶在安裝新套件前需要先解除安裝舊的 <code>sing-box</code> 套件，此操作只需執行一次（<code>/var/lib/sing-box-daemon</code> 中的背景程式資料會保留）。</p>
+<h4 id="1150-alpha13">1.15.0-alpha.13</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1144">1.14.4</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1150-alpha12">1.15.0-alpha.12</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1150-alpha11">1.15.0-alpha.11</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1143">1.14.3</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1150-alpha10">1.15.0-alpha.10</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1150-alpha9">1.15.0-alpha.9</h4>
+<ul>
+<li>將 NaiveProxy 更新至 154.0.8037.49-2</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1150-alpha8">1.15.0-alpha.8</h4>
+<ul>
+<li>新增 <code>dns_server_address</code> 和 <code>dns_search_domain</code> 規則項 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>匹配 DNS 伺服器從系統、DHCP 或 VPN 取得的伺服器地址和搜尋域名。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule/#dns_server_address">路由規則</a>及 <a href="/zh-HK/docs/configuration/dns/rule/#dns_server_address">DNS 規則</a>。</p>
+<h4 id="1142">1.14.2</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1150-alpha7">1.15.0-alpha.7</h4>
+<ul>
+<li>新增 MASQUE 用戶端及伺服器支援 <strong>1</strong></li>
+<li>HTTP 代理新增 HTTP/2、HTTP/3 和 UDP 支援 <strong>2</strong></li>
+<li>TLS 新增完整證書固定功能 <strong>3</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/endpoint/masque-client/">MASQUE 用戶端</a>及 <a href="/zh-HK/docs/configuration/endpoint/masque-server/">MASQUE 伺服器</a>端點透過 HTTP 提供 IP 代理（CONNECT-IP），支援 HTTP/1.1、HTTP/2、HTTP/3、地址分配和路由通告。兩者均可使用內置網絡協定堆疊或系統 TUN 介面。</p>
+<p><strong>2</strong>:</p>
+<p>重寫了 HTTP 代理實現，HTTP 入站和出站現支援 HTTP/2、HTTP/3，以及透過 CONNECT-UDP 代理 UDP 流量。</p>
+<p>HTTP 出站預設使用 HTTP/2，可自動回退到 HTTP/1.1。使用 <code>path</code> 或 <code>Host</code> 請求標頭的設定仍使用 HTTP/1.1。可透過 <code>version</code> 選項啟用 HTTP/3。</p>
+<p>「MASQUE VPN」通常指 CONNECT-IP。將 CONNECT 與 CONNECT-UDP 結合使用只是對 HTTP 代理的增強。IETF 將 CONNECT-UDP 和 CONNECT-IP 統稱為 <a href="https://datatracker.ietf.org/wg/masque/about/">MASQUE</a>，傳統的 TCP 代理方法 CONNECT 本身並不屬於 MASQUE 協定。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/http/">HTTP 入站</a>及 <a href="/zh-HK/docs/configuration/outbound/http/">HTTP 出站</a>。</p>
+<p><strong>3</strong>:</p>
+<p>新增的 TLS 選項 <code>certificate_sha256</code> 和 <code>client_certificate_sha256</code> 可固定整個證書的 SHA-256 雜湊值，作為現有公鑰固定選項的補充。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/tls/">TLS</a>。</p>
+<h4 id="1150-alpha6">1.15.0-alpha.6</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1150-alpha5">1.15.0-alpha.5</h4>
+<ul>
+<li>新增 Tailcat 支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="https://github.com/tailscale/tailcat">Tailcat</a> 僅保留了 Tailscale 的數據平面，去掉了控制平面。它透過 DERP 建立點對點 WireGuard 隧道，支援 NAT 穿透。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tailcat/">Tailcat 入站</a>及 <a href="/zh-HK/docs/configuration/outbound/tailcat/">Tailcat 出站</a>。</p>
+<p>DERP 服務可透過新增的 <code>verify_client_inbound</code> 和 <code>verify_client_key</code> 選項驗證 Tailcat 用戶端，參閱 <a href="/zh-HK/docs/configuration/service/derp/#verify_client_inbound">DERP 服務</a>。</p>
+<h4 id="1150-alpha4">1.15.0-alpha.4</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1141">1.14.1</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1150-alpha3">1.15.0-alpha.3</h4>
+<ul>
+<li>採用新的 TCP/IP 協定堆疊，大幅提升 TUN 性能 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>自 1.15.0 起，sing-tun 使用自有的 TCP/IP 協定堆疊，峰值性能、能源效益和記憶體用量均大幅優於以往所有實現。移除 <code>stack</code> 選項即可使用。</p>
+<p><code>stack</code> 選項已棄用，將在 sing-box 1.17.0 中移除。參閱<a href="/zh-HK/docs/migration/#遷移-tun-stack">遷移指南</a>。</p>
+<h4 id="1150-alpha1">1.15.0-alpha.1</h4>
+<ul>
+<li>在 Android 上完整實現 <code>auto_redirect</code> <strong>1</strong></li>
+<li>新增端點選項 <code>on_demand</code> <strong>2</strong></li>
+<li>為快取檔案新增寫入緩衝功能 <strong>3</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>在 Android 上，透過圖形介面用戶端的 root 服務或 root shell 即可完整使用 <code>auto_redirect</code>。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tun/#auto_redirect">TUN</a>。</p>
+<p><strong>2</strong>:</p>
+<p>允許在必要時中斷端點連線。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/endpoint/wireguard/#on_demand">WireGuard</a>、<a href="/zh-HK/docs/configuration/endpoint/tailscale/#on_demand">Tailscale</a>、<a href="/zh-HK/docs/configuration/endpoint/openvpn-client/#on_demand">OpenVPN 用戶端</a>及 <a href="/zh-HK/docs/configuration/endpoint/openconnect/#on_demand">OpenConnect</a>。</p>
+<p><strong>3</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/configuration/experimental/cache-file/#buffer_size">快取檔案</a>。</p>
+<h4 id="1140">1.14.0</h4>
+<p>自 1.13 以來的重要變更</p>
+<ul>
+<li>iOS 和 tvOS 用戶端重新上架 <a href="https://apps.apple.com/us/app/sing-box-mt/id6785326793">App Store</a> <strong>1</strong></li>
+<li>新增 OpenVPN 用戶端及伺服器支援 <strong>2</strong></li>
+<li>新增 OpenConnect 用戶端支援 <strong>3</strong></li>
+<li>新增 Snell 協定支援 <strong>4</strong></li>
+<li>新增三層轉發支援和 bridge 出站 <strong>5</strong></li>
+<li>新增網絡命名空間支援 <strong>6</strong></li>
+<li>推出 sing-box API 服務、Dashboard 和遠端控制功能 <strong>7</strong></li>
+<li>新增 <code>api</code> 指令 <strong>8</strong></li>
+<li>新增 USB/IP 服務 <strong>9</strong></li>
+<li>新增 Hysteria Realm 服務和 Hysteria2 NAT 穿透支援 <strong>10</strong></li>
+<li>Hysteria2 新增 Chrome QUIC 指紋模擬、BBR 設定檔、連接埠跳躍間隔隨機化和 gecko 混淆 <strong>11</strong></li>
+<li>新增 <code>evaluate</code> DNS 規則動作、回應匹配欄位和 DNS 回應並行評估功能 <strong>12</strong></li>
+<li><code>ip_version</code> 和 <code>query_type</code> 現在也對內部 DNS 查詢生效 <strong>13</strong></li>
+<li>修正規則集匹配語義未定義的問題 <strong>14</strong></li>
+<li>新增樂觀 DNS 快取 <strong>15</strong></li>
+<li>新增 DNS 查詢逾時選項 <strong>16</strong></li>
+<li>新增 mDNS DNS 伺服器和 <code>preferred_by</code> DNS 規則項 <strong>17</strong></li>
+<li>新增 <code>source_mac_address</code> 和 <code>source_hostname</code> 規則項 <strong>18</strong></li>
+<li>允許自訂 TUN DNS 模式，預設劫持介面 DNS <strong>19</strong></li>
+<li>新增 UDP NAT 選項 <strong>20</strong></li>
+<li>預先匹配現支援 <code>sniff</code> <strong>21</strong></li>
+<li>統一 HTTP 用戶端 <strong>22</strong></li>
+<li>統一 HTTP/2 和 QUIC 參數 <strong>23</strong></li>
+<li>將 ACME 支援重構為證書提供者系統 <strong>24</strong></li>
+<li>新增 Cloudflare Origin CA 和 Tailscale 證書提供者 <strong>25</strong></li>
+<li>新增 TLS 偽裝功能 <strong>26</strong></li>
+<li>新增 Windows 和 Apple TLS 引擎以及 Apple HTTP 引擎 <strong>27</strong></li>
+<li>新增 Tailscale SSH 伺服器和 Taildrop 支援 <strong>28</strong></li>
+<li>新增 JSON Schema 支援 <strong>29</strong></li>
+<li>規則集現支援多個標籤和 <code>initial_path</code> <strong>30</strong></li>
+<li>路由規則、DNS 規則和無頭規則新增 <code>package_name_regex</code> 規則項</li>
+<li>新增 <code>query_client_subnet</code> 和 <code>query_dnssec</code> DNS 規則項以及 <code>remove_client_subnet</code> DNS 規則動作選項</li>
+<li>SSH 出站新增加密算法、MAC 和密鑰交換算法選項</li>
+<li>新增 cloudflared 入站</li>
+<li>TUN 新增 <code>include_mac_address</code> 和 <code>exclude_mac_address</code> 選項</li>
+<li>TLS 新增 <code>handshake_timeout</code> 選項</li>
+<li>Tailscale 新增 <code>listen_port</code> 和 <code>accept_search_domain</code> 選項</li>
+<li>格式化時保留註解</li>
+<li>按約定移除<a href="/zh-HK/docs/deprecated/">已棄用的功能</a></li>
+<li>推出適用於 Windows 和 Linux 的 <a href="/zh-HK/docs/clients/desktop/">sing-box for Desktop</a> <strong>31</strong></li>
+<li>新增 iOS 越獄版本 <strong>32</strong></li>
+<li>Apple、Android 和桌面用戶端新增 JSON 編輯器自動完成、功耗報告和報告匯出加密功能，並改進了更新程式</li>
+<li>為 Linux 套件和 Docker 新增 beta、testing 和 oldstable 發佈渠道 <strong>33</strong></li>
+<li>停止支援 go1.24 <strong>34</strong></li>
+<li>將 quic-go 更新至 v0.61.0</li>
+<li>將 gVisor 更新至 20260727.0</li>
+<li>將 Tailscale 更新至 v1.102.1</li>
+<li>將 uTLS 更新至 v1.8.7</li>
+<li>將 NaiveProxy 更新至 v150.0.7871.63-2</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Apple 平台用戶端已遷移至新的 Apple 開發者帳戶，iOS 和 tvOS 用戶端以 sing-box MT 的名稱重新上架 App Store。舊版 App Store 用戶端（sing-box VT）的用戶需要安裝新 App。</p>
+<p>受授權限制，SFM 不再透過 macOS App Store 提供，請改用<a href="/zh-HK/docs/clients/apple/#%E4%B8%8B%E8%BC%89macos-%E7%8D%A8%E7%AB%8B%E7%89%88%E6%9C%AC">獨立版</a>。獨立版不會繼承舊 App 的設定檔及設定，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-macos-%E7%8D%A8%E7%AB%8B%E7%89%88%E7%94%A8%E6%88%B6%E7%AB%AF%E8%B3%87%E6%96%99">遷移指南</a>。</p>
+<p><strong>2</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/endpoint/openvpn-client/">OpenVPN 用戶端</a>及 <a href="/zh-HK/docs/configuration/endpoint/openvpn-server/">OpenVPN 伺服器</a>端點兼容標準 OpenVPN 用戶端及伺服器，支援靜態密鑰模式、舊版加密和摘要算法、與 OpenVPN 兼容的證書檢查，以及隧道尋址、MSS 計算、重放視窗、計時器和 TLS 重新協商等選項。新增的 <a href="/zh-HK/docs/configuration/dns/server/openvpn/">OpenVPN DNS 伺服器</a>使用 OpenVPN 伺服器推送的 DNS 選項。可透過 sing-box 圖形介面用戶端及 <a href="https://github.com/SagerNet/sing-box-dashboard">Dashboard</a> 進行互動式用戶端認證。</p>
+<p><strong>3</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/endpoint/openconnect/">OpenConnect 用戶端</a>端點支援 Cisco AnyConnect、GlobalProtect、Fortinet、F5、Pulse Connect Secure 和 Juniper Network Connect VPN 伺服器，支援 AnyConnect 單點登入（SSO）、沿用現有認證會話、OIDC Bearer 認證、AnyConnect 壓縮，以及透過 <a href="/zh-HK/docs/configuration/endpoint/openconnect/#fortinet_host_check"><code>fortinet_host_check</code></a> 執行 Fortinet 主機檢查。新增的 <a href="/zh-HK/docs/configuration/dns/server/openconnect/">OpenConnect DNS 伺服器</a>使用伺服器推送的分割 DNS 解析器。可透過 sing-box 圖形介面用戶端及 <a href="https://github.com/SagerNet/sing-box-dashboard">Dashboard</a> 進行互動式認證。</p>
+<p><strong>4</strong>:</p>
+<p>Surge 認為不公開源碼並限制傳播可以保持 <a href="https://kb.nssurge.com/surge-knowledge-base/release-notes/snell">Snell</a> 的隱蔽性，但到了 2026 年，這已不可能。考慮到 Snell 仍具備其他隨機流量協定所沒有的優勢，例如保留完整 TCP 語義的多工和多樣的流量特徵，我們選擇<a href="https://github.com/SagerNet/sing-snell">用 Go 實現 Snell</a>，以免重複開發。除 v5 的 QUIC 代理外，所有功能均已實現，行為盡可能與官方實現一致，性能至少與之持平。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/snell/">Snell 入站</a>及 <a href="/zh-HK/docs/configuration/outbound/snell/">Snell 出站</a>。</p>
+<p><strong>5</strong>:</p>
+<p>在 sing-box 1.13.0 引入的 ICMP 代理支援基礎上，來自三層入站（TUN、WireGuard 和 Tailscale）的 TCP 和 UDP 流量現在可以直接在三層轉發到 WireGuard 和 Tailscale 端點，不需要從三層轉換到四層。</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/outbound/bridge/"><code>bridge</code></a> 出站相當於三層的 <code>direct</code>，可將來自 TUN 或其他三層端點的三層流量（TCP、UDP 和 ICMP）直接從網絡介面轉發出去。此功能需要特權，支援 Linux、macOS、Windows（透過 WinDivert）、已取得 root 權限的 Android 和已越獄的 iOS，也可與 <a href="/zh-HK/docs/configuration/route/rule/#preferred_by"><code>preferred_by</code></a> 路由規則項配合使用。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/pre-match/">預先匹配</a>。</p>
+<p><strong>6</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/network-namespace/"><code>network_namespaces</code></a> 選項為入站和出站定義 Linux 網絡命名空間。可透過 TUN 新增的 <a href="/zh-HK/docs/configuration/inbound/tun/#netns"><code>netns</code></a> 欄位以及<a href="/zh-HK/docs/configuration/shared/listen/#netns">監聽</a>及<a href="/zh-HK/docs/configuration/shared/dial/#netns">撥號</a>中現有的 <code>netns</code> 欄位按標籤引用。</p>
+<p><a href="/zh-HK/docs/configuration/network-namespace/unshare/"><code>unshare</code></a> 類型可在啟動時建立命名空間，不需要 root 權限。以普通用戶身分執行的 sing-box 可在命名空間中提供 TUN（包括 <code>auto_route</code> 和 <code>auto_redirect</code>），可透過 <code>nsenter</code> 進入該命名空間。</p>
+<p><strong>7</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/service/api/">sing-box API 服務</a>是一個 gRPC 伺服器，可用於觀察和控制正在執行的 sing-box 實例。它提供與圖形介面用戶端在本機使用的相同介面，包括服務狀態、日誌、出站群組（選擇和 URL 測試）、Clash 模式、連線追蹤，以及網絡質素測試、STUN 測試和 Tailscale 操作等工具。透過 <a href="/zh-HK/docs/configuration/service/api/#dashboard"><code>dashboard</code></a> 選項，還可以下載、更新 <a href="/zh-HK/docs/configuration/service/api/#dashboard">sing-box-dashboard</a>，並直接透過該服務的監聽連接埠提供存取。</p>
+<p>圖形介面用戶端可以控制執行 API 服務的遠端 sing-box 實例。<a href="https://github.com/SagerNet/sing-box-dashboard">sing-box Dashboard</a> 是為 API 服務新開發的 Web 用戶端，使用體驗與圖形介面用戶端基本一致。公共實例位於 <a href="http://sing-box-dashboard.sagernet.org">http://sing-box-dashboard.sagernet.org</a> （快捷連結為 dash.sing-box.app）。</p>
+<p><strong>8</strong>:</p>
+<p>新增的 <code>sing-box api</code> 指令是 <a href="/zh-HK/docs/configuration/service/api/">API 服務</a>的命令列用戶端，提供與圖形介面用戶端及 Dashboard 相同的操作。</p>
+<p><strong>9</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/service/usbip-server/">USB/IP 伺服器</a>及 <a href="/zh-HK/docs/configuration/service/usbip-client/">USB/IP 用戶端</a>服務透過 <a href="https://usbip.sourceforge.net/">USB/IP</a> 協定匯出和匯入 USB 裝置。它們基於 <a href="https://github.com/SagerNet/sing-usbip">sing-usbip</a> 建構，在保持與標準 USB/IP 互通性的同時支援熱插拔。要匯出設定中指定的本機裝置（<code>provider: default</code>），需在 Linux、Windows 或 macOS 上以提升的權限執行 CLI（macOS 還需使用啟用 CGO 的建構並關閉系統完整性保護）。使用 <code>provider: dynamic</code> 時，裝置由圖形介面用戶端或 <a href="https://github.com/SagerNet/sing-box-dashboard">sing-box Dashboard</a> 在執行時透過 API 服務提供。</p>
+<p><strong>10</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/service/hysteria-realm/">Hysteria Realm 服務</a>為 Hysteria2 NAT 穿透提供會合服務。位於 NAT 後的 Hysteria2 伺服器透過新增的入站欄位 <a href="/zh-HK/docs/configuration/inbound/hysteria2/#realm"><code>realm</code></a> 向 Realm 註冊，用戶端透過新增的出站欄位 <a href="/zh-HK/docs/configuration/outbound/hysteria2/#realm"><code>realm</code></a> 經由 Realm 連線至伺服器。<a href="/zh-HK/docs/configuration/outbound/hysteria2/#realmip_version"><code>realm.ip_version</code></a> 將 Realm 連線限制為單一 IP 版本，<a href="/zh-HK/docs/configuration/outbound/hysteria2/#realmport_mapping"><code>realm.port_mapping</code></a> 透過 UPnP 或 NAT-PMP 在本地閘道上維持 UDP 連接埠映射。</p>
+<p><strong>11</strong>:</p>
+<p>Hysteria2 用戶端連線預設模擬 Chrome 的 QUIC 握手，使流量更難透過握手指紋識別。由於 Chrome 不聲明支援 Ed25519，使用 Ed25519 證書的伺服器將無法完成握手，參閱 <a href="/zh-HK/docs/configuration/outbound/hysteria2/#disable_chrome_parrot">disable_chrome_parrot</a>。</p>
+<p>此外還新增了 <a href="/zh-HK/docs/configuration/outbound/hysteria2/#bbr_profile"><code>bbr_profile</code></a> 和 <a href="/zh-HK/docs/configuration/outbound/hysteria2/#hop_interval_max"><code>hop_interval_max</code></a>，並在 <code>salamander</code> 之外新增 QUIC 流量混淆類型 <code>gecko</code>，可設定 <a href="/zh-HK/docs/configuration/inbound/hysteria2/#obfsmin_packet_size"><code>min_packet_size</code></a> 和 <a href="/zh-HK/docs/configuration/inbound/hysteria2/#obfsmax_packet_size"><code>max_packet_size</code></a>。</p>
+<p><strong>12</strong>:</p>
+<p>回應匹配欄位（<a href="/zh-HK/docs/configuration/dns/rule/#response_rcode"><code>response_rcode</code></a>、<a href="/zh-HK/docs/configuration/dns/rule/#response_answer"><code>response_answer</code></a>、<a href="/zh-HK/docs/configuration/dns/rule/#response_ns"><code>response_ns</code></a> 和 <a href="/zh-HK/docs/configuration/dns/rule/#response_extra"><code>response_extra</code></a>）用於匹配已評估的 DNS 回應。透過新增的 <a href="/zh-HK/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> 欄位啟用這些欄位，回應由此前的 <a href="/zh-HK/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> DNS 規則動作提供。也可透過 <a href="/zh-HK/docs/configuration/dns/rule_action/#respond"><code>respond</code></a> 動作直接傳回已評估的回應。</p>
+<p><code>evaluate</code> 可為每個回應分配一個 <code>tag</code>，使多個已評估的回應同時存在，並可透過帶標籤的 <code>match_response</code> 規則選用。新增的 <a href="/zh-HK/docs/configuration/dns/rule_action/#race"><code>race</code></a> 欄位允許依賴回應的規則並行競爭，最先匹配的規則生效，其餘查詢隨即取消。<code>speculative</code> 選項允許在競態規則尚未判定時提前發起 <code>evaluate</code> 和 <code>route</code> 查詢。</p>
+<p>因此，DNS 規則中的舊版地址過濾欄位（未設定 <code>match_response</code> 時使用的 <code>ip_cidr</code> 和 <code>ip_is_private</code>）、舊版 DNS 規則動作選項 <code>strategy</code> 和舊版 DNS 規則項 <code>rule_set_ip_cidr_accept_empty</code> 均已棄用，將在 sing-box 1.16.0 中移除。參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB%E5%9C%B0%E5%9D%80%E7%AF%A9%E9%81%B8%E6%AC%84%E4%BD%8D%E5%88%B0%E5%9B%9E%E6%87%89%E5%8C%B9%E9%85%8D">遷移指南</a>。</p>
+<p><strong>13</strong>:</p>
+<p>DNS 規則中的 <code>ip_version</code> 和 <code>query_type</code>，以及所引用規則集中的 <code>query_type</code>，現對每次 DNS 規則評估都生效，包括未指定 DNS 伺服器的內部域名解析所觸發的匹配（例如未設定 <code>server</code> 的 <code>resolve</code> 路由規則動作）。同一份 DNS 設定中不再允許將這些欄位與第 <strong>12</strong> 項中棄用的舊版 DNS 欄位混用，否則將拒絕啟動。參閱<a href="/zh-HK/docs/migration/#dns-%E8%A6%8F%E5%89%87%E4%B8%AD%E7%9A%84-ip_version-%E5%92%8C-query_type-%E8%A1%8C%E7%82%BA%E6%9B%B4%E6%94%B9">遷移指南</a>。</p>
+<p><strong>14</strong>:</p>
+<p>我們一直將規則集的匹配方式描述為合併匹配，即把規則集中各條規則的欄位視為已合併到引用它的規則中。然而，只有當規則集僅包含一條未設定 <code>invert</code> 的 <code>default</code> 規則時，這種描述才符合直覺。現在僅在這種情況下使用合併匹配。其他被引用的規則集均作為 <code>other field</code> 匹配，只要其中任何一條規則單獨匹配，整個規則集便會匹配。此次修正涉及的舊行為實際上沒有明確定義，既違反直覺又難以理解，因此我們不認為這是破壞性變更，除非設定本來就能用，作者自己卻不知道為什麼。</p>
+<p><strong>15</strong>:</p>
+<p>樂觀 DNS 快取會立即傳回已過期的快取回應，同時在背景重新整理，從而降低重複查詢的尾端延遲。可透過 DNS 選項 <a href="/zh-HK/docs/configuration/dns/#optimistic"><code>optimistic</code></a> 啟用，並透過新增的快取檔案選項 <a href="/zh-HK/docs/configuration/experimental/cache-file/#store_dns"><code>store_dns</code></a> 在重新啟動後保留快取。DNS 規則動作和 <code>resolve</code> 路由規則動作還提供了可針對單次查詢設定的 <a href="/zh-HK/docs/configuration/dns/rule_action/#disable_optimistic_cache"><code>disable_optimistic_cache</code></a> 欄位。</p>
+<p>因此，DNS 選項 <code>independent_cache</code> 和快取檔案選項 <code>store_rdrc</code>（由 <code>store_dns</code> 取代）已棄用，均將在 sing-box 1.16.0 中移除。參閱<a href="/zh-HK/docs/migration/#遷移-independent-dns-cache">遷移指南</a>。</p>
+<p><strong>16</strong>:</p>
+<p>新增 <a href="/zh-HK/docs/configuration/dns/#timeout"><code>dns.timeout</code></a>，可透過 <a href="/zh-HK/docs/configuration/dns/rule_action/#timeout">DNS 規則動作</a>及 <a href="/zh-HK/docs/configuration/route/rule_action/#timeout"><code>resolve</code> 路由規則動作</a>針對單次查詢覆蓋該值。此外，<a href="/zh-HK/docs/configuration/shared/dial/#domain_resolver"><code>domain_resolver</code></a> 新增 <code>timeout</code> 欄位。</p>
+<p><strong>17</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/dns/server/mdns/">mDNS DNS 伺服器</a>透過多播在本地網絡上傳送查詢。預設的<a href="/zh-HK/docs/configuration/dns/server/local/">本機 DNS 伺服器</a>現在也可解析 <code>*.local.</code> 和 IPv4/IPv6 鏈路本地地址的反向解析區域。新增的 <a href="/zh-HK/docs/configuration/dns/server/local/#neighbor_domain"><code>neighbor_domain</code></a> 選項可利用<a href="/zh-HK/docs/configuration/shared/neighbor/">鄰居解析器</a>回答單標籤主機名稱查詢。</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/dns/rule/#preferred_by"><code>preferred_by</code></a> DNS 規則項用於匹配所列 DNS 伺服器優先解析的域名。支援的伺服器類型有 <code>hosts</code>、<code>local</code>、<code>mdns</code>、<code>tailscale</code>、<code>openvpn</code>、<code>openconnect</code> 和 <code>resolved</code>。</p>
+<p><strong>18</strong>:</p>
+<p>新增規則項，可透過<a href="/zh-HK/docs/configuration/shared/neighbor/">鄰居解析</a>按 MAC 地址和主機名稱匹配區域網絡裝置。支援 Linux、macOS，以及 Android 和 macOS 上的圖形介面用戶端。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule/#source_mac_address">路由規則</a>及 <a href="/zh-HK/docs/configuration/dns/rule/#source_mac_address">DNS 規則</a>。</p>
+<p><strong>19</strong>:</p>
+<p>TUN 入站新增 <a href="/zh-HK/docs/configuration/inbound/tun/#dns_mode"><code>dns_mode</code></a> 和 <a href="/zh-HK/docs/configuration/inbound/tun/#dns_address"><code>dns_address</code></a>。預設的 <code>hijack</code> 模式現在會設定平台原生的介面 DNS（Linux 上使用 <code>systemd-resolved</code>，Windows 和 Apple 平台上按介面設定 DNS），並在平台層面劫持 DNS。Linux 上使用 <code>iproute2</code> 規則，啟用 <code>auto_redirect</code> 時使用 nftables DNAT。Windows 上啟用 <code>strict_route</code> 時使用 WFP 過濾器。</p>
+<p><strong>20</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/shared/udp-nat/">UDP NAT</a> 欄位 <a href="/zh-HK/docs/configuration/shared/udp-nat/#udp_mapping"><code>udp_mapping</code></a>、<a href="/zh-HK/docs/configuration/shared/udp-nat/#udp_filtering"><code>udp_filtering</code></a> 和 <a href="/zh-HK/docs/configuration/shared/udp-nat/#udp_nat_max"><code>udp_nat_max</code></a> 可為 TUN 和 TProxy 入站以及 WireGuard 端點設定 NAT 映射和過濾行為，以及 UDP NAT 會話數上限。</p>
+<p><strong>21</strong>:</p>
+<p>UDP 連線的預先匹配現支援 <code>sniff</code> 動作。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/pre-match/#sniff">預先匹配</a>。</p>
+<p><strong>22</strong>:</p>
+<p>新增的頂層選項 <a href="/zh-HK/docs/configuration/shared/http-client/"><code>http_clients</code></a> 可定義可重用的 HTTP 用戶端，包括引擎、版本、撥號器、TLS、HTTP/2 和 QUIC 參數。發起出站 HTTP 請求的組件（遠端規則集、ACME 和 Cloudflare Origin CA 證書提供者，以及 DERP 的 <code>verify_client_url</code>）現可使用內嵌 HTTP 用戶端物件或 <code>http_clients</code> 條目的標籤，取代原先各組件內嵌的撥號和 TLS 欄位。</p>
+<p><a href="/zh-HK/docs/configuration/route/#default_http_client"><code>route.default_http_client</code></a> 用於選擇遠端規則集的預設用戶端。舊版回退行為（<code>http_clients</code> 完全為空時使用預設出站）已棄用，將與遠端規則集的舊版 <code>download_detour</code> 選項一同在 sing-box 1.16.0 中移除。</p>
+<p><strong>23</strong>:</p>
+<p>基於 QUIC 的出站（<a href="/zh-HK/docs/configuration/outbound/hysteria/">Hysteria</a>、<a href="/zh-HK/docs/configuration/outbound/hysteria2/">Hysteria2</a>、<a href="/zh-HK/docs/configuration/outbound/tuic/">TUIC</a>）和使用 HTTP/2 或 HTTP/3 的 HTTP 用戶端現在共用 <a href="/zh-HK/docs/configuration/shared/http2/">HTTP/2</a> 和 <a href="/zh-HK/docs/configuration/shared/quic/">QUIC</a> 參數。</p>
+<p>因此，Hysteria v1 的調優欄位 <code>recv_window_conn</code>、<code>recv_window</code>、<code>recv_window_client</code>、<code>max_conn_client</code> 和 <code>disable_mtu_discovery</code> 已棄用，將在 sing-box 1.16.0 中移除。</p>
+<p><strong>24</strong>:</p>
+<p>TLS 中內嵌的 ACME 選項已棄用，由<a href="/zh-HK/docs/configuration/shared/certificate-provider/">證書提供者</a>系統取代，可透過新增的 TLS 欄位 <a href="/zh-HK/docs/configuration/shared/tls/#certificate_provider"><code>certificate_provider</code></a> 引用。<a href="/zh-HK/docs/configuration/shared/certificate-provider/acme/">ACME</a> 提供者新增 <code>account_key</code>、<code>key_type</code>、<code>profile</code>（包括 IP 地址證書）和 <code>http_client</code> 選項，<a href="/zh-HK/docs/configuration/shared/dns01_challenge/">DNS-01 驗證</a>提供者新增 <code>ttl</code>、<code>propagation_delay</code>、<code>propagation_timeout</code>、<code>resolvers</code> 和 <code>override_domain</code> 選項。參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB%E5%85%A7%E5%B5%8C-acme-%E5%88%B0%E8%AD%89%E6%9B%B8%E6%8F%90%E4%BE%9B%E8%80%85">遷移指南</a>。</p>
+<p><strong>25</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/certificate-provider/cloudflare-origin-ca/">Cloudflare Origin CA</a> 和 <a href="/zh-HK/docs/configuration/shared/certificate-provider/tailscale/">Tailscale</a>。</p>
+<p><strong>26</strong>:</p>
+<p>出站 TLS 新增 <a href="/zh-HK/docs/configuration/shared/tls/#spoof"><code>spoof</code></a> 和 <a href="/zh-HK/docs/configuration/shared/tls/#spoof_method"><code>spoof_method</code></a> 欄位，路由規則動作新增 <a href="/zh-HK/docs/configuration/route/rule_action/#tls_spoof"><code>tls_spoof</code></a> 和 <a href="/zh-HK/docs/configuration/route/rule_action/#tls_spoof_method"><code>tls_spoof_method</code></a> 欄位。啟用後，會在真實握手之前傳送一條攜帶允許列表內 SNI 的偽造 ClientHello，以誤導按 SNI 過濾流量的中間裝置。在 Linux 和 macOS 上需要 <code>CAP_NET_RAW</code> + <code>CAP_NET_ADMIN</code> 或 root 權限，在 Windows 上需要管理員權限（不支援 ARM64）。</p>
+<p><strong>27</strong>:</p>
+<p>出站 TLS 的 <a href="/zh-HK/docs/configuration/shared/tls/#engine"><code>engine</code></a> 新增 <code>windows</code> 選項值，可在 Windows 內部版本 17763 或更高版本上透過 SSPI 使用 Schannel 進行 TLS 握手。</p>
+<p>出站 TLS 的 <code>engine</code> 新增 <code>apple</code> 選項值，可透過 <code>Network.framework</code> 進行 TLS 握手。<a href="/zh-HK/docs/configuration/shared/http-client/#engine">HTTP 用戶端的 <code>engine</code></a> 新增 <code>apple</code> 選項值，可透過 <code>NSURLSession</code> 傳送 HTTP 請求。</p>
+<p><strong>28</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/endpoint/tailscale/#ssh_server"><code>ssh_server</code></a> 欄位可在 tailnet 的 22 連接埠執行 Tailscale SSH 伺服器，存取權限由 Tailscale 管理控制台中的 SSH ACL 控制。</p>
+<p><a href="/zh-HK/docs/configuration/endpoint/tailscale/">Tailscale</a> 端點現在也支援 <a href="https://tailscale.com/kb/1106/taildrop">Taildrop</a>。接收的檔案儲存在 <a href="/zh-HK/docs/configuration/endpoint/tailscale/#taildrop_directory"><code>taildrop_directory</code></a> 設定的目錄中。可透過圖形介面用戶端、Dashboard 或 <code>sing-box api</code> 指令傳送和管理檔案。</p>
+<p><strong>29</strong>:</p>
+<p>sing-box 現為設定檔提供 <a href="/zh-HK/docs/configuration/schema/">JSON Schema</a>，支援在兼容的編輯器中自動完成並驗證設定。可透過新增的頂層欄位 <code>$schema</code> 選擇隨文件發佈的 Schema，也可透過新增的 <code>sing-box schema</code> 指令產生與目前二進制檔案及其建構標記一致的 Schema。</p>
+<p><strong>30</strong>:</p>
+<p>規則集的 <a href="/zh-HK/docs/configuration/rule-set/#tag"><code>tag</code></a> 欄位現接受標籤列表，可一次性定義多個共用其他選項的規則集。<code>path</code> 或 <code>url</code> 中的 <code>{tag}</code> 佔位符會替換為對應的標籤。新增的 <a href="/zh-HK/docs/configuration/rule-set/#initial_path"><code>initial_path</code></a> 選項可為遠端規則集提供初始內容。</p>
+<p><strong>31</strong>:</p>
+<p>全新的 <a href="/zh-HK/docs/clients/desktop/">sing-box for Desktop</a> 用戶端提供與其他標準 sing-box 圖形介面用戶端一致的體驗，支援 Windows 10 及以上版本（x64 / x86 / arm64）和 Linux（x64 / arm64 / armv7l），透過 <a href="https://github.com/SagerNet/sing-box/releases">GitHub Releases</a> 發佈。</p>
+<p><strong>32</strong>:</p>
+<p>iOS 版 <a href="/zh-HK/docs/clients/apple/">sing-box for Apple</a> 用戶端新增越獄版本，適用於採用 rootless 越獄的 iOS 15.0 及以上版本，透過 <a href="https://github.com/SagerNet/sing-box/releases">GitHub Releases</a> 以 <code>.deb</code> 套件（<code>SFI-iphoneos-arm64.deb</code>）形式發佈。相較於 App Store 和 TestFlight 版本，越獄版可在裝置上執行 <a href="/zh-HK/docs/configuration/endpoint/tailscale/#ssh_server">Tailscale SSH 伺服器</a>，並在路由和 DNS 規則中支援<a href="/zh-HK/docs/configuration/route/rule/#process_name">程序匹配</a>。</p>
+<p><strong>33</strong>:</p>
+<p>Linux 套件和 Docker 映像檔現透過四個渠道發佈，分別為 <code>sing-box</code> / <code>latest</code>（穩定版）、<code>sing-box-beta</code> / <code>latest-beta</code>（穩定分支預發佈版）、<code>sing-box-testing</code> / <code>latest-testing</code>（測試分支）和 <code>sing-box-oldstable</code> / <code>latest-oldstable</code>（上一穩定分支）。</p>
+<p><strong>34</strong>:</p>
+<p>由於維護不易，編譯 sing-box 1.14.0 至少需要 Go 1.25。</p>
+<h4 id="1140-rc5">1.14.0-rc.5</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="11321">1.13.21</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-rc4">1.14.0-rc.4</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="11320">1.13.20</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-rc2">1.14.0-rc.2</h4>
+<ul>
+<li>將 Apple 平台用戶端遷移至新的 Apple 開發者帳戶 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>macOS 獨立版用戶端不會繼承設定檔及設定，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-macos-%E7%8D%A8%E7%AB%8B%E7%89%88%E7%94%A8%E6%88%B6%E7%AB%AF%E8%B3%87%E6%96%99">遷移指南</a>。</p>
+<h4 id="1140-rc1">1.14.0-rc.1</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="11319">1.13.19</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-beta16">1.14.0-beta.16</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-beta15">1.14.0-beta.15</h4>
+<ul>
+<li>新增 <code>api</code> 指令 <strong>1</strong></li>
+<li>新增 Taildrop 支援 <strong>2</strong></li>
+<li>Tailscale 端點新增 <code>listen_port</code> 選項</li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新增的 <code>sing-box api</code> 指令是 <a href="/zh-HK/docs/configuration/service/api/">API 服務</a>的命令列用戶端，提供與圖形介面用戶端及 Dashboard 相同的操作。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/zh-HK/docs/configuration/endpoint/tailscale/">Tailscale</a> 端點現已支援 Tailscale 的檔案共享功能 <a href="https://tailscale.com/kb/1106/taildrop">Taildrop</a>。接收的檔案儲存在新增選項 <a href="/zh-HK/docs/configuration/endpoint/tailscale/#taildrop_directory"><code>taildrop_directory</code></a> 設定的目錄中（預設為 <code>Taildrop</code>）。可透過圖形介面用戶端、Dashboard 或新增的 <code>sing-box api</code> 指令傳送和管理檔案。</p>
+<h4 id="1140-beta14">1.14.0-beta.14</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="11318">1.13.18</h4>
+<ul>
+<li>將 naiveproxy 更新至 v150.0.7871.63-1</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-beta10">1.14.0-beta.10</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-beta7">1.14.0-beta.7</h4>
+<ul>
+<li>Hysteria2 新增 Chrome QUIC 指紋模擬功能 <strong>1</strong></li>
+<li>將 quic-go 更新至 v0.61.0</li>
+<li>將 tailscale 更新至 v1.102.1</li>
+<li>將 gvisor 更新至 20260727.0</li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Hysteria2 用戶端連線預設模擬 Chrome 的 QUIC 握手，使流量更難透過握手指紋識別。由於 Chrome 不聲明支援 Ed25519，使用 Ed25519 證書的伺服器將無法完成握手，參閱 <a href="/zh-HK/docs/configuration/outbound/hysteria2/#disable_chrome_parrot">disable_chrome_parrot</a>。</p>
+<h4 id="1140-beta5">1.14.0-beta.5</h4>
+<ul>
+<li>預設移除 AnyTLS 請求中的用戶端元數據 <strong>1</strong></li>
+<li>將 naiveproxy 更新至 v150.0.7871.63-1</li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>我們發現 AnyTLS 用戶端實現會上載一些元數據，而<strong>開源伺服器並未使用這些數據</strong>。有報告稱部分供應商利用這些數據分析用戶特徵，並據此區別對待用戶。我們現在預設將此欄位留空，並允許自訂，參閱 <a href="/zh-HK/docs/manual/misc/anytls-client-metadata/">AnyTLS 用戶端元數據</a>。</p>
+<h4 id="11316">1.13.16</h4>
+<ul>
+<li>預設移除 AnyTLS 請求中的用戶端元數據 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>我們發現 AnyTLS 用戶端實現會上載一些元數據，而<strong>開源伺服器並未使用這些數據</strong>。有報告稱部分供應商利用這些數據分析用戶特徵，並據此區別對待用戶。我們現在預設將此欄位留空，並允許自訂，參閱 <a href="/zh-HK/docs/manual/misc/anytls-client-metadata/">AnyTLS 用戶端元數據</a>。</p>
+<h4 id="1140-beta4">1.14.0-beta.4</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="11315">1.13.15</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-beta2">1.14.0-beta.2</h4>
+<ul>
+<li>新增 <a href="/zh-HK/docs/configuration/schema/">JSON Schema</a> 支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>sing-box 現為設定檔提供 JSON Schema，支援在兼容的編輯器中自動完成並驗證設定。可透過新增的頂層欄位 <code>$schema</code> 選擇隨文件發佈的 Schema，也可透過新增的 <code>sing-box schema</code> 指令產生與目前二進制檔案及其建構標記一致的 Schema。</p>
+<p>我們還改進了 macOS、Android、Windows 和 Linux 圖形介面用戶端的 JSON 編輯體驗，並新增依據 Schema 自動完成的功能。</p>
+<h4 id="1140-beta1">1.14.0-beta.1</h4>
+<ul>
+<li>修正規則集匹配語義未定義的問題 <strong>1</strong></li>
+<li>新增 DNS 回應並行評估支援 <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>我們一直將規則集的匹配方式描述為合併匹配，即把規則集中各條規則的欄位視為已合併到引用它的規則中。然而，只有當規則集僅包含一條未設定 <code>invert</code> 的 <code>default</code> 規則時，這種描述才符合直覺。現在僅在這種情況下使用合併匹配。其他被引用的規則集均作為 <code>other field</code> 匹配，只要其中任何一條規則單獨匹配，整個規則集便會匹配。此次修正涉及的舊行為實際上沒有明確定義，既違反直覺又難以理解，因此我們不認為這是破壞性變更，除非設定本來就能用，作者自己卻不知道為什麼。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/zh-HK/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> 動作現可為每個回應分配一個 <code>tag</code>，使多個已評估的回應同時存在，並可透過帶標籤的 <a href="/zh-HK/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> 規則選用。新增的 <a href="/zh-HK/docs/configuration/dns/rule_action/#race"><code>race</code></a> 欄位允許依賴回應的規則並行競爭，最先匹配的規則生效，其餘查詢隨即取消。新增的 <code>speculative</code> 選項允許在競態規則尚未判定時提前發起 <code>evaluate</code> 和 <code>route</code> 查詢，從而降低延遲，但部分查詢結果可能不會被使用。</p>
+<h4 id="1140-alpha50">1.14.0-alpha.50</h4>
+<ul>
+<li>改進 OpenVPN 互通性 <strong>1</strong></li>
+<li>改進 OpenConnect 互通性 <strong>2</strong></li>
+<li>新增 Fortinet 主機檢查支援 <strong>3</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>OpenVPN 用戶端及伺服器現已支援靜態密鑰模式、更多舊版加密和摘要算法，以及與 OpenVPN 兼容的證書用途、密鑰用途、擴展密鑰用途和證書設定檔檢查，可與更多現有部署互通。此外還支援更多 OpenVPN 選項，用於隧道尋址、MSS 計算、重放視窗、計時器和 TLS 重新協商。新增的 <a href="/zh-HK/docs/configuration/dns/server/openvpn/">OpenVPN DNS 伺服器</a>既可使用 OpenVPN 伺服器推送的新版 DNS 選項，也可使用舊版選項，sing-box 伺服器也可推送這兩種選項。</p>
+<p><strong>2</strong>:</p>
+<p>OpenConnect 用戶端現支援沿用現有認證會話、OIDC Bearer 認證、更多平台和 AnyConnect 流動裝置身分欄位、AnyConnect 壓縮，以及對 MTU、DPD 和重新連線時間、TCP 保活、TLS 信任和證書固定的控制。新增的 <a href="/zh-HK/docs/configuration/dns/server/openconnect/">OpenConnect DNS 伺服器</a>可使用伺服器推送的分割 DNS 解析器，也可在啟用相應選項後使用推送的通用解析器。</p>
+<p><strong>3</strong>:</p>
+<p><a href="/zh-HK/docs/configuration/endpoint/openconnect/">OpenConnect 用戶端</a>端點現可透過新增的 <a href="/zh-HK/docs/configuration/endpoint/openconnect/#fortinet_host_check"><code>fortinet_host_check</code></a> 選項提交 Fortinet 主機檢查結果。</p>
+<h4 id="1140-alpha48">1.14.0-alpha.48</h4>
+<ul>
+<li>AnyConnect 新增單點登入支援 <strong>1</strong></li>
+<li><a href="/zh-HK/docs/clients/desktop/">桌面用戶端應用程式</a>新增 Linux 支援 <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/zh-HK/docs/configuration/endpoint/openconnect/">OpenConnect 用戶端</a>端點現已支援透過 sing-box 圖形介面用戶端對 Cisco AnyConnect 伺服器進行 SSO（單點登入）認證。</p>
+<p><strong>2</strong>:</p>
+<p>適用於 Linux（x64 / arm64 / armv7l）的 <a href="/zh-HK/docs/clients/desktop/">sing-box for Desktop</a> 用戶端現可從 <a href="https://github.com/SagerNet/sing-box/releases">GitHub Releases</a> 下載。</p>
+<h4 id="1140-alpha47">1.14.0-alpha.47</h4>
+<ul>
+<li>新增 OpenVPN 用戶端及伺服器支援 <strong>1</strong></li>
+<li>新增 OpenConnect 用戶端支援 <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/endpoint/openvpn-client/">OpenVPN 用戶端</a>及 <a href="/zh-HK/docs/configuration/endpoint/openvpn-server/">OpenVPN 伺服器</a>端點兼容標準 OpenVPN 用戶端及伺服器。可透過 sing-box 圖形介面用戶端及 <a href="https://github.com/SagerNet/sing-box-dashboard">Dashboard</a> 進行互動式用戶端認證。</p>
+<p><strong>2</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/endpoint/openconnect/">OpenConnect 用戶端</a>端點支援 Cisco AnyConnect、GlobalProtect、Fortinet、F5、Pulse Connect Secure 和 Juniper Network Connect VPN 伺服器。可透過 sing-box 圖形介面用戶端及 <a href="https://github.com/SagerNet/sing-box-dashboard">Dashboard</a> 進行互動式認證。</p>
+<h4 id="1140-alpha46">1.14.0-alpha.46</h4>
+<ul>
+<li>規則集現支援多個標籤 <strong>1</strong></li>
+<li>新增 UDP NAT 選項 <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>規則集的 <a href="/zh-HK/docs/configuration/rule-set/#tag"><code>tag</code></a> 欄位現接受標籤列表，可一次性定義多個共用其他選項的規則集。<code>path</code> 或 <code>url</code> 中的 <code>{tag}</code> 佔位符會替換為對應的標籤。</p>
+<p><strong>2</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/shared/udp-nat/">UDP NAT</a> 欄位 <a href="/zh-HK/docs/configuration/shared/udp-nat/#udp_mapping"><code>udp_mapping</code></a>、<a href="/zh-HK/docs/configuration/shared/udp-nat/#udp_filtering"><code>udp_filtering</code></a> 和 <a href="/zh-HK/docs/configuration/shared/udp-nat/#udp_nat_max"><code>udp_nat_max</code></a> 可為 TUN 和 TProxy 入站以及 WireGuard 端點設定 NAT 映射和過濾行為，以及 UDP NAT 會話數上限。</p>
+<h4 id="1140-alpha45">1.14.0-alpha.45</h4>
+<ul>
+<li>改進 Windows 用戶端應用程式 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/zh-HK/docs/clients/desktop/">Windows 用戶端</a>現內置更新程式，支援透過 Windows 原生共享功能分享 sing-box 設定檔和 JSON 檔案，並修正了 Tailscale SSH 終端。圖形介面用戶端中的 <a href="/zh-HK/docs/configuration/endpoint/tailscale/#ssh_server">Tailscale SSH 伺服器</a>現可為任意本機用戶開啟會話，命令列用戶端仍僅限於執行 sing-box 的用戶。此外，預設會拒絕使用與網絡無關權限的設定，可啟用不安全模式允許此類設定。</p>
+<h4 id="1140-alpha44">1.14.0-alpha.44</h4>
+<ul>
+<li>推出<a href="/zh-HK/docs/clients/desktop/">全新的 Windows 用戶端應用程式</a> <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>全新的 <a href="/zh-HK/docs/clients/desktop/">Windows 用戶端</a>提供與其他標準 sing-box 圖形介面用戶端一致的體驗，支援 Windows 10 及以上版本（x64 / x86 / arm64），安裝程式可從 <a href="https://github.com/SagerNet/sing-box/releases">GitHub Releases</a> 下載（<code>SFW-&lt;version&gt;-&lt;architecture&gt;.exe</code>）。</p>
+<h4 id="1140-alpha43">1.14.0-alpha.43</h4>
+<ul>
+<li>新增網絡命名空間支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/network-namespace/"><code>network_namespaces</code></a> 選項為入站和出站定義 Linux 網絡命名空間。可透過 TUN 新增的 <a href="/zh-HK/docs/configuration/inbound/tun/#netns"><code>netns</code></a> 欄位以及<a href="/zh-HK/docs/configuration/shared/listen/#netns">監聽</a>及<a href="/zh-HK/docs/configuration/shared/dial/#netns">撥號</a>中現有的 <code>netns</code> 欄位按標籤引用。</p>
+<p><a href="/zh-HK/docs/configuration/network-namespace/unshare/"><code>unshare</code></a> 類型可在啟動時建立命名空間，不需要 root 權限。以普通用戶身分執行的 sing-box 可在命名空間中提供 TUN（包括 <code>auto_route</code> 和 <code>auto_redirect</code>），可透過 <code>nsenter</code> 進入該命名空間。</p>
+<h4 id="1140-alpha42">1.14.0-alpha.42</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-alpha41">1.14.0-alpha.41</h4>
+<ul>
+<li>Windows 新增 bridge 支援 <strong>1</strong></li>
+<li>bridge 新增 <code>preferred_by</code> 支援 <strong>2</strong></li>
+<li>Hysteria2 Realm 新增 IP 版本限制 <strong>3</strong></li>
+<li>Hysteria2 Realm 新增連接埠映射功能 <strong>4</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Windows 現支援 <a href="/zh-HK/docs/configuration/outbound/bridge/"><code>bridge</code></a> 出站，透過 WinDivert 實現，需要管理員權限。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/zh-HK/docs/configuration/outbound/bridge/"><code>bridge</code></a> 出站現可與 <a href="/zh-HK/docs/configuration/route/rule/#preferred_by"><code>preferred_by</code></a> 路由規則項配合使用。建議在 <code>route</code> 規則中使用 <code>preferred_by</code> 作為前置條件。它僅在<a href="/zh-HK/docs/configuration/shared/pre-match/">預先匹配</a>階段匹配，並會排除無法路由的本機地址。</p>
+<p><strong>3</strong>:</p>
+<p>新增的入站和出站欄位 <a href="/zh-HK/docs/configuration/outbound/hysteria2/#realmip_version"><code>realm.ip_version</code></a> 可將 Realm 連線（包括 STUN、打洞及由此建立的 QUIC 路徑）限制為單一 IP 版本。</p>
+<p><strong>4</strong>:</p>
+<p>新增的入站和出站欄位 <a href="/zh-HK/docs/configuration/outbound/hysteria2/#realmport_mapping"><code>realm.port_mapping</code></a> 可透過 UPnP 或 NAT-PMP 在本地閘道上維持 UDP 連接埠映射，從而提高在支援此功能的閘道後打洞的可靠性。</p>
+<h4 id="1140-alpha40">1.14.0-alpha.40</h4>
+<ul>
+<li>新增 bridge 出站 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新增的 <code>bridge</code> 出站相當於三層的 <code>direct</code>，可將來自 TUN 或其他三層端點的三層流量（TCP、UDP 和 ICMP）直接從網絡介面轉發出去，不需要從三層轉換到四層。此功能需要特權，支援 Linux、macOS、已取得 root 權限的 Android 和已越獄的 iOS。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/outbound/bridge/">Bridge</a>。</p>
+<h4 id="1140-alpha39">1.14.0-alpha.39</h4>
+<ul>
+<li>新增三層轉發支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>在 sing-box 1.13.0 引入的 ICMP 代理支援基礎上，來自三層入站（TUN、WireGuard 和 Tailscale）的 TCP 和 UDP 流量現在可以直接在三層轉發到 WireGuard 和 Tailscale 端點，不需要從三層轉換到四層。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/pre-match/">預先匹配</a>。</p>
+<h4 id="1140-alpha38">1.14.0-alpha.38</h4>
+<ul>
+<li>新增 Snell 協定支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Surge 認為不公開源碼並限制傳播可以保持 <a href="https://kb.nssurge.com/surge-knowledge-base/release-notes/snell">Snell</a> 的隱蔽性，但到了 2026 年，這已不可能。考慮到 Snell 仍具備其他隨機流量協定所沒有的優勢，例如保留完整 TCP 語義的多工和多樣的流量特徵，我們選擇<a href="https://github.com/SagerNet/sing-snell">用 Go 實現 Snell</a>，以免重複開發。除 v5 的 QUIC 代理外，所有功能均已實現，行為盡可能與官方實現一致，性能至少與之持平。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/snell/">Snell 入站</a>及 <a href="/zh-HK/docs/configuration/outbound/snell/">Snell 出站</a>。</p>
+<h4 id="11314">1.13.14</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-alpha33">1.14.0-alpha.33</h4>
+<ul>
+<li>新增 iOS 越獄版本 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>iOS 版 <a href="/zh-HK/docs/clients/apple/">sing-box for Apple</a> 用戶端新增越獄版本，適用於採用 rootless 越獄的 iOS 15.0 及以上版本，透過 <a href="https://github.com/SagerNet/sing-box/releases">GitHub Releases</a> 以 <code>.deb</code> 套件（<code>SFI-iphoneos-arm64.deb</code>）形式發佈。相較於 App Store 和 TestFlight 版本，越獄版可在裝置上執行 <a href="/zh-HK/docs/configuration/endpoint/tailscale/#ssh_server">Tailscale SSH 伺服器</a>，並在路由和 DNS 規則中支援<a href="/zh-HK/docs/configuration/route/rule/#process_name">程序匹配</a>（<code>process_name</code>、<code>process_path</code>、<code>user</code> 等）。</p>
+<h4 id="1140-alpha32">1.14.0-alpha.32</h4>
+<ul>
+<li>API 服務新增 Dashboard 支援 <strong>1</strong></li>
+<li>新增 USB/IP 服務 <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/zh-HK/docs/configuration/service/api/">sing-box API 服務</a>現可下載、更新 <a href="https://github.com/SagerNet/sing-box-dashboard">sing-box-dashboard</a>，並直接透過其監聽連接埠提供存取。可透過新增的 <a href="/zh-HK/docs/configuration/service/api/#dashboard"><code>dashboard</code></a> 選項進行設定。</p>
+<p><strong>2</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/service/usbip-server/">USB/IP 伺服器</a>及 <a href="/zh-HK/docs/configuration/service/usbip-client/">USB/IP 用戶端</a>服務透過 <a href="https://usbip.sourceforge.net/">USB/IP</a> 協定匯出和匯入 USB 裝置。它們基於 <a href="https://github.com/SagerNet/sing-usbip">sing-usbip</a> 建構，在保持與標準 USB/IP 互通性的同時支援熱插拔。要匯出設定中指定的本機裝置（<code>provider: default</code>），需在 Linux、Windows 或 macOS 上以提升的權限執行 CLI（macOS 還需使用啟用 CGO 的建構並關閉系統完整性保護）。使用 <code>provider: dynamic</code> 時，裝置由 macOS 和 Android 圖形介面用戶端或 <a href="https://github.com/SagerNet/sing-box-dashboard">sing-box Dashboard</a> 在執行時透過 API 服務提供。</p>
+<h4 id="1140-alpha31">1.14.0-alpha.31</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-alpha30">1.14.0-alpha.30</h4>
+<ul>
+<li>推出 sing-box API 服務 <strong>1</strong></li>
+<li>Apple 和 Android 用戶端推出遠端控制功能 <strong>2</strong></li>
+<li>推出 sing-box Dashboard <strong>3</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/service/api/">sing-box API 服務</a>是一個 gRPC 伺服器，可用於觀察和控制正在執行的 sing-box 實例。它提供與圖形介面用戶端在本機使用的相同介面，包括服務狀態、日誌、出站群組（選擇和 URL 測試）、Clash 模式、連線追蹤，以及網絡質素測試、STUN 測試和 Tailscale 操作等工具。</p>
+<p><strong>2</strong>:</p>
+<p>Apple 平台和 Android 的圖形介面用戶端現可控制執行 API 服務的遠端 sing-box 實例。在設定中管理遠端伺服器（URL 和密鑰）後，即可在儀表板、日誌、連線、分組和工具頁面切換本機服務和遠端實例。</p>
+<p><strong>3</strong>:</p>
+<p><a href="https://github.com/SagerNet/sing-box-dashboard">sing-box Dashboard</a> 是為 API 服務新開發的 Web 用戶端，使用體驗與圖形介面用戶端基本一致。公共實例位於 <a href="http://sing-box-dashboard.sagernet.org">http://sing-box-dashboard.sagernet.org</a> （快捷連結為 dash.sing-box.app）。</p>
+<h4 id="1140-alpha29">1.14.0-alpha.29</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="11313">1.13.13</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-alpha27">1.14.0-alpha.27</h4>
+<ul>
+<li>新增 Tailscale SSH 伺服器 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/zh-HK/docs/configuration/endpoint/tailscale/#ssh_server">Tailscale</a> 端點新增 <a href="/zh-HK/docs/configuration/endpoint/tailscale/#ssh_server"><code>ssh_server</code></a> 欄位，可在 tailnet 的 22 連接埠執行 Tailscale SSH 伺服器。存取權限由 Tailscale 管理控制台中的 SSH ACL 控制，每個連線都會映射到一個本機用戶（具體行為因平台而異，暫不支援 iOS 和 tvOS）。該欄位可設為 <code>true</code>（等同於 <code>{ &quot;enabled&quot;: true }</code>），也可設為物件，額外設定 <a href="/zh-HK/docs/configuration/endpoint/tailscale/#ssh_serverdisable_pty"><code>disable_pty</code></a>、<a href="/zh-HK/docs/configuration/endpoint/tailscale/#ssh_serverdisable_sftp"><code>disable_sftp</code></a> 和 <a href="/zh-HK/docs/configuration/endpoint/tailscale/#ssh_serverdisable_forwarding"><code>disable_forwarding</code></a>。</p>
+<h4 id="1140-alpha26">1.14.0-alpha.26</h4>
+<ul>
+<li>Hysteria2 新增 gecko 混淆 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/zh-HK/docs/configuration/inbound/hysteria2/#obfstype">Hysteria2 入站</a>及<a href="/zh-HK/docs/configuration/outbound/hysteria2/#obfstype">出站</a>在現有 <code>salamander</code> 之外新增 QUIC 流量混淆類型 <code>gecko</code>。Gecko 支援設定 <a href="/zh-HK/docs/configuration/inbound/hysteria2/#obfsmin_packet_size"><code>min_packet_size</code></a>（預設 512）和 <a href="/zh-HK/docs/configuration/inbound/hysteria2/#obfsmax_packet_size"><code>max_packet_size</code></a>（預設 1200）欄位。</p>
+<h4 id="1140-alpha25">1.14.0-alpha.25</h4>
+<ul>
+<li>撤銷對 Tailscale 端點撥號欄位的棄用決定，並移除 <code>control_http_client</code> <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>移除 <code>1.14.0-alpha.13</code> 中為 <a href="/zh-HK/docs/configuration/endpoint/tailscale/">Tailscale</a> 端點引入的 <code>control_http_client</code> 欄位，並撤銷對<a href="/zh-HK/docs/configuration/endpoint/tailscale/#%E6%92%A5%E8%99%9F%E6%AC%84%E4%BD%8D">撥號欄位</a>的棄用決定。</p>
+<h4 id="11312">1.13.12</h4>
+<ul>
+<li>將 naiveproxy 更新至 v148.0.7778.96-1</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-alpha22">1.14.0-alpha.22</h4>
+<ul>
+<li>新增 Hysteria Realm 服務和 Hysteria2 NAT 穿透支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/service/hysteria-realm/">Hysteria Realm 服務</a>為 Hysteria2 NAT 穿透提供會合服務。位於 NAT 後的 Hysteria2 伺服器透過新增的入站欄位 <a href="/zh-HK/docs/configuration/inbound/hysteria2/#realm"><code>realm</code></a> 向 Realm 註冊，用戶端透過新增的出站欄位 <a href="/zh-HK/docs/configuration/outbound/hysteria2/#realm"><code>realm</code></a> 經由 Realm 連線至伺服器。</p>
+<h4 id="1140-alpha21">1.14.0-alpha.21</h4>
+<ul>
+<li>允許自訂 TUN DNS 模式，預設劫持介面 DNS <strong>1</strong></li>
+<li>新增 mDNS DNS 伺服器 <strong>2</strong></li>
+<li>新增 DNS 規則項 <code>preferred_by</code> <strong>3</strong></li>
+<li>本機 DNS 伺服器新增基於鄰居資訊的主機名稱解析功能 <strong>4</strong></li>
+<li>將 NaiveProxy 更新至 148.0.7778.96-1</li>
+<li>新增更多 TLS 偽裝方法和路由規則動作支援 <strong>5</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>TUN 入站新增 <a href="/zh-HK/docs/configuration/inbound/tun/#dns_mode"><code>dns_mode</code></a> 和 <a href="/zh-HK/docs/configuration/inbound/tun/#dns_address"><code>dns_address</code></a>。預設的 <code>hijack</code> 模式現在會設定平台原生的介面 DNS（Linux 上使用 <code>systemd-resolved</code>，Windows 和 Apple 平台上按介面設定 DNS），並在平台層面劫持 DNS。Linux 上使用 <code>iproute2</code> 規則，啟用 <code>auto_redirect</code> 時使用 nftables DNAT。Windows 上啟用 <code>strict_route</code> 時使用 WFP 過濾器。</p>
+<p><strong>2</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/dns/server/mdns/">mDNS DNS 伺服器</a>透過多播在本地網絡上傳送查詢。預設的<a href="/zh-HK/docs/configuration/dns/server/local/">本機 DNS 伺服器</a>現在也可解析 <code>*.local.</code> 和 IPv4/IPv6 鏈路本地地址的反向解析區域。</p>
+<p><strong>3</strong>:</p>
+<p>新增的 <a href="/zh-HK/docs/configuration/dns/rule/#preferred_by"><code>preferred_by</code></a> DNS 規則項用於匹配所列 DNS 伺服器優先解析的域名。支援的伺服器類型有 <code>hosts</code>、<code>local</code>、<code>mdns</code>、<code>tailscale</code> 和 <code>resolved</code>。<a href="/zh-HK/docs/configuration/dns/server/tailscale/">Tailscale</a>、<a href="/zh-HK/docs/configuration/dns/server/hosts/">Hosts</a> 和 <a href="/zh-HK/docs/configuration/dns/server/resolved/">Resolved</a> 示例頁面已更新，使用該規則項取代原先的 <code>evaluate</code> + <code>ip_accept_any</code> + <code>respond</code> 組合。</p>
+<p><strong>4</strong>:</p>
+<p>本機 DNS 伺服器新增 <a href="/zh-HK/docs/configuration/dns/server/local/#neighbor_domain"><code>neighbor_domain</code></a> 選項。對於所列後綴（均以 <code>.</code> 開頭，例如 <code>[&quot;.&quot;, &quot;.lan&quot;]</code>）下的單標籤主機名稱，其 A/AAAA 查詢將由<a href="/zh-HK/docs/configuration/shared/neighbor/">鄰居解析器</a>回答，不再傳送至上游。</p>
+<p><strong>5</strong>:</p>
+<p>新增 <code>wrong-ack</code>、<code>wrong-md5</code> 和 <code>wrong-timestamp</code> <a href="/zh-HK/docs/configuration/shared/tls/#spoof_method">偽裝方法</a>，並在路由規則動作中新增 <a href="/zh-HK/docs/configuration/route/rule_action/#tls_spoof"><code>tls_spoof</code></a> 和 <a href="/zh-HK/docs/configuration/route/rule_action/#tls_spoof_method"><code>tls_spoof_method</code></a>，不需要設定出站 TLS 即可按規則啟用 TLS 偽裝。</p>
+<h4 id="1140-alpha20">1.14.0-alpha.20</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-alpha19">1.14.0-alpha.19</h4>
+<ul>
+<li>格式化時保留註解</li>
+<li>SSH 出站新增加密算法、MAC 和密鑰交換算法選項 <strong>1</strong></li>
+<li>新增 DNS 查詢逾時選項 <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/outbound/ssh/#cipher">SSH</a>。</p>
+<p><strong>2</strong>:</p>
+<p>新增 <a href="/zh-HK/docs/configuration/dns/#timeout"><code>dns.timeout</code></a>，可透過 <a href="/zh-HK/docs/configuration/dns/rule_action/#timeout">DNS 規則動作</a>及 <a href="/zh-HK/docs/configuration/route/rule_action/#timeout"><code>resolve</code> 路由規則動作</a>針對單次查詢覆蓋該值。此外，<a href="/zh-HK/docs/configuration/shared/dial/#domain_resolver"><code>domain_resolver</code></a> 新增 <code>timeout</code> 欄位。</p>
+<h4 id="1140-alpha18">1.14.0-alpha.18</h4>
+<ul>
+<li>新增 Windows TLS 引擎 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>出站 TLS 的 <a href="/zh-HK/docs/configuration/shared/tls/#engine"><code>engine</code></a> 新增 <code>windows</code> 選項值，可透過 SSPI 使用 Schannel 進行 TLS 握手。僅適用於 Windows 內部版本 17763 或更高版本（Windows 10 版本 1809、Windows Server 2019 或更高版本）。只有 Windows 11、Windows Server 2022 及更高版本支援協商 TLS 1.3。</p>
+<h4 id="11311">1.13.11</h4>
+<ul>
+<li>修正 1.13.9 引入的程序查找失敗問題</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-alpha16">1.14.0-alpha.16</h4>
+<ul>
+<li>ACME 新增用於 IP 地址證書的設定檔支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/certificate-provider/acme/#profile">ACME 證書提供者</a>。</p>
+<h4 id="11310">1.13.10</h4>
+<ul>
+<li>修正 1.13.9 引入的程序查找失敗問題</li>
+</ul>
+<h4 id="1140-alpha15">1.14.0-alpha.15</h4>
+<ul>
+<li>Tailscale DNS 新增搜尋域名支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/dns/server/tailscale/#accept_search_domain">Tailscale DNS 伺服器</a>。</p>
+<h4 id="1139">1.13.9</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-alpha13">1.14.0-alpha.13</h4>
+<ul>
+<li>統一 HTTP 用戶端 <strong>1</strong></li>
+<li>新增 Apple HTTP 和 TLS 引擎 <strong>2</strong></li>
+<li>統一 HTTP/2 和 QUIC 參數 <strong>3</strong></li>
+<li>新增 TLS 偽裝功能 <strong>4</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新增的頂層選項 <a href="/zh-HK/docs/configuration/shared/http-client/"><code>http_clients</code></a> 可定義可重用的 HTTP 用戶端，包括引擎、版本、撥號器、TLS、HTTP/2 和 QUIC 參數。發起出站 HTTP 請求的組件（遠端規則集、ACME 和 Cloudflare Origin CA 證書提供者、DERP 的 <code>verify_client_url</code> 和 Tailscale 的 <code>control_http_client</code>）現可使用內嵌 HTTP 用戶端物件或 <code>http_clients</code> 條目的標籤，取代原先各組件內嵌的撥號和 TLS 欄位。</p>
+<p><a href="/zh-HK/docs/configuration/route/#default_http_client"><code>route.default_http_client</code></a> 用於選擇遠端規則集的預設 HTTP 用戶端，留空時使用 <code>http_clients</code> 中的首個條目。舊版回退行為（<code>http_clients</code> 完全為空時使用預設出站）已棄用，將與遠端規則集的舊版 <code>download_detour</code> 選項和 Tailscale 端點的舊版撥號器欄位一同在 sing-box 1.16.0 中移除。</p>
+<p><strong>2</strong>:</p>
+<p>Apple 平台在以下兩處分別提供了新的 <code>apple</code> 引擎。</p>
+<ul>
+<li><a href="/zh-HK/docs/configuration/shared/http-client/#engine">HTTP 用戶端的 <code>engine</code></a> 透過 <code>NSURLSession</code> 傳送 HTTP 請求。</li>
+<li>出站 TLS 的 <a href="/zh-HK/docs/configuration/shared/tls/#engine"><code>engine</code></a> 透過 <code>Network.framework</code> 為直連 TCP TLS 用戶端連線執行 TLS 握手。</li>
+</ul>
+<p>兩種引擎都有平台限制，詳見對應欄位的文件。</p>
+<p><strong>3</strong>:</p>
+<p>基於 QUIC 的出站（<a href="/zh-HK/docs/configuration/outbound/hysteria/">Hysteria</a>、<a href="/zh-HK/docs/configuration/outbound/hysteria2/">Hysteria2</a>、<a href="/zh-HK/docs/configuration/outbound/tuic/">TUIC</a>）和使用 HTTP/2 或 HTTP/3 的 HTTP 用戶端現在共用 <a href="/zh-HK/docs/configuration/shared/http2/">HTTP/2</a> 和 <a href="/zh-HK/docs/configuration/shared/quic/">QUIC</a> 參數（<code>idle_timeout</code>、<code>keep_alive_period</code>、<code>stream_receive_window</code>、<code>connection_receive_window</code>、<code>max_concurrent_streams</code>、<code>initial_packet_size</code>、<code>disable_path_mtu_discovery</code>）。</p>
+<p>因此，Hysteria v1 的調優欄位 <code>recv_window_conn</code>、<code>recv_window</code>、<code>recv_window_client</code>、<code>max_conn_client</code> 和 <code>disable_mtu_discovery</code> 已棄用，將在 sing-box 1.16.0 中移除。</p>
+<p><strong>4</strong>:</p>
+<p>出站 TLS 新增 <a href="/zh-HK/docs/configuration/shared/tls/#spoof"><code>spoof</code></a> 和 <a href="/zh-HK/docs/configuration/shared/tls/#spoof_method"><code>spoof_method</code></a> 欄位。啟用後，會在真實握手之前傳送一條攜帶允許列表內 SNI 的偽造 ClientHello，以誤導按 SNI 過濾流量的中間裝置。在 Linux 和 macOS 上需要 <code>CAP_NET_RAW</code> + <code>CAP_NET_ADMIN</code> 或 root 權限，在 Windows 上需要管理員權限（不支援 ARM64）。不允許將 IP 地址常值用作伺服器名稱。</p>
+<h4 id="1140-alpha12">1.14.0-alpha.12</h4>
+<ul>
+<li>修正 FakeIP DNS 伺服器在未設定相應地址類型時未傳回 SUCCESS 的問題</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1138">1.13.8</h4>
+<ul>
+<li>將 naiveproxy 更新至 v147.0.7727.49-1</li>
+<li>修正 FakeIP DNS 伺服器在未設定相應地址類型時未傳回 SUCCESS 的問題</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-alpha11">1.14.0-alpha.11</h4>
+<ul>
+<li>新增樂觀 DNS 快取 <strong>1</strong></li>
+<li>將 NaiveProxy 更新至 147.0.7727.49</li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>樂觀 DNS 快取會立即傳回已過期的快取回應，同時在背景重新整理，從而降低重複查詢的尾端延遲。可透過 DNS 選項 <a href="/zh-HK/docs/configuration/dns/#optimistic"><code>optimistic</code></a> 啟用，並透過新增的快取檔案選項 <a href="/zh-HK/docs/configuration/experimental/cache-file/#store_dns"><code>store_dns</code></a> 在重新啟動後保留快取。DNS 規則動作和 <code>resolve</code> 路由規則動作還提供了可針對單次查詢設定的 <a href="/zh-HK/docs/configuration/dns/rule_action/#disable_optimistic_cache"><code>disable_optimistic_cache</code></a> 欄位。</p>
+<p>因此，DNS 選項 <code>independent_cache</code> 和快取檔案選項 <code>store_rdrc</code>（由 <code>store_dns</code> 取代）已棄用，均將在 sing-box 1.16.0 中移除。參閱<a href="/zh-HK/docs/migration/#遷移-independent-dns-cache">遷移指南</a>。</p>
+<h4 id="1140-alpha10">1.14.0-alpha.10</h4>
+<ul>
+<li>新增 <code>evaluate</code> DNS 規則動作和回應匹配欄位 <strong>1</strong></li>
+<li><code>ip_version</code> 和 <code>query_type</code> 現在也對內部 DNS 查詢生效 <strong>2</strong></li>
+<li>路由規則、DNS 規則和無頭規則新增 <code>package_name_regex</code> 規則項 <strong>3</strong></li>
+<li>新增 cloudflared 入站 <strong>4</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>回應匹配欄位（<a href="/zh-HK/docs/configuration/dns/rule/#response_rcode"><code>response_rcode</code></a>、<a href="/zh-HK/docs/configuration/dns/rule/#response_answer"><code>response_answer</code></a>、<a href="/zh-HK/docs/configuration/dns/rule/#response_ns"><code>response_ns</code></a> 和 <a href="/zh-HK/docs/configuration/dns/rule/#response_extra"><code>response_extra</code></a>）用於匹配已評估的 DNS 回應。透過新增的 <a href="/zh-HK/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> 欄位啟用這些欄位，回應由此前的 <a href="/zh-HK/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> DNS 規則動作提供。也可透過 <a href="/zh-HK/docs/configuration/dns/rule_action/#respond"><code>respond</code></a> 動作直接傳回已評估的回應。</p>
+<p>因此，DNS 規則中的舊版地址過濾欄位（未設定 <code>match_response</code> 時使用的 <code>ip_cidr</code> 和 <code>ip_is_private</code>）、舊版 DNS 規則動作選項 <code>strategy</code> 和舊版 DNS 規則項 <code>rule_set_ip_cidr_accept_empty</code> 均已棄用，將在 sing-box 1.16.0 中移除。參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB%E5%9C%B0%E5%9D%80%E7%AF%A9%E9%81%B8%E6%AC%84%E4%BD%8D%E5%88%B0%E5%9B%9E%E6%87%89%E5%8C%B9%E9%85%8D">遷移指南</a>。</p>
+<p><strong>2</strong>:</p>
+<p>DNS 規則中的 <code>ip_version</code> 和 <code>query_type</code>，以及所引用規則集中的 <code>query_type</code>，現對每次 DNS 規則評估都生效，包括未指定 DNS 伺服器的內部域名解析所觸發的匹配（例如未設定 <code>server</code> 的 <code>resolve</code> 路由規則動作）。同一份 DNS 設定中不再允許將這些欄位與第 <strong>1</strong> 項中棄用的舊版 DNS 欄位混用，否則將拒絕啟動。參閱<a href="/zh-HK/docs/migration/#dns-%E8%A6%8F%E5%89%87%E4%B8%AD%E7%9A%84-ip_version-%E5%92%8C-query_type-%E8%A1%8C%E7%82%BA%E6%9B%B4%E6%94%B9">遷移指南</a>。</p>
+<p><strong>3</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule/#package_name_regex">路由規則</a>、<a href="/zh-HK/docs/configuration/dns/rule/#package_name_regex">DNS 規則</a>及<a href="/zh-HK/docs/configuration/rule-set/headless-rule/#package_name_regex">無頭規則</a>。</p>
+<p><strong>4</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/cloudflared/">Cloudflared</a>。</p>
+<h4 id="1137">1.13.7</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1136">1.13.6</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-alpha8">1.14.0-alpha.8</h4>
+<ul>
+<li>Hysteria2 新增 BBR 設定檔和連接埠跳躍間隔隨機化 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/hysteria2/#bbr_profile">Hysteria2 入站</a>及 <a href="/zh-HK/docs/configuration/outbound/hysteria2/#bbr_profile">Hysteria2 出站</a>。</p>
+<h4 id="1135">1.13.5</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-alpha7">1.14.0-alpha.7</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1134">1.13.4</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-alpha4">1.14.0-alpha.4</h4>
+<ul>
+<li>將 ACME 支援重構為證書提供者系統 <strong>1</strong></li>
+<li>新增 Cloudflare Origin CA 證書提供者 <strong>2</strong></li>
+<li>新增 Tailscale 證書提供者 <strong>3</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/certificate-provider/">證書提供者</a>及<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB%E5%85%A7%E5%B5%8C-acme-%E5%88%B0%E8%AD%89%E6%9B%B8%E6%8F%90%E4%BE%9B%E8%80%85">遷移指南</a>。</p>
+<p><strong>2</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/certificate-provider/cloudflare-origin-ca/">Cloudflare Origin CA</a>。</p>
+<p><strong>3</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/certificate-provider/tailscale/">Tailscale</a>。</p>
+<h4 id="1133">1.13.3</h4>
+<ul>
+<li>發佈版本新增 OpenWrt 和 Alpine APK 套件 <strong>1</strong></li>
+<li>將支援範圍擴充功能至 macOS 10.13 High Sierra <strong>2</strong></li>
+<li>OCM 服務的 Responses API 新增 WebSocket 支援 <strong>3</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Alpine APK 檔案名稱使用 <code>linux</code> 以區別於使用 <code>openwrt</code> 前綴的 OpenWrt APK。</p>
+<ul>
+<li>OpenWrt: <code>sing-box_{version}_openwrt_{architecture}.apk</code></li>
+<li>Alpine: <code>sing-box_{version}_linux_{architecture}.apk</code></li>
+</ul>
+<p><strong>2</strong>:</p>
+<p>舊版 macOS 二進制檔案（後綴為 <code>-legacy-macos-10.13</code>）現支援 macOS 10.13 High Sierra，使用帶有 <a href="https://github.com/SagerNet/go">SagerNet/go</a> 修補程式的 Go 1.25 建構。</p>
+<p><strong>3</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/service/ocm/">OCM</a>。</p>
+<h4 id="11224">1.12.24</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1140-alpha2">1.14.0-alpha.2</h4>
+<ul>
+<li>發佈版本新增 OpenWrt 和 Alpine APK 套件 <strong>1</strong></li>
+<li>將支援範圍擴充功能至 macOS 10.13 High Sierra <strong>2</strong></li>
+<li>OCM 服務的 Responses API 新增 WebSocket 支援 <strong>3</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Alpine APK 檔案名稱使用 <code>linux</code> 以區別於使用 <code>openwrt</code> 前綴的 OpenWrt APK。</p>
+<ul>
+<li>OpenWrt: <code>sing-box_{version}_openwrt_{architecture}.apk</code></li>
+<li>Alpine: <code>sing-box_{version}_linux_{architecture}.apk</code></li>
+</ul>
+<p><strong>2</strong>:</p>
+<p>舊版 macOS 二進制檔案（後綴為 <code>-legacy-macos-10.13</code>）現支援 macOS 10.13 High Sierra，使用帶有 <a href="https://github.com/SagerNet/go">SagerNet/go</a> 修補程式的 Go 1.25 建構。</p>
+<p><strong>3</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/service/ocm/">OCM</a>。</p>
+<h4 id="1140-alpha1">1.14.0-alpha.1</h4>
+<ul>
+<li>新增 <code>source_mac_address</code> 和 <code>source_hostname</code> 規則項 <strong>1</strong></li>
+<li>TUN 新增 <code>include_mac_address</code> 和 <code>exclude_mac_address</code> 選項 <strong>2</strong></li>
+<li>將 NaiveProxy 更新至 145.0.7632.159 <strong>3</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新增規則項，可透過鄰居解析按 MAC 地址和主機名稱匹配區域網絡裝置。支援 Linux、macOS，以及 Android 和 macOS 上的圖形介面用戶端。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule/#source_mac_address">路由規則</a>、<a href="/zh-HK/docs/configuration/dns/rule/#source_mac_address">DNS 規則</a>及<a href="/zh-HK/docs/configuration/shared/neighbor/">鄰居解析</a>。</p>
+<p><strong>2</strong>:</p>
+<p>可按 MAC 地址限定哪些裝置使用 TUN 路由，或將指定裝置排除在外。只支援同時啟用 <code>auto_route</code> 和 <code>auto_redirect</code> 的 Linux 系統。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tun/#include_mac_address">TUN</a>。</p>
+<p><strong>3</strong>:</p>
+<p>本次更新由 Project S 維護，更新的是 Chromium 程式碼庫，並非 NaiveProxy 官方更新。</p>
+<h4 id="1132">1.13.2</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1131">1.13.1</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="11214">1.12.14</h4>
+<ul>
+<li>將修正移植至舊版分支</li>
+</ul>
+<h4 id="1130">1.13.0</h4>
+<p>自 1.12 以來的重要變更</p>
+<ul>
+<li>新增 NaiveProxy 出站 <strong>1</strong></li>
+<li><code>auto_redirect</code> 新增預先匹配支援 <strong>2</strong></li>
+<li>改進 <code>auto_redirect</code> <strong>3</strong></li>
+<li>新增 Chrome 根證書程式庫選項 <strong>4</strong></li>
+<li>為 ACME DNS-01 驗證提供者新增選項 <strong>5</strong></li>
+<li>Linux 和 Windows 新增 Wi-Fi 狀態支援 <strong>6</strong></li>
+<li>TLS 選項新增曲線偏好、公鑰 SHA-256 固定、雙向 TLS（mTLS）和 ECH <code>query_server_name</code> <strong>7</strong></li>
+<li>新增 kTLS 支援 <strong>8</strong></li>
+<li>新增 ICMP 回顯（ping）代理支援 <strong>9</strong></li>
+<li>新增 <code>interface_address</code>、<code>network_interface_address</code> 和 <code>default_interface_address</code> 規則項 <strong>10</strong></li>
+<li>新增路由規則項 <code>preferred_by</code> <strong>11</strong></li>
+<li>改進 <code>local</code> DNS 伺服器 <strong>12</strong></li>
+<li>監聽和撥號欄位新增 <code>disable_tcp_keep_alive</code>、<code>tcp_keep_alive</code> 和 <code>tcp_keep_alive_interval</code> 選項 <strong>13</strong></li>
+<li>撥號欄位新增 <code>bind_address_no_port</code> 選項 <strong>14</strong></li>
+<li>Tailscale 端點新增系統介面、中繼伺服器和標籤通告選項 <strong>15</strong></li>
+<li>新增 Claude Code Multiplexer 服務 <strong>16</strong></li>
+<li>新增 OpenAI Codex Multiplexer 服務 <strong>17</strong></li>
+<li>重構 Apple 和 Android 用戶端的圖形介面</li>
+<li>Apple 和 Android 用戶端現支援透過 <a href="https://github.com/qifi-dev/qrs">QRS</a> 共享設定</li>
+<li>Android 現支援透過 Xposed 防止 VPN 被偵測</li>
+<li>停止支援 go1.23 <strong>18</strong></li>
+<li>停止支援 Android 5.0 <strong>19</strong></li>
+<li>將 uTLS 更新至 v1.8.2 <strong>20</strong></li>
+<li>將 quic-go 更新至 v0.59.0</li>
+<li>將 gVisor 更新至 v20250811</li>
+<li>將 Tailscale 更新至 v1.92.4</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>NaiveProxy 出站現支援 QUIC、ECH、UDP over TCP 和可設定的 QUIC 擠塞控制。</p>
+<p>僅適用於 Apple 平台、Android、Windows 和部分 Linux 架構。每個 Windows 發行版均包含 <code>libcronet.dll</code>，請確保該檔案與 <code>sing-box.exe</code> 位於相同目錄，或放在 <code>PATH</code> 列出的目錄中。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/outbound/naive/">NaiveProxy 出站</a>。</p>
+<p><strong>2</strong>:</p>
+<p><code>auto_redirect</code> 現允許根據路由規則讓連線繞過 sing-box。</p>
+<p>為此新增了規則動作 <code>bypass</code>。在預先匹配階段命中該動作時，連線會繞過 sing-box 直接建立。</p>
+<p>此功能僅適用於啟用了 <code>auto_redirect</code> 的 Linux 系統。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/pre-match/">預先匹配</a>及<a href="/zh-HK/docs/configuration/route/rule_action/#bypass">規則動作</a>。</p>
+<p><strong>3</strong>:</p>
+<p>為解決兼容性問題，<code>auto_redirect</code> 現在預設拒絕 MPTCP 連線。可透過新增的 <code>exclude_mptcp</code> 選項改為讓這些連線繞過 sing-box。</p>
+<p>新增一條在系統預設規則（32766: main、32767: default）之後檢查的 iproute2 回退規則，確保在系統路由表中找不到路由時，將流量路由至 sing-box 路由表。可透過 <code>auto_redirect_iproute2_fallback_rule_index</code> 自訂規則索引（預設為 32768）。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tun/#exclude_mptcp">TUN</a>。</p>
+<p><strong>4</strong>:</p>
+<p>在 <code>mozilla</code> 之外新增證書程式庫選項 <code>chrome</code>。兩個證書程式庫均會過濾掉位於中國的 CA 的證書。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/certificate/#store">證書</a>。</p>
+<p><strong>5</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/dns01_challenge/">DNS-01 驗證</a>。</p>
+<p><strong>6</strong>:</p>
+<p>sing-box 現可在 Linux 和 Windows 上監控 Wi-Fi 狀態，從而支援基於 <code>wifi_ssid</code> 和 <code>wifi_bssid</code> 的路由規則。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/wifi-state/">Wi-Fi 狀態</a>。</p>
+<p><strong>7</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/tls/">TLS</a>。</p>
+<p><strong>8</strong>:</p>
+<p>為 TLS 入站新增 <code>kernel_tx</code> 和 <code>kernel_rx</code> 選項。在 Linux 5.1 及以上版本使用 TLS 1.3 時，可透過 <code>splice(2)</code> 將 TLS 處理卸載到核心。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/tls/">TLS</a>。</p>
+<p><strong>9</strong>:</p>
+<p>sing-box 現可代理 ICMP 回顯（ping）請求。路由規則新增 <code>icmp</code> 網絡類型。支援從 TUN、WireGuard 和 Tailscale 入站轉發至 Direct、WireGuard 和 Tailscale 出站。<code>reject</code> 動作也可以回覆 ICMP 回顯請求。</p>
+<p><strong>10</strong>:</p>
+<p>新增按介面 IP 地址匹配的規則項，可用於路由規則、DNS 規則和規則集。</p>
+<p><strong>11</strong>:</p>
+<p>匹配出站的首選路由。對於 Tailscale，匹配 MagicDNS 域名和對等節點允許的 IP 地址。對於 WireGuard，匹配對等節點允許的 IP 地址。</p>
+<p><strong>12</strong>:</p>
+<p><code>local</code> DNS 伺服器現使用平台原生解析方式，在 Apple 平台上使用 <code>getaddrinfo</code>/libresolv，在 Linux 上使用 systemd-resolved DBus。可透過新增的 <code>prefer_go</code> 選項停用此行為。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/dns/server/local/">本機 DNS</a>。</p>
+<p><strong>13</strong>:</p>
+<p>TCP 保活的預設初始等待時間已從 10 分鐘縮短至 5 分鐘。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/dial/#tcp_keep_alive">撥號欄位</a>。</p>
+<p><strong>14</strong>:</p>
+<p>明確綁定來源地址時，新增對 Linux 通訊端選項 <code>IP_BIND_ADDRESS_NO_PORT</code> 的支援。</p>
+<p>這樣可以讓多條連線重用同一個來源連接埠，提高同時有大量代理連線時的擴展性。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/dial/#bind_address_no_port">撥號欄位</a>。</p>
+<p><strong>15</strong>:</p>
+<p>Tailscale 端點現可建立系統 TUN 介面，直接處理流量。新增 <code>relay_server_port</code> 和 <code>relay_server_static_endpoints</code> 選項，用於接收中繼連線。新增 <code>advertise_tags</code> 選項，用於通告 ACL 標籤。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/endpoint/tailscale/">Tailscale 端點</a>。</p>
+<p><strong>16</strong>:</p>
+<p>CCM（Claude Code Multiplexer）服務允許透過自訂令牌遠端使用本機的 Claude Code 訂閱，不需要在遠端用戶端上進行 OAuth 認證。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/service/ccm/">CCM</a>。</p>
+<p><strong>17</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/service/ocm/">OCM</a>。</p>
+<p><strong>18</strong>:</p>
+<p>由於維護不易，編譯 sing-box 1.13.0 至少需要 Go 1.24。</p>
+<p><strong>19</strong>:</p>
+<p>由於維護不易，sing-box 1.13.0 將是最後一個支援 Android 5.0 的版本，且僅透過單獨提供的舊版建構（後綴為 <code>-legacy-android-5</code>）支援。</p>
+<p>由於 Termux 要求 Android 7.0 或更高版本，獨立二進制檔案支援的最低 Android 版本已提高到 Android 6.0。</p>
+<p><strong>20</strong>:</p>
+<p>本次更新修正了 Chrome 120 及更高版本的指紋缺少填充擴充功能的問題。</p>
+<p>文件還新增了有關 uTLS 指紋識別風險的警告。由於架構上的根本限制，不建議使用 uTLS 規避審查。如需抵抗 TLS 指紋識別，請改用 NaiveProxy。</p>
+<h4 id="11223">1.12.23</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1130-rc5">1.13.0-rc.5</h4>
+<ul>
+<li>NaiveProxy 出站新增 <code>mipsle</code>、<code>mips64le</code>、<code>riscv64</code> 和 <code>loong64</code> 支援</li>
+</ul>
+<h4 id="11222">1.12.22</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1130-rc3">1.13.0-rc.3</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="11221">1.12.21</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1130-rc2">1.13.0-rc.2</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="11220">1.12.20</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1130-rc1">1.13.0-rc.1</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="11219">1.12.19</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1130-beta8">1.13.0-beta.8</h4>
+<ul>
+<li>為 <code>auto_redirect</code> 新增回退路由規則 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新增一條在系統預設規則（32766: main、32767: default）之後檢查的 iproute2 回退規則，確保在系統路由表中找不到路由時，將流量路由至 sing-box 路由表。</p>
+<p>可透過 <code>auto_redirect_iproute2_fallback_rule_index</code> 自訂規則索引（預設為 32768）。</p>
+<h4 id="11218">1.12.18</h4>
+<ul>
+<li>為 <code>auto_redirect</code> 新增回退路由規則 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新增一條在系統預設規則（32766: main、32767: default）之後檢查的 iproute2 回退規則，確保在系統路由表中找不到路由時，將流量路由至 sing-box 路由表。</p>
+<p>可透過 <code>auto_redirect_iproute2_fallback_rule_index</code> 自訂規則索引（預設為 32768）。</p>
+<h4 id="1130-beta6">1.13.0-beta.6</h4>
+<ul>
+<li>將 uTLS 更新至 v1.8.2 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>本次更新修正了 Chrome 120 及更高版本的指紋缺少填充擴充功能的問題。</p>
+<p>文件還新增了有關 uTLS 指紋識別風險的警告。由於架構上的根本限制，不建議使用 uTLS 規避審查。如需抵抗 TLS 指紋識別，請改用 NaiveProxy。</p>
+<h4 id="11217">1.12.17</h4>
+<ul>
+<li>將 uTLS 更新至 v1.8.2 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>本次更新修正了 Chrome 120 及更高版本的指紋缺少填充擴充功能的問題。</p>
+<p>文件還新增了有關 uTLS 指紋識別風險的警告。由於架構上的根本限制，不建議使用 uTLS 規避審查。如需抵抗 TLS 指紋識別，請改用 NaiveProxy。</p>
+<h4 id="1130-beta5">1.13.0-beta.5</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="11216">1.12.16</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1130-beta4">1.13.0-beta.4</h4>
+<ul>
+<li>Apple 和 Android 用戶端現支援透過 <a href="https://github.com/qifi-dev/qrs">QRS</a> 共享設定</li>
+<li>Android 現支援透過 Xposed 防止 VPN 被偵測</li>
+<li>將 quic-go 更新至 v0.59.0</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1130-beta2">1.13.0-beta.2</h4>
+<ul>
+<li>撥號欄位新增 <code>bind_address_no_port</code> 選項 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>明確綁定來源地址時，新增對 Linux 通訊端選項 <code>IP_BIND_ADDRESS_NO_PORT</code> 的支援。</p>
+<p>這樣可以讓多條連線重用同一個來源連接埠，提高同時有大量代理連線時的擴展性。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/dial/#bind_address_no_port">撥號欄位</a>。</p>
+<h4 id="1130-beta1">1.13.0-beta.1</h4>
+<ul>
+<li>Tailscale 端點新增系統介面支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Tailscale 端點現可建立系統 TUN 介面，直接處理流量。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/endpoint/tailscale/#system_interface">Tailscale 端點</a>。</p>
+<h4 id="11215">1.12.15</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1130-alpha36">1.13.0-alpha.36</h4>
+<ul>
+<li>將 quic-go 降級至 v0.57.1</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1130-alpha35">1.13.0-alpha.35</h4>
+<ul>
+<li><code>auto_redirect</code> 新增預先匹配支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><code>auto_redirect</code> 現允許根據路由規則讓連線繞過 sing-box。</p>
+<p>為此新增了規則動作 <code>bypass</code>。在預先匹配階段命中該動作時，連線會繞過 sing-box 直接建立。</p>
+<p>此功能僅適用於啟用了 <code>auto_redirect</code> 的 Linux 系統。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/pre-match/">預先匹配</a>及<a href="/zh-HK/docs/configuration/route/rule_action/#bypass">規則動作</a>。</p>
+<h4 id="1130-alpha34">1.13.0-alpha.34</h4>
+<ul>
+<li>新增 Chrome 根證書程式庫選項 <strong>1</strong></li>
+<li>為 ACME DNS-01 驗證提供者新增選項 <strong>2</strong></li>
+<li>Linux 和 Windows 新增 Wi-Fi 狀態支援 <strong>3</strong></li>
+<li>將 naiveproxy 更新至 143.0.7499.109</li>
+<li>將 quic-go 更新至 v0.58.0</li>
+<li>將 tailscale 更新至 v1.92.4</li>
+<li>停止支援 go1.23 <strong>4</strong></li>
+<li>停止支援 Android 5.0 <strong>5</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>在 <code>mozilla</code> 之外新增證書程式庫選項 <code>chrome</code>。兩個證書程式庫均會過濾掉位於中國的 CA 的證書。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/certificate/#store">證書</a>。</p>
+<p><strong>2</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/dns01_challenge/">DNS-01 驗證</a>。</p>
+<p><strong>3</strong>:</p>
+<p>sing-box 現可在 Linux 和 Windows 上監控 Wi-Fi 狀態，從而支援基於 <code>wifi_ssid</code> 和 <code>wifi_bssid</code> 的路由規則。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/wifi-state/">Wi-Fi 狀態</a>。</p>
+<p><strong>4</strong>:</p>
+<p>由於維護不易，編譯 sing-box 1.13.0 至少需要 Go 1.24。</p>
+<p><strong>5</strong>:</p>
+<p>由於維護不易，sing-box 1.13.0 將是最後一個支援 Android 5.0 的版本，且僅透過單獨提供的舊版建構（後綴為 <code>-legacy-android-5</code>）支援。</p>
+<p>由於 Termux 要求 Android 7.0 或更高版本，獨立二進制檔案支援的最低 Android 版本已提高到 Android 6.0。</p>
+<h4 id="11214-1">1.12.14</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1130-alpha33">1.13.0-alpha.33</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1130-alpha32">1.13.0-alpha.32</h4>
+<ul>
+<li>移除 NaiveProxy 出站的 <code>certificate_public_key_sha256</code> 選項 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>自簽證書會顯著改變流量行為，有違 NaiveProxy 抵抗流量分析的設計初衷。考慮到這一點和維護成本，我們決定不再支援旨在簡化自簽證書使用的 <code>certificate_public_key_sha256</code> 選項。</p>
+<h4 id="1130-alpha31">1.13.0-alpha.31</h4>
+<ul>
+<li>NaiveProxy 出站新增 QUIC 支援 <strong>1</strong></li>
+<li>NaiveProxy 新增 QUIC 擠塞控制選項 <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>NaiveProxy 出站現支援 QUIC。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/outbound/naive/#quic">NaiveProxy 出站</a>。</p>
+<p><strong>2</strong>:</p>
+<p>NaiveProxy 入站和出站現支援設定 QUIC 擠塞控制算法，包括 BBR 和 BBRv2。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/naive/#quic_congestion_control">NaiveProxy 入站</a>及 <a href="/zh-HK/docs/configuration/outbound/naive/#quic_congestion_control">NaiveProxy 出站</a>。</p>
+<h4 id="1130-alpha30">1.13.0-alpha.30</h4>
+<ul>
+<li>NaiveProxy 出站新增 ECH 支援 <strong>1</strong></li>
+<li>新增 <code>tls.ech.query_server_name</code> 選項 <strong>2</strong></li>
+<li>修正 Windows 上的 NaiveProxy 出站 <strong>3</strong></li>
+<li>新增 OpenAI Codex Multiplexer 服務 <strong>4</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/outbound/naive/#tls">NaiveProxy 出站</a>。</p>
+<p><strong>2</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/tls/#query_server_name">TLS</a>。</p>
+<p><strong>3</strong>:</p>
+<p>每個 Windows 發行版現均包含 <code>libcronet.dll</code>。請確保該檔案與 <code>sing-box.exe</code> 位於相同目錄，或放在 <code>PATH</code> 列出的目錄中。</p>
+<p><strong>4</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/service/ocm/">OCM</a>。</p>
+<h4 id="1130-alpha29">1.13.0-alpha.29</h4>
+<ul>
+<li>NaiveProxy 出站新增 UDP over TCP 支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/outbound/naive/#udp_over_tcp">NaiveProxy 出站</a>。</p>
+<h4 id="1130-alpha28">1.13.0-alpha.28</h4>
+<ul>
+<li>新增 NaiveProxy 出站 <strong>1</strong></li>
+<li>撥號欄位新增 <code>disable_tcp_keep_alive</code>、<code>tcp_keep_alive</code> 和 <code>tcp_keep_alive_interval</code> 選項 <strong>2</strong></li>
+<li>將 TCP 保活的預設初始等待時間從 10 分鐘縮短至 5 分鐘</li>
+<li>將 quic-go 更新至 v0.57.1</li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>僅適用於 Apple 平台、Android、Windows 和部分 Linux 架構。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/outbound/naive/">NaiveProxy 出站</a>。</p>
+<p><strong>2</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/dial/#tcp_keep_alive">撥號欄位</a>。</p>
+<ul>
+<li><strong>很遺憾，由於非技術原因，我們目前無法對 macOS 獨立版用戶端進行公證。由於系統延伸功能需要簽署才能執行，我們不得不暫時停止發佈該版本。</strong></li>
+</ul>
+<p><strong>我們計劃解決 App Store 發佈問題並推出新的獨立桌面用戶端。在此之前，只有 TestFlight 上的用戶端可用（除非你已加入 Apple Developer Program 並自行從原始碼編譯）。</strong></p>
+<h4 id="11213">1.12.13</h4>
+<ul>
+<li>修正 Naive 入站</li>
+<li>修正與改進</li>
+</ul>
+<p><strong>很遺憾，由於非技術原因，我們目前無法對 macOS 獨立版用戶端進行公證。由於系統延伸功能需要簽署才能執行，我們不得不暫時停止發佈該版本。</strong></p>
+<p><strong>我們計劃解決 App Store 發佈問題並推出新的獨立桌面用戶端。在此之前，只有 TestFlight 上的用戶端可用（除非你已加入 Apple Developer Program 並自行從原始碼編譯）。</strong></p>
+<h4 id="11212">1.12.12</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1130-alpha26">1.13.0-alpha.26</h4>
+<ul>
+<li>將 quic-go 更新至 v0.55.0</li>
+<li>修正 Hysteria2 中的記憶體洩漏</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="11211">1.12.11</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1130-alpha24">1.13.0-alpha.24</h4>
+<ul>
+<li>新增 Claude Code Multiplexer 服務 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>CCM（Claude Code Multiplexer）服務允許透過自訂令牌遠端使用本機的 Claude Code 訂閱，不需要在遠端用戶端上進行 OAuth 認證。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/service/ccm/">CCM</a>。</p>
+<h4 id="1130-alpha23">1.13.0-alpha.23</h4>
+<ul>
+<li>修正 MPTCP 兼容性問題 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>為解決兼容性問題，<code>auto_redirect</code> 現在預設拒絕 MPTCP 連線，但可透過新增的 <code>exclude_mptcp</code> 選項改為讓這些連線繞過 sing-box。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tun/#exclude_mptcp">TUN</a>。</p>
+<h4 id="1130-alpha22">1.13.0-alpha.22</h4>
+<ul>
+<li>將 uTLS 更新至 v1.8.1 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>本次更新修正了可能導致模擬的 Chrome 指紋被識別的嚴重問題，參閱 <a href="https://github.com/refraction-networking/utls/pull/375">https://github.com/refraction-networking/utls/pull/375</a></p>
+<h4 id="11210">1.12.10</h4>
+<ul>
+<li>將 uTLS 更新至 v1.8.1 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>本次更新修正了可能導致模擬的 Chrome 指紋被識別的嚴重問題，參閱 <a href="https://github.com/refraction-networking/utls/pull/375">https://github.com/refraction-networking/utls/pull/375</a></p>
+<h4 id="1130-alpha21">1.13.0-alpha.21</h4>
+<ul>
+<li>修正用戶端選項缺少 mTLS 支援的問題 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/tls/">TLS</a>。</p>
+<h4 id="1129">1.12.9</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1130-alpha16">1.13.0-alpha.16</h4>
+<ul>
+<li>TLS 選項新增曲線偏好、公鑰 SHA-256 固定和雙向 TLS（mTLS） <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/tls/">TLS</a>。</p>
+<h4 id="1130-alpha15">1.13.0-alpha.15</h4>
+<ul>
+<li>將 quic-go 更新至 v0.54.0</li>
+<li>將 gVisor 更新至 v20250811</li>
+<li>將 Tailscale 更新至 v1.86.5</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1128">1.12.8</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1130-alpha11">1.13.0-alpha.11</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1125">1.12.5</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1130-alpha10">1.13.0-alpha.10</h4>
+<ul>
+<li>改進 kTLS 支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>kTLS 現兼容 uTLS 以外的自訂 TLS 實現。</p>
+<h4 id="1124">1.12.4</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1123">1.12.3</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1122">1.12.2</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1121">1.12.1</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1120">1.12.0</h4>
+<ul>
+<li>重構 DNS 伺服器 <strong>1</strong></li>
+<li>新增域名解析器選項<strong>2</strong></li>
+<li>路由選項和出站 TLS 選項新增 TLS 分段和 TLS 記錄分段支援 <strong>3</strong></li>
+<li>新增證書選項 <strong>4</strong></li>
+<li>新增 Tailscale 端點和 DNS 伺服器 <strong>5</strong></li>
+<li>停止支援 go1.22 <strong>6</strong></li>
+<li>新增 AnyTLS 協定 <strong>7</strong></li>
+<li>遷移至標準程式庫的 ECH 實現 <strong>8</strong></li>
+<li>新增 NTP 協定探測器 <strong>9</strong></li>
+<li>ShadowTLS 入站新增通配符 SNI 支援 <strong>10</strong></li>
+<li>改進 <code>auto_redirect</code> <strong>11</strong></li>
+<li>為監聽器新增控制選項 <strong>12</strong></li>
+<li>新增 DERP 服務 <strong>13</strong></li>
+<li>新增 Resolved 服務和 DNS 伺服器 <strong>14</strong></li>
+<li>新增 SSM API 服務 <strong>15</strong></li>
+<li>TUN 新增迴環地址支援 <strong>16</strong></li>
+<li>提升 Apple 平台上的 TUN 性能 <strong>17</strong></li>
+<li>將 quic-go 更新至 v0.52.0</li>
+<li>將 gVisor 更新至 20250319.0</li>
+<li>更新圖形介面用戶端在各App 商店的上架狀態 <strong>18</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>重構了 DNS 伺服器，以提升性能和擴展性。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/dns/server/">DNS 伺服器</a>。</p>
+<p>遷移方法參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB%E5%88%B0%E6%96%B0%E7%9A%84-dns-%E4%BC%BA%E6%9C%8D%E5%99%A8%E6%A0%BC%E5%BC%8F">遷移至新的 DNS 伺服器格式</a>。</p>
+<p>sing-box 1.14.0 將移除對舊格式的兼容支援。</p>
+<p><strong>2</strong>:</p>
+<p>舊版 <code>outbound</code> DNS 規則已棄用，可改用新增的 <code>domain_resolver</code> 選項。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/dial/#domain_resolver">撥號欄位</a>及<a href="/zh-HK/docs/configuration/route/#default_domain_resolver">路由</a>。</p>
+<p>遷移方法參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-outbound-dns-%E8%A6%8F%E5%89%87%E9%A0%85%E7%9B%AE%E5%88%B0%E5%9F%9F%E5%90%8D%E8%A7%A3%E6%9E%90%E9%81%B8%E9%A0%85">將出站 DNS 規則項遷移至域名解析器</a>。</p>
+<p><strong>3</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule_action/#tls_fragment">路由動作</a>及 <a href="/zh-HK/docs/configuration/shared/tls/">TLS</a>。</p>
+<p><strong>4</strong>:</p>
+<p>新增的證書選項可用於管理預設信任的 X509 CA 證書列表。</p>
+<p>對於系統證書列表，修正了 Go 無法正確讀取 Android 受信任證書的問題。</p>
+<p>也可以改用 Mozilla Included List，或自行新增受信任的證書。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/certificate/">證書</a>。</p>
+<p><strong>5</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/endpoint/tailscale/">Tailscale</a>。</p>
+<p><strong>6</strong>:</p>
+<p>由於維護不易，編譯 sing-box 1.12.0 至少需要 Go 1.23。</p>
+<p>對於 Windows 7 用戶，舊版二進制檔案現繼續使用 Go 1.23 和 <a href="https://github.com/MetaCubeX/go">MetaCubeX/go</a> 的修補程式編譯。</p>
+<p><strong>7</strong>:</p>
+<p>新的 AnyTLS 協定聲稱能減弱 TLS 代理的流量特徵，並提供了一種新的多工方案。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/anytls/">AnyTLS 入站</a>及 <a href="/zh-HK/docs/configuration/outbound/anytls/">AnyTLS 出站</a>。</p>
+<p><strong>8</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/tls/">TLS</a>。</p>
+<p>不再需要建構標記 <code>with_ech</code>，現已將其移除。</p>
+<p><strong>9</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/sniff/">協定探測</a>。</p>
+<p><strong>10</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/shadowtls/#wildcard_sni">ShadowTLS</a>。</p>
+<p><strong>11</strong>:</p>
+<p><code>auto_redirect</code> 現已解決 TUN 與 Docker 橋接網絡的兼容性問題，參閱 <a href="/zh-HK/docs/configuration/inbound/tun/#auto_redirect">TUN</a>。</p>
+<p><strong>12</strong>:</p>
+<p>現在可以在監聽欄位中設定 <code>bind_interface</code>、<code>routing_mark</code> 和 <code>reuse_addr</code>。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/listen/">監聽欄位</a>。</p>
+<p><strong>13</strong>:</p>
+<p>DERP 服務是一個類似 <a href="https://pkg.go.dev/tailscale.com/cmd/derper">derper</a> 的 Tailscale DERP 伺服器。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/service/derp/">DERP 服務</a>。</p>
+<p><strong>14</strong>:</p>
+<p>Resolved 服務模擬 systemd-resolved 的 D-Bus 服務，接收來自其他程式（例如 NetworkManager）的 DNS 設定，並提供 DNS 解析。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/service/resolved/">Resolved 服務</a>及 <a href="/zh-HK/docs/configuration/dns/server/resolved/">Resolved DNS 伺服器</a>。</p>
+<p><strong>15</strong>:</p>
+<p>SSM API 服務是一個用於管理 Shadowsocks 伺服器的 RESTful API 伺服器。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/service/ssm-api/">SSM API 服務</a>。</p>
+<p><strong>16</strong>:</p>
+<p>TUN 現已實現 SideStore 的 StosVPN。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tun/#loopback_address">TUN</a>。</p>
+<p><strong>17</strong>:</p>
+<p>我們大幅提升了 Apple 平台上 TUN 入站的性能，尤其是在使用 gVisor 協定堆疊時。</p>
+<p>以下數據使用 <a href="https://github.com/SagerNet/sing-box/blob/dev-next/cmd/internal/tun_bench/main.go">tun_bench</a> 在搭載 M4 芯片的 MacBook Pro 上測得。</p>
+<table>
+<thead>
+<tr><th>版本</th><th>協定堆疊</th><th>MTU</th><th>上載</th><th>下載</th></tr>
+</thead>
+<tbody>
+<tr><td>1.11.15</td><td>gvisor</td><td>1500</td><td>852M</td><td>2.57G</td></tr>
+<tr><td>1.12.0-rc.4</td><td>gvisor</td><td>1500</td><td>2.90G</td><td>4.68G</td></tr>
+<tr><td>1.11.15</td><td>gvisor</td><td>4064</td><td>2.31G</td><td>6.34G</td></tr>
+<tr><td>1.12.0-rc.4</td><td>gvisor</td><td>4064</td><td>7.54G</td><td>12.2G</td></tr>
+<tr><td>1.11.15</td><td>gvisor</td><td>65535</td><td>27.6G</td><td>18.1G</td></tr>
+<tr><td>1.12.0-rc.4</td><td>gvisor</td><td>65535</td><td>39.8G</td><td>34.7G</td></tr>
+<tr><td>1.11.15</td><td>system</td><td>1500</td><td>664M</td><td>706M</td></tr>
+<tr><td>1.12.0-rc.4</td><td>system</td><td>1500</td><td>2.44G</td><td>2.51G</td></tr>
+<tr><td>1.11.15</td><td>system</td><td>4064</td><td>1.88G</td><td>1.94G</td></tr>
+<tr><td>1.12.0-rc.4</td><td>system</td><td>4064</td><td>6.45G</td><td>6.27G</td></tr>
+<tr><td>1.11.15</td><td>system</td><td>65535</td><td>26.2G</td><td>17.4G</td></tr>
+<tr><td>1.12.0-rc.4</td><td>system</td><td>65535</td><td>17.6G</td><td>21.0G</td></tr>
+</tbody>
+</table>
+<p><strong>18</strong>:</p>
+<p>我們在 App Store 和 Play 商店更新 sing-box App 時仍然遇到問題。在重寫並重新提交 App 之前，我們認為無法恢復更新。因此，本次發佈後，除非有新訊息，否則不會再重複此通知。</p>
+<h3 id="11115">1.11.15</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p><em>由於審核人員誤判我們違反了規則，暫時無法在 App Store 上更新 sing-box App（TestFlight 用戶不受影響）。</em></p>
+<h4 id="1120-beta32">1.12.0-beta.32</h4>
+<ul>
+<li>提升 Apple 平台上的 TUN 性能 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>我們大幅提升了 Apple 平台上 TUN 入站的性能，尤其是在使用 gVisor 協定堆疊時。</p>
+<h3 id="11114">1.11.14</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p><em>由於審核人員誤判我們違反了規則，暫時無法在 App Store 上更新 sing-box App（TestFlight 用戶不受影響）。</em></p>
+<h4 id="1120-beta24">1.12.0-beta.24</h4>
+<ul>
+<li>允許同時啟用 <code>tls_fragment</code> 和 <code>tls_record_fragment</code> <strong>1</strong></li>
+<li>TLS 用戶端設定也新增分段選項 <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>僅供除錯使用。如果記錄分段有效，建議停用此選項。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule_action/#tls_fragment">路由動作</a>。</p>
+<p><strong>2</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/tls/">TLS</a>。</p>
+<h4 id="1120-beta23">1.12.0-beta.23</h4>
+<ul>
+<li>TUN 新增迴環地址支援 <strong>1</strong></li>
+<li>為 ssm-api 新增快取支援 <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>TUN 現已實現 SideStore 的 StosVPN。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tun/#loopback_address">TUN</a>。</p>
+<p><strong>2</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/service/ssm-api/#cache_path">SSM API 服務</a>。</p>
+<h4 id="1120-beta21">1.12.0-beta.21</h4>
+<ul>
+<li>補齊 DERP 服務缺失的 <code>home</code> 選項 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>現在可以選擇 DERP 首頁顯示的內容，效果與 derper 的 <code>-home</code> 標誌相同。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/service/derp/#home">DERP</a>。</p>
+<h3 id="11113">1.11.13</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p><em>由於審核人員誤判我們違反了規則，暫時無法在 App Store 上更新 sing-box App（TestFlight 用戶不受影響）。</em></p>
+<h4 id="1120-beta17">1.12.0-beta.17</h4>
+<ul>
+<li>將 quic-go 更新至 v0.52.0</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1120-beta15">1.12.0-beta.15</h4>
+<ul>
+<li>新增 DERP 服務 <strong>1</strong></li>
+<li>新增 Resolved 服務和 DNS 伺服器 <strong>2</strong></li>
+<li>新增 SSM API 服務 <strong>3</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>DERP 服務是一個類似 <a href="https://pkg.go.dev/tailscale.com/cmd/derper">derper</a> 的 Tailscale DERP 伺服器。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/service/derp/">DERP 服務</a>。</p>
+<p><strong>2</strong>:</p>
+<p>Resolved 服務模擬 systemd-resolved 的 D-Bus 服務，接收來自其他程式（例如 NetworkManager）的 DNS 設定，並提供 DNS 解析。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/service/resolved/">Resolved 服務</a>及 <a href="/zh-HK/docs/configuration/dns/server/resolved/">Resolved DNS 伺服器</a>。</p>
+<p><strong>3</strong>:</p>
+<p>SSM API 服務是一個用於管理 Shadowsocks 伺服器的 RESTful API 伺服器。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/service/ssm-api/">SSM API 服務</a>。</p>
+<h3 id="11111">1.11.11</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p><em>由於審核人員誤判我們違反了規則，暫時無法在 App Store 上更新 sing-box App（TestFlight 用戶不受影響）。</em></p>
+<h4 id="1120-beta13">1.12.0-beta.13</h4>
+<ul>
+<li>新增 TLS 記錄分段路由選項 <strong>1</strong></li>
+<li>補齊 Tailscale 缺失的 <code>accept_routes</code> 選項 <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule_action/#tls_record_fragment">路由動作</a>。</p>
+<p><strong>2</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/endpoint/tailscale/#accept_routes">Tailscale</a>。</p>
+<h4 id="1120-beta10">1.12.0-beta.10</h4>
+<ul>
+<li>為監聽器新增控制選項 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>現在可以在監聽欄位中設定 <code>bind_interface</code>、<code>routing_mark</code> 和 <code>reuse_addr</code>。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/listen/">監聽欄位</a>。</p>
+<h3 id="11110">1.11.10</h3>
+<ul>
+<li>撤銷對 <code>block</code> 出站的棄用決定 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>由於選擇器中使用的 <code>block</code> 出站尚無替代方案，我們決定暫時撤銷對 <code>block</code> 出站的棄用決定，直至有替代方案可用。</p>
+<p><em>由於審核人員誤判我們違反了規則，暫時無法在 App Store 上更新 sing-box App（TestFlight 用戶不受影響）。</em></p>
+<h4 id="1120-beta9">1.12.0-beta.9</h4>
+<ul>
+<li>將 quic-go 更新至 v0.51.0</li>
+<li>修正與改進</li>
+</ul>
+<h3 id="1119">1.11.9</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p><em>由於審核人員誤判我們違反了規則，暫時無法在 App Store 上更新 sing-box App（TestFlight 用戶不受影響）。</em></p>
+<h4 id="1120-beta5">1.12.0-beta.5</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h3 id="1118">1.11.8</h3>
+<ul>
+<li>改進 <code>auto_redirect</code> <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><code>auto_redirect</code> 現已解決 TUN 與 Docker 橋接網絡的兼容性問題，參閱 <a href="/zh-HK/docs/configuration/inbound/tun/#auto_redirect">TUN</a>。</p>
+<p><em>由於審核人員誤判我們違反了規則，暫時無法在 App Store 上更新 sing-box App（TestFlight 用戶不受影響）。</em></p>
+<h4 id="1120-beta3">1.12.0-beta.3</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h3 id="1117">1.11.7</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p><em>由於審核人員誤判我們違反了規則，暫時無法在 App Store 上更新 sing-box App（TestFlight 用戶不受影響）。</em></p>
+<h4 id="1120-beta1">1.12.0-beta.1</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><code>auto_redirect</code> 現已解決 TUN 與 Docker 橋接網絡的兼容性問題，參閱 <a href="/zh-HK/docs/configuration/inbound/tun/#auto_redirect">TUN</a>。</p>
+<h3 id="1116">1.11.6</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p><em>由於審核人員誤判我們違反了規則，暫時無法在 App Store 上更新 sing-box App（TestFlight 用戶不受影響）。</em></p>
+<h4 id="1120-alpha19">1.12.0-alpha.19</h4>
+<ul>
+<li>將 gVisor 更新至 20250319.0</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1120-alpha18">1.12.0-alpha.18</h4>
+<ul>
+<li>ShadowTLS 入站新增通配符 SNI 支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/shadowtls/#wildcard_sni">ShadowTLS</a>。</p>
+<h4 id="1120-alpha17">1.12.0-alpha.17</h4>
+<ul>
+<li>新增 NTP 協定探測器 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/sniff/">協定探測</a>。</p>
+<h4 id="1120-alpha16">1.12.0-alpha.16</h4>
+<ul>
+<li>更新 <code>domain_resolver</code> 的行為 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>僅設定一個 DNS 伺服器時，<code>route.default_domain_resolver</code> 或 <code>outbound.domain_resolver</code> 現在可以省略。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/dial/#domain_resolver">撥號欄位</a>。</p>
+<h3 id="1115">1.11.5</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p><em>由於審核人員誤判我們違反了規則，暫時無法在 App Store 上更新 sing-box App（TestFlight 用戶不受影響）。</em></p>
+<h4 id="1120-alpha13">1.12.0-alpha.13</h4>
+<ul>
+<li>將 <code>predefined</code> DNS 伺服器移至 DNS 規則動作 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/dns/rule_action/#predefined">DNS 規則動作</a>。</p>
+<h3 id="1114">1.11.4</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1120-alpha11">1.12.0-alpha.11</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1120-alpha10">1.12.0-alpha.10</h4>
+<ul>
+<li>新增 AnyTLS 協定 <strong>1</strong></li>
+<li>改進 <code>resolve</code> 路由動作 <strong>2</strong></li>
+<li>遷移至標準程式庫的 ECH 實現 <strong>3</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新的 AnyTLS 協定聲稱能減弱 TLS 代理的流量特徵，並提供了一種新的多工方案。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/anytls/">AnyTLS 入站</a>及 <a href="/zh-HK/docs/configuration/outbound/anytls/">AnyTLS 出站</a>。</p>
+<p><strong>2</strong>:</p>
+<p><code>resolve</code> 路由動作現支援與 DNS 路由動作相同的 <code>disable_cache</code> 等選項，參閱<a href="/zh-HK/docs/configuration/route/rule_action/">路由動作</a>。</p>
+<p><strong>3</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/tls/">TLS</a>。</p>
+<p>不再需要建構標記 <code>with_ech</code>，現已將其移除。</p>
+<h4 id="1120-alpha7">1.12.0-alpha.7</h4>
+<ul>
+<li>新增 Tailscale DNS 伺服器 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/dns/server/tailscale/">Tailscale</a>。</p>
+<h4 id="1120-alpha6">1.12.0-alpha.6</h4>
+<ul>
+<li>新增 Tailscale 端點 <strong>1</strong></li>
+<li>停止支援 go1.22 <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/endpoint/tailscale/">Tailscale</a>。</p>
+<p><strong>2</strong>:</p>
+<p>由於維護不易，編譯 sing-box 1.12.0 至少需要 Go 1.23。</p>
+<p>對於 Windows 7 用戶，舊版二進制檔案現繼續使用 Go 1.23 和 <a href="https://github.com/MetaCubeX/go">MetaCubeX/go</a> 的修補程式編譯。</p>
+<h3 id="1113">1.11.3</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p><em>由於持續整合流程中的錯誤導致發佈了不正確的二進制檔案，此版本覆蓋了 1.11.2。</em></p>
+<h4 id="1120-alpha5">1.12.0-alpha.5</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h3 id="1111">1.11.1</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1120-alpha2">1.12.0-alpha.2</h4>
+<ul>
+<li>將 quic-go 更新至 v0.49.0</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1120-alpha1">1.12.0-alpha.1</h4>
+<ul>
+<li>重構 DNS 伺服器 <strong>1</strong></li>
+<li>新增域名解析器選項<strong>2</strong></li>
+<li>新增 TLS 分段路由選項 <strong>3</strong></li>
+<li>新增證書選項 <strong>4</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>重構了 DNS 伺服器，以提升性能和擴展性。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/dns/server/">DNS 伺服器</a>。</p>
+<p>遷移方法參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB%E5%88%B0%E6%96%B0%E7%9A%84-dns-%E4%BC%BA%E6%9C%8D%E5%99%A8%E6%A0%BC%E5%BC%8F">遷移至新的 DNS 伺服器格式</a>。</p>
+<p>sing-box 1.14.0 將移除對舊格式的兼容支援。</p>
+<p><strong>2</strong>:</p>
+<p>舊版 <code>outbound</code> DNS 規則已棄用，可改用新增的 <code>domain_resolver</code> 選項。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/dial/#domain_resolver">撥號欄位</a>及<a href="/zh-HK/docs/configuration/route/#default_domain_resolver">路由</a>。</p>
+<p>遷移方法參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-outbound-dns-%E8%A6%8F%E5%89%87%E9%A0%85%E7%9B%AE%E5%88%B0%E5%9F%9F%E5%90%8D%E8%A7%A3%E6%9E%90%E9%81%B8%E9%A0%85">將出站 DNS 規則項遷移至域名解析器</a>。</p>
+<p><strong>3</strong>:</p>
+<p>新增的 TLS 分段路由選項允許對 TLS 握手分段，以繞過防火牆。</p>
+<p>此功能僅用於繞過基於<strong>明文封包匹配</strong>的簡單防火牆，不應用於規避實際的審查系統。</p>
+<p>由於設計時未針對性能進行優化，應僅對已知被封鎖的伺服器名稱啟用，避免對所有連線啟用。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule_action/#tls_fragment">路由動作</a>。</p>
+<p><strong>4</strong>:</p>
+<p>新增的證書選項可用於管理預設信任的 X509 CA 證書列表。</p>
+<p>對於系統證書列表，修正了 Go 無法正確讀取 Android 受信任證書的問題。</p>
+<p>也可以改用 Mozilla Included List，或自行新增受信任的證書。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/certificate/">證書</a>。</p>
+<h3 id="1110">1.11.0</h3>
+<p>自 1.10 以來的重要變更</p>
+<ul>
+<li>引入規則動作 <strong>1</strong></li>
+<li>改進 TUN 兼容性 <strong>3</strong></li>
+<li>將路由選項合併至路由動作 <strong>4</strong></li>
+<li>新增 <code>network_type</code>、<code>network_is_expensive</code> 和 <code>network_is_constrainted</code> 規則項 <strong>5</strong></li>
+<li>新增多網絡撥號 <strong>6</strong></li>
+<li>新增 DNS 選項 <code>cache_capacity</code> <strong>7</strong></li>
+<li>新增路由選項 <code>override_address</code> 和 <code>override_port</code> <strong>8</strong></li>
+<li>將 WireGuard 出站升級為端點 <strong>9</strong></li>
+<li>WireGuard 新增 UDP GSO 支援</li>
+<li>使 GSO 自適應 <strong>10</strong></li>
+<li>新增 UDP 逾時路由選項 <strong>11</strong></li>
+<li>Hysteria2 新增更多偽裝選項 <strong>12</strong></li>
+<li>新增 <code>rule-set merge</code> 指令</li>
+<li>Hysteria2 新增連接埠跳躍支援 <strong>13</strong></li>
+<li>更新 Hysteria2 的 <code>ignore_client_bandwidth</code> 行為 <strong>14</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新的規則動作取代了舊版入站欄位和特殊出站欄位，並可用於預先匹配 <strong>2</strong>。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule/">規則</a>、<a href="/zh-HK/docs/configuration/route/rule_action/">規則動作</a>、<a href="/zh-HK/docs/configuration/dns/rule/">DNS 規則</a>及 <a href="/zh-HK/docs/configuration/dns/rule_action/">DNS 規則動作</a>。</p>
+<p>遷移方法參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB%E8%88%8A%E7%89%88%E7%89%B9%E6%AE%8A%E5%87%BA%E7%AB%99%E5%88%B0%E8%A6%8F%E5%89%87%E5%8B%95%E4%BD%9C">將舊版特殊出站遷移至規則動作</a>、<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB%E8%88%8A%E7%89%88%E5%85%A5%E7%AB%99%E6%AC%84%E4%BD%8D%E5%88%B0%E8%A6%8F%E5%89%87%E5%8B%95%E4%BD%9C">將舊版入站欄位遷移至規則動作</a>及<a href="https://github.com/SagerNet/sing-box/blob/05ea0ca00effea4a8e58acdc6c239e153218acfe/docs/migration.md#migrate-legacy-dns-route-options-to-rule-actions">將舊版 DNS 路由選項遷移至規則動作</a>。</p>
+<p><strong>2</strong>:</p>
+<p>類似於 Surge 的預先匹配。</p>
+<p>具體而言，新的規則動作允許在連線建立前使用 TCP RST（針對 TCP 連線）和 ICMP 連接埠不可達訊息（針對 UDP 封包）拒絕連線，從而改善 TUN 的兼容性。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule_action/">規則動作</a>。</p>
+<p><strong>3</strong>:</p>
+<p>啟用 <code>gvisor</code> TUN 協定堆疊時，即使路由檢查已放行請求，只要出站連線建立失敗，就可以直接回覆 TCP RST，不需要先建立入站連線。</p>
+<p><strong>4</strong>:</p>
+<p>DNS 路由動作中的路由選項不再視為已棄用，參閱 <a href="/zh-HK/docs/configuration/dns/rule_action/">DNS 路由動作</a>。</p>
+<p>此外，現在也可以在路由動作中設定 <code>udp_disable_domain_unmapping</code> 和 <code>udp_connect</code>，參閱<a href="/zh-HK/docs/configuration/route/rule_action/">路由動作</a>。</p>
+<p><strong>5</strong>:</p>
+<p>使用圖形介面用戶端時，可透過新的路由規則項匹配網絡類型（Wi-Fi、流動網絡等）、網絡是否按用量收費，以及是否啟用了低數據模式。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule/">路由規則</a>、<a href="/zh-HK/docs/configuration/dns/rule/">DNS 路由規則</a>及<a href="/zh-HK/docs/configuration/rule-set/headless-rule/">無頭規則</a>。</p>
+<p><strong>6</strong>:</p>
+<p>類似於 Surge 的策略。</p>
+<p>新增的選項允許使用多個網絡介面建立連線、優先或僅使用某類介面，以及設定逾時後回退到其他介面的等待時間。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/dial/#network_strategy">撥號欄位</a>、<a href="/zh-HK/docs/configuration/route/rule_action/#network_strategy">規則動作</a>及<a href="/zh-HK/docs/configuration/route/#default_network_strategy">路由</a>。</p>
+<p><strong>7</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/dns/#cache_capacity">DNS</a>。</p>
+<p><strong>8</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule_action/#override_address">規則動作</a>及<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-direct-%E5%87%BA%E7%AB%99%E4%B8%AD%E7%9A%84%E7%9B%AE%E6%A8%99%E5%9C%B0%E5%9D%80%E8%A6%86%E5%AF%AB%E6%AC%84%E4%BD%8D%E5%88%B0%E8%B7%AF%E7%94%B1%E6%AC%84%E4%BD%8D">將目標覆蓋欄位遷移至路由選項</a>。</p>
+<p><strong>9</strong>:</p>
+<p>新的 WireGuard 端點整合了入站和出站功能，舊版出站將在 sing-box 1.13.0 中移除。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/endpoint/">端點</a>、<a href="/zh-HK/docs/configuration/endpoint/wireguard/">WireGuard 端點</a>及<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-wireguard-%E5%87%BA%E7%AB%99%E5%88%B0%E7%AB%AF%E9%BB%9E">將 WireGuard 出站遷移至端點</a>。</p>
+<p><strong>10</strong>:</p>
+<p>WireGuard 出站和端點會在可用時自動啟用 GSO，參閱 <a href="/zh-HK/docs/configuration/outbound/wireguard/#gso">WireGuard 出站</a>。</p>
+<p>TUN 已移除 GSO，參閱<a href="/zh-HK/docs/deprecated/#tun-%E4%B8%AD%E7%9A%84-gso-%E9%81%B8%E9%A0%85">已棄用功能列表</a>。</p>
+<p><strong>11</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule_action/#udp_timeout">規則動作</a>。</p>
+<p><strong>12</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/hysteria2/#masquerade">Hysteria2</a>。</p>
+<p><strong>13</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/outbound/hysteria2/">Hysteria2</a>。</p>
+<p><strong>14</strong>:</p>
+<p>設定了 <code>up_mbps</code> 和 <code>down_mbps</code> 時，<code>ignore_client_bandwidth</code> 的作用改為禁止用戶端使用 BBR 擠塞控制。</p>
+<h3 id="1107">1.10.7</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1110-beta20">1.11.0-beta.20</h4>
+<ul>
+<li>更新 Hysteria2 的 <code>ignore_client_bandwidth</code> 行為 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>設定了 <code>up_mbps</code> 和 <code>down_mbps</code> 時，<code>ignore_client_bandwidth</code> 的作用改為禁止用戶端使用 BBR 擠塞控制。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/hysteria2/#ignore_client_bandwidth">Hysteria2</a>。</p>
+<h4 id="1110-beta17">1.11.0-beta.17</h4>
+<ul>
+<li>Hysteria2 新增連接埠跳躍支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/outbound/hysteria2/">Hysteria2</a>。</p>
+<h4 id="1110-beta14">1.11.0-beta.14</h4>
+<ul>
+<li>允許將路由地址集和排除地址集新增到路由表 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>未啟用 <code>auto_redirect</code> 時，直接將 <code>route[_exclude]_address_set</code> 新增至 TUN 路由（等同於 <code>route[_exclude]_address</code>）。</p>
+<p>請注意，由於 Android VpnService 無法處理大量路由（DeadSystemException），此功能<strong>在 Android 圖形介面用戶端上無法使用</strong>，但在所有命令列用戶端及 Apple 平台上都能正常運作。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tun/#route_address_set">route_address_set</a> 和 <a href="/zh-HK/docs/configuration/inbound/tun/#route_exclude_address_set">route_exclude_address_set</a>。</p>
+<h4 id="1110-beta12">1.11.0-beta.12</h4>
+<ul>
+<li>新增 <code>rule-set merge</code> 指令</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1110-beta3">1.11.0-beta.3</h4>
+<ul>
+<li>Hysteria2 新增更多偽裝選項 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/hysteria2/#masquerade">Hysteria2</a>。</p>
+<h4 id="1110-alpha25">1.11.0-alpha.25</h4>
+<ul>
+<li>將 quic-go 更新至 v0.48.2</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1110-alpha22">1.11.0-alpha.22</h4>
+<ul>
+<li>新增 UDP 逾時路由選項 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule_action/#udp_timeout">規則動作</a>。</p>
+<h4 id="1110-alpha20">1.11.0-alpha.20</h4>
+<ul>
+<li>WireGuard 新增 UDP GSO 支援</li>
+<li>使 GSO 自適應 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>WireGuard 出站和端點會在可用時自動啟用 GSO，參閱 <a href="/zh-HK/docs/configuration/outbound/wireguard/#gso">WireGuard 出站</a>。</p>
+<p>TUN 已移除 GSO，參閱<a href="/zh-HK/docs/deprecated/#tun-%E4%B8%AD%E7%9A%84-gso-%E9%81%B8%E9%A0%85">已棄用功能列表</a>。</p>
+<h4 id="1110-alpha19">1.11.0-alpha.19</h4>
+<ul>
+<li>將 WireGuard 出站升級為端點 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新的 WireGuard 端點整合了入站和出站功能，舊版出站將在 sing-box 1.13.0 中移除。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/endpoint/">端點</a>、<a href="/zh-HK/docs/configuration/endpoint/wireguard/">WireGuard 端點</a>及<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-wireguard-%E5%87%BA%E7%AB%99%E5%88%B0%E7%AB%AF%E9%BB%9E">將 WireGuard 出站遷移至端點</a>。</p>
+<h3 id="1102">1.10.2</h3>
+<ul>
+<li>新增棄用警告</li>
+<li>修正 HTTP/mixed 入站代理 WebSocket 連線的問題</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1110-alpha18">1.11.0-alpha.18</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1110-alpha16">1.11.0-alpha.16</h4>
+<ul>
+<li>新增 DNS 選項 <code>cache_capacity</code> <strong>1</strong></li>
+<li>新增路由選項 <code>override_address</code> 和 <code>override_port</code> <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/dns/#cache_capacity">DNS</a>。</p>
+<p><strong>2</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule_action/#override_address">規則動作</a>及<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-direct-%E5%87%BA%E7%AB%99%E4%B8%AD%E7%9A%84%E7%9B%AE%E6%A8%99%E5%9C%B0%E5%9D%80%E8%A6%86%E5%AF%AB%E6%AC%84%E4%BD%8D%E5%88%B0%E8%B7%AF%E7%94%B1%E6%AC%84%E4%BD%8D">將目標覆蓋欄位遷移至路由選項</a>。</p>
+<h4 id="1110-alpha15">1.11.0-alpha.15</h4>
+<ul>
+<li>改進多網絡撥號 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新增的選項允許靈活設定網絡策略。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/dial/#network_strategy">撥號欄位</a>、<a href="/zh-HK/docs/configuration/route/rule_action/#network_strategy">規則動作</a>及<a href="/zh-HK/docs/configuration/route/#default_network_strategy">路由</a>。</p>
+<h4 id="1110-alpha14">1.11.0-alpha.14</h4>
+<ul>
+<li>新增多網絡撥號 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>類似於 Surge 的策略。</p>
+<p>新增的選項允許使用多個網絡介面建立連線、優先或僅使用某類介面，以及設定逾時後回退到其他介面的等待時間。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/dial/#network_strategy">撥號欄位</a>、<a href="/zh-HK/docs/configuration/route/rule_action/#network_strategy">規則動作</a>及<a href="/zh-HK/docs/configuration/route/#default_network_strategy">路由</a>。</p>
+<h4 id="1110-alpha13">1.11.0-alpha.13</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1110-alpha12">1.11.0-alpha.12</h4>
+<ul>
+<li>將路由選項合併至路由動作 <strong>1</strong></li>
+<li>新增 <code>network_type</code>、<code>network_is_expensive</code> 和 <code>network_is_constrainted</code> 規則項 <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>DNS 路由動作中的路由選項不再視為已棄用，參閱 <a href="/zh-HK/docs/configuration/dns/rule_action/">DNS 路由動作</a>。</p>
+<p>此外，現在也可以在路由動作中設定 <code>udp_disable_domain_unmapping</code> 和 <code>udp_connect</code>，參閱<a href="/zh-HK/docs/configuration/route/rule_action/">路由動作</a>。</p>
+<p><strong>2</strong>:</p>
+<p>使用圖形介面用戶端時，可透過新的路由規則項匹配網絡類型（Wi-Fi、流動網絡等）、網絡是否按用量收費，以及是否啟用了低數據模式。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule/">路由規則</a>、<a href="/zh-HK/docs/configuration/dns/rule/">DNS 路由規則</a>及<a href="/zh-HK/docs/configuration/rule-set/headless-rule/">無頭規則</a>。</p>
+<h4 id="1110-alpha9">1.11.0-alpha.9</h4>
+<ul>
+<li>改進 TUN 兼容性 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>啟用 <code>gvisor</code> TUN 協定堆疊時，即使路由檢查已放行請求，只要出站連線建立失敗，就可以直接回覆 TCP RST，不需要先建立入站連線。</p>
+<h4 id="1110-alpha7">1.11.0-alpha.7</h4>
+<ul>
+<li>引入規則動作 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新的規則動作取代了舊版入站欄位和特殊出站欄位，並可用於預先匹配 <strong>2</strong>。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule/">規則</a>、<a href="/zh-HK/docs/configuration/route/rule_action/">規則動作</a>、<a href="/zh-HK/docs/configuration/dns/rule/">DNS 規則</a>及 <a href="/zh-HK/docs/configuration/dns/rule_action/">DNS 規則動作</a>。</p>
+<p>遷移方法參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB%E8%88%8A%E7%89%88%E7%89%B9%E6%AE%8A%E5%87%BA%E7%AB%99%E5%88%B0%E8%A6%8F%E5%89%87%E5%8B%95%E4%BD%9C">將舊版特殊出站遷移至規則動作</a>、<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB%E8%88%8A%E7%89%88%E5%85%A5%E7%AB%99%E6%AC%84%E4%BD%8D%E5%88%B0%E8%A6%8F%E5%89%87%E5%8B%95%E4%BD%9C">將舊版入站欄位遷移至規則動作</a>及<a href="https://github.com/SagerNet/sing-box/blob/05ea0ca00effea4a8e58acdc6c239e153218acfe/docs/migration.md#migrate-legacy-dns-route-options-to-rule-actions">將舊版 DNS 路由選項遷移至規則動作</a>。</p>
+<p><strong>2</strong>:</p>
+<p>類似於 Surge 的預先匹配。</p>
+<p>具體而言，新的規則動作允許在連線建立前使用 TCP RST（針對 TCP 連線）和 ICMP 連接埠不可達訊息（針對 UDP 封包）拒絕連線，從而改善 TUN 的兼容性。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/rule_action/">規則動作</a>。</p>
+<h4 id="1110-alpha6">1.11.0-alpha.6</h4>
+<ul>
+<li>將 quic-go 更新至 v0.48.1</li>
+<li>修正 TUN 閘道設定不正確的問題</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1110-alpha2">1.11.0-alpha.2</h4>
+<ul>
+<li>使用已棄用功能時發出警告</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1110-alpha1">1.11.0-alpha.1</h4>
+<ul>
+<li>將 quic-go 更新至 v0.48.0</li>
+<li>修正與改進</li>
+</ul>
+<h3 id="1101">1.10.1</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h3 id="1100">1.10.0</h3>
+<p>自 1.9 以來的重要變更</p>
+<ul>
+<li>引入自動重新導向 <strong>1</strong></li>
+<li>新增 AdGuard DNS Filter 支援 <strong>2</strong></li>
+<li>合併 TUN 地址欄位 <strong>3</strong></li>
+<li>為 <code>auto-route</code> 和 <code>auto-redirect</code> 新增自訂選項 <strong>4</strong></li>
+<li>停止支援 go1.18 和 go1.19 <strong>5</strong></li>
+<li>JSON 設定現支援尾隨逗號</li>
+<li>改進協定探測器 <strong>6</strong></li>
+<li>新增 <code>inline</code> 規則集類型 <strong>7</strong></li>
+<li>Clash API 新增存取控制選項 <strong>8</strong></li>
+<li>新增 DNS 地址過濾規則項 <code>rule_set_ip_cidr_accept_empty</code> <strong>9</strong></li>
+<li>本機規則集新增自動重新載入支援</li>
+<li>更新 fsnotify 的使用方式 <strong>10</strong></li>
+<li><code>rule-set match</code> 指令新增 IP 地址支援</li>
+<li>新增 <code>rule-set decompile</code> 指令</li>
+<li>新增規則項 <code>process_path_regex</code></li>
+<li>將 uTLS 更新至 v1.6.7 <strong>11</strong></li>
+<li>優化規則集的記憶體用量 <strong>12</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新增的自動重新導向功能允許 TUN 自動設定連線重新導向，以提升代理性能。</p>
+<p>啟用自動重新導向後，新增的路由地址集選項可將指定規則集中的目標 IP CIDR 規則自動設定到防火牆。</p>
+<p>可讓指定的目標或指定範圍以外的目標繞過 sing-box 路由，以獲得更好的性能（例如在路由器上保留直連流量的硬件卸載功能）。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tun/">TUN</a>。</p>
+<p><strong>2</strong>:</p>
+<p>有了這項新功能，不需要安裝 AdGuard Home 即可在 sing-box 中使用 AdGuard DNS Filter 列表。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/rule-set/adguard/">AdGuard DNS Filter</a>。</p>
+<p><strong>3</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/migration/#tun-%E5%9C%B0%E5%9D%80%E6%AC%84%E4%BD%8D%E5%B7%B2%E5%90%88%E4%BD%B5">遷移指南</a>。</p>
+<p><strong>4</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tun/#iproute2_table_index">iproute2_table_index</a>、<a href="/zh-HK/docs/configuration/inbound/tun/#iproute2_rule_index">iproute2_rule_index</a>、<a href="/zh-HK/docs/configuration/inbound/tun/#auto_redirect_input_mark">auto_redirect_input_mark</a> 和 <a href="/zh-HK/docs/configuration/inbound/tun/#auto_redirect_output_mark">auto_redirect_output_mark</a>。</p>
+<p><strong>5</strong>:</p>
+<p>由於維護不易，編譯 sing-box 1.10.0 至少需要 Go 1.20。</p>
+<p><strong>6</strong>:</p>
+<p>新增 BitTorrent、DTLS、RDP 和 SSH 協定探測器。</p>
+<p>QUIC 探測器現可從 Chromium 請求中正確提取伺服器名稱，並識別常見的 QUIC 用戶端，包括 Chromium、Safari、Firefox 和 quic-go（包括偽裝為 Chrome 的 uquic）。</p>
+<p><strong>7</strong>:</p>
+<p><a href="/zh-HK/docs/configuration/rule-set/">規則集</a>新增 inline 類型，並將其設為預設類型。可直接編寫無頭規則，不需要建立規則集檔案。</p>
+<p><strong>8</strong>:</p>
+<p>使用新增的存取控制選項，既可允許 Clash 面板存取區域網絡中的 Clash API，也可手動指定允許存取 API 的網站，不需要向所有網站開放。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/experimental/clash-api/">Clash API</a>。</p>
+<p><strong>9</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/dns/rule/#rule_set_ip_cidr_accept_empty">DNS 規則</a>。</p>
+<p><strong>10</strong>:</p>
+<p>sing-box 現已正確使用 fsnotify。在目標檔案被刪除或透過重新命名（例如 <code>mv</code>）重新建立時，仍會繼續監察。</p>
+<p>此更改影響所有支援重新載入的路徑選項，包括 <code>tls.certificate_path</code>、<code>tls.key_path</code>、<code>tls.ech.key_path</code> 和 <code>rule_set.path</code>。</p>
+<p><strong>11</strong>:</p>
+<p>部分舊版 Chrome 指紋已移除，將回退至 chrome，參閱 <a href="/zh-HK/docs/configuration/shared/tls/#utls">uTLS</a>。</p>
+<p><strong>12</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/configuration/rule-set/source-format/#version">源檔案格式</a>。</p>
+<h3 id="197">1.9.7</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1100-beta11">1.10.0-beta.11</h4>
+<ul>
+<li>將 uTLS 更新至 v1.6.7 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>部分舊版 Chrome 指紋已移除，將回退至 chrome，參閱 <a href="/zh-HK/docs/configuration/shared/tls/#utls">uTLS</a>。</p>
+<h4 id="1100-beta10">1.10.0-beta.10</h4>
+<ul>
+<li>新增規則項 <code>process_path_regex</code></li>
+<li>修正與改進</li>
+</ul>
+<p><em>macOS 獨立版 sing-box（&gt;=1.9.5 且 &lt;1.10.0-beta.11）現在可能會在沒有任何提示的情況下啟動失敗。需要手動授予系統延伸功能<strong>完整磁碟存取權</strong>才能啟動，可能是因為 Apple 更改了安全策略。我們將在後續版本中向用戶提示此事。</em></p>
+<h3 id="196">1.9.6</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h3 id="195">1.9.5</h3>
+<ul>
+<li>將 quic-go 更新至 v0.47.0</li>
+<li>修正直連撥號器未解析域名的問題</li>
+<li>修正取得到空的 DNS 快取時未傳回錯誤的問題</li>
+<li>修正使用 go1.23 建構的問題</li>
+<li>修正流協定探測器</li>
+<li>修正 Clash API 的重新導向錯誤</li>
+<li>修正 WireGuard 事件通道洩漏</li>
+<li>修正快取連線導致讀取截止時間失效的問題</li>
+<li>修正 Windows 將已中斷的介面選為預設介面的問題</li>
+<li>更新 Apple 平台用戶端的套件識別碼 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/migration/#apple-%E5%B9%B3%E5%8F%B0%E7%94%A8%E6%88%B6%E7%AB%AF%E7%9A%84-bundle-identifier-%E6%9B%B4%E6%96%B0">遷移指南</a>。</p>
+<p>我們仍在努力讓所有 sing-box App 重新上架 App Store，預計一星期內完成（目前已可在 App Store 下載 SFI，其他 App 可透過 TestFlight 取得）。</p>
+<h4 id="1100-beta8">1.10.0-beta.8</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p><em>在一位網友的幫助下，我們正在讓 sing-box App 重新上架 App Store，預計一個月內完成（目前已可透過 TestFlight 取得）。</em></p>
+<h4 id="1100-beta7">1.10.0-beta.7</h4>
+<ul>
+<li>將 quic-go 更新至 v0.47.0</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1100-beta6">1.10.0-beta.6</h4>
+<ul>
+<li>新增 RDP 協定探測器</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1100-beta5">1.10.0-beta.5</h4>
+<ul>
+<li><a href="/zh-HK/docs/configuration/experimental/clash-api/">Clash API</a> 新增 PNA 支援</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1100-beta3">1.10.0-beta.3</h4>
+<ul>
+<li>新增 SSH 協定探測器</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1100-beta2">1.10.0-beta.2</h4>
+<ul>
+<li>使用 go1.23 建構</li>
+<li>修正與改進</li>
+</ul>
+<h3 id="194">1.9.4</h3>
+<ul>
+<li>將 quic-go 更新至 v0.46.0</li>
+<li>更新 Hysteria2 的 BBR 擠塞控制</li>
+<li>根據域名策略過濾 HTTPS 記錄中的 ipv4hint/ipv6hint</li>
+<li>修正 Android 上使用程序規則時當機的問題</li>
+<li>修正地址過濾規則錯誤接受非 IP 查詢的問題</li>
+<li>修正 Shadowsocks AEAD 多用戶入站的 UDP 伺服器</li>
+<li>修正 V2Ray QUIC 傳輸層的預設應用層協定列表</li>
+<li>修正連接埠範圍設定選項預設結束值不正確的問題</li>
+<li>修正 V2Ray 傳輸層的重設問題</li>
+<li>修正為 <code>domain_suffix</code> 產生規則集時出現重複鍵導致的 panic</li>
+<li>修正探測協定時的 UDP 連線洩漏</li>
+<li>修正與改進</li>
+</ul>
+<p><em>由於我們的 Apple 開發者帳戶出現問題，Apple 平台上的 sing-box App 暫時無法下載或更新。如果你的公司或組織願意幫助我們重新上架 App Store，請<a href="mailto:contact@sagernet.org">聯絡我們</a>。</em></p>
+<h4 id="1100-alpha29">1.10.0-alpha.29</h4>
+<ul>
+<li>將 quic-go 更新至 v0.46.0</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1100-alpha25">1.10.0-alpha.25</h4>
+<ul>
+<li>新增 AdGuard DNS Filter 支援 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>有了這項新功能，不需要安裝 AdGuard Home 即可在 sing-box 中使用 AdGuard DNS Filter 列表。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/rule-set/adguard/">AdGuard DNS Filter</a>。</p>
+<h4 id="1100-alpha23">1.10.0-alpha.23</h4>
+<ul>
+<li>QUIC 探測器新增 Chromium 支援</li>
+<li>QUIC 探測器新增用戶端類型識別支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>QUIC 探測器現可從 Chromium 請求中正確提取伺服器名稱，並識別常見的 QUIC 用戶端，包括 Chromium、Safari、Firefox 和 quic-go（包括偽裝為 Chrome 的 uquic）。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/sniff/">協定探測</a>及<a href="/zh-HK/docs/configuration/route/rule/#client">路由規則</a>。</p>
+<h4 id="1100-alpha22">1.10.0-alpha.22</h4>
+<ul>
+<li>優化規則集的記憶體用量 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/configuration/rule-set/source-format/#version">源檔案格式</a>。</p>
+<h4 id="1100-alpha20">1.10.0-alpha.20</h4>
+<ul>
+<li>新增 DTLS 協定探測器</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1100-alpha19">1.10.0-alpha.19</h4>
+<ul>
+<li>新增 <code>rule-set decompile</code> 指令</li>
+<li><code>rule-set match</code> 指令新增 IP 地址支援</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1100-alpha18">1.10.0-alpha.18</h4>
+<ul>
+<li>新增 <code>inline</code> 規則集類型 <strong>1</strong></li>
+<li>本機規則集新增自動重新載入支援</li>
+<li>更新 fsnotify 的使用方式 <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/zh-HK/docs/configuration/rule-set/">規則集</a>新增 inline 類型，並將其設為預設類型。可直接編寫無頭規則，不需要建立規則集檔案。</p>
+<p><strong>2</strong>:</p>
+<p>sing-box 現已正確使用 fsnotify。在目標檔案被刪除或透過重新命名（例如 <code>mv</code>）重新建立時，仍會繼續監察。</p>
+<p>此更改影響所有支援重新載入的路徑選項，包括 <code>tls.certificate_path</code>、<code>tls.key_path</code>、<code>tls.ech.key_path</code> 和 <code>rule_set.path</code>。</p>
+<h4 id="1100-alpha17">1.10.0-alpha.17</h4>
+<ul>
+<li>一些較為混亂的改動 <strong>1</strong></li>
+<li>重新命名 <code>rule_set_ipcidr_match_source</code> 規則項 <strong>2</strong></li>
+<li>新增 DNS 地址過濾規則項 <code>rule_set_ip_cidr_accept_empty</code> <strong>3</strong></li>
+<li>將 quic-go 更新至 v0.45.1</li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>此版本可能存在功能異常，請積極反映遇到的問題。</p>
+<p><strong>2</strong>:</p>
+<p>路由和 DNS 規則項 <code>rule_set_ipcidr_match_source</code> 已更名為 <code>rule_set_ip_cidr_match_source</code>，舊名稱將在 sing-box 1.11.0 中移除。</p>
+<p><strong>3</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/dns/rule/#rule_set_ip_cidr_accept_empty">DNS 規則</a>。</p>
+<h4 id="1100-alpha16">1.10.0-alpha.16</h4>
+<ul>
+<li>為 <code>auto-route</code> 和 <code>auto-redirect</code> 新增自訂選項 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tun/#iproute2_table_index">iproute2_table_index</a>、<a href="/zh-HK/docs/configuration/inbound/tun/#iproute2_rule_index">iproute2_rule_index</a>、<a href="/zh-HK/docs/configuration/inbound/tun/#auto_redirect_input_mark">auto_redirect_input_mark</a> 和 <a href="/zh-HK/docs/configuration/inbound/tun/#auto_redirect_output_mark">auto_redirect_output_mark</a>。</p>
+<h4 id="1100-alpha13">1.10.0-alpha.13</h4>
+<ul>
+<li>合併 TUN 地址欄位 <strong>1</strong></li>
+<li>自動重新導向新增路由地址集支援 <strong>2</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/migration/#tun-%E5%9C%B0%E5%9D%80%E6%AC%84%E4%BD%8D%E5%B7%B2%E5%90%88%E4%BD%B5">遷移指南</a>。</p>
+<p><strong>2</strong>:</p>
+<p>此功能可將指定規則集中的目標 IP CIDR 規則自動設定到防火牆。</p>
+<p>可讓指定的目標或指定範圍以外的目標繞過 sing-box 路由，以獲得更好的性能（例如在路由器上保留直連流量的硬件卸載功能）。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tun/#route_address_set">route_address_set</a> 和 <a href="/zh-HK/docs/configuration/inbound/tun/#route_exclude_address_set">route_exclude_address_set</a>。</p>
+<h4 id="1100-alpha12">1.10.0-alpha.12</h4>
+<ul>
+<li>修正自動重新導向未正確設定 nftables forward 鏈的問題</li>
+<li>修正與改進</li>
+</ul>
+<h3 id="193">1.9.3</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1100-alpha10">1.10.0-alpha.10</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h3 id="192">1.9.2</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1100-alpha8">1.10.0-alpha.8</h4>
+<ul>
+<li>停止支援 go1.18 和 go1.19 <strong>1</strong></li>
+<li>將 quic-go 更新至 v0.45.0</li>
+<li>更新 Hysteria2 的 BBR 擠塞控制</li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>由於維護不易，編譯 sing-box 1.10.0 至少需要 Go 1.20。</p>
+<h3 id="191">1.9.1</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1100-alpha7">1.10.0-alpha.7</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1100-alpha5">1.10.0-alpha.5</h4>
+<ul>
+<li>改進自動重新導向 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新增 nftables 支援和 DNS 劫持功能。</p>
+<p>同時啟用 <code>auto_route</code> 和 <code>auto_redirect</code> 的 TUN 入站現在<strong>不需要人工干預</strong>即可在路由器上正常運作。</p>
+<h4 id="1100-alpha4">1.10.0-alpha.4</h4>
+<ul>
+<li>修正自動重新導向 <strong>1</strong></li>
+<li>改進 Linux 上的自動路由 <strong>2</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>同時啟用 <code>auto_route</code> 和 <code>auto_redirect</code> 的 TUN 入站現在可以在路由器上正常運作。</p>
+<p><strong>2</strong>:</p>
+<p>同時啟用 <code>auto_route</code> 和 <code>strict_route</code> 的 TUN 入站現在可以在路由器和伺服器上正常運作，但需要更新 <a href="/zh-HK/docs/configuration/inbound/tun/#exclude_interface">exclude_interface</a> 的用法。</p>
+<h4 id="1100-alpha2">1.10.0-alpha.2</h4>
+<ul>
+<li>將自動重新導向移至 TUN <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新增 Linux 支援。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tun/#auto_redirect">TUN</a>。</p>
+<h4 id="1100-alpha1">1.10.0-alpha.1</h4>
+<ul>
+<li>JSON 設定現支援尾隨逗號</li>
+<li>為 Android 新增簡易自動重新導向功能 <strong>1</strong></li>
+<li>新增 BitTorrent 協定探測器 <strong>2</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>現在可以在 sing-box Android 用戶端中使用 redirect 入站，並透過 su 自動設定 IPv4 TCP 重新導向。</p>
+<p>有些用戶一直認定 redirect 比系統 HTTP 代理更省電，這項功能或許能緩解他們的執念。</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/redirect/">Redirect</a>。</p>
+<p><strong>2</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/sniff/">協定探測</a>。</p>
+<h3 id="190">1.9.0</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p>自 1.8 以來的重要變更</p>
+<ul>
+<li>更新 <code>domain_suffix</code> 的行為 <strong>1</strong></li>
+<li>更新 Windows 上的 <code>process_path</code> 格式 <strong>2</strong></li>
+<li>新增地址過濾 DNS 規則項 <strong>3</strong></li>
+<li>新增對 <code>client-subnet</code> DNS 選項的支援 <strong>4</strong></li>
+<li>新增被拒絕的 DNS 回應快取支援 <strong>5</strong></li>
+<li>新增平台 HTTP 代理選項 <code>bypass_domain</code> 和 <code>search_domain</code> <strong>6</strong></li>
+<li>補齊 DNS 規則中缺失的 <code>rule_set_ipcidr_match_source</code> 規則項 <strong>7</strong></li>
+<li>處理 Windows 電源事件</li>
+<li>停用 <code>dns.independent_cache</code> 時，始終停用 FakeIP DNS 傳輸的快取</li>
+<li>改進 DNS 截斷行為</li>
+<li>更新 Hysteria 協定</li>
+<li>將 quic-go 更新至 v0.43.1</li>
+<li>將 gVisor 更新至 20240422.0</li>
+<li>緩解 TunnelVision 攻擊 <strong>8</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/migration/#domain_suffix-%E8%A1%8C%E7%82%BA%E6%9B%B4%E6%96%B0">遷移指南</a>。</p>
+<p><strong>2</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/migration/#windows-%E4%B8%8A-process_path-%E6%A0%BC%E5%BC%8F%E7%9A%84%E6%9B%B4%E6%96%B0">遷移指南</a>。</p>
+<p><strong>3</strong>:</p>
+<p>新的 DNS 功能允許透過 <strong>DNS 洩漏</strong>更精確地讓中國網站繞過代理。使用此方法時，請勿使用明文本機 DNS。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/dns/rule/#%E8%88%8A%E7%89%88%E5%9C%B0%E5%9D%80%E7%AF%A9%E9%81%B8%E6%AC%84%E4%BD%8D">舊版地址過濾欄位</a>。</p>
+<p>已更新<a href="/zh-HK/docs/manual/proxy/client/#%E4%B8%AD%E5%9C%8B%E7%94%A8%E6%88%B6%E7%9A%84%E6%B5%81%E9%87%8F%E5%88%86%E6%B5%81%E7%94%A8%E6%B3%95">用戶端示例</a>。</p>
+<p><strong>4</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/dns/">DNS</a>、<a href="/zh-HK/docs/configuration/dns/server/">DNS 伺服器</a>及 <a href="/zh-HK/docs/configuration/dns/rule/">DNS 規則</a>。</p>
+<p>得益於此功能，<code>alpha.1</code> 中提到的場景不再洩漏 DNS 請求，因此已更新<a href="/zh-HK/docs/manual/proxy/client/#%E4%B8%AD%E5%9C%8B%E7%94%A8%E6%88%B6%E7%9A%84%E6%B5%81%E9%87%8F%E5%88%86%E6%B5%81%E7%94%A8%E6%B3%95">用戶端示例</a>。</p>
+<p><strong>5</strong>:</p>
+<p>此功能允許快取<a href="/zh-HK/docs/configuration/dns/rule/#%E8%88%8A%E7%89%88%E5%9C%B0%E5%9D%80%E7%AF%A9%E9%81%B8%E6%AC%84%E4%BD%8D">舊版地址過濾欄位</a>的檢查結果，直至過期。</p>
+<p><strong>6</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tun/">TUN</a> 入站。</p>
+<p><strong>7</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/dns/rule/">DNS 規則</a>。</p>
+<p><strong>8</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/manual/misc/tunnelvision/">TunnelVision</a>。</p>
+<h4 id="190-rc22">1.9.0-rc.22</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="190-rc20">1.9.0-rc.20</h4>
+<ul>
+<li>Linux 自動路由優先使用 <code>*_route_address</code></li>
+<li>修正 Darwin 自動路由中的 <code>*_route_address</code></li>
+</ul>
+<h4 id="1814">1.8.14</h4>
+<ul>
+<li>修正 Hysteria2 的 panic</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="190-rc18">1.9.0-rc.18</h4>
+<ul>
+<li>EDNS0 用戶端子網選項新增自訂前綴支援</li>
+<li>修正 Hysteria2 當機問題</li>
+<li>修正 <code>store_rdrc</code> 損壞的問題</li>
+<li>將 quic-go 更新至 v0.43.1</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="190-rc16">1.9.0-rc.16</h4>
+<ul>
+<li>緩解 TunnelVision 攻擊 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/manual/misc/tunnelvision/">TunnelVision</a>。</p>
+<h4 id="190-rc15">1.9.0-rc.15</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1813">1.8.13</h4>
+<ul>
+<li>修正 FakeIP 映射</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="190-rc14">1.9.0-rc.14</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="190-rc13">1.9.0-rc.13</h4>
+<ul>
+<li>更新 Hysteria 協定</li>
+<li>將 quic-go 更新至 v0.43.0</li>
+<li>將 gVisor 更新至 20240422.0</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="1812">1.8.12</h4>
+<ul>
+<li>現已提供官方 APT 和 DNF 套件庫 <strong>1</strong></li>
+<li>修正 QUIC 相關協定的封包 MTU 設定</li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>套件庫包含穩定版和測試版，參閱 <a href="/zh-HK/docs/installation/package-manager/">https://sing-box.sagernet.org/installation/package-manager/</a></p>
+<h4 id="190-rc11">1.9.0-rc.11</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1811">1.8.11</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="1810">1.8.10</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="190-beta17">1.9.0-beta.17</h4>
+<ul>
+<li>將 <code>quic-go</code> 更新至 v0.42.0</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="190-beta16">1.9.0-beta.16</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p><em>Apple 暫時阻止了我們透過 TestFlight 分發 App（可能是測試版本過多）。目前無法加入測試、安裝或更新 sing-box 測試版 App，請耐心等待處理。</em></p>
+<h4 id="190-beta14">1.9.0-beta.14</h4>
+<ul>
+<li>將 gVisor 更新至 20240212.0-65-g71212d503</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="189">1.8.9</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="188">1.8.8</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="190-beta7">1.9.0-beta.7</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="190-beta6">1.9.0-beta.6</h4>
+<ul>
+<li>修正地址過濾 DNS 規則項 <strong>1</strong></li>
+<li>修正 DNS 出站傳回錯誤數據的問題</li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>修正了地址過濾 DNS 規則在某些情況下錯誤拒絕回應的問題。如果已啟用 <code>store_rdrc</code> 儲存結果，請考慮清空快取檔案。</p>
+<h4 id="187">1.8.7</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="190-alpha15">1.9.0-alpha.15</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="190-alpha14">1.9.0-alpha.14</h4>
+<ul>
+<li>改進 DNS 截斷行為</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="190-alpha13">1.9.0-alpha.13</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="186">1.8.6</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="190-alpha12">1.9.0-alpha.12</h4>
+<ul>
+<li>處理 Windows 電源事件</li>
+<li>停用 <code>dns.independent_cache</code> 時，始終停用 FakeIP DNS 傳輸的快取</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="190-alpha11">1.9.0-alpha.11</h4>
+<ul>
+<li>補齊 DNS 規則中缺失的 <code>rule_set_ipcidr_match_source</code> 規則項 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/dns/rule/">DNS 規則</a>。</p>
+<h4 id="190-alpha10">1.9.0-alpha.10</h4>
+<ul>
+<li>新增平台 HTTP 代理選項 <code>bypass_domain</code> 和 <code>search_domain</code> <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tun/">TUN</a> 入站。</p>
+<h4 id="190-alpha8">1.9.0-alpha.8</h4>
+<ul>
+<li>新增被拒絕的 DNS 回應快取支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>此功能允許快取<a href="/zh-HK/docs/configuration/dns/rule/#%E8%88%8A%E7%89%88%E5%9C%B0%E5%9D%80%E7%AF%A9%E9%81%B8%E6%AC%84%E4%BD%8D">舊版地址過濾欄位</a>的檢查結果，直至過期。</p>
+<h4 id="190-alpha7">1.9.0-alpha.7</h4>
+<ul>
+<li>將 gVisor 更新至 20240206.0</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="190-alpha6">1.9.0-alpha.6</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="190-alpha3">1.9.0-alpha.3</h4>
+<ul>
+<li>將 <code>quic-go</code> 更新至 v0.41.0</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="190-alpha2">1.9.0-alpha.2</h4>
+<ul>
+<li>新增對 <code>client-subnet</code> DNS 選項的支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/dns/">DNS</a>、<a href="/zh-HK/docs/configuration/dns/server/">DNS 伺服器</a>及 <a href="/zh-HK/docs/configuration/dns/rule/">DNS 規則</a>。</p>
+<p>得益於此功能，<code>alpha.1</code> 中提到的場景不再洩漏 DNS 請求，因此已更新<a href="/zh-HK/docs/manual/proxy/client/#%E4%B8%AD%E5%9C%8B%E7%94%A8%E6%88%B6%E7%9A%84%E6%B5%81%E9%87%8F%E5%88%86%E6%B5%81%E7%94%A8%E6%B3%95">用戶端示例</a>。</p>
+<h4 id="190-alpha1">1.9.0-alpha.1</h4>
+<ul>
+<li>更新 <code>domain_suffix</code> 的行為 <strong>1</strong></li>
+<li>更新 Windows 上的 <code>process_path</code> 格式 <strong>2</strong></li>
+<li>新增地址過濾 DNS 規則項 <strong>3</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/migration/#domain_suffix-%E8%A1%8C%E7%82%BA%E6%9B%B4%E6%96%B0">遷移指南</a>。</p>
+<p><strong>2</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/migration/#windows-%E4%B8%8A-process_path-%E6%A0%BC%E5%BC%8F%E7%9A%84%E6%9B%B4%E6%96%B0">遷移指南</a>。</p>
+<p><strong>3</strong>:</p>
+<p>新的 DNS 功能允許透過 <strong>DNS 洩漏</strong>更精確地讓中國網站繞過代理。使用此方法時，請勿使用明文本機 DNS。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/dns/rule/#%E8%88%8A%E7%89%88%E5%9C%B0%E5%9D%80%E7%AF%A9%E9%81%B8%E6%AC%84%E4%BD%8D">舊版地址過濾欄位</a>。</p>
+<p>已更新<a href="/zh-HK/docs/manual/proxy/client/#%E4%B8%AD%E5%9C%8B%E7%94%A8%E6%88%B6%E7%9A%84%E6%B5%81%E9%87%8F%E5%88%86%E6%B5%81%E7%94%A8%E6%B3%95">用戶端示例</a>。</p>
+<h4 id="185">1.8.5</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="184">1.8.4</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="182">1.8.2</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="181">1.8.1</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h3 id="180">1.8.0</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p>自 1.7 以來的重要變更</p>
+<ul>
+<li>將快取檔案從 Clash API 遷移至獨立選項 <strong>1</strong></li>
+<li>引入<a href="/zh-HK/docs/configuration/rule-set/">規則集</a> <strong>2</strong></li>
+<li>新增 <code>sing-box geoip</code>、<code>sing-box geosite</code> 和 <code>sing-box rule-set</code> 指令 <strong>3</strong></li>
+<li>允許嵌套邏輯規則 <strong>4</strong></li>
+<li>將 <code>source_ip_is_private</code> 和 <code>ip_is_private</code> 獨立為規則項 <strong>5</strong></li>
+<li>在 JSON 解碼錯誤訊息中新增上下文 <strong>6</strong></li>
+<li>拒絕內部 FakeIP 查詢 <strong>7</strong></li>
+<li>TUN 和 WireGuard 系統介面新增 GSO 支援 <strong>8</strong></li>
+<li>URLTest 出站新增 <code>idle_timeout</code> 選項 <strong>9</strong></li>
+<li>新增簡單的回環偵測</li>
+<li>優化閒置連線的記憶體用量</li>
+<li>將 uTLS 更新至 1.5.4 <strong>10</strong></li>
+<li>更新依賴 <strong>11</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/configuration/experimental/cache-file/">快取檔案</a>及<a href="/zh-HK/docs/migration/#%E5%B0%87%E5%BF%AB%E5%8F%96%E6%AA%94%E6%A1%88%E5%BE%9E-clash-api-%E9%81%B7%E7%A7%BB%E5%88%B0%E7%8D%A8%E7%AB%8B%E9%81%B8%E9%A0%85">遷移指南</a>。</p>
+<p><strong>2</strong>:</p>
+<p>規則集是一組獨立的規則，可編譯為二進制檔案以提升性能。與舊版 GeoIP 和 Geosite 資源相比，規則集能包含更多類型的規則，載入更快，記憶體用量更低，還能自動更新。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/#rule_set">路由#rule_set</a>、<a href="/zh-HK/docs/configuration/route/rule/">路由規則</a>、<a href="/zh-HK/docs/configuration/dns/rule/">DNS 規則</a>、<a href="/zh-HK/docs/configuration/rule-set/">規則集</a>、<a href="/zh-HK/docs/configuration/rule-set/source-format/">源檔案格式</a>及<a href="/zh-HK/docs/configuration/rule-set/headless-rule/">無頭規則</a>。</p>
+<p>GEO 資源的遷移方法參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-geoip-%E5%88%B0%E8%A6%8F%E5%89%87%E9%9B%86">將 GeoIP 遷移至規則集</a>及<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-geosite-%E5%88%B0%E8%A6%8F%E5%89%87%E9%9B%86">將 Geosite 遷移至規則集</a>。</p>
+<p><strong>3</strong>:</p>
+<p>新指令可管理 GeoIP、Geosite 和規則集資源，並幫助將 GEO 資源遷移至規則集。</p>
+<p><strong>4</strong>:</p>
+<p>路由規則、DNS 規則和新的無頭規則中的邏輯規則現允許嵌套其他邏輯規則。</p>
+<p><strong>5</strong>:</p>
+<p>GeoIP 中從來沒有 <code>private</code> 這個國家代碼，該功能實際由 V2Ray 在內部實現。由於 GeoIP 已棄用，我們將此規則獨立出來，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-geoip-%E5%88%B0%E8%A6%8F%E5%89%87%E9%9B%86">遷移指南</a>。</p>
+<p><strong>6</strong>:</p>
+<p>JSON 解析錯誤現在會包含目前鍵的路徑。僅在使用 Go 1.21 或更高版本編譯時生效。</p>
+<p><strong>7</strong>:</p>
+<p>所有內部 DNS 查詢現在都會跳過 <code>server</code> 類型為 <code>fakeip</code> 的 DNS 規則，預設 DNS 伺服器也不能再設為 <code>fakeip</code>。</p>
+<p>此更改旨在阻止錯誤用法，通常不需要採取任何操作。</p>
+<p><strong>8</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tun/">TUN</a> 入站和 <a href="/zh-HK/docs/configuration/outbound/wireguard/">WireGuard</a> 出站。</p>
+<p><strong>9</strong>:</p>
+<p>URLTest 閒置一段時間後，會暫停定時延遲測試。</p>
+<p><strong>10</strong>:</p>
+<p>新增了一些<a href="/zh-HK/docs/configuration/shared/tls/#utls">指紋</a>。此外，從該版本起，uTLS 至少需要 Go 1.20。</p>
+<p><strong>11</strong>:</p>
+<p>將 <code>cloudflare-tls</code>、<code>gomobile</code>、<code>smux</code>、<code>tfo-go</code> 和 <code>wireguard-go</code> 更新至最新版本，將 <code>quic-go</code> 更新至 <code>0.40.1</code>，將 <code>gvisor</code> 更新至 <code>20231204.0</code></p>
+<h4 id="180-rc11">1.8.0-rc.11</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="178">1.7.8</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="180-rc10">1.8.0-rc.10</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="177">1.7.7</h4>
+<ul>
+<li>修正 V2Ray 傳輸層的 <code>path</code> 驗證行為 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/v2ray-transport/">V2Ray 傳輸層</a>。</p>
+<h4 id="180-rc7">1.8.0-rc.7</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="180-rc3">1.8.0-rc.3</h4>
+<ul>
+<li>修正 V2Ray 傳輸層的 <code>path</code> 驗證行為 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/shared/v2ray-transport/">V2Ray 傳輸層</a>。</p>
+<h4 id="176">1.7.6</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="180-rc1">1.8.0-rc.1</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="180-beta9">1.8.0-beta.9</h4>
+<ul>
+<li>新增簡單的回環偵測</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="175">1.7.5</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="180-alpha17">1.8.0-alpha.17</h4>
+<ul>
+<li>TUN 和 WireGuard 系統介面新增 GSO 支援 <strong>1</strong></li>
+<li>將 uTLS 更新至 1.5.4 <strong>2</strong></li>
+<li>更新依賴 <strong>3</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tun/">TUN</a> 入站和 <a href="/zh-HK/docs/configuration/outbound/wireguard/">WireGuard</a> 出站。</p>
+<p><strong>2</strong>:</p>
+<p>新增了一些<a href="/zh-HK/docs/configuration/shared/tls/#utls">指紋</a>。此外，從該版本起，uTLS 至少需要 Go 1.20。</p>
+<p><strong>3</strong>:</p>
+<p>將 <code>cloudflare-tls</code>、<code>gomobile</code>、<code>smux</code>、<code>tfo-go</code> 和 <code>wireguard-go</code> 更新至最新版本，將 <code>gvisor</code> 更新至 <code>20231204.0</code></p>
+<p>這可能導致某些功能出問題，祝你好運！</p>
+<h4 id="174">1.7.4</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p><em>由於等待時間過長，此版本不再等待 Apple App Store 審核通過後才發佈，因此 Apple 平台上的更新會延遲。</em></p>
+<h4 id="180-alpha16">1.8.0-alpha.16</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="180-alpha15">1.8.0-alpha.15</h4>
+<ul>
+<li>一些較為混亂的改動 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>此項改動旨在優化閒置連線的記憶體用量，可能對以下協定生效。</p>
+<table>
+<thead>
+<tr><th>協定</th><th>TCP</th><th>UDP</th></tr>
+</thead>
+<tbody>
+<tr><td>HTTP 代理伺服器</td><td>✓</td><td>/</td></tr>
+<tr><td>SOCKS5</td><td>✗</td><td>✓</td></tr>
+<tr><td>Shadowsocks none/AEAD/AEAD2022</td><td>✓</td><td>✓</td></tr>
+<tr><td>Trojan</td><td>/</td><td>✓</td></tr>
+<tr><td>TUIC/Hysteria/Hysteria2</td><td>✗</td><td>✓</td></tr>
+<tr><td>多工</td><td>✗</td><td>✓</td></tr>
+<tr><td>普通 TLS（未使用額外子協定的 Trojan/VLESS）</td><td>✓</td><td>/</td></tr>
+<tr><td>其他協定</td><td>✗</td><td>✗</td></tr>
+</tbody>
+</table>
+<p>與此同時，任何現有功能都可能出現異常，請積極反映此版本中遇到的問題。</p>
+<h4 id="180-alpha13">1.8.0-alpha.13</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="180-alpha10">1.8.0-alpha.10</h4>
+<ul>
+<li>URLTest 出站新增 <code>idle_timeout</code> 選項 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>URLTest 閒置一段時間後，會暫停定時延遲測試。</p>
+<h4 id="172">1.7.2</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="180-alpha8">1.8.0-alpha.8</h4>
+<ul>
+<li>在 JSON 解碼錯誤訊息中新增上下文 <strong>1</strong></li>
+<li>拒絕內部 FakeIP 查詢 <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>JSON 解析錯誤現在會包含目前鍵的路徑。僅在使用 Go 1.21 或更高版本編譯時生效。</p>
+<p><strong>2</strong>:</p>
+<p>所有內部 DNS 查詢現在都會跳過 <code>server</code> 類型為 <code>fakeip</code> 的 DNS 規則，預設 DNS 伺服器也不能再設為 <code>fakeip</code>。</p>
+<p>此更改旨在阻止錯誤用法，通常不需要採取任何操作。</p>
+<h4 id="180-alpha7">1.8.0-alpha.7</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="171">1.7.1</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="180-alpha6">1.8.0-alpha.6</h4>
+<ul>
+<li>修正規則集的匹配邏輯 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>從邏輯上看，<code>rule_set</code> 規則項中的規則現在可視為已合併至引用規則集的規則中，不再完全按照邏輯與進行匹配。</p>
+<h4 id="180-alpha5">1.8.0-alpha.5</h4>
+<ul>
+<li>並行初始化規則集</li>
+<li>將 <code>source_ip_is_private</code> 和 <code>ip_is_private</code> 獨立為規則項 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>GeoIP 中從來沒有 <code>private</code> 這個國家代碼，該功能實際由 V2Ray 在內部實現。由於 GeoIP 已棄用，我們將此規則獨立出來，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-geoip-%E5%88%B0%E8%A6%8F%E5%89%87%E9%9B%86">遷移指南</a>。</p>
+<h4 id="180-alpha1">1.8.0-alpha.1</h4>
+<ul>
+<li>將快取檔案從 Clash API 遷移至獨立選項 <strong>1</strong></li>
+<li>引入<a href="/zh-HK/docs/configuration/rule-set/">規則集</a> <strong>2</strong></li>
+<li>新增 <code>sing-box geoip</code>、<code>sing-box geosite</code> 和 <code>sing-box rule-set</code> 指令 <strong>3</strong></li>
+<li>允許嵌套邏輯規則 <strong>4</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱<a href="/zh-HK/docs/configuration/experimental/cache-file/">快取檔案</a>及<a href="/zh-HK/docs/migration/#%E5%B0%87%E5%BF%AB%E5%8F%96%E6%AA%94%E6%A1%88%E5%BE%9E-clash-api-%E9%81%B7%E7%A7%BB%E5%88%B0%E7%8D%A8%E7%AB%8B%E9%81%B8%E9%A0%85">遷移指南</a>。</p>
+<p><strong>2</strong>:</p>
+<p>規則集是一組獨立的規則，可編譯為二進制檔案以提升性能。與舊版 GeoIP 和 Geosite 資源相比，規則集能包含更多類型的規則，載入更快，記憶體用量更低，還能自動更新。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/route/#rule_set">路由#rule_set</a>、<a href="/zh-HK/docs/configuration/route/rule/">路由規則</a>、<a href="/zh-HK/docs/configuration/dns/rule/">DNS 規則</a>、<a href="/zh-HK/docs/configuration/rule-set/">規則集</a>、<a href="/zh-HK/docs/configuration/rule-set/source-format/">源檔案格式</a>及<a href="/zh-HK/docs/configuration/rule-set/headless-rule/">無頭規則</a>。</p>
+<p>GEO 資源的遷移方法參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-geoip-%E5%88%B0%E8%A6%8F%E5%89%87%E9%9B%86">將 GeoIP 遷移至規則集</a>及<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-geosite-%E5%88%B0%E8%A6%8F%E5%89%87%E9%9B%86">將 Geosite 遷移至規則集</a>。</p>
+<p><strong>3</strong>:</p>
+<p>新指令可管理 GeoIP、Geosite 和規則集資源，並幫助將 GEO 資源遷移至規則集。</p>
+<p><strong>4</strong>:</p>
+<p>路由規則、DNS 規則和新的無頭規則中的邏輯規則現允許嵌套其他邏輯規則。</p>
+<h3 id="170">1.7.0</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p>自 1.6 以來的重要變更</p>
+<ul>
+<li>為 TUN 入站新增<a href="/zh-HK/docs/configuration/inbound/tun/">排除路由支援</a></li>
+<li>新增 <code>udp_disable_domain_unmapping</code> <a href="/zh-HK/docs/configuration/shared/listen/">入站監聽選項</a> <strong>1</strong></li>
+<li>新增 <a href="/zh-HK/docs/configuration/shared/v2ray-transport/#httpupgrade">HTTPUpgrade V2Ray 傳輸層</a>支援 <strong>2</strong></li>
+<li>將多工和 UoT 伺服器遷移至入站 <strong>3</strong></li>
+<li>多工新增 TCP Brutal 支援 <strong>4</strong></li>
+<li>新增 <code>wifi_ssid</code> 和 <code>wifi_bssid</code> 路由規則及 DNS 規則 <strong>5</strong></li>
+<li>將 quic-go 更新至 v0.40.0</li>
+<li>將 gVisor 更新至 20231113.0</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>啟用後，對於目標為域名的 UDP 代理請求，回應中將使用封包的原始地址，不再使用映射後的域名。</p>
+<p>此選項用於兼容無法接收以域名為地址的 UDP 封包的用戶端，例如 Surge。</p>
+<p><strong>2</strong>:</p>
+<p>此功能由 V2Ray 5.10.0 引入。</p>
+<p>新的 HTTPUpgrade 傳輸層比 WebSocket 性能更好，也更適合濫用 CDN。</p>
+<p><strong>3</strong>:</p>
+<p>從 1.7.0 開始，多工不再預設啟用，需要在入站選項中明確啟用。</p>
+<p><strong>4</strong></p>
+<p>在 TCP 中使用 Hysteria Brutal 擠塞控制算法。需要在 Linux 伺服器上安裝核心模組，詳見 <a href="/zh-HK/docs/configuration/shared/tcp-brutal/">TCP Brutal</a>。</p>
+<p><strong>5</strong>:</p>
+<p>只支援 Android 和 Apple 平台上的圖形介面用戶端。</p>
+<h4 id="170-rc3">1.7.0-rc.3</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="167">1.6.7</h4>
+<ul>
+<li>在 macOS 獨立版圖形介面用戶端中新增解除安裝系統延伸功能的按鈕</li>
+<li>修正 TUIC/Hysteria2 入站缺少 UDP 用戶上下文的問題</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="170-rc2">1.7.0-rc.2</h4>
+<ul>
+<li>修正 TUIC/Hysteria2 入站缺少 UDP 用戶上下文的問題</li>
+<li>在 macOS 獨立版圖形介面用戶端中新增解除安裝系統延伸功能的按鈕</li>
+</ul>
+<h4 id="166">1.6.6</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="170-rc1">1.7.0-rc.1</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="170-beta5">1.7.0-beta.5</h4>
+<ul>
+<li>將 gVisor 更新至 20231113.0</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="170-beta4">1.7.0-beta.4</h4>
+<ul>
+<li>新增 <code>wifi_ssid</code> 和 <code>wifi_bssid</code> 路由規則及 DNS 規則 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>只支援 Android 和 Apple 平台上的圖形介面用戶端。</p>
+<h4 id="170-beta3">1.7.0-beta.3</h4>
+<ul>
+<li>修正 TTL 為零時被錯誤重設的問題</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="165">1.6.5</h4>
+<ul>
+<li>修正 TUIC 入站認證失敗時當機的問題</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="170-beta2">1.7.0-beta.2</h4>
+<ul>
+<li>修正 TUIC 入站認證失敗時當機的問題</li>
+<li>將 quic-go 更新至 v0.40.0</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="164">1.6.4</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="170-beta1">1.7.0-beta.1</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="163">1.6.3</h4>
+<ul>
+<li>修正 iOS 和 Android 的設定檔自動更新功能</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="170-alpha11">1.7.0-alpha.11</h4>
+<ul>
+<li>修正 iOS 和 Android 的設定檔自動更新功能</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="170-alpha10">1.7.0-alpha.10</h4>
+<ul>
+<li>修正 tcp-brutal 無法與 TLS 配合使用的問題</li>
+<li>修正 Android 用戶端在某些情況下無法關閉的問題</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="162">1.6.2</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="161">1.6.1</h4>
+<ul>
+<li>我們的 <a href="/zh-HK/docs/clients/android/">Android 用戶端</a>現已上架 Google Play 商店 ▶️</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="170-alpha6">1.7.0-alpha.6</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="170-alpha4">1.7.0-alpha.4</h4>
+<ul>
+<li>將多工和 UoT 伺服器遷移至入站 <strong>1</strong></li>
+<li>多工新增 TCP Brutal 支援 <strong>2</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>從 1.7.0 開始，多工不再預設啟用，需要在入站選項中明確啟用。</p>
+<p><strong>2</strong></p>
+<p>在 TCP 中使用 Hysteria Brutal 擠塞控制算法。需要在 Linux 伺服器上安裝核心模組，詳見 <a href="/zh-HK/docs/configuration/shared/tcp-brutal/">TCP Brutal</a>。</p>
+<h4 id="170-alpha3">1.7.0-alpha.3</h4>
+<ul>
+<li>新增 <a href="/zh-HK/docs/configuration/shared/v2ray-transport/#httpupgrade">HTTPUpgrade V2Ray 傳輸層</a>支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>此功能由 V2Ray 5.10.0 引入。</p>
+<p>新的 HTTPUpgrade 傳輸層比 WebSocket 性能更好，也更適合濫用 CDN。</p>
+<h3 id="160">1.6.0</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p>自 1.5 以來的重要變更</p>
+<ul>
+<li>我們的 <a href="/zh-HK/docs/clients/apple/">Apple tvOS 用戶端</a>現已上架 App Store 🍎</li>
+<li>更新 TUIC 和 Hysteria2 的 BBR 擠塞控制 <strong>1</strong></li>
+<li>更新 Hysteria2 的 Brutal 擠塞控制</li>
+<li>Hysteria2 新增 <code>brutal_debug</code> 選項</li>
+<li>更新舊版 Hysteria 協定 <strong>2</strong></li>
+<li>新增產生 TLS 自簽證書和密鑰對的指令</li>
+<li>按約定移除<a href="/zh-HK/docs/deprecated/">已棄用的功能</a></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>現有的 Go 語言 BBR 擠塞控制實現均未經過審查或單元測試。本次更新旨在解決舊實現的多次傳送問題，也可能引入新問題。</p>
+<p><strong>2</strong></p>
+<p>經與原作者討論，已更新舊版協定（Hysteria 1）的 Brutal 擠塞控制和 QUIC 協定參數，使之與 Hysteria 2 一致</p>
+<h4 id="170-alpha2">1.7.0-alpha.2</h4>
+<ul>
+<li>修正 1.7.0-alpha.1 引入的問題</li>
+</ul>
+<h4 id="170-alpha1">1.7.0-alpha.1</h4>
+<ul>
+<li>為 TUN 入站新增<a href="/zh-HK/docs/configuration/inbound/tun/">排除路由支援</a></li>
+<li>新增 <code>udp_disable_domain_unmapping</code> <a href="/zh-HK/docs/configuration/shared/listen/">入站監聽選項</a> <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>啟用後，對於目標為域名的 UDP 代理請求，回應中將使用封包的原始地址，不再使用映射後的域名。</p>
+<p>此選項用於兼容無法接收以域名為地址的 UDP 封包的用戶端，例如 Surge。</p>
+<h4 id="155">1.5.5</h4>
+<ul>
+<li>修正 Linux 上 IPv6 的 <code>auto_route</code> <strong>1</strong></li>
+<li>為舊版 Windows 和 macOS 系統新增兼容建構 <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>啟用 <code>auto_route</code> 並停用 <code>strict_route</code> 時，現在可以從外部 IPv6 地址存取該裝置。</p>
+<p><strong>2</strong>:</p>
+<p>使用 Go 1.20 建構。這是最後一個可在 Windows 7、Windows 8、Windows Server 2008、Windows Server 2012、macOS 10.13 High Sierra 和 macOS 10.14 Mojave 上執行的 Go 版本。</p>
+<h4 id="160-rc4">1.6.0-rc.4</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="160-rc1">1.6.0-rc.1</h4>
+<ul>
+<li>為舊版 Windows 和 macOS 系統新增兼容建構 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>使用 Go 1.20 建構。這是最後一個可在 Windows 7、Windows 8、Windows Server 2008、Windows Server 2012、macOS 10.13 High Sierra 和 macOS 10.14 Mojave 上執行的 Go 版本。</p>
+<h4 id="160-beta4">1.6.0-beta.4</h4>
+<ul>
+<li>修正 Linux 上 IPv6 的 <code>auto_route</code> <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>啟用 <code>auto_route</code> 並停用 <code>strict_route</code> 時，現在可以從外部 IPv6 地址存取該裝置。</p>
+<h4 id="154">1.5.4</h4>
+<ul>
+<li>修正 arm32 裝置上 Clash 快取導致的當機</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="160-beta3">1.6.0-beta.3</h4>
+<ul>
+<li>更新舊版 Hysteria 協定 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong></p>
+<p>經與原作者討論，已更新舊版協定（Hysteria 1）的 Brutal 擠塞控制和 QUIC 協定參數，使之與 Hysteria 2 一致</p>
+<h4 id="160-beta2">1.6.0-beta.2</h4>
+<ul>
+<li>新增產生 TLS 自簽證書和密鑰對的指令</li>
+<li>更新 Hysteria2 的 Brutal 擠塞控制</li>
+<li>修正 arm32 裝置上 Clash 快取導致的當機</li>
+<li>將 golang.org/x/net 更新至 v0.17.0</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="160-beta3-1">1.6.0-beta.3</h4>
+<ul>
+<li>更新舊版 Hysteria 協定 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong></p>
+<p>經與原作者討論，已更新舊版協定（Hysteria 1）的 Brutal 擠塞控制和 QUIC 協定參數，使之與 Hysteria 2 一致</p>
+<h4 id="160-beta2-1">1.6.0-beta.2</h4>
+<ul>
+<li>新增產生 TLS 自簽證書和密鑰對的指令</li>
+<li>更新 Hysteria2 的 Brutal 擠塞控制</li>
+<li>修正 arm32 裝置上 Clash 快取導致的當機</li>
+<li>將 golang.org/x/net 更新至 v0.17.0</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="153">1.5.3</h4>
+<ul>
+<li>修正與 Android 14 的兼容性問題</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="160-beta1">1.6.0-beta.1</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="160-alpha5">1.6.0-alpha.5</h4>
+<ul>
+<li>修正與 Android 14 的兼容性問題</li>
+<li>更新 TUIC 和 Hysteria2 的 BBR 擠塞控制 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>現有的 Go 語言 BBR 擠塞控制實現均未經過審查或單元測試。本次更新旨在修正 1.6.0-alpha.1 引入的新實現中的記憶體洩漏，也可能引入新問題。</p>
+<h4 id="160-alpha4">1.6.0-alpha.4</h4>
+<ul>
+<li>Hysteria2 新增 <code>brutal_debug</code> 選項</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="152">1.5.2</h4>
+<ul>
+<li>我們的 <a href="/zh-HK/docs/clients/apple/">Apple tvOS 用戶端</a>現已上架 App Store 🍎</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="160-alpha3">1.6.0-alpha.3</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="160-alpha2">1.6.0-alpha.2</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="151">1.5.1</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="160-alpha1">1.6.0-alpha.1</h4>
+<ul>
+<li>更新 TUIC 和 Hysteria2 的 BBR 擠塞控制 <strong>1</strong></li>
+<li>將 quic-go 更新至 v0.39.0</li>
+<li>將 gVisor 更新至 20230814.0</li>
+<li>按約定移除<a href="/zh-HK/docs/deprecated/">已棄用的功能</a></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>現有的 Go 語言 BBR 擠塞控制實現均未經過審查或單元測試。本次更新旨在解決舊實現的多次傳送問題，也可能引入新問題。</p>
+<h3 id="150">1.5.0</h3>
+<ul>
+<li>修正與改進</li>
+</ul>
+<p>自 1.4 以來的重要變更</p>
+<ul>
+<li>TLS 新增 <a href="/zh-HK/docs/configuration/shared/tls/">ECH 伺服器</a>支援</li>
+<li>改進 TLS ECH 用戶端設定</li>
+<li>新增 TLS ECH 密鑰對產生器 <strong>1</strong></li>
+<li>基於 QUIC 的協定新增 TLS ECH 支援 <strong>2</strong></li>
+<li>HTTP 入站的 <code>set_system_proxy</code> 選項新增 KDE 支援</li>
+<li>新增 Hysteria2 協定支援 <strong>3</strong></li>
+<li><code>Selector</code> 和 <code>URLTest</code> 出站新增 <code>interrupt_exist_connections</code> 選項 <strong>4</strong></li>
+<li>ACME TLS 證書簽發者新增 DNS01 驗證支援 <strong>5</strong></li>
+<li>新增 <code>merge</code> 指令 <strong>6</strong></li>
+<li>標記<a href="/zh-HK/docs/deprecated/">已棄用的功能</a></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>使用指令 <code>sing-box generate ech-keypair &lt;plain_server_name&gt; [--pq-signature-schemes-enabled]</code></p>
+<p><strong>2</strong>:</p>
+<p>支援所有入站和出站，包括 <code>Naiveproxy</code>、<code>Hysteria[/2]</code>、<code>TUIC</code> 和 <code>V2ray QUIC transport</code>。</p>
+<p><strong>3</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/hysteria2/">Hysteria2 入站</a>及 <a href="/zh-HK/docs/configuration/outbound/hysteria2/">Hysteria2 出站</a></p>
+<p>協定說明參閱 <a href="https://v2.hysteria.network">https://v2.hysteria.network</a></p>
+<p><strong>4</strong>:</p>
+<p>選取的出站發生變化時，中斷已有連線。</p>
+<p>此設定只影響入站連線，內部連線始終會被中斷。</p>
+<p><strong>5</strong>:</p>
+<p>只支援 <code>Alibaba Cloud DNS</code> 和 <code>Cloudflare</code>，參閱 <a href="/zh-HK/docs/configuration/shared/tls/#acme-%E6%AC%84%E4%BD%8D">ACME 欄位</a>及 <a href="/zh-HK/docs/configuration/shared/dns01_challenge/">DNS01 驗證欄位</a>。</p>
+<p><strong>6</strong>:</p>
+<p>此指令還會解析設定檔中透過路徑引用的資源，並將其替換為內嵌設定，例如 TLS 證書或 SSH 私鑰。</p>
+<h4 id="150-rc6">1.5.0-rc.6</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="146">1.4.6</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="150-rc5">1.5.0-rc.5</h4>
+<ul>
+<li>修正 SOCKS5 入站中的身分驗證不當漏洞</li>
+<li>修正與改進</li>
+</ul>
+<p><strong>保安公告</strong></p>
+<p>本次更新修正了 sing-box SOCKS 入站中的身分驗證不當漏洞。攻擊者可能利用此漏洞構造特殊請求，繞過用戶身分驗證。如果你的 SOCKS 伺服器啟用了用戶認證，且對不安全的網絡開放，建議立即更新。</p>
+<h4 id="145">1.4.5</h4>
+<ul>
+<li>修正 SOCKS5 入站中的身分驗證不當漏洞</li>
+<li>修正與改進</li>
+</ul>
+<p><strong>保安公告</strong></p>
+<p>本次更新修正了 sing-box SOCKS 入站中的身分驗證不當漏洞。攻擊者可能利用此漏洞構造特殊請求，繞過用戶身分驗證。如果你的 SOCKS 伺服器啟用了用戶認證，且對不安全的網絡開放，建議立即更新。</p>
+<h4 id="150-rc3">1.5.0-rc.3</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="150-beta12">1.5.0-beta.12</h4>
+<ul>
+<li>新增 <code>merge</code> 指令 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>此指令還會解析設定檔中透過路徑引用的資源，並將其替換為內嵌設定，例如 TLS 證書或 SSH 私鑰。</p>
+<pre><code>Merge configurations
+
+Usage:
+  sing-box merge [output] [flags]
+
+Flags:
+  -h, --help   help for merge
+
+Global Flags:
+  -c, --config stringArray             set configuration file path
+  -C, --config-directory stringArray   set configuration directory path
+  -D, --directory string               set working directory
+      --disable-color                  disable color output
+</code></pre>
+<h4 id="150-beta11">1.5.0-beta.11</h4>
+<ul>
+<li>ACME TLS 證書簽發者新增 DNS01 驗證支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>只支援 <code>Alibaba Cloud DNS</code> 和 <code>Cloudflare</code>，參閱 <a href="/zh-HK/docs/configuration/shared/tls/#acme-%E6%AC%84%E4%BD%8D">ACME 欄位</a>及 <a href="/zh-HK/docs/configuration/shared/dns01_challenge/">DNS01 驗證欄位</a>。</p>
+<h4 id="150-beta10">1.5.0-beta.10</h4>
+<ul>
+<li><code>Selector</code> 和 <code>URLTest</code> 出站新增 <code>interrupt_exist_connections</code> 選項 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>選取的出站發生變化時，中斷已有連線。</p>
+<p>此設定只影響入站連線，內部連線始終會被中斷。</p>
+<h4 id="143">1.4.3</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="150-beta8">1.5.0-beta.8</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="142">1.4.2</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="150-beta6">1.5.0-beta.6</h4>
+<ul>
+<li>修正與 Hysteria2 官方伺服器和用戶端的兼容性問題</li>
+<li>修正與改進</li>
+<li>標記<a href="/zh-HK/docs/deprecated/">已棄用的功能</a></li>
+</ul>
+<h4 id="150-beta3">1.5.0-beta.3</h4>
+<ul>
+<li>修正與改進</li>
+<li>更新 Hysteria2 文件 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>補充說明使用 <code>fastOpen=false</code> 或 UDP MTU &gt;= 1200 時與 Hysteria2 官方伺服器和用戶端之間的兼容性問題。</p>
+<h4 id="150-beta2">1.5.0-beta.2</h4>
+<ul>
+<li>新增 Hysteria2 協定支援 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/hysteria2/">Hysteria2 入站</a>及 <a href="/zh-HK/docs/configuration/outbound/hysteria2/">Hysteria2 出站</a></p>
+<p>協定說明參閱 <a href="https://v2.hysteria.network">https://v2.hysteria.network</a></p>
+<h4 id="150-beta1">1.5.0-beta.1</h4>
+<ul>
+<li>TLS 新增 <a href="/zh-HK/docs/configuration/shared/tls/">ECH 伺服器</a>支援</li>
+<li>改進 TLS ECH 用戶端設定</li>
+<li>新增 TLS ECH 密鑰對產生器 <strong>1</strong></li>
+<li>基於 QUIC 的協定新增 TLS ECH 支援 <strong>2</strong></li>
+<li>HTTP 入站的 <code>set_system_proxy</code> 選項新增 KDE 支援</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>使用指令 <code>sing-box generate ech-keypair &lt;plain_server_name&gt; [--pq-signature-schemes-enabled]</code></p>
+<p><strong>2</strong>:</p>
+<p>支援所有入站和出站，包括 <code>Naiveproxy</code>、<code>Hysteria</code>、<code>TUIC</code> 和 <code>V2ray QUIC transport</code>。</p>
+<h4 id="141">1.4.1</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h3 id="140">1.4.0</h3>
+<ul>
+<li>修正問題並更新依賴</li>
+</ul>
+<p>自 1.3 以來的重要變更</p>
+<ul>
+<li>新增 TUIC 支援 <strong>1</strong></li>
+<li>TUIC 用戶端新增 <code>udp_over_stream</code> 選項 <strong>2</strong></li>
+<li>新增多路徑 TCP 支援 <strong>3</strong></li>
+<li>TUN 入站新增 <code>include_interface</code> 和 <code>exclude_interface</code> 選項</li>
+<li>無網絡連線或裝置閒置時暫停週期性任務</li>
+<li>改進 Android 和 Apple 平台用戶端</li>
+</ul>
+<p><em>1</em>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tuic/">TUIC 入站</a>及 <a href="/zh-HK/docs/configuration/outbound/tuic/">TUIC 出站</a></p>
+<p><strong>2</strong>:</p>
+<p>這是 <a href="/zh-HK/docs/configuration/shared/udp-over-tcp/">UDP over TCP 協定</a>在 TUIC 上的移植，旨在提供 TUIC 本身沒有的、基於 QUIC 串流的 UDP 中繼模式。由於這是附加協定，伺服器端需要使用 sing-box 或其他兼容此協定的程式。</p>
+<p>此模式對常規 UDP 代理場景沒有幫助，僅應用於中繼串流 UDP 流量（主要是 QUIC 串流）。</p>
+<p><em>3</em>:</p>
+<p>要求使用 Go 1.21 編譯 sing-box。</p>
+<h4 id="140-rc3">1.4.0-rc.3</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="140-rc2">1.4.0-rc.2</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="140-rc1">1.4.0-rc.1</h4>
+<ul>
+<li>修正 TUIC 的 UDP 功能</li>
+</ul>
+<h4 id="140-beta6">1.4.0-beta.6</h4>
+<ul>
+<li>TUIC 用戶端新增 <code>udp_over_stream</code> 選項 <strong>1</strong></li>
+<li>TUN 入站新增 <code>include_interface</code> 和 <code>exclude_interface</code> 選項</li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>這是 <a href="/zh-HK/docs/configuration/shared/udp-over-tcp/">UDP over TCP 協定</a>在 TUIC 上的移植，旨在提供 TUIC 本身沒有的、基於 QUIC 串流的 UDP 中繼模式。由於這是附加協定，伺服器端需要使用 sing-box 或其他兼容此協定的程式。</p>
+<p>此模式對常規 UDP 代理場景沒有幫助，僅應用於中繼串流 UDP 流量（主要是 QUIC 串流）。</p>
+<h4 id="140-beta5">1.4.0-beta.5</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="140-beta4">1.4.0-beta.4</h4>
+<ul>
+<li>圖形介面用戶端現可儲存分組展開狀態</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="140-beta3">1.4.0-beta.3</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="140-beta2">1.4.0-beta.2</h4>
+<ul>
+<li>新增多路徑 TCP 支援 <strong>1</strong></li>
+<li>由於上游變更，停止在 Go 1.18 和 1.19 上支援 QUIC</li>
+<li>修正與改進</li>
+</ul>
+<p><em>1</em>:</p>
+<p>要求使用 Go 1.21 編譯 sing-box。</p>
+<h4 id="140-beta1">1.4.0-beta.1</h4>
+<ul>
+<li>新增 TUIC 支援 <strong>1</strong></li>
+<li>無網絡連線或裝置閒置時暫停週期性任務</li>
+<li>修正與改進</li>
+</ul>
+<p><em>1</em>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/tuic/">TUIC 入站</a>及 <a href="/zh-HK/docs/configuration/outbound/tuic/">TUIC 出站</a></p>
+<h4 id="136">1.3.6</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="135">1.3.5</h4>
+<ul>
+<li>修正與改進</li>
+<li>推出我們的 <a href="/zh-HK/docs/clients/apple/">Apple tvOS</a> 用戶端應用程式 <strong>1</strong></li>
+<li>Android 用戶端新增個別 App 代理支援，並支援在App 安裝或更新時觸發操作</li>
+<li>Android、iOS 和 macOS 用戶端新增設定檔共享支援</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>由於需要 tvOS 17，App 暫時無法提交至 App Store，只能透過 TestFlight 下載。</p>
+<h4 id="134">1.3.4</h4>
+<ul>
+<li>修正與改進</li>
+<li>我們已上架 <a href="https://apps.apple.com/us/app/sing-box/id6451272673">App Store</a>，永久免費！請注意，由於審核更嚴格、耗時更長，商店版本會延遲發佈。</li>
+<li>我們製作了 macOS 獨立版用戶端（原有的 App 延伸功能依賴 App Store 分發），可在發佈檔案中下載 SFM-version-universal.zip。</li>
+</ul>
+<h4 id="133">1.3.3</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="131-rc1">1.3.1-rc.1</h4>
+<ul>
+<li>修正問題並更新依賴</li>
+</ul>
+<h4 id="131-beta3">1.3.1-beta.3</h4>
+<ul>
+<li>推出我們<a href="/zh-HK/docs/clients/apple/">全新的 iOS</a> 和 <a href="/zh-HK/docs/clients/apple/">macOS</a> 用戶端應用程式 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>舊的 TestFlight 連結和App 已失效。</p>
+<h4 id="131-beta2">1.3.1-beta.2</h4>
+<ul>
+<li>修正問題並更新依賴</li>
+</ul>
+<h4 id="131-beta1">1.3.1-beta.1</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h3 id="130">1.3.0</h3>
+<ul>
+<li>修正問題並更新依賴</li>
+</ul>
+<p>自 1.2 以來的重要變更</p>
+<ul>
+<li>新增 <a href="/zh-HK/docs/configuration/dns/fakeip/">FakeIP</a> 支援 <strong>1</strong></li>
+<li>改進多工 <strong>2</strong></li>
+<li>新增 <a href="/zh-HK/docs/configuration/dns/#reverse_mapping">DNS 反向映射</a>支援</li>
+<li>新增 DNS 規則動作 <code>rewrite_ttl</code></li>
+<li>Clash API 新增 <code>store_fakeip</code> 選項</li>
+<li><a href="/zh-HK/docs/configuration/outbound/wireguard/#peers">WireGuard</a> 出站新增多對等節點支援</li>
+<li>新增回環偵測</li>
+<li>Clash API 新增對 Clash.Meta API 的兼容支援</li>
+<li>指定的 Clash <code>external_ui</code> 目錄為空時，預設下載 Yacd-meta</li>
+<li>HTTP 出站新增路徑和請求標頭選項</li>
+<li>網絡變化後重新執行 URLTest 偵測</li>
+<li>修正 iOS 上的 <code>system</code> TUN 協定堆疊</li>
+<li>修正 Android 和 iOS 的網絡監控</li>
+<li>更新 VLESS 和 XUDP 協定</li>
+<li>使 splice 可與 Clash API 等流量統計系統配合使用</li>
+<li>大幅降低閒置連線的記憶體用量</li>
+<li>改進 DNS 快取</li>
+<li>DNS 新增 <code>independent_cache</code> <a href="/zh-HK/docs/configuration/dns/#independent_cache">選項</a></li>
+<li>重新實現 Shadowsocks 用戶端</li>
+<li>VLESS 出站新增多工支援</li>
+<li>自動新增 Windows 防火牆規則，以便 system TUN 協定堆疊正常運作</li>
+<li>修正 ShadowTLS 用戶端的 TLS 1.2 支援</li>
+<li>Clash 快取檔案新增 <code>cache_id</code> <a href="/zh-HK/docs/configuration/experimental/cache-file/#cache_id">選項</a></li>
+<li>修正 Android 的 <code>local</code> DNS 傳輸</li>
+</ul>
+<p><em>1</em>:</p>
+<p>更多資訊參閱<a href="https://github.com/SagerNet/sing-box/blob/v1.3.0/docs/faq/fakeip.md">常見問題</a>。</p>
+<p><em>2</em>:</p>
+<p>新增 <code>h2mux</code> 多工協定和 <code>padding</code> 多工選項，參閱<a href="/zh-HK/docs/configuration/shared/multiplex/">多工</a>。</p>
+<h4 id="13-rc2">1.3-rc2</h4>
+<ul>
+<li>修正 Android 的 <code>local</code> DNS 傳輸</li>
+<li>修正問題並更新依賴</li>
+</ul>
+<h4 id="13-rc1">1.3-rc1</h4>
+<ul>
+<li>修正問題並更新依賴</li>
+</ul>
+<h4 id="13-beta14">1.3-beta14</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="13-beta13">1.3-beta13</h4>
+<ul>
+<li>修正 FakeIP 域名解析  <strong>1</strong></li>
+<li>棄用三層路由</li>
+<li>修正問題並更新依賴</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>如果連線的目標地址來自 FakeIP，將跳過伺服器類型為 fakeip 的 DNS 規則。</p>
+<h4 id="13-beta12">1.3-beta12</h4>
+<ul>
+<li>自動新增 Windows 防火牆規則，以便 system TUN 協定堆疊正常運作</li>
+<li>修正 ShadowTLS 用戶端的 TLS 1.2 支援</li>
+<li>Clash 快取檔案新增 <code>cache_id</code> <a href="/zh-HK/docs/configuration/experimental/cache-file/#cache_id">選項</a></li>
+<li>修正與改進</li>
+</ul>
+<h4 id="13-beta11">1.3-beta11</h4>
+<ul>
+<li>修正問題並更新依賴</li>
+</ul>
+<h4 id="13-beta10">1.3-beta10</h4>
+<ul>
+<li>改進直接複製 <strong>1</strong></li>
+<li>改進 DNS 快取</li>
+<li>DNS 新增 <code>independent_cache</code> <a href="/zh-HK/docs/configuration/dns/#independent_cache">選項</a></li>
+<li>重新實現 Shadowsocks 用戶端 <strong>2</strong></li>
+<li>VLESS 出站新增多工支援</li>
+<li>為 WireGuard 的 gVisor TCP 連線設定 TCP 保活</li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<ul>
+<li>使 splice 可與 Clash API 等流量統計系統配合使用</li>
+<li>大幅降低閒置連線的記憶體用量</li>
+</ul>
+<p><strong>2</strong>:</p>
+<p>提升性能並降低記憶體用量。</p>
+<h4 id="13-beta9">1.3-beta9</h4>
+<ul>
+<li>改進多工 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><em>1</em>:</p>
+<p>新增 <code>h2mux</code> 多工協定和 <code>padding</code> 多工選項，參閱<a href="/zh-HK/docs/configuration/shared/multiplex/">多工</a>。</p>
+<h4 id="126">1.2.6</h4>
+<ul>
+<li>修正問題並更新依賴</li>
+</ul>
+<h4 id="13-beta8">1.3-beta8</h4>
+<ul>
+<li>修正 iOS 上的 <code>system</code> TUN 協定堆疊</li>
+<li>修正 Android 和 iOS 的網絡監控</li>
+<li>更新 VLESS 和 XUDP 協定 <strong>1</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><em>1</em>:</p>
+<p>如果啟用了 vision 流控，此更新與 VLESS 中原有的 XUDP 不兼容。</p>
+<h4 id="13-beta7">1.3-beta7</h4>
+<ul>
+<li>HTTP 出站新增 <code>path</code> 和 <code>headers</code> 選項</li>
+<li>Shadowsocks 舊版 AEAD 入站新增多用戶支援</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="124">1.2.4</h4>
+<ul>
+<li>修正與改進</li>
+</ul>
+<h4 id="13-beta6">1.3-beta6</h4>
+<ul>
+<li>修正 WireGuard 重新連線</li>
+<li>網絡變化後重新執行 URLTest 偵測</li>
+<li>修正問題並更新依賴</li>
+</ul>
+<h4 id="13-beta5">1.3-beta5</h4>
+<ul>
+<li>Clash API 新增對 Clash.Meta API 的兼容支援</li>
+<li>指定的 Clash <code>external_ui</code> 目錄為空時，預設下載 Yacd-meta</li>
+<li>HTTP 出站新增路徑和請求標頭選項</li>
+<li>修正與改進</li>
+</ul>
+<h4 id="13-beta4">1.3-beta4</h4>
+<ul>
+<li>修正問題</li>
+</ul>
+<h4 id="13-beta2">1.3-beta2</h4>
+<ul>
+<li>指定的 Clash <code>external_ui</code> 目錄為空時，下載 clash-dashboard</li>
+<li>修正問題並更新依賴</li>
+</ul>
+<h4 id="13-beta1">1.3-beta1</h4>
+<ul>
+<li>新增 <a href="/zh-HK/docs/configuration/dns/#reverse_mapping">DNS 反向映射</a>支援</li>
+<li>新增<a href="https://github.com/SagerNet/sing-box/blob/v1.3.0/docs/configuration/route/ip-rule.md">三層路由</a>支援 <strong>1</strong></li>
+<li>新增 DNS 規則動作 <code>rewrite_ttl</code></li>
+<li>新增 <a href="/zh-HK/docs/configuration/dns/fakeip/">FakeIP</a> 支援 <strong>2</strong></li>
+<li>Clash API 新增 <code>store_fakeip</code> 選項</li>
+<li><a href="/zh-HK/docs/configuration/outbound/wireguard/#peers">WireGuard</a> 出站新增多對等節點支援</li>
+<li>新增回環偵測</li>
+</ul>
+<p><em>1</em>:</p>
+<p>目前可用於<a href="https://github.com/SagerNet/sing-box/blob/v1.3.0/docs/examples/wireguard-direct.md">將連線直接路由至 WireGuard</a>，或在 IP 層阻止連線。</p>
+<p><em>2</em>:</p>
+<p>更多資訊參閱<a href="https://github.com/SagerNet/sing-box/blob/v1.3.0/docs/faq/fakeip.md">常見問題</a>。</p>
+<h4 id="123">1.2.3</h4>
+<ul>
+<li>推出我們<a href="/zh-HK/docs/clients/android/">全新的 Android 用戶端應用程式</a></li>
+<li>改進 UDP 域名目標地址的 NAT 處理</li>
+<li>更新 Reality 協定</li>
+<li>修正 DNS 回應的 TTL 計算錯誤</li>
+<li>修正 V2Ray HTTP 傳輸層的兼容性問題</li>
+<li>修正問題並更新依賴</li>
+</ul>
+<h4 id="122">1.2.2</h4>
+<ul>
+<li>DNS 規則現接受 <code>any</code> 出站 <strong>1</strong></li>
+<li>修正問題並更新依賴</li>
+</ul>
+<p><em>1</em>:</p>
+<p>現在可以使用 <code>any</code> 出站規則匹配伺服器地址查詢，不需要在 <code>domain</code> 規則中列出所有伺服器域名。</p>
+<h4 id="121">1.2.1</h4>
+<ul>
+<li>修正 V2Ray HTTP 傳輸層請求缺少預設 Host 的問題</li>
+<li>在 macOS 上啟動或關閉 TUN 時清空 DNS 快取</li>
+<li>修正 TUN 的 DNS 劫持與 systemd-resolved 的兼容性問題</li>
+</ul>
+<h3 id="120">1.2.0</h3>
+<ul>
+<li>修正問題並更新依賴</li>
+</ul>
+<p>自 1.1 以來的重要變更</p>
+<ul>
+<li>推出我們<a href="/zh-HK/docs/clients/apple/">全新的 iOS 用戶端應用程式</a></li>
+<li>引入 <a href="/zh-HK/docs/configuration/shared/udp-over-tcp/">UDP over TCP 協定第 2 版</a></li>
+<li>TUN 入站新增<a href="/zh-HK/docs/configuration/inbound/tun/#platform">平台選項</a></li>
+<li>新增 <a href="https://github.com/ihciah/shadow-tls/blob/master/docs/protocol-v3-en.md">ShadowTLS 協定 v3</a></li>
+<li>新增 <a href="/zh-HK/docs/configuration/inbound/vless/">VLESS 伺服器</a>及 <a href="/zh-HK/docs/configuration/outbound/vless/#flow">vision</a> 支援</li>
+<li>新增 <a href="/zh-HK/docs/configuration/shared/tls/">Reality TLS</a> 支援</li>
+<li>新增 <a href="/zh-HK/docs/configuration/ntp/">NTP 服務</a></li>
+<li>新增 <a href="/zh-HK/docs/configuration/dns/server/">DHCP DNS 伺服器</a>支援</li>
+<li>SSH 新增<a href="/zh-HK/docs/configuration/outbound/ssh/">主機密鑰驗證</a>支援</li>
+<li>新增 DNS 規則項 <a href="/zh-HK/docs/configuration/dns/rule/">query_type</a></li>
+<li>V2Ray 傳輸層新增回退支援</li>
+<li>基於 HTTP 的 V2Ray 傳輸層新增自訂 TLS 伺服器支援</li>
+<li>基於 HTTP 的 V2Ray 傳輸層新增健康檢查支援</li>
+<li>新增多設定檔支援</li>
+</ul>
+<h4 id="12-rc1">1.2-rc1</h4>
+<ul>
+<li>修正問題並更新依賴</li>
+</ul>
+<h4 id="12-beta10">1.2-beta10</h4>
+<ul>
+<li>新增多設定檔支援 <strong>1</strong></li>
+<li>修正問題並更新依賴</li>
+</ul>
+<p><em>1</em>:</p>
+<p>現在可以多次傳入 <code>--config</code> 或 <code>-c</code> 參數，也可使用新增的 <code>--config-directory</code> 或 <code>-C</code> 參數載入目錄中的所有設定檔。</p>
+<p>載入的設定檔按名稱排序。如果需要控制合併順序，請在檔案名稱開頭新增數字前綴。</p>
+<h4 id="117">1.1.7</h4>
+<ul>
+<li>提升 VMess 伺服器的穩定性</li>
+<li>修正 <code>auto_detect_interface</code> 在 Windows 上識別預設介面錯誤的問題</li>
+<li>修正問題並更新依賴</li>
+</ul>
+<h4 id="12-beta9">1.2-beta9</h4>
+<ul>
+<li>引入 <a href="/zh-HK/docs/configuration/shared/udp-over-tcp/">UDP over TCP 協定第 2 版</a></li>
+<li>基於 HTTP 的 V2Ray 傳輸層新增健康檢查支援</li>
+<li>移除 Reality TLS 設定中 short_id 的長度限制</li>
+<li>修正問題並更新依賴</li>
+</ul>
+<h4 id="12-beta8">1.2-beta8</h4>
+<ul>
+<li>更新 Reality 和 uTLS 程式庫</li>
+<li>修正 <code>auto_detect_interface</code> 在 Windows 上識別預設介面錯誤的問題</li>
+</ul>
+<h4 id="12-beta7">1.2-beta7</h4>
+<ul>
+<li>修正 VLESS 的 vision 子協定與 Xray-core 用戶端的兼容性問題</li>
+<li>提升 VMess 伺服器的穩定性</li>
+</ul>
+<h4 id="12-beta6">1.2-beta6</h4>
+<ul>
+<li>推出我們<a href="/zh-HK/docs/clients/apple/">全新的 iOS 用戶端應用程式</a></li>
+<li>TUN 入站新增<a href="/zh-HK/docs/configuration/inbound/tun/#platform">平台選項</a></li>
+<li>基於 HTTP 的 V2Ray 傳輸層新增自訂 TLS 伺服器支援</li>
+<li>新增 generate 指令</li>
+<li>VLESS 預設啟用 XUDP</li>
+<li>更新 Reality 伺服器</li>
+<li>更新 vision 協定</li>
+<li>修正 <a href="/zh-HK/docs/configuration/inbound/vless/#usersflow">VLESS 伺服器的用戶流控</a></li>
+<li>修正問題</li>
+<li>更新依賴</li>
+</ul>
+<h4 id="12-beta5">1.2-beta5</h4>
+<ul>
+<li>新增 <a href="/zh-HK/docs/configuration/inbound/vless/">VLESS 伺服器</a>及 <a href="/zh-HK/docs/configuration/outbound/vless/#flow">vision</a> 支援</li>
+<li>新增 <a href="/zh-HK/docs/configuration/shared/tls/">Reality TLS</a> 支援</li>
+<li>修正私有地址匹配</li>
+</ul>
+<h4 id="116">1.1.6</h4>
+<ul>
+<li>改進 VMess 請求</li>
+<li>修正 Linux 上的 IPv6 重新導向</li>
+<li>修正 GeoIP private 匹配</li>
+<li>修正 Hysteria UDP 訊息解析</li>
+<li>修正 SOCKS 連線回應</li>
+<li>啟用傳輸層時停用 VMess 標頭保護</li>
+<li>更新 QUIC v2 的版本號和初始鹽值</li>
+</ul>
+<h4 id="12-beta4">1.2-beta4</h4>
+<ul>
+<li>新增 <a href="/zh-HK/docs/configuration/ntp/">NTP 服務</a></li>
+<li>ShadowTLS 新增多伺服器名稱和多用戶支援</li>
+<li>ShadowTLS v3 新增嚴格模式支援</li>
+<li>ShadowTLS v3 新增 uTLS 支援</li>
+</ul>
+<h4 id="12-beta3">1.2-beta3</h4>
+<ul>
+<li>更新 QUIC v2 的版本號和初始鹽值</li>
+<li>修正 ShadowTLS v3 實現</li>
+</ul>
+<h4 id="12-beta2">1.2-beta2</h4>
+<ul>
+<li>新增 <a href="https://github.com/ihciah/shadow-tls/blob/master/docs/protocol-v3-en.md">ShadowTLS 協定 v3</a></li>
+<li>V2Ray 傳輸層新增回退支援</li>
+<li>修正 Hysteria UDP 訊息解析</li>
+<li>修正 SOCKS 連線回應</li>
+<li>啟用傳輸層時停用 VMess 標頭保護</li>
+</ul>
+<h4 id="12-beta1">1.2-beta1</h4>
+<ul>
+<li>新增 <a href="/zh-HK/docs/configuration/dns/server/">DHCP DNS 伺服器</a>支援</li>
+<li>SSH 新增<a href="/zh-HK/docs/configuration/outbound/ssh/">主機密鑰驗證</a>支援</li>
+<li>新增 DNS 規則項 <a href="/zh-HK/docs/configuration/dns/rule/">query_type</a></li>
+<li>新增 V2Ray <a href="/zh-HK/docs/configuration/experimental/v2ray-api/#statsusers">用戶統計</a> API</li>
+<li>新增 Clash DNS 查詢 API</li>
+<li>改進 VMess 請求</li>
+<li>修正 Linux 上的 IPv6 重新導向</li>
+<li>修正 GeoIP private 匹配</li>
+</ul>
+<h4 id="115">1.1.5</h4>
+<ul>
+<li>新增 Go 1.20 支援</li>
+<li>修正入站的預設 DF 值</li>
+<li>修正 Naive 入站的 auth_user 路由</li>
+<li>修正 gRPC lite 的標頭</li>
+<li>路由規則匹配域名時忽略大小寫</li>
+</ul>
+<h4 id="114">1.1.4</h4>
+<ul>
+<li>修正 DNS 日誌</li>
+<li>修正在 HTTP/2 連線關閉後仍向其寫入的問題</li>
+<li>修正使用純 IPv6 地址建立 UDP DNS 傳輸的問題</li>
+</ul>
+<h4 id="112">1.1.2</h4>
+<ul>
+<li>修正 HTTP 代理認證</li>
+<li>修正從流式封包連線中取得用戶的問題</li>
+<li>修正 DNS 回應的 TTL</li>
+<li>修正封包連線的覆蓋行為</li>
+<li>不再覆蓋系統代理繞過列表</li>
+<li>改進 DNS 日誌</li>
+</ul>
+<h4 id="111">1.1.1</h4>
+<ul>
+<li>修正 ACME 設定</li>
+<li>修正 VMess 封包連線</li>
+<li>抑制 quic-go 設定 DF 時的錯誤提示</li>
+</ul>
+<h4 id="11">1.1</h4>
+<ul>
+<li>修正關閉 Clash 快取時的問題</li>
+</ul>
+<p>自 1.0 以來的重要變更</p>
+<ul>
+<li>新增與 Android VpnService 配合使用的支援</li>
+<li>WireGuard 出站新增 TUN 支援</li>
+<li>新增 system TUN 協定堆疊</li>
+<li>新增設定註解過濾功能</li>
+<li>新增選項，允許省略 PROXY 協定頭</li>
+<li>新增 Clash 模式和持久化支援</li>
+<li>出站 TLS 選項新增 TLS ECH 和 uTLS 支援</li>
+<li>內置 simple-obfs 和 v2ray-plugin</li>
+<li>新增 ShadowsocksR 出站</li>
+<li>新增 VLESS 出站和 XUDP</li>
+<li>跳過等待 Hysteria TCP 握手回應的步驟</li>
+<li>所有入站均新增 V2Ray Mux 支援</li>
+<li>VMess 新增 XUDP 支援</li>
+<li>改進 WebSocket 寫入器</li>
+<li>改進 TProxy 回寫</li>
+<li>修正 Windows 常規多宿主 DNS 解析行為導致的 DNS 洩漏</li>
+<li>新增 sniff_timeout 監聽選項</li>
+<li>TUN 新增自訂路由支援</li>
+<li>新增自訂 WireGuard 保留字節的選項</li>
+<li>將 bind_address 拆分為 IPv4 和 IPv6 兩個選項</li>
+<li>新增 ShadowTLS v1 和 v2 支援</li>
+</ul>
+<h4 id="11-rc1">1.1-rc1</h4>
+<ul>
+<li>修正 HTTP/2 伺服器的 TLS 設定</li>
+<li>修正 Shadowsocks 多用戶入站輸入錯誤加密方法時當機的問題</li>
+<li>修正 UDP 監聽</li>
+<li>修正 macOS 上的無效封包檢查</li>
+</ul>
+<h4 id="11-beta18">1.1-beta18</h4>
+<ul>
+<li>增強 ShadowTLS 伺服器對主動探測的防護 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>已移除 <code>fallback_after</code> 選項。</p>
+<h4 id="11-beta17">1.1-beta17</h4>
+<ul>
+<li>修正 ShadowTLS 伺服器 <strong>1</strong></li>
+</ul>
+<p><em>1</em>:</p>
+<p>新增 <a href="https://github.com/SagerNet/sing-box/blob/ffd54eef6c71a4e847d53fb38d3622d689ea026d/docs/configuration/inbound/shadowtls.md#fallback_after">fallback_after</a> 選項。</p>
+<h4 id="107">1.0.7</h4>
+<ul>
+<li>新增對 x/h2 新版截止時間機制的支援</li>
+<li>修正管道複製</li>
+<li>修正 XPlus 封包解密</li>
+<li>修正 macOS Ventura 上的程序名稱匹配</li>
+<li>修正 smux 保活</li>
+<li>修正 VMess 請求緩衝區</li>
+<li>修正 h2c 傳輸</li>
+<li>修正 Tor GeoIP</li>
+<li>修正多工用戶端的 UDP 連線</li>
+<li>修正預設 DNS 傳輸策略</li>
+</ul>
+<h4 id="11-beta16">1.1-beta16</h4>
+<ul>
+<li>改進 ShadowTLS 伺服器</li>
+<li>修正預設 DNS 傳輸策略</li>
+<li>將 uTLS 更新至 v1.2.0</li>
+</ul>
+<h4 id="11-beta15">1.1-beta15</h4>
+<ul>
+<li>新增對 x/h2 新版截止時間機制的支援</li>
+<li>修正多工用戶端的 UDP 連線</li>
+<li>修正 DNS 緩衝區</li>
+<li>修正 QUIC DNS 重試</li>
+<li>修正 TLS 設定建立</li>
+<li>修正 WebSocket 的 ALPN</li>
+<li>修正 Tor GeoIP</li>
+</ul>
+<h4 id="11-beta14">1.1-beta14</h4>
+<ul>
+<li>Hysteria 入站新增多用戶支援 <strong>1</strong></li>
+<li>標準 gRPC 新增自訂 TLS 用戶端支援</li>
+<li>修正 smux 保活</li>
+<li>修正 VMess 請求緩衝區</li>
+<li>修正預設本機 DNS 伺服器的行為</li>
+<li>修正 h2c 傳輸</li>
+</ul>
+<p><em>1</em>:</p>
+<p><code>auth</code> 和 <code>auth_str</code> 欄位已由 <code>users</code> 欄位取代。</p>
+<h4 id="11-beta13">1.1-beta13</h4>
+<ul>
+<li>WireGuard 出站新增自訂工作協程數量的選項</li>
+<li>將 bind_address 拆分為 IPv4 和 IPv6 兩個選項</li>
+<li>將 WFP 相關操作移至嚴格路由</li>
+<li>修正關閉 WireGuard 出站時發生的 panic</li>
+<li>修正 macOS Ventura 上的程序名稱匹配</li>
+<li>修正 QUIC 連線遷移（由 @HyNetwork 貢獻）</li>
+<li>修正 QUIC 用戶端 SNI 的處理（由 @HyNetwork 貢獻）</li>
+</ul>
+<h4 id="11-beta12">1.1-beta12</h4>
+<ul>
+<li>修正 uTLS 設定</li>
+<li>將 quic-go 更新至 v0.30.0</li>
+<li>將 cloudflare-tls 更新至 go1.18.7</li>
+</ul>
+<h4 id="11-beta11">1.1-beta11</h4>
+<ul>
+<li>新增自訂 WireGuard 保留字節的選項</li>
+<li>修正 ShadowTLS v2</li>
+<li>修正 HTTP/3 DNS 傳輸</li>
+<li>修正管道複製</li>
+<li>修正 XPlus 封包解密</li>
+<li>修正 V2Ray API</li>
+<li>抑制無網絡連線時的錯誤提示</li>
+<li>改進本機 DNS 傳輸</li>
+</ul>
+<h4 id="11-beta10">1.1-beta10</h4>
+<ul>
+<li>新增 <a href="/zh-HK/docs/configuration/shared/listen/#sniff_timeout">sniff_timeout</a> 監聽選項</li>
+<li>TUN 新增<a href="/zh-HK/docs/configuration/inbound/tun/#inet4_route_address">自訂路由</a>支援 <strong>1</strong></li>
+<li>修正介面監察器</li>
+<li>修正 WebSocket 標頭預留空間</li>
+<li>修正 uTLS 握手</li>
+<li>修正 SSH 出站</li>
+<li>修正對分段 QUIC ClientHello 的探測</li>
+<li>修正 Hysteria 的 DF 設定</li>
+<li>修正 Naive 溢出問題</li>
+<li>建立 UDP 連線前檢查目標地址</li>
+<li>將 uTLS 更新至 v1.1.5</li>
+<li>將 tfo-go 更新至 v2.0.2</li>
+<li>將 fsnotify 更新至 v1.6.0</li>
+<li>將 grpc 更新至 v1.50.1</li>
+</ul>
+<p><em>1</em>:</p>
+<p>已移除 Windows 上的 <code>strict_route</code>。</p>
+<h4 id="106">1.0.6</h4>
+<ul>
+<li>修正 SSH 出站</li>
+<li>修正對分段 QUIC ClientHello 的探測</li>
+<li>修正 Naive 溢出問題</li>
+<li>建立 UDP 連線前檢查目標地址</li>
+</ul>
+<h4 id="11-beta9">1.1-beta9</h4>
+<ul>
+<li>修正 Windows 路由 <strong>1</strong></li>
+<li>新增 <a href="/zh-HK/docs/configuration/experimental/v2ray-api/">V2Ray 統計 API</a></li>
+<li>新增 ShadowTLS v2 支援 <strong>2</strong></li>
+<li>修正與改進</li>
+</ul>
+<p><strong>1</strong>:</p>
+<ul>
+<li>修正 Windows <a href="https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd197552%28v%3Dws.10%29">常規多宿主 DNS 解析行為</a>導致的 DNS 洩漏</li>
+<li>啟動或關閉時清空 Windows DNS 快取</li>
+</ul>
+<p><strong>2</strong>:</p>
+<p>參閱 <a href="/zh-HK/docs/configuration/inbound/shadowtls/#version">ShadowTLS 入站</a>及 <a href="/zh-HK/docs/configuration/outbound/shadowtls/#version">ShadowTLS 出站</a></p>
+<h4 id="11-beta8">1.1-beta8</h4>
+<ul>
+<li>修正關閉時的資源洩漏</li>
+<li>改進 WebSocket 寫入器</li>
+<li>改進 TProxy 回寫</li>
+<li>改進 4in6 處理</li>
+<li>修正 Shadowsocks 插件</li>
+<li>修正傳輸連線缺少來源地址的問題</li>
+<li>修正使用全限定域名的 SOCKS5 出站連線</li>
+<li>修正從 grpc-go 讀取來源地址的問題</li>
+</ul>
+<h4 id="105">1.0.5</h4>
+<ul>
+<li>修正傳輸連線缺少來源地址的問題</li>
+<li>修正使用全限定域名的 SOCKS5 出站連線</li>
+<li>修正從 grpc-go 讀取來源地址的問題</li>
+</ul>
+<h4 id="11-beta7">1.1-beta7</h4>
+<ul>
+<li>VMess 入站新增 V2Ray Mux 和 XUDP 支援</li>
+<li>VMess 出站新增 XUDP 支援</li>
+<li>直連出站預設停用 DF</li>
+<li>修正 1.1-beta6 中的問題</li>
+</ul>
+<h4 id="11-beta6">1.1-beta6</h4>
+<ul>
+<li>新增 <a href="/zh-HK/docs/configuration/outbound/urltest/">URLTest 出站</a></li>
+<li>修正 1.1-beta5 中的問題</li>
+</ul>
+<h4 id="11-beta5">1.1-beta5</h4>
+<ul>
+<li>在 version 指令中顯示建構標記</li>
+<li>將 Clash 歡迎頁面重新導向至外部介面</li>
+<li>將 ShadowsocksR 實現移至 Clash</li>
+<li>將 gVisor 改為可選依賴 <strong>1</strong></li>
+<li>使用 miekg/dns 重構 DNS 實現</li>
+<li>重構綁定控制</li>
+<li>修正在 go1.18 上建構的問題</li>
+<li>修正 Clash 的 store-selected</li>
+<li>修正關閉 gRPC 連線時的問題</li>
+<li>修正連接埠規則的匹配邏輯</li>
+<li>修正 Clash API 的代理類型</li>
+</ul>
+<p><em>1</em>:</p>
+<p>建構標記 <code>no_gvisor</code> 已由 <code>with_gvisor</code> 取代。</p>
+<p>預設 TUN 協定堆疊已改為 system。</p>
+<h4 id="104">1.0.4</h4>
+<ul>
+<li>修正關閉 gRPC 連線時的問題</li>
+<li>修正連接埠規則的匹配邏輯</li>
+<li>修正 Clash API 的代理類型</li>
+</ul>
+<h4 id="11-beta4">1.1-beta4</h4>
+<ul>
+<li>內置 simple-obfs 和 v2ray-plugin 兩個 <a href="/zh-HK/docs/configuration/outbound/shadowsocks/#plugin">Shadowsocks 插件</a></li>
+<li>新增 <a href="https://github.com/SagerNet/sing-box/blob/v1.1.0/docs/configuration/outbound/shadowsocksr.md">ShadowsocksR 出站</a></li>
+<li>新增 <a href="/zh-HK/docs/configuration/outbound/vless/">VLESS 出站和 XUDP</a></li>
+<li>跳過等待 Hysteria TCP 握手回應的步驟</li>
+<li>修正 SOCKS4 用戶端</li>
+<li>修正 Hysteria 入站</li>
+<li>修正並行寫入</li>
+</ul>
+<h4 id="103">1.0.3</h4>
+<ul>
+<li>修正 SOCKS4 用戶端</li>
+<li>修正 Hysteria 入站</li>
+<li>修正並行寫入</li>
+</ul>
+<h4 id="11-beta3">1.1-beta3</h4>
+<ul>
+<li>修正 HTTP/2 用戶端使用自訂 TLS 用戶端時的問題</li>
+<li>修正 1.1-beta2 中的問題</li>
+</ul>
+<h4 id="11-beta2">1.1-beta2</h4>
+<ul>
+<li>新增 Clash 模式和持久化支援 <strong>1</strong></li>
+<li>出站 TLS 選項新增 TLS ECH 和 uTLS 支援 <strong>2</strong></li>
+<li>修正 SOCKS4 請求</li>
+<li>修正對空 DNS 結果的處理</li>
+</ul>
+<p><em>1</em>:</p>
+<p>現支援透過 Clash API 切換模式，也支援 <code>store-selected</code>，參閱<a href="/zh-HK/docs/configuration/experimental/">實驗性功能</a>。</p>
+<p><em>2</em>:</p>
+<p>ECH（Encrypted Client Hello）是一種 TLS 擴充功能，允許用戶端加密 ClientHello 訊息的第一部分，參閱 <a href="/zh-HK/docs/configuration/shared/tls/#ech-%E6%AC%84%E4%BD%8D">TLS#ECH</a>。</p>
+<p>uTLS 是 「crypto/tls」 的一個分支，提供抵抗 ClientHello 指紋識別的能力，參閱 <a href="/zh-HK/docs/configuration/shared/tls/#utls">TLS#uTLS</a>。</p>
+<h4 id="102">1.0.2</h4>
+<ul>
+<li>修正 SOCKS4 請求</li>
+<li>修正對空 DNS 結果的處理</li>
+</ul>
+<h4 id="11-beta1">1.1-beta1</h4>
+<ul>
+<li>新增與 Android VpnService 配合使用的支援 <strong>1</strong></li>
+<li>WireGuard 出站新增 TUN 支援 <strong>2</strong></li>
+<li>新增 system TUN 協定堆疊 <strong>3</strong></li>
+<li>新增設定註解過濾功能 <strong>4</strong></li>
+<li>新增選項，允許省略 PROXY 協定頭</li>
+<li>smux 新增半關閉支援</li>
+<li>預設設定 UDP DF 標誌 <strong>5</strong></li>
+<li>將 TUN 的預設 MTU 設為 9000</li>
+<li>將 gVisor 更新至 20220905.0</li>
+</ul>
+<p><em>1</em>:</p>
+<p>在此前版本中，啟用 TUN 時 Android VPN 無法工作。</p>
+<p>現在既可以在 VPN 上使用 TUN，也可以在 TUN 上使用 VPN，參閱 <a href="/zh-HK/docs/configuration/inbound/tun/#auto_route">TUN 入站</a>。</p>
+<p><em>2</em>:</p>
+<p>在此前版本中，WireGuard 出站依賴性能較低的 gVisor 虛擬介面。</p>
+<p>透過自動提供系統介面支援，現在可以達到與 wireguard-go 相同的性能。</p>
+<p><em>3</em>:</p>
+<p>它不依賴 gVisor，在某些情況下性能更好。</p>
+<p>它的兼容性較差，在某些環境中可能無法使用。</p>
+<p><em>4</em>:</p>
+<p>現支援帶註解的 JSON 設定檔。</p>
+<p><em>5</em>:</p>
+<p>現在預設禁止 UDP 分段。</p>
+<p>shadowsocks-libev、shadowsocks-rust 和 quic-go 等也都預設停用分段。</p>
+<p>參閱<a href="/zh-HK/docs/configuration/shared/dial/#udp_fragment">撥號欄位</a>及<a href="/zh-HK/docs/configuration/shared/listen/#udp_fragment">監聽欄位</a>。</p>
+<h4 id="101">1.0.1</h4>
+<ul>
+<li>修正 ip_cidr 中的 4in6 地址匹配</li>
+<li>修正 Clash API 日誌級別的格式錯誤</li>
+<li>修正 Clash API 傳回未知代理類型的問題</li>
+</ul>
+<h4 id="10">1.0</h4>
+<ul>
+<li>修正 WireGuard 重新連線</li>
+<li>修正 Naive 入站</li>
+<li>修正 JSON 格式錯誤訊息</li>
+<li>修正 VMess 終止訊號的處理</li>
+<li>修正 Hysteria 流錯誤</li>
+<li>修正 proxyproto 失敗時監聽器關閉的問題</li>
+</ul>
+<h4 id="10-rc1">1.0-rc1</h4>
+<ul>
+<li>修正日誌時間戳寫入</li>
+<li>修正零長度寫入</li>
+<li>修正直連出站的並行撥號</li>
+<li>修正 Trojan UDP 寫入</li>
+<li>修正 DNS 路由</li>
+<li>Geosite 新增屬性支援</li>
+<li>更新<a href="/zh-HK/docs/configuration/shared/dial/">撥號欄位</a>文件</li>
+</ul>
+<h4 id="10-beta3">1.0-beta3</h4>
+<ul>
+<li>新增<a href="/zh-HK/docs/configuration/shared/listen/#detour">鏈式入站</a>支援</li>
+<li>新增 process_path 規則項</li>
+<li>macOS 新增重新導向支援</li>
+<li>新增 ShadowTLS <a href="/zh-HK/docs/configuration/inbound/shadowtls/">入站</a>、<a href="/zh-HK/docs/configuration/outbound/shadowtls/">出站</a>及<a href="https://github.com/SagerNet/sing-box/blob/v1.1.0/docs/examples/shadowtls.md">示例</a></li>
+<li>修正在 Android 非裝置擁有人的帳戶中查找套件的問題</li>
+<li>修正 socksaddr 類型判斷</li>
+<li>修正 smux 會話狀態</li>
+<li>重構入站和出站文件</li>
+<li>小幅修正</li>
+</ul>
+<h4 id="10-beta2">1.0-beta2</h4>
+<ul>
+<li><a href="/zh-HK/docs/configuration/inbound/tun/#strict_route">TUN 入站</a>新增 strict_route 選項</li>
+<li><a href="/zh-HK/docs/configuration/outbound/vmess/#packet_encoding">VMess 出站</a>新增 packetaddr 支援</li>
+<li>新增性能更好的替代 gRPC 實現</li>
+<li>新增 <a href="https://github.com/SagerNet/sing-box/pkgs/container/sing-box">Docker 映像檔</a></li>
+<li>修正協定探測覆蓋目標地址的問題</li>
+</ul>
+<h4 id="10-beta1">1.0-beta1</h4>
+<ul>
+<li>首次發佈</li>
+</ul>
+<h5 id="20220826">2022/08/26</h5>
+<ul>
+<li>修正 Linux 上的 IPv6 路由</li>
+<li>修正 DNS 訊息讀取</li>
+</ul>
+<h5 id="20220825">2022/08/25</h5>
+<ul>
+<li>啟用 TLS 時，VMess 改用 zero 取代 auto</li>
+<li>Trojan 新增按 ALPN 回退的功能</li>
+<li>改進 ip_cidr 規則</li>
+<li>修正 bind_address 格式化</li>
+<li>修正 HTTP 代理處理壓縮回應的問題</li>
+<li>修正連線路由</li>
+</ul>
+<h5 id="20220824">2022/08/24</h5>
+<ul>
+<li>修正 Naive 填充</li>
+<li>修正 Unix 搜尋路徑</li>
+<li>修正關閉非雙工連線時的問題</li>
+<li>新增 ACME EAB 支援</li>
+<li>修正 Windows 上連線過早關閉的問題，並捕獲所有異常</li>
+<li>首次提供簡體中文文件翻譯</li>
+</ul>
+<h5 id="20220823">2022/08/23</h5>
+<ul>
+<li>VMess 和 Trojan 新增 <a href="/zh-HK/docs/configuration/shared/v2ray-transport/">V2Ray 傳輸層</a>支援</li>
+<li>Naive 入站允許明文 HTTP 請求（現可搭配 nginx 使用）</li>
+<li>新增 PROXY 協定支援</li>
+<li>啟動後釋放記憶體</li>
+<li>解析 HTTP 請求中的 X-Forward-For</li>
+<li>處理 SIGHUP 訊號</li>
+</ul>
+<h5 id="20220822">2022/08/22</h5>
+<ul>
+<li>允許為每個 <a href="/zh-HK/docs/configuration/dns/server/">DNS 伺服器</a>設定獨立策略</li>
+<li>出站選項新增綁定地址</li>
+</ul>
+<h5 id="20220821">2022/08/21</h5>
+<ul>
+<li>新增 <a href="/zh-HK/docs/configuration/outbound/tor/">Tor 出站</a></li>
+<li>新增 <a href="/zh-HK/docs/configuration/outbound/ssh/">SSH 出站</a></li>
+</ul>
+<h5 id="20220820">2022/08/20</h5>
+<ul>
+<li>嘗試提取 socksaddr 中以全限定域名形式儲存的 IP 地址</li>
+<li>修正 Android 12 上讀取套件資訊的問題</li>
+<li>修正部分 Android 裝置上的路由</li>
+<li>改進 Linux 程序查找器</li>
+<li>修正 SOCKS5 用戶名稱和密碼認證請求的寫入</li>
+<li>目標為私有地址時，不將連線綁定到介面</li>
+<li>新增 <a href="/zh-HK/docs/configuration/inbound/trojan/#fallback">Trojan 連線回退</a></li>
+</ul>
+<h5 id="20220819">2022/08/19</h5>
+<ul>
+<li>新增 Hysteria <a href="/zh-HK/docs/configuration/inbound/hysteria/">入站</a>及<a href="/zh-HK/docs/configuration/outbound/hysteria/">出站</a></li>
+<li>新增 <a href="/zh-HK/docs/configuration/shared/tls/">ACME TLS 證書簽發者</a></li>
+<li>允許從標準輸入讀取設定（-c stdin）</li>
+<li>將 gVisor 更新至 20220815.0</li>
+</ul>
+<h5 id="20220818">2022/08/18</h5>
+<ul>
+<li>修正使用 lwIP 協定堆疊時的程序查找</li>
+<li>修正 Shadowsocks 伺服器當機</li>
+<li>修正 Darwin 上的 TUN 當機</li>
+<li>修正日誌寫入檔案的問題</li>
+</ul>
+<h5 id="20220817">2022/08/17</h5>
+<ul>
+<li>改進異步 DNS 傳輸</li>
+</ul>
+<h5 id="20220816">2022/08/16</h5>
+<ul>
+<li>新增 ip_version 路由和 DNS 規則項</li>
+<li>新增 <a href="/zh-HK/docs/configuration/outbound/wireguard/">WireGuard</a> 出站</li>
+</ul>
+<h5 id="20220815">2022/08/15</h5>
+<ul>
+<li><a href="/zh-HK/docs/configuration/inbound/tun/">TUN</a> 路由新增 UID、Android 用戶和套件規則支援。</li>
+</ul>
+<h5 id="20220813">2022/08/13</h5>
+<ul>
+<li>修正 DNS 並行寫入</li>
+</ul>
+<h5 id="20220812">2022/08/12</h5>
+<ul>
+<li>性能改進</li>
+<li><a href="/zh-HK/docs/configuration/outbound/socks/">SOCKS</a> 出站新增 UoT 選項</li>
+</ul>
+<h5 id="20220811">2022/08/11</h5>
+<ul>
+<li><a href="/zh-HK/docs/configuration/outbound/shadowsocks/">Shadowsocks</a> 出站新增 UoT 選項，所有入站均支援 UoT</li>
+</ul>
+<h5 id="20220810">2022/08/10</h5>
+<ul>
+<li>新增功能完整的 <a href="/zh-HK/docs/configuration/inbound/naive/">Naive</a> 入站</li>
+<li>修正預設 DNS 伺服器選項 <a href="https://github.com/SagerNet/sing-box/pull/9">#9</a>（由 iKirby 貢獻）</li>
+</ul>
+<h5 id="20220809">2022/08/09</h5>
+<p>此前沒有更新日誌。</p>
+14:["$","$L23",null,{"lang":"zh-HK","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"更新日誌","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"更新日誌 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-HK/docs/changelog/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

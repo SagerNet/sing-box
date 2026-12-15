@@ -1,0 +1,151 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1ecd,<aside data-type="info" data-title="sing-box 1.14.0-ലെ മാറ്റങ്ങൾ">
+<ul>
+<li>➕ <a href="#http_client">http_client</a></li>
+<li>⏳ <a href="#download_detour">download_detour</a></li>
+<li>⚠️ <a href="#tag">tag</a></li>
+<li>➕ <a href="#initial_path">initial_path</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.10.0-ലെ മാറ്റങ്ങൾ">
+<p>➕ <code>type: inline</code></p>
+</aside>
+<h3 id="structure">ഘടന</h3>
+<section>
+<section data-tab="ഇൻലൈൻ">
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;inline&quot;, // ഓപ്ഷണൽ
+  &quot;tag&quot;: &quot;&quot;,
+  &quot;rules&quot;: []
+}
+</code></pre>
+</section>
+<section data-tab="ലോക്കൽ ഫയൽ">
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;local&quot;,
+  &quot;tag&quot;: &quot;&quot;, // അല്ലെങ്കിൽ []
+  &quot;format&quot;: &quot;source&quot;, // അല്ലെങ്കിൽ binary
+  &quot;path&quot;: &quot;&quot;
+}
+</code></pre>
+</section>
+<section data-tab="റിമോട്ട് ഫയൽ">
+<aside data-type="info" data-title="">
+<p><code>experimental.cache_file.enabled</code> ആണെങ്കിൽ റിമോട്ട് റൂൾ സെറ്റ് കാഷെ ചെയ്യപ്പെടും.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;remote&quot;,
+  &quot;tag&quot;: &quot;&quot;, // അല്ലെങ്കിൽ []
+  &quot;format&quot;: &quot;source&quot;, // അല്ലെങ്കിൽ binary
+  &quot;url&quot;: &quot;&quot;,
+  &quot;initial_path&quot;: &quot;&quot;,
+  &quot;http_client&quot;: &quot;&quot;, // അല്ലെങ്കിൽ {}
+  &quot;update_interval&quot;: &quot;&quot;,
+
+  // കാലഹരണപ്പെട്ടത്
+
+  &quot;download_detour&quot;: &quot;&quot;
+}
+</code></pre>
+</section>
+</section>
+<h3 id="fields">ഫീൽഡുകൾ</h3>
+<h4 id="type">type</h4>
+<p><strong>ആവശ്യമാണ്</strong></p>
+<p>റൂൾ സെറ്റിന്റെ തരം, <code>local</code> അല്ലെങ്കിൽ <code>remote</code>.</p>
+<h4 id="tag">tag</h4>
+<p><strong>ആവശ്യമാണ്</strong></p>
+<p>റൂൾ സെറ്റിന്റെ ടാഗ്.</p>
+<aside data-type="info" data-title="sing-box 1.14.0 മുതൽ">
+<p>മറ്റ് ഓപ്ഷനുകൾ പങ്കിടുന്ന ഒന്നിലധികം റൂൾ സെറ്റുകൾ ഒറ്റയടിക്ക് നിർവചിക്കാൻ <code>tag</code> ടാഗുകളുടെ ഒരു ലിസ്റ്റും സ്വീകരിക്കുന്നു.</p>
+<p><code>path</code>, <code>url</code> അല്ലെങ്കിൽ <code>initial_path</code> എന്നിവയിലെ <code>{tag}</code> പ്ലേസ്ഹോൾഡർ ഓരോ ടാഗും ഉപയോഗിച്ച് മാറ്റിസ്ഥാപിക്കുന്നു, ഒന്നിലധികം ടാഗുകൾ സജ്ജീകരിക്കുമ്പോൾ ഇത് ആവശ്യമാണ്.</p>
+<p>ഒന്നിലധികം ടാഗുകൾ <code>type: inline</code>-മായി വൈരുദ്ധ്യമുണ്ടാക്കുന്നു.</p>
+</aside>
+<h3 id="inline-fields">ഇൻലൈൻ ഫീൽഡുകൾ</h3>
+<h4 id="rules">rules</h4>
+<p><strong>ആവശ്യമാണ്</strong></p>
+<p><a href="/ml/docs/configuration/rule-set/headless-rule/">ഹെഡ്‌ലെസ് നിയമങ്ങളുടെ</a> ലിസ്റ്റ്.</p>
+<h3 id="local-or-remote-fields">ലോക്കൽ അല്ലെങ്കിൽ റിമോട്ട് ഫീൽഡുകൾ</h3>
+<h4 id="format">format</h4>
+<p><strong>ആവശ്യമാണ്</strong></p>
+<p>റൂൾ സെറ്റ് ഫയലിന്റെ ഫോർമാറ്റ്, <code>source</code> അല്ലെങ്കിൽ <code>binary</code>.</p>
+<p><code>path</code> അല്ലെങ്കിൽ <code>url</code> എക്സ്റ്റൻഷനായി <code>json</code> അല്ലെങ്കിൽ <code>srs</code> ഉപയോഗിക്കുമ്പോൾ ഓപ്ഷണലാണ്.</p>
+<h3 id="local-fields">ലോക്കൽ ഫീൽഡുകൾ</h3>
+<h4 id="path">path</h4>
+<p><strong>ആവശ്യമാണ്</strong></p>
+<aside data-type="info" data-title="">
+<p>ഫയൽ പരിഷ്ക്കരിച്ചാൽ സ്വയമേവ റീലോഡ് ചെയ്യപ്പെടും.</p>
+</aside>
+<p>റൂൾ സെറ്റിന്റെ ഫയൽ പാത.</p>
+<h3 id="remote-fields">റിമോട്ട് ഫീൽഡുകൾ</h3>
+<h4 id="url">url</h4>
+<p><strong>ആവശ്യമാണ്</strong></p>
+<p>റൂൾ സെറ്റിന്റെ ഡൗൺലോഡ് URL.</p>
+<h4 id="initial_path">initial_path</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 മുതൽ"></aside>
+<p>പ്രാരംഭ റൂൾ സെറ്റ് ഉള്ളടക്കത്തിന്റെ ഫയൽ പാത.</p>
+<p>കാഷെ ചെയ്ത റൂൾ സെറ്റ് ലഭ്യമല്ലാത്തപ്പോൾ സ്റ്റാർട്ടപ്പിൽ ഉപയോഗിക്കുന്നു.</p>
+<h4 id="http_client">http_client</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 മുതൽ"></aside>
+<p>റൂൾ സെറ്റ് ഡൗൺലോഡ് ചെയ്യാനുള്ള HTTP ക്ലയന്റ്.</p>
+<p>വിശദാംശങ്ങൾക്ക് <a href="/ml/docs/configuration/shared/http-client/">HTTP ക്ലയന്റ് ഫീൽഡുകൾ</a> കാണുക.</p>
+<p>ശൂന്യമാകുമ്പോൾ, ഡിഫോൾട്ട് HTTP ക്ലയന്റ് ഉപയോഗിക്കുന്നു: <a href="/ml/docs/configuration/route/#default_http_client"><code>default_http_client</code></a> നാമകരണം ചെയ്തത്, അല്ലെങ്കിൽ <code>default_http_client</code> ശൂന്യമാകുമ്പോൾ ആദ്യത്തെ ടോപ്പ്-ലെവൽ <code>http_clients</code> എൻട്രി.</p>
+<aside data-type="error" data-title="sing-box 1.14.0-ൽ പരോക്ഷ ഡിഫോൾട്ട് ഒഴിവാക്കി">
+<p><code>http_clients</code>-ഉം <code>default_http_client</code>-ഉം കോൺഫിഗർ ചെയ്യാത്തപ്പോൾ, ഡിഫോൾട്ട് ഔട്ട്‌ബൗണ്ട് വഴി കണക്റ്റ് ചെയ്യുന്ന ഒരു പരോക്ഷ HTTP ക്ലയന്റ് ഉപയോഗിക്കുന്നു. ഈ പരോക്ഷ ഡിഫോൾട്ട് sing-box 1.14.0-ൽ ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, sing-box 1.16.0-ൽ നീക്കം ചെയ്യപ്പെടും; പകരം <code>http_clients</code> നിർവചിക്കുക.</p>
+</aside>
+<h4 id="update_interval">update_interval</h4>
+<p>റൂൾ സെറ്റിന്റെ അപ്ഡേറ്റ് ഇടവേള.</p>
+<p>ശൂന്യമാണെങ്കിൽ <code>1d</code> ഉപയോഗിക്കും.</p>
+<h4 id="download_detour">download_detour</h4>
+<aside data-type="error" data-title="sing-box 1.14.0-ൽ ഒഴിവാക്കി">
+<p><code>download_detour</code> sing-box 1.14.0-ൽ ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, sing-box 1.16.0-ൽ നീക്കം ചെയ്യപ്പെടും, പകരം <code>http_client</code> ഉപയോഗിക്കുക.</p>
+</aside>
+<p>റൂൾ സെറ്റ് ഡൗൺലോഡ് ചെയ്യാനുള്ള ഔട്ട്‌ബൗണ്ടിന്റെ ടാഗ്.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ml","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"റൂൾ സെറ്റ്","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/rule-set","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ml","slug":["configuration","rule-set"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ml","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ml","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"റൂൾ സെറ്റ് · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ml/docs/configuration/rule-set/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

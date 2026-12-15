@@ -1,0 +1,183 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"installation/package-manager","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"pl","slug":["installation","package-manager"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"pl","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","pl","docs","installation","package-manager",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"pl","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T2156,<h2 id="repository-installation">Instalacja z repozytorium</h2>
+<section>
+<section data-tab="Debian / APT">
+<pre><code class="language-bash">sudo mkdir -p /etc/apt/keyrings &amp;&amp;
+   sudo curl -fsSL https://sing-box.app/gpg.key -o /etc/apt/keyrings/sagernet.asc &amp;&amp;
+   sudo chmod a+r /etc/apt/keyrings/sagernet.asc &amp;&amp;
+   echo '
+Types: deb
+URIs: https://deb.sagernet.org/
+Suites: *
+Components: *
+Enabled: yes
+Signed-By: /etc/apt/keyrings/sagernet.asc
+' | sudo tee /etc/apt/sources.list.d/sagernet.sources &amp;&amp;
+   sudo apt-get update &amp;&amp;
+   sudo apt-get install sing-box # or sing-box-testing
+</code></pre>
+</section>
+<section data-tab="Redhat / DNF 5">
+<pre><code class="language-bash">sudo dnf config-manager addrepo --from-repofile=https://sing-box.app/sing-box.repo &amp;&amp;
+sudo dnf install sing-box # or sing-box-testing
+</code></pre>
+</section>
+<section data-tab="Redhat / DNF 4">
+<pre><code class="language-bash">sudo dnf -y install dnf-plugins-core &amp;&amp;
+sudo dnf config-manager --add-repo https://sing-box.app/sing-box.repo &amp;&amp;
+sudo dnf install sing-box # or sing-box-testing
+</code></pre>
+</section>
+</section>
+<aside data-type="info" data-title="">
+<p>Jeśli masz już zainstalowany pakiet <code>sing-box-beta</code>, przełącz się na <code>sing-box-testing</code> bez utraty pliku <code>/etc/sing-box/config.json</code>:</p>
+<ul>
+<li>Debian / APT: <code>sudo apt-get update &amp;&amp; sudo apt-get remove sing-box-beta &amp;&amp; sudo apt-get install sing-box-testing</code> (nie używaj <code>purge</code>; w razie pytania zachowaj istniejący plik konfiguracyjny)</li>
+<li>Redhat / DNF: <code>sudo dnf swap sing-box-beta sing-box-testing</code></li>
+</ul>
+<p>Jeśli usługa <code>sing-box</code> była już uruchomiona, po przełączeniu uruchom <code>sudo systemctl restart sing-box</code>.</p>
+</aside>
+<h2 id="manual-installation">Instalacja ręczna</h2>
+<p>Skrypt pobiera i instaluje najnowszy pakiet z wydań GitHub
+dla dystrybucji Linuksa opartych na deb lub rpm, ArchLinux i OpenWrt.</p>
+<pre><code class="language-shell">curl -fsSL https://sing-box.app/install.sh | sh
+</code></pre>
+<p>lub najnowszą wersję beta:</p>
+<pre><code class="language-shell">curl -fsSL https://sing-box.app/install.sh | sh -s -- --beta
+</code></pre>
+<p>lub konkretną wersję:</p>
+<pre><code class="language-shell">curl -fsSL https://sing-box.app/install.sh | sh -s -- --version &lt;version&gt;
+</code></pre>
+<h2 id="managed-installation">Instalacja zarządzana</h2>
+<section>
+<section data-tab="Linux">
+<table>
+<thead>
+<tr><th>Typ</th><th>Platforma</th><th>Polecenie</th><th>Link</th></tr>
+</thead>
+<tbody>
+<tr><td>pacman</td><td>Arch Linux</td><td><code>pacman -S sing-box</code></td><td><a href="https://archlinux.org/packages/extra/x86_64/sing-box/"><img src="https://repology.org/badge/version-for-repo/arch/sing-box.svg" alt="Arch Linux package" /></a></td></tr>
+<tr><td>nixpkgs</td><td>NixOS</td><td><code>nix-env -iA nixos.sing-box</code></td><td><a href="https://github.com/NixOS/nixpkgs/blob/nixos-unstable/pkgs/by-name/si/sing-box/package.nix"><img src="https://repology.org/badge/version-for-repo/nix_unstable/sing-box.svg" alt="nixpkgs unstable package" /></a></td></tr>
+<tr><td>Homebrew</td><td>macOS / Linux</td><td><code>brew install sing-box</code></td><td><a href="https://formulae.brew.sh/formula/sing-box"><img src="https://repology.org/badge/version-for-repo/homebrew/sing-box.svg" alt="Homebrew package" /></a></td></tr>
+<tr><td>APK</td><td>Alpine</td><td><code>apk add sing-box</code></td><td><a href="https://pkgs.alpinelinux.org/packages?name=sing-box"><img src="https://repology.org/badge/version-for-repo/alpine_edge/sing-box.svg" alt="Alpine Linux Edge package" /></a></td></tr>
+<tr><td>DEB</td><td>AOSC</td><td><code>oma install sing-box</code></td><td><a href="https://packages.aosc.io/packages/sing-box"><img src="https://repology.org/badge/version-for-repo/aosc/sing-box.svg" alt="AOSC package" /></a></td></tr>
+</tbody>
+</table>
+</section>
+<section data-tab="macOS">
+<table>
+<thead>
+<tr><th>Typ</th><th>Platforma</th><th>Polecenie</th><th>Link</th></tr>
+</thead>
+<tbody>
+<tr><td>Homebrew</td><td>macOS</td><td><code>brew install sing-box</code></td><td><a href="https://formulae.brew.sh/formula/sing-box"><img src="https://repology.org/badge/version-for-repo/homebrew/sing-box.svg" alt="Homebrew package" /></a></td></tr>
+</tbody>
+</table>
+</section>
+<section data-tab="Windows">
+<table>
+<thead>
+<tr><th>Typ</th><th>Platforma</th><th>Polecenie</th><th>Link</th></tr>
+</thead>
+<tbody>
+<tr><td>Scoop</td><td>Windows</td><td><code>scoop install sing-box</code></td><td><a href="https://github.com/ScoopInstaller/Main/blob/master/bucket/sing-box.json"><img src="https://repology.org/badge/version-for-repo/scoop/sing-box.svg" alt="Scoop package" /></a></td></tr>
+<tr><td>Chocolatey</td><td>Windows</td><td><code>choco install sing-box</code></td><td><a href="https://chocolatey.org/packages/sing-box"><img src="https://repology.org/badge/version-for-repo/chocolatey/sing-box.svg" alt="Chocolatey package" /></a></td></tr>
+<tr><td>winget</td><td>Windows</td><td><code>winget install --id SagerNet.sing-box --exact</code></td><td><a href="https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SagerNet/sing-box"><img src="https://img.shields.io/winget/v/SagerNet.sing-box.svg" alt="winget package" /></a></td></tr>
+</tbody>
+</table>
+</section>
+<section data-tab="Android">
+<table>
+<thead>
+<tr><th>Typ</th><th>Platforma</th><th>Polecenie</th><th>Link</th></tr>
+</thead>
+<tbody>
+<tr><td>Termux</td><td>Android</td><td><code>pkg install sing-box</code></td><td><a href="https://github.com/termux/termux-packages/tree/master/packages/sing-box"><img src="https://repology.org/badge/version-for-repo/termux/sing-box.svg" alt="Termux package" /></a></td></tr>
+</tbody>
+</table>
+</section>
+<section data-tab="FreeBSD">
+<table>
+<thead>
+<tr><th>Typ</th><th>Platforma</th><th>Polecenie</th><th>Link</th></tr>
+</thead>
+<tbody>
+<tr><td>FreshPorts</td><td>FreeBSD</td><td><code>pkg install sing-box</code></td><td><a href="https://www.freshports.org/net/sing-box"><img src="https://repology.org/badge/version-for-repo/freebsd/sing-box.svg" alt="FreeBSD port" /></a></td></tr>
+</tbody>
+</table>
+</section>
+</section>
+<h2 id="problematic-sources">Problematyczne źródła</h2>
+<table>
+<thead>
+<tr><th>Typ</th><th>Platforma</th><th>Link</th><th>Problemy</th></tr>
+</thead>
+<tbody>
+<tr><td>APK</td><td>Alpine</td><td><a href="https://gitlab.alpinelinux.org/alpine/aports/-/tree/master/community/sing-box">aports</a></td><td>Problematyczna modyfikacja listy tagów kompilacji</td></tr>
+<tr><td>Termux</td><td>Android</td><td><a href="https://github.com/termux/termux-packages/tree/master/packages/sing-box">termux-packages</a></td><td>Problematyczna modyfikacja listy tagów kompilacji</td></tr>
+<tr><td>FreshPorts</td><td>FreeBSD</td><td><a href="https://www.freshports.org/net/sing-box">FreeBSD ports</a></td><td>Problematyczna modyfikacja listy tagów kompilacji</td></tr>
+</tbody>
+</table>
+<p>Jeśli z nich korzystasz, zgłoś im następujące problemy:</p>
+<ol>
+<li>Nie modyfikujcie tagów kompilacji wydań bez pełnego zrozumienia powiązanej funkcjonalności: włączenie niedomyślnych
+tagów może obniżyć wydajność, a brak domyślnych tagów może dezorientować użytkowników.</li>
+<li>sing-box obsługuje kompilację niektórymi starszymi wersjami Go, ale nie jest to zalecane (zwłaszcza wersjami, które
+nie są już wspierane przez Go).</li>
+</ol>
+<h2 id="service-management">Zarządzanie usługą</h2>
+<p>W systemach Linux z <a href="https://systemd.io/">systemd</a> instalacja zwykle zawiera już usługę sing-box,
+którą można zarządzać za pomocą następujących poleceń:</p>
+<table>
+<thead>
+<tr><th>Operacja</th><th>Polecenie</th></tr>
+</thead>
+<tbody>
+<tr><td>Włącz</td><td><code>sudo systemctl enable sing-box</code></td></tr>
+<tr><td>Wyłącz</td><td><code>sudo systemctl disable sing-box</code></td></tr>
+<tr><td>Uruchom</td><td><code>sudo systemctl start sing-box</code></td></tr>
+<tr><td>Zatrzymaj</td><td><code>sudo systemctl stop sing-box</code></td></tr>
+<tr><td>Zabij</td><td><code>sudo systemctl kill sing-box</code></td></tr>
+<tr><td>Restartuj</td><td><code>sudo systemctl restart sing-box</code></td></tr>
+<tr><td>Dzienniki</td><td><code>sudo journalctl -u sing-box --output cat -e</code></td></tr>
+<tr><td>Nowe wpisy dziennika</td><td><code>sudo journalctl -u sing-box --output cat -f</code></td></tr>
+</tbody>
+</table>
+14:["$","$L23",null,{"lang":"pl","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Menedżer pakietów","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Menedżer pakietów · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/pl/docs/installation/package-manager/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

@@ -1,0 +1,441 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-client","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ar","slug":["configuration","endpoint","openvpn-client"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ar","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ar","docs","configuration","endpoint","openvpn-client",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ar","dir":"rtl","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T769b,<aside data-type="info" data-title="منذ sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="التغييرات في sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<h2 id="structure">الهيكل</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-client&quot;,
+  &quot;tag&quot;: &quot;ovpn-client&quot;,
+
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1194,
+  &quot;servers&quot;: [
+    {
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 1194,
+      &quot;network&quot;: &quot;udp&quot;
+    }
+  ],
+  &quot;remote_random&quot;: false,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_retry&quot;: &quot;none&quot;,
+  &quot;static_challenge&quot;: &quot;&quot;,
+  &quot;static_challenge_echo&quot;: false,
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;server_name_type&quot;: &quot;name&quot;,
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;fragment&quot;: 0,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;compression&quot;: &quot;&quot;,
+  &quot;compression_lzo&quot;: &quot;&quot;,
+  &quot;allow_compression&quot;: &quot;no&quot;,
+  &quot;route_no_pull&quot;: false,
+  &quot;pull_filters&quot;: [
+    {
+      &quot;action&quot;: &quot;ignore&quot;,
+      &quot;text&quot;: &quot;route &quot;
+    }
+  ],
+  &quot;routes&quot;: [],
+  &quot;route_gateway&quot;: &quot;&quot;,
+  &quot;route_metric&quot;: 0,
+  &quot;redirect_gateway&quot;: false,
+  &quot;redirect_gateway_flags&quot;: [],
+  &quot;redirect_private&quot;: false,
+  &quot;block_ipv6&quot;: false,
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;ping_restart_disabled&quot;: false,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;tls_timeout&quot;: &quot;&quot;,
+  &quot;handshake_window&quot;: &quot;&quot;,
+  &quot;explicit_exit_notify&quot;: 0,
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;on_demand&quot;: false,
+
+  ... // حقول UDP NAT
+
+  ... // حقول الاتصال
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>يمكنك حذف وسم مصفوفة JSON ‏[] عندما يحتوي المحتوى على عنصر واحد فقط.</p>
+</aside>
+<h2 id="fields">الحقول</h2>
+<h3 id="mode">mode</h3>
+<p>وضع جلسة OpenVPN، أحد <code>tls</code> أو <code>static_key</code>.</p>
+<p>يُستخدم <code>tls</code> افتراضيًا.</p>
+<p><code>static_key</code> هو وضع OpenVPN مُهمَل بلا قناة تحكم TLS وبلا سرية أمامية.</p>
+<h3 id="server">server</h3>
+<p>عنوان خادم OpenVPN.</p>
+<p>يلزم إما <code>server</code> أو <code>servers</code>.</p>
+<p>يتعارض مع <code>servers</code>.</p>
+<h3 id="server_port">server_port</h3>
+<p>منفذ خادم OpenVPN.</p>
+<p>مطلوب عند تعيين <code>server</code>.</p>
+<h3 id="servers">servers</h3>
+<p>قائمة خوادم OpenVPN.</p>
+<p>يحاول العميل الاتصال بالخوادم بالترتيب وينتقل إلى الخادم التالي عند فشل الاتصال.</p>
+<p>يلزم إما <code>server</code> أو <code>servers</code>.</p>
+<p>يتعارض مع <code>server</code>.</p>
+<h3 id="serversserver">servers.server</h3>
+<p><strong>مطلوب</strong></p>
+<p>عنوان خادم OpenVPN.</p>
+<h3 id="serversserver_port">servers.server_port</h3>
+<p><strong>مطلوب</strong></p>
+<p>منفذ خادم OpenVPN.</p>
+<h3 id="serversnetwork">servers.network</h3>
+<p>شبكة نقل OpenVPN لهذا الخادم، أحد <code>udp</code> أو <code>tcp</code>.</p>
+<p>تُستخدم قيمة <code>network</code> في المستوى الأعلى افتراضيًا.</p>
+<h3 id="remote_random">remote_random</h3>
+<p>ترتيب <code>servers</code> عشوائيًا قبل الاتصال.</p>
+<p>معطّل افتراضيًا.</p>
+<h3 id="network">network</h3>
+<p>شبكة النقل الافتراضية لـ OpenVPN، أحد <code>udp</code> أو <code>tcp</code>.</p>
+<p>يُستخدم <code>udp</code> افتراضيًا.</p>
+<p>تنطبق هذه القيمة على <code>server</code> وعلى إدخالات <code>servers</code> التي لا تحدد <code>network</code> خاصًا بها.</p>
+<h3 id="address">address</h3>
+<p>بادئات النفق المحلية لـ IPv4 و IPv6.</p>
+<p>يلزم عنوان واحد على الأقل في وضع <code>static_key</code>. وفي وضع TLS تكون هذه العناوين اختيارية ويمكن استبدالها بعناوين مسحوبة من الخادم.</p>
+<h3 id="peer_address">peer_address</h3>
+<p>عنوان قرين نفق IPv4 وبوابة VPN.</p>
+<p>مطلوب عند تهيئة <code>address</code> من نوع IPv4 في وضع <code>static_key</code>.</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>عنوان قرين نفق IPv6 وبوابة VPN.</p>
+<p>مطلوب عند تهيئة <code>address</code> من نوع IPv6 في وضع <code>static_key</code>.</p>
+<h3 id="topology">topology</h3>
+<p>طوبولوجيا النفق، أحد <code>net30</code> أو <code>p2p</code> أو <code>subnet</code>.</p>
+<p>تُستخدم الطوبولوجيا المسحوبة من الخادم عندما يكون فارغًا في وضع TLS.</p>
+<h3 id="username">username</h3>
+<p>اسم المستخدم لمصادقة اسم المستخدم وكلمة المرور في OpenVPN.</p>
+<p>متاح فقط في وضع TLS.</p>
+<h3 id="password">password</h3>
+<p>كلمة المرور لمصادقة اسم المستخدم وكلمة المرور في OpenVPN.</p>
+<h3 id="auth_retry">auth_retry</h3>
+<p>السلوك بعد فشل مصادقة اسم المستخدم وكلمة المرور، أحد <code>none</code> أو <code>nointeract</code> أو <code>interact</code>.</p>
+<p>يُستخدم <code>none</code> افتراضيًا ويعامل فشل المصادقة الدائم كنهائي.</p>
+<p>يسمح <code>nointeract</code> و <code>interact</code> بإعادة محاولات المصادقة.</p>
+<h3 id="static_challenge">static_challenge</h3>
+<p>نص التحدي الثابت المعروض عند طلب استجابة المصادقة.</p>
+<h3 id="static_challenge_echo">static_challenge_echo</h3>
+<p>إظهار استجابة التحدي الثابت كنص عادي.</p>
+<h3 id="static_key">static_key</h3>
+<p>محتوى المفتاح الثابت لـ OpenVPN.</p>
+<p>مطلوب في وضع <code>static_key</code>.</p>
+<p>يتعارض مع <code>static_key_path</code>.</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>مسار المفتاح الثابت لـ OpenVPN.</p>
+<p>مطلوب في وضع <code>static_key</code> عندما لا يكون <code>static_key</code> معيَّنًا.</p>
+<p>يتعارض مع <code>static_key</code>.</p>
+<h3 id="key_direction">key_direction</h3>
+<p>اتجاه المفتاح الثابت، أحد <code>server</code> أو <code>client</code>.</p>
+<p>يُستخدم المفتاح ثنائي الاتجاه إذا كان فارغًا. متاح فقط في وضع <code>static_key</code>.</p>
+<h3 id="tls">tls</h3>
+<p>مطلوب في وضع TLS.</p>
+<p>إعدادات TLS لقناة التحكم في OpenVPN.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>اسم شهادة الخادم المتوقع.</p>
+<p>يُعطَّل التحقق من اسم الشهادة إذا كان فارغًا.</p>
+<h3 id="tlsserver_name_type">tls.server_name_type</h3>
+<p>حقل الشهادة الذي يُطابَق مع <code>tls.server_name</code>، أحد <code>subject</code> أو <code>name</code> أو <code>name-prefix</code>.</p>
+<p>يُستخدم <code>name</code> افتراضيًا عند تعيين <code>tls.server_name</code>.</p>
+<p>يطابق <code>subject</code> موضوع الشهادة بالكامل، ويطابق <code>name</code> الاسم الشائع (common name) بدقة، ويطابق <code>name-prefix</code> بادئة الاسم الشائع.</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>محتوى شهادة CA الموثوقة.</p>
+<p>يلزم أحد <code>tls.certificate</code> أو <code>tls.certificate_path</code> أو <code>tls.peer_fingerprint</code>.</p>
+<p>يتعارض مع <code>tls.certificate_path</code>.</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>مسار شهادة CA الموثوقة.</p>
+<p>يلزم أحد <code>tls.certificate</code> أو <code>tls.certificate_path</code> أو <code>tls.peer_fingerprint</code>.</p>
+<p>يتعارض مع <code>tls.certificate</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>محتوى شهادة العميل.</p>
+<p>يتعارض مع <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>مسار شهادة العميل.</p>
+<p>يتعارض مع <code>tls.client_certificate</code>.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>محتوى المفتاح الخاص للعميل.</p>
+<p>يتعارض مع <code>tls.client_key_path</code>.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>مسار المفتاح الخاص للعميل.</p>
+<p>يتعارض مع <code>tls.client_key</code>.</p>
+<p>يجب أن تكون شهادة العميل ومفتاحه معيَّنين معًا أو فارغين معًا.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>بصمات SHA-256 المسموح بها لشهادة الورقة (leaf) للخادم.</p>
+<p>يجب أن تكون كل بصمة مكوَّنة من 64 حرفًا سداسي عشري بأحرف صغيرة دون فواصل.</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>مسار قائمة إبطال الشهادات (CRL) بتنسيق PEM أو DER المستخدمة لرفض شهادات الخادم المبطَلة.</p>
+<p>معطّل افتراضيًا.</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>أقنعة استخدام المفتاح المطلوبة لشهادة الخادم، مكتوبة كقيم سداسية عشرية بتنسيق <code>remote-cert-ku</code> في OpenVPN.</p>
+<p>يجب أن تحتوي الشهادة على جميع البتات من قناع مهيَّأ واحد على الأقل.</p>
+<p>معطّل افتراضيًا.</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>استخدام المفتاح الموسَّع المطلوب لشهادة الخادم.</p>
+<p>تُقبل أسماء OpenSSL ومعرّفات الكائنات (OID) والاسمان المستعاران <code>server</code> و <code>client</code>.</p>
+<p>عند تعيينه، يحل هذا الحقل محل فحص <code>tls.remote_certificate_tls</code> الافتراضي.</p>
+<p>يتعارض مع <code>tls.remote_certificate_tls</code> المهيَّأ صراحةً.</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>فحص غرض شهادة القرين، أحد <code>server</code> أو <code>client</code> أو <code>none</code>.</p>
+<p>يُستخدم <code>server</code> افتراضيًا.</p>
+<p>يعطّل <code>none</code> فحص غرض الشهادة.</p>
+<p>يتعارض مع <code>tls.remote_certificate_eku</code>.</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>ملف تعريف الشهادة، أحد <code>insecure</code> أو <code>legacy</code> أو <code>preferred</code> أو <code>suiteb</code>.</p>
+<p>يُستخدم <code>legacy</code> افتراضيًا.</p>
+<p>يقبل <code>insecure</code> سلاسل الشهادات الموقّعة بـ MD5 و SHA-1 والمفاتيح القديمة الأصغر للتوافق مع الأقران غير القابلين للترقية. استخدمه فقط عندما يتعذّر ترقية القرين. يقبل <code>legacy</code> تواقيع SHA-1 ويرفض MD5؛ بينما يشترط <code>preferred</code> تواقيع ومفاتيح أقوى.</p>
+<p>عند اختيار <code>suiteb</code>، تكون قائمة تشفير TLS 1.2 الافتراضية هي مجموعات Suite B ECDHE-ECDSA AES-GCM عندما يكون <code>tls.cipher</code> فارغًا، وتكون مجموعات TLS الافتراضية هي <code>secp256r1</code> و <code>secp384r1</code> عندما يكون <code>tls.groups</code> فارغًا.</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>فحص نوع شهادة Netscape المُهمَل، أحد <code>server</code> أو <code>client</code>.</p>
+<p>معطّل افتراضيًا. يُفضَّل استخدام <code>tls.remote_certificate_tls</code>.</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>الحد الأدنى لإصدار TLS، أحد <code>1.0</code> أو <code>1.1</code> أو <code>1.2</code> أو <code>1.3</code>.</p>
+<p>يُستخدم <code>1.2</code> افتراضيًا.</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>الحد الأقصى لإصدار TLS، أحد <code>1.0</code> أو <code>1.1</code> أو <code>1.2</code> أو <code>1.3</code>.</p>
+<p>يُستخدم أعلى إصدار مدعوم افتراضيًا.</p>
+<p>لا يمكن أن تكون القيمة أقل من <code>tls.version_min</code>.</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>أسماء مجموعات تشفير OpenSSL أو IANA مفصولة بنقطتين رأسيتين والمسموح بها لـ TLS 1.2 وما قبله، مثل <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> أو <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>. يُتجاهل ترتيب القائمة.</p>
+<p>تُستخدم مجموعات تشفير TLS الافتراضية عندما تكون فارغة.</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>مجموعات تبادل مفاتيح TLS مفصولة بنقطتين رأسيتين. يُتجاهل ترتيب القائمة.</p>
+<p>المجموعات المدعومة هي <code>X25519</code> و <code>X25519MLKEM768</code> و <code>secp256r1</code> و <code>secp384r1</code> و <code>secp521r1</code> بما في ذلك أسماؤها المستعارة الشائعة في OpenSSL و NIST. الأسماء غير حساسة لحالة الأحرف.</p>
+<p>تُستخدم مجموعات TLS الافتراضية عندما تكون فارغة.</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>تغليف قناة التحكم في OpenVPN.</p>
+<p>مكافئ لـ <code>tls-auth</code> و <code>tls-crypt</code> و <code>tls-crypt-v2</code> في OpenVPN.</p>
+<p>معطّل إذا كان فارغًا.</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p>نوع تغليف قناة التحكم، أحد <code>tls_auth</code> أو <code>tls_crypt</code> أو <code>tls_crypt_v2</code>.</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>محتوى مفتاح تغليف قناة التحكم.</p>
+<p>يتعارض مع <code>tls.control_wrap.key_path</code>.</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>مسار مفتاح تغليف قناة التحكم.</p>
+<p>يتعارض مع <code>tls.control_wrap.key</code>.</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p>اتجاه مفتاح <code>tls-auth</code>، أحد <code>server</code> أو <code>client</code>.</p>
+<p>متاح فقط عندما يكون <code>tls.control_wrap.type</code> هو <code>tls_auth</code>. يُستخدم المفتاح ثنائي الاتجاه إذا كان فارغًا.</p>
+<h3 id="cipher">cipher</h3>
+<p>خوارزمية تشفير قناة البيانات المستخدمة في وضع <code>static_key</code>.</p>
+<p>تُستخدم القيمة الافتراضية للمفتاح الثابت <code>BF-CBC</code> عندما يكون فارغًا. تشمل خوارزميات التشفير للمفتاح الثابت <code>BF-CBC</code> و <code>CAST5-CBC</code> و <code>DES-CBC</code> و <code>DES-EDE-CBC</code> و <code>DES-EDE3-CBC</code> وعائلات AES-CBC و ARIA-CBC و Camellia-CBC و <code>SEED-CBC</code> و <code>SM4-CBC</code> و <code>NONE</code>.</p>
+<p>متاح فقط في وضع <code>static_key</code>.</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>خوارزميات تشفير قناة البيانات المسموح بها في OpenVPN.</p>
+<p>متاح فقط في وضع TLS.</p>
+<p>تُستخدم <code>AES-256-GCM</code> و <code>AES-128-GCM</code> و <code>CHACHA20-POLY1305</code> افتراضيًا.</p>
+<p>تشمل عائلة AES-GCM أيضًا <code>AES-192-GCM</code>. وتشمل الخوارزميات المحتفظ بها أوضاع CBC و CFB و OFB من AES و ARIA و Camellia و DES و Blowfish و CAST5، وأوضاع CBC و CFB و OFB من SEED و SM4، و <code>NONE</code>. يتوفر CFB و OFB في وضع TLS فقط.</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>خوارزمية تشفير قناة البيانات للأقران الذين لا يدعمون التفاوض على التشفير.</p>
+<p>معطّل افتراضيًا.</p>
+<p>متاح فقط في وضع TLS.</p>
+<h3 id="auth">auth</h3>
+<p>خلاصة مصادقة قناة البيانات في OpenVPN.</p>
+<p>يُستخدم <code>SHA1</code> افتراضيًا. ولا ينطبق إلا على خوارزميات تشفير البيانات غير AEAD وعلى <code>tls_auth</code>.</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>الحد الأقصى لحجم حزمة UDP في OpenVPN لتقييد قيمة MSS لاتصالات TCP المرسلة عبر النفق.</p>
+<p>عندما يكون فارغًا، تُستخدم القيمة الافتراضية لـ OpenVPN: قيمة <code>fragment</code> عند تهيئتها،
+وإلا <code>1492</code> لـ MTU النفق الافتراضي أو MTU النفق المُهيَّأ.</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>تعطيل تقييد MSS، بما في ذلك التقييد الافتراضي.</p>
+<p>يتعارض مع <code>mss_fix</code> و <code>mss_fix_mode</code>.</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>وضع حساب MSS في OpenVPN لقيمة <code>mss_fix</code> صريحة، أحد <code>mtu</code> أو <code>fixed</code>.</p>
+<p>تستخدم القيمة الفارغة الحساب العادي الواعي بالتغليف في OpenVPN. ويأخذ <code>mtu</code> أيضًا في الاعتبار ترويسات IP الخارجية وترويسات نقل UDP/TCP. ويعامل <code>fixed</code> قيمة <code>mss_fix</code> كحجم حزمة IPv4 داخلية.</p>
+<p>يتطلب <code>mss_fix</code>.</p>
+<h3 id="fragment">fragment</h3>
+<p>الحد الأقصى لحجم حزمة UDP في OpenVPN لتجزئة قناة بيانات OpenVPN.</p>
+<p>معطّل عندما يكون <code>0</code>. يجب أن تكون القيمة غير الصفرية <code>68</code> على الأقل.</p>
+<p>يتعارض مع نقل TCP.</p>
+<h3 id="replay_window">replay_window</h3>
+<p>حجم نافذة إعادة التشغيل (replay window) لقناة بيانات UDP. يُستخدم <code>64</code> افتراضيًا. الحد الأقصى هو <code>65536</code>.</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>مدة نافذة إعادة التشغيل لقناة بيانات UDP. يُستخدم <code>15s</code> افتراضيًا والحد الأقصى هو <code>10m</code>.</p>
+<p>يجب أن تستخدم القيمة ثواني صحيحة.</p>
+<h3 id="compression">compression</h3>
+<p>وضع تأطير <code>compress</code> في OpenVPN، أحد <code>none</code> أو <code>no</code> أو <code>lz4</code> أو <code>lz4-v2</code> أو <code>stub</code> أو <code>stub-v2</code> أو <code>disabled</code> أو <code>off</code>.</p>
+<p>معطّل افتراضيًا.</p>
+<h3 id="compression_lzo">compression_lzo</h3>
+<p>وضع <code>comp-lzo</code> في OpenVPN، أحد <code>none</code> أو <code>no</code> أو <code>yes</code> أو <code>adaptive</code> أو <code>asym</code> أو <code>disabled</code> أو <code>off</code>.</p>
+<p>معطّل افتراضيًا.</p>
+<h3 id="allow_compression">allow_compression</h3>
+<p>سياسة الضغط المدفوع من الخادم، أحد <code>no</code> أو <code>asym</code> أو <code>yes</code>.</p>
+<p>يُستخدم <code>no</code> افتراضيًا ولا يسمح إلا بتأطير الضغط الفارغ (stub). يقبل <code>asym</code> الحزم المضغوطة من الخادم لكنه لا يضغط الحزم الصادرة. ويُعد <code>yes</code> اسمًا مستعارًا قديمًا لـ <code>asym</code>.</p>
+<p>يتعارض مع الضغط غير الفارغ (non-stub) المُمكَّن عبر <code>compression</code> أو <code>compression_lzo</code> عند تعيينه إلى <code>no</code>.</p>
+<h3 id="route_no_pull">route_no_pull</h3>
+<p>تجاهل المسارات وإعدادات DNS و DHCP ومقاييس المسار و <code>redirect-gateway</code> و <code>redirect-private</code> و <code>block-ipv6</code> و <code>block-outside-dns</code> المدفوعة من الخادم.</p>
+<p>معطّل افتراضيًا.</p>
+<h3 id="pull_filters">pull_filters</h3>
+<p>مرشحات مرتّبة للخيارات المدفوعة من الخادم.</p>
+<p>يُطبَّق أول مرشح يكون حقل <code>text</code> الخاص به بادئة حساسة لحالة الأحرف للخيار المدفوع بالكامل. وتُقبل الخيارات التي لا تطابق أي مرشح.</p>
+<h3 id="pull_filtersaction">pull_filters.action</h3>
+<p><strong>مطلوب</strong></p>
+<p>إجراء المرشح، أحد <code>accept</code> أو <code>ignore</code> أو <code>reject</code>.</p>
+<p>يطبق <code>accept</code> الخيار، ويتجاهل <code>ignore</code> الخيار، وينهي <code>reject</code> الاتصال.</p>
+<h3 id="pull_filterstext">pull_filters.text</h3>
+<p><strong>مطلوب</strong></p>
+<p>بادئة حساسة لحالة الأحرف للمطابقة مع اسم الخيار المدفوع وقيمته.</p>
+<p>على سبيل المثال، تطابق <code>route </code> خيارات مسارات IPv4 المدفوعة دون مطابقة <code>route-gateway</code>.</p>
+<h3 id="routes">routes</h3>
+<p>بادئات IPv4 و IPv6 المفضّلة في توجيه sing-box لنقطة نهاية OpenVPN هذه.</p>
+<p>تُستخدم هذه المسارات إضافةً إلى المسارات المقبولة من الخادم.</p>
+<h3 id="route_gateway">route_gateway</h3>
+<p>بوابة IPv4 للمسارات عبر نقطة نهاية OpenVPN.</p>
+<p>عندما تكون فارغة، تُستخدم بوابة VPN المستلمة من الخادم.</p>
+<h3 id="route_metric">route_metric</h3>
+<p>المقياس (metric) الافتراضي للمسارات عبر نقطة نهاية OpenVPN.</p>
+<p>تُستخدم القيمة الافتراضية للمنصة عندما تكون <code>0</code>.</p>
+<h3 id="redirect_gateway">redirect_gateway</h3>
+<p>تفضيل نقطة نهاية OpenVPN لجميع وجهات IPv4 في توجيه sing-box.</p>
+<p>معطّل افتراضيًا.</p>
+<h3 id="redirect_gateway_flags">redirect_gateway_flags</h3>
+<p>رايات <code>redirect-gateway</code> في OpenVPN.</p>
+<p>يعطّل <code>!ipv4</code> تفضيل IPv4، ويمثّله <code>def1</code> ببادئتَي <code>/1</code>، ويفضّل <code>ipv6</code> أيضًا بادئات IPv6 الخاصة بالمصدر الأصلي.
+ليس لـ <code>local</code> و <code>autolocal</code> و <code>bypass-dhcp</code> و <code>bypass-dns</code> أي تأثير.
+<code>block-local</code> غير مدعوم.</p>
+<p>فارغ افتراضيًا.</p>
+<h3 id="redirect_private">redirect_private</h3>
+<p>قبول <code>redirect_gateway_flags</code> دون إضافة تفضيل للمسار الافتراضي.</p>
+<p>معطّل افتراضيًا.</p>
+<h3 id="block_ipv6">block_ipv6</h3>
+<p>رفض حركة مرور IPv6 محليًا بدلًا من إرسالها عبر VPN.</p>
+<p>معطّل افتراضيًا.</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>الفاصل الزمني الذي يرسل العميل بعده إشارة ping عبر قناة البيانات عند عدم إرسال أي حزمة إلى الخادم.</p>
+<p>تتجاوز قيمة <code>ping</code> المدفوعة من خادم OpenVPN هذه القيمة.</p>
+<p>يجب أن تستخدم القيمة ثواني صحيحة.</p>
+<p>معطّل افتراضيًا.</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>المدة دون استلام أي حزمة التي يعيد العميل بعدها الاتصال بالخادم.</p>
+<p>تتجاوز قيمة <code>ping-restart</code> المدفوعة من خادم OpenVPN هذه القيمة.</p>
+<p>يجب أن تستخدم القيمة ثواني صحيحة.</p>
+<p>عندما تكون فارغة، تُستخدم <code>120s</code> لاتصالات UDP مع تمكين pull حتى يدفع الخادم قيمة أخرى. ولا تُستخدم مهلة استلام افتراضية لـ TCP.</p>
+<h3 id="ping_restart_disabled">ping_restart_disabled</h3>
+<p>تعطيل مهلة <code>120s</code> الأولية لسحب UDP وأي مهلة ping restart مهيَّأة محليًا.</p>
+<p>يتعارض مع <code>ping_restart</code>.</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>الفاصل الزمني لإعادة تفاوض TLS في OpenVPN.</p>
+<p>عندما يكون فارغًا، تُستخدم القيمة الافتراضية لـ OpenVPN وهي <code>1h</code>.</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>تعطيل إعادة تفاوض TLS المبني على الوقت، بما في ذلك الفاصل الزمني الافتراضي.</p>
+<p>يتعارض مع <code>renegotiate_interval</code>.</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>إعادة التفاوض على مفاتيح قناة البيانات بعد هذا العدد من البايتات. تستخدم القيمة <code>0</code> الافتراضي المعتمد على الخوارزمية في OpenVPN.</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>إعادة التفاوض على مفاتيح قناة البيانات بعد هذا العدد من الحزم. تستخدم القيمة <code>0</code> الافتراضي المعتمد على الخوارزمية في OpenVPN.</p>
+<h3 id="tls_timeout">tls_timeout</h3>
+<p>مهلة إعادة الإرسال الأولية لحزم تحكم TLS. تُستخدم القيمة الافتراضية لـ OpenVPN وهي <code>2s</code> عندما تكون فارغة.</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>الحد الأقصى للوقت المسموح به لمصافحة TLS الأولية ولكل إعادة تفاوض. تُستخدم القيمة الافتراضية لـ OpenVPN وهي <code>1m</code> عندما تكون فارغة.</p>
+<h3 id="explicit_exit_notify">explicit_exit_notify</h3>
+<p>عدد إشعارات خروج OpenVPN المرسلة عند إغلاق اتصال UDP.</p>
+<p>تُرسل الإشعارات بفاصل ثانية واحدة. معطّل عندما يكون <code>0</code>.</p>
+<h3 id="system">system</h3>
+<p>استخدام واجهة نظام.</p>
+<p>يتطلب صلاحيات مرتفعة ولا يمكن أن يتعارض مع واجهات النظام الموجودة.</p>
+<p>إذا كان معطّلًا، يستخدم sing-box مكدس الشبكة الداخلي.</p>
+<h3 id="name">name</h3>
+<p>اسم واجهة مخصص لواجهة النظام.</p>
+<p>يُستخدم اسم واجهة <code>ovpn</code> مُولَّد تلقائيًا افتراضيًا.</p>
+<h3 id="mtu">mtu</h3>
+<p>قيمة MTU لواجهة OpenVPN.</p>
+<p>عندما تكون فارغة، يُستخدم <code>1500</code> حتى تُستلم قيمة MTU مدفوعة من الخادم.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="منذ sing-box 1.15.0"></aside>
+<p>السماح بفصل نقطة النهاية (endpoint) عند الضرورة.</p>
+<h2 id="udp-nat-fields">حقول UDP NAT</h2>
+<p>راجع <a href="/ar/docs/configuration/shared/udp-nat/">حقول UDP NAT</a> للتفاصيل.</p>
+<h2 id="dial-fields">حقول الاتصال</h2>
+<p>راجع <a href="/ar/docs/configuration/shared/dial/">حقول الاتصال</a> للتفاصيل.</p>
+<h2 id="interactive-authentication">المصادقة التفاعلية</h2>
+<p>استخدم <code>الأدوات</code> &gt; <code>نقاط النهاية</code> في لوحة تحكم sing-box أو في أي عميل sing-box رسومي للمصادقة وإدارة نقطة النهاية.</p>
+14:["$","$L23",null,{"lang":"ar","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"عميل OpenVPN","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"عميل OpenVPN · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ar/docs/configuration/endpoint/openvpn-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

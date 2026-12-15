@@ -1,0 +1,1380 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"migration","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ru","slug":["migration"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ru","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ru","docs","migration",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ru","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:Tb0a4,<h2 id="1150">1.15.0</h2>
+<h3 id="migrate-tun-stack">Миграция стека TUN</h3>
+<p>Начиная с 1.15.0 sing-tun использует собственный стек TCP/IP со значительными улучшениями по сравнению
+со всеми предыдущими реализациями по пиковой производительности, энергоэффективности и потреблению памяти.
+Удалите параметр <code>stack</code>, чтобы использовать его.</p>
+<p>Параметр <code>stack</code> устарел в sing-box 1.15.0 и будет удален в sing-box 1.17.0.</p>
+<p><a href="/ru/docs/installation/build-from-source/#build-tags">Тег сборки</a> <code>with_gvisor</code> больше не включается по умолчанию;
+настройка <code>gvisor</code> или <code>mixed</code> без него вызывает предупреждение об устаревании и откат к собственному стеку TCP/IP sing-tun.</p>
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.18.0.1/30&quot;],
+      &quot;stack&quot;: &quot;system&quot;
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="После миграции">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.18.0.1/30&quot;]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1140">1.14.0</h2>
+<h3 id="migrate-the-macos-standalone-client-data">Миграция данных автономного клиента macOS</h3>
+<p>Клиенты для платформ Apple перешли на новую учетную запись разработчика Apple, поэтому автономный клиент macOS
+является новым приложением, и профили с настройками не наследуются автоматически.</p>
+<p>Перед запуском sing-box 1.14.0-rc.2 или новее их можно перенести с помощью следующих команд:</p>
+<pre><code class="language-bash">mv ~/Library/Group\ Containers/287TTNZF8L.io.nekohasekai.sfavt \
+  ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+xattr -c ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+rm ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt/.com.apple.containermanagerd.metadata.plist
+</code></pre>
+<p>Если миграция уже выполнялась более ранней версией этой команды и при запуске появляется
+запрос разрешений, выполните следующие команды и перезапустите приложение:</p>
+<pre><code class="language-bash">xattr -c ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+rm ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt/.com.apple.containermanagerd.metadata.plist
+tccutil reset All io.nekohasekai.sfamt.standalone
+</code></pre>
+<h3 id="migrate-inline-acme-to-certificate-provider">Миграция встроенного ACME на поставщика сертификатов</h3>
+<p>Встроенные параметры ACME в TLS устарели и могут быть заменены поставщиками сертификатов.</p>
+<p>Большинство полей <code>tls.acme</code> можно перенести в поставщик сертификатов ACME без изменений.
+Поля, добавленные в sing-box 1.14.0, описаны в разделе <a href="/ru/docs/configuration/shared/certificate-provider/acme/">ACME</a>.</p>
+<aside data-type="info" data-title="Ссылки">
+<p><a href="/ru/docs/configuration/shared/tls/#certificate_provider">TLS</a> /
+<a href="/ru/docs/configuration/shared/certificate-provider/">Поставщик сертификатов</a></p>
+</aside>
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;acme&quot;: {
+          &quot;domain&quot;: [&quot;example.com&quot;],
+          &quot;email&quot;: &quot;admin@example.com&quot;
+        }
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="Встроенный">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;certificate_provider&quot;: {
+          &quot;type&quot;: &quot;acme&quot;,
+          &quot;domain&quot;: [&quot;example.com&quot;],
+          &quot;email&quot;: &quot;admin@example.com&quot;
+        }
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="Общий">
+<pre><code class="language-json">{
+  &quot;certificate_providers&quot;: [
+    {
+      &quot;type&quot;: &quot;acme&quot;,
+      &quot;tag&quot;: &quot;my-cert&quot;,
+      &quot;domain&quot;: [&quot;example.com&quot;],
+      &quot;email&quot;: &quot;admin@example.com&quot;
+    }
+  ],
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;certificate_provider&quot;: &quot;my-cert&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-address-filter-fields-to-response-matching">Миграция полей фильтрации адресов на сопоставление ответов</h3>
+<p>Устаревшие поля фильтрации адресов (<code>ip_cidr</code>, <code>ip_is_private</code> без <code>match_response</code>) в правилах DNS признаны устаревшими
+наряду с устаревшим элементом правила DNS <code>rule_set_ip_cidr_accept_empty</code>. Правило DNS, ссылающееся на набор правил,
+содержащий только элементы <code>ip_cidr</code> (например, набор правил GeoIP), без <code>match_response</code> также отклоняется
+при запуске, если в правилах DNS используются функции, добавленные в sing-box 1.14.0, такие как <code>evaluate</code>, <code>match_response</code>
+или <code>ip_version</code>.</p>
+<p>В sing-box 1.14.0 используйте действие <a href="/ru/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>,
+чтобы получить DNS-ответ, а затем явно сопоставляйте его с помощью <code>match_response</code>.</p>
+<aside data-type="info" data-title="Ссылки">
+<p><a href="/ru/docs/configuration/dns/rule/">Правило DNS</a> /
+<a href="/ru/docs/configuration/dns/rule_action/#evaluate">Действие правила DNS</a></p>
+</aside>
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      },
+      {
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;evaluate&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      },
+      {
+        &quot;match_response&quot;: true,
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      },
+      {
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-independent-dns-cache">Миграция независимого кэша DNS</h3>
+<p>Параметр <code>independent_cache</code> устарел — удалите это поле.</p>
+<aside data-type="info" data-title="Ссылки">
+<p><a href="/ru/docs/configuration/dns/">DNS</a></p>
+</aside>
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;independent_cache&quot;: true
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {}
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-store_rdrc">Миграция <code>store_rdrc</code></h3>
+<p>Параметр <code>store_rdrc</code> устарел и может быть заменен на <code>store_dns</code>,
+который сохраняет весь кэш DNS в файл кэша.</p>
+<aside data-type="info" data-title="Ссылки">
+<p><a href="/ru/docs/configuration/experimental/cache-file/">Файл кэша</a></p>
+</aside>
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;store_rdrc&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;store_dns&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="ip_version-and-query_type-behavior-changes-in-dns-rules">Изменения поведения <code>ip_version</code> и <code>query_type</code> в правилах DNS</h3>
+<p>В sing-box 1.14.0 поведение полей
+<a href="/ru/docs/configuration/dns/rule/#ip_version"><code>ip_version</code></a> и
+<a href="/ru/docs/configuration/dns/rule/#query_type"><code>query_type</code></a> в правилах DNS, а также
+<a href="/ru/docs/configuration/rule-set/headless-rule/#query_type"><code>query_type</code></a> в подключенных
+наборах правил изменилось двумя способами.</p>
+<p>Во-первых, эти поля теперь действуют и тогда, когда правило DNS срабатывает при
+внутреннем разрешении домена без указания конкретного DNS-сервера — например, в
+действии правила маршрутизации <a href="/ru/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a>
+без заданного <code>server</code>.</p>
+<p>Во-вторых, использование <code>ip_version</code> или <code>query_type</code> в правиле DNS либо ссылка на
+набор правил, содержащий <code>query_type</code>, больше не совместимы в одной конфигурации DNS
+с устаревшими полями фильтрации адресов в правилах DNS, устаревшим параметром действия
+правила DNS <code>strategy</code> или устаревшим элементом правила DNS <code>rule_set_ip_cidr_accept_empty</code>.
+Такая конфигурация будет отклонена при запуске. Чтобы совместить эти поля с фильтрацией
+по адресам, перейдите на сопоставление ответов с помощью действия
+<a href="/ru/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> и
+<a href="/ru/docs/configuration/dns/rule/#match_response"><code>match_response</code></a>, см.
+<a href="#migrate-address-filter-fields-to-response-matching">Миграция полей фильтрации адресов на сопоставление ответов</a>.</p>
+<aside data-type="info" data-title="Ссылки">
+<p><a href="/ru/docs/configuration/dns/rule/">Правило DNS</a> /
+<a href="/ru/docs/configuration/rule-set/headless-rule/">Автономное правило</a> /
+<a href="/ru/docs/configuration/route/rule_action/#resolve">Действие правила маршрутизации</a></p>
+</aside>
+<h2 id="1120">1.12.0</h2>
+<h3 id="migrate-to-new-dns-server-formats">Миграция на новые форматы DNS-серверов</h3>
+<p>DNS-серверы были переработаны для повышения производительности и масштабируемости.</p>
+<aside data-type="info" data-title="Ссылки">
+<p><a href="/ru/docs/configuration/dns/server/">DNS-сервер</a> /
+<a href="/ru/docs/configuration/dns/server/legacy/">Устаревший DNS-сервер</a></p>
+</aside>
+<section>
+<section data-tab="Локальный">
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="TCP">
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;tcp://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;tcp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="UDP">
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="TLS">
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;tls://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;tls&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="HTTPS">
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;https://1.1.1.1/dns-query&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;https&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="QUIC">
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;quic://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;quic&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="HTTP3">
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;h3://1.1.1.1/dns-query&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;h3&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="DHCP">
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;dhcp://auto&quot;
+      },
+      {
+        &quot;address&quot;: &quot;dhcp://en0&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;dhcp&quot;,
+      },
+      {
+        &quot;type&quot;: &quot;dhcp&quot;,
+        &quot;interface&quot;: &quot;en0&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="FakeIP">
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;address&quot;: &quot;fakeip&quot;,
+        &quot;tag&quot;: &quot;fakeip&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;AAAA&quot;
+        ],
+        &quot;server&quot;: &quot;fakeip&quot;
+      }
+    ],
+    &quot;fakeip&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;inet4_range&quot;: &quot;198.18.0.0/15&quot;,
+      &quot;inet6_range&quot;: &quot;2001:2::/48&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;fakeip&quot;,
+        &quot;tag&quot;: &quot;fakeip&quot;,
+        &quot;inet4_range&quot;: &quot;198.18.0.0/15&quot;,
+        &quot;inet6_range&quot;: &quot;2001:2::/48&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;AAAA&quot;
+        ],
+        &quot;server&quot;: &quot;fakeip&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="RCode">
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;rcode://refused&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: [
+          &quot;example.com&quot;
+        ],
+        // другие правила
+
+        &quot;action&quot;: &quot;predefined&quot;,
+        &quot;rcode&quot;: &quot;REFUSED&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="Серверы с доменным адресом">
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;https://dns.google/dns-query&quot;,
+        &quot;address_resolver&quot;: &quot;google&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;https&quot;,
+        &quot;server&quot;: &quot;dns.google&quot;,
+        &quot;domain_resolver&quot;: &quot;google&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="Серверы со стратегией">
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;,
+        &quot;strategy&quot;: &quot;ipv4_only&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;8.8.8.8&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv6&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv6&quot;
+      }
+    ],
+    &quot;strategy&quot;: &quot;ipv4_only&quot;
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="Серверы с подсетью клиента">
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;8.8.8.8&quot;,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+</section>
+<h3 id="migrate-outbound-dns-rule-items-to-domain-resolver">Миграция элементов правил DNS <code>outbound</code> на <code>domain_resolver</code></h3>
+<p>Устаревшие правила DNS с <code>outbound</code> признаны устаревшими и могут быть заменены новыми параметрами <code>domain_resolver</code>.</p>
+<aside data-type="info" data-title="Ссылки">
+<p><a href="/ru/docs/configuration/dns/rule/#outbound">Правило DNS</a> /
+<a href="/ru/docs/configuration/shared/dial/#domain_resolver">Поля подключения</a> /
+<a href="/ru/docs/configuration/route/#default_domain_resolver">Маршрутизация</a></p>
+</aside>
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;outbound&quot;: &quot;any&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_resolver&quot;: {
+        &quot;server&quot;: &quot;local&quot;,
+        &quot;rewrite_ttl&quot;: 60,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      },
+      // или &quot;domain_resolver&quot;: &quot;local&quot;,
+    }
+  ],
+
+  // или
+
+  &quot;route&quot;: {
+    &quot;default_domain_resolver&quot;: {
+      &quot;server&quot;: &quot;local&quot;,
+      &quot;rewrite_ttl&quot;: 60,
+      &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-outbound-domain-strategy-option-to-domain-resolver">Миграция параметра <code>domain_strategy</code> исходящих на <code>domain_resolver</code></h3>
+<aside data-type="info" data-title="Ссылки">
+<p><a href="/ru/docs/configuration/shared/dial/#domain_strategy">Поля подключения</a></p>
+</aside>
+<p>Параметр <code>domain_strategy</code> в полях подключения устарел и может быть заменен новым параметром <code>domain_resolver</code>.</p>
+<p>Обратите внимание: поскольку часть новых DNS-серверов, появившихся в sing-box 1.12, использует поля подключения,
+некоторые пользователи ошибочно считают, что <code>domain_strategy</code> работает так же, как в устаревших DNS-серверах.</p>
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_strategy&quot;: &quot;prefer_ipv4&quot;,
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json"> {
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_resolver&quot;: {
+        &quot;server&quot;: &quot;local&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv4&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1110">1.11.0</h2>
+<h3 id="migrate-legacy-special-outbounds-to-rule-actions">Миграция устаревших специальных исходящих на действия правил</h3>
+<p>Устаревшие специальные исходящие признаны устаревшими и могут быть заменены действиями правил.</p>
+<aside data-type="info" data-title="Ссылки">
+<p><a href="/ru/docs/configuration/route/rule_action/">Действие правила</a> /
+<a href="/ru/docs/configuration/outbound/block/">Block</a> /
+<a href="/ru/docs/configuration/outbound/dns/">DNS</a></p>
+</aside>
+<section>
+<section data-tab="Block">
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;block&quot;,
+      &quot;tag&quot;: &quot;block&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        ...,
+
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        ...,
+
+        &quot;action&quot;: &quot;reject&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="DNS">
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;inbound&quot;: [
+    {
+      ...,
+
+      &quot;sniff&quot;: true
+    }
+  ],
+  &quot;outbounds&quot;: [
+    {
+      &quot;tag&quot;: &quot;dns&quot;,
+      &quot;type&quot;: &quot;dns&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;outbound&quot;: &quot;dns&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;sniff&quot;
+      },
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;action&quot;: &quot;hijack-dns&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+</section>
+<h3 id="migrate-legacy-inbound-fields-to-rule-actions">Миграция устаревших полей входящих на действия правил</h3>
+<p>Поля входящих устарели и могут быть заменены действиями правил.</p>
+<aside data-type="info" data-title="Ссылки">
+<p><a href="/ru/docs/configuration/shared/listen/">Поля прослушивания</a> /
+<a href="/ru/docs/configuration/route/rule/">Правило</a> /
+<a href="/ru/docs/configuration/route/rule_action/">Действие правила</a> /
+<a href="/ru/docs/configuration/dns/rule/">Правило DNS</a> /
+<a href="/ru/docs/configuration/dns/rule_action/">Действие правила DNS</a></p>
+</aside>
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;mixed&quot;,
+      &quot;sniff&quot;: true,
+      &quot;sniff_timeout&quot;: &quot;1s&quot;,
+      &quot;domain_strategy&quot;: &quot;prefer_ipv4&quot;
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;mixed&quot;,
+      &quot;tag&quot;: &quot;in&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;inbound&quot;: &quot;in&quot;,
+        &quot;action&quot;: &quot;resolve&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv4&quot;
+      },
+      {
+        &quot;inbound&quot;: &quot;in&quot;,
+        &quot;action&quot;: &quot;sniff&quot;,
+        &quot;timeout&quot;: &quot;1s&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-destination-override-fields-to-route-options">Миграция полей переопределения назначения на параметры маршрута</h3>
+<p>Поля переопределения назначения в исходящем direct устарели и могут быть заменены параметрами маршрута (<code>route-options</code>).</p>
+<aside data-type="info" data-title="Ссылки">
+<p><a href="/ru/docs/configuration/route/rule_action/">Действие правила</a> /
+<a href="/ru/docs/configuration/outbound/direct/">Direct</a></p>
+</aside>
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;direct&quot;,
+      &quot;override_address&quot;: &quot;1.1.1.1&quot;,
+      &quot;override_port&quot;: 443
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;route-options&quot;, // или route
+        &quot;override_address&quot;: &quot;1.1.1.1&quot;,
+        &quot;override_port&quot;: 443
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-wireguard-outbound-to-endpoint">Миграция исходящего WireGuard на конечную точку</h3>
+<p>Исходящий WireGuard устарел и может быть заменен конечной точкой.</p>
+<aside data-type="info" data-title="Ссылки">
+<p><a href="/ru/docs/configuration/endpoint/">Конечная точка</a> /
+<a href="/ru/docs/configuration/endpoint/wireguard/">Конечная точка WireGuard</a> /
+<a href="/ru/docs/configuration/outbound/wireguard/">Исходящий WireGuard</a></p>
+</aside>
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;wireguard&quot;,
+      &quot;tag&quot;: &quot;wg-out&quot;,
+
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 10001,
+      &quot;system_interface&quot;: true,
+      &quot;gso&quot;: true,
+      &quot;interface_name&quot;: &quot;wg0&quot;,
+      &quot;local_address&quot;: [
+        &quot;10.0.0.1/32&quot;
+      ],
+      &quot;private_key&quot;: &quot;&lt;private_key&gt;&quot;,
+      &quot;peer_public_key&quot;: &quot;&lt;peer_public_key&gt;&quot;,
+      &quot;pre_shared_key&quot;: &quot;&lt;pre_shared_key&gt;&quot;,
+      &quot;reserved&quot;: [0, 0, 0],
+      &quot;mtu&quot;: 1408
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;endpoints&quot;: [
+    {
+      &quot;type&quot;: &quot;wireguard&quot;,
+      &quot;tag&quot;: &quot;wg-ep&quot;,
+      &quot;system&quot;: true,
+      &quot;name&quot;: &quot;wg0&quot;,
+      &quot;mtu&quot;: 1408,
+      &quot;address&quot;: [
+        &quot;10.0.0.2/32&quot;
+      ],
+      &quot;private_key&quot;: &quot;&lt;private_key&gt;&quot;,
+      &quot;listen_port&quot;: 10000,
+      &quot;peers&quot;: [
+        {
+          &quot;address&quot;: &quot;127.0.0.1&quot;,
+          &quot;port&quot;: 10001,
+          &quot;public_key&quot;: &quot;&lt;peer_public_key&gt;&quot;,
+          &quot;pre_shared_key&quot;: &quot;&lt;pre_shared_key&gt;&quot;,
+          &quot;allowed_ips&quot;: [
+            &quot;0.0.0.0/0&quot;
+          ],
+          &quot;persistent_keepalive_interval&quot;: 30,
+          &quot;reserved&quot;: [0, 0, 0]
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1100">1.10.0</h2>
+<h3 id="tun-address-fields-are-merged">Объединение адресных полей TUN</h3>
+<p>Поля <code>inet4_address</code> и <code>inet6_address</code> объединены в <code>address</code>,
+<code>inet4_route_address</code> и <code>inet6_route_address</code> — в <code>route_address</code>,
+<code>inet4_route_exclude_address</code> и <code>inet6_route_exclude_address</code> — в <code>route_exclude_address</code>.</p>
+<aside data-type="info" data-title="Ссылки">
+<p><a href="/ru/docs/configuration/inbound/tun/">TUN</a></p>
+</aside>
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;inet4_address&quot;: &quot;172.19.0.1/30&quot;,
+      &quot;inet6_address&quot;: &quot;fdfe:dcba:9876::1/126&quot;,
+      &quot;inet4_route_address&quot;: [
+        &quot;0.0.0.0/1&quot;,
+        &quot;128.0.0.0/1&quot;
+      ],
+      &quot;inet6_route_address&quot;: [
+        &quot;::/1&quot;,
+        &quot;8000::/1&quot;
+      ],
+      &quot;inet4_route_exclude_address&quot;: [
+        &quot;192.168.0.0/16&quot;
+      ],
+      &quot;inet6_route_exclude_address&quot;: [
+        &quot;fc00::/7&quot;
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [
+        &quot;172.19.0.1/30&quot;,
+        &quot;fdfe:dcba:9876::1/126&quot;
+      ],
+      &quot;route_address&quot;: [
+        &quot;0.0.0.0/1&quot;,
+        &quot;128.0.0.0/1&quot;,
+        &quot;::/1&quot;,
+        &quot;8000::/1&quot;
+      ],
+      &quot;route_exclude_address&quot;: [
+        &quot;192.168.0.0/16&quot;,
+        &quot;fc00::/7&quot;
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="195">1.9.5</h2>
+<h3 id="bundle-identifier-updates-in-apple-platform-clients">Изменение Bundle Identifier в клиентах для платформ Apple</h3>
+<p>Из-за проблем с нашей старой учетной записью разработчика Apple
+мы могли вернуть приложения sing-box в магазин только изменив Bundle Identifier,
+что означает, что данные не наследуются автоматически.</p>
+<p>В iOS необходимо самостоятельно создать резервную копию старых данных (если к ним еще есть доступ);<br />
+в tvOS необходимо повторно импортировать профили с iPhone или iPad либо создать их вручную;<br />
+в macOS можно перенести каталог данных с помощью следующей команды:</p>
+<pre><code class="language-bash">cd ~/Library/Group\ Containers &amp;&amp; \ 
+  mv group.io.nekohasekai.sfa group.io.nekohasekai.sfavt
+</code></pre>
+<h2 id="190">1.9.0</h2>
+<h3 id="domain_suffix-behavior-update">Изменение поведения <code>domain_suffix</code></h3>
+<p>До sing-box 1.9.0 поле <code>domain_suffix</code> выполняло буквальное совпадение по суффиксу.</p>
+<p>В sing-box 1.9.0 поведение <code>domain_suffix</code> изменено: если значение правила начинается с <code>.</code>,
+поведение остается прежним; в противном случае выполняется сопоставление по шаблону <code>(domain|.+\.domain)</code>.</p>
+<h3 id="process_path-format-update-on-windows">Изменение формата <code>process_path</code> в Windows</h3>
+<p>Правило <code>process_path</code> в sing-box унаследовано от Clash:
+исходный код использовал внутренний формат пути системы (например, <code>\Device\HarddiskVolume1\folder\program.exe</code>),
+но при наличии нескольких дисков номер HarddiskVolume нестабилен.</p>
+<p>В sing-box 1.9.0 функция <code>QueryFullProcessImageNameW</code> возвращает путь Win32 (например, <code>C:\folder\program.exe</code>),
+что нарушает совместимость с существующими правилами <code>process_path</code> в Windows.</p>
+<h2 id="180">1.8.0</h2>
+<h3 id="migrate-cache-file-from-clash-api-to-independent-options">Миграция файла кэша из Clash API в независимые параметры</h3>
+<aside data-type="info" data-title="Ссылки">
+<p><a href="/ru/docs/configuration/experimental/clash-api/">Clash API</a> /
+<a href="/ru/docs/configuration/experimental/cache-file/">Файл кэша</a></p>
+</aside>
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;clash_api&quot;: {
+      &quot;cache_file&quot;: &quot;cache.db&quot;, // значение по умолчанию
+      &quot;cahce_id&quot;: &quot;my_profile2&quot;,
+      &quot;store_mode&quot;: true,
+      &quot;store_selected&quot;: true,
+      &quot;store_fakeip&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;experimental&quot;  : {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;path&quot;: &quot;cache.db&quot;, // значение по умолчанию
+      &quot;cache_id&quot;: &quot;my_profile2&quot;,
+      &quot;store_fakeip&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-geoip-to-rule-sets">Миграция с GeoIP на наборы правил</h3>
+<aside data-type="info" data-title="Ссылки">
+<p><a href="/ru/docs/configuration/route/geoip/">GeoIP</a> /
+<a href="/ru/docs/configuration/route/">Маршрутизация</a> /
+<a href="/ru/docs/configuration/route/rule/">Правило маршрутизации</a> /
+<a href="/ru/docs/configuration/dns/rule/">Правило DNS</a> /
+<a href="/ru/docs/configuration/rule-set/">Набор правил</a></p>
+</aside>
+<aside data-type="idea" data-title="">
+<p>Команды <code>sing-box geoip</code> помогут преобразовать пользовательские базы GeoIP в наборы правил.</p>
+</aside>
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;geoip&quot;: &quot;private&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;geoip&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;source_geoip&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ],
+    &quot;geoip&quot;: {
+      &quot;download_detour&quot;: &quot;proxy&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;ip_is_private&quot;: true,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;rule_set&quot;: &quot;geoip-us&quot;,
+        &quot;rule_set_ipcidr_match_source&quot;: true,
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ],
+    &quot;rule_set&quot;: [
+      {
+        &quot;tag&quot;: &quot;geoip-cn&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;geoip-us&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-us.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      }
+    ]
+  },
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true // требуется для сохранения кэша наборов правил
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-geosite-to-rule-sets">Миграция с Geosite на наборы правил</h3>
+<aside data-type="info" data-title="Ссылки">
+<p><a href="/ru/docs/configuration/route/geosite/">Geosite</a> /
+<a href="/ru/docs/configuration/route/">Маршрутизация</a> /
+<a href="/ru/docs/configuration/route/rule/">Правило маршрутизации</a> /
+<a href="/ru/docs/configuration/dns/rule/">Правило DNS</a> /
+<a href="/ru/docs/configuration/rule-set/">Набор правил</a></p>
+</aside>
+<aside data-type="idea" data-title="">
+<p>Команды <code>sing-box geosite</code> помогут преобразовать пользовательские базы Geosite в наборы правил.</p>
+</aside>
+<section>
+<section data-tab="Устарело">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;geosite&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;geosite&quot;: {
+      &quot;download_detour&quot;: &quot;proxy&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="Новое">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;rule_set&quot;: &quot;geosite-cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;rule_set&quot;: [
+      {
+        &quot;tag&quot;: &quot;geosite-cn&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      }
+    ]
+  },
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true // требуется для сохранения кэша наборов правил
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+14:["$","$L23",null,{"lang":"ru","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Миграция","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Миграция · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ru/docs/migration/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

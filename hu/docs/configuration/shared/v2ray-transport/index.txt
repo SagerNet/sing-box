@@ -1,0 +1,183 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/v2ray-transport","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"hu","slug":["configuration","shared","v2ray-transport"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"hu","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","hu","docs","configuration","shared","v2ray-transport",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"hu","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T1ad9,<p>A V2Ray Transport a v2ray által kitalált saját protokollok gyűjteménye, amely más protokollok neveit is beszennyezte, például a <code>trojan-grpc</code> esetében a clashben.</p>
+<h3 id="structure">Szerkezet</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;&quot;
+}
+</code></pre>
+<p>Elérhető átvitelek:</p>
+<ul>
+<li>HTTP</li>
+<li>WebSocket</li>
+<li>QUIC</li>
+<li>gRPC</li>
+<li>HTTPUpgrade</li>
+</ul>
+<aside data-type="warn" data-title="Eltérés a v2ray-core-tól">
+<ul>
+<li>Nincs TCP átvitel, a sima HTTP beolvadt a HTTP átvitelbe.</li>
+<li>Nincs mKCP átvitel.</li>
+<li>Nincs DomainSocket átvitel.</li>
+</ul>
+</aside>
+<aside data-type="info" data-title="">
+<p>A JSON-tömb [] jelölése elhagyható, ha a tartalom csak egyetlen elemből áll.</p>
+</aside>
+<h3 id="http">HTTP</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;http&quot;,
+  &quot;host&quot;: [],
+  &quot;path&quot;: &quot;&quot;,
+  &quot;method&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;idle_timeout&quot;: &quot;15s&quot;,
+  &quot;ping_timeout&quot;: &quot;15s&quot;
+}
+</code></pre>
+<aside data-type="warn" data-title="Eltérés a v2ray-core-tól">
+<p>A TLS nincs kikényszerítve. Ha a TLS nincs konfigurálva, sima HTTP 1.1 kerül felhasználásra.</p>
+</aside>
+<h4 id="host">host</h4>
+<p>Állomás-tartománynevek listája.</p>
+<p>A kliens véletlenszerűen választ, a szerver pedig ellenőrzi, ha nem üres.</p>
+<h4 id="path">path</h4>
+<aside data-type="warn" data-title="">
+<p>A V2Ray dokumentációja szerint a szerver és a kliens közötti elérési útnak meg kell egyeznie,
+de a tényleges kód lehetővé teszi a kliens számára, hogy bármilyen utótagot hozzáfűzzön az elérési úthoz.
+A sing-box ugyanazt a viselkedést alkalmazza, mint a V2Ray, de vegye figyelembe, hogy ez a viselkedés nem létezik a <code>WebSocket</code> és az <code>HTTPUpgrade</code> átvitelben.</p>
+</aside>
+<p>A HTTP-kérés elérési útja.</p>
+<p>A szerver ellenőrzi.</p>
+<h4 id="method">method</h4>
+<p>A HTTP-kérés metódusa.</p>
+<p>A szerver ellenőrzi, ha nem üres.</p>
+<h4 id="headers">headers</h4>
+<p>A HTTP-kérés kiegészítő fejlécei.</p>
+<p>A szerver beleírja a válaszba, ha nem üres.</p>
+<h4 id="idle_timeout">idle_timeout</h4>
+<p>HTTP2 szerver esetén:</p>
+<p>Meghatározza azt az időt, amely után a tétlen klienseket GOAWAY kerettel le kell zárni. A PING keretek nem számítanak aktivitásnak.</p>
+<p>HTTP2 kliens esetén:</p>
+<p>Meghatározza azt az időszakot, amely után állapotellenőrzés történik egy ping kerettel, ha nem érkezett keret a kapcsolaton. Vegye figyelembe, hogy a ping válasz fogadott keretnek számít, így ha nincs más forgalom a kapcsolaton, az állapotellenőrzés minden időközben lefut. Ha az érték nulla, nem történik állapotellenőrzés.</p>
+<p>Alapértelmezés szerint nulla.</p>
+<h4 id="ping_timeout">ping_timeout</h4>
+<p>HTTP2 kliens esetén:</p>
+<p>Meghatározza azt az időkorlátot egy PING keret elküldése után, amelyen belül válasznak kell érkeznie.
+Ha a megadott időkorláton belül nem érkezik válasz a PING keretre, a kapcsolat lezárásra kerül.
+Az alapértelmezett időkorlát 15 másodperc.</p>
+<h3 id="websocket">WebSocket</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ws&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;max_early_data&quot;: 0,
+  &quot;early_data_header_name&quot;: &quot;&quot;
+}
+</code></pre>
+<h4 id="path-1">path</h4>
+<p>A HTTP-kérés elérési útja.</p>
+<p>A szerver ellenőrzi.</p>
+<h4 id="headers-1">headers</h4>
+<p>A HTTP-kérés kiegészítő fejlécei.</p>
+<p>A szerver beleírja a válaszba, ha nem üres.</p>
+<h4 id="max_early_data">max_early_data</h4>
+<p>A kérésben engedélyezett adatméret. Akkor engedélyezett, ha nem nulla.</p>
+<h4 id="early_data_header_name">early_data_header_name</h4>
+<p>A korai adatok alapértelmezés szerint fejléc helyett az elérési útban kerülnek elküldésre.</p>
+<p>Az Xray-core kompatibilitáshoz állítsa ezt <code>Sec-WebSocket-Protocol</code> értékre.</p>
+<p>Meg kell egyeznie a szerver beállításával.</p>
+<h3 id="quic">QUIC</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;quic&quot;
+}
+</code></pre>
+<aside data-type="warn" data-title="Eltérés a v2ray-core-tól">
+<p>Nincs kiegészítő titkosítási támogatás:
+ez lényegében kettős titkosítás lenne. Ráadásul az Xray-core itt nem kompatibilis a v2ray-core-ral.</p>
+</aside>
+<h3 id="grpc">gRPC</h3>
+<aside data-type="info" data-title="">
+<p>A szabványos gRPC jó kompatibilitással, de gyenge teljesítménnyel rendelkezik, és alapértelmezés szerint nincs beépítve; lásd: <a href="/hu/docs/installation/build-from-source/#build-tags">Telepítés</a>.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;grpc&quot;,
+  &quot;service_name&quot;: &quot;TunService&quot;,
+  &quot;idle_timeout&quot;: &quot;15s&quot;,
+  &quot;ping_timeout&quot;: &quot;15s&quot;,
+  &quot;permit_without_stream&quot;: false
+}
+</code></pre>
+<h4 id="service_name">service_name</h4>
+<p>A gRPC szolgáltatás neve.</p>
+<h4 id="idle_timeout-1">idle_timeout</h4>
+<p>Szabványos gRPC szerver/kliens esetén:</p>
+<p>Ha az átvitel ennyi idő után nem lát aktivitást,
+pinget küld a kliensnek annak ellenőrzésére, hogy a kapcsolat még aktív-e.</p>
+<p>Alapértelmezett gRPC szerver/kliens esetén:</p>
+<p>Ugyanúgy viselkedik, mint a HTTP átvitel megfelelő beállítása.</p>
+<h4 id="ping_timeout-1">ping_timeout</h4>
+<p>Szabványos gRPC szerver/kliens esetén:</p>
+<p>Az az időkorlát, ameddig a kliens egy keepalive ellenőrzés után aktivitásra vár.
+Ha nem észlel aktivitást, a kapcsolat lezárásra kerül.</p>
+<p>Alapértelmezett gRPC szerver/kliens esetén:</p>
+<p>Ugyanúgy viselkedik, mint a HTTP átvitel megfelelő beállítása.</p>
+<h4 id="permit_without_stream">permit_without_stream</h4>
+<p>Szabványos gRPC kliens esetén:</p>
+<p>Engedélyezésekor a kliens átvitel aktív kapcsolatok nélkül is küld keepalive pingeket.
+Letiltásakor aktív kapcsolatok hiányában az <code>idle_timeout</code> és a <code>ping_timeout</code> figyelmen kívül marad, és nem kerülnek elküldésre keepalive pingek.</p>
+<p>Alapértelmezés szerint le van tiltva.</p>
+<h3 id="httpupgrade">HTTPUpgrade</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;httpupgrade&quot;,
+  &quot;host&quot;: &quot;&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {}
+}
+</code></pre>
+<h4 id="host-1">host</h4>
+<p>Állomás-tartománynév.</p>
+<p>A szerver ellenőrzi, ha nem üres.</p>
+<h4 id="path-2">path</h4>
+<p>A HTTP-kérés elérési útja.</p>
+<p>A szerver ellenőrzi.</p>
+<h4 id="headers-2">headers</h4>
+<p>A HTTP-kérés kiegészítő fejlécei.</p>
+<p>A szerver beleírja a válaszba, ha nem üres.</p>
+14:["$","$L23",null,{"lang":"hu","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"V2Ray átviteli réteg","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"V2Ray átviteli réteg · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/hu/docs/configuration/shared/v2ray-transport/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

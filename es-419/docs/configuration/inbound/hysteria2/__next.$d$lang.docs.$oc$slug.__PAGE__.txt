@@ -1,0 +1,231 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2507,<aside data-type="info" data-title="Cambios en sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#bbr_profile">bbr_profile</a></li>
+<li>➕ <a href="#realm">realm</a></li>
+<li>⚠️ <a href="#obfstype">obfs</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Cambios en sing-box 1.11.0">
+<ul>
+<li>⚠️ <a href="#masquerade">masquerade</a></li>
+<li>⚠️ <a href="#ignore_client_bandwidth">ignore_client_bandwidth</a></li>
+</ul>
+</aside>
+<h3 id="estructura">Estructura</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;hysteria2&quot;,
+  &quot;tag&quot;: &quot;hy2-in&quot;,
+  
+  ... // Campos de escucha
+
+  &quot;up_mbps&quot;: 100,
+  &quot;down_mbps&quot;: 100,
+  &quot;obfs&quot;: {
+    &quot;type&quot;: &quot;salamander&quot;,
+    &quot;password&quot;: &quot;cry_me_a_r1ver&quot;
+  },
+  &quot;users&quot;: [
+    {
+      &quot;name&quot;: &quot;tobyxdd&quot;,
+      &quot;password&quot;: &quot;goofy_ahh_password&quot;
+    }
+  ],
+  &quot;ignore_client_bandwidth&quot;: false,
+  &quot;tls&quot;: {},
+
+  ... // Campos de QUIC
+
+  &quot;masquerade&quot;: &quot;&quot;, // o {}
+  &quot;bbr_profile&quot;: &quot;&quot;,
+  &quot;brutal_debug&quot;: false,
+  &quot;realm&quot;: {
+    &quot;server_url&quot;: &quot;https://realm.example.com&quot;,
+    &quot;token&quot;: &quot;&quot;,
+    &quot;realm_id&quot;: &quot;&quot;,
+    &quot;stun_servers&quot;: [],
+    &quot;stun_domain_resolver&quot;: &quot;&quot;, // o {}
+    &quot;ip_version&quot;: 0,
+    &quot;port_mapping&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;timeout&quot;: &quot;&quot;,
+      &quot;lifetime&quot;: &quot;&quot;
+    },
+    &quot;http_client&quot;: {}
+  }
+}
+</code></pre>
+<aside data-type="warn" data-title="Diferencia con Hysteria2 oficial">
+<p>El programa oficial admite un método de autenticación llamado <strong>userpass</strong>,
+que en esencia usa la combinación <code>&lt;username&gt;:&lt;password&gt;</code> como contraseña real,
+mientras que sing-box no ofrece este alias.
+Para usar sing-box con el programa oficial, debes introducir esa combinación como contraseña real.</p>
+</aside>
+<h3 id="campos-de-escucha">Campos de escucha</h3>
+<p>Consulta <a href="/es-419/docs/configuration/shared/listen/">Campos de escucha</a> para más detalles.</p>
+<h3 id="campos">Campos</h3>
+<h4 id="up_mbps-down_mbps">up_mbps, down_mbps</h4>
+<p>Ancho de banda máximo, en Mbps.</p>
+<p>Si está vacío, no hay límite.</p>
+<p>Incompatible con <code>ignore_client_bandwidth</code>.</p>
+<h4 id="obfstype">obfs.type</h4>
+<p>Tipo de ofuscador de tráfico QUIC, <code>salamander</code> o <code>gecko</code>.</p>
+<p>Si está vacío, se deshabilita.</p>
+<h4 id="obfspassword">obfs.password</h4>
+<p>Contraseña del ofuscador de tráfico QUIC.</p>
+<h4 id="obfsmin_packet_size">obfs.min_packet_size</h4>
+<aside data-type="info" data-title="Desde sing-box 1.14.0"></aside>
+<p>Tamaño mínimo de los paquetes en la red, en bytes. Solo Gecko.</p>
+<p>Se usa <code>512</code> de forma predeterminada.</p>
+<h4 id="obfsmax_packet_size">obfs.max_packet_size</h4>
+<aside data-type="info" data-title="Desde sing-box 1.14.0"></aside>
+<p>Tamaño máximo de los paquetes en la red, en bytes. Solo Gecko.</p>
+<p>Se usa <code>1200</code> de forma predeterminada.</p>
+<h4 id="users">users</h4>
+<p>Usuarios de Hysteria2</p>
+<h4 id="userspassword">users.password</h4>
+<p>Contraseña de autenticación</p>
+<h4 id="ignore_client_bandwidth">ignore_client_bandwidth</h4>
+<p><em>Cuando no se establecen <code>up_mbps</code> ni <code>down_mbps</code></em>:</p>
+<p>Ordena a los clientes que usen el CC BBR en lugar del CC de Hysteria.</p>
+<p><em>Cuando se establecen <code>up_mbps</code> y <code>down_mbps</code></em>:</p>
+<p>Impide que los clientes usen el CC BBR.</p>
+<h4 id="tls">tls</h4>
+<p><strong>Obligatorio</strong></p>
+<p>Configuración de TLS; consulta <a href="/es-419/docs/configuration/shared/tls/#inbound">TLS</a>.</p>
+<h3 id="campos-de-quic">Campos de QUIC</h3>
+<p>Consulta <a href="/es-419/docs/configuration/shared/quic/">Campos de QUIC</a> para más detalles.</p>
+<h4 id="masquerade">masquerade</h4>
+<p>Comportamiento del servidor HTTP3 (configuración como cadena URL) cuando falla la autenticación.</p>
+<table>
+<thead>
+<tr><th>Esquema</th><th>Ejemplo</th><th>Descripción</th></tr>
+</thead>
+<tbody>
+<tr><td><code>file</code></td><td><code>file:///var/www</code></td><td>Como servidor de archivos</td></tr>
+<tr><td><code>http/https</code></td><td><code>http://127.0.0.1:8080</code></td><td>Como proxy inverso</td></tr>
+</tbody>
+</table>
+<p>Incompatible con <code>masquerade.type</code>.</p>
+<p>Si no se configura masquerade, se devuelve una página 404.</p>
+<h4 id="masqueradetype">masquerade.type</h4>
+<p>Comportamiento del servidor HTTP3 (configuración como objeto) cuando falla la autenticación.</p>
+<table>
+<thead>
+<tr><th>Tipo</th><th>Descripción</th><th>Campos</th></tr>
+</thead>
+<tbody>
+<tr><td><code>file</code></td><td>Como servidor de archivos</td><td><code>directory</code></td></tr>
+<tr><td><code>proxy</code></td><td>Como proxy inverso</td><td><code>url</code>, <code>rewrite_host</code></td></tr>
+<tr><td><code>string</code></td><td>Responde con una respuesta fija</td><td><code>status_code</code>, <code>headers</code>, <code>content</code></td></tr>
+</tbody>
+</table>
+<p>Incompatible con <code>masquerade</code>.</p>
+<p>Si no se configura masquerade, se devuelve una página 404.</p>
+<h4 id="masqueradedirectory">masquerade.directory</h4>
+<p>Directorio raíz del servidor de archivos.</p>
+<h4 id="masqueradeurl">masquerade.url</h4>
+<p>URL de destino del proxy inverso.</p>
+<h4 id="masqueraderewrite_host">masquerade.rewrite_host</h4>
+<p>Reescribe el encabezado <code>Host</code> con la URL de destino.</p>
+<h4 id="masqueradestatus_code">masquerade.status_code</h4>
+<p>Código de estado de la respuesta fija.</p>
+<h4 id="masqueradeheaders">masquerade.headers</h4>
+<p>Encabezados de la respuesta fija.</p>
+<h4 id="masqueradecontent">masquerade.content</h4>
+<p>Contenido de la respuesta fija.</p>
+<h4 id="bbr_profile">bbr_profile</h4>
+<aside data-type="info" data-title="Desde sing-box 1.14.0"></aside>
+<p>Perfil del algoritmo de control de congestión BBR: <code>conservative</code>, <code>standard</code> o <code>aggressive</code>.</p>
+<p>Se usa <code>standard</code> de forma predeterminada.</p>
+<h4 id="brutal_debug">brutal_debug</h4>
+<p>Habilita el registro de información de depuración de Hysteria Brutal CC.</p>
+<h4 id="realm">realm</h4>
+<aside data-type="info" data-title="Desde sing-box 1.14.0"></aside>
+<p>Registra este entrante en un servicio de encuentro Hysteria Realm para habilitar el cruce de NAT.</p>
+<p>Consulta <a href="/es-419/docs/configuration/service/hysteria-realm/">Hysteria Realm</a> para el servicio de encuentro.</p>
+<h4 id="realmserver_url">realm.server_url</h4>
+<p><strong>Obligatorio</strong></p>
+<p>URL del servicio de encuentro de Realm.</p>
+<h4 id="realmtoken">realm.token</h4>
+<p>Token Bearer del realm. Debe coincidir con uno de los <code>users[].token</code> configurados en el realm.</p>
+<h4 id="realmrealm_id">realm.realm_id</h4>
+<p><strong>Obligatorio</strong></p>
+<p>Identificador de la ranura en el realm.</p>
+<p>De 1 a 64 caracteres; debe coincidir con <code>^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$</code>.</p>
+<p>Los salientes deben usar el mismo <code>realm_id</code> para encontrar este servidor.</p>
+<h4 id="realmstun_servers">realm.stun_servers</h4>
+<p><strong>Obligatorio</strong></p>
+<p>Lista de servidores STUN (<code>host</code> o <code>host:port</code>) que se usan para descubrir las direcciones públicas.</p>
+<h4 id="realmstun_domain_resolver">realm.stun_domain_resolver</h4>
+<p>Establece el resolutor de dominios que se usa para resolver los nombres de dominio de los servidores STUN.</p>
+<p>Esta opción usa el mismo formato que la <a href="/es-419/docs/configuration/dns/rule_action/#route">acción de regla DNS route</a> sin el campo <code>action</code>.</p>
+<p>Establecer esta opción directamente como una cadena equivale a establecer su <code>server</code>.</p>
+<p>Si está vacío, se usa el resolutor de dominios predeterminado.</p>
+<h4 id="realmip_version">realm.ip_version</h4>
+<p>Limita las conexiones del realm (STUN, perforación de NAT y la ruta QUIC resultante) a una sola versión de IP.</p>
+<p><code>4</code> o <code>6</code>. Si está vacío, se usan ambas.</p>
+<p>La dirección <code>listen</code> debe ser compatible con la versión seleccionada.</p>
+<h4 id="realmport_mapping">realm.port_mapping</h4>
+<p>Mantiene una asignación de puertos UDP en la puerta de enlace local mediante UPnP o NAT-PMP.</p>
+<p>Mejora la fiabilidad de la perforación de NAT detrás de puertas de enlace compatibles.</p>
+<p>Requiere IPv4: es incompatible con <code>&quot;ip_version&quot;: 6</code>.</p>
+<h4 id="realmport_mappingenabled">realm.port_mapping.enabled</h4>
+<p>Habilita la asignación de puertos.</p>
+<h4 id="realmport_mappingtimeout">realm.port_mapping.timeout</h4>
+<p>Tiempo de espera para el descubrimiento de la puerta de enlace y las operaciones de asignación.</p>
+<p>Se usa <code>10s</code> de forma predeterminada.</p>
+<h4 id="realmport_mappinglifetime">realm.port_mapping.lifetime</h4>
+<p>Duración de la concesión de la asignación.</p>
+<p>Se usa <code>10m</code> de forma predeterminada.</p>
+<h4 id="realmhttp_client">realm.http_client</h4>
+<p>Cliente HTTP que se usa para comunicarse con el realm.</p>
+<p>Consulta <a href="/es-419/docs/configuration/shared/http-client/">Cliente HTTP</a> para más detalles.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"es-419","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Hysteria2","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/hysteria2","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"es-419","slug":["configuration","inbound","hysteria2"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"es-419","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"es-419","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hysteria2 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/es-419/docs/configuration/inbound/hysteria2/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

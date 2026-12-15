@@ -1,0 +1,633 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T6fa3,<aside data-type="info" data-title="Spremembe v različici sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#dns_server_address">dns_server_address</a></li>
+<li>➕ <a href="#dns_search_domain">dns_search_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Spremembe v različici sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#source_mac_address">source_mac_address</a></li>
+<li>➕ <a href="#source_hostname">source_hostname</a></li>
+<li>➕ <a href="#preferred_by">preferred_by</a></li>
+<li>➕ <a href="#match_response">match_response</a></li>
+<li>⏳ <a href="#rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</a></li>
+<li>➕ <a href="#response_rcode">response_rcode</a></li>
+<li>➕ <a href="#response_answer">response_answer</a></li>
+<li>➕ <a href="#response_ns">response_ns</a></li>
+<li>➕ <a href="#response_extra">response_extra</a></li>
+<li>➕ <a href="#package_name_regex">package_name_regex</a></li>
+<li>➕ <a href="#query_client_subnet">query_client_subnet</a></li>
+<li>➕ <a href="#query_dnssec">query_dnssec</a></li>
+<li>⚠️ <a href="#ip_version">ip_version</a></li>
+<li>⚠️ <a href="#query_type">query_type</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Spremembe v različici sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#interface_address">interface_address</a></li>
+<li>➕ <a href="#network_interface_address">network_interface_address</a></li>
+<li>➕ <a href="#default_interface_address">default_interface_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Spremembe v različici sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#ip_accept_any">ip_accept_any</a></li>
+<li>⏳ <a href="#outbound">outbound</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Spremembe v različici sing-box 1.11.0">
+<ul>
+<li>➕ <a href="#action">action</a></li>
+<li>⚠️ <a href="#server">server</a></li>
+<li>⚠️ <a href="#disable_cache">disable_cache</a></li>
+<li>⚠️ <a href="#rewrite_ttl">rewrite_ttl</a></li>
+<li>⚠️ <a href="#client_subnet">client_subnet</a></li>
+<li>➕ <a href="#network_type">network_type</a></li>
+<li>➕ <a href="#network_is_expensive">network_is_expensive</a></li>
+<li>➕ <a href="#network_is_constrained">network_is_constrained</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Spremembe v različici sing-box 1.10.0">
+<ul>
+<li>⏳ <a href="#rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</a></li>
+<li>➕ <a href="#rule_set_ip_cidr_match_source">rule_set_ip_cidr_match_source</a></li>
+<li>➕ <a href="#rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</a></li>
+<li>➕ <a href="#process_path_regex">process_path_regex</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Spremembe v različici sing-box 1.9.0">
+<ul>
+<li>➕ <a href="#geoip">geoip</a></li>
+<li>➕ <a href="#ip_cidr">ip_cidr</a></li>
+<li>➕ <a href="#ip_is_private">ip_is_private</a></li>
+<li>➕ <a href="#client_subnet">client_subnet</a></li>
+<li>➕ <a href="#rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Spremembe v različici sing-box 1.8.0">
+<ul>
+<li>➕ <a href="#rule_set">rule_set</a></li>
+<li>➕ <a href="#source_ip_is_private">source_ip_is_private</a></li>
+<li>⏳ <a href="#geoip">geoip</a></li>
+<li>⏳ <a href="#geosite">geosite</a></li>
+</ul>
+</aside>
+<h3 id="struktura">Struktura</h3>
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;inbound&quot;: [
+          &quot;mixed-in&quot;
+        ],
+        &quot;ip_version&quot;: 6,
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;HTTPS&quot;,
+          32768
+        ],
+        &quot;query_client_subnet&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;query_dnssec&quot;: false,
+        &quot;network&quot;: &quot;tcp&quot;,
+        &quot;auth_user&quot;: [
+          &quot;usera&quot;,
+          &quot;userb&quot;
+        ],
+        &quot;protocol&quot;: [
+          &quot;tls&quot;,
+          &quot;http&quot;,
+          &quot;quic&quot;
+        ],
+        &quot;domain&quot;: [
+          &quot;test.com&quot;
+        ],
+        &quot;domain_suffix&quot;: [
+          &quot;.cn&quot;
+        ],
+        &quot;domain_keyword&quot;: [
+          &quot;test&quot;
+        ],
+        &quot;domain_regex&quot;: [
+          &quot;^stun\\..+&quot;
+        ],
+        &quot;source_ip_cidr&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;source_ip_is_private&quot;: false,
+        &quot;source_port&quot;: [
+          12345
+        ],
+        &quot;source_port_range&quot;: [
+          &quot;1000:2000&quot;,
+          &quot;:3000&quot;,
+          &quot;4000:&quot;
+        ],
+        &quot;port&quot;: [
+          80,
+          443
+        ],
+        &quot;port_range&quot;: [
+          &quot;1000:2000&quot;,
+          &quot;:3000&quot;,
+          &quot;4000:&quot;
+        ],
+        &quot;process_name&quot;: [
+          &quot;curl&quot;
+        ],
+        &quot;process_path&quot;: [
+          &quot;/usr/bin/curl&quot;
+        ],
+        &quot;process_path_regex&quot;: [
+          &quot;^/usr/bin/.+&quot;
+        ],
+        &quot;package_name&quot;: [
+          &quot;com.termux&quot;
+        ],
+        &quot;package_name_regex&quot;: [
+          &quot;^com\\.termux.*&quot;
+        ],
+        &quot;user&quot;: [
+          &quot;sekai&quot;
+        ],
+        &quot;user_id&quot;: [
+          1000
+        ],
+        &quot;clash_mode&quot;: &quot;direct&quot;,
+        &quot;network_type&quot;: [
+          &quot;wifi&quot;
+        ],
+        &quot;network_is_expensive&quot;: false,
+        &quot;network_is_constrained&quot;: false,
+        &quot;interface_address&quot;: {
+          &quot;en0&quot;: [
+            &quot;2000::/3&quot;
+          ]
+        },
+        &quot;network_interface_address&quot;: {
+          &quot;wifi&quot;: [
+            &quot;2000::/3&quot;
+          ]
+        },
+        &quot;default_interface_address&quot;: [
+          &quot;2000::/3&quot;
+        ],
+        &quot;source_mac_address&quot;: [
+          &quot;00:11:22:33:44:55&quot;
+        ],
+        &quot;source_hostname&quot;: [
+          &quot;my-device&quot;
+        ],
+        &quot;preferred_by&quot;: [
+          &quot;local&quot;,
+          &quot;ts-dns&quot;
+        ],
+        &quot;dns_server_address&quot;: {
+          &quot;local&quot;: [
+            &quot;192.168.1.1/32&quot;
+          ]
+        },
+        &quot;dns_search_domain&quot;: {
+          &quot;ts-dns&quot;: [
+            &quot;example.ts.net&quot;
+          ]
+        },
+        &quot;wifi_ssid&quot;: [
+          &quot;My WIFI&quot;
+        ],
+        &quot;wifi_bssid&quot;: [
+          &quot;00:00:00:00:00:00&quot;
+        ],
+        &quot;rule_set&quot;: [
+          &quot;geoip-cn&quot;,
+          &quot;geosite-cn&quot;
+        ],
+        &quot;rule_set_ip_cidr_match_source&quot;: false,
+        &quot;match_response&quot;: false,
+        &quot;ip_cidr&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;ip_is_private&quot;: false,
+        &quot;ip_accept_any&quot;: false,
+        &quot;response_rcode&quot;: &quot;&quot;,
+        &quot;response_answer&quot;: [],
+        &quot;response_ns&quot;: [],
+        &quot;response_extra&quot;: [],
+        &quot;invert&quot;: false,
+        &quot;outbound&quot;: [
+          &quot;direct&quot;
+        ],
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;,
+
+        // Zastarelo
+
+        &quot;rule_set_ip_cidr_accept_empty&quot;: false,
+        &quot;rule_set_ipcidr_match_source&quot;: false,
+        &quot;geosite&quot;: [
+          &quot;cn&quot;
+        ],
+        &quot;source_geoip&quot;: [
+          &quot;private&quot;
+        ],
+        &quot;geoip&quot;: [
+          &quot;cn&quot;
+        ]
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;and&quot;,
+        &quot;rules&quot;: [],
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Oznako polja JSON [] lahko izpustite, kadar vsebina vsebuje samo en element</p>
+</aside>
+<h3 id="privzeta-polja">Privzeta polja</h3>
+<aside data-type="info" data-title="">
+<p>Privzeto pravilo uporablja naslednjo logiko ujemanja:<br />
+(<code>domain</code> || <code>domain_suffix</code> || <code>domain_keyword</code> || <code>domain_regex</code> || <code>geosite</code> || <code>ip_cidr</code> || <code>ip_is_private</code> || <code>ip_accept_any</code>) &amp;&amp;<br />
+(<code>port</code> || <code>port_range</code>) &amp;&amp;<br />
+(<code>source_geoip</code> || <code>source_ip_cidr</code> || <code>source_ip_is_private</code>) &amp;&amp;<br />
+(<code>source_port</code> || <code>source_port_range</code>) &amp;&amp;<br />
+<code>druga polja</code></p>
+<p>Kadar nabor pravil vsebuje samo eno privzeto pravilo brez <code>invert</code>, se njegova polja po zgornji logiki štejejo za združena z zunanjim pravilom; sicer se ujema kot <code>other field</code>; različni nabori pravil vedno ohranijo semantiko ALI.</p>
+</aside>
+<h4 id="inbound">inbound</h4>
+<p>Oznake <a href="/sl/docs/configuration/inbound/">vhodov</a>.</p>
+<h4 id="ip_version">ip_version</h4>
+<aside data-type="info" data-title="Spremembe v različici sing-box 1.14.0">
+<p>To polje zdaj velja tudi, kadar se pravilo DNS ujema pri notranjem
+razreševanju domene, ki ne cilja na določen strežnik DNS, na primer pri
+dejanju pravila usmerjanja <a href="/sl/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a> brez
+nastavljenega <code>server</code>. Glejte
+<a href="/sl/docs/migration/#ip_version-and-query_type-behavior-changes-in-dns-rules">Migracija</a>.</p>
+<p>Če nastavite to polje, pravilo DNS v isti konfiguraciji DNS ni združljivo
+s starimi polji filtra naslovov v pravilih DNS, staro
+možnostjo dejanja pravila DNS <code>strategy</code> in starim
+elementom pravila DNS <code>rule_set_ip_cidr_accept_empty</code>. Za kombiniranje s
+filtriranjem na podlagi naslovov uporabite dejanje <a href="/sl/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>
+in <a href="#match_response"><code>match_response</code></a>.</p>
+</aside>
+<p>4 (poizvedba DNS A) ali 6 (poizvedba DNS AAAA).</p>
+<p>Če je prazno, ni omejeno.</p>
+<h4 id="query_type">query_type</h4>
+<aside data-type="info" data-title="Spremembe v različici sing-box 1.14.0">
+<p>To polje zdaj velja tudi, kadar se pravilo DNS ujema pri notranjem
+razreševanju domene, ki ne cilja na določen strežnik DNS, na primer pri
+dejanju pravila usmerjanja <a href="/sl/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a> brez
+nastavljenega <code>server</code>. Glejte
+<a href="/sl/docs/migration/#ip_version-and-query_type-behavior-changes-in-dns-rules">Migracija</a>.</p>
+<p>Če nastavite to polje, pravilo DNS v isti konfiguraciji DNS ni združljivo
+s starimi polji filtra naslovov v pravilih DNS, staro
+možnostjo dejanja pravila DNS <code>strategy</code> in starim
+elementom pravila DNS <code>rule_set_ip_cidr_accept_empty</code>. Za kombiniranje s
+filtriranjem na podlagi naslovov uporabite dejanje <a href="/sl/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>
+in <a href="#match_response"><code>match_response</code></a>.</p>
+</aside>
+<p>Vrsta poizvedbe DNS. Vrednosti so lahko cela števila ali nizi z imeni vrst.</p>
+<h4 id="query_client_subnet">query_client_subnet</h4>
+<aside data-type="info" data-title="Od različice sing-box 1.14.0"></aside>
+<p>Ujemanje z dodatnim zapisom OPT <code>edns0-subnet</code> (EDNS Client Subnet) v poizvedbi.</p>
+<p>Navedena predpona se ujema, kadar ni bolj specifična od prejetega podomrežja odjemalca in vsebuje njegov naslov.</p>
+<p>Če je vrednost naslov IP namesto predpone, se samodejno doda <code>/32</code> ali <code>/128</code>.</p>
+<h4 id="query_dnssec">query_dnssec</h4>
+<aside data-type="info" data-title="Od različice sing-box 1.14.0"></aside>
+<p>Ujemanje s poizvedbami z nastavljenim bitom DNSSEC OK (<code>DO</code>).</p>
+<h4 id="network">network</h4>
+<p><code>tcp</code> ali <code>udp</code>.</p>
+<h4 id="auth_user">auth_user</h4>
+<p>Uporabniško ime, podrobnosti so pri posameznem vhodu.</p>
+<h4 id="protocol">protocol</h4>
+<p>Zaznani protokol, podrobnosti so v <a href="/sl/docs/configuration/route/sniff/">Zaznavanje</a>.</p>
+<h4 id="domain">domain</h4>
+<p>Ujemanje s celotno domeno.</p>
+<h4 id="domain_suffix">domain_suffix</h4>
+<p>Ujemanje s pripono domene.</p>
+<h4 id="domain_keyword">domain_keyword</h4>
+<p>Ujemanje z domeno po ključni besedi.</p>
+<h4 id="domain_regex">domain_regex</h4>
+<p>Ujemanje z domeno po regularnem izrazu.</p>
+<h4 id="geosite">geosite</h4>
+<aside data-type="error" data-title="Opuščeno v različici sing-box 1.8.0">
+<p>Geosite je opuščen in bo odstranjen v različici sing-box 1.12.0, glejte <a href="/sl/docs/migration/#migrate-geosite-to-rule-sets">Migracija</a>.</p>
+</aside>
+<p>Ujemanje z geosite.</p>
+<h4 id="source_geoip">source_geoip</h4>
+<aside data-type="error" data-title="Opuščeno v različici sing-box 1.8.0">
+<p>GeoIP je opuščen in bo odstranjen v različici sing-box 1.12.0, glejte <a href="/sl/docs/migration/#migrate-geoip-to-rule-sets">Migracija</a>.</p>
+</aside>
+<p>Ujemanje z izvornim geoip.</p>
+<h4 id="source_ip_cidr">source_ip_cidr</h4>
+<p>Ujemanje z izvornim IP CIDR.</p>
+<h4 id="source_ip_is_private">source_ip_is_private</h4>
+<p>Ujemanje z nejavnim izvornim naslovom IP.</p>
+<h4 id="source_port">source_port</h4>
+<p>Ujemanje z izvornimi vrati.</p>
+<h4 id="source_port_range">source_port_range</h4>
+<p>Ujemanje z obsegom izvornih vrat.</p>
+<h4 id="port">port</h4>
+<p>Ujemanje z vrati.</p>
+<h4 id="port_range">port_range</h4>
+<p>Ujemanje z obsegom vrat.</p>
+<h4 id="process_name">process_name</h4>
+<aside data-type="info" data-title="">
+<p>Podprto samo v sistemih Linux, Windows in macOS.</p>
+</aside>
+<p>Ujemanje z imenom procesa.</p>
+<h4 id="process_path">process_path</h4>
+<aside data-type="info" data-title="">
+<p>Podprto samo v sistemih Linux, Windows in macOS.</p>
+</aside>
+<p>Ujemanje s potjo procesa.</p>
+<h4 id="process_path_regex">process_path_regex</h4>
+<aside data-type="info" data-title="">
+<p>Podprto samo v sistemih Linux, Windows in macOS.</p>
+</aside>
+<p>Ujemanje s potjo procesa po regularnem izrazu.</p>
+<h4 id="package_name">package_name</h4>
+<p>Ujemanje z imenom paketa za Android.</p>
+<h4 id="package_name_regex">package_name_regex</h4>
+<aside data-type="info" data-title="Od različice sing-box 1.14.0"></aside>
+<p>Ujemanje z imenom paketa za Android po regularnem izrazu.</p>
+<h4 id="user">user</h4>
+<aside data-type="info" data-title="">
+<p>Podprto samo v sistemu Linux.</p>
+</aside>
+<p>Ujemanje z uporabniškim imenom.</p>
+<h4 id="user_id">user_id</h4>
+<aside data-type="info" data-title="">
+<p>Podprto samo v sistemu Linux.</p>
+</aside>
+<p>Ujemanje z ID-jem uporabnika.</p>
+<h4 id="clash_mode">clash_mode</h4>
+<p>Ujemanje z načinom Clash.</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p>Podprto samo v grafičnih odjemalcih za Android in platforme Apple.</p>
+</aside>
+<p>Ujemanje z vrsto omrežja.</p>
+<p>Razpoložljive vrednosti: <code>wifi</code>, <code>cellular</code>, <code>ethernet</code> in <code>other</code>.</p>
+<h4 id="network_is_expensive">network_is_expensive</h4>
+<aside data-type="info" data-title="">
+<p>Podprto samo v grafičnih odjemalcih za Android in platforme Apple.</p>
+</aside>
+<p>Ujema se, če se omrežje šteje za omrežje z omejenim prenosom podatkov (v Androidu) ali za drago,
+na primer mobilno omrežje ali osebna dostopna točka (na platformah Apple).</p>
+<h4 id="network_is_constrained">network_is_constrained</h4>
+<aside data-type="info" data-title="">
+<p>Podprto samo v grafičnih odjemalcih za platforme Apple.</p>
+</aside>
+<p>Ujema se, če je omrežje v načinu nizke porabe podatkov.</p>
+<h4 id="interface_address">interface_address</h4>
+<aside data-type="info" data-title="">
+<p>Podprto samo v sistemih Linux, Windows in macOS.</p>
+</aside>
+<p>Ujemanje z naslovom vmesnika.</p>
+<h4 id="network_interface_address">network_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>Podprto samo v grafičnih odjemalcih za Android in platforme Apple.</p>
+</aside>
+<p>Ujemanje z naslovom omrežnega vmesnika (enake vrednosti kot <code>network_type</code>).</p>
+<h4 id="default_interface_address">default_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>Podprto samo v sistemih Linux, Windows in macOS.</p>
+</aside>
+<p>Ujemanje z naslovom privzetega vmesnika.</p>
+<h4 id="source_mac_address">source_mac_address</h4>
+<aside data-type="info" data-title="Od različice sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Podprto samo v sistemih Linux in macOS ali v grafičnih odjemalcih za Android in macOS. Za nastavitev glejte <a href="/sl/docs/configuration/shared/neighbor/">Razreševanje sosedov</a>.</p>
+</aside>
+<p>Ujemanje z naslovom MAC izvorne naprave.</p>
+<h4 id="source_hostname">source_hostname</h4>
+<aside data-type="info" data-title="Od različice sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Podprto samo v sistemih Linux in macOS ali v grafičnih odjemalcih za Android in macOS. Za nastavitev glejte <a href="/sl/docs/configuration/shared/neighbor/">Razreševanje sosedov</a>.</p>
+</aside>
+<p>Ujemanje z imenom gostitelja izvorne naprave iz zakupov DHCP.</p>
+<h4 id="preferred_by">preferred_by</h4>
+<aside data-type="info" data-title="Od različice sing-box 1.14.0"></aside>
+<p>Ujemanje s prednostnimi domenami navedenih strežnikov DNS.</p>
+<table>
+<thead>
+<tr><th>Vrsta</th><th>Ujemanje</th></tr>
+</thead>
+<tbody>
+<tr><td><code>hosts</code></td><td>Ujema vnaprej določene vnose in vnose v datotekah hosts</td></tr>
+<tr><td><code>local</code></td><td>Ujema vnose hosts, gostitelje, razrešene prek sosedov, in lokalne domene mDNS</td></tr>
+<tr><td><code>mdns</code></td><td>Ujema lokalne domene mDNS (<code>*.local.</code> in povratne cone IPv4/IPv6 link-local)</td></tr>
+<tr><td><code>tailscale</code></td><td>Ujema gostitelje MagicDNS in pripone poti DNS</td></tr>
+<tr><td><code>openvpn</code></td><td>Ujema split DNS in iskalne domene, ki jih potisne strežnik VPN</td></tr>
+<tr><td><code>openconnect</code></td><td>Ujema split DNS in iskalne domene, ki jih potisne strežnik VPN</td></tr>
+<tr><td><code>ikev2</code></td><td>Ujema domene split DNS, ki jih potisne strežnik VPN</td></tr>
+<tr><td><code>resolved</code></td><td>Ujema split DNS in iskalne domene iz povezav systemd-resolved</td></tr>
+</tbody>
+</table>
+<h4 id="dns_server_address">dns_server_address</h4>
+<aside data-type="info" data-title="Od različice sing-box 1.15.0"></aside>
+<p>Ujemanje z naslovi strežnikov navedenih strežnikov DNS.</p>
+<table>
+<thead>
+<tr><th>Vrsta</th><th>Ujemanje</th></tr>
+</thead>
+<tbody>
+<tr><td><code>local</code></td><td>Ujema sistemske strežnike DNS</td></tr>
+<tr><td><code>dhcp</code></td><td>Ujema strežnike DNS iz DHCP</td></tr>
+<tr><td><code>resolved</code></td><td>Ujema strežnike DNS iz povezav systemd-resolved</td></tr>
+<tr><td><code>tailscale</code></td><td>Ujema razreševalnike DNS omrežja tailnet</td></tr>
+<tr><td><code>openvpn</code></td><td>Ujema strežnike DNS, ki jih potisne strežnik VPN</td></tr>
+<tr><td><code>openconnect</code></td><td>Ujema strežnike DNS, ki jih potisne strežnik VPN</td></tr>
+<tr><td><code>ikev2</code></td><td>Ujema strežnike DNS, ki jih potisne strežnik VPN</td></tr>
+</tbody>
+</table>
+<h4 id="dns_search_domain">dns_search_domain</h4>
+<aside data-type="info" data-title="Od različice sing-box 1.15.0"></aside>
+<p>Ujemanje z iskalnimi domenami navedenih strežnikov DNS.</p>
+<table>
+<thead>
+<tr><th>Vrsta</th><th>Ujemanje</th></tr>
+</thead>
+<tbody>
+<tr><td><code>local</code></td><td>Ujema sistemske iskalne domene</td></tr>
+<tr><td><code>dhcp</code></td><td>Ujema iskalne domene iz DHCP</td></tr>
+<tr><td><code>resolved</code></td><td>Ujema iskalne domene iz povezav systemd-resolved</td></tr>
+<tr><td><code>tailscale</code></td><td>Ujema iskalne domene omrežja tailnet</td></tr>
+<tr><td><code>openvpn</code></td><td>Ujema iskalne domene, ki jih potisne strežnik VPN</td></tr>
+<tr><td><code>openconnect</code></td><td>Ujema iskalne domene, ki jih potisne strežnik VPN</td></tr>
+<tr><td><code>ikev2</code></td><td>Ujema domene split DNS, ki jih potisne strežnik VPN</td></tr>
+</tbody>
+</table>
+<h4 id="wifi_ssid">wifi_ssid</h4>
+<aside data-type="info" data-title="">
+<p>Podprto samo v grafičnih odjemalcih za Android in platforme Apple ali v sistemu Linux.</p>
+</aside>
+<p>Ujemanje s SSID omrežja WiFi.</p>
+<h4 id="wifi_bssid">wifi_bssid</h4>
+<aside data-type="info" data-title="">
+<p>Podprto samo v grafičnih odjemalcih za Android in platforme Apple ali v sistemu Linux.</p>
+</aside>
+<p>Ujemanje z BSSID omrežja WiFi.</p>
+<h4 id="rule_set">rule_set</h4>
+<p>Ujemanje z <a href="/sl/docs/configuration/route/#rule_set">naborom pravil</a>.</p>
+<h4 id="rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</h4>
+<aside data-type="error" data-title="Opuščeno v različici sing-box 1.10.0">
+<p><code>rule_set_ipcidr_match_source</code> je preimenovano v <code>rule_set_ip_cidr_match_source</code> in bo odstranjeno v različici sing-box 1.11.0.</p>
+</aside>
+<p>Elementi pravil <code>ip_cidr</code> v naborih pravil se ujemajo z izvornim naslovom IP.</p>
+<h4 id="rule_set_ip_cidr_match_source">rule_set_ip_cidr_match_source</h4>
+<p>Elementi pravil <code>ip_cidr</code> v naborih pravil se ujemajo z izvornim naslovom IP.</p>
+<h4 id="match_response">match_response</h4>
+<aside data-type="info" data-title="Od različice sing-box 1.14.0"></aside>
+<p>Omogoči ujemanje na podlagi odgovora. Če je omogočeno, se to pravilo ujema z ovrednotenim odgovorom
+(ki ga nastavi predhodno dejanje <a href="/sl/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>)
+namesto samo z izvirno poizvedbo.</p>
+<p><code>true</code> ali <code>tag</code> dejanja <code>evaluate</code>: <code>true</code> se ujema z odgovorom zadnjega
+dejanja <code>evaluate</code> brez <code>tag</code>; oznaka se ujema z odgovorom dejanja <code>evaluate</code> s to oznako.</p>
+<p>Ovrednoteni odgovor lahko neposredno vrne tudi poznejše dejanje <a href="/sl/docs/configuration/dns/rule_action/#respond"><code>respond</code></a>;
+v pravilu z oznako <code>match_response</code> dejanje <code>respond</code> vrne označeni odgovor.</p>
+<p>Zahtevano za polja ujemanja odgovora (<code>response_rcode</code>, <code>response_answer</code>, <code>response_ns</code>, <code>response_extra</code>).
+Zahtevano tudi za <code>ip_cidr</code>, <code>ip_is_private</code> in <code>ip_accept_any</code>, kadar se uporabljajo z <code>evaluate</code> ali s polji ujemanja odgovora.</p>
+<h4 id="ip_accept_any">ip_accept_any</h4>
+<p>Ujema se, kadar odgovor na poizvedbo DNS vsebuje vsaj en naslov.</p>
+<h4 id="invert">invert</h4>
+<p>Obrne rezultat ujemanja.</p>
+<h4 id="outbound">outbound</h4>
+<aside data-type="error" data-title="Opuščeno v različici sing-box 1.12.0">
+<p>Elementi pravil <code>outbound</code> so opuščeni in bodo odstranjeni v različici sing-box 1.14.0, glejte <a href="/sl/docs/migration/#migrate-outbound-dns-rule-items-to-domain-resolver">Migracija</a>.</p>
+</aside>
+<p>Ujemanje z izhodom.</p>
+<p><code>any</code> lahko uporabite kot vrednost za ujemanje s katerim koli izhodom.</p>
+<h4 id="action">action</h4>
+<p><strong>Obvezno</strong></p>
+<p>Podrobnosti so v <a href="/sl/docs/configuration/dns/rule_action/">Dejanja pravil DNS</a>.</p>
+<h4 id="server">server</h4>
+<aside data-type="error" data-title="Opuščeno v različici sing-box 1.11.0">
+<p>Premaknjeno v <a href="/sl/docs/configuration/dns/rule_action/#route">Dejanje pravila DNS</a>.</p>
+</aside>
+<h4 id="disable_cache">disable_cache</h4>
+<aside data-type="error" data-title="Opuščeno v različici sing-box 1.11.0">
+<p>Premaknjeno v <a href="/sl/docs/configuration/dns/rule_action/#route">Dejanje pravila DNS</a>.</p>
+</aside>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<aside data-type="error" data-title="Opuščeno v različici sing-box 1.11.0">
+<p>Premaknjeno v <a href="/sl/docs/configuration/dns/rule_action/#route">Dejanje pravila DNS</a>.</p>
+</aside>
+<h4 id="client_subnet">client_subnet</h4>
+<aside data-type="error" data-title="Opuščeno v različici sing-box 1.11.0">
+<p>Premaknjeno v <a href="/sl/docs/configuration/dns/rule_action/#route">Dejanje pravila DNS</a>.</p>
+</aside>
+<h3 id="legacy-address-filter-fields">Stara polja filtra naslovov</h3>
+<aside data-type="error" data-title="Opuščeno v različici sing-box 1.14.0">
+<p>Stara polja filtra naslovov so opuščena in bodo odstranjena v različici sing-box 1.16.0,
+glejte <a href="/sl/docs/migration/#migrate-address-filter-fields-to-response-matching">Migracija</a>.</p>
+</aside>
+<p>Učinkuje samo pri zahtevah za naslove (A/AAAA/HTTPS). Kadar se rezultati poizvedbe ne ujemajo z elementi pravila za filtriranje naslovov, se trenutno pravilo preskoči.</p>
+<aside data-type="info" data-title="">
+<p>Elementi <code>ip_cidr</code> v vključenih naborih pravil prav tako delujejo kot polje za filtriranje naslovov.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Za predpomnjenje rezultatov omogočite <code>experimental.cache_file.store_rdrc</code>.</p>
+</aside>
+<h4 id="geoip">geoip</h4>
+<aside data-type="error" data-title="Odstranjeno v različici sing-box 1.12.0">
+<p>GeoIP je opuščen v različici sing-box 1.8.0 in odstranjen v različici sing-box 1.12.0, glejte <a href="/sl/docs/migration/#migrate-geoip-to-rule-sets">Migracija</a>.</p>
+</aside>
+<p>Ujemanje GeoIP z odgovorom na poizvedbo.</p>
+<h4 id="ip_cidr">ip_cidr</h4>
+<p>Ujemanje IP CIDR z odgovorom na poizvedbo.</p>
+<p>Kot staro polje filtra naslovov je opuščeno. Namesto tega ga uporabite z <code>match_response</code>,
+glejte <a href="/sl/docs/migration/#migrate-address-filter-fields-to-response-matching">Migracija</a>.</p>
+<h4 id="ip_is_private">ip_is_private</h4>
+<p>Ujemanje zasebnega naslova IP z odgovorom na poizvedbo.</p>
+<p>Kot staro polje filtra naslovov je opuščeno. Namesto tega ga uporabite z <code>match_response</code>,
+glejte <a href="/sl/docs/migration/#migrate-address-filter-fields-to-response-matching">Migracija</a>.</p>
+<h4 id="rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</h4>
+<aside data-type="error" data-title="Opuščeno v različici sing-box 1.14.0">
+<p><code>rule_set_ip_cidr_accept_empty</code> je opuščeno in bo odstranjeno v različici sing-box 1.16.0,
+glejte <a href="/sl/docs/migration/#migrate-address-filter-fields-to-response-matching">Migracija</a>.</p>
+</aside>
+<p>Pravila <code>ip_cidr</code> v naborih pravil sprejmejo prazen odgovor na poizvedbo.</p>
+<h3 id="polja-ujemanja-odgovora">Polja ujemanja odgovora</h3>
+<aside data-type="info" data-title="Od različice sing-box 1.14.0"></aside>
+<p>Polja ujemanja za ovrednoteni odgovor. Zahtevajo, da je <code>match_response</code> nastavljeno na <code>true</code>,
+in predhodno pravilo z dejanjem <a href="/sl/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>, ki zapolni odgovor.</p>
+<p>Ta ovrednoteni odgovor lahko neposredno vrne tudi poznejše dejanje <a href="/sl/docs/configuration/dns/rule_action/#respond"><code>respond</code></a>.</p>
+<h4 id="response_rcode">response_rcode</h4>
+<p>Ujemanje s kodo odgovora DNS.</p>
+<p>Sprejete vrednosti so enake kot pri <a href="/sl/docs/configuration/dns/rule_action/#rcode">rcode vnaprej določenega dejanja</a>.</p>
+<h4 id="response_answer">response_answer</h4>
+<p>Ujemanje z zapisi odgovora DNS.</p>
+<p>Oblika zapisov je enaka kot pri <a href="/sl/docs/configuration/dns/rule_action/#answer">answer vnaprej določenega dejanja</a>.</p>
+<h4 id="response_ns">response_ns</h4>
+<p>Ujemanje z zapisi imenskih strežnikov DNS.</p>
+<p>Oblika zapisov je enaka kot pri <a href="/sl/docs/configuration/dns/rule_action/#ns">ns vnaprej določenega dejanja</a>.</p>
+<h4 id="response_extra">response_extra</h4>
+<p>Ujemanje z dodatnimi zapisi DNS.</p>
+<p>Oblika zapisov je enaka kot pri <a href="/sl/docs/configuration/dns/rule_action/#extra">extra vnaprej določenega dejanja</a>.</p>
+<h3 id="logična-polja">Logična polja</h3>
+<h4 id="type">type</h4>
+<p><code>logical</code></p>
+<h4 id="mode">mode</h4>
+<p><code>and</code> ali <code>or</code></p>
+<h4 id="rules">rules</h4>
+<p>Vključena pravila.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"sl","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Pravilo DNS","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/rule","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"sl","slug":["configuration","dns","rule"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"sl","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"sl","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Pravilo DNS · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/sl/docs/configuration/dns/rule/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

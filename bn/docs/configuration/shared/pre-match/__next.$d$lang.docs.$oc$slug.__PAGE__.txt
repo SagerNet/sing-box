@@ -1,0 +1,101 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T168b,<aside data-type="info" data-title="sing-box 1.14.0-এ পরিবর্তন">
+<ul>
+<li>⚠️ <a href="#route">route</a></li>
+<li>➕ <a href="#sniff">sniff</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0-এ পরিবর্তন">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+</ul>
+</aside>
+<p>প্রি-ম্যাচ হলো সংযোগ স্থাপিত হওয়ার আগেই চালিত রুল ম্যাচিং।</p>
+<h3 id="how-it-works">এটি কীভাবে কাজ করে</h3>
+<p>যখন একটি L3 ইনবাউন্ড (TUN, WireGuard বা Tailscale) কোনো সংযোগের অনুরোধ পায়, তখনও সংযোগটি স্থাপিত হয়নি:
+TCP সংযোগের জন্য কোনো সংযোগ ডেটা উপলব্ধ থাকে না, আর UDP সংযোগের জন্য শুধুমাত্র প্রথম প্যাকেটটি উপলব্ধ থাকে।
+এই পর্যায়ে sing-box প্রি-ম্যাচ মোডে রাউটিং রুলগুলি চালায়।</p>
+<p>যখন কোনো রুল এমন একটি অ্যাকশন ম্যাচ করে যার জন্য উপলব্ধ ডেটার চেয়ে বেশি সংযোগ ডেটা প্রয়োজন, তখন প্রি-ম্যাচ সেই রুলেই থেমে যায়।</p>
+<h3 id="supported-actions">সমর্থিত অ্যাকশন</h3>
+<h4 id="reject">reject</h4>
+<p>TCP RST / ICMP unreachable দিয়ে প্রত্যাখ্যান করে।</p>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/route/rule_action/#reject">reject</a> দেখুন।</p>
+<h4 id="route">route</h4>
+<aside data-type="info" data-title="sing-box 1.14.0-এ পরিবর্তন">
+<p>sing-box 1.14.0 থেকে TCP ও UDP সংযোগগুলিও L3 স্তরে ফরোয়ার্ড করা যায়;
+পূর্বে শুধুমাত্র ICMP সংযোগ সমর্থিত ছিল।</p>
+</aside>
+<p>L3 থেকে L4 রূপান্তরের মধ্য দিয়ে না গিয়েই সরাসরি L3 স্তরে নির্দিষ্ট আউটবাউন্ডে সংযোগ ফরোয়ার্ড করে।</p>
+<p>সমর্থিত টার্গেট:</p>
+<ul>
+<li>ICMP সংযোগ: Direct ও Bridge আউটবাউন্ড, এবং WireGuard / Tailscale এন্ডপয়েন্ট।</li>
+<li>TCP ও UDP সংযোগ: Bridge আউটবাউন্ড, এবং WireGuard / Tailscale এন্ডপয়েন্ট।</li>
+</ul>
+<p>কোনো রুল ম্যাচ না হলে এবং ডিফল্ট আউটবাউন্ড একটি সমর্থিত টার্গেট হলে তখনও L3 ফরোয়ার্ডিং প্রযোজ্য হয়;
+আউটবাউন্ড গ্রুপের ক্ষেত্রে বর্তমানে নির্বাচিত আউটবাউন্ডটি ব্যবহৃত হয়।</p>
+<p>FakeIP গন্তব্যগুলির জন্য প্রি-ম্যাচে একটি <code>resolve</code> অ্যাকশন সম্পাদন করা আবশ্যক,
+অন্যথায় সংযোগগুলি প্রত্যাখ্যান করা হবে।</p>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/route/rule_action/#route">route</a> দেখুন।</p>
+<h4 id="sniff">sniff</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p>UDP সংযোগের ক্ষেত্রে প্রথম প্যাকেটেই স্নিফিং চলে এবং স্নিফ করা মেটাডেটা নিয়ে রুল ম্যাচিং চলতে থাকে।</p>
+<p>স্নিফারগুলির যখন আরও ডেটার প্রয়োজন হয় (যেমন খণ্ডিত QUIC Client Hello), তখন প্রি-ম্যাচ সেই রুলেই থেমে যায়।</p>
+<p>TCP সংযোগের ক্ষেত্রে প্রি-ম্যাচ সর্বদা সেই রুলেই থেমে যায়।</p>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/route/rule_action/#sniff">sniff</a> দেখুন।</p>
+<h4 id="bypass">bypass</h4>
+<aside data-type="info" data-title="">
+<p>শুধুমাত্র <code>auto_redirect</code> চালু থাকা Linux-এ সমর্থিত।</p>
+</aside>
+<p>sing-box বাইপাস করে এবং কার্নেল স্তরে সরাসরি সংযুক্ত হয়।</p>
+<p><code>outbound</code> নির্দিষ্ট না থাকলে রুলটি শুধুমাত্র auto redirect থেকে আসা প্রি-ম্যাচে ম্যাচ হয়,
+এবং অন্যান্য ক্ষেত্রে এড়িয়ে যাওয়া হবে।</p>
+<p>অন্যান্য সব ক্ষেত্রে <code>outbound</code>-সহ bypass <code>route</code> অ্যাকশনের মতো আচরণ করে।</p>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/route/rule_action/#bypass">bypass</a> দেখুন।</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"bn","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"প্রি-ম্যাচ","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/pre-match","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"bn","slug":["configuration","shared","pre-match"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"bn","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"bn","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"প্রি-ম্যাচ · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/bn/docs/configuration/shared/pre-match/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

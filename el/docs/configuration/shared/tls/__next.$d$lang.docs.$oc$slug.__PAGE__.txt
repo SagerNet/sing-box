@@ -1,0 +1,611 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T98c1,<aside data-type="info" data-title="Αλλαγές στο sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#certificate_sha256">certificate_sha256</a></li>
+<li>➕ <a href="#client_certificate_sha256">client_certificate_sha256</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Αλλαγές στο sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#certificate_provider">certificate_provider</a></li>
+<li>➕ <a href="#handshake_timeout">handshake_timeout</a></li>
+<li>➕ <a href="#spoof">spoof</a></li>
+<li>➕ <a href="#spoof_method">spoof_method</a></li>
+<li>➕ <a href="#engine">engine</a></li>
+<li>⏳ <a href="#acme-fields">acme</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Αλλαγές στο sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#kernel_tx">kernel_tx</a></li>
+<li>➕ <a href="#kernel_rx">kernel_rx</a></li>
+<li>➕ <a href="#curve_preferences">curve_preferences</a></li>
+<li>➕ <a href="#certificate_public_key_sha256">certificate_public_key_sha256</a></li>
+<li>➕ <a href="#client_certificate">client_certificate</a></li>
+<li>➕ <a href="#client_certificate_path">client_certificate_path</a></li>
+<li>➕ <a href="#client_key">client_key</a></li>
+<li>➕ <a href="#client_key_path">client_key_path</a></li>
+<li>➕ <a href="#client_authentication">client_authentication</a></li>
+<li>➕ <a href="#client_certificate_public_key_sha256">client_certificate_public_key_sha256</a></li>
+<li>➕ <a href="#query_server_name">ech.query_server_name</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Αλλαγές στο sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#fragment">fragment</a></li>
+<li>➕ <a href="#fragment_fallback_delay">fragment_fallback_delay</a></li>
+<li>➕ <a href="#record_fragment">record_fragment</a></li>
+<li>⏳ <a href="#pq_signature_schemes_enabled">ech.pq_signature_schemes_enabled</a></li>
+<li>⏳ <a href="#dynamic_record_sizing_disabled">ech.dynamic_record_sizing_disabled</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Αλλαγές στο sing-box 1.10.0">
+<ul>
+<li>⚠️ <a href="#utls">utls</a></li>
+</ul>
+</aside>
+<h3 id="inbound">Εισερχόμενα</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;client_authentication&quot;: &quot;&quot;,
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: [],
+  &quot;client_certificate_sha256&quot;: [],
+  &quot;client_certificate_public_key_sha256&quot;: [],
+  &quot;key&quot;: [],
+  &quot;key_path&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;certificate_provider&quot;: &quot;&quot;,
+
+  // Παρωχημένο
+
+  &quot;acme&quot;: {
+    &quot;domain&quot;: [],
+    &quot;data_directory&quot;: &quot;&quot;,
+    &quot;default_server_name&quot;: &quot;&quot;,
+    &quot;email&quot;: &quot;&quot;,
+    &quot;provider&quot;: &quot;&quot;,
+    &quot;disable_http_challenge&quot;: false,
+    &quot;disable_tls_alpn_challenge&quot;: false,
+    &quot;alternative_http_port&quot;: 0,
+    &quot;alternative_tls_port&quot;: 0,
+    &quot;external_account&quot;: {
+      &quot;key_id&quot;: &quot;&quot;,
+      &quot;mac_key&quot;: &quot;&quot;
+    },
+    &quot;dns01_challenge&quot;: {}
+  },
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;key&quot;: [],
+    &quot;key_path&quot;: &quot;&quot;,
+
+    // Παρωχημένο
+    
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;handshake&quot;: {
+      &quot;server&quot;: &quot;google.com&quot;,
+      &quot;server_port&quot;: 443,
+
+      ... // Πεδία Dial
+    },
+    &quot;private_key&quot;: &quot;UuMBgl7MXTPx9inmQp2UC7Jcnwc6XYbwDNebonM-FCc&quot;,
+    &quot;short_id&quot;: [
+      &quot;0123456789abcdef&quot;
+    ],
+    &quot;max_time_difference&quot;: &quot;1m&quot;
+  }
+}
+</code></pre>
+<h3 id="outbound">Εξερχόμενα</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;engine&quot;: &quot;&quot;,
+  &quot;disable_sni&quot;: false,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;insecure&quot;: false,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: &quot;&quot;,
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;certificate_sha256&quot;: [],
+  &quot;certificate_public_key_sha256&quot;: [],
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;client_key&quot;: [],
+  &quot;client_key_path&quot;: &quot;&quot;,
+  &quot;fragment&quot;: false,
+  &quot;fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;record_fragment&quot;: false,
+  &quot;spoof&quot;: &quot;&quot;,
+  &quot;spoof_method&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;config&quot;: [],
+    &quot;config_path&quot;: &quot;&quot;,
+    &quot;query_server_name&quot;: &quot;&quot;,
+
+    // Παρωχημένο
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;utls&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;fingerprint&quot;: &quot;&quot;
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;public_key&quot;: &quot;jNXHt1yRo0vDuchQlIP6Z0ZvjT3KtzVI-T4E7RoLJS0&quot;,
+    &quot;short_id&quot;: &quot;0123456789abcdef&quot;
+  }
+}
+</code></pre>
+<p>Τιμές έκδοσης TLS:</p>
+<ul>
+<li><code>1.0</code></li>
+<li><code>1.1</code></li>
+<li><code>1.2</code></li>
+<li><code>1.3</code></li>
+</ul>
+<p>Τιμές σουιτών κρυπτογράφησης:</p>
+<ul>
+<li><code>TLS_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p>Μπορείτε να παραλείψετε τον πίνακα JSON [] όταν το περιεχόμενο είναι μόνο ένα στοιχείο</p>
+</aside>
+<h3 id="fields">Πεδία</h3>
+<h4 id="enabled">enabled</h4>
+<p>Ενεργοποίηση TLS.</p>
+<h4 id="engine">engine</h4>
+<aside data-type="info" data-title="Από το sing-box 1.14.0"></aside>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<p>Μηχανή TLS προς χρήση.</p>
+<p>Τιμές:</p>
+<ul>
+<li><code>go</code> (προεπιλογή)</li>
+<li><code>apple</code></li>
+<li><code>windows</code></li>
+</ul>
+<p>Υποστηριζόμενα πεδία:</p>
+<ul>
+<li><code>server_name</code></li>
+<li><code>insecure</code></li>
+<li><code>alpn</code></li>
+<li><code>min_version</code></li>
+<li><code>max_version</code></li>
+<li><code>certificate</code> / <code>certificate_path</code></li>
+<li><code>certificate_sha256</code></li>
+<li><code>certificate_public_key_sha256</code></li>
+<li><code>handshake_timeout</code></li>
+</ul>
+<p>Μη υποστηριζόμενα πεδία:</p>
+<ul>
+<li><code>disable_sni</code></li>
+<li><code>cipher_suites</code></li>
+<li><code>curve_preferences</code></li>
+<li><code>client_certificate</code> / <code>client_certificate_path</code> / <code>client_key</code> / <code>client_key_path</code></li>
+<li><code>fragment</code> / <code>record_fragment</code></li>
+<li><code>kernel_tx</code> / <code>kernel_rx</code></li>
+<li><code>ech</code></li>
+<li><code>utls</code></li>
+<li><code>reality</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p>Το <code>windows</code> χρησιμοποιεί Schannel μέσω SSPI. Διαθέσιμο μόνο σε Windows build 17763 ή νεότερο (Windows 10 έκδοση 1809, Windows Server 2019 ή νεότερο).</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Το TLS 1.3 διαπραγματεύεται μόνο σε Windows 11 ή Windows Server 2022 και νεότερα.</p>
+</aside>
+<p>Το προεπιλεγμένο εύρος εκδόσεων είναι από TLS 1.2 έως TLS 1.3, αντίστοιχα με τη μηχανή <code>go</code>.</p>
+<h4 id="disable_sni">disable_sni</h4>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<p>Μη αποστολή ονόματος διακομιστή στο ClientHello.</p>
+<h4 id="server_name">server_name</h4>
+<p>Χρησιμοποιείται για την επαλήθευση του ονόματος κεντρικού υπολογιστή στα επιστρεφόμενα πιστοποιητικά, εκτός αν έχει δοθεί <code>insecure</code>.</p>
+<p>Περιλαμβάνεται επίσης στη χειραψία του προγράμματος-πελάτη για υποστήριξη εικονικής φιλοξενίας (virtual hosting), εκτός αν είναι διεύθυνση IP.</p>
+<h4 id="insecure">insecure</h4>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<p>Αποδοχή οποιουδήποτε πιστοποιητικού διακομιστή.</p>
+<h4 id="alpn">alpn</h4>
+<p>Λίστα υποστηριζόμενων πρωτοκόλλων επιπέδου εφαρμογής, κατά σειρά προτίμησης.</p>
+<p>Αν και οι δύο κόμβοι υποστηρίζουν ALPN, το επιλεγμένο πρωτόκολλο θα είναι ένα από αυτήν τη λίστα και η σύνδεση θα αποτύχει αν δεν υπάρχει αμοιβαία υποστηριζόμενο πρωτόκολλο.</p>
+<p>Δείτε <a href="https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation">Application-Layer Protocol Negotiation</a>.</p>
+<h4 id="min_version">min_version</h4>
+<p>Η ελάχιστη αποδεκτή έκδοση TLS.</p>
+<p>Από προεπιλογή χρησιμοποιείται TLS 1.2.</p>
+<h4 id="max_version">max_version</h4>
+<p>Η μέγιστη αποδεκτή έκδοση TLS.</p>
+<p>Από προεπιλογή, η μέγιστη έκδοση είναι επί του παρόντος TLS 1.3.</p>
+<h4 id="cipher_suites">cipher_suites</h4>
+<p>Λίστα ενεργοποιημένων σουιτών κρυπτογράφησης TLS 1.0–1.2. Η σειρά της λίστας αγνοείται.
+Σημειώστε ότι οι σουίτες κρυπτογράφησης TLS 1.3 δεν είναι διαμορφώσιμες.</p>
+<p>Αν είναι κενή, χρησιμοποιείται μια ασφαλής προεπιλεγμένη λίστα. Οι προεπιλεγμένες σουίτες κρυπτογράφησης ενδέχεται να αλλάξουν με την πάροδο του χρόνου.</p>
+<h4 id="curve_preferences">curve_preferences</h4>
+<p>Σύνολο υποστηριζόμενων μηχανισμών ανταλλαγής κλειδιών. Η σειρά της λίστας αγνοείται και οι μηχανισμοί ανταλλαγής κλειδιών επιλέγονται από αυτήν τη λίστα βάσει εσωτερικής σειράς προτίμησης της Go.</p>
+<p>Διαθέσιμες τιμές, που αποτελούν και την προεπιλεγμένη λίστα:</p>
+<ul>
+<li><code>P256</code></li>
+<li><code>P384</code></li>
+<li><code>P521</code></li>
+<li><code>X25519</code></li>
+<li><code>X25519MLKEM768</code></li>
+</ul>
+<h4 id="certificate">certificate</h4>
+<p>Πίνακας γραμμών αλυσίδας πιστοποιητικών διακομιστή, σε μορφή PEM.</p>
+<h4 id="certificate_path">certificate_path</h4>
+<aside data-type="info" data-title="">
+<p>Επαναφορτώνεται αυτόματα αν τροποποιηθεί το αρχείο.</p>
+</aside>
+<p>Η διαδρομή προς την αλυσίδα πιστοποιητικού διακομιστή, σε μορφή PEM.</p>
+<h4 id="certificate_sha256">certificate_sha256</h4>
+<aside data-type="info" data-title="Από το sing-box 1.15.0"></aside>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<p>Λίστα κατακερματισμών SHA-256 πιστοποιητικών διακομιστή, σε μορφή base64.</p>
+<p>Ο κατακερματισμός υπολογίζεται σε ολόκληρο το πιστοποιητικό με κωδικοποίηση DER. Χρησιμοποιήστε το <code>certificate_public_key_sha256</code> για καρφίτσωμα μόνο του δημόσιου κλειδιού.</p>
+<p>Για τη δημιουργία του κατακερματισμού SHA-256 για ένα πιστοποιητικό, χρησιμοποιήστε τις παρακάτω εντολές:</p>
+<pre><code class="language-bash"># Για αρχείο πιστοποιητικού
+openssl x509 -in certificate.pem -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# Για πιστοποιητικό από απομακρυσμένο διακομιστή
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="certificate_public_key_sha256">certificate_public_key_sha256</h4>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<p>Λίστα κατακερματισμών SHA-256 δημόσιων κλειδιών πιστοποιητικών διακομιστή, σε μορφή base64.</p>
+<p>Για τη δημιουργία του κατακερματισμού SHA-256 για το δημόσιο κλειδί ενός πιστοποιητικού, χρησιμοποιήστε τις παρακάτω εντολές:</p>
+<pre><code class="language-bash"># Για αρχείο πιστοποιητικού
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# Για πιστοποιητικό από απομακρυσμένο διακομιστή
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="client_certificate">client_certificate</h4>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<p>Πίνακας γραμμών αλυσίδας πιστοποιητικού πελάτη, σε μορφή PEM.</p>
+<h4 id="client_certificate_path">client_certificate_path</h4>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<p>Η διαδρομή προς την αλυσίδα πιστοποιητικού πελάτη, σε μορφή PEM.</p>
+<h4 id="client_key">client_key</h4>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<p>Πίνακας γραμμών ιδιωτικού κλειδιού πελάτη, σε μορφή PEM.</p>
+<h4 id="client_key_path">client_key_path</h4>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<p>Η διαδρομή προς το ιδιωτικό κλειδί πελάτη, σε μορφή PEM.</p>
+<h4 id="key">key</h4>
+<p><strong>Μόνο για διακομιστή</strong></p>
+<p>Πίνακας γραμμών ιδιωτικού κλειδιού διακομιστή, σε μορφή PEM.</p>
+<h4 id="key_path">key_path</h4>
+<p><strong>Μόνο για διακομιστή</strong></p>
+<aside data-type="info" data-title="">
+<p>Επαναφορτώνεται αυτόματα αν τροποποιηθεί το αρχείο.</p>
+</aside>
+<p>Η διαδρομή προς το ιδιωτικό κλειδί διακομιστή, σε μορφή PEM.</p>
+<h4 id="client_authentication">client_authentication</h4>
+<p><strong>Μόνο για διακομιστή</strong></p>
+<p>Ο τύπος ελέγχου ταυτότητας πελάτη προς χρήση.</p>
+<p>Διαθέσιμες τιμές:</p>
+<ul>
+<li><code>no</code> (προεπιλογή)</li>
+<li><code>request</code></li>
+<li><code>require-any</code></li>
+<li><code>verify-if-given</code></li>
+<li><code>require-and-verify</code></li>
+</ul>
+<p>Απαιτείται ένα από τα <code>client_certificate</code>, <code>client_certificate_path</code>, <code>client_certificate_sha256</code> ή <code>client_certificate_public_key_sha256</code> αν αυτή η επιλογή οριστεί σε <code>verify-if-given</code> ή <code>require-and-verify</code>.</p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p><strong>Μόνο για διακομιστή</strong></p>
+<p>Πίνακας γραμμών αλυσίδας πιστοποιητικού πελάτη, σε μορφή PEM.</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p><strong>Μόνο για διακομιστή</strong></p>
+<aside data-type="info" data-title="">
+<p>Επαναφορτώνεται αυτόματα αν τροποποιηθεί το αρχείο.</p>
+</aside>
+<p>Λίστα διαδρομών προς αλυσίδα πιστοποιητικού πελάτη, σε μορφή PEM.</p>
+<h4 id="client_certificate_sha256">client_certificate_sha256</h4>
+<aside data-type="info" data-title="Από το sing-box 1.15.0"></aside>
+<p><strong>Μόνο για διακομιστή</strong></p>
+<p>Λίστα κατακερματισμών SHA-256 πιστοποιητικών πελάτη, σε μορφή base64.</p>
+<p>Ο κατακερματισμός υπολογίζεται σε ολόκληρο το πιστοποιητικό με κωδικοποίηση DER· δείτε <a href="#certificate_sha256">certificate_sha256</a>.</p>
+<h4 id="client_certificate_public_key_sha256">client_certificate_public_key_sha256</h4>
+<p><strong>Μόνο για διακομιστή</strong></p>
+<p>Λίστα κατακερματισμών SHA-256 δημόσιων κλειδιών πιστοποιητικών πελάτη, σε μορφή base64.</p>
+<p>Για τη δημιουργία του κατακερματισμού SHA-256 για το δημόσιο κλειδί ενός πιστοποιητικού, χρησιμοποιήστε τις παρακάτω εντολές:</p>
+<pre><code class="language-bash"># Για αρχείο πιστοποιητικού
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# Για πιστοποιητικό από απομακρυσμένο διακομιστή
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="kernel_tx">kernel_tx</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο σε Linux 5.1+· χρησιμοποιήστε νεότερο πυρήνα αν είναι δυνατό.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο το TLS 1.3.</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>Το kTLS TX μπορεί να βελτιώσει την απόδοση μόνο όταν είναι διαθέσιμο το <code>splice(2)</code> (και τα δύο άκρα πρέπει να είναι TCP ή TLS χωρίς πρόσθετα πρωτόκολλα μετά τη χειραψία)· διαφορετικά θα υποβαθμίσει σίγουρα την απόδοση.</p>
+</aside>
+<p>Ενεργοποίηση υποστήριξης μετάδοσης kernel TLS.</p>
+<h4 id="kernel_rx">kernel_rx</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο σε Linux 5.1+· χρησιμοποιήστε νεότερο πυρήνα αν είναι δυνατό.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο το TLS 1.3.</p>
+</aside>
+<aside data-type="error" data-title="">
+<p>Το kTLS RX θα υποβαθμίσει σίγουρα την απόδοση ακόμη και αν χρησιμοποιείται το <code>splice(2)</code>, επομένως δεν συνιστάται η ενεργοποίησή του.</p>
+</aside>
+<p>Ενεργοποίηση υποστήριξης λήψης kernel TLS.</p>
+<h4 id="handshake_timeout">handshake_timeout</h4>
+<aside data-type="info" data-title="Από το sing-box 1.14.0"></aside>
+<p>Χρονικό όριο χειραψίας TLS, σε μορφή Duration της Go.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>15s</code>.</p>
+<h4 id="certificate_provider">certificate_provider</h4>
+<aside data-type="info" data-title="Από το sing-box 1.14.0"></aside>
+<p><strong>Μόνο για διακομιστή</strong></p>
+<p>Συμβολοσειρά ή αντικείμενο.</p>
+<p>Όταν είναι συμβολοσειρά, η ετικέτα ενός κοινόχρηστου <a href="/el/docs/configuration/shared/certificate-provider/">Παρόχου πιστοποιητικών</a>.</p>
+<p>Όταν είναι αντικείμενο, ένας ενσωματωμένος πάροχος πιστοποιητικών. Για τους διαθέσιμους τύπους και τα πεδία, δείτε <a href="/el/docs/configuration/shared/certificate-provider/">Πάροχος πιστοποιητικών</a>.</p>
+<h2 id="custom-tls-support">Υποστήριξη προσαρμοσμένου TLS</h2>
+<aside data-type="info" data-title="Υποστήριξη QUIC">
+<p>Στο QUIC υποστηρίζεται μόνο το ECH.</p>
+</aside>
+<h4 id="utls">utls</h4>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<aside data-type="error" data-title="Δεν συνιστάται">
+<p>Στο uTLS έχουν ανακαλυφθεί επανειλημμένα ευπάθειες ανίχνευσης αποτυπώματος από ερευνητές.</p>
+<p>Το uTLS είναι μια βιβλιοθήκη Go που επιχειρεί να μιμηθεί τα αποτυπώματα TLS προγραμμάτων περιήγησης αντιγράφοντας τη δομή του ClientHello. Ωστόσο, τα προγράμματα περιήγησης χρησιμοποιούν εντελώς διαφορετικές στοίβες TLS (το Chrome χρησιμοποιεί BoringSSL, το Firefox χρησιμοποιεί NSS) με διακριτές συμπεριφορές υλοποίησης που δεν μπορούν να αναπαραχθούν απλώς αντιγράφοντας τη μορφή χειραψίας, καθιστώντας δυνατή την ανίχνευση.
+Επιπλέον, η βιβλιοθήκη στερείται ενεργής συντήρησης και έχει χαμηλή ποιότητα κώδικα, καθιστώντας την ακατάλληλη για παράκαμψη λογοκρισίας.</p>
+<p>Για ανθεκτικότητα σε αποτύπωμα TLS, χρησιμοποιήστε αντ’ αυτού <a href="/el/docs/configuration/inbound/naive/">NaiveProxy</a>.</p>
+</aside>
+<p>Το uTLS είναι ένα fork του «crypto/tls» που παρέχει ανθεκτικότητα στο αποτύπωμα ClientHello.</p>
+<p>Διαθέσιμες τιμές αποτυπώματος:</p>
+<aside data-type="warn" data-title="Αφαιρέθηκε από το sing-box 1.10.0">
+<p>Ορισμένα παλιά αποτυπώματα chrome έχουν αφαιρεθεί και θα επανέρχονται στο chrome:</p>
+<ul>
+<li>❌ chrome_psk</li>
+<li>❌ chrome_psk_shuffle</li>
+<li>❌ chrome_padding_psk_shuffle</li>
+<li>❌ chrome_pq</li>
+<li>❌ chrome_pq_psk</li>
+</ul>
+</aside>
+<ul>
+<li>chrome</li>
+<li>firefox</li>
+<li>edge</li>
+<li>safari</li>
+<li>360</li>
+<li>qq</li>
+<li>ios</li>
+<li>android</li>
+<li>random</li>
+<li>randomized</li>
+</ul>
+<p>Αν είναι κενό, χρησιμοποιείται το αποτύπωμα Chrome.</p>
+<h3 id="ech-fields">Πεδία ECH</h3>
+<p>Το ECH (Encrypted Client Hello) είναι μια επέκταση TLS που επιτρέπει σε ένα πρόγραμμα-πελάτης να κρυπτογραφεί το πρώτο μέρος του μηνύματος ClientHello.</p>
+<p>Το κλειδί και η διαμόρφωση ECH μπορούν να δημιουργηθούν με την εντολή <code>sing-box generate ech-keypair</code>.</p>
+<h4 id="pq_signature_schemes_enabled">pq_signature_schemes_enabled</h4>
+<aside data-type="error" data-title="Παρωχημένο στο sing-box 1.12.0">
+<p>Το <code>pq_signature_schemes_enabled</code> κατέστη παρωχημένο στο sing-box 1.12.0 και αφαιρέθηκε στο sing-box 1.13.0.</p>
+</aside>
+<p>Ενεργοποίηση υποστήριξης σχημάτων υπογραφής πιστοποιητικού απομακρυσμένου κόμβου post-quantum.</p>
+<h4 id="dynamic_record_sizing_disabled">dynamic_record_sizing_disabled</h4>
+<aside data-type="error" data-title="Παρωχημένο στο sing-box 1.12.0">
+<p>Το <code>dynamic_record_sizing_disabled</code> κατέστη παρωχημένο στο sing-box 1.12.0 και αφαιρέθηκε στο sing-box 1.13.0.</p>
+</aside>
+<p>Απενεργοποιεί την προσαρμοστική ρύθμιση μεγέθους εγγραφών TLS.</p>
+<p>Όταν είναι <code>true</code>, χρησιμοποιείται πάντα το μεγαλύτερο δυνατό μέγεθος εγγραφής TLS.<br />
+Όταν είναι <code>false</code>, το μέγεθος των εγγραφών TLS μπορεί να προσαρμόζεται σε μια προσπάθεια βελτίωσης της καθυστέρησης.</p>
+<h4 id="key-1">key</h4>
+<p><strong>Μόνο για διακομιστή</strong></p>
+<p>Πίνακας γραμμών κλειδιού ECH, σε μορφή PEM.</p>
+<h4 id="key_path-1">key_path</h4>
+<p><strong>Μόνο για διακομιστή</strong></p>
+<aside data-type="info" data-title="">
+<p>Επαναφορτώνεται αυτόματα αν τροποποιηθεί το αρχείο.</p>
+</aside>
+<p>Η διαδρομή προς το κλειδί ECH, σε μορφή PEM.</p>
+<h4 id="config">config</h4>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<p>Πίνακας γραμμών διαμόρφωσης ECH, σε μορφή PEM.</p>
+<p>Αν είναι κενός, επιχειρείται φόρτωση από DNS.</p>
+<h4 id="config_path">config_path</h4>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<p>Η διαδρομή προς τη διαμόρφωση ECH, σε μορφή PEM.</p>
+<p>Αν είναι κενή, επιχειρείται φόρτωση από DNS.</p>
+<h4 id="query_server_name">query_server_name</h4>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<p>Παρακάμπτει το όνομα τομέα που χρησιμοποιείται για ερωτήματα εγγραφών HTTPS ECH.</p>
+<p>Αν είναι κενό, χρησιμοποιείται το <code>server_name</code> για τα ερωτήματα.</p>
+<h4 id="fragment">fragment</h4>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<p>Κατακερματισμός χειραψιών TLS για παράκαμψη τειχών προστασίας.</p>
+<p>Αυτή η λειτουργία προορίζεται για παράκαμψη απλών τειχών προστασίας που βασίζονται σε <strong>αντιστοίχιση πακέτων απλού κειμένου</strong> και δεν πρέπει να χρησιμοποιείται για παράκαμψη πραγματικής λογοκρισίας.</p>
+<p>Λόγω χαμηλής απόδοσης, δοκιμάστε πρώτα το <code>record_fragment</code> και εφαρμόστε το μόνο σε ονόματα διακομιστών που είναι γνωστό ότι αποκλείονται.</p>
+<p>Σε Linux, πλατφόρμες Apple και Windows (απαιτούνται δικαιώματα διαχειριστή), ο χρόνος αναμονής μπορεί να ανιχνευθεί αυτόματα. Διαφορετικά, γίνεται εναλλακτική αναμονή για σταθερό χρόνο που καθορίζεται από το <code>fragment_fallback_delay</code>.</p>
+<p>Επιπλέον, αν ο πραγματικός χρόνος αναμονής είναι μικρότερος από 20 ms, γίνεται επίσης εναλλακτική αναμονή για σταθερό χρόνο, επειδή ο προορισμός θεωρείται τοπικός ή πίσω από διαφανή διακομιστή μεσολάβησης.</p>
+<h4 id="fragment_fallback_delay">fragment_fallback_delay</h4>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<p>Η εφεδρική τιμή που χρησιμοποιείται όταν ο κατακερματισμός TLS δεν μπορεί να προσδιορίσει αυτόματα τον χρόνο αναμονής.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>500ms</code>.</p>
+<h4 id="record_fragment">record_fragment</h4>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<p>Κατακερματισμός της χειραψίας TLS σε πολλαπλές εγγραφές TLS για παράκαμψη τειχών προστασίας.</p>
+<h4 id="spoof">spoof</h4>
+<aside data-type="info" data-title="Από το sing-box 1.14.0"></aside>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο σε Linux, macOS και Windows και απαιτεί αυξημένα δικαιώματα.</p>
+</aside>
+<p>Έγχυση ενός πλαστού TLS ClientHello που φέρει ένα επιτρεπόμενο SNI πριν από το πραγματικό, για παραπλάνηση ενδιάμεσων συστημάτων φιλτραρίσματος SNI που επιτρέπουν συγκεκριμένα ονόματα κεντρικών υπολογιστών.</p>
+<p>Απαιτεί <code>CAP_NET_RAW</code> και <code>CAP_NET_ADMIN</code> σε Linux, root σε macOS και διαχειριστή σε Windows. Τα Windows σε ARM64 δεν υποστηρίζονται.</p>
+<h4 id="spoof_method">spoof_method</h4>
+<aside data-type="info" data-title="Από το sing-box 1.14.0"></aside>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<p>Πώς απορρίπτεται το πλαστό τμήμα από τον πραγματικό διακομιστή.</p>
+<table>
+<thead>
+<tr><th>Τιμή</th><th>Συμπεριφορά</th></tr>
+</thead>
+<tbody>
+<tr><td><code>wrong-sequence</code> (προεπιλογή)</td><td>Ο αριθμός ακολουθίας TCP του πλαστού τμήματος τοποθετείται πριν από το παράθυρο λήψης του διακομιστή.</td></tr>
+<tr><td><code>wrong-checksum</code></td><td>Το άθροισμα ελέγχου TCP του πλαστού τμήματος είναι σκόπιμα μη έγκυρο.</td></tr>
+<tr><td><code>wrong-ack</code></td><td>Ο αριθμός επιβεβαίωσης TCP του πλαστού τμήματος τοποθετείται πριν από το παράθυρο αποστολής του διακομιστή.</td></tr>
+<tr><td><code>wrong-md5</code></td><td>Το πλαστό τμήμα φέρει επιλογή υπογραφής TCP-MD5.</td></tr>
+<tr><td><code>wrong-timestamp</code></td><td>Το πλαστό τμήμα φέρει προγενέστερη χρονική σήμανση TCP. Μόνο για Linux/Windows· δεν υποστηρίζεται σε macOS.</td></tr>
+</tbody>
+</table>
+<h3 id="acme-fields">Πεδία ACME</h3>
+<aside data-type="error" data-title="Παρωχημένο στο sing-box 1.14.0">
+<p>Οι ενσωματωμένες επιλογές ACME είναι παρωχημένες στο sing-box 1.14.0 και θα αφαιρεθούν στο sing-box 1.16.0· δείτε <a href="/el/docs/migration/#migrate-inline-acme-to-certificate-provider">Μετεγκατάσταση</a>.</p>
+</aside>
+<h4 id="domain">domain</h4>
+<p>Λίστα τομέων.</p>
+<p>Αν είναι κενή, το ACME απενεργοποιείται.</p>
+<h4 id="data_directory">data_directory</h4>
+<p>Ο κατάλογος αποθήκευσης δεδομένων ACME.</p>
+<p>Αν είναι κενός, χρησιμοποιείται <code>$XDG_DATA_HOME/certmagic|$HOME/.local/share/certmagic</code>.</p>
+<h4 id="default_server_name">default_server_name</h4>
+<p>Όνομα διακομιστή που χρησιμοποιείται κατά την επιλογή πιστοποιητικού αν το πεδίο ServerName του ClientHello είναι κενό.</p>
+<h4 id="email">email</h4>
+<p>Η διεύθυνση email που χρησιμοποιείται κατά τη δημιουργία ή επιλογή υπάρχοντος λογαριασμού διακομιστή ACME.</p>
+<h4 id="provider">provider</h4>
+<p>Ο πάροχος CA ACME προς χρήση.</p>
+<table>
+<thead>
+<tr><th>Τιμή</th><th>Πάροχος</th></tr>
+</thead>
+<tbody>
+<tr><td><code>letsencrypt</code> (προεπιλογή)</td><td>Let's Encrypt</td></tr>
+<tr><td><code>zerossl</code></td><td>ZeroSSL</td></tr>
+<tr><td><code>https://...</code></td><td>Προσαρμοσμένος</td></tr>
+</tbody>
+</table>
+<h4 id="disable_http_challenge">disable_http_challenge</h4>
+<p>Απενεργοποίηση όλων των προκλήσεων HTTP.</p>
+<h4 id="disable_tls_alpn_challenge">disable_tls_alpn_challenge</h4>
+<p>Απενεργοποίηση όλων των προκλήσεων TLS-ALPN.</p>
+<h4 id="alternative_http_port">alternative_http_port</h4>
+<p>Η εναλλακτική θύρα για την πρόκληση ACME HTTP· αν δεν είναι κενή, χρησιμοποιείται αυτή η θύρα αντί της 80 για την εκκίνηση listener για την πρόκληση HTTP.</p>
+<h4 id="alternative_tls_port">alternative_tls_port</h4>
+<p>Η εναλλακτική θύρα για την πρόκληση ACME TLS-ALPN· το σύστημα πρέπει να προωθεί τη θύρα 443 σε αυτήν τη θύρα για να επιτύχει η πρόκληση.</p>
+<h4 id="external_account">external_account</h4>
+<p>Το EAB (External Account Binding) περιέχει πληροφορίες απαραίτητες για τη σύνδεση ή αντιστοίχιση ενός λογαριασμού ACME με κάποιον άλλο λογαριασμό γνωστό στην CA.</p>
+<p>Οι συνδέσεις εξωτερικού λογαριασμού χρησιμοποιούνται για τη συσχέτιση ενός λογαριασμού ACME με υπάρχοντα λογαριασμό σε σύστημα εκτός ACME, όπως μια βάση δεδομένων πελατών της CA.</p>
+<p>Για την ενεργοποίηση σύνδεσης λογαριασμού ACME, η CA που λειτουργεί τον διακομιστή ACME πρέπει να παρέχει στο πρόγραμμα-πελάτη ACME ένα κλειδί MAC και ένα αναγνωριστικό κλειδιού, χρησιμοποιώντας κάποιον μηχανισμό εκτός ACME. §7.3.4</p>
+<h4 id="external_accountkey_id">external_account.key_id</h4>
+<p>Το αναγνωριστικό κλειδιού.</p>
+<h4 id="external_accountmac_key">external_account.mac_key</h4>
+<p>Το κλειδί MAC.</p>
+<h4 id="dns01_challenge">dns01_challenge</h4>
+<p>Πεδίο πρόκλησης ACME DNS01. Αν διαμορφωθεί, οι υπόλοιπες μέθοδοι πρόκλησης απενεργοποιούνται.</p>
+<p>Για λεπτομέρειες, ανατρέξτε στα <a href="/el/docs/configuration/shared/dns01_challenge/">Πεδία πρόκλησης DNS01</a>.</p>
+<h3 id="reality-fields">Πεδία Reality</h3>
+<h4 id="handshake">handshake</h4>
+<p><strong>Μόνο για διακομιστή</strong></p>
+<p><strong>Υποχρεωτικό</strong></p>
+<p>Διεύθυνση διακομιστή χειραψίας και <a href="/el/docs/configuration/shared/dial/">Πεδία Dial</a>.</p>
+<h4 id="private_key">private_key</h4>
+<p><strong>Μόνο για διακομιστή</strong></p>
+<p><strong>Υποχρεωτικό</strong></p>
+<p>Ιδιωτικό κλειδί, δημιουργημένο με <code>sing-box generate reality-keypair</code>.</p>
+<h4 id="public_key">public_key</h4>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<p><strong>Υποχρεωτικό</strong></p>
+<p>Δημόσιο κλειδί, δημιουργημένο με <code>sing-box generate reality-keypair</code>.</p>
+<h4 id="short_id">short_id</h4>
+<p><strong>Υποχρεωτικό</strong></p>
+<p>Μια δεκαεξαδική συμβολοσειρά από μηδέν έως οκτώ ψηφία.</p>
+<h4 id="max_time_difference">max_time_difference</h4>
+<p><strong>Μόνο για διακομιστή</strong></p>
+<p>Η μέγιστη διαφορά ώρας μεταξύ του διακομιστή και του προγράμματος-πελάτη.</p>
+<p>Αν είναι κενή, ο έλεγχος απενεργοποιείται.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"el","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"TLS","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/tls","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"el","slug":["configuration","shared","tls"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"el","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"el","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"TLS · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/el/docs/configuration/shared/tls/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

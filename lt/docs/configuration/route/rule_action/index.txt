@@ -1,0 +1,269 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/route/rule_action","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"lt","slug":["configuration","route","rule_action"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"lt","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","lt","docs","configuration","route","rule_action",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"lt","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T2d67,<aside data-type="info" data-title="Pakeitimai sing-box 1.13.0 versijoje">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+<li>⚠️ <a href="#reject">reject</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Pakeitimai sing-box 1.14.0 versijoje">
+<ul>
+<li>➕ <a href="#disable_optimistic_cache">resolve.disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">resolve.timeout</a></li>
+<li>➕ <a href="#tls_spoof">tls_spoof</a></li>
+<li>➕ <a href="#tls_spoof_method">tls_spoof_method</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Pakeitimai sing-box 1.12.0 versijoje">
+<ul>
+<li>➕ <a href="#tls_fragment">tls_fragment</a></li>
+<li>➕ <a href="#tls_fragment_fallback_delay">tls_fragment_fallback_delay</a></li>
+<li>➕ <a href="#tls_record_fragment">tls_record_fragment</a></li>
+<li>➕ <a href="#disable_cache">resolve.disable_cache</a></li>
+<li>➕ <a href="#rewrite_ttl">resolve.rewrite_ttl</a></li>
+<li>➕ <a href="#client_subnet">resolve.client_subnet</a></li>
+</ul>
+</aside>
+<h2 id="final-actions">Galutiniai veiksmai</h2>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;, // numatytoji reikšmė
+  &quot;outbound&quot;: &quot;&quot;,
+ 
+  ... // route-options laukai
+}
+</code></pre>
+<p><code>route</code> paveldi klasikinį taisyklės veikimą – nukreipia ryšį į nurodytą išeinantįjį ryšį.</p>
+<h4 id="outbound">outbound</h4>
+<p><strong>Privaloma</strong></p>
+<p>Tikslinio išeinančiojo ryšio žymė.</p>
+<h4 id="route-options-fields">route-options laukai</h4>
+<p>Žr. <code>route-options</code> laukus žemiau.</p>
+<h3 id="bypass">bypass</h3>
+<aside data-type="info" data-title="">
+<p>Palaikoma tik Linux sistemoje su įjungtu <code>auto_redirect</code>.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;bypass&quot;,
+  &quot;outbound&quot;: &quot;&quot;,
+
+  ... // route-options laukai
+}
+</code></pre>
+<p><code>bypass</code> apeina sing-box branduolio lygmeniu automatiškai nukreipiamiems ryšiams išankstinio atitikimo metu.</p>
+<p>Ne automatiškai nukreipiamiems ir jau užmegztiems ryšiams,
+jei nurodytas <code>outbound</code>, veikimas sutampa su <code>route</code>;
+kitu atveju taisyklė praleidžiama.</p>
+<h4 id="outbound-1">outbound</h4>
+<p>Tikslinio išeinančiojo ryšio žymė.</p>
+<p>Jei nenurodyta, taisyklė atitinka tik <a href="/lt/docs/configuration/shared/pre-match/">išankstiniame atitikime</a>
+iš automatinio nukreipimo, o kituose kontekstuose praleidžiama.</p>
+<h4 id="route-options-fields-1">route-options laukai</h4>
+<p>Žr. <code>route-options</code> laukus žemiau.</p>
+<h3 id="reject">reject</h3>
+<aside data-type="info" data-title="Pakeitimai sing-box 1.13.0 versijoje">
+<p>Galite atmesti (arba tiesiogiai atsakyti į) ICMP echo (ping) užklausas naudodami veiksmą <code>reject</code>.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;default&quot;, // numatytoji reikšmė
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code> atmeta ryšius.</p>
+<p>Nurodytas metodas naudojamas tun ryšiams atmesti, jei dar nebuvo atliktas <code>sniff</code> veiksmas.</p>
+<p>Ne tun ir jau užmegzti ryšiai tiesiog uždaromi.</p>
+<h4 id="method">method</h4>
+<p>TCP ir UDP ryšiams:</p>
+<ul>
+<li><code>default</code>: Atsakyti TCP RST į TCP ryšius ir ICMP port unreachable į UDP paketus.</li>
+<li><code>drop</code>: Atmesti (numesti) paketus.</li>
+</ul>
+<p>ICMP echo užklausoms:</p>
+<ul>
+<li><code>default</code>: Atsakyti ICMP host unreachable.</li>
+<li><code>drop</code>: Atmesti (numesti) paketus.</li>
+<li><code>reply</code>: Atsakyti ICMP echo reply.</li>
+</ul>
+<h4 id="no_drop">no_drop</h4>
+<p>Jei neįjungta, po 50 suveikimų per 30 s <code>method</code> bus laikinai perrašytas į <code>drop</code>.</p>
+<p>Negalima, kai <code>method</code> nustatytas į <code>drop</code>.</p>
+<h3 id="hijack-dns">hijack-dns</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;hijack-dns&quot;
+}
+</code></pre>
+<p><code>hijack-dns</code> perima DNS užklausas į sing-box DNS modulį.</p>
+<h2 id="non-final-actions">Negalutiniai veiksmai</h2>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;override_address&quot;: &quot;&quot;,
+  &quot;override_port&quot;: 0,
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;fallback_delay&quot;: &quot;&quot;,
+  &quot;udp_disable_domain_unmapping&quot;: false,
+  &quot;udp_connect&quot;: false,
+  &quot;udp_timeout&quot;: &quot;&quot;,
+  &quot;tls_fragment&quot;: false,
+  &quot;tls_fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;tls_record_fragment&quot;: false,
+  &quot;tls_spoof&quot;: &quot;&quot;,
+  &quot;tls_spoof_method&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>route-options</code> nustato maršrutizavimo parinktis.</p>
+<h4 id="override_address">override_address</h4>
+<p>Perrašyti ryšio paskirties adresą.</p>
+<h4 id="override_port">override_port</h4>
+<p>Perrašyti ryšio paskirties prievadą.</p>
+<h4 id="network_strategy">network_strategy</h4>
+<p>Išsamiau žr. <a href="/lt/docs/configuration/shared/dial/#network_strategy">Dial laukai</a>.</p>
+<p>Veikia tik tuo atveju, jei išeinantysis ryšys yra <code>direct</code> ir nenustatyta <code>outbound.bind_interface</code>,
+<code>outbound.inet4_bind_address</code> bei <code>outbound.inet6_bind_address</code>.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<p>Išsamiau žr. <a href="/lt/docs/configuration/shared/dial/#fallback_delay">Dial laukai</a>.</p>
+<h4 id="udp_disable_domain_unmapping">udp_disable_domain_unmapping</h4>
+<p>Įjungus, UDP tarpinio serverio užklausoms, adresuotoms domenui,
+atsakyme bus siunčiamas pradinis paketo adresas vietoj susieto domeno.</p>
+<p>Ši parinktis skirta suderinamumui su klientais, kurie
+nepalaiko UDP paketų su domenų adresais gavimo, pvz., Surge.</p>
+<h4 id="udp_connect">udp_connect</h4>
+<p>Įjungus, bandoma prijungti (connect) UDP ryšį prie paskirties vietos vietoj klausymosi (listen).</p>
+<h4 id="udp_timeout">udp_timeout</h4>
+<p>UDP ryšių laukimo laikas.</p>
+<p>Didesnės reikšmės nei įeinančiuosiuose ryšiuose nustatytas UDP laukimo laikas nurodymas neturi poveikio.</p>
+<p>Numatytoji reikšmė ryšiams su atpažintu protokolu:</p>
+<table>
+<thead>
+<tr><th>Laukimo laikas</th><th>Protokolas</th></tr>
+</thead>
+<tbody>
+<tr><td><code>10s</code></td><td><code>dns</code>, <code>ntp</code>, <code>stun</code></td></tr>
+<tr><td><code>30s</code></td><td><code>quic</code>, <code>dtls</code></td></tr>
+</tbody>
+</table>
+<p>Jei protokolas neatpažintas, pagal numatytuosius nustatymus šie prievadai atpažįstami kaip protokolai:</p>
+<table>
+<thead>
+<tr><th>Prievadas</th><th>Protokolas</th></tr>
+</thead>
+<tbody>
+<tr><td>53</td><td><code>dns</code></td></tr>
+<tr><td>123</td><td><code>ntp</code></td></tr>
+<tr><td>443</td><td><code>quic</code></td></tr>
+<tr><td>3478</td><td><code>stun</code></td></tr>
+</tbody>
+</table>
+<h4 id="tls_fragment">tls_fragment</h4>
+<p>Skaidyti TLS rankos paspaudimus, kad būtų apeitos užkardos.</p>
+<p>Ši funkcija skirta apeiti paprastas užkardas, paremtas <strong>nešifruotų paketų atitikimu</strong>,
+ir neturėtų būti naudojama tikrai cenzūrai apeiti.</p>
+<p>Dėl prasto našumo pirmiausia išbandykite <code>tls_record_fragment</code> ir taikykite tik žinomiems blokuojamiems serverių vardams.</p>
+<p>Linux, „Apple” platformose ir (reikalingos administratoriaus teisės) Windows sistemose
+laukimo laikas gali būti aptinkamas automatiškai. Kitu atveju grįžtama prie
+fiksuoto laukimo laiko, nurodyto <code>tls_fragment_fallback_delay</code>.</p>
+<p>Be to, jei faktinis laukimo laikas yra mažesnis nei 20 ms, taip pat grįžtama prie fiksuoto laukimo laiko,
+nes tikslas laikomas vietiniu arba esančiu už skaidraus tarpinio serverio.</p>
+<h4 id="tls_fragment_fallback_delay">tls_fragment_fallback_delay</h4>
+<p>Atsarginė reikšmė, naudojama kai TLS segmentavimas negali automatiškai nustatyti laukimo laiko.</p>
+<p>Numatytoji reikšmė – <code>500ms</code>.</p>
+<h4 id="tls_record_fragment">tls_record_fragment</h4>
+<p>Skaidyti TLS rankos paspaudimą į kelis TLS įrašus, kad būtų apeitos užkardos.</p>
+<h4 id="tls_spoof">tls_spoof</h4>
+<aside data-type="info" data-title="Nuo sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Palaikoma tik Linux, macOS ir Windows sistemose bei reikalauja išplėstinių privilegijų.</p>
+</aside>
+<p>Įterpti suklastotą TLS ClientHello su šiuo SNI prieš tikrąjį,
+kad būtų suklaidinti SNI filtruojantys tarpiniai įrenginiai, leidžiantys konkrečius pagrindinių kompiuterių vardus.</p>
+<p>Išsamiau apie reikiamas privilegijas žr. išeinančiojo TLS <a href="/lt/docs/configuration/shared/tls/#spoof"><code>spoof</code></a>.</p>
+<h4 id="tls_spoof_method">tls_spoof_method</h4>
+<aside data-type="info" data-title="Nuo sing-box 1.14.0"></aside>
+<p>Kaip tikrasis serveris atmeta suklastotą segmentą. Visą priimtinų reikšmių lentelę ir platformų pastabas žr. išeinančiojo TLS
+<a href="/lt/docs/configuration/shared/tls/#spoof_method"><code>spoof_method</code></a>.</p>
+<h3 id="sniff">sniff</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;sniff&quot;,
+  &quot;sniffer&quot;: [],
+  &quot;timeout&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>sniff</code> atlieka ryšių protokolo atpažinimą.</p>
+<h4 id="sniffer">sniffer</h4>
+<p>Įjungti atpažinimo moduliai (sniffers).</p>
+<p>Pagal numatytuosius nustatymus įjungti visi.</p>
+<p>Galimas protokolų reikšmes rasite <a href="/lt/docs/configuration/route/sniff/">Protokolų atpažinimas</a> puslapyje.</p>
+<h4 id="timeout">timeout</h4>
+<p>Atpažinimo laukimo laikas.</p>
+<p>Numatytoji reikšmė – <code>300ms</code>.</p>
+<h3 id="resolve">resolve</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;resolve&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null
+}
+</code></pre>
+<p><code>resolve</code> išsprendžia užklausos paskirtį iš domeno į IP adresus.</p>
+<h4 id="server">server</h4>
+<p>Nurodo naudotiną DNS serverio žymę vietoj parinkimo per DNS maršrutizavimą.</p>
+<h4 id="strategy">strategy</h4>
+<p>DNS skyrimo strategija; galimos reikšmės: <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>.</p>
+<p>Pagal numatytuosius nustatymus naudojama <code>dns.strategy</code>.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>Išjungti podėlį ir jo įrašymą šioje užklausoje.</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="Nuo sing-box 1.14.0"></aside>
+<p>Išjungti optimistinį DNS podėlį šioje užklausoje.</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>Perrašyti TTL DNS atsakymuose.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="Nuo sing-box 1.14.0"></aside>
+<p>Perrašyti DNS užklausos laukimo laiką šiai paieškai.</p>
+<p>Perrašys <code>dns.timeout</code>.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>Pagal numatytuosius nustatymus prie kiekvienos užklausos pridėti <code>edns0-subnet</code> OPT papildomą įrašą su nurodytu IP prefiksu.</p>
+<p>Jei reikšmė yra IP adresas, o ne prefiksas, automatiškai pridedama <code>/32</code> arba <code>/128</code>.</p>
+<p>Perrašys <code>dns.client_subnet</code>.</p>
+14:["$","$L23",null,{"lang":"lt","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Taisyklės veiksmas","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Taisyklės veiksmas · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/lt/docs/configuration/route/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

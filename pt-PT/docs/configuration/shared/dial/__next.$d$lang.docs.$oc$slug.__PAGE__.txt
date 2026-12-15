@@ -1,0 +1,241 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T284a,<aside data-type="info" data-title="Alterações no sing-box 1.14.0">
+<ul>
+<li>⚠️ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⚠️ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Alterações no sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#disable_tcp_keep_alive">disable_tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive">tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive_interval">tcp_keep_alive_interval</a></li>
+<li>➕ <a href="#bind_address_no_port">bind_address_no_port</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Alterações no sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⏳ <a href="#domain_strategy">domain_strategy</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Alterações no sing-box 1.11.0">
+<ul>
+<li>➕ <a href="#network_strategy">network_strategy</a></li>
+<li>⚠️ <a href="#fallback_delay">fallback_delay</a></li>
+<li>⚠️ <a href="#network_type">network_type</a></li>
+<li>⚠️ <a href="#fallback_network_type">fallback_network_type</a></li>
+</ul>
+</aside>
+<h3 id="estrutura">Estrutura</h3>
+<pre><code class="language-json">{
+  &quot;detour&quot;: &quot;&quot;,
+  &quot;bind_interface&quot;: &quot;&quot;,
+  &quot;inet4_bind_address&quot;: &quot;&quot;,
+  &quot;inet6_bind_address&quot;: &quot;&quot;,
+  &quot;bind_address_no_port&quot;: false,
+  &quot;routing_mark&quot;: 0,
+  &quot;reuse_addr&quot;: false,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;connect_timeout&quot;: &quot;&quot;,
+  &quot;tcp_fast_open&quot;: false,
+  &quot;tcp_multi_path&quot;: false,
+  &quot;disable_tcp_keep_alive&quot;: false,
+  &quot;tcp_keep_alive&quot;: &quot;&quot;,
+  &quot;tcp_keep_alive_interval&quot;: &quot;&quot;,
+  &quot;udp_fragment&quot;: false,
+
+  &quot;domain_resolver&quot;: &quot;&quot;, // ou {}
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;network_type&quot;: [],
+  &quot;fallback_network_type&quot;: [],
+  &quot;fallback_delay&quot;: &quot;&quot;,
+
+  // Obsoleto
+  
+  &quot;domain_strategy&quot;: &quot;&quot;
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Pode omitir os parênteses retos de array JSON [] quando o conteúdo tiver apenas um item</p>
+</aside>
+<h3 id="campos">Campos</h3>
+<h4 id="detour">detour</h4>
+<p>A etiqueta da saída a montante.</p>
+<p>Se estiver definido, todos os outros campos são ignorados.</p>
+<h4 id="bind_interface">bind_interface</h4>
+<p>A interface de rede à qual associar.</p>
+<h4 id="inet4_bind_address">inet4_bind_address</h4>
+<p>O endereço IPv4 ao qual associar.</p>
+<h4 id="inet6_bind_address">inet6_bind_address</h4>
+<p>O endereço IPv6 ao qual associar.</p>
+<h4 id="bind_address_no_port">bind_address_no_port</h4>
+<aside data-type="info" data-title="">
+<p>Suportado apenas em Linux.</p>
+</aside>
+<p>Não reserva uma porta ao associar a um endereço de origem.</p>
+<p>Isto permite reutilizar a mesma porta de origem para várias ligações, desde que o tuplo completo de 4 elementos (IP de origem, porta de origem, IP de destino, porta de destino) continue a ser único.</p>
+<h4 id="routing_mark">routing_mark</h4>
+<aside data-type="info" data-title="">
+<p>Suportado apenas em Linux.</p>
+</aside>
+<p>Define a marca de encaminhamento do netfilter.</p>
+<p>São suportados inteiros (por exemplo, <code>1234</code>) e cadeias hexadecimais (por exemplo, <code>&quot;0x1234&quot;</code>).</p>
+<h4 id="reuse_addr">reuse_addr</h4>
+<p>Reutiliza o endereço do serviço de escuta.</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="">
+<p>Suportado apenas em Linux.</p>
+</aside>
+<p>Define o espaço de nomes de rede, por nome ou caminho.</p>
+<p>Desde o sing-box 1.14.0, também é possível utilizar a etiqueta de um <a href="/pt-PT/docs/configuration/network-namespace/">espaço de nomes de rede</a>.
+Deve evitar referenciar um espaço de nomes de rede <code>unshare</code>.</p>
+<h4 id="connect_timeout">connect_timeout</h4>
+<p>Tempo limite de ligação, no formato Duration do Go.</p>
+<p>Uma cadeia de duração é uma sequência, possivelmente com sinal, de
+números decimais, cada um com uma fração opcional e um sufixo de unidade,
+como &quot;300ms&quot;, &quot;-1.5h&quot; ou &quot;2h45m&quot;.
+As unidades de tempo válidas são &quot;ns&quot;, &quot;us&quot; (ou &quot;µs&quot;), &quot;ms&quot;, &quot;s&quot;, &quot;m&quot;, &quot;h&quot;.</p>
+<h4 id="tcp_fast_open">tcp_fast_open</h4>
+<p>Ativa o TCP Fast Open.</p>
+<h4 id="tcp_multi_path">tcp_multi_path</h4>
+<aside data-type="warn" data-title="">
+<p>Requer Go 1.21.</p>
+</aside>
+<p>Ativa o TCP Multi Path.</p>
+<h4 id="disable_tcp_keep_alive">disable_tcp_keep_alive</h4>
+<p>Desativa o TCP keep alive.</p>
+<h4 id="tcp_keep_alive">tcp_keep_alive</h4>
+<aside data-type="info" data-title="">
+<p>O valor predefinido mudou de <code>10m</code> para <code>5m</code>.</p>
+</aside>
+<p>Período inicial do TCP keep alive.</p>
+<p>Por predefinição, é utilizado <code>5m</code>.</p>
+<h4 id="tcp_keep_alive_interval">tcp_keep_alive_interval</h4>
+<p>Intervalo do TCP keep alive.</p>
+<p>Por predefinição, é utilizado <code>75s</code>.</p>
+<h4 id="udp_fragment">udp_fragment</h4>
+<p>Ativa a fragmentação UDP.</p>
+<h4 id="domain_resolver">domain_resolver</h4>
+<aside data-type="warn" data-title="">
+<p>Os itens de regra de DNS <code>outbound</code> estão obsoletos e serão removidos no sing-box 1.14.0; por isso, desde o sing-box 1.14.0, este item é obrigatório para saídas/pontos finais que utilizem um nome de domínio no endereço do servidor.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p><code>domain_resolver</code> ou <code>route.default_domain_resolver</code> é opcional quando só existe um servidor DNS configurado.</p>
+</aside>
+<p>Define o resolvedor de domínios utilizado para resolver nomes de domínio.</p>
+<p>Esta opção utiliza o mesmo formato da <a href="/pt-PT/docs/configuration/dns/rule_action/#route">ação de regra de DNS route</a>, sem o campo <code>action</code>.</p>
+<p>Definir esta opção diretamente como uma cadeia equivale a definir o respetivo <code>server</code>.</p>
+<table>
+<thead>
+<tr><th>Saídas/pontos finais</th><th>Domínios afetados</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>Domínio no pedido</td></tr>
+<tr><td>outros</td><td>Domínio no endereço do servidor, domínio da consulta de configuração ECH</td></tr>
+</tbody>
+</table>
+<h4 id="network_strategy">network_strategy</h4>
+<aside data-type="info" data-title="">
+<p>Suportado apenas nos clientes gráficos para Android e plataformas Apple com <code>auto_detect_interface</code> ativado.</p>
+</aside>
+<p>Estratégia de seleção das interfaces de rede.</p>
+<p>Valores disponíveis:</p>
+<ul>
+<li><code>default</code> (predefinição): liga-se sequencialmente à rede predefinida ou às redes especificadas em <code>network_type</code>.</li>
+<li><code>hybrid</code>: liga-se em simultâneo a todas as redes ou às redes especificadas em <code>network_type</code>.</li>
+<li><code>fallback</code>: liga-se em simultâneo à rede predefinida ou às redes preferidas especificadas em <code>network_type</code> e experimenta as redes de recurso quando estas estão indisponíveis ou excedem o tempo limite.</li>
+</ul>
+<p>No modo de recurso, quando as interfaces preferidas falham ou excedem o tempo limite,
+entra-se num estado de recurso rápido de 15 s (ligação em simultâneo a todas as redes preferidas e de recurso),
+do qual se sai imediatamente se as redes preferidas recuperarem.</p>
+<p>Entra em conflito com <code>bind_interface</code>, <code>inet4_bind_address</code> e <code>inet6_bind_address</code>.</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p>Suportado apenas nos clientes gráficos para Android e plataformas Apple com <code>auto_detect_interface</code> ativado.</p>
+</aside>
+<p>Tipos de rede a utilizar com a estratégia de rede <code>default</code> ou <code>hybrid</code>, ou
+tipos de rede preferidos a utilizar com a estratégia de rede <code>fallback</code>.</p>
+<p>Valores disponíveis: <code>wifi</code>, <code>cellular</code>, <code>ethernet</code>, <code>other</code>.</p>
+<p>Por predefinição, é utilizada a rede predefinida do dispositivo.</p>
+<h4 id="fallback_network_type">fallback_network_type</h4>
+<aside data-type="info" data-title="">
+<p>Suportado apenas nos clientes gráficos para Android e plataformas Apple com <code>auto_detect_interface</code> ativado.</p>
+</aside>
+<p>Tipos de rede de recurso quando as redes preferidas estão indisponíveis ou excedem o tempo limite com a estratégia de rede <code>fallback</code>.</p>
+<p>Por predefinição, são utilizadas todas as redes, exceto as preferidas.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<aside data-type="info" data-title="">
+<p>Suportado apenas nos clientes gráficos para Android e plataformas Apple com <code>auto_detect_interface</code> ativado.</p>
+</aside>
+<p>O tempo de espera antes de iniciar uma ligação de recurso rápido RFC 6555 (Fast Fallback).</p>
+<p>Para <code>domain_strategy</code>, é o tempo de espera pelo êxito da ligação antes de assumir
+que o IPv4/IPv6 está mal configurado e recorrer ao outro tipo de endereço.</p>
+<p>Para <code>network_strategy</code>, é o tempo de espera pelo êxito da ligação antes de recorrer
+a outras interfaces.</p>
+<p>Só tem efeito quando <code>domain_strategy</code> ou <code>network_strategy</code> está definido.</p>
+<p>Por predefinição, é utilizado <code>300ms</code>.</p>
+<h4 id="domain_strategy">domain_strategy</h4>
+<aside data-type="error" data-title="Obsoleto no sing-box 1.12.0">
+<p><code>domain_strategy</code> está obsoleto e será removido no sing-box 1.14.0; consulte <a href="/pt-PT/docs/migration/#migrate-outbound-domain-strategy-option-to-domain-resolver">Migração</a>.</p>
+</aside>
+<p>Valores disponíveis: <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>.</p>
+<p>Se estiver definido, o nome de domínio pedido é resolvido para IP antes da ligação.</p>
+<table>
+<thead>
+<tr><th>Saída</th><th>Domínios afetados</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>Domínio no pedido</td></tr>
+<tr><td>outros</td><td>Domínio no endereço do servidor</td></tr>
+</tbody>
+</table>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"pt-PT","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Campos de marcação","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/dial","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"pt-PT","slug":["configuration","shared","dial"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"pt-PT","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"pt-PT","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Campos de marcação · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/pt-PT/docs/configuration/shared/dial/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

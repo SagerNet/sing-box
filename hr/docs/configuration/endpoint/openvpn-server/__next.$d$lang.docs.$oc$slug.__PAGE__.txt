@@ -1,0 +1,417 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T5c1a,<aside data-type="info" data-title="Od verzije sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Promjene u verziji sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#usersaddress">users.address</a></li>
+</ul>
+</aside>
+<h2 id="structure">Struktura</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-server&quot;,
+  &quot;tag&quot;: &quot;ovpn-server&quot;,
+
+  ... // Polja za osluškivanje
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;remote&quot;: &quot;&quot;,
+  &quot;remote_port&quot;: 0,
+  &quot;max_clients&quot;: 1024,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;subnet&quot;,
+  &quot;duplicate_cn&quot;: false,
+  &quot;users&quot;: [
+    {
+      &quot;username&quot;: &quot;&quot;,
+      &quot;password&quot;: &quot;&quot;,
+      &quot;address&quot;: []
+    }
+  ],
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;key&quot;: [],
+    &quot;key_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;verify_client_certificate&quot;: &quot;require&quot;,
+    &quot;client_name&quot;: &quot;&quot;,
+    &quot;client_name_type&quot;: &quot;name&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;tls_crypt&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;,
+      &quot;force_cookie&quot;: false
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;push&quot;: {
+    &quot;routes&quot;: [],
+    &quot;dns&quot;: [],
+    &quot;dns_servers&quot;: [],
+    &quot;search_domains&quot;: [],
+    &quot;dhcp_options&quot;: [],
+    &quot;redirect_gateway&quot;: false,
+    &quot;redirect_gateway_flags&quot;: [],
+    &quot;block_outside_dns&quot;: false,
+    &quot;ping_interval&quot;: &quot;&quot;,
+    &quot;ping_restart&quot;: &quot;&quot;
+  },
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;handshake_window&quot;: &quot;1m&quot;,
+
+  ... // Polja za UDP NAT
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Oznaku JSON polja [] možete izostaviti kada sadržaj ima samo jednu stavku</p>
+</aside>
+<h2 id="listen-fields">Polja za osluškivanje</h2>
+<p>Pojedinosti potražite u <a href="/hr/docs/configuration/shared/listen/">Polja za osluškivanje</a>. <code>udp_timeout</code> dio je <a href="#udp-nat-fields">Polja za UDP NAT</a> u nastavku.</p>
+<h2 id="fields">Polja</h2>
+<h3 id="system">system</h3>
+<p>Koristi sistemsko sučelje.</p>
+<p>Zahtijeva privilegije i ne smije biti u sukobu s postojećim sistemskim sučeljima.</p>
+<p>Ako je onemogućeno, sing-box koristi interni mrežni stog.</p>
+<h3 id="name">name</h3>
+<p>Prilagođeni naziv sistemskog sučelja.</p>
+<p>Zadano se koristi automatski generirani naziv sučelja <code>ovpn</code>.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU sučelja OpenVPN.</p>
+<p>Zadano se koristi <code>1500</code>.</p>
+<h3 id="mode">mode</h3>
+<p>Način sesije OpenVPN, jedan od <code>tls</code> ili <code>static_key</code>.</p>
+<p>Zadano se koristi <code>tls</code>.</p>
+<p><code>static_key</code> poslužuje jednog partnera bez TLS kontrolnog kanala i bez savršene tajnosti unaprijed (forward secrecy).</p>
+<h3 id="network">network</h3>
+<p>Transportna mreža OpenVPN-a, jedna od <code>udp</code> ili <code>tcp</code>.</p>
+<p>Zadano se koristi <code>udp</code>.</p>
+<p>Po krajnjoj točki poslužuje se samo jedna transportna mreža; za posluživanje i TCP-a i UDP-a
+konfigurirajte dvije krajnje točke s odvojenim podmrežama <code>address</code>.</p>
+<h3 id="remote">remote</h3>
+<p>Fiksna adresa udaljenog partnera za UDP poslužitelj u načinu <code>static_key</code>.</p>
+<p>Obavezno zajedno s <code>remote_port</code> u UDP načinu <code>static_key</code>.</p>
+<h3 id="remote_port">remote_port</h3>
+<p>Fiksni port udaljenog partnera za UDP poslužitelj u načinu <code>static_key</code>.</p>
+<p>Obavezno zajedno s <code>remote</code> u UDP načinu <code>static_key</code>.</p>
+<h3 id="max_clients">max_clients</h3>
+<p>Najveći broj uspostavljenih TLS klijentskih sesija i onih na čekanju.</p>
+<p>Zadano se koristi <code>1024</code>. Najveća vrijednost je <code>16777215</code>.</p>
+<p>U načinu <code>static_key</code> mora biti <code>0</code> ili <code>1</code>.</p>
+<h3 id="address">address</h3>
+<p><strong>Obavezno</strong></p>
+<p>Popis prefiksa adresa poslužitelja OpenVPN.</p>
+<p>Podržani su najviše jedan IPv4 prefiks i jedan IPv6 prefiks.</p>
+<p>Adresa prefiksa dodjeljuje se sučelju poslužitelja. Maskirani prefiks koristi se kao skup adresa klijenata i kao ruta.</p>
+<p>Prve adrese IPv4 i IPv6 prefiksa koriste se kao lokalne adrese krajnje točke.</p>
+<p>U načinu <code>static_key</code> to su lokalni prefiksi tunela, a ne skupovi adresa.</p>
+<h3 id="peer_address">peer_address</h3>
+<p>IPv4 adresa partnera u tunelu.</p>
+<p>Obavezno kada je u načinu <code>static_key</code> konfigurirana IPv4 adresa u <code>address</code>.</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>IPv6 adresa partnera u tunelu.</p>
+<p>Obavezno kada je u načinu <code>static_key</code> konfigurirana IPv6 adresa u <code>address</code>.</p>
+<h3 id="topology">topology</h3>
+<p>Topologija OpenVPN-a koja se šalje klijentima, jedna od <code>subnet</code>, <code>p2p</code> ili <code>net30</code>.</p>
+<p>U načinu TLS zadano se koristi <code>subnet</code>. U načinu <code>static_key</code> zadano se
+koristi <code>p2p</code>.</p>
+<h3 id="duplicate_cn">duplicate_cn</h3>
+<p>Dopušta više aktivnih klijenata s istim uobičajenim nazivom (common name) autentificiranog certifikata ili istim korisničkim imenom.</p>
+<p>Kada je onemogućeno, novo autentificirana sesija zamjenjuje postojeću sesiju s istim identitetom i ponovno koristi njezinu adresu tunela kada je dostupna.</p>
+<p>Zadano je onemogućeno.</p>
+<p>Dostupno samo u načinu TLS.</p>
+<h3 id="users">users</h3>
+<p>Popis korisnika OpenVPN-a s korisničkim imenom i lozinkom.</p>
+<p>Ako je postavljeno, klijenti moraju proći autentifikaciju korisničkim imenom i lozinkom uz svako pravilo za certifikate konfigurirano s <code>tls.verify_client_certificate</code>.</p>
+<p>Dostupno samo u načinu TLS.</p>
+<h3 id="usersusername">users.username</h3>
+<p>Korisničko ime.</p>
+<h3 id="userspassword">users.password</h3>
+<p>Lozinka.</p>
+<h3 id="usersaddress">users.address</h3>
+<aside data-type="info" data-title="Od verzije sing-box 1.15.0"></aside>
+<p>Popis IP prefiksa unutar <a href="#address">address</a> rezerviranih za korisnika.</p>
+<h3 id="static_key">static_key</h3>
+<p>Sadržaj statičkog ključa OpenVPN-a.</p>
+<p>Obavezno u načinu <code>static_key</code>.</p>
+<p>U sukobu s <code>static_key_path</code>.</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>Putanja do statičkog ključa OpenVPN-a.</p>
+<p>Obavezno u načinu <code>static_key</code> kada <code>static_key</code> nije postavljen.</p>
+<p>U sukobu s <code>static_key</code>.</p>
+<h3 id="key_direction">key_direction</h3>
+<p>Smjer statičkog ključa, jedan od <code>server</code> ili <code>client</code>.</p>
+<p>Ako je prazno, ključ se koristi dvosmjerno. Uobičajeno poslužitelj koristi
+<code>server</code>, a partner <code>client</code>.</p>
+<p>Dostupno samo u načinu <code>static_key</code>.</p>
+<h3 id="tls">tls</h3>
+<p>Obavezno u načinu TLS.</p>
+<p>TLS konfiguracija kontrolnog kanala OpenVPN-a.</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>Sadržaj TLS certifikata poslužitelja.</p>
+<p>Obavezno je <code>tls.certificate</code> ili <code>tls.certificate_path</code>.</p>
+<p>U sukobu s <code>tls.certificate_path</code>.</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>Putanja do TLS certifikata poslužitelja.</p>
+<p>Obavezno je <code>tls.certificate</code> ili <code>tls.certificate_path</code>.</p>
+<p>U sukobu s <code>tls.certificate</code>.</p>
+<h3 id="tlskey">tls.key</h3>
+<p>Sadržaj privatnog TLS ključa poslužitelja.</p>
+<p>Obavezno je <code>tls.key</code> ili <code>tls.key_path</code>.</p>
+<p>U sukobu s <code>tls.key_path</code>.</p>
+<h3 id="tlskey_path">tls.key_path</h3>
+<p>Putanja do privatnog TLS ključa poslužitelja.</p>
+<p>Obavezno je <code>tls.key</code> ili <code>tls.key_path</code>.</p>
+<p>U sukobu s <code>tls.key</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Sadržaj TLS CA certifikata koji se koristi za provjeru certifikata klijenata.</p>
+<p>Jedno od <code>tls.client_certificate</code>, <code>tls.client_certificate_path</code> ili <code>tls.peer_fingerprint</code> obavezno je kada je <code>tls.verify_client_certificate</code> postavljen na <code>require</code> ili <code>optional</code>.</p>
+<p>U sukobu s <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Putanja do TLS CA certifikata koji se koristi za provjeru certifikata klijenata.</p>
+<p>Jedno od <code>tls.client_certificate</code>, <code>tls.client_certificate_path</code> ili <code>tls.peer_fingerprint</code> obavezno je kada je <code>tls.verify_client_certificate</code> postavljen na <code>require</code> ili <code>optional</code>.</p>
+<p>U sukobu s <code>tls.client_certificate</code>.</p>
+<h3 id="tlsverify_client_certificate">tls.verify_client_certificate</h3>
+<p>Pravilo za certifikate klijenata OpenVPN-a, jedno od <code>require</code>, <code>optional</code> ili <code>none</code>.</p>
+<p>Zadano se koristi <code>require</code>.</p>
+<p>Ako je postavljeno na <code>optional</code>, certifikat klijenta provjerava se kada je priložen, ali su dopušteni i klijenti bez certifikata.</p>
+<p>Ako je postavljeno na <code>none</code>, certifikati klijenata ne traže se.</p>
+<h3 id="tlsclient_name">tls.client_name</h3>
+<p>Očekivani naziv certifikata klijenta. Onemogućeno ako je prazno.</p>
+<h3 id="tlsclient_name_type">tls.client_name_type</h3>
+<p>Polje certifikata koje se uspoređuje s <code>tls.client_name</code>, jedno od <code>subject</code>, <code>name</code> ili <code>name-prefix</code>.</p>
+<p>Kada je <code>tls.client_name</code> konfiguriran, zadano se koristi <code>name</code>.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Dopušteni SHA-256 otisci krajnjih certifikata klijenata. Provjera samo otiskom može se koristiti bez klijentskog CA.</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>Putanja do popisa opozvanih certifikata koji se koristi za odbijanje opozvanih certifikata klijenata.</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>Obavezne maske upotrebe ključa certifikata klijenta u formatu OpenVPN-a <code>remote-cert-ku</code>.</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>Obavezna proširena upotreba ključa certifikata klijenta. U sukobu s izričito konfiguriranim <code>tls.remote_certificate_tls</code>.</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>Provjera namjene certifikata klijenta, jedna od <code>server</code>, <code>client</code> ili <code>none</code>. Zadano se koristi <code>client</code>.</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>Profil certifikata, jedan od <code>insecure</code>, <code>legacy</code>, <code>preferred</code> ili <code>suiteb</code>.</p>
+<p>Zadano se koristi <code>legacy</code>.</p>
+<p><code>insecure</code> prihvaća lance certifikata potpisane s MD5 i SHA-1 te manje naslijeđene
+ključeve radi kompatibilnosti s partnerima koji se ne mogu mijenjati. Koristite ga samo kada se partner ne može
+nadograditi. <code>legacy</code> prihvaća SHA-1, ali odbija MD5 potpise; <code>preferred</code>
+zahtijeva jače potpise i ključeve.</p>
+<p>Kada je odabran <code>suiteb</code>, popis šifri za TLS 1.2 zadano su paketi Suite B ECDHE-ECDSA AES-GCM ako je <code>tls.cipher</code> prazan, a TLS grupe zadano su <code>secp256r1</code> i <code>secp384r1</code> ako je <code>tls.groups</code> prazan.</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>Zastarjela provjera vrste certifikata Netscape, jedna od <code>server</code> ili <code>client</code>.</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>Najniža verzija TLS-a. Zadano se koristi <code>1.2</code>.</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>Najviša verzija TLS-a. Zadano se koristi najviša podržana verzija.</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>Dvotočkom odvojeni nazivi paketa šifri OpenSSL ili IANA dopuštenih za TLS 1.2 i starije verzije, primjerice <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> ili <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>. Redoslijed na popisu se zanemaruje.</p>
+<p>Ako je prazno, koriste se zadani TLS paketi šifri.</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>Dvotočkom odvojene TLS grupe za razmjenu ključeva. Redoslijed na popisu se zanemaruje.</p>
+<p>Podržane grupe su <code>X25519</code>, <code>X25519MLKEM768</code>, <code>secp256r1</code>, <code>secp384r1</code> i <code>secp521r1</code>, uključujući njihove uobičajene OpenSSL i NIST pseudonime. Nazivi ne razlikuju velika i mala slova.</p>
+<p>Ako je prazno, koriste se zadane TLS grupe.</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>Omatanje kontrolnog kanala OpenVPN-a.</p>
+<p>Ekvivalentno opcijama OpenVPN-a <code>tls-auth</code>, <code>tls-crypt</code> i <code>tls-crypt-v2</code>.</p>
+<p>Zadano je onemogućeno.</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p><strong>Obavezno</strong></p>
+<p>Vrsta omatanja kontrolnog kanala, jedna od <code>tls_auth</code>, <code>tls_crypt</code> ili <code>tls_crypt_v2</code>.</p>
+<p>Za <code>tls_crypt_v2</code> ključ je ključ poslužitelja.</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>Sadržaj ključa za omatanje kontrolnog kanala.</p>
+<p>Obavezno je <code>tls.control_wrap.key</code> ili <code>tls.control_wrap.key_path</code>.</p>
+<p>U sukobu s <code>tls.control_wrap.key_path</code>.</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>Putanja do ključa za omatanje kontrolnog kanala.</p>
+<p>Obavezno je <code>tls.control_wrap.key</code> ili <code>tls.control_wrap.key_path</code>.</p>
+<p>U sukobu s <code>tls.control_wrap.key</code>.</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p>Smjer ključa OpenVPN-a <code>tls-auth</code>, jedan od <code>server</code> ili <code>client</code>.</p>
+<p>Dostupno samo kada je <code>tls.control_wrap.type</code> postavljen na <code>tls_auth</code>.</p>
+<p><code>server</code> odgovara smjeru ključa OpenVPN-a <code>0</code>, a <code>client</code> odgovara <code>1</code>; prema konvenciji poslužitelji koriste <code>0</code>, a klijenti <code>1</code>.</p>
+<p>Ako je prazno, ključ se koristi dvosmjerno, što odgovara izostavljenom <code>key-direction</code> na oba partnera.</p>
+<h3 id="tlscontrol_wrapforce_cookie">tls.control_wrap.force_cookie</h3>
+<p>Zahtijeva da klijenti <code>tls-crypt-v2</code> preko UDP-a podržavaju kolačiće sesije bez stanja.</p>
+<p>Dostupno samo kada je <code>tls.control_wrap.type</code> postavljen na <code>tls_crypt_v2</code>. Kada je onemogućeno,
+klijenti bez podrške za kolačiće prihvaćaju se prema uzvodnom ponašanju <code>allow-noncookie</code>.</p>
+<p>Zadano je onemogućeno.</p>
+<h3 id="cipher">cipher</h3>
+<p>Šifra podatkovnog kanala koja se koristi u načinu <code>static_key</code>.</p>
+<p>Ako je prazno, koristi se uzvodna zadana šifra za statički ključ <code>BF-CBC</code>. Podržane
+šifre za statički ključ su obitelji AES-CBC, ARIA-CBC, Camellia-CBC, DES-CBC,
+Blowfish-CBC i CAST5-CBC, <code>SEED-CBC</code>, <code>SM4-CBC</code> i <code>NONE</code>.</p>
+<p>Dostupno samo u načinu <code>static_key</code>.</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>Dopuštene šifre podatkovnog kanala OpenVPN-a.</p>
+<p>Zadano se koriste <code>AES-256-GCM</code>, <code>AES-128-GCM</code> i <code>CHACHA20-POLY1305</code>.</p>
+<p>Obitelj AES-GCM uključuje <code>AES-192-GCM</code>. Zadržane šifre uključuju oblike CBC,
+CFB i OFB za AES, ARIA, Camellia, DES, Blowfish i CAST5, oblike CBC,
+CFB i OFB za SEED i SM4 te <code>NONE</code>. CFB i OFB dostupni su samo
+u načinu TLS.</p>
+<p>Dostupno samo u načinu TLS.</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>Šifra podatkovnog kanala OpenVPN-a za naslijeđene klijente koji ne podržavaju pregovaranje o šifri.</p>
+<p>Ekvivalentno opciji OpenVPN-a <code>data-ciphers-fallback</code>.</p>
+<p>Zadano je onemogućeno.</p>
+<p>Dostupno samo u načinu TLS.</p>
+<h3 id="auth">auth</h3>
+<p>Sažetak za autentifikaciju podatkovnog kanala OpenVPN-a.</p>
+<p>Zadano se koristi <code>SHA1</code>. Primjenjuje se samo na podatkovne šifre koje nisu AEAD i na <code>tls_auth</code>.</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>Najveća veličina enkapsuliranog paketa koja se koristi za ograničavanje TCP MSS-a. Uzvodni zadani izračun koristi <code>1492</code> uz zadani MTU.</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>Onemogućuje ograničavanje MSS-a, uključujući zadano ograničenje.</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>Način izračuna za izričit <code>mss_fix</code>, jedan od <code>mtu</code> ili <code>fixed</code>. Zahtijeva <code>mss_fix</code>.</p>
+<h3 id="replay_window">replay_window</h3>
+<p>Veličina prozora zaštite od ponavljanja za UDP podatkovni kanal. Zadano se koristi <code>64</code>.</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>Trajanje UDP prozora zaštite od ponavljanja. Zadano se koristi <code>15s</code>. Vrijednost mora biti u cijelim sekundama.</p>
+<h3 id="push">push</h3>
+<p>Opcije koje se šalju klijentima.</p>
+<h3 id="pushroutes">push.routes</h3>
+<p>Rute koje se šalju klijentima.</p>
+<p>IPv4 i IPv6 prefiksi mogu se kombinirati.</p>
+<h3 id="pushdns">push.dns</h3>
+<p>Adrese DNS poslužitelja koje se šalju klijentima.</p>
+<p>Koristi naslijeđeni <code>dhcp-option DNS</code>/<code>DNS6</code>. Poslana moderna grupa DNS poslužitelja nadjačava ove adrese na kompatibilnim klijentima.</p>
+<h3 id="pushdns_servers">push.dns_servers</h3>
+<p>Moderne grupe DNS poslužitelja OpenVPN-a koje se šalju. Svaki unos sadrži <code>priority</code>, <code>addresses</code> te neobavezne <code>resolve_domains</code>, <code>dnssec</code>, <code>transport</code> i <code>sni</code>.</p>
+<p>Adrese prihvaćaju IP adresu ili <code>IP:port</code> (IPv6 portovi koriste <code>[IPv6]:port</code>). <code>transport</code> je jedan od <code>plain</code>, <code>dot</code> ili <code>doh</code>; <code>dnssec</code> je jedan od <code>yes</code>, <code>optional</code> ili <code>no</code>. Klijenti OpenVPN-a primjenjuju samo grupu s najnižim brojem prioriteta.</p>
+<h3 id="pushsearch_domains">push.search_domains</h3>
+<p>Moderne domene pretraživanja OpenVPN-a koje se šalju.</p>
+<h3 id="pushdhcp_options">push.dhcp_options</h3>
+<p>Dodatne naslijeđene vrijednosti <code>dhcp-option</code> koje se šalju, bez prefiksa <code>dhcp-option</code>.</p>
+<h3 id="pushredirect_gateway">push.redirect_gateway</h3>
+<p>Šalje klijentima <code>redirect-gateway</code>, čime se promet klijenata usmjerava kroz VPN prema <code>push.redirect_gateway_flags</code>.</p>
+<p>Kada je <code>push.redirect_gateway_flags</code> prazan, zadano se koristi <code>def1</code>.</p>
+<h3 id="pushredirect_gateway_flags">push.redirect_gateway_flags</h3>
+<p>Zastavice OpenVPN-a <code>redirect-gateway</code> koje se šalju klijentima.</p>
+<p>Dostupno samo kada je <code>push.redirect_gateway</code> omogućen.</p>
+<p>Zadano se koristi <code>def1</code>.</p>
+<h3 id="pushblock_outside_dns">push.block_outside_dns</h3>
+<p>Šalje klijentima <code>block-outside-dns</code>, čime se na klijentima sustava Windows blokiraju DNS upiti izvan VPN-a.</p>
+<h3 id="pushping_interval">push.ping_interval</h3>
+<p>Interval OpenVPN-a <code>ping</code> koji se šalje klijentima.</p>
+<p>Kada interval protekne bez slanja paketa, klijent šalje ping podatkovnog kanala poslužitelju.</p>
+<p>Vrijednost mora biti u cijelim sekundama.</p>
+<p>Zadano je onemogućeno.</p>
+<h3 id="pushping_restart">push.ping_restart</h3>
+<p>Vremensko ograničenje OpenVPN-a <code>ping-restart</code> koje se šalje klijentima.</p>
+<p>Kada vremensko ograničenje protekne bez primljenog paketa, klijent se ponovno povezuje s poslužiteljem.</p>
+<p>Vrijednost mora biti u cijelim sekundama.</p>
+<p>Zadano je onemogućeno.</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>Interval nakon kojeg poslužitelj šalje ping podatkovnog kanala kada klijentu nije poslan nijedan paket.</p>
+<p>Ova se vrijednost primjenjuje na poslužitelj. Za konfiguraciju klijenata koristite <code>push.ping_interval</code>.</p>
+<p>Vrijednost mora biti u cijelim sekundama.</p>
+<p>Zadano je onemogućeno.</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>Vrijeme bez primljenog paketa nakon kojeg poslužitelj zatvara sesiju klijenta.</p>
+<p>Ova se vrijednost primjenjuje na poslužitelj. Za konfiguraciju klijenata koristite <code>push.ping_restart</code>.</p>
+<p>Vrijednost mora biti u cijelim sekundama.</p>
+<p>Zadano je onemogućeno.</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>Interval ponovnog TLS pregovaranja OpenVPN-a.</p>
+<p>Ako je prazno, koristi se zadana vrijednost OpenVPN-a <code>1h</code>.</p>
+<p>Dostupno samo u načinu TLS.</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>Onemogućuje vremenski uvjetovano ponovno TLS pregovaranje, uključujući zadani interval.</p>
+<p>Dostupno samo u načinu TLS.</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>Ponovno pregovara ključeve podatkovnog kanala nakon ovoliko bajtova. <code>0</code> koristi zadanu vrijednost OpenVPN-a ovisnu o šifri.</p>
+<p>Dostupno samo u načinu TLS.</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>Ponovno pregovara ključeve podatkovnog kanala nakon ovoliko paketa. <code>0</code> koristi zadanu vrijednost OpenVPN-a ovisnu o šifri.</p>
+<p>Dostupno samo u načinu TLS.</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>Najdulje dopušteno vrijeme za početno TLS rukovanje i svako ponovno TLS pregovaranje.</p>
+<p>Zadano se koristi <code>1m</code>.</p>
+<p>Dostupno samo u načinu TLS.</p>
+<h2 id="udp-nat-fields">Polja za UDP NAT</h2>
+<p>Ova polja konfiguriraju UDP sesije za promet kroz sučelje OpenVPN.</p>
+<p>Pojedinosti potražite u <a href="/hr/docs/configuration/shared/udp-nat/">Polja za UDP NAT</a>.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"hr","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Poslužitelj OpenVPN","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-server","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"hr","slug":["configuration","endpoint","openvpn-server"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"hr","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"hr","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Poslužitelj OpenVPN · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/hr/docs/configuration/endpoint/openvpn-server/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,267 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T4f28,<aside data-type="info" data-title="sing-box 1.13.0-ലെ മാറ്റങ്ങൾ">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+<li>⚠️ <a href="#reject">reject</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0-ലെ മാറ്റങ്ങൾ">
+<ul>
+<li>➕ <a href="#disable_optimistic_cache">resolve.disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">resolve.timeout</a></li>
+<li>➕ <a href="#tls_spoof">tls_spoof</a></li>
+<li>➕ <a href="#tls_spoof_method">tls_spoof_method</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0-ലെ മാറ്റങ്ങൾ">
+<ul>
+<li>➕ <a href="#tls_fragment">tls_fragment</a></li>
+<li>➕ <a href="#tls_fragment_fallback_delay">tls_fragment_fallback_delay</a></li>
+<li>➕ <a href="#tls_record_fragment">tls_record_fragment</a></li>
+<li>➕ <a href="#disable_cache">resolve.disable_cache</a></li>
+<li>➕ <a href="#rewrite_ttl">resolve.rewrite_ttl</a></li>
+<li>➕ <a href="#client_subnet">resolve.client_subnet</a></li>
+</ul>
+</aside>
+<h2 id="final-actions">അന്തിമ പ്രവർത്തനങ്ങൾ</h2>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;, // ഡിഫോൾട്ട്
+  &quot;outbound&quot;: &quot;&quot;,
+ 
+  ... // route-options ഫീൽഡുകൾ
+}
+</code></pre>
+<p><code>route</code> എന്നത് നിർദ്ദിഷ്ട ഔട്ട്‌ബൗണ്ടിലേക്ക് കണക്ഷൻ റൂട്ട് ചെയ്യുന്ന ക്ലാസിക് നിയമ സ്വഭാവം പിന്തുടരുന്നു.</p>
+<h4 id="outbound">outbound</h4>
+<p><strong>ആവശ്യമാണ്</strong></p>
+<p>ലക്ഷ്യ ഔട്ട്‌ബൗണ്ടിന്റെ ടാഗ്.</p>
+<h4 id="route-options-fields">route-options ഫീൽഡുകൾ</h4>
+<p>താഴെയുള്ള <code>route-options</code> ഫീൽഡുകൾ കാണുക.</p>
+<h3 id="bypass">bypass</h3>
+<aside data-type="info" data-title="">
+<p><code>auto_redirect</code> പ്രവർത്തനക്ഷമമാക്കിയ Linux-ൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;bypass&quot;,
+  &quot;outbound&quot;: &quot;&quot;,
+
+  ... // route-options ഫീൽഡുകൾ
+}
+</code></pre>
+<p>പ്രീ-മാച്ചിലെ auto redirect കണക്ഷനുകൾക്കായി <code>bypass</code> കേർണൽ തലത്തിൽ sing-box ബൈപാസ് ചെയ്യുന്നു.</p>
+<p>auto-redirect അല്ലാത്ത കണക്ഷനുകൾക്കും ഇതിനകം സ്ഥാപിച്ച കണക്ഷനുകൾക്കും, <code>outbound</code> വ്യക്തമാക്കിയിട്ടുണ്ടെങ്കിൽ സ്വഭാവം <code>route</code>-ന് സമാനമാണ്; അല്ലാത്തപക്ഷം നിയമം ഒഴിവാക്കപ്പെടും.</p>
+<h4 id="outbound-1">outbound</h4>
+<p>ലക്ഷ്യ ഔട്ട്‌ബൗണ്ടിന്റെ ടാഗ്.</p>
+<p>വ്യക്തമാക്കിയിട്ടില്ലെങ്കിൽ, auto redirect-ൽ നിന്നുള്ള <a href="/ml/docs/configuration/shared/pre-match/">പ്രീ-മാച്ചിൽ</a> മാത്രമേ നിയമം പൊരുത്തപ്പെടൂ, മറ്റ് സന്ദർഭങ്ങളിൽ ഒഴിവാക്കപ്പെടും.</p>
+<h4 id="route-options-fields-1">route-options ഫീൽഡുകൾ</h4>
+<p>താഴെയുള്ള <code>route-options</code> ഫീൽഡുകൾ കാണുക.</p>
+<h3 id="reject">reject</h3>
+<aside data-type="info" data-title="sing-box 1.13.0-ലെ മാറ്റങ്ങൾ">
+<p><code>reject</code> പ്രവർത്തനം ഉപയോഗിച്ച് നിങ്ങൾക്ക് ICMP echo (ping) അഭ്യർത്ഥനകൾ നിരസിക്കാം (അല്ലെങ്കിൽ നേരിട്ട് മറുപടി നൽകാം).</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;default&quot;, // ഡിഫോൾട്ട്
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code> കണക്ഷനുകൾ നിരസിക്കുന്നു.</p>
+<p><code>sniff</code> പ്രവർത്തനം ഇതുവരെ നടത്തിയിട്ടില്ലെങ്കിൽ tun കണക്ഷനുകൾ നിരസിക്കാൻ നിർദ്ദിഷ്ട രീതി ഉപയോഗിക്കുന്നു.</p>
+<p>tun അല്ലാത്ത കണക്ഷനുകളും ഇതിനകം സ്ഥാപിച്ച കണക്ഷനുകളും വെറുതെ അടയ്ക്കും.</p>
+<h4 id="method">method</h4>
+<p>TCP, UDP കണക്ഷനുകൾക്കായി:</p>
+<ul>
+<li><code>default</code>: TCP കണക്ഷനുകൾക്ക് TCP RST-ഉം UDP പാക്കറ്റുകൾക്ക് ICMP port unreachable-ഉം ഉപയോഗിച്ച് മറുപടി നൽകുക.</li>
+<li><code>drop</code>: പാക്കറ്റുകൾ ഉപേക്ഷിക്കുക.</li>
+</ul>
+<p>ICMP echo അഭ്യർത്ഥനകൾക്കായി:</p>
+<ul>
+<li><code>default</code>: ICMP host unreachable ഉപയോഗിച്ച് മറുപടി നൽകുക.</li>
+<li><code>drop</code>: പാക്കറ്റുകൾ ഉപേക്ഷിക്കുക.</li>
+<li><code>reply</code>: ICMP echo reply ഉപയോഗിച്ച് മറുപടി നൽകുക.</li>
+</ul>
+<h4 id="no_drop">no_drop</h4>
+<p>പ്രവർത്തനക്ഷമമാക്കിയിട്ടില്ലെങ്കിൽ, 30 സെക്കൻഡിനുള്ളിൽ 50 ട്രിഗറുകൾക്ക് ശേഷം <code>method</code> താൽക്കാലികമായി <code>drop</code> ആയി മാറ്റി എഴുതും.</p>
+<p><code>method</code> എന്നത് drop ആയി സജ്ജീകരിക്കുമ്പോൾ ലഭ്യമല്ല.</p>
+<h3 id="hijack-dns">hijack-dns</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;hijack-dns&quot;
+}
+</code></pre>
+<p><code>hijack-dns</code> DNS അഭ്യർത്ഥനകളെ sing-box DNS മൊഡ്യൂളിലേക്ക് ഹൈജാക്ക് ചെയ്യുന്നു.</p>
+<h2 id="non-final-actions">അന്തിമമല്ലാത്ത പ്രവർത്തനങ്ങൾ</h2>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;override_address&quot;: &quot;&quot;,
+  &quot;override_port&quot;: 0,
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;fallback_delay&quot;: &quot;&quot;,
+  &quot;udp_disable_domain_unmapping&quot;: false,
+  &quot;udp_connect&quot;: false,
+  &quot;udp_timeout&quot;: &quot;&quot;,
+  &quot;tls_fragment&quot;: false,
+  &quot;tls_fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;tls_record_fragment&quot;: false,
+  &quot;tls_spoof&quot;: &quot;&quot;,
+  &quot;tls_spoof_method&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>route-options</code> റൂട്ടിംഗിനായി ഓപ്ഷനുകൾ സജ്ജീകരിക്കുന്നു.</p>
+<h4 id="override_address">override_address</h4>
+<p>കണക്ഷൻ ലക്ഷ്യസ്ഥാന വിലാസം ഓവർറൈഡ് ചെയ്യുക.</p>
+<h4 id="override_port">override_port</h4>
+<p>കണക്ഷൻ ലക്ഷ്യസ്ഥാന പോർട്ട് ഓവർറൈഡ് ചെയ്യുക.</p>
+<h4 id="network_strategy">network_strategy</h4>
+<p>വിശദാംശങ്ങൾക്ക് <a href="/ml/docs/configuration/shared/dial/#network_strategy">ഡയൽ ഫീൽഡുകൾ</a> കാണുക.</p>
+<p><code>outbound.bind_interface</code>, <code>outbound.inet4_bind_address</code>, <code>outbound.inet6_bind_address</code> എന്നിവ സജ്ജീകരിക്കാത്ത direct ഔട്ട്‌ബൗണ്ട് ആണെങ്കിൽ മാത്രമേ ബാധകമാകൂ.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<p>വിശദാംശങ്ങൾക്ക് <a href="/ml/docs/configuration/shared/dial/#fallback_delay">ഡയൽ ഫീൽഡുകൾ</a> കാണുക.</p>
+<h4 id="udp_disable_domain_unmapping">udp_disable_domain_unmapping</h4>
+<p>പ്രവർത്തനക്ഷമമാക്കിയാൽ, ഒരു ഡൊമെയ്നിലേക്ക് അയച്ച UDP പ്രോക്സി അഭ്യർത്ഥനകൾക്ക്, മാപ്പ് ചെയ്ത ഡൊമെയ്നിന് പകരം യഥാർത്ഥ പാക്കറ്റ് വിലാസം പ്രതികരണത്തിൽ അയയ്ക്കും.</p>
+<p>Surge പോലെ ഡൊമെയ്ൻ വിലാസങ്ങളുള്ള UDP പാക്കറ്റുകൾ സ്വീകരിക്കുന്നതിനെ പിന്തുണയ്ക്കാത്ത ക്ലയന്റുകളുമായുള്ള അനുയോജ്യതയ്ക്കാണ് ഈ ഓപ്ഷൻ ഉപയോഗിക്കുന്നത്.</p>
+<h4 id="udp_connect">udp_connect</h4>
+<p>പ്രവർത്തനക്ഷമമാക്കിയാൽ, ലിസൺ ചെയ്യുന്നതിന് പകരം UDP കണക്ഷൻ ലക്ഷ്യസ്ഥാനത്തേക്ക് കണക്റ്റ് ചെയ്യാൻ ശ്രമിക്കുന്നു.</p>
+<h4 id="udp_timeout">udp_timeout</h4>
+<p>UDP കണക്ഷനുകൾക്കുള്ള ടൈംഔട്ട്.</p>
+<p>ഇൻബൗണ്ടുകളിലെ UDP ടൈംഔട്ടിനേക്കാൾ വലിയ മൂല്യം സജ്ജീകരിച്ചാൽ ഫലമുണ്ടാകില്ല.</p>
+<p>പ്രോട്ടോക്കോൾ സ്നിഫ് ചെയ്ത കണക്ഷനുകൾക്കുള്ള ഡിഫോൾട്ട് മൂല്യം:</p>
+<table>
+<thead>
+<tr><th>ടൈംഔട്ട്</th><th>പ്രോട്ടോക്കോൾ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>10s</code></td><td><code>dns</code>, <code>ntp</code>, <code>stun</code></td></tr>
+<tr><td><code>30s</code></td><td><code>quic</code>, <code>dtls</code></td></tr>
+</tbody>
+</table>
+<p>പ്രോട്ടോക്കോൾ ഒന്നും സ്നിഫ് ചെയ്തിട്ടില്ലെങ്കിൽ, താഴെ പറയുന്ന പോർട്ടുകൾ ഡിഫോൾട്ടായി പ്രോട്ടോക്കോളുകളായി തിരിച്ചറിയപ്പെടും:</p>
+<table>
+<thead>
+<tr><th>പോർട്ട്</th><th>പ്രോട്ടോക്കോൾ</th></tr>
+</thead>
+<tbody>
+<tr><td>53</td><td><code>dns</code></td></tr>
+<tr><td>123</td><td><code>ntp</code></td></tr>
+<tr><td>443</td><td><code>quic</code></td></tr>
+<tr><td>3478</td><td><code>stun</code></td></tr>
+</tbody>
+</table>
+<h4 id="tls_fragment">tls_fragment</h4>
+<p>ഫയർവാളുകൾ മറികടക്കാൻ TLS ഹാൻഡ്‌ഷെയ്ക്കുകൾ ഫ്രാഗ്മെന്റ് ചെയ്യുക.</p>
+<p>ഈ സവിശേഷത <strong>പ്ലെയിൻടെക്സ്റ്റ് പാക്കറ്റ് പൊരുത്തപ്പെടുത്തൽ</strong> അടിസ്ഥാനമാക്കിയുള്ള ലളിതമായ ഫയർവാളുകൾ മറികടക്കാൻ ഉദ്ദേശിച്ചുള്ളതാണ്, യഥാർത്ഥ സെൻസർഷിപ്പ് മറികടക്കാൻ ഉപയോഗിക്കരുത്.</p>
+<p>മോശം പ്രകടനം കാരണം, ആദ്യം <code>tls_record_fragment</code> ശ്രമിക്കുക, ബ്ലോക്ക് ചെയ്യപ്പെട്ടതായി അറിയപ്പെടുന്ന സെർവർ നാമങ്ങൾക്ക് മാത്രം ബാധകമാക്കുക.</p>
+<p>Linux, Apple പ്ലാറ്റ്‌ഫോമുകൾ, (അഡ്മിനിസ്ട്രേറ്റർ അനുമതികൾ ആവശ്യമാണ്) Windows എന്നിവയിൽ കാത്തിരിപ്പ് സമയം സ്വയമേവ കണ്ടെത്താനാകും. അല്ലാത്തപക്ഷം, അത് <code>tls_fragment_fallback_delay</code> വ്യക്തമാക്കിയ നിശ്ചിത സമയം കാത്തിരിക്കുന്നതിലേക്ക് ഫോൾബാക്ക് ആകും.</p>
+<p>കൂടാതെ, യഥാർത്ഥ കാത്തിരിപ്പ് സമയം 20ms-ൽ കുറവാണെങ്കിൽ, ലക്ഷ്യം ലോക്കൽ ആണെന്നോ സുതാര്യ പ്രോക്സിക്ക് പിന്നിലാണെന്നോ കണക്കാക്കുന്നതിനാൽ അതും നിശ്ചിത സമയം കാത്തിരിക്കുന്നതിലേക്ക് ഫോൾബാക്ക് ആകും.</p>
+<h4 id="tls_fragment_fallback_delay">tls_fragment_fallback_delay</h4>
+<p>TLS സെഗ്മെന്റേഷന് കാത്തിരിപ്പ് സമയം സ്വയമേവ നിർണ്ണയിക്കാൻ കഴിയാതെ വരുമ്പോൾ ഉപയോഗിക്കുന്ന ഫോൾബാക്ക് മൂല്യം.</p>
+<p>ഡിഫോൾട്ടായി <code>500ms</code> ഉപയോഗിക്കുന്നു.</p>
+<h4 id="tls_record_fragment">tls_record_fragment</h4>
+<p>ഫയർവാളുകൾ മറികടക്കാൻ TLS ഹാൻഡ്‌ഷെയ്ക്കിനെ ഒന്നിലധികം TLS റെക്കോർഡുകളായി ഫ്രാഗ്മെന്റ് ചെയ്യുക.</p>
+<h4 id="tls_spoof">tls_spoof</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 മുതൽ"></aside>
+<aside data-type="info" data-title="">
+<p>Linux, macOS, Windows എന്നിവയിൽ മാത്രം പിന്തുണയ്ക്കുന്നു, കൂടാതെ പ്രത്യേക അനുമതികൾ ആവശ്യമാണ്.</p>
+</aside>
+<p>നിർദ്ദിഷ്ട ഹോസ്റ്റ്നെയിമുകൾ അനുവദിക്കുന്ന SNI-ഫിൽട്ടറിംഗ് മിഡിൽബോക്സുകളെ കബളിപ്പിക്കാൻ, യഥാർത്ഥമായതിന് മുമ്പ് ഈ SNI വഹിക്കുന്ന ഒരു വ്യാജ TLS ClientHello ഇൻജക്റ്റ് ചെയ്യുക.</p>
+<p>വിശദാംശങ്ങൾക്കും ആവശ്യമായ അനുമതികൾക്കുമായി ഔട്ട്‌ബൗണ്ട് TLS <a href="/ml/docs/configuration/shared/tls/#spoof"><code>spoof</code></a> കാണുക.</p>
+<h4 id="tls_spoof_method">tls_spoof_method</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 മുതൽ"></aside>
+<p>യഥാർത്ഥ സെർവർ വ്യാജ സെഗ്മെന്റ് എങ്ങനെ നിരസിക്കുന്നു. സ്വീകാര്യമായ മൂല്യങ്ങളുടെയും പ്ലാറ്റ്‌ഫോം കുറിപ്പുകളുടെയും പൂർണ്ണ പട്ടികയ്ക്കായി ഔട്ട്‌ബൗണ്ട് TLS <a href="/ml/docs/configuration/shared/tls/#spoof_method"><code>spoof_method</code></a> കാണുക.</p>
+<h3 id="sniff">sniff</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;sniff&quot;,
+  &quot;sniffer&quot;: [],
+  &quot;timeout&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>sniff</code> കണക്ഷനുകളിൽ പ്രോട്ടോക്കോൾ സ്നിഫിംഗ് നടത്തുന്നു.</p>
+<h4 id="sniffer">sniffer</h4>
+<p>പ്രവർത്തനക്ഷമമാക്കിയ സ്നിഫറുകൾ.</p>
+<p>ഡിഫോൾട്ടായി എല്ലാ സ്നിഫറുകളും പ്രവർത്തനക്ഷമമാണ്.</p>
+<p>ലഭ്യമായ പ്രോട്ടോക്കോൾ മൂല്യങ്ങൾ <a href="/ml/docs/configuration/route/sniff/">പ്രോട്ടോക്കോൾ സ്നിഫ്</a>-ൽ കാണാം.</p>
+<h4 id="timeout">timeout</h4>
+<p>സ്നിഫിംഗിനുള്ള ടൈംഔട്ട്.</p>
+<p>ഡിഫോൾട്ടായി <code>300ms</code> ഉപയോഗിക്കുന്നു.</p>
+<h3 id="resolve">resolve</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;resolve&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null
+}
+</code></pre>
+<p><code>resolve</code> അഭ്യർത്ഥനയുടെ ലക്ഷ്യസ്ഥാനം ഡൊമെയ്നിൽ നിന്ന് IP വിലാസങ്ങളിലേക്ക് റിസോൾവ് ചെയ്യുന്നു.</p>
+<h4 id="server">server</h4>
+<p>DNS റൂട്ടിംഗിലൂടെ തിരഞ്ഞെടുക്കുന്നതിന് പകരം ഉപയോഗിക്കേണ്ട DNS സെർവർ ടാഗ് വ്യക്തമാക്കുന്നു.</p>
+<h4 id="strategy">strategy</h4>
+<p>DNS റെസല്യൂഷൻ തന്ത്രം, ലഭ്യമായ മൂല്യങ്ങൾ: <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>.</p>
+<p>ഡിഫോൾട്ടായി <code>dns.strategy</code> ഉപയോഗിക്കുന്നു.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>ഈ അന്വേഷണത്തിൽ കാഷെയും കാഷെ സംരക്ഷിക്കലും പ്രവർത്തനരഹിതമാക്കുക.</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 മുതൽ"></aside>
+<p>ഈ അന്വേഷണത്തിൽ ഒപ്റ്റിമിസ്റ്റിക് DNS കാഷിംഗ് പ്രവർത്തനരഹിതമാക്കുക.</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>DNS പ്രതികരണങ്ങളിലെ TTL മാറ്റി എഴുതുക.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 മുതൽ"></aside>
+<p>ഈ ലുക്കപ്പിനുള്ള DNS അന്വേഷണ ടൈംഔട്ട് ഓവർറൈഡ് ചെയ്യുക.</p>
+<p><code>dns.timeout</code> ഓവർറൈഡ് ചെയ്യും.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>ഡിഫോൾട്ടായി എല്ലാ അന്വേഷണത്തിലും നിർദ്ദിഷ്ട IP പ്രിഫിക്സുള്ള ഒരു <code>edns0-subnet</code> OPT എക്സ്ട്രാ റെക്കോർഡ് ചേർക്കുക.</p>
+<p>മൂല്യം പ്രിഫിക്സിന് പകരം ഒരു IP വിലാസമാണെങ്കിൽ, <code>/32</code> അല്ലെങ്കിൽ <code>/128</code> സ്വയമേവ ചേർക്കപ്പെടും.</p>
+<p><code>dns.client_subnet</code> ഓവർറൈഡ് ചെയ്യും.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ml","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"നിയമ പ്രവർത്തനം","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/route/rule_action","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ml","slug":["configuration","route","rule_action"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ml","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ml","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"നിയമ പ്രവർത്തനം · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ml/docs/configuration/route/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

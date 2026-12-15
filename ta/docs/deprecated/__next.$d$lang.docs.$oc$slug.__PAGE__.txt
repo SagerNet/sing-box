@@ -1,0 +1,139 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T4c36,<h2 id="1150">1.15.0</h2>
+<h4 id="tun-stack-option">TUN <code>stack</code> விருப்பம்</h4>
+<p>TUN <code>stack</code> விருப்பம் வழக்கொழிந்தது, sing-box 1.17.0 இல் அகற்றப்படும்.</p>
+<p>1.15.0 முதல், sing-tun தனது சொந்த TCP/IP அடுக்கைப் பயன்படுத்துகிறது; இது உச்ச செயல்திறன், ஆற்றல் திறன் மற்றும் நினைவகப் பயன்பாடு ஆகியவற்றில் முந்தைய அனைத்துச் செயலாக்கங்களையும் விடக் கணிசமான மேம்பாடுகளைக் கொண்டுள்ளது. இதைப் பயன்படுத்த <code>stack</code> விருப்பத்தை அகற்றவும்; <a href="/ta/docs/migration/#migrate-tun-stack">இடம்பெயர்வு</a> ஐப் பார்க்கவும்.</p>
+<p><code>with_gvisor</code> <a href="/ta/docs/installation/build-from-source/#build-tags">உருவாக்கக் குறிச்சொல்</a> இனி இயல்புநிலையாக சேர்க்கப்படாது; இது இல்லாமல் <code>gvisor</code> அல்லது <code>mixed</code> ஐ உள்ளமைப்பது வழக்கொழிதல் எச்சரிக்கையைத் தூண்டி sing-tun இன் சொந்த TCP/IP அடுக்கிற்குத் திரும்பும்.</p>
+<h4 id="numeric-fallback_delay-in-route-rule-actions">ரூட்டிங் விதிச் செயல்களில் எண் வடிவ <code>fallback_delay</code></h4>
+<p>ரூட்டிங் விதிச் செயல்களில் எண் வடிவ <code>fallback_delay</code> வழக்கொழிந்தது; இதற்குப் பதிலாக கால அளவுச் சரத்தை (எடுத்துக்காட்டாக <code>&quot;300ms&quot;</code>) பயன்படுத்தவும்.</p>
+<p>பழைய வடிவம் sing-box 1.17.0 இல் அகற்றப்படும்.</p>
+<h2 id="11410">1.14.10</h2>
+<h4 id="ccm-மற்றும்-ocm-சேவைகள்">CCM மற்றும் OCM சேவைகள்</h4>
+<p>CCM மற்றும் OCM சேவைகள் sing-box 1.14.10 இல் அகற்றப்பட்டன.</p>
+<p>இந்தப் பயன்பாட்டிற்கு எந்த மதிப்பும் இல்லை; இதற்குப் பதிலாக ADE ஐப் பயன்படுத்தவும். இரண்டு சேவைகளும் நீண்ட காலமாகச் சரியாகச் செயல்பட முடியவில்லை மேலும் ஆபத்துகளைக் கொண்டுள்ளன.</p>
+<h2 id="1140">1.14.0</h2>
+<h4 id="legacy-download_detour-remote-rule-set-option">பழைய <code>download_detour</code> தொலை விதித் தொகுப்பு விருப்பம்</h4>
+<p>பழைய <code>download_detour</code> தொலை விதித் தொகுப்பு விருப்பம் வழக்கொழிந்தது; இதற்குப் பதிலாக <code>http_client</code> ஐப் பயன்படுத்தவும்.</p>
+<p>பழைய புலம் sing-box 1.16.0 இல் அகற்றப்படும்.</p>
+<h4 id="implicit-default-http-client">மறைமுக இயல்புநிலை HTTP கிளையன்ட்</h4>
+<p>தொலை விதித் தொகுப்புகளுக்கு இயல்புநிலை வெளிச்செல்லும் இணைப்பைப் பயன்படுத்தும் மறைமுக இயல்புநிலை HTTP கிளையன்ட் வழக்கொழிந்தது. <code>http_clients</code> மற்றும் <code>route.default_http_client</code> ஆகியவற்றை வெளிப்படையாக உள்ளமைக்கவும்.</p>
+<p>பழைய நடத்தை sing-box 1.16.0 இல் அகற்றப்படும்.</p>
+<h4 id="inline-acme-options-in-tls">TLS இல் உள்ளமைந்த ACME விருப்பங்கள்</h4>
+<p>உள்ளமைந்த ACME விருப்பங்கள் (<code>tls.acme</code>) வழக்கொழிந்தன, இவற்றை ACME சான்றிதழ் வழங்குநரால் மாற்றலாம்; <a href="/ta/docs/migration/#migrate-inline-acme-to-certificate-provider">இடம்பெயர்வு</a> ஐப் பார்க்கவும்.</p>
+<p>பழைய புலங்கள் sing-box 1.16.0 இல் அகற்றப்படும்.</p>
+<h4 id="legacy-strategy-dns-rule-action-option">பழைய <code>strategy</code> DNS விதிச் செயல் விருப்பம்</h4>
+<p>பழைய <code>strategy</code> DNS விதிச் செயல் விருப்பம் வழக்கொழிந்தது.</p>
+<p>பழைய புலங்கள் sing-box 1.16.0 இல் அகற்றப்படும்.</p>
+<h4 id="legacy-rule_set_ip_cidr_accept_empty-dns-rule-item">பழைய <code>rule_set_ip_cidr_accept_empty</code> DNS விதி உருப்படி</h4>
+<p>பழைய <code>rule_set_ip_cidr_accept_empty</code> DNS விதி உருப்படி வழக்கொழிந்தது; <a href="/ta/docs/migration/#migrate-address-filter-fields-to-response-matching">இடம்பெயர்வு</a> ஐப் பார்க்கவும்.</p>
+<p>பழைய புலங்கள் sing-box 1.16.0 இல் அகற்றப்படும்.</p>
+<h4 id="independent_cache-dns-option"><code>independent_cache</code> DNS விருப்பம்</h4>
+<p><code>independent_cache</code> DNS விருப்பம் வழக்கொழிந்தது; <a href="/ta/docs/migration/#migrate-independent-dns-cache">இடம்பெயர்வு</a> ஐப் பார்க்கவும்.</p>
+<p>பழைய புலங்கள் sing-box 1.16.0 இல் அகற்றப்படும்.</p>
+<h4 id="store_rdrc-cache-file-option"><code>store_rdrc</code> தற்காலிகச் சேமிப்பு கோப்பு விருப்பம்</h4>
+<p><code>store_rdrc</code> தற்காலிகச் சேமிப்பு கோப்பு விருப்பம் வழக்கொழிந்தது; <a href="/ta/docs/migration/#migrate-store_rdrc">இடம்பெயர்வு</a> ஐப் பார்க்கவும்.</p>
+<p>பழைய புலங்கள் sing-box 1.16.0 இல் அகற்றப்படும்.</p>
+<h4 id="legacy-address-filter-fields-in-dns-rules">DNS விதிகளில் பழைய முகவரி வடிகட்டிப் புலங்கள்</h4>
+<p>DNS விதிகளில் பழைய முகவரி வடிகட்டிப் புலங்கள் (<code>match_response</code> இல்லாத <code>ip_cidr</code>, <code>ip_is_private</code>) வழக்கொழிந்தன; <a href="/ta/docs/migration/#migrate-address-filter-fields-to-response-matching">இடம்பெயர்வு</a> ஐப் பார்க்கவும்.</p>
+<p>பழைய நடத்தை sing-box 1.16.0 இல் அகற்றப்படும்.</p>
+<h2 id="1120">1.12.0</h2>
+<h4 id="legacy-dns-server-formats">பழைய DNS சர்வர் வடிவங்கள்</h4>
+<p>DNS சர்வர்கள் மறுகட்டமைக்கப்பட்டுள்ளன; <a href="/ta/docs/migration/#migrate-to-new-dns-server-formats">இடம்பெயர்வு</a> ஐப் பார்க்கவும்.</p>
+<p>பழைய வடிவங்கள் sing-box 1.14.0 இல் அகற்றப்பட்டன.</p>
+<h4 id="outbound-dns-rule-item"><code>outbound</code> DNS விதி உருப்படி</h4>
+<p>பழைய <code>outbound</code> DNS விதிகள் வழக்கொழிந்தன, இவற்றை டயல் புலங்களால் மாற்றலாம்; <a href="/ta/docs/migration/#migrate-outbound-dns-rule-items-to-domain-resolver">இடம்பெயர்வு</a> ஐப் பார்க்கவும்.</p>
+<h4 id="legacy-ech-fields">பழைய ECH புலங்கள்</h4>
+<p>sing-box 1.12.0 இல் ECH ஆதரவு stdlib ஐப் பயன்படுத்த இடம்பெயர்ந்துள்ளது; அதில் PQ கையொப்பத் திட்டங்களுக்கான ஆதரவு இல்லை, எனவே <code>pq_signature_schemes_enabled</code> வழக்கொழிந்துவிட்டது மற்றும் இனி செயல்படாது.</p>
+<p>மேலும், <code>dynamic_record_sizing_disabled</code> க்கும் ECH க்கும் எந்தத் தொடர்பும் இல்லை, தவறுதலாகச் சேர்க்கப்பட்டது, வழக்கொழிந்துவிட்டது மற்றும் இனி செயல்படாது.</p>
+<p>இந்தப் புலங்கள் sing-box 1.13.0 இல் அகற்றப்பட்டன.</p>
+<h2 id="1110">1.11.0</h2>
+<h4 id="legacy-special-outbounds">பழைய சிறப்பு வெளிச்செல்லும் அமைப்புகள்</h4>
+<p>பழைய சிறப்பு வெளிச்செல்லும் அமைப்புகள் (<code>block</code> / <code>dns</code>) வழக்கொழிந்தன, இவற்றை விதிச் செயல்களால் மாற்றலாம்; <a href="/ta/docs/migration/#migrate-legacy-special-outbounds-to-rule-actions">இடம்பெயர்வு</a> ஐப் பார்க்கவும்.</p>
+<p>பழைய புலங்கள் sing-box 1.13.0 இல் அகற்றப்பட்டன.</p>
+<h4 id="legacy-inbound-fields">பழைய உள்வரும் புலங்கள்</h4>
+<p>பழைய உள்வரும் புலங்கள் (<code>inbound.&lt;sniff/domain_strategy/...&gt;</code>) வழக்கொழிந்தன, இவற்றை விதிச் செயல்களால் மாற்றலாம்; <a href="/ta/docs/migration/#migrate-legacy-inbound-fields-to-rule-actions">இடம்பெயர்வு</a> ஐப் பார்க்கவும்.</p>
+<p>பழைய புலங்கள் sing-box 1.13.0 இல் அகற்றப்பட்டன.</p>
+<h4 id="destination-override-fields-in-direct-outbound">direct வெளிச்செல்லும் அமைப்பில் இலக்கு மேலெழுதுதல் புலங்கள்</h4>
+<p>direct வெளிச்செல்லும் அமைப்பில் உள்ள இலக்கு மேலெழுதுதல் புலங்கள் (<code>override_address</code> / <code>override_port</code>) வழக்கொழிந்தன, இவற்றை விதிச் செயல்களால் மாற்றலாம்; <a href="/ta/docs/migration/#migrate-destination-override-fields-to-route-options">இடம்பெயர்வு</a> ஐப் பார்க்கவும்.</p>
+<p>பழைய புலங்கள் sing-box 1.13.0 இல் அகற்றப்பட்டன.</p>
+<h4 id="wireguard-outbound">WireGuard வெளிச்செல்லும் அமைப்பு</h4>
+<p>WireGuard வெளிச்செல்லும் அமைப்பு வழக்கொழிந்தது, இதை எண்ட்பாயின்ட்டால் மாற்றலாம்; <a href="/ta/docs/migration/#migrate-wireguard-outbound-to-endpoint">இடம்பெயர்வு</a> ஐப் பார்க்கவும்.</p>
+<p>பழைய வெளிச்செல்லும் அமைப்பு sing-box 1.13.0 இல் அகற்றப்பட்டது.</p>
+<h4 id="gso-option-in-tun">TUN இல் GSO விருப்பம்</h4>
+<p>வெளிப்படையான ப்ராக்ஸி சூழல்களுக்கு GSO எந்த நன்மையையும் அளிக்காது; இது வழக்கொழிந்துவிட்டது மற்றும் TUN இல் இனி செயல்படாது.</p>
+<p>பழைய புலங்கள் sing-box 1.13.0 இல் அகற்றப்பட்டன.</p>
+<h2 id="1100">1.10.0</h2>
+<h4 id="tun-address-fields-are-merged">TUN முகவரிப் புலங்கள் இணைக்கப்பட்டுள்ளன</h4>
+<p><code>inet4_address</code> மற்றும் <code>inet6_address</code> ஆகியவை <code>address</code> இல் இணைக்கப்பட்டுள்ளன,
+<code>inet4_route_address</code> மற்றும் <code>inet6_route_address</code> ஆகியவை <code>route_address</code> இல் இணைக்கப்பட்டுள்ளன,
+<code>inet4_route_exclude_address</code> மற்றும் <code>inet6_route_exclude_address</code> ஆகியவை <code>route_exclude_address</code> இல் இணைக்கப்பட்டுள்ளன.</p>
+<p>பழைய புலங்கள் sing-box 1.12.0 இல் அகற்றப்பட்டன.</p>
+<h4 id="match-source-rule-items-are-renamed">மூலப் பொருத்த விதி உருப்படிகள் மறுபெயரிடப்பட்டன</h4>
+<p><code>rule_set_ipcidr_match_source</code> ரூட்டிங் மற்றும் DNS விதி உருப்படிகள் <code>rule_set_ip_cidr_match_source</code> என மறுபெயரிடப்பட்டு sing-box 1.11.0 இல் அகற்றப்பட்டன.</p>
+<h4 id="drop-support-for-go118-and-go119">go1.18 மற்றும் go1.19 க்கான ஆதரவு கைவிடப்பட்டது</h4>
+<p>பராமரிப்பு சிரமங்கள் காரணமாக, sing-box 1.10.0 தொகுக்க குறைந்தது Go 1.20 தேவை.</p>
+<h2 id="180">1.8.0</h2>
+<h4 id="cache-file-and-related-features-in-clash-api">Clash API இல் தற்காலிகச் சேமிப்பு கோப்பு மற்றும் தொடர்புடைய அம்சங்கள்</h4>
+<p>Clash API இல் உள்ள <code>cache_file</code> மற்றும் தொடர்புடைய அம்சங்கள் தனித்த <code>cache_file</code> விருப்பங்களுக்கு இடம்பெயர்ந்துள்ளன; <a href="/ta/docs/migration/#migrate-cache-file-from-clash-api-to-independent-options">இடம்பெயர்வு</a> ஐப் பார்க்கவும்.</p>
+<h4 id="geoip">GeoIP</h4>
+<p>GeoIP வழக்கொழிந்தது மற்றும் sing-box 1.12.0 இல் அகற்றப்பட்டது.</p>
+<p>IP வகைப்பாட்டுத் தரவுத்தளமான maxmind GeoIP தேசிய தரவுத்தளம் போக்குவரத்துத் தவிர்ப்பிற்கு முழுமையாகப் பொருத்தமானதல்ல; மேலும் உள்ள அனைத்துச் செயலாக்கங்களும் அதிக நினைவகப் பயன்பாட்டாலும் கடினமான நிர்வாகத்தாலும் பாதிக்கப்படுகின்றன.</p>
+<p>sing-box 1.8.0 அறிமுகப்படுத்திய <a href="/ta/docs/configuration/rule-set/">விதித் தொகுப்பு</a> GeoIP ஐ முழுமையாக மாற்ற முடியும்; <a href="/ta/docs/migration/#migrate-geoip-to-rule-sets">இடம்பெயர்வு</a> ஐப் பார்க்கவும்.</p>
+<h4 id="geosite">Geosite</h4>
+<p>Geosite வழக்கொழிந்தது மற்றும் sing-box 1.12.0 இல் அகற்றப்பட்டது.</p>
+<p>ஆரம்பகால போக்குவரத்துத் தவிர்ப்புத் தீர்வாக V2Ray பராமரித்த <code>domain-list-community</code> திட்டமான Geosite, பராமரிப்பு இல்லாமை, துல்லியமற்ற விதிகள் மற்றும் கடினமான நிர்வாகம் உள்ளிட்ட பல சிக்கல்களால் பாதிக்கப்பட்டுள்ளது.</p>
+<p>sing-box 1.8.0 அறிமுகப்படுத்திய <a href="/ta/docs/configuration/rule-set/">விதித் தொகுப்பு</a> Geosite ஐ முழுமையாக மாற்ற முடியும்; <a href="/ta/docs/migration/#migrate-geosite-to-rule-sets">இடம்பெயர்வு</a> ஐப் பார்க்கவும்.</p>
+<h2 id="160">1.6.0</h2>
+<p>பின்வரும் அம்சங்கள் 1.5.0 இல் வழக்கொழிந்ததாகக் குறிக்கப்பட்டு 1.6.0 இல் முழுமையாக அகற்றப்படும்.</p>
+<h4 id="shadowsocksr">ShadowsocksR</h4>
+<p>ShadowsocksR ஆதரவு ஒருபோதும் இயல்புநிலையாக இயக்கப்படவில்லை; சட்டவிரோதத் துறையில் அதிகம் பயன்படுத்தப்பட்ட ப்ராக்ஸி விற்பனைப் பலகம் இந்த நெறிமுறையைப் பயன்படுத்துவதை நிறுத்திவிட்டதால், இதைத் தொடர்ந்து பராமரிப்பதில் அர்த்தமில்லை.</p>
+<h4 id="proxy-protocol">Proxy Protocol</h4>
+<p>Proxy Protocol ஒரு Pull Request மூலம் சேர்க்கப்பட்டது, சிக்கல்களைக் கொண்டுள்ளது, nginx போன்ற HTTP மல்டிபிளெக்ஸர்களின் பின்தளத்தால் மட்டுமே பயன்படுத்தப்படுகிறது, ஊடுருவக்கூடியது மற்றும் ப்ராக்ஸி நோக்கங்களுக்குப் பயனற்றது.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ta","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"வழக்கொழிந்த அம்சங்களின் பட்டியல்","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"deprecated","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ta","slug":["deprecated"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ta","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ta","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"வழக்கொழிந்த அம்சங்களின் பட்டியல் · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ta/docs/deprecated/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

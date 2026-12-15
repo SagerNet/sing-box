@@ -1,0 +1,432 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openconnect","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"zh-Hans","slug":["configuration","endpoint","openconnect"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"zh-Hans","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","zh-Hans","docs","configuration","endpoint","openconnect",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"zh-Hans","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T569f,<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<aside data-type="info" data-title="sing-box 1.15.0 中的更改">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<p><strong>仅客户端</strong></p>
+<h2 id="结构">结构</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openconnect&quot;,
+  &quot;tag&quot;: &quot;oc-client&quot;,
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+
+  ... // UDP NAT 字段
+
+  &quot;server&quot;: &quot;vpn.example.com&quot;,
+  &quot;flavor&quot;: &quot;anyconnect&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_group&quot;: &quot;&quot;,
+  &quot;cookie&quot;: &quot;&quot;,
+  &quot;token&quot;: {
+    &quot;mode&quot;: &quot;&quot;,
+    &quot;secret&quot;: &quot;&quot;,
+    &quot;secret_path&quot;: &quot;&quot;,
+    &quot;pin&quot;: &quot;&quot;,
+    &quot;password&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;counter&quot;: 0
+  },
+  &quot;reported_os&quot;: &quot;&quot;,
+  &quot;user_agent&quot;: &quot;&quot;,
+  &quot;version&quot;: &quot;&quot;,
+  &quot;local_hostname&quot;: &quot;&quot;,
+  &quot;mobile&quot;: {
+    &quot;platform_version&quot;: &quot;&quot;,
+    &quot;device_type&quot;: &quot;&quot;,
+    &quot;device_unique_id&quot;: &quot;&quot;
+  },
+  &quot;csd&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;hip&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;tncc&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;user_agent&quot;: &quot;&quot;,
+    &quot;machine_identification_enabled&quot;: false,
+    &quot;certificates&quot;: [
+      {
+        &quot;certificate&quot;: [],
+        &quot;certificate_path&quot;: &quot;&quot;
+      }
+    ]
+  },
+  &quot;fortinet_host_check&quot;: {
+    &quot;hostcheck&quot;: &quot;&quot;,
+    &quot;check_virtual_desktop&quot;: &quot;&quot;
+  },
+  &quot;no_udp&quot;: false,
+  &quot;dtls_local_port&quot;: 0,
+  &quot;compression_disabled&quot;: false,
+  &quot;compression_mode&quot;: &quot;&quot;,
+  &quot;ipv6_disabled&quot;: false,
+  &quot;http_keepalive_disabled&quot;: false,
+  &quot;xml_post_disabled&quot;: false,
+  &quot;external_auth_disabled&quot;: false,
+  &quot;password_authentication_disabled&quot;: false,
+  &quot;tcp_keep_alive_enabled&quot;: false,
+  &quot;pfs&quot;: false,
+  &quot;mtu&quot;: 0,
+  &quot;base_mtu&quot;: 0,
+  &quot;dpd_interval&quot;: &quot;&quot;,
+  &quot;reconnect_timeout&quot;: &quot;&quot;,
+  &quot;trojan_interval&quot;: &quot;&quot;,
+  &quot;queue_length&quot;: 0,
+  &quot;allow_insecure_crypto&quot;: false,
+  &quot;tls&quot;: {
+    &quot;insecure&quot;: false,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;system_trust_disabled&quot;: false,
+    &quot;certificate_authority&quot;: [],
+    &quot;certificate_authority_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;client_key_password&quot;: &quot;&quot;,
+    &quot;mca_certificate&quot;: [],
+    &quot;mca_certificate_path&quot;: &quot;&quot;,
+    &quot;mca_key&quot;: [],
+    &quot;mca_key_path&quot;: &quot;&quot;,
+    &quot;mca_key_password&quot;: &quot;&quot;
+  },
+  &quot;form_entries&quot;: [
+    {
+      &quot;form_id&quot;: &quot;&quot;,
+      &quot;submission_key&quot;: &quot;&quot;,
+      &quot;name&quot;: &quot;&quot;,
+      &quot;value&quot;: &quot;&quot;,
+      &quot;promote&quot;: false
+    }
+  ],
+  &quot;on_demand&quot;: false,
+
+  ... // 拨号字段
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>当内容只有一项时，可以忽略 JSON 数组 [] 标签。</p>
+</aside>
+<h2 id="字段">字段</h2>
+<h3 id="system">system</h3>
+<p>使用系统接口。</p>
+<p>需要权限，且不能与现有系统接口冲突。</p>
+<p>禁用时，sing-box 使用内部网络栈。</p>
+<h3 id="name">name</h3>
+<p>系统接口的自定义接口名称。</p>
+<p>默认使用自动生成的 <code>oc</code> 接口名称。</p>
+<h3 id="server">server</h3>
+<p><strong>必填</strong></p>
+<p>OpenConnect VPN 服务器 HTTPS URL。</p>
+<p>省略协议时会添加 <code>https://</code>。不支持 URL 用户信息、查询和片段。</p>
+<h3 id="flavor">flavor</h3>
+<p>OpenConnect 协议类型，可选值为 <code>anyconnect</code>、<code>gp</code>、<code>fortinet</code>、<code>f5</code>、<code>pulse</code> 或 <code>nc</code>。</p>
+<p>默认使用 <code>anyconnect</code>。</p>
+<h3 id="username">username</h3>
+<p>用于填充匹配认证表单字段的用户名。</p>
+<h3 id="password">password</h3>
+<p>用于填充匹配认证表单字段的密码。</p>
+<h3 id="auth_group">auth_group</h3>
+<p>认证组。如果所选协议类型支持，可用它预选匹配的组、认证域、域或网关选项。</p>
+<h3 id="cookie">cookie</h3>
+<p>用于跳过凭据提示并直接连接的现有认证会话。</p>
+<p>接受的格式取决于 <code>flavor</code>：</p>
+<ul>
+<li><code>anyconnect</code>：<code>webvpn</code> 值，或包含 <code>webvpn</code> 的分号分隔 cookie 列表。</li>
+<li><code>gp</code>：GlobalProtect 认证成功后返回的完整查询字符串。</li>
+<li><code>nc</code>：<code>DSID</code> 值，或包含 <code>DSID</code> 的分号分隔 cookie 列表。</li>
+<li><code>pulse</code>：原始 Pulse 认证 cookie 值。</li>
+<li><code>f5</code>：<code>MRHSession</code> 值，或包含 <code>MRHSession</code> 及可选 <code>F5_ST</code> 的分号分隔 cookie 列表。</li>
+<li><code>fortinet</code>：<code>SVPNCOOKIE</code> 值，或包含 <code>SVPNCOOKIE</code> 的分号分隔 cookie 列表。</li>
+</ul>
+<p>如果服务器拒绝提供的会话，将尝试正常认证。</p>
+<h3 id="token">token</h3>
+<p>令牌配置，用于自动填写匹配的令牌字段或进行 HTTP Bearer 认证。</p>
+<p>必须设置 <code>token.secret</code> 或 <code>token.secret_path</code> 之一。</p>
+<h3 id="tokenmode">token.mode</h3>
+<p><strong>必填</strong></p>
+<p>令牌模式，可选值为：</p>
+<ul>
+<li><code>totp</code>：基于时间的一次性密码。</li>
+<li><code>hotp</code>：基于 HMAC 的一次性密码。</li>
+<li><code>stoken</code>：RSA SecurID 软件令牌。</li>
+<li><code>oidc</code>：用于 HTTP Bearer 认证的 OIDC 访问令牌。</li>
+</ul>
+<h3 id="tokensecret">token.secret</h3>
+<p>软件令牌密钥。</p>
+<p>对于 <code>totp</code> 和 <code>hotp</code>，可以是 Base32 密钥、带 <code>base32:</code> 前缀的密钥或类型匹配的 <code>otpauth://</code> URI。</p>
+<p>对于 <code>stoken</code>，这是编码后的 RSA SecurID CTF 令牌内容。</p>
+<p>对于 <code>oidc</code>，这是访问令牌的值。</p>
+<p>与 <code>token.secret_path</code> 冲突。</p>
+<h3 id="tokensecret_path">token.secret_path</h3>
+<p>软件令牌密钥或 OIDC 访问令牌 的路径。</p>
+<p>与 <code>token.secret</code> 冲突。</p>
+<h3 id="tokenpin">token.pin</h3>
+<p><code>stoken</code> 模式的 RSA SecurID PIN。</p>
+<h3 id="tokenpassword">token.password</h3>
+<p><code>stoken</code> 模式下用于解密受密码保护的 RSA SecurID 令牌的密码。</p>
+<h3 id="tokendevice_id">token.device_id</h3>
+<p><code>stoken</code> 模式下用于解密设备绑定 RSA SecurID 令牌的设备 ID。</p>
+<h3 id="tokencounter">token.counter</h3>
+<p><code>hotp</code> 模式的初始计数器。</p>
+<p>为零时，如果 <code>otpauth://</code> URI 中存在计数器，则使用该计数器；否则从零开始。</p>
+<h3 id="reported_os">reported_os</h3>
+<p>所选协议类型支持时向 VPN 服务器报告的操作系统标识。</p>
+<p>对于 <code>anyconnect</code>、<code>gp</code> 和 <code>pulse</code>，支持的值为 <code>linux</code>、<code>linux-64</code>、<code>win</code>、<code>mac-intel</code>、<code>android</code> 和 <code>apple-ios</code>。</p>
+<p>默认值根据系统平台选择：Windows 使用 <code>win</code>，macOS 使用 <code>mac-intel</code>，Android 使用 <code>android</code>，iOS 使用 <code>apple-ios</code>，其他 64 位或 32 位系统使用 <code>linux-64</code> 或 <code>linux</code>。</p>
+<h3 id="user_agent">user_agent</h3>
+<p>所选协议类型支持时向 VPN 服务器报告的 User-Agent。</p>
+<p>默认值由协议类型决定。AnyConnect、Network Connect、Pulse 和 F5 使用 <code>AnyConnect-compatible OpenConnect VPN Agent v9.21</code>；GlobalProtect 使用 <code>PAN GlobalProtect</code>；Fortinet 使用 <code>Mozilla/5.0 SV1</code>。</p>
+<h3 id="version">version</h3>
+<p>所选协议类型支持时，与 <code>user_agent</code> 分开报告的客户端版本。</p>
+<p>默认使用 <code>v9.21</code>。</p>
+<h3 id="local_hostname">local_hostname</h3>
+<p>所选协议类型支持时向 VPN 服务器报告的本地主机名。</p>
+<p>默认使用系统主机名；无法获取时使用 <code>localhost</code>。</p>
+<h3 id="mobile">mobile</h3>
+<p>AnyConnect 移动客户端身份。配置时三个字段均为必填。</p>
+<h3 id="mobileplatform_version">mobile.platform_version</h3>
+<p>向 AnyConnect 服务器报告的移动操作系统版本。</p>
+<h3 id="mobiledevice_type">mobile.device_type</h3>
+<p>向 AnyConnect 服务器报告的移动设备型号或类型。</p>
+<h3 id="mobiledevice_unique_id">mobile.device_unique_id</h3>
+<p>向 AnyConnect 服务器报告的移动设备标识符。</p>
+<h3 id="csd">csd</h3>
+<p>AnyConnect CSD 和主机扫描合规性选项。</p>
+<p>服务器请求 CSD 时，默认使用内置 CSD 处理。</p>
+<h3 id="csdwrapper_path">csd.wrapper_path</h3>
+<p>用于封装 AnyConnect CSD 的外部可执行文件路径。</p>
+<p>为空时使用内置 CSD 处理。</p>
+<h3 id="hip">hip</h3>
+<p>GlobalProtect HIP 检查和报告选项。</p>
+<p>服务器请求 HIP 时，默认使用内置 HIP 报告。</p>
+<h3 id="hipwrapper_path">hip.wrapper_path</h3>
+<p>用于封装 GlobalProtect HIP 报告的外部可执行文件路径。</p>
+<p>为空时使用内置 HIP 报告。</p>
+<h3 id="tncc">tncc</h3>
+<p>Network Connect TNCC 合规性选项。</p>
+<p>服务器请求 TNCC 时，默认使用内置 TNCC 处理。</p>
+<h3 id="tnccwrapper_path">tncc.wrapper_path</h3>
+<p>用于封装 Network Connect TNCC 的外部可执行文件路径。</p>
+<p>为空时使用内置 TNCC 处理。</p>
+<p>与 <code>tncc.device_id</code>、<code>tncc.user_agent</code>、<code>tncc.machine_identification_enabled</code> 和 <code>tncc.certificates</code> 冲突。</p>
+<h3 id="tnccdevice_id">tncc.device_id</h3>
+<p>内置 TNCC 处理程序报告的设备 ID。</p>
+<p>与 <code>tncc.wrapper_path</code> 冲突。</p>
+<h3 id="tnccuser_agent">tncc.user_agent</h3>
+<p>内置 TNCC 处理程序使用的 User-Agent。</p>
+<p>默认使用 <code>Neoteris HC Http</code>。</p>
+<p>与 <code>tncc.wrapper_path</code> 冲突。</p>
+<h3 id="tnccmachine_identification_enabled">tncc.machine_identification_enabled</h3>
+<p>启用内置 TNCC 机器标识，包括平台、主机名和观测到的 MAC 地址。</p>
+<p>与 <code>tncc.wrapper_path</code> 冲突。</p>
+<h3 id="tncccertificates">tncc.certificates</h3>
+<p>内置 TNCC 处理程序用于回答证书请求的机器证书。</p>
+<p>需要启用 <code>tncc.machine_identification_enabled</code>。</p>
+<p>与 <code>tncc.wrapper_path</code> 冲突。</p>
+<h3 id="tncccertificatescertificate">tncc.certificates.certificate</h3>
+<p>PEM 格式的 TNCC 机器证书内容。</p>
+<p>与 <code>tncc.certificates.certificate_path</code> 冲突。</p>
+<h3 id="tncccertificatescertificate_path">tncc.certificates.certificate_path</h3>
+<p>PEM 格式的 TNCC 机器证书路径。</p>
+<p>与 <code>tncc.certificates.certificate</code> 冲突。</p>
+<h3 id="fortinet_host_check">fortinet_host_check</h3>
+<p>Fortinet 主机检查结果覆盖选项，在服务器要求时提交。</p>
+<p><code>fortinet_host_check.hostcheck</code> 为空时禁用。</p>
+<p>部分 Fortinet 服务器只会要求可识别的 FortiClient User-Agent 执行主机检查。服务器策略有要求时请配置 <code>user_agent</code>。</p>
+<h3 id="fortinet_host_checkhostcheck">fortinet_host_check.hostcheck</h3>
+<p>Fortinet 主机检查结果字符串。</p>
+<p>通常格式为 <code>&lt;security-status&gt;,&lt;os-version&gt;</code>，例如 <code>0100,10.0.19042</code>。<code>security-status</code> 包含四个 <code>0</code> 或 <code>1</code> 字符，依次表示第三方防火墙、第三方杀毒软件、FortiClient 防火墙和 FortiClient 杀毒软件。</p>
+<h3 id="fortinet_host_checkcheck_virtual_desktop">fortinet_host_check.check_virtual_desktop</h3>
+<p>Fortinet 虚拟桌面检查结果字符串。</p>
+<p>FortiClient 通常发送以冒号分隔的 MAC 地址，多个地址使用 <code>|</code> 连接，例如 <code>74:78:27:4d:81:93|84:1b:77:3a:95:84</code>。</p>
+<h3 id="no_udp">no_udp</h3>
+<p>禁用 DTLS 或 ESP 辅助数据通道，仅使用 TLS 数据通道。</p>
+<h3 id="dtls_local_port">dtls_local_port</h3>
+<p>直连 DTLS 或 ESP 辅助数据通道使用的本地 UDP 端口。</p>
+<p>默认自动选择临时端口。</p>
+<h3 id="compression_disabled">compression_disabled</h3>
+<p>禁用 AnyConnect 压缩协商。</p>
+<p>默认情况下，当服务器支持时，CSTP 和 DTLS 会协商无状态 <code>oc-lz4</code> 和 <code>lzs</code> 压缩。</p>
+<p>与设置为 <code>all</code> 的 <code>compression_mode</code> 冲突。</p>
+<h3 id="compression_mode">compression_mode</h3>
+<p>AnyConnect 压缩模式，可选值为：</p>
+<ul>
+<li><code>stateless</code>：声明支持无状态 <code>oc-lz4</code> 和 <code>lzs</code> 压缩。</li>
+<li><code>all</code>：额外声明支持 CSTP 有状态 <code>deflate</code> 压缩。</li>
+</ul>
+<p>默认使用 <code>stateless</code>。</p>
+<h3 id="ipv6_disabled">ipv6_disabled</h3>
+<p>禁用请求和使用 IPv6 隧道配置。</p>
+<h3 id="http_keepalive_disabled">http_keepalive_disabled</h3>
+<p>在认证和配置请求中禁用 HTTP 连接复用。</p>
+<h3 id="xml_post_disabled">xml_post_disabled</h3>
+<p>禁用 AnyConnect XML POST 认证，并直接使用旧版 GET 流程开始认证。</p>
+<h3 id="external_auth_disabled">external_auth_disabled</h3>
+<p>禁用 AnyConnect、GlobalProtect 和 Fortinet 的 SSO、SAML 等外部浏览器认证。</p>
+<h3 id="password_authentication_disabled">password_authentication_disabled</h3>
+<p>如果服务器返回非成功的认证表单，则中止 AnyConnect 认证，与 OpenConnect <code>--no-passwd</code> 行为一致。</p>
+<h3 id="tcp_keep_alive_enabled">tcp_keep_alive_enabled</h3>
+<p>为直连 VPN 服务器的连接启用 TCP 保活。</p>
+<p>设置 <code>tcp_keep_alive</code> 或 <code>tcp_keep_alive_interval</code> 也会启用。启用但未设置这两个时间值时，使用操作系统默认值。</p>
+<p>与 <code>disable_tcp_keep_alive</code> 冲突。</p>
+<h3 id="pfs">pfs</h3>
+<p>要求 TLS 1.2 及更早版本使用具有前向保密性的 TLS 密码套件。</p>
+<h3 id="mtu">mtu</h3>
+<p>首选隧道 MTU。</p>
+<p>协商的 MTU 不超过此值。</p>
+<p>非零值小于 <code>576</code> 时按 <code>576</code> 处理。最大值为 <code>65535</code>。</p>
+<h3 id="base_mtu">base_mtu</h3>
+<p>扣除外层 IP、传输和协议开销后，用于计算 AnyConnect、GlobalProtect、F5 和 Fortinet 隧道 MTU 的基础路径 MTU。</p>
+<p>默认使用 <code>1406</code>。</p>
+<p>这些协议类型会将小于 <code>1280</code> 的值按 <code>1280</code> 处理。最大值为 <code>65535</code>。</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>覆盖对端存活检测（DPD）间隔。</p>
+<p>默认使用服务器提供的间隔或该协议类型的特定间隔。</p>
+<p>大于零且小于 <code>2s</code> 的值按 <code>2s</code> 处理。值不得为负数。</p>
+<h3 id="reconnect_timeout">reconnect_timeout</h3>
+<p>重连尝试失败后允许累计使用的最大退避时间。</p>
+<p>默认使用 <code>300s</code>。</p>
+<p>值不得为负数。</p>
+<h3 id="trojan_interval">trojan_interval</h3>
+<p>覆盖 GlobalProtect HIP 报告或 Network Connect TNCC 检查的执行间隔。</p>
+<p>默认使用服务器提供的间隔。服务器未提供时，GlobalProtect 使用 <code>1h</code>。</p>
+<p>值不得为负数。</p>
+<h3 id="queue_length">queue_length</h3>
+<p>VPN 传输层与隧道接口之间的入站和出站数据包队列长度。</p>
+<p>默认使用 <code>32</code>。</p>
+<h3 id="allow_insecure_crypto">allow_insecure_crypto</h3>
+<p>启用旧版 VPN 服务器所需的弱 TLS 和 DTLS 密码套件及 TLS 1.0 兼容性。</p>
+<p>默认禁用；未启用时会拒绝低于 TLS 1.2 的版本。</p>
+<h3 id="tls">tls</h3>
+<p>OpenConnect TLS 配置。</p>
+<h3 id="tlsinsecure">tls.insecure</h3>
+<p>禁用 VPN 服务器证书和主机名验证。</p>
+<p>默认禁用。应尽可能使用 <code>tls.certificate_authority</code> 或 <code>tls.peer_fingerprint</code>。</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>用于 TLS SNI 和证书主机名验证的服务器名称。</p>
+<p>默认使用 <code>server</code> 中的主机名。</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>允许的服务器证书指纹。可以指定单个字符串或列表。</p>
+<p>支持的格式：</p>
+<ul>
+<li>与 OpenConnect <code>--servercert</code> 兼容的无前缀 SHA-1 证书指纹。</li>
+<li><code>sha1:&lt;hex&gt;</code>：SHA-1 SPKI 指纹。</li>
+<li><code>sha256:&lt;hex&gt;</code>：SHA-256 SPKI 指纹。</li>
+<li><code>pin-sha256:&lt;base64&gt;</code>：以 Base64 编码的 SHA-256 SPKI 固定值。</li>
+</ul>
+<p>每种格式的编码指纹均可缩写为至少四个字符的前缀。配置后，对端证书必须匹配其中一个指纹；匹配的指纹可以授权未通过其他方式信任的证书。</p>
+<h3 id="tlssystem_trust_disabled">tls.system_trust_disabled</h3>
+<p>禁用系统 CA 证书池。</p>
+<p>启用时，使用 <code>tls.certificate_authority</code> 或 <code>tls.peer_fingerprint</code> 建立信任。</p>
+<h3 id="tlscertificate_authority">tls.certificate_authority</h3>
+<p>PEM 格式的附加受信任 CA 证书内容。</p>
+<p>这些证书会添加到系统证书池。</p>
+<p>与 <code>tls.certificate_authority_path</code> 冲突。</p>
+<h3 id="tlscertificate_authority_path">tls.certificate_authority_path</h3>
+<p>PEM 格式的附加受信任 CA 证书路径。</p>
+<p>这些证书会添加到系统证书池。</p>
+<p>与 <code>tls.certificate_authority</code> 冲突。</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>PEM 格式的客户端证书链内容。</p>
+<p>与 <code>tls.client_certificate_path</code> 冲突。</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>PEM 格式的客户端证书链路径。</p>
+<p>与 <code>tls.client_certificate</code> 冲突。</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>PEM 格式的客户端私钥内容。</p>
+<p>与 <code>tls.client_key_path</code> 冲突。</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>PEM 格式的客户端私钥路径。</p>
+<p>与 <code>tls.client_key</code> 冲突。</p>
+<p>客户端证书和私钥必须同时设置或同时为空。</p>
+<h3 id="tlsclient_key_password">tls.client_key_password</h3>
+<p>加密客户端私钥的密码。</p>
+<h3 id="tlsmca_certificate">tls.mca_certificate</h3>
+<p>PEM 格式的 AnyConnect 多证书认证（MCA）证书链内容。</p>
+<p>与 <code>tls.mca_certificate_path</code> 冲突。</p>
+<h3 id="tlsmca_certificate_path">tls.mca_certificate_path</h3>
+<p>PEM 格式的 AnyConnect 多证书认证（MCA）证书链路径。</p>
+<p>与 <code>tls.mca_certificate</code> 冲突。</p>
+<h3 id="tlsmca_key">tls.mca_key</h3>
+<p>PEM 格式的 AnyConnect 多证书认证（MCA）私钥内容。</p>
+<p>与 <code>tls.mca_key_path</code> 冲突。</p>
+<h3 id="tlsmca_key_path">tls.mca_key_path</h3>
+<p>PEM 格式的 AnyConnect 多证书认证（MCA）私钥路径。</p>
+<p>与 <code>tls.mca_key</code> 冲突。</p>
+<p>MCA 证书和私钥必须同时设置或同时为空。</p>
+<h3 id="tlsmca_key_password">tls.mca_key_password</h3>
+<p>加密 MCA 私钥的密码。</p>
+<h3 id="form_entries">form_entries</h3>
+<p>认证表单字段覆盖。</p>
+<p>设置 <code>submission_key</code> 时按该字段匹配，否则按 <code>form_id</code> 和 <code>name</code> 的组合匹配。后面的匹配项优先。</p>
+<h3 id="form_entriesform_id">form_entries.form_id</h3>
+<p><code>form_entries.submission_key</code> 为空时，与 <code>form_entries.name</code> 一起使用的认证表单标识符。</p>
+<h3 id="form_entriessubmission_key">form_entries.submission_key</h3>
+<p>认证字段提交键。</p>
+<p><code>form_entries.submission_key</code> 或 <code>form_entries.form_id</code> 与 <code>form_entries.name</code> 的组合之一必填。</p>
+<h3 id="form_entriesname">form_entries.name</h3>
+<p><code>form_entries.submission_key</code> 为空时，与 <code>form_entries.form_id</code> 一起使用的认证字段名称。</p>
+<h3 id="form_entriesvalue">form_entries.value</h3>
+<p>自动提供给匹配认证字段的值。</p>
+<p>与 <code>form_entries.promote</code> 冲突。</p>
+<h3 id="form_entriespromote">form_entries.promote</h3>
+<p>交互询问匹配的认证字段，而不是自动提供值。</p>
+<p>与 <code>form_entries.value</code> 冲突。</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="自 sing-box 1.15.0 起"></aside>
+<p>允许该端点在需要时断开连接。</p>
+<h2 id="udp-nat-字段">UDP NAT 字段</h2>
+<p>参阅 <a href="/zh-Hans/docs/configuration/shared/udp-nat/">UDP NAT 字段</a>。</p>
+<h2 id="拨号字段">拨号字段</h2>
+<p>参阅<a href="/zh-Hans/docs/configuration/shared/dial/">拨号字段</a>了解详情。</p>
+<h2 id="交互式认证">交互式认证</h2>
+<p>在 sing-box 仪表板或任意 sing-box 图形客户端中，通过 <code>工具</code> &gt; <code>端点</code> 进行端点认证和管理。</p>
+<h2 id="dns">DNS</h2>
+<p>配置 <a href="/zh-Hans/docs/configuration/dns/server/openconnect/">OpenConnect DNS 服务器</a> 以使用推送的 DNS 设置。</p>
+14:["$","$L23",null,{"lang":"zh-Hans","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenConnect 客户端","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"OpenConnect 客户端 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-Hans/docs/configuration/endpoint/openconnect/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

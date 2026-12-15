@@ -1,0 +1,549 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/tun","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"zh-Hans","slug":["configuration","inbound","tun"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"zh-Hans","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","zh-Hans","docs","configuration","inbound","tun",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"zh-Hans","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T62b9,<aside data-type="info" data-title="sing-box 1.15.0 中的更改">
+<ul>
+<li>➕ <a href="#multi_queue">multi_queue</a></li>
+<li>⏳ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0 中的更改">
+<ul>
+<li>➕ <a href="#include_mac_address">include_mac_address</a></li>
+<li>➕ <a href="#exclude_mac_address">exclude_mac_address</a></li>
+<li>➕ <a href="#dns_mode">dns_mode</a></li>
+<li>➕ <a href="#dns_address">dns_address</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+<li>➕ <a href="/zh-Hans/docs/configuration/shared/udp-nat/#udp_mapping">udp_mapping</a></li>
+<li>➕ <a href="/zh-Hans/docs/configuration/shared/udp-nat/#udp_filtering">udp_filtering</a></li>
+<li>➕ <a href="/zh-Hans/docs/configuration/shared/udp-nat/#udp_nat_max">udp_nat_max</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.3 中的更改">
+<ul>
+<li>⚠️ <a href="#strict_route">strict_route</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0 中的更改">
+<ul>
+<li>➕ <a href="#auto_redirect_reset_mark">auto_redirect_reset_mark</a></li>
+<li>➕ <a href="#auto_redirect_nfqueue">auto_redirect_nfqueue</a></li>
+<li>➕ <a href="#exclude_mptcp">exclude_mptcp</a></li>
+<li>➕ <a href="#auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 中的更改">
+<ul>
+<li>➕ <a href="#loopback_address">loopback_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0 中的更改">
+<ul>
+<li>🗑️ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#route_address_set">route_address_set</a></li>
+<li>⚠️ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.10.0 中的更改">
+<ul>
+<li>➕ <a href="#address">address</a></li>
+<li>⏳ <a href="#inet4_address">inet4_address</a></li>
+<li>⏳ <a href="#inet6_address">inet6_address</a></li>
+<li>➕ <a href="#route_address">route_address</a></li>
+<li>⏳ <a href="#inet4_route_address">inet4_route_address</a></li>
+<li>⏳ <a href="#inet6_route_address">inet6_route_address</a></li>
+<li>➕ <a href="#route_exclude_address">route_exclude_address</a></li>
+<li>⏳ <a href="#inet4_route_exclude_address">inet4_route_exclude_address</a></li>
+<li>⏳ <a href="#inet6_route_exclude_address">inet6_route_exclude_address</a></li>
+<li>➕ <a href="#iproute2_table_index">iproute2_table_index</a></li>
+<li>➕ <a href="#iproute2_rule_index">iproute2_rule_index</a></li>
+<li>➕ <a href="#auto_redirect">auto_redirect</a></li>
+<li>➕ <a href="#auto_redirect_input_mark">auto_redirect_input_mark</a></li>
+<li>➕ <a href="#auto_redirect_output_mark">auto_redirect_output_mark</a></li>
+<li>➕ <a href="#route_address_set">route_address_set</a></li>
+<li>➕ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.9.0 中的更改">
+<ul>
+<li>➕ <a href="#platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</a></li>
+<li>➕ <a href="#platformhttp_proxymatch_domain">platform.http_proxy.match_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0 中的更改">
+<ul>
+<li>➕ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux、Windows 和 macOS。</p>
+</aside>
+<h3 id="结构">结构</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;tun&quot;,
+  &quot;tag&quot;: &quot;tun-in&quot;,
+  &quot;interface_name&quot;: &quot;tun0&quot;,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;address&quot;: [
+    &quot;172.18.0.1/30&quot;,
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;mtu&quot;: 9000,
+  &quot;dns_mode&quot;: &quot;hijack&quot;,
+  &quot;dns_address&quot;: [
+    &quot;172.18.0.2&quot;,
+    &quot;fdfe:dcba:9876::2&quot;
+  ],
+  &quot;auto_route&quot;: true,
+  &quot;iproute2_table_index&quot;: 2022,
+  &quot;iproute2_rule_index&quot;: 9000,
+  &quot;auto_redirect&quot;: true,
+  &quot;auto_redirect_input_mark&quot;: &quot;0x2023&quot;,
+  &quot;auto_redirect_output_mark&quot;: &quot;0x2024&quot;,
+  &quot;auto_redirect_reset_mark&quot;: &quot;0x2025&quot;,
+  &quot;auto_redirect_nfqueue&quot;: 100,
+  &quot;auto_redirect_iproute2_fallback_rule_index&quot;: 32768,
+  &quot;exclude_mptcp&quot;: false,
+  &quot;loopback_address&quot;: [
+    &quot;10.7.0.1&quot;
+  ],
+  &quot;strict_route&quot;: true,
+  &quot;route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;,
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+
+  &quot;route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;,
+    &quot;fc00::/7&quot;
+  ],
+  &quot;route_address_set&quot;: [
+    &quot;geoip-cloudflare&quot;
+  ],
+  &quot;route_exclude_address_set&quot;: [
+    &quot;geoip-cn&quot;
+  ],
+  &quot;endpoint_independent_nat&quot;: false,
+
+  ... // UDP NAT 字段
+
+  &quot;multi_queue&quot;: false,
+  &quot;include_interface&quot;: [
+    &quot;lan0&quot;
+  ],
+  &quot;exclude_interface&quot;: [
+    &quot;lan1&quot;
+  ],
+  &quot;include_uid&quot;: [
+    0
+  ],
+  &quot;include_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;exclude_uid&quot;: [
+    1000
+  ],
+  &quot;exclude_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;include_android_user&quot;: [
+    0,
+    10
+  ],
+  &quot;include_package&quot;: [
+    &quot;com.android.chrome&quot;
+  ],
+  &quot;exclude_package&quot;: [
+    &quot;com.android.captiveportallogin&quot;
+  ],
+  &quot;include_mac_address&quot;: [
+    &quot;00:11:22:33:44:55&quot;
+  ],
+  &quot;exclude_mac_address&quot;: [
+    &quot;66:77:88:99:aa:bb&quot;
+  ],
+  &quot;platform&quot;: {
+    &quot;http_proxy&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 8080,
+      &quot;bypass_domain&quot;: [],
+      &quot;match_domain&quot;: []
+    }
+  },
+
+  // 已弃用
+  &quot;stack&quot;: &quot;system&quot;,
+  &quot;gso&quot;: false,
+  &quot;inet4_address&quot;: [
+    &quot;172.19.0.1/30&quot;
+  ],
+  &quot;inet6_address&quot;: [
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;inet4_route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;
+  ],
+  &quot;inet6_route_address&quot;: [
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;inet4_route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;
+  ],
+  &quot;inet6_route_exclude_address&quot;: [
+    &quot;fc00::/7&quot;
+  ]
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>当内容只有一项时，可以忽略 JSON 数组 [] 标签。</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>如果 tun 在非特权模式下运行，地址和 MTU 将不会自动配置，请确保设置正确。</p>
+</aside>
+<h3 id="tun-字段">Tun 字段</h3>
+<h4 id="interface_name">interface_name</h4>
+<p>虚拟设备名称，默认自动选择。</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux。</p>
+</aside>
+<p>在指定的网络命名空间中创建 tun 接口，可以是名称、路径，或<a href="/zh-Hans/docs/configuration/network-namespace/">网络命名空间</a>的标签。</p>
+<p>设置后，<code>auto_route</code> 和 <code>auto_redirect</code> 在该命名空间内生效；若命名空间归当前用户所有，则无需 root 权限。</p>
+<p>与 <code>platform</code> 冲突。</p>
+<h4 id="address">address</h4>
+<p>tun 接口的 IPv4 和 IPv6 前缀。</p>
+<h4 id="inet4_address">inet4_address</h4>
+<aside data-type="error" data-title="已在 sing-box 1.10.0 废弃">
+<p><code>inet4_address</code> 已合并到 <code>address</code> 且将在 sing-box 1.12.0 中被移除。</p>
+</aside>
+<p>tun 接口的 IPv4 前缀。</p>
+<h4 id="inet6_address">inet6_address</h4>
+<aside data-type="error" data-title="已在 sing-box 1.10.0 废弃">
+<p><code>inet6_address</code> 已合并到 <code>address</code> 且将在 sing-box 1.12.0 中被移除。</p>
+</aside>
+<p>tun 接口的 IPv6 前缀。</p>
+<h4 id="mtu">mtu</h4>
+<p>最大传输单元。</p>
+<h4 id="dns_mode">dns_mode</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>TUN 接口上 DNS 的处理方式。</p>
+<table>
+<thead>
+<tr><th>模式</th><th>描述</th></tr>
+</thead>
+<tbody>
+<tr><td><code>disabled</code></td><td>不设置原生 DNS，也不劫持 DNS 流量。</td></tr>
+<tr><td><code>native</code></td><td>尽可能设置平台的原生接口 DNS：Windows 与 Apple 上的接口 DNS，Linux 上的 <code>systemd-resolved</code> 接口 DNS。</td></tr>
+<tr><td><code>hijack</code></td><td>与 <code>native</code> 相同，并额外执行下文所述的 53 端口劫持。</td></tr>
+</tbody>
+</table>
+<p>启用 <a href="#auto_route"><code>auto_route</code></a> 时默认使用 <code>hijack</code>，否则默认使用 <code>disabled</code>。</p>
+<p><code>hijack</code> 在 <code>native</code> 之上额外执行：</p>
+<p><em>Linux</em>：本机发往自身接口地址（如 <code>127.0.0.53</code> 或本机 LAN 接口 IP）的 DNS 不会被劫持。</p>
+<ul>
+<li>未启用 <code>auto_redirect</code> 时：发往直连子网的 53 端口流量也会经由 TUN 路由。其他设备发往本机接口地址的 DNS（如以网关 LAN 接口 IP 作为 DNS 服务器的局域网客户端）不会被劫持。</li>
+<li>启用 <code>auto_redirect</code> 时：53 端口流量被重定向至
+<a href="#dns_address"><code>dns_address</code></a>，包括其他设备发往本机接口地址的 DNS。</li>
+</ul>
+<p><em>Windows 启用 <a href="#strict_route"><code>strict_route</code></a> 时</em>：阻止经由非 TUN 接口的 53 端口流量。</p>
+<h4 id="dns_address">dns_address</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p><a href="#dns_mode"><code>dns_mode</code></a> 使用的 DNS 服务器地址列表。</p>
+<p>未设置时，使用 <a href="#address"><code>address</code></a> 中第一个 IPv4 和 IPv6 条目的下一个地址，
+发往该地址的连接按 <a href="/zh-Hans/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a> 路由动作处理。</p>
+<p>设置后，请配置 <a href="/zh-Hans/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a>
+路由规则以处理发往这些地址的 DNS 流量。</p>
+<h4 id="gso">gso</h4>
+<aside data-type="error" data-title="已在 sing-box 1.11.0 废弃">
+<p>GSO 对于透明代理场景没有优势，已废弃和不再生效，且将在 sing-box 1.12.0 中被移除。</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>仅支持已启用 <code>auto_route</code> 的 Linux 系统。</p>
+</aside>
+<p>启用通用分段卸载。</p>
+<h4 id="auto_route">auto_route</h4>
+<p>设置到 Tun 的默认路由。</p>
+<aside data-type="info" data-title="">
+<p>为避免流量环回，请设置 <code>route.auto_detect_interface</code> 或 <code>route.default_interface</code> 或 <code>outbound.bind_interface</code>。</p>
+</aside>
+<aside data-type="info" data-title="与 Android VPN 一起使用">
+<p>VPN 默认优先于 tun。要使 tun 经过 VPN，启用 <code>route.override_android_vpn</code>。</p>
+</aside>
+<aside data-type="info" data-title="也启用 auto_redirect">
+<p>在 Linux 上始终推荐使用 <code>auto_redirect</code>，它提供更好的路由， 更高的性能（优于 tproxy）， 并避免 TUN 与 Docker 桥接网络冲突。</p>
+</aside>
+<h4 id="iproute2_table_index">iproute2_table_index</h4>
+<p><code>auto_route</code> 生成的 iproute2 路由表索引。</p>
+<p>默认使用 <code>2022</code>。</p>
+<h4 id="iproute2_rule_index">iproute2_rule_index</h4>
+<p><code>auto_route</code> 生成的 iproute2 规则起始索引。</p>
+<p>默认使用 <code>9000</code>。</p>
+<h4 id="auto_redirect">auto_redirect</h4>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux，且需要 <code>auto_route</code> 已启用。</p>
+</aside>
+<p>通过使用 nftables 改善 TUN 路由和性能。</p>
+<p>在 Linux 上始终推荐使用 <code>auto_redirect</code>，它提供更好的路由、更高的性能（优于 tproxy），并避免了 TUN 和 Docker 桥接网络之间的冲突。</p>
+<p>预匹配需要内核支持 nfqueue（<code>nfnetlink_queue</code>）。</p>
+<p><code>auto_redirect</code> 在 Android 上通过图形客户端的 root 服务或 root shell 得到完整支持，包括转发流量（热点、中继器）。</p>
+<p><code>auto_redirect</code> 还会自动将兼容性规则插入 OpenWrt 的 fw4 表中，即无需额外配置即可在路由器上工作。</p>
+<p>与 <code>route.default_mark</code> 和 <code>[dialOptions].routing_mark</code> 冲突。</p>
+<h4 id="auto_redirect_input_mark">auto_redirect_input_mark</h4>
+<p><code>auto_redirect</code> 使用的连接输入标记。</p>
+<p>默认使用 <code>0x2023</code>（Android 上为 <code>0x400000</code>）。</p>
+<h4 id="auto_redirect_output_mark">auto_redirect_output_mark</h4>
+<p><code>auto_redirect</code> 使用的连接输出标记。</p>
+<p>默认使用 <code>0x2024</code>（Android 上为 <code>0x200000</code>）。</p>
+<h4 id="auto_redirect_reset_mark">auto_redirect_reset_mark</h4>
+<p><code>auto_redirect</code> 预匹配使用的连接重置标记。</p>
+<p>默认使用 <code>0x2025</code>（Android 上为 <code>0x600000</code>）。</p>
+<h4 id="auto_redirect_nfqueue">auto_redirect_nfqueue</h4>
+<p><code>auto_redirect</code> 预匹配使用的 NFQueue 编号。</p>
+<p>默认使用 <code>100</code>。</p>
+<h4 id="auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</h4>
+<p><code>auto_redirect</code> 生成的 iproute2 回退规则索引。</p>
+<p>此规则在系统默认规则（32766: main，32767: default）之后检查，
+仅当系统路由表中未找到路由时才将流量路由到 sing-box 路由表。</p>
+<p>默认使用 <code>32768</code>。</p>
+<h4 id="exclude_mptcp">exclude_mptcp</h4>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux，且需要 nftables，<code>auto_route</code> 和 <code>auto_redirect</code> 已启用。</p>
+</aside>
+<p>由于协议限制，MPTCP 无法被透明代理。</p>
+<p>此类流量通常由 Apple 系统创建。</p>
+<p>启用时，MPTCP 连接将绕过 sing-box 直接连接，否则，将被拒绝以避免错误。</p>
+<h4 id="loopback_address">loopback_address</h4>
+<p>环回地址是用于使指向指定地址的 TCP 连接连接到来源地址的。</p>
+<p>将选项值设置为 <code>10.7.0.1</code> 可实现与 SideStore/StosVPN 相同的行为。</p>
+<p>当启用 <code>auto_redirect</code> 时，可以作为网关为局域网设备（而不仅仅是本地）实现相同的行为。</p>
+<h4 id="strict_route">strict_route</h4>
+<p>当启用 <code>auto_route</code> 时，强制执行严格的路由规则：</p>
+<p><em>在 Linux 中</em>：</p>
+<ul>
+<li>使不支持的网络不可达。</li>
+<li>出于历史遗留原因，当 <code>strict_route</code> 和 <code>auto_redirect</code> 均未启用时，所有 ICMP 流量将不会通过 TUN。</li>
+<li>当启用 <code>auto_redirect</code> 时，<code>strict_route</code> 也影响 <code>SO_BINDTODEVICE</code> 流量：
+<ul>
+<li>启用：<code>SO_BINDTODEVICE</code> 流量被重定向通过 sing-box。</li>
+<li>禁用：<code>SO_BINDTODEVICE</code> 流量绕过 sing-box。</li>
+</ul>
+</li>
+</ul>
+<p><em>在 Windows 中</em>：</p>
+<ul>
+<li>使不支持的网络不可达。</li>
+<li>阻止 Windows 的 <a href="https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd197552%28v%3Dws.10%29">普通多宿主 DNS 解析行为</a> 造成的 DNS 泄露</li>
+</ul>
+<p>它可能会使某些 Windows 应用程序（如 VirtualBox）在某些情况下无法正常工作。</p>
+<h4 id="route_address">route_address</h4>
+<p>启用 <code>auto_route</code> 时，使用自定义路由替代默认路由。</p>
+<h4 id="inet4_route_address">inet4_route_address</h4>
+<aside data-type="error" data-title="已在 sing-box 1.10.0 废弃">
+<p><code>inet4_route_address</code> 已废弃，将在 sing-box 1.12.0 中移除。请改用 <a href="#route_address">route_address</a>。</p>
+</aside>
+<p>启用 <code>auto_route</code> 时使用自定义路由而不是默认路由。</p>
+<h4 id="inet6_route_address">inet6_route_address</h4>
+<aside data-type="error" data-title="已在 sing-box 1.10.0 废弃">
+<p><code>inet6_route_address</code> 已废弃，将在 sing-box 1.12.0 中移除。请改用 <a href="#route_address">route_address</a>。</p>
+</aside>
+<p>启用 <code>auto_route</code> 时使用自定义路由而不是默认路由。</p>
+<h4 id="route_exclude_address">route_exclude_address</h4>
+<p>启用 <code>auto_route</code> 时，排除自定义路由。</p>
+<h4 id="inet4_route_exclude_address">inet4_route_exclude_address</h4>
+<aside data-type="error" data-title="已在 sing-box 1.10.0 废弃">
+<p><code>inet4_route_exclude_address</code> 已废弃，将在 sing-box 1.12.0 中移除。请改用 <a href="#route_exclude_address">route_exclude_address</a>。</p>
+</aside>
+<p>启用 <code>auto_route</code> 时排除自定义路由。</p>
+<h4 id="inet6_route_exclude_address">inet6_route_exclude_address</h4>
+<aside data-type="error" data-title="已在 sing-box 1.10.0 废弃">
+<p><code>inet6_route_exclude_address</code> 已废弃，将在 sing-box 1.12.0 中移除。请改用 <a href="#route_exclude_address">route_exclude_address</a>。</p>
+</aside>
+<p>启用 <code>auto_route</code> 时排除自定义路由。</p>
+<h4 id="route_address_set">route_address_set</h4>
+<section>
+<section data-tab="auto_redirect 已启用">
+<aside data-type="info" data-title="">
+<p>仅支持 Linux，且需要 <code>auto_route</code> 和 <code>auto_redirect</code> 已启用。</p>
+</aside>
+<p>在预匹配中匹配指定规则集中的目标 IP CIDR 规则。
+不匹配的流量将绕过 sing-box 路由。</p>
+<p>与 <code>route.default_mark</code> 和 <code>[dialOptions].routing_mark</code> 冲突。</p>
+</section>
+<section data-tab="auto_redirect 未启用">
+<p>将指定规则集中的目标 IP CIDR 规则添加到路由，相当于添加到 <code>route_address</code>。
+不匹配的流量将绕过 sing-box 路由。</p>
+<p>请注意，由于无法处理大量路由，它<strong>在 Android 和 Apple 图形客户端上不起作用</strong>，
+但除此之外，它在所有命令行客户端以及 Linux 和 Windows 图形客户端上都可以正常工作。</p>
+</section>
+</section>
+<h4 id="route_exclude_address_set">route_exclude_address_set</h4>
+<section>
+<section data-tab="auto_redirect 已启用">
+<aside data-type="info" data-title="">
+<p>仅支持 Linux，且需要 <code>auto_route</code> 和 <code>auto_redirect</code> 已启用。</p>
+</aside>
+<p>在预匹配中匹配指定规则集中的目标 IP CIDR 规则。
+匹配的流量将绕过 sing-box 路由。</p>
+</section>
+<section data-tab="auto_redirect 未启用">
+<p>将指定规则集中的目标 IP CIDR 规则添加到路由，相当于添加到 <code>route_exclude_address</code>。
+匹配的流量将绕过 sing-box 路由。</p>
+<p>请注意，由于无法处理大量路由，它<strong>在 Android 和 Apple 图形客户端上不起作用</strong>，
+但除此之外，它在所有命令行客户端以及 Linux 和 Windows 图形客户端上都可以正常工作。</p>
+</section>
+</section>
+<h4 id="endpoint_independent_nat">endpoint_independent_nat</h4>
+<p>此选项不再生效，可从配置中移除。</p>
+<p>自 sing-box 1.14.0 起，可使用 <a href="/zh-Hans/docs/configuration/shared/udp-nat/">UDP NAT 字段</a>自定义映射和过滤行为。</p>
+<h4 id="stack">stack</h4>
+<aside data-type="error" data-title="已在 sing-box 1.15.0 废弃">
+<p><code>stack</code> 已废弃，并将在 sing-box 1.17.0 中被移除。
+移除 <code>stack</code> 参数以使用 sing-tun 自有的 TCP/IP 协议栈。
+参阅<a href="/zh-Hans/docs/migration/#%E8%BF%81%E7%A7%BB-tun-stack">迁移指南</a>。</p>
+</aside>
+<aside data-type="info" data-title="sing-box 1.15.0 中的更改">
+<p>自 1.15.0 起，sing-tun 使用自有 TCP/IP 协议栈，极限性能、能效以及内存占用均大幅领先于所有旧实现。</p>
+<p>⚠️ <code>with_gvisor</code> <a href="/zh-Hans/docs/installation/build-from-source/#%E6%9E%84%E5%BB%BA%E6%A0%87%E8%AE%B0">构建标记</a>已不再默认启用；
+未包含该构建标记时配置 <code>gvisor</code> 或 <code>mixed</code> 将触发废弃警告并自动回退至 sing-tun 自有的 TCP/IP 协议栈。</p>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0 中的更改">
+<p>🗑️ 旧的 LWIP 栈已被弃用并移除。</p>
+</aside>
+<p>TCP/IP 栈。</p>
+<table>
+<thead>
+<tr><th>栈</th><th>描述</th></tr>
+</thead>
+<tbody>
+<tr><td><code>system</code></td><td>基于系统网络栈执行 L3 到 L4 转换</td></tr>
+<tr><td><code>gvisor</code></td><td>基于 <a href="https://github.com/google/gvisor">gVisor</a> 虚拟网络栈执行 L3 到 L4 转换</td></tr>
+<tr><td><code>mixed</code></td><td>混合 <code>system</code> TCP 栈与 <code>gvisor</code> UDP 栈</td></tr>
+</tbody>
+</table>
+<h4 id="multi_queue">multi_queue</h4>
+<aside data-type="info" data-title="">
+<p>仅在 Linux 下被支持，且需要使用 sing-tun 自有的 TCP/IP 协议栈。</p>
+</aside>
+<p>启用基于 <code>IFF_MULTI_QUEUE</code> 的多队列支持，使吞吐量能够随 CPU 核心数量扩展。</p>
+<h4 id="include_interface">include_interface</h4>
+<aside data-type="info" data-title="">
+<p>接口规则仅在 Linux 下被支持，并且需要 <code>auto_route</code>。</p>
+</aside>
+<p>限制被路由的接口。默认不限制。</p>
+<p>与 <code>exclude_interface</code> 冲突。</p>
+<h4 id="exclude_interface">exclude_interface</h4>
+<aside data-type="warn" data-title="">
+<p>当 <code>strict_route</code> 启用，到被排除接口的回程流量将不会被自动排除，因此也要添加它们（例：<code>br-lan</code> 与 <code>pppoe-wan</code>）。</p>
+</aside>
+<p>排除路由的接口。</p>
+<p>与 <code>include_interface</code> 冲突。</p>
+<h4 id="include_uid">include_uid</h4>
+<aside data-type="info" data-title="">
+<p>UID 规则仅在 Linux 下被支持，并且需要 <code>auto_route</code>。</p>
+</aside>
+<p>限制被路由的用户。默认不限制。</p>
+<h4 id="include_uid_range">include_uid_range</h4>
+<p>限制被路由的用户范围。</p>
+<h4 id="exclude_uid">exclude_uid</h4>
+<p>排除路由的用户。</p>
+<h4 id="exclude_uid_range">exclude_uid_range</h4>
+<p>排除路由的用户范围。</p>
+<h4 id="include_android_user">include_android_user</h4>
+<aside data-type="info" data-title="">
+<p>Android 用户和应用规则仅在 Android 下被支持，并且需要 <code>auto_route</code>。</p>
+</aside>
+<p>限制被路由的 Android 用户。</p>
+<table>
+<thead>
+<tr><th>常用用户</th><th>ID</th></tr>
+</thead>
+<tbody>
+<tr><td>主用户</td><td>0</td></tr>
+<tr><td>工作资料</td><td>10</td></tr>
+</tbody>
+</table>
+<h4 id="include_package">include_package</h4>
+<p>限制被路由的 Android 应用包名。</p>
+<h4 id="exclude_package">exclude_package</h4>
+<p>排除路由的 Android 应用包名。</p>
+<h4 id="include_mac_address">include_mac_address</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux，且需要 <code>auto_route</code> 和 <code>auto_redirect</code> 已启用。</p>
+</aside>
+<p>限制被路由的 MAC 地址。默认不限制。</p>
+<p>与 <code>exclude_mac_address</code> 冲突。</p>
+<h4 id="exclude_mac_address">exclude_mac_address</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux，且需要 <code>auto_route</code> 和 <code>auto_redirect</code> 已启用。</p>
+</aside>
+<p>排除路由的 MAC 地址。</p>
+<p>与 <code>include_mac_address</code> 冲突。</p>
+<h4 id="platform">platform</h4>
+<p>平台特定的设置，由客户端应用提供。</p>
+<h4 id="platformhttp_proxy">platform.http_proxy</h4>
+<p>系统 HTTP 代理设置。</p>
+<h5 id="platformhttp_proxyenabled">platform.http_proxy.enabled</h5>
+<p>启用系统 HTTP 代理。</p>
+<h5 id="platformhttp_proxyserver">platform.http_proxy.server</h5>
+<p><strong>必填</strong></p>
+<p>系统 HTTP 代理服务器地址。</p>
+<h5 id="platformhttp_proxyserver_port">platform.http_proxy.server_port</h5>
+<p><strong>必填</strong></p>
+<p>系统 HTTP 代理服务器端口。</p>
+<h5 id="platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</h5>
+<aside data-type="info" data-title="">
+<p>在 Apple 平台上，<code>bypass_domain</code> 中的条目匹配主机名的<strong>后缀</strong>。</p>
+</aside>
+<p>绕过 HTTP 代理的主机名列表。</p>
+<h5 id="platformhttp_proxymatch_domain">platform.http_proxy.match_domain</h5>
+<aside data-type="info" data-title="">
+<p>仅在 Apple 平台图形客户端中支持。</p>
+</aside>
+<p>使用 HTTP 代理的主机名列表。</p>
+<h3 id="udp-nat-字段">UDP NAT 字段</h3>
+<p>参阅 <a href="/zh-Hans/docs/configuration/shared/udp-nat/">UDP NAT 字段</a>。</p>
+14:["$","$L23",null,{"lang":"zh-Hans","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Tun","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Tun · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-Hans/docs/configuration/inbound/tun/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

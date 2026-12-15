@@ -1,0 +1,24 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>sing-box</title>
+<link rel="canonical" href="https://sing-box.sagernet.org/en/docs/configuration/route/rule_action/">
+<script>
+let target = "/en/docs/configuration/route/rule_action/";
+let hash = location.hash;
+const aliases = {"outbound_1":"outbound-1","route-options-fields_1":"route-options-fields-1","timeout_1":"timeout-1"};
+try {
+  const key = decodeURIComponent(hash.slice(1));
+  if (Object.hasOwn(aliases, key)) {
+    const alias = aliases[key];
+    if (alias.startsWith("/")) {
+      target = alias;
+      hash = "";
+    } else {
+      hash = "#" + alias;
+    }
+  }
+} catch {}
+location.replace(target + location.search + hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=/en/docs/configuration/route/rule_action/"></noscript>
+<a href="/en/docs/configuration/route/rule_action/">sing-box</a>

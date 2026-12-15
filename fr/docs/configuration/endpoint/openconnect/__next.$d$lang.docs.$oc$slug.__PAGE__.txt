@@ -1,0 +1,442 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T6566,<aside data-type="info" data-title="Depuis sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Modifications dans sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<p><strong>Client uniquement</strong></p>
+<h2 id="structure">Structure</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openconnect&quot;,
+  &quot;tag&quot;: &quot;oc-client&quot;,
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+
+  ... // Champs UDP NAT
+
+  &quot;server&quot;: &quot;vpn.example.com&quot;,
+  &quot;flavor&quot;: &quot;anyconnect&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_group&quot;: &quot;&quot;,
+  &quot;cookie&quot;: &quot;&quot;,
+  &quot;token&quot;: {
+    &quot;mode&quot;: &quot;&quot;,
+    &quot;secret&quot;: &quot;&quot;,
+    &quot;secret_path&quot;: &quot;&quot;,
+    &quot;pin&quot;: &quot;&quot;,
+    &quot;password&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;counter&quot;: 0
+  },
+  &quot;reported_os&quot;: &quot;&quot;,
+  &quot;user_agent&quot;: &quot;&quot;,
+  &quot;version&quot;: &quot;&quot;,
+  &quot;local_hostname&quot;: &quot;&quot;,
+  &quot;mobile&quot;: {
+    &quot;platform_version&quot;: &quot;&quot;,
+    &quot;device_type&quot;: &quot;&quot;,
+    &quot;device_unique_id&quot;: &quot;&quot;
+  },
+  &quot;csd&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;hip&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;tncc&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;user_agent&quot;: &quot;&quot;,
+    &quot;machine_identification_enabled&quot;: false,
+    &quot;certificates&quot;: [
+      {
+        &quot;certificate&quot;: [],
+        &quot;certificate_path&quot;: &quot;&quot;
+      }
+    ]
+  },
+  &quot;fortinet_host_check&quot;: {
+    &quot;hostcheck&quot;: &quot;&quot;,
+    &quot;check_virtual_desktop&quot;: &quot;&quot;
+  },
+  &quot;no_udp&quot;: false,
+  &quot;dtls_local_port&quot;: 0,
+  &quot;compression_disabled&quot;: false,
+  &quot;compression_mode&quot;: &quot;&quot;,
+  &quot;ipv6_disabled&quot;: false,
+  &quot;http_keepalive_disabled&quot;: false,
+  &quot;xml_post_disabled&quot;: false,
+  &quot;external_auth_disabled&quot;: false,
+  &quot;password_authentication_disabled&quot;: false,
+  &quot;tcp_keep_alive_enabled&quot;: false,
+  &quot;pfs&quot;: false,
+  &quot;mtu&quot;: 0,
+  &quot;base_mtu&quot;: 0,
+  &quot;dpd_interval&quot;: &quot;&quot;,
+  &quot;reconnect_timeout&quot;: &quot;&quot;,
+  &quot;trojan_interval&quot;: &quot;&quot;,
+  &quot;queue_length&quot;: 0,
+  &quot;allow_insecure_crypto&quot;: false,
+  &quot;tls&quot;: {
+    &quot;insecure&quot;: false,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;system_trust_disabled&quot;: false,
+    &quot;certificate_authority&quot;: [],
+    &quot;certificate_authority_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;client_key_password&quot;: &quot;&quot;,
+    &quot;mca_certificate&quot;: [],
+    &quot;mca_certificate_path&quot;: &quot;&quot;,
+    &quot;mca_key&quot;: [],
+    &quot;mca_key_path&quot;: &quot;&quot;,
+    &quot;mca_key_password&quot;: &quot;&quot;
+  },
+  &quot;form_entries&quot;: [
+    {
+      &quot;form_id&quot;: &quot;&quot;,
+      &quot;submission_key&quot;: &quot;&quot;,
+      &quot;name&quot;: &quot;&quot;,
+      &quot;value&quot;: &quot;&quot;,
+      &quot;promote&quot;: false
+    }
+  ],
+  &quot;on_demand&quot;: false,
+
+  ... // Champs de connexion
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Vous pouvez omettre les crochets de tableau JSON [] lorsque le contenu ne comporte qu’un seul élément.</p>
+</aside>
+<h2 id="fields">Champs</h2>
+<h3 id="system">system</h3>
+<p>Utilise une interface système.</p>
+<p>Nécessite des privilèges et ne doit pas entrer en conflit avec des interfaces système existantes.</p>
+<p>Si cette option est désactivée, sing-box utilise la pile réseau interne.</p>
+<h3 id="name">name</h3>
+<p>Nom personnalisé de l’interface système.</p>
+<p>Un nom d’interface <code>oc</code> généré automatiquement est utilisé par défaut.</p>
+<h3 id="server">server</h3>
+<p><strong>Obligatoire</strong></p>
+<p>URL HTTPS du serveur VPN OpenConnect.</p>
+<p>Le schéma <code>https://</code> est ajouté s’il est omis. Les informations utilisateur, requêtes et fragments d’URL ne sont pas pris en charge.</p>
+<h3 id="flavor">flavor</h3>
+<p>Variante du protocole OpenConnect : <code>anyconnect</code>, <code>gp</code>, <code>fortinet</code>, <code>f5</code>, <code>pulse</code> ou <code>nc</code>.</p>
+<p><code>anyconnect</code> est utilisé par défaut.</p>
+<h3 id="username">username</h3>
+<p>Nom d’utilisateur utilisé pour remplir les champs de formulaire d’authentification correspondants.</p>
+<h3 id="password">password</h3>
+<p>Mot de passe utilisé pour remplir les champs de formulaire d’authentification correspondants.</p>
+<h3 id="auth_group">auth_group</h3>
+<p>Groupe d’authentification utilisé pour présélectionner le groupe, le realm, le domaine ou la passerelle correspondant lorsque la variante sélectionnée le permet.</p>
+<h3 id="cookie">cookie</h3>
+<p>Session d’authentification existante utilisée pour se connecter sans demander d’abord les identifiants.</p>
+<p>Le format accepté dépend de <code>flavor</code> :</p>
+<ul>
+<li><code>anyconnect</code> : une valeur <code>webvpn</code>, ou une liste de cookies séparés par des points-virgules contenant <code>webvpn</code>.</li>
+<li><code>gp</code> : la chaîne de requête authentifiée complète renvoyée par l’authentification GlobalProtect.</li>
+<li><code>nc</code> : une valeur <code>DSID</code>, ou une liste de cookies séparés par des points-virgules contenant <code>DSID</code>.</li>
+<li><code>pulse</code> : la valeur brute du cookie d’authentification Pulse.</li>
+<li><code>f5</code> : une valeur <code>MRHSession</code>, ou une liste de cookies séparés par des points-virgules contenant <code>MRHSession</code> et éventuellement <code>F5_ST</code>.</li>
+<li><code>fortinet</code> : une valeur <code>SVPNCOOKIE</code>, ou une liste de cookies séparés par des points-virgules contenant <code>SVPNCOOKIE</code>.</li>
+</ul>
+<p>Si le serveur rejette la session fournie, une authentification normale est tentée.</p>
+<h3 id="token">token</h3>
+<p>Configuration du jeton permettant de répondre automatiquement aux champs de jeton correspondants ou à l’authentification HTTP Bearer.</p>
+<p>L’un des champs <code>token.secret</code> ou <code>token.secret_path</code> est obligatoire.</p>
+<h3 id="tokenmode">token.mode</h3>
+<p><strong>Obligatoire</strong></p>
+<p>Mode du jeton, parmi :</p>
+<ul>
+<li><code>totp</code> : mot de passe à usage unique basé sur le temps.</li>
+<li><code>hotp</code> : mot de passe à usage unique basé sur HMAC.</li>
+<li><code>stoken</code> : jeton logiciel RSA SecurID.</li>
+<li><code>oidc</code> : jeton d’accès OIDC utilisé pour l’authentification HTTP Bearer.</li>
+</ul>
+<h3 id="tokensecret">token.secret</h3>
+<p>Secret du jeton logiciel.</p>
+<p>Pour <code>totp</code> et <code>hotp</code>, il peut s’agir d’un secret Base32, d’un secret préfixé par <code>base32:</code> ou d’un URI <code>otpauth://</code> du type correspondant.</p>
+<p>Pour <code>stoken</code>, il s’agit du contenu encodé du jeton CTF RSA SecurID.</p>
+<p>Pour <code>oidc</code>, il s’agit de la valeur du jeton d’accès.</p>
+<p>Incompatible avec <code>token.secret_path</code>.</p>
+<h3 id="tokensecret_path">token.secret_path</h3>
+<p>Chemin du secret du jeton logiciel ou du jeton d’accès OIDC.</p>
+<p>Incompatible avec <code>token.secret</code>.</p>
+<h3 id="tokenpin">token.pin</h3>
+<p>PIN RSA SecurID pour le mode <code>stoken</code>.</p>
+<h3 id="tokenpassword">token.password</h3>
+<p>Mot de passe permettant de déchiffrer un jeton RSA SecurID protégé par mot de passe en mode <code>stoken</code>.</p>
+<h3 id="tokendevice_id">token.device_id</h3>
+<p>ID d’appareil permettant de déchiffrer un jeton RSA SecurID lié à un appareil en mode <code>stoken</code>.</p>
+<h3 id="tokencounter">token.counter</h3>
+<p>Compteur initial pour le mode <code>hotp</code>.</p>
+<p>S’il vaut zéro, le compteur d’un URI <code>otpauth://</code> est utilisé s’il est présent ; sinon, le compteur commence à zéro.</p>
+<h3 id="reported_os">reported_os</h3>
+<p>Identité du système d’exploitation signalée au serveur VPN lorsque la variante sélectionnée le permet.</p>
+<p>Pour <code>anyconnect</code>, <code>gp</code> et <code>pulse</code>, les valeurs prises en charge sont <code>linux</code>, <code>linux-64</code>, <code>win</code>, <code>mac-intel</code>, <code>android</code> et <code>apple-ios</code>.</p>
+<p>La valeur par défaut est choisie selon la plateforme du système : <code>win</code> sous Windows, <code>mac-intel</code> sous macOS, <code>android</code> sous Android, <code>apple-ios</code> sous iOS, et <code>linux-64</code> ou <code>linux</code> sur les autres systèmes 64 bits ou 32 bits.</p>
+<h3 id="user_agent">user_agent</h3>
+<p>User-agent signalé au serveur VPN lorsque la variante sélectionnée le permet.</p>
+<p>La valeur par défaut dépend de la variante. AnyConnect, Network Connect, Pulse et F5 utilisent <code>AnyConnect-compatible OpenConnect VPN Agent v9.21</code> ; GlobalProtect utilise <code>PAN GlobalProtect</code> ; Fortinet utilise <code>Mozilla/5.0 SV1</code>.</p>
+<h3 id="version">version</h3>
+<p>Version du client signalée séparément de <code>user_agent</code> lorsque la variante sélectionnée le permet.</p>
+<p><code>v9.21</code> est utilisé par défaut.</p>
+<h3 id="local_hostname">local_hostname</h3>
+<p>Nom d’hôte local signalé au serveur VPN lorsque la variante sélectionnée le permet.</p>
+<p>Le nom d’hôte du système est utilisé par défaut, ou <code>localhost</code> s’il n’est pas disponible.</p>
+<h3 id="mobile">mobile</h3>
+<p>Identité de client mobile AnyConnect. Si elle est configurée, les trois champs sont obligatoires.</p>
+<h3 id="mobileplatform_version">mobile.platform_version</h3>
+<p>Version du système d’exploitation mobile signalée au serveur AnyConnect.</p>
+<h3 id="mobiledevice_type">mobile.device_type</h3>
+<p>Modèle ou type d’appareil mobile signalé au serveur AnyConnect.</p>
+<h3 id="mobiledevice_unique_id">mobile.device_unique_id</h3>
+<p>Identifiant d’appareil mobile signalé au serveur AnyConnect.</p>
+<h3 id="csd">csd</h3>
+<p>Options de conformité CSD/analyse de l’hôte d’AnyConnect.</p>
+<p>Le traitement CSD intégré est utilisé par défaut lorsque le serveur le demande.</p>
+<h3 id="csdwrapper_path">csd.wrapper_path</h3>
+<p>Chemin d’un exécutable wrapper CSD AnyConnect externe.</p>
+<p>Le traitement CSD intégré est utilisé si ce champ est vide.</p>
+<h3 id="hip">hip</h3>
+<p>Options de vérification et de rapport HIP de GlobalProtect.</p>
+<p>Le rapport HIP intégré est utilisé par défaut lorsque le serveur le demande.</p>
+<h3 id="hipwrapper_path">hip.wrapper_path</h3>
+<p>Chemin d’un exécutable wrapper de rapport HIP GlobalProtect externe.</p>
+<p>Le rapport HIP intégré est utilisé si ce champ est vide.</p>
+<h3 id="tncc">tncc</h3>
+<p>Options de conformité TNCC de Network Connect.</p>
+<p>Le traitement TNCC intégré est utilisé par défaut lorsque le serveur le demande.</p>
+<h3 id="tnccwrapper_path">tncc.wrapper_path</h3>
+<p>Chemin d’un exécutable wrapper TNCC Network Connect externe.</p>
+<p>Le traitement TNCC intégré est utilisé si ce champ est vide.</p>
+<p>Incompatible avec <code>tncc.device_id</code>, <code>tncc.user_agent</code>, <code>tncc.machine_identification_enabled</code> et <code>tncc.certificates</code>.</p>
+<h3 id="tnccdevice_id">tncc.device_id</h3>
+<p>ID d’appareil signalé par le gestionnaire TNCC intégré.</p>
+<p>Incompatible avec <code>tncc.wrapper_path</code>.</p>
+<h3 id="tnccuser_agent">tncc.user_agent</h3>
+<p>User-agent utilisé par le gestionnaire TNCC intégré.</p>
+<p><code>Neoteris HC Http</code> est utilisé par défaut.</p>
+<p>Incompatible avec <code>tncc.wrapper_path</code>.</p>
+<h3 id="tnccmachine_identification_enabled">tncc.machine_identification_enabled</h3>
+<p>Active l’identification de la machine par le TNCC intégré, y compris la plateforme, le nom d’hôte et les adresses MAC observées.</p>
+<p>Incompatible avec <code>tncc.wrapper_path</code>.</p>
+<h3 id="tncccertificates">tncc.certificates</h3>
+<p>Certificats de machine utilisés par le gestionnaire TNCC intégré pour répondre aux demandes de certificat.</p>
+<p>Nécessite <code>tncc.machine_identification_enabled</code>.</p>
+<p>Incompatible avec <code>tncc.wrapper_path</code>.</p>
+<h3 id="tncccertificatescertificate">tncc.certificates.certificate</h3>
+<p>Contenu du certificat de machine TNCC au format PEM.</p>
+<p>Incompatible avec <code>tncc.certificates.certificate_path</code>.</p>
+<h3 id="tncccertificatescertificate_path">tncc.certificates.certificate_path</h3>
+<p>Chemin du certificat de machine TNCC au format PEM.</p>
+<p>Incompatible avec <code>tncc.certificates.certificate</code>.</p>
+<h3 id="fortinet_host_check">fortinet_host_check</h3>
+<p>Remplacement du résultat hostcheck de Fortinet, transmis lorsque le serveur le demande.</p>
+<p>Désactivé si <code>fortinet_host_check.hostcheck</code> est vide.</p>
+<p>Certains serveurs Fortinet ne demandent le hostcheck qu’aux user-agents FortiClient reconnus. Configurez <code>user_agent</code> si la politique du serveur l’exige.</p>
+<h3 id="fortinet_host_checkhostcheck">fortinet_host_check.hostcheck</h3>
+<p>Chaîne de résultat hostcheck de Fortinet.</p>
+<p>Le format habituel est <code>&lt;security-status&gt;,&lt;os-version&gt;</code>, par exemple <code>0100,10.0.19042</code>. <code>security-status</code> contient quatre caractères <code>0</code> ou <code>1</code> représentant, dans l’ordre, le pare-feu tiers, l’antivirus tiers, le pare-feu FortiClient et l’antivirus FortiClient.</p>
+<h3 id="fortinet_host_checkcheck_virtual_desktop">fortinet_host_check.check_virtual_desktop</h3>
+<p>Chaîne de résultat de la vérification de bureau virtuel de Fortinet.</p>
+<p>FortiClient envoie habituellement des adresses MAC séparées par des deux-points et jointes par <code>|</code>, par exemple <code>74:78:27:4d:81:93|84:1b:77:3a:95:84</code>.</p>
+<h3 id="no_udp">no_udp</h3>
+<p>Désactive le canal de données secondaire DTLS ou ESP et utilise uniquement le canal de données TLS.</p>
+<h3 id="dtls_local_port">dtls_local_port</h3>
+<p>Port UDP local utilisé par le canal de données secondaire DTLS ou ESP direct.</p>
+<p>Un port éphémère sélectionné automatiquement est utilisé par défaut.</p>
+<h3 id="compression_disabled">compression_disabled</h3>
+<p>Désactive la négociation de compression d’AnyConnect.</p>
+<p>Par défaut, la compression sans état <code>oc-lz4</code> et <code>lzs</code> est négociée pour CSTP et DTLS lorsque le serveur la prend en charge.</p>
+<p>Incompatible avec <code>compression_mode</code> défini sur <code>all</code>.</p>
+<h3 id="compression_mode">compression_mode</h3>
+<p>Mode de compression d’AnyConnect, parmi :</p>
+<ul>
+<li><code>stateless</code> : annonce la compression sans état <code>oc-lz4</code> et <code>lzs</code>.</li>
+<li><code>all</code> : annonce en plus la compression avec état <code>deflate</code> pour CSTP.</li>
+</ul>
+<p><code>stateless</code> est utilisé par défaut.</p>
+<h3 id="ipv6_disabled">ipv6_disabled</h3>
+<p>Désactive la demande et l’utilisation de la configuration de tunnel IPv6.</p>
+<h3 id="http_keepalive_disabled">http_keepalive_disabled</h3>
+<p>Désactive la réutilisation des connexions HTTP pendant les requêtes d’authentification et de configuration.</p>
+<h3 id="xml_post_disabled">xml_post_disabled</h3>
+<p>Désactive l’authentification XML POST d’AnyConnect et démarre l’authentification avec l’ancien flux GET.</p>
+<h3 id="external_auth_disabled">external_auth_disabled</h3>
+<p>Désactive l’authentification par navigateur externe, comme SSO et SAML, pour AnyConnect, GlobalProtect et Fortinet.</p>
+<h3 id="password_authentication_disabled">password_authentication_disabled</h3>
+<p>Interrompt l’authentification AnyConnect si le serveur renvoie un formulaire d’authentification autre qu’un succès, comme le fait l’option <code>--no-passwd</code> d’OpenConnect.</p>
+<h3 id="tcp_keep_alive_enabled">tcp_keep_alive_enabled</h3>
+<p>Active le keepalive TCP pour les connexions directes au serveur VPN.</p>
+<p>Définir <code>tcp_keep_alive</code> ou <code>tcp_keep_alive_interval</code> l’active également. S’il est activé sans aucune de ces durées, les valeurs par défaut du système d’exploitation sont utilisées.</p>
+<p>Incompatible avec <code>disable_tcp_keep_alive</code>.</p>
+<h3 id="pfs">pfs</h3>
+<p>Exige des suites de chiffrement TLS à confidentialité persistante pour TLS 1.2 et les versions antérieures.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU de tunnel préféré.</p>
+<p>Le MTU négocié est limité à cette valeur.</p>
+<p>Les valeurs non nulles inférieures à <code>576</code> sont traitées comme <code>576</code>. La valeur maximale est <code>65535</code>.</p>
+<h3 id="base_mtu">base_mtu</h3>
+<p>MTU de chemin de base utilisé pour calculer le MTU du tunnel AnyConnect, GlobalProtect, F5 et Fortinet, après déduction de la surcharge IP externe, du transport et du protocole.</p>
+<p><code>1406</code> est utilisé par défaut.</p>
+<p>Ces variantes traitent les valeurs inférieures à <code>1280</code> comme <code>1280</code>. La valeur maximale est <code>65535</code>.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Remplace l’intervalle de détection des pairs morts (DPD).</p>
+<p>L’intervalle fourni par le serveur ou propre à la variante est utilisé par défaut.</p>
+<p>Les valeurs positives inférieures à <code>2s</code> sont traitées comme <code>2s</code>. La valeur ne doit pas être négative.</p>
+<h3 id="reconnect_timeout">reconnect_timeout</h3>
+<p>Temps d’attente cumulé maximal après des tentatives de reconnexion infructueuses.</p>
+<p><code>300s</code> est utilisé par défaut.</p>
+<p>La valeur ne doit pas être négative.</p>
+<h3 id="trojan_interval">trojan_interval</h3>
+<p>Remplace l’intervalle entre les rapports HIP de GlobalProtect ou les vérifications TNCC de Network Connect.</p>
+<p>L’intervalle fourni par le serveur est utilisé par défaut. GlobalProtect utilise <code>1h</code> lorsque le serveur n’en fournit pas.</p>
+<p>La valeur ne doit pas être négative.</p>
+<h3 id="queue_length">queue_length</h3>
+<p>Longueur des files de paquets entrants et sortants entre le transport VPN et l’interface du tunnel.</p>
+<p><code>32</code> est utilisé par défaut.</p>
+<h3 id="allow_insecure_crypto">allow_insecure_crypto</h3>
+<p>Active les suites de chiffrement TLS et DTLS faibles ainsi que la compatibilité TLS 1.0 requises par les anciens serveurs VPN.</p>
+<p>Désactivé par défaut ; les versions de TLS antérieures à 1.2 sont alors rejetées.</p>
+<h3 id="tls">tls</h3>
+<p>Configuration TLS d’OpenConnect.</p>
+<h3 id="tlsinsecure">tls.insecure</h3>
+<p>Désactive la vérification du certificat et du nom d’hôte du serveur VPN.</p>
+<p>Désactivé par défaut. Privilégiez si possible <code>tls.certificate_authority</code> ou <code>tls.peer_fingerprint</code>.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>Nom de serveur utilisé pour le SNI TLS et la vérification du nom d’hôte du certificat.</p>
+<p>Le nom d’hôte de <code>server</code> est utilisé par défaut.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Empreintes de certificat de serveur autorisées. Une chaîne unique ou une liste peut être spécifiée.</p>
+<p>Formats pris en charge :</p>
+<ul>
+<li>Une empreinte de certificat SHA-1 sans préfixe, compatible avec l’option <code>--servercert</code> d’OpenConnect.</li>
+<li><code>sha1:&lt;hex&gt;</code> : empreinte SPKI SHA-1.</li>
+<li><code>sha256:&lt;hex&gt;</code> : empreinte SPKI SHA-256.</li>
+<li><code>pin-sha256:&lt;base64&gt;</code> : épinglage SPKI SHA-256 encodé en Base64.</li>
+</ul>
+<p>Dans tous les formats, l’empreinte encodée peut être abrégée en un préfixe d’au moins quatre caractères. Si ce champ est configuré, le certificat du pair doit correspondre à l’une de ces empreintes ; une correspondance peut autoriser un certificat qui ne serait pas approuvé autrement.</p>
+<h3 id="tlssystem_trust_disabled">tls.system_trust_disabled</h3>
+<p>Désactive le magasin de certificats d’AC du système.</p>
+<p>Si cette option est activée, utilisez <code>tls.certificate_authority</code> ou <code>tls.peer_fingerprint</code> pour établir la confiance.</p>
+<h3 id="tlscertificate_authority">tls.certificate_authority</h3>
+<p>Contenu de certificats d’AC de confiance supplémentaires au format PEM.</p>
+<p>Les certificats sont ajoutés au magasin de certificats du système.</p>
+<p>Incompatible avec <code>tls.certificate_authority_path</code>.</p>
+<h3 id="tlscertificate_authority_path">tls.certificate_authority_path</h3>
+<p>Chemin de certificats d’AC de confiance supplémentaires au format PEM.</p>
+<p>Les certificats sont ajoutés au magasin de certificats du système.</p>
+<p>Incompatible avec <code>tls.certificate_authority</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Contenu de la chaîne de certificats du client au format PEM.</p>
+<p>Incompatible avec <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Chemin de la chaîne de certificats du client au format PEM.</p>
+<p>Incompatible avec <code>tls.client_certificate</code>.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>Contenu de la clé privée du client au format PEM.</p>
+<p>Incompatible avec <code>tls.client_key_path</code>.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>Chemin de la clé privée du client au format PEM.</p>
+<p>Incompatible avec <code>tls.client_key</code>.</p>
+<p>Le certificat et la clé du client doivent être tous deux définis ou tous deux vides.</p>
+<h3 id="tlsclient_key_password">tls.client_key_password</h3>
+<p>Mot de passe de la clé privée chiffrée du client.</p>
+<h3 id="tlsmca_certificate">tls.mca_certificate</h3>
+<p>Contenu de la chaîne de certificats de l’authentification multi-certificats (MCA) d’AnyConnect au format PEM.</p>
+<p>Incompatible avec <code>tls.mca_certificate_path</code>.</p>
+<h3 id="tlsmca_certificate_path">tls.mca_certificate_path</h3>
+<p>Chemin de la chaîne de certificats de l’authentification multi-certificats (MCA) d’AnyConnect au format PEM.</p>
+<p>Incompatible avec <code>tls.mca_certificate</code>.</p>
+<h3 id="tlsmca_key">tls.mca_key</h3>
+<p>Contenu de la clé privée de l’authentification multi-certificats (MCA) d’AnyConnect au format PEM.</p>
+<p>Incompatible avec <code>tls.mca_key_path</code>.</p>
+<h3 id="tlsmca_key_path">tls.mca_key_path</h3>
+<p>Chemin de la clé privée de l’authentification multi-certificats (MCA) d’AnyConnect au format PEM.</p>
+<p>Incompatible avec <code>tls.mca_key</code>.</p>
+<p>Le certificat et la clé MCA doivent être tous deux définis ou tous deux vides.</p>
+<h3 id="tlsmca_key_password">tls.mca_key_password</h3>
+<p>Mot de passe de la clé privée MCA chiffrée.</p>
+<h3 id="form_entries">form_entries</h3>
+<p>Remplacements de champs de formulaire d’authentification.</p>
+<p>Une entrée correspond par <code>submission_key</code> si celui-ci est défini, sinon par la combinaison de <code>form_id</code> et de <code>name</code>. Les entrées correspondantes ultérieures sont prioritaires.</p>
+<h3 id="form_entriesform_id">form_entries.form_id</h3>
+<p>Identifiant du formulaire d’authentification, utilisé avec <code>form_entries.name</code> lorsque <code>form_entries.submission_key</code> est vide.</p>
+<h3 id="form_entriessubmission_key">form_entries.submission_key</h3>
+<p>Clé de soumission du champ d’authentification.</p>
+<p><code>form_entries.submission_key</code>, ou à la fois <code>form_entries.form_id</code> et <code>form_entries.name</code>, est obligatoire.</p>
+<h3 id="form_entriesname">form_entries.name</h3>
+<p>Nom du champ d’authentification, utilisé avec <code>form_entries.form_id</code> lorsque <code>form_entries.submission_key</code> est vide.</p>
+<h3 id="form_entriesvalue">form_entries.value</h3>
+<p>Valeur fournie automatiquement pour le champ d’authentification correspondant.</p>
+<p>Incompatible avec <code>form_entries.promote</code>.</p>
+<h3 id="form_entriespromote">form_entries.promote</h3>
+<p>Demande le champ d’authentification correspondant de manière interactive au lieu de fournir une valeur automatique.</p>
+<p>Incompatible avec <code>form_entries.value</code>.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="Depuis sing-box 1.15.0"></aside>
+<p>Autorise la déconnexion du point de terminaison lorsque c’est nécessaire.</p>
+<h2 id="udp-nat-fields">Champs UDP NAT</h2>
+<p>Voir <a href="/fr/docs/configuration/shared/udp-nat/">Champs UDP NAT</a> pour plus de détails.</p>
+<h2 id="dial-fields">Champs de connexion</h2>
+<p>Voir <a href="/fr/docs/configuration/shared/dial/">Champs de connexion</a> pour plus de détails.</p>
+<h2 id="interactive-authentication">Authentification interactive</h2>
+<p>Utilisez <code>Outils</code> &gt; <code>Points de terminaison</code> dans le tableau de bord sing-box ou dans n’importe quel client graphique sing-box pour authentifier et gérer le point de terminaison.</p>
+<h2 id="dns">DNS</h2>
+<p>Configurez un <a href="/fr/docs/configuration/dns/server/openconnect/">serveur DNS OpenConnect</a> pour utiliser les paramètres DNS envoyés.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"fr","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Client OpenConnect","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openconnect","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"fr","slug":["configuration","endpoint","openconnect"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"fr","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"fr","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Client OpenConnect · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/fr/docs/configuration/endpoint/openconnect/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

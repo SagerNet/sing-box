@@ -1,0 +1,78 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:Tfcd,<p><a href="/hi/docs/configuration/route/rule/#source_mac_address"><code>source_mac_address</code></a> और
+<a href="/hi/docs/configuration/route/rule/#source_hostname"><code>source_hostname</code></a> नियम आइटम का इस्तेमाल करके
+LAN डिवाइस को MAC एड्रेस और होस्टनेम से मैच करें।</p>
+<p>जब ये नियम आइटम मौजूद हों या जब कोई <a href="/hi/docs/configuration/dns/server/local/">लोकल DNS सर्वर</a>
+<a href="/hi/docs/configuration/dns/server/local/#neighbor_domain">neighbor_domain</a> सेट करे, तो नेबर रिज़ॉल्यूशन
+अपने आप चालू हो जाता है।
+नियमों के बिना लॉगिंग के लिए इसे बलपूर्वक चालू करने हेतु <a href="/hi/docs/configuration/route/#find_neighbor"><code>route.find_neighbor</code></a> इस्तेमाल करें।</p>
+<h2 id="linux">Linux</h2>
+<p>नेटिव रूप से काम करता है। किसी विशेष सेटअप की ज़रूरत नहीं।</p>
+<p>होस्टनेम रिज़ॉल्यूशन के लिए DHCP लीज़ फ़ाइलों की आवश्यकता होती है,
+जिनका सामान्य DHCP सर्वरों (dnsmasq, odhcpd, ISC dhcpd, Kea) से अपने आप पता लगाया जाता है।
+<a href="/hi/docs/configuration/route/#dhcp_lease_files"><code>route.dhcp_lease_files</code></a> के ज़रिए कस्टम पाथ सेट किए जा सकते हैं।</p>
+<h2 id="android">Android</h2>
+<aside data-type="info" data-title="">
+<p>केवल ग्राफ़िकल क्लाइंट में समर्थित।</p>
+</aside>
+<p>Android 11 या उससे नया और ROOT ज़रूरी है।</p>
+<p>VPN कनेक्शन शेयर करने के लिए <a href="https://github.com/Mygod/VPNHotspot">VPNHotspot</a> का इस्तेमाल ज़रूरी है।
+&quot;कनेक्ट किए गए डिवाइस के लिए VPN का उपयोग करें&quot; जैसे ROM के बिल्ट-इन फ़ीचर VPN शेयर कर सकते हैं
+लेकिन MAC एड्रेस या होस्टनेम की जानकारी नहीं दे सकते।</p>
+<p>VPNHotspot सेटिंग्स में <strong>IP Masquerade Mode</strong> को <strong>None</strong> पर सेट करें।</p>
+<p>केवल रूट/DNS नियम समर्थित हैं। TUN include/exclude रूट समर्थित नहीं हैं।</p>
+<h3 id="hostname-visibility">होस्टनेम दृश्यता</h3>
+<p>होस्टनेम sing-box में तभी दिखाई देता है जब वह VPNHotspot में दिखाई दे।
+Apple डिवाइस के लिए, कनेक्टेड नेटवर्क की Wi-Fi सेटिंग्स में <strong>निजी Wi-Fi पता</strong> को
+<strong>बदलता हुआ</strong> से <strong>स्थिर</strong> में बदलें। गैर-Apple डिवाइस हमेशा दिखाई देते हैं।</p>
+<h2 id="macos">macOS</h2>
+<p>स्टैंडअलोन वर्शन (macOS सिस्टम एक्सटेंशन) ज़रूरी है।
+App Store वर्शन VPN को हॉटस्पॉट के रूप में शेयर कर सकता है लेकिन MAC एड्रेस या होस्टनेम पढ़ने का समर्थन नहीं करता।</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"hi","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"नेबर रिज़ॉल्यूशन","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/neighbor","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"hi","slug":["configuration","shared","neighbor"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"hi","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"hi","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"नेबर रिज़ॉल्यूशन · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/hi/docs/configuration/shared/neighbor/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+23:"$undefined"
+16:"$undefined"

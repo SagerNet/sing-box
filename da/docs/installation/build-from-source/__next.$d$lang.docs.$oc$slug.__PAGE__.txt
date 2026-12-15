@@ -1,0 +1,161 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2046,<h2 id="requirements">Krav</h2>
+<h3 id="sing-box-115">sing-box 1.15</h3>
+<ul>
+<li>Go 1.26.11 - ~</li>
+</ul>
+<h3 id="sing-box-114">sing-box 1.14</h3>
+<ul>
+<li>Go 1.26.0 - ~</li>
+</ul>
+<h3 id="sing-box-111">sing-box 1.11</h3>
+<ul>
+<li>Go 1.23.1 - ~</li>
+</ul>
+<h3 id="sing-box-110">sing-box 1.10</h3>
+<ul>
+<li>Go 1.20.0 - ~</li>
+</ul>
+<h3 id="sing-box-19">sing-box 1.9</h3>
+<ul>
+<li>Go 1.18.5 - 1.22.x</li>
+<li>Go 1.20.0 - 1.22.x med tagget <code>with_quic</code> eller <code>with_utls</code> aktiveret</li>
+</ul>
+<h2 id="simple-build">Simpelt build</h2>
+<pre><code class="language-bash">make
+</code></pre>
+<p>Eller byg og installer binærfilen i <code>$GOBIN</code>:</p>
+<pre><code class="language-bash">make install
+</code></pre>
+<h2 id="custom-build">Tilpasset build</h2>
+<pre><code class="language-bash">TAGS=&quot;tag_a tag_b&quot; make
+</code></pre>
+<p>eller</p>
+<pre><code class="language-bash">go build -tags &quot;tag_a tag_b&quot; ./cmd/sing-box
+</code></pre>
+<h2 id="build-tags">Build-tags</h2>
+<table>
+<thead>
+<tr><th>Build-tag</th><th>Aktiveret som standard</th><th>Beskrivelse</th></tr>
+</thead>
+<tbody>
+<tr><td><code>with_quic</code></td><td>✅</td><td>Byg med QUIC-understøttelse, se <a href="/da/docs/configuration/dns/server/">DNS-transporterne QUIC og HTTP3</a>, <a href="/da/docs/configuration/inbound/naive/">Naive-inbound</a>, <a href="/da/docs/configuration/inbound/hysteria/">Hysteria-inbound</a>, <a href="/da/docs/configuration/outbound/hysteria/">Hysteria-outbound</a> og <a href="/da/docs/configuration/shared/v2ray-transport/#quic">V2Ray-transport#QUIC</a>.</td></tr>
+<tr><td><code>with_grpc</code></td><td>❌</td><td>Byg med understøttelse af standard-gRPC, se <a href="/da/docs/configuration/shared/v2ray-transport/#grpc">V2Ray-transport#gRPC</a>.</td></tr>
+<tr><td><code>with_dhcp</code></td><td>✅</td><td>Byg med DHCP-understøttelse, se <a href="/da/docs/configuration/dns/server/">DNS-transporten DHCP</a>.</td></tr>
+<tr><td><code>with_wireguard</code></td><td>✅</td><td>Byg med WireGuard-understøttelse, se <a href="/da/docs/configuration/outbound/wireguard/">WireGuard-outbound</a>.</td></tr>
+<tr><td><code>with_ikev2</code></td><td>✅</td><td>Byg med IKEv2-understøttelse, se <a href="/da/docs/configuration/endpoint/ikev2-client/">IKEv2-klientendpoint</a>, <a href="/da/docs/configuration/endpoint/ikev2-server/">IKEv2-serverendpoint</a> og <a href="/da/docs/configuration/dns/server/ikev2/">IKEv2-DNS-server</a>.</td></tr>
+<tr><td><code>with_utls</code></td><td>✅</td><td>Byg med <a href="https://github.com/refraction-networking/utls">uTLS</a>-understøttelse til udgående TLS, se <a href="/da/docs/configuration/shared/tls/#utls">TLS</a>.</td></tr>
+<tr><td><code>with_acme</code></td><td>✅</td><td>Byg med understøttelse af ACME-udsteder af TLS-certifikater, se <a href="/da/docs/configuration/shared/tls/">TLS</a>.</td></tr>
+<tr><td><code>with_clash_api</code></td><td>✅</td><td>Byg med understøttelse af Clash API, se <a href="/da/docs/configuration/experimental/clash-api/">Clash API</a>.</td></tr>
+<tr><td><code>with_v2ray_api</code></td><td>❌</td><td>Byg med understøttelse af V2Ray API, se <a href="/da/docs/configuration/experimental/v2ray-api/">V2Ray API</a>.</td></tr>
+<tr><td><code>with_gvisor</code></td><td>❌</td><td>Byg med gVisor-understøttelse, kræves af de forældede <a href="/da/docs/configuration/inbound/tun/#stack">Tun-stakke</a> <code>gvisor</code> / <code>mixed</code>.</td></tr>
+<tr><td><code>with_embedded_tor</code> (kræver CGO)</td><td>❌</td><td>Byg med understøttelse af indlejret Tor, se <a href="/da/docs/configuration/outbound/tor/">Tor-outbound</a>.</td></tr>
+<tr><td><code>with_tailscale</code></td><td>✅</td><td>Byg med Tailscale-understøttelse, se <a href="/da/docs/configuration/endpoint/tailscale/">Tailscale-endpoint</a>.</td></tr>
+<tr><td><code>with_naive_outbound</code></td><td>✅</td><td>Byg med understøttelse af NaiveProxy-outbound, se <a href="/da/docs/configuration/outbound/naive/">NaiveProxy-outbound</a>.</td></tr>
+<tr><td><code>with_cloudflared</code></td><td>✅</td><td>Byg med understøttelse af Cloudflare Tunnel-inbound, se <a href="/da/docs/configuration/inbound/cloudflared/">Cloudflared-inbound</a>.</td></tr>
+<tr><td><code>badlinkname</code></td><td>✅</td><td>Aktivér <code>go:linkname</code>-adgang til interne funktioner i standardbiblioteket.</td></tr>
+<tr><td><code>tfogo_checklinkname0</code></td><td>✅</td><td>Angiver, at buildet bruger linker-flaget <code>-checklinkname=0</code>. Kræves sammen med <code>badlinkname</code>.</td></tr>
+</tbody>
+</table>
+<p>Det anbefales ikke at ændre standardlisten over build-tags, medmindre du virkelig ved, hvad du tilføjer.</p>
+<h2 id="linker-flags">Linker-flag</h2>
+<p>De linker-flag, der kræves til officielle builds, vedligeholdes i <code>release/LDFLAGS</code>. Downstream-builds bør bruge filen uændret.</p>
+<table>
+<thead>
+<tr><th>Flag</th><th>Beskrivelse</th></tr>
+</thead>
+<tbody>
+<tr><td><code>-checklinkname=0</code></td><td>Kræves sammen med build-tagget <code>badlinkname</code>.</td></tr>
+</tbody>
+</table>
+<h2 id="for-downstream-packagers">Til downstream-pakkere</h2>
+<p>Standardlisterne over build-tags og linker-flagene findes som filer i repositoriet, så downstream-pakkere kan henvise direkte til dem:</p>
+<table>
+<thead>
+<tr><th>Fil</th><th>Beskrivelse</th></tr>
+</thead>
+<tbody>
+<tr><td><code>release/DEFAULT_BUILD_TAGS</code></td><td>Standard for Linux (almindelige arkitekturer), Darwin og Android.</td></tr>
+<tr><td><code>release/DEFAULT_BUILD_TAGS_WINDOWS</code></td><td>Standard for Windows (inkluderer <code>with_purego</code>).</td></tr>
+<tr><td><code>release/DEFAULT_BUILD_TAGS_OTHERS</code></td><td>Standard for andre platforme (uden <code>with_naive_outbound</code>).</td></tr>
+<tr><td><code>release/LDFLAGS</code></td><td>Påkrævede linker-flag (se ovenfor).</td></tr>
+</tbody>
+</table>
+<h2 id="with_naive_outbound">with_naive_outbound</h2>
+<p>NaiveProxy-outbound kræver særlige build-konfigurationer afhængigt af målplatformen.</p>
+<h3 id="supported-platforms">Understøttede platforme</h3>
+<table>
+<thead>
+<tr><th>Platform</th><th>Arkitekturer</th><th>Tilstand</th><th>Krav</th></tr>
+</thead>
+<tbody>
+<tr><td>Linux</td><td>amd64, arm64</td><td>purego</td><td>Ingen (biblioteket er inkluderet i officielle udgivelser)</td></tr>
+<tr><td>Linux</td><td>386, amd64, arm, arm64, mipsle, mips64le, riscv64, loong64</td><td>CGO</td><td>Chromium-værktøjskæde, glibc &gt;= 2.31 (loong64: &gt;= 2.36) ved kørsel</td></tr>
+<tr><td>Linux (musl)</td><td>386, amd64, arm, arm64, mipsle, riscv64, loong64</td><td>CGO</td><td>Chromium-værktøjskæde</td></tr>
+<tr><td>Windows</td><td>amd64, arm64</td><td>purego</td><td>Ingen (biblioteket er inkluderet i officielle udgivelser)</td></tr>
+<tr><td>Apple-platforme</td><td>*</td><td>CGO</td><td>Xcode</td></tr>
+<tr><td>Android</td><td>*</td><td>CGO</td><td>Android NDK</td></tr>
+</tbody>
+</table>
+<h3 id="windows">Windows</h3>
+<p>Brug tagget <code>with_purego</code>.</p>
+<p>I officielle udgivelser er <code>libcronet.dll</code> inkluderet i arkivet. Til selvbyggede binærfiler skal du hente den fra <a href="https://github.com/sagernet/cronet-go/releases">cronet-go-udgivelserne</a> og placere den i samme mappe som <code>sing-box.exe</code> eller i en mappe, der er angivet i <code>PATH</code>.</p>
+<h3 id="linux-purego-amd64arm64-only">Linux (purego, kun amd64/arm64)</h3>
+<p>Brug tagget <code>with_purego</code>.</p>
+<p>I officielle udgivelser er <code>libcronet.so</code> inkluderet i arkivet. Til selvbyggede binærfiler skal du hente den fra <a href="https://github.com/sagernet/cronet-go/releases">cronet-go-udgivelserne</a> og placere den i samme mappe som sing-box-binærfilen eller i systemets bibliotekssti.</p>
+<h3 id="linux-cgo">Linux (CGO)</h3>
+<p>Se <a href="https://github.com/sagernet/cronet-go#linux-build-instructions">cronet-go</a>.</p>
+<ul>
+<li><strong>glibc-build</strong>: Kræver glibc &gt;= 2.31 ved kørsel</li>
+<li><strong>musl-build</strong>: Brug tagget <code>with_musl</code>, statisk linket, ingen krav ved kørsel</li>
+</ul>
+<h3 id="apple-platforms--android">Apple-platforme / Android</h3>
+<p>Se <a href="https://github.com/sagernet/cronet-go">cronet-go</a>.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"da","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Byg fra kildekode","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"installation/build-from-source","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"da","slug":["installation","build-from-source"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"da","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"da","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Byg fra kildekode · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/da/docs/installation/build-from-source/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

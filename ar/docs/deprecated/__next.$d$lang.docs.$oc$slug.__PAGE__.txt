@@ -1,0 +1,174 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2ed0,<h2 id="1150">1.15.0</h2>
+<h4 id="tun-stack-option">خيار <code>stack</code> في TUN</h4>
+<p>خيار <code>stack</code> في TUN مُهمَل وستتم إزالته في sing-box 1.17.0.</p>
+<p>منذ الإصدار 1.15.0، يستخدم sing-tun مكدس TCP/IP خاصًا به، مع تحسينات كبيرة مقارنةً بجميع التطبيقات السابقة
+في ذروة الأداء وكفاءة استهلاك الطاقة واستخدام الذاكرة.
+لاستخدامه، يرجى إزالة الخيار <code>stack</code>، راجع <a href="/ar/docs/migration/#migrate-tun-stack">الترحيل</a>.</p>
+<p>لم يعد <a href="/ar/docs/installation/build-from-source/#build-tags">وسم البناء</a> <code>with_gvisor</code> مُضمَّنًا افتراضيًا؛
+وتعيين <code>gvisor</code> أو <code>mixed</code> بدونه يُطلق تحذير إهمال ويعود إلى مكدس TCP/IP الخاص بـ sing-tun.</p>
+<h4 id="numeric-fallback_delay-in-route-rule-actions">القيمة الرقمية لـ <code>fallback_delay</code> في إجراءات قواعد التوجيه</h4>
+<p>القيمة الرقمية لـ <code>fallback_delay</code> في إجراءات قواعد التوجيه مُهمَلة،
+استخدم سلسلة مدة زمنية (مثل <code>&quot;300ms&quot;</code>) بدلًا منها.</p>
+<p>ستتم إزالة التنسيق القديم في sing-box 1.17.0.</p>
+<h2 id="11410">1.14.10</h2>
+<h4 id="خدمتا-ccm-و-ocm">خدمتا CCM و OCM</h4>
+<p>أُزيلت خدمتا CCM و OCM في sing-box 1.14.10.</p>
+<p>لا قيمة لهذا الاستخدام؛ استخدم ADE بدلًا منه. لم تعد كلتا الخدمتين قادرتين على العمل بشكل صحيح منذ فترة طويلة وتنطويان على مخاطر.</p>
+<h2 id="1140">1.14.0</h2>
+<h4 id="legacy-download_detour-remote-rule-set-option">خيار <code>download_detour</code> القديم في مجموعة القواعد البعيدة</h4>
+<p>خيار <code>download_detour</code> القديم في مجموعة القواعد (rule-set) البعيدة مُهمَل،
+استخدم <code>http_client</code> بدلًا منه.</p>
+<p>ستتم إزالة الحقل القديم في sing-box 1.16.0.</p>
+<h4 id="implicit-default-http-client">عميل HTTP الافتراضي الضمني</h4>
+<p>عميل HTTP الافتراضي الضمني الذي يستخدم الصادر الافتراضي لمجموعات القواعد البعيدة مُهمَل.
+يرجى إعداد <code>http_clients</code> و<code>route.default_http_client</code> صراحةً.</p>
+<p>ستتم إزالة السلوك القديم في sing-box 1.16.0.</p>
+<h4 id="inline-acme-options-in-tls">خيارات ACME المضمّنة في TLS</h4>
+<p>خيارات ACME المضمّنة (<code>tls.acme</code>) مُهمَلة
+ويمكن استبدالها بموفّر شهادات ACME،
+راجع <a href="/ar/docs/migration/#migrate-inline-acme-to-certificate-provider">الترحيل</a>.</p>
+<p>ستتم إزالة الحقول القديمة في sing-box 1.16.0.</p>
+<h4 id="legacy-strategy-dns-rule-action-option">خيار <code>strategy</code> القديم في إجراء قاعدة DNS</h4>
+<p>خيار <code>strategy</code> القديم في إجراء قاعدة DNS مُهمَل.</p>
+<p>ستتم إزالة الحقول القديمة في sing-box 1.16.0.</p>
+<h4 id="legacy-rule_set_ip_cidr_accept_empty-dns-rule-item">عنصر قاعدة DNS القديم <code>rule_set_ip_cidr_accept_empty</code></h4>
+<p>عنصر قاعدة DNS القديم <code>rule_set_ip_cidr_accept_empty</code> مُهمَل،
+راجع <a href="/ar/docs/migration/#migrate-address-filter-fields-to-response-matching">الترحيل</a>.</p>
+<p>ستتم إزالة الحقول القديمة في sing-box 1.16.0.</p>
+<h4 id="independent_cache-dns-option">خيار DNS ‏<code>independent_cache</code></h4>
+<p>خيار DNS ‏<code>independent_cache</code> مُهمَل،
+راجع <a href="/ar/docs/migration/#migrate-independent-dns-cache">الترحيل</a>.</p>
+<p>ستتم إزالة الحقول القديمة في sing-box 1.16.0.</p>
+<h4 id="store_rdrc-cache-file-option">خيار ملف التخزين المؤقت <code>store_rdrc</code></h4>
+<p>خيار ملف التخزين المؤقت <code>store_rdrc</code> مُهمَل،
+راجع <a href="/ar/docs/migration/#migrate-store_rdrc">الترحيل</a>.</p>
+<p>ستتم إزالة الحقول القديمة في sing-box 1.16.0.</p>
+<h4 id="legacy-address-filter-fields-in-dns-rules">حقول تصفية العناوين القديمة في قواعد DNS</h4>
+<p>حقول تصفية العناوين القديمة (<code>ip_cidr</code> و<code>ip_is_private</code> بدون <code>match_response</code>)
+في قواعد DNS مُهمَلة،
+راجع <a href="/ar/docs/migration/#migrate-address-filter-fields-to-response-matching">الترحيل</a>.</p>
+<p>ستتم إزالة السلوك القديم في sing-box 1.16.0.</p>
+<h2 id="1120">1.12.0</h2>
+<h4 id="legacy-dns-server-formats">تنسيقات خوادم DNS القديمة</h4>
+<p>أُعيدت هيكلة خوادم DNS،
+راجع <a href="/ar/docs/migration/#migrate-to-new-dns-server-formats">الترحيل</a>.</p>
+<p>أُزيلت التنسيقات القديمة في sing-box 1.14.0.</p>
+<h4 id="outbound-dns-rule-item">عنصر قاعدة DNS ‏<code>outbound</code></h4>
+<p>قواعد DNS القديمة <code>outbound</code> مُهمَلة
+ويمكن استبدالها بحقول الاتصال (dial)،
+راجع <a href="/ar/docs/migration/#migrate-outbound-dns-rule-items-to-domain-resolver">الترحيل</a>.</p>
+<h4 id="legacy-ech-fields">حقول ECH القديمة</h4>
+<p>جرى ترحيل دعم ECH لاستخدام المكتبة القياسية في sing-box 1.12.0،
+وهي لا تدعم مخططات توقيع PQ،
+لذا أصبح <code>pq_signature_schemes_enabled</code> مُهمَلًا ولم يعد يعمل.</p>
+<p>كذلك، لا علاقة لـ <code>dynamic_record_sizing_disabled</code> بـ ECH،
+وقد أُضيف عن طريق الخطأ، وأصبح مُهمَلًا ولم يعد يعمل.</p>
+<p>أُزيلت هذه الحقول في sing-box 1.13.0.</p>
+<h2 id="1110">1.11.0</h2>
+<h4 id="legacy-special-outbounds">الصادرات الخاصة القديمة</h4>
+<p>الصادرات الخاصة القديمة (<code>block</code> / <code>dns</code>) مُهمَلة
+ويمكن استبدالها بإجراءات القواعد،
+راجع <a href="/ar/docs/migration/#migrate-legacy-special-outbounds-to-rule-actions">الترحيل</a>.</p>
+<p>أُزيلت الحقول القديمة في sing-box 1.13.0.</p>
+<h4 id="legacy-inbound-fields">حقول الوارد القديمة</h4>
+<p>حقول الوارد القديمة (<code>inbound.&lt;sniff/domain_strategy/...&gt;</code>) مُهمَلة
+ويمكن استبدالها بإجراءات القواعد،
+راجع <a href="/ar/docs/migration/#migrate-legacy-inbound-fields-to-rule-actions">الترحيل</a>.</p>
+<p>أُزيلت الحقول القديمة في sing-box 1.13.0.</p>
+<h4 id="destination-override-fields-in-direct-outbound">حقول تجاوز الوجهة في الصادر direct</h4>
+<p>حقول تجاوز الوجهة (<code>override_address</code> / <code>override_port</code>) في الصادر direct مُهمَلة
+ويمكن استبدالها بإجراءات القواعد،
+راجع <a href="/ar/docs/migration/#migrate-destination-override-fields-to-route-options">الترحيل</a>.</p>
+<p>أُزيلت الحقول القديمة في sing-box 1.13.0.</p>
+<h4 id="wireguard-outbound">الصادر WireGuard</h4>
+<p>الصادر WireGuard مُهمَل ويمكن استبداله بنقطة نهاية (endpoint)،
+راجع <a href="/ar/docs/migration/#migrate-wireguard-outbound-to-endpoint">الترحيل</a>.</p>
+<p>أُزيل الصادر القديم في sing-box 1.13.0.</p>
+<h4 id="gso-option-in-tun">خيار GSO في TUN</h4>
+<p>لا يقدّم GSO أي مزايا في سيناريوهات الوكيل الشفاف، وهو مُهمَل ولم يعد يعمل في TUN.</p>
+<p>أُزيلت الحقول القديمة في sing-box 1.13.0.</p>
+<h2 id="1100">1.10.0</h2>
+<h4 id="tun-address-fields-are-merged">دمج حقول عناوين TUN</h4>
+<p>دُمج <code>inet4_address</code> و<code>inet6_address</code> في <code>address</code>،
+ودُمج <code>inet4_route_address</code> و<code>inet6_route_address</code> في <code>route_address</code>،
+ودُمج <code>inet4_route_exclude_address</code> و<code>inet6_route_exclude_address</code> في <code>route_exclude_address</code>.</p>
+<p>أُزيلت الحقول القديمة في sing-box 1.12.0.</p>
+<h4 id="match-source-rule-items-are-renamed">إعادة تسمية عناصر قواعد مطابقة المصدر</h4>
+<p>أُعيدت تسمية عناصر قواعد التوجيه وDNS ‏<code>rule_set_ipcidr_match_source</code> إلى
+<code>rule_set_ip_cidr_match_source</code>، وأُزيلت في sing-box 1.11.0.</p>
+<h4 id="drop-support-for-go118-and-go119">إيقاف دعم go1.18 وgo1.19</h4>
+<p>بسبب صعوبات الصيانة، يتطلب sing-box 1.10.0 الإصدار Go 1.20 على الأقل للترجمة البرمجية.</p>
+<h2 id="180">1.8.0</h2>
+<h4 id="cache-file-and-related-features-in-clash-api">ملف التخزين المؤقت والميزات المتعلقة به في Clash API</h4>
+<p>جرى ترحيل <code>cache_file</code> والميزات المتعلقة به في Clash API إلى خيارات <code>cache_file</code> المستقلة،
+راجع <a href="/ar/docs/migration/#migrate-cache-file-from-clash-api-to-independent-options">الترحيل</a>.</p>
+<h4 id="geoip">GeoIP</h4>
+<p>‏GeoIP مُهمَل وقد أُزيل في sing-box 1.12.0.</p>
+<p>إن قاعدة بيانات GeoIP الوطنية من maxmind، بوصفها قاعدة بيانات لتصنيف عناوين IP،
+ليست مناسبة تمامًا لتجاوز حركة البيانات،
+وتعاني جميع التطبيقات الحالية من ارتفاع استخدام الذاكرة وصعوبة الإدارة.</p>
+<p>يقدّم sing-box 1.8.0 <a href="/ar/docs/configuration/rule-set/">مجموعة القواعد</a>، التي يمكنها أن تحل محل GeoIP بالكامل،
+راجع <a href="/ar/docs/migration/#migrate-geoip-to-rule-sets">الترحيل</a>.</p>
+<h4 id="geosite">Geosite</h4>
+<p>‏Geosite مُهمَل وقد أُزيل في sing-box 1.12.0.</p>
+<p>يعاني Geosite، وهو مشروع <code>domain-list-community</code> الذي تصونه V2Ray كحلٍّ مبكر لتجاوز حركة البيانات،
+من عدد من المشكلات، منها نقص الصيانة وعدم دقة القواعد وصعوبة الإدارة.</p>
+<p>يقدّم sing-box 1.8.0 <a href="/ar/docs/configuration/rule-set/">مجموعة القواعد</a>، التي يمكنها أن تحل محل Geosite بالكامل،
+راجع <a href="/ar/docs/migration/#migrate-geosite-to-rule-sets">الترحيل</a>.</p>
+<h2 id="160">1.6.0</h2>
+<p>سيتم تمييز الميزات التالية كمُهمَلة في 1.5.0 وإزالتها بالكامل في 1.6.0.</p>
+<h4 id="shadowsocksr">ShadowsocksR</h4>
+<p>لم يكن دعم ShadowsocksR مُمكَّنًا افتراضيًا قط، وبما أن لوحة بيع الوكلاء الأكثر استخدامًا في
+الصناعة غير القانونية توقفت عن استخدام هذا البروتوكول، فلا معنى للاستمرار في صيانته.</p>
+<h4 id="proxy-protocol">Proxy Protocol</h4>
+<p>أُضيف Proxy Protocol عبر طلب دمج (Pull Request)، وفيه مشكلات، ولا تستخدمه إلا الواجهات الخلفية لمُجمِّعات HTTP مثل nginx،
+وهو تدخّلي، ولا معنى له لأغراض الوكيل.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ar","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"قائمة الميزات المُهمَلة","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"deprecated","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ar","slug":["deprecated"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ar","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ar","dir":"rtl","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"قائمة الميزات المُهمَلة · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ar/docs/deprecated/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

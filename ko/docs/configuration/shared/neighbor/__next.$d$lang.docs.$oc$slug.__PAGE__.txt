@@ -1,0 +1,77 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T9fc,<p><a href="/ko/docs/configuration/route/rule/#source_mac_address"><code>source_mac_address</code></a> 및
+<a href="/ko/docs/configuration/route/rule/#source_hostname"><code>source_hostname</code></a> 규칙 항목을 사용하여 MAC 주소와 호스트 이름으로 LAN 기기를 매칭합니다.</p>
+<p>이웃 확인은 이러한 규칙 항목이 있거나
+<a href="/ko/docs/configuration/dns/server/local/">로컬 DNS 서버</a>가
+<a href="/ko/docs/configuration/dns/server/local/#neighbor_domain">neighbor_domain</a>을 설정한 경우 자동으로 활성화됩니다.
+규칙 없이 로깅을 위해 강제로 활성화하려면 <a href="/ko/docs/configuration/route/#find_neighbor"><code>route.find_neighbor</code></a>를 사용하세요.</p>
+<h2 id="linux">Linux</h2>
+<p>기본적으로 작동합니다. 별도의 설정이 필요하지 않습니다.</p>
+<p>호스트 이름 확인에는 DHCP 임대 파일이 필요하며,
+일반적인 DHCP 서버(dnsmasq, odhcpd, ISC dhcpd, Kea)에서 자동으로 감지됩니다.
+사용자 정의 경로는 <a href="/ko/docs/configuration/route/#dhcp_lease_files"><code>route.dhcp_lease_files</code></a>로 설정할 수 있습니다.</p>
+<h2 id="android">Android</h2>
+<aside data-type="info" data-title="">
+<p>그래픽 클라이언트에서만 지원됩니다.</p>
+</aside>
+<p>Android 11 이상과 ROOT 권한이 필요합니다.</p>
+<p>VPN 연결을 공유하려면 <a href="https://github.com/Mygod/VPNHotspot">VPNHotspot</a>을 사용해야 합니다.
+‘연결된 기기에 VPN 사용’과 같은 ROM 내장 기능으로도 VPN을 공유할 수 있지만,
+MAC 주소나 호스트 이름 정보를 제공할 수는 없습니다.</p>
+<p>VPNHotspot 설정에서 <strong>IP Masquerade Mode</strong>를 <strong>None</strong>으로 설정하세요.</p>
+<p>라우트/DNS 규칙만 지원됩니다. TUN 포함/제외 라우트는 지원되지 않습니다.</p>
+<h3 id="호스트-이름-가시성">호스트 이름 가시성</h3>
+<p>호스트 이름은 VPNHotspot에서 보이는 경우에만 sing-box에서 보입니다.
+Apple 기기의 경우, 연결된 네트워크의 Wi-Fi 설정에서 <strong>비공개 Wi-Fi 주소</strong>를 <strong>순환</strong>에서 <strong>고정</strong>으로 변경하세요.
+Apple 이외의 기기는 항상 보입니다.</p>
+<h2 id="macos">macOS</h2>
+<p>독립 실행형 버전(macOS 시스템 확장 프로그램)이 필요합니다.
+App Store 버전은 VPN을 핫스팟으로 공유할 수 있지만 MAC 주소나 호스트 이름 읽기는 지원하지 않습니다.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ko","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"이웃 확인","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/neighbor","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ko","slug":["configuration","shared","neighbor"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ko","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"이웃 확인 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ko/docs/configuration/shared/neighbor/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+23:"$undefined"
+16:"$undefined"

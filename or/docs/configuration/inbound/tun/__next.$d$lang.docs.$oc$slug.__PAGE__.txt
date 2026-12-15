@@ -1,0 +1,566 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T9e04,<aside data-type="info" data-title="sing-box 1.15.0 ରେ ପରିବର୍ତ୍ତନ">
+<ul>
+<li>➕ <a href="#multi_queue">multi_queue</a></li>
+<li>⏳ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0 ରେ ପରିବର୍ତ୍ତନ">
+<ul>
+<li>➕ <a href="#include_mac_address">include_mac_address</a></li>
+<li>➕ <a href="#exclude_mac_address">exclude_mac_address</a></li>
+<li>➕ <a href="#dns_mode">dns_mode</a></li>
+<li>➕ <a href="#dns_address">dns_address</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+<li>➕ <a href="/or/docs/configuration/shared/udp-nat/#udp_mapping">udp_mapping</a></li>
+<li>➕ <a href="/or/docs/configuration/shared/udp-nat/#udp_filtering">udp_filtering</a></li>
+<li>➕ <a href="/or/docs/configuration/shared/udp-nat/#udp_nat_max">udp_nat_max</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.3 ରେ ପରିବର୍ତ୍ତନ">
+<ul>
+<li>⚠️ <a href="#strict_route">strict_route</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0 ରେ ପରିବର୍ତ୍ତନ">
+<ul>
+<li>➕ <a href="#auto_redirect_reset_mark">auto_redirect_reset_mark</a></li>
+<li>➕ <a href="#auto_redirect_nfqueue">auto_redirect_nfqueue</a></li>
+<li>➕ <a href="#exclude_mptcp">exclude_mptcp</a></li>
+<li>➕ <a href="#auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 ରେ ପରିବର୍ତ୍ତନ">
+<ul>
+<li>➕ <a href="#loopback_address">loopback_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0 ରେ ପରିବର୍ତ୍ତନ">
+<ul>
+<li>🗑️ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#route_address_set">route_address_set</a></li>
+<li>⚠️ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.10.0 ରେ ପରିବର୍ତ୍ତନ">
+<ul>
+<li>➕ <a href="#address">address</a></li>
+<li>⏳ <a href="#inet4_address">inet4_address</a></li>
+<li>⏳ <a href="#inet6_address">inet6_address</a></li>
+<li>➕ <a href="#route_address">route_address</a></li>
+<li>⏳ <a href="#inet4_route_address">inet4_route_address</a></li>
+<li>⏳ <a href="#inet6_route_address">inet6_route_address</a></li>
+<li>➕ <a href="#route_exclude_address">route_exclude_address</a></li>
+<li>⏳ <a href="#inet4_route_exclude_address">inet4_route_exclude_address</a></li>
+<li>⏳ <a href="#inet6_route_exclude_address">inet6_route_exclude_address</a></li>
+<li>➕ <a href="#iproute2_table_index">iproute2_table_index</a></li>
+<li>➕ <a href="#iproute2_rule_index">iproute2_rule_index</a></li>
+<li>➕ <a href="#auto_redirect">auto_redirect</a></li>
+<li>➕ <a href="#auto_redirect_input_mark">auto_redirect_input_mark</a></li>
+<li>➕ <a href="#auto_redirect_output_mark">auto_redirect_output_mark</a></li>
+<li>➕ <a href="#route_address_set">route_address_set</a></li>
+<li>➕ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.9.0 ରେ ପରିବର୍ତ୍ତନ">
+<ul>
+<li>➕ <a href="#platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</a></li>
+<li>➕ <a href="#platformhttp_proxymatch_domain">platform.http_proxy.match_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0 ରେ ପରିବର୍ତ୍ତନ">
+<ul>
+<li>➕ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="">
+<p>କେବଳ Linux, Windows ଏବଂ macOS ରେ ସମର୍ଥିତ।</p>
+</aside>
+<h3 id="ଗଠନ">ଗଠନ</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;tun&quot;,
+  &quot;tag&quot;: &quot;tun-in&quot;,
+  &quot;interface_name&quot;: &quot;tun0&quot;,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;address&quot;: [
+    &quot;172.18.0.1/30&quot;,
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;mtu&quot;: 9000,
+  &quot;dns_mode&quot;: &quot;hijack&quot;,
+  &quot;dns_address&quot;: [
+    &quot;172.18.0.2&quot;,
+    &quot;fdfe:dcba:9876::2&quot;
+  ],
+  &quot;auto_route&quot;: true,
+  &quot;iproute2_table_index&quot;: 2022,
+  &quot;iproute2_rule_index&quot;: 9000,
+  &quot;auto_redirect&quot;: true,
+  &quot;auto_redirect_input_mark&quot;: &quot;0x2023&quot;,
+  &quot;auto_redirect_output_mark&quot;: &quot;0x2024&quot;,
+  &quot;auto_redirect_reset_mark&quot;: &quot;0x2025&quot;,
+  &quot;auto_redirect_nfqueue&quot;: 100,
+  &quot;auto_redirect_iproute2_fallback_rule_index&quot;: 32768,
+  &quot;exclude_mptcp&quot;: false,
+  &quot;loopback_address&quot;: [
+    &quot;10.7.0.1&quot;
+  ],
+  &quot;strict_route&quot;: true,
+  &quot;route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;,
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;,
+    &quot;fc00::/7&quot;
+  ],
+  &quot;route_address_set&quot;: [
+    &quot;geoip-cloudflare&quot;
+  ],
+  &quot;route_exclude_address_set&quot;: [
+    &quot;geoip-cn&quot;
+  ],
+  &quot;endpoint_independent_nat&quot;: false,
+
+  ... // UDP NAT ଫିଲ୍ଡଗୁଡ଼ିକ
+
+  &quot;multi_queue&quot;: false,
+  &quot;include_interface&quot;: [
+    &quot;lan0&quot;
+  ],
+  &quot;exclude_interface&quot;: [
+    &quot;lan1&quot;
+  ],
+  &quot;include_uid&quot;: [
+    0
+  ],
+  &quot;include_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;exclude_uid&quot;: [
+    1000
+  ],
+  &quot;exclude_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;include_android_user&quot;: [
+    0,
+    10
+  ],
+  &quot;include_package&quot;: [
+    &quot;com.android.chrome&quot;
+  ],
+  &quot;exclude_package&quot;: [
+    &quot;com.android.captiveportallogin&quot;
+  ],
+  &quot;include_mac_address&quot;: [
+    &quot;00:11:22:33:44:55&quot;
+  ],
+  &quot;exclude_mac_address&quot;: [
+    &quot;66:77:88:99:aa:bb&quot;
+  ],
+  &quot;platform&quot;: {
+    &quot;http_proxy&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 8080,
+      &quot;bypass_domain&quot;: [],
+      &quot;match_domain&quot;: []
+    }
+  },
+  // ଅପ୍ରଚଳିତ
+  &quot;stack&quot;: &quot;system&quot;,
+  &quot;gso&quot;: false,
+  &quot;inet4_address&quot;: [
+    &quot;172.19.0.1/30&quot;
+  ],
+  &quot;inet6_address&quot;: [
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;inet4_route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;
+  ],
+  &quot;inet6_route_address&quot;: [
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;inet4_route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;
+  ],
+  &quot;inet6_route_exclude_address&quot;: [
+    &quot;fc00::/7&quot;
+  ]
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>ବିଷୟବସ୍ତୁ କେବଳ ଗୋଟିଏ ଆଇଟମ୍ ଥିଲେ ଆପଣ JSON ଆରେ [] ଟ୍ୟାଗ୍ ଉପେକ୍ଷା କରିପାରିବେ</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>ଯଦି tun ଅଣ-ବିଶେଷାଧିକାର ମୋଡ୍‌ରେ ଚାଲୁଛି, ଠିକଣା ଏବଂ MTU ସ୍ୱୟଂଚାଳିତ ଭାବରେ କନଫିଗର୍ ହେବ ନାହିଁ, ଦୟାକରି ନିଶ୍ଚିତ କରନ୍ତୁ ଯେ ସେଟିଂସ୍ ସଠିକ୍ ଅଛି।</p>
+</aside>
+<h3 id="ଫିଲ୍ଡଗୁଡ଼ିକ">ଫିଲ୍ଡଗୁଡ଼ିକ</h3>
+<h4 id="interface_name">interface_name</h4>
+<p>ଭର୍ଚୁଆଲ୍ ଡିଭାଇସ୍ ନାମ, ଖାଲି ଥିଲେ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଚୟନିତ।</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 ଠାରୁ"></aside>
+<aside data-type="info" data-title="">
+<p>କେବଳ Linux ରେ ସମର୍ଥିତ।</p>
+</aside>
+<p>ନିର୍ଦ୍ଦିଷ୍ଟ ନେଟୱର୍କ ନେମସ୍ପେସ୍, ନାମ, ପାଥ୍, କିମ୍ବା ଏକ <a href="/or/docs/configuration/network-namespace/">ନେଟୱର୍କ ନେମସ୍ପେସ୍</a> ର ଟ୍ୟାଗ୍‌ରେ tun ଇଣ୍ଟରଫେସ୍ ତିଆରି କରନ୍ତୁ।</p>
+<p>ସେଟ୍ ଥିଲେ, <code>auto_route</code> ଏବଂ <code>auto_redirect</code> ନେମସ୍ପେସ୍ ମଧ୍ୟରେ କାର୍ଯ୍ୟ କରେ, ଏବଂ ଯଦି ନେମସ୍ପେସ୍ ବର୍ତ୍ତମାନର ବ୍ୟବହାରକାରୀଙ୍କ ମାଲିକାନାରେ ଥାଏ ତେବେ କୌଣସି ରୁଟ୍ ବିଶେଷାଧିକାର ଆବଶ୍ୟକ ନାହିଁ।</p>
+<p><code>platform</code> ସହ ବିରୋଧ କରେ।</p>
+<h4 id="address">address</h4>
+<p>tun ଇଣ୍ଟରଫେସ୍ ପାଇଁ IPv4 ଏବଂ IPv6 ପ୍ରିଫିକ୍ସ।</p>
+<h4 id="inet4_address">inet4_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 ରେ ଅପ୍ରଚଳିତ">
+<p><code>inet4_address</code> କୁ <code>address</code> ରେ ମିଶ୍ରିତ କରାଯାଇଛି ଏବଂ sing-box 1.12.0 ରେ ହଟାଯିବ।</p>
+</aside>
+<p>tun ଇଣ୍ଟରଫେସ୍ ପାଇଁ IPv4 ପ୍ରିଫିକ୍ସ।</p>
+<h4 id="inet6_address">inet6_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 ରେ ଅପ୍ରଚଳିତ">
+<p><code>inet6_address</code> କୁ <code>address</code> ରେ ମିଶ୍ରିତ କରାଯାଇଛି ଏବଂ sing-box 1.12.0 ରେ ହଟାଯିବ।</p>
+</aside>
+<p>tun ଇଣ୍ଟରଫେସ୍ ପାଇଁ IPv6 ପ୍ରିଫିକ୍ସ।</p>
+<h4 id="mtu">mtu</h4>
+<p>ସର୍ବାଧିକ ଟ୍ରାନ୍ସମିସନ୍ ୟୁନିଟ୍ (MTU)।</p>
+<h4 id="dns_mode">dns_mode</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 ଠାରୁ"></aside>
+<p>TUN ଇଣ୍ଟରଫେସ୍‌ରେ DNS କିପରି ପରିଚାଳିତ ହୁଏ।</p>
+<table>
+<thead>
+<tr><th>ମୋଡ୍</th><th>ବିବରଣୀ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>disabled</code></td><td>ନେଟିଭ୍ DNS କନଫିଗର୍ କରନ୍ତୁ ନାହିଁ ଏବଂ DNS ଟ୍ରାଫିକ୍ ହାଇଜାକ୍ କରନ୍ତୁ ନାହିଁ।</td></tr>
+<tr><td><code>native</code></td><td>ସମ୍ଭବ ହେଲେ ପ୍ଲାଟଫର୍ମର ନେଟିଭ୍ ଇଣ୍ଟରଫେସ୍ DNS ସେଟ୍ କରନ୍ତୁ: Windows ଏବଂ Apple ପ୍ଲାଟଫର୍ମରେ ପ୍ରତି-ଇଣ୍ଟରଫେସ୍ DNS, ଏବଂ Linux ରେ <code>systemd-resolved</code> ଇଣ୍ଟରଫେସ୍ DNS।</td></tr>
+<tr><td><code>hijack</code></td><td><code>native</code> ସହ ସମାନ, ତଳେ ବର୍ଣ୍ଣିତ ଅତିରିକ୍ତ ପୋର୍ଟ 53 ହାଇଜାକିଂ ସହ।</td></tr>
+</tbody>
+</table>
+<p><a href="#auto_route"><code>auto_route</code></a> ସକ୍ଷମ ଥିଲେ ଡିଫଲ୍ଟ ଭାବରେ <code>hijack</code> ବ୍ୟବହୃତ ହୁଏ, ଅନ୍ୟଥା ଡିଫଲ୍ଟ ଭାବରେ <code>disabled</code> ବ୍ୟବହୃତ ହୁଏ।</p>
+<p><code>hijack</code> <code>native</code> ଉପରେ ନିମ୍ନଲିଖିତ ଯୋଗ କରେ:</p>
+<p><em>Linux ରେ</em>: ହୋଷ୍ଟ ନିଜେ ନିଜର ଇଣ୍ଟରଫେସ୍‌ରେ ଥିବା ଠିକଣାଗୁଡ଼ିକୁ (ଯେପରିକି <code>127.0.0.53</code> କିମ୍ବା ହୋଷ୍ଟର LAN-ସାଇଡ୍ IP) ପଠାଇଥିବା DNS ହାଇଜାକ୍ ହୁଏ ନାହିଁ।</p>
+<ul>
+<li><code>auto_redirect</code> ବିନା, ସିଧାସଳଖ ସଂଯୁକ୍ତ ସବନେଟ୍‌ଗୁଡ଼ିକୁ ପୋର୍ଟ 53 ଟ୍ରାଫିକ୍ ମଧ୍ୟ TUN ମାଧ୍ୟମରେ ରୁଟ୍ ହୁଏ।
+ଅନ୍ୟ ଡିଭାଇସ୍ ଦ୍ୱାରା ହୋଷ୍ଟର ଇଣ୍ଟରଫେସ୍ ଠିକଣାକୁ ପଠାଯାଇଥିବା DNS (ଯେପରିକି LAN କ୍ଲାଏଣ୍ଟଗୁଡ଼ିକ ଗେଟୱେର LAN-ସାଇଡ୍ IP କୁ ସେମାନଙ୍କର DNS ସର୍ଭର ଭାବରେ ବ୍ୟବହାର କରିବା) ହାଇଜାକ୍ ହୁଏ ନାହିଁ।</li>
+<li><code>auto_redirect</code> ସହିତ, ପୋର୍ଟ 53 ଟ୍ରାଫିକ୍ <a href="#dns_address"><code>dns_address</code></a> କୁ ରିଡାଇରେକ୍ଟ ହୁଏ, ଅନ୍ୟ ଡିଭାଇସ୍ ଦ୍ୱାରା ହୋଷ୍ଟର ଇଣ୍ଟରଫେସ୍ ଠିକଣାକୁ ପଠାଯାଇଥିବା DNS ସମେତ।</li>
+</ul>
+<p><em><a href="#strict_route"><code>strict_route</code></a> ସହ Windows ରେ</em>: TUN ବ୍ୟତୀତ ଅନ୍ୟ ଇଣ୍ଟରଫେସ୍ ଦେଇ ଯାଉଥିବା ପୋର୍ଟ 53 ଟ୍ରାଫିକ୍ ଅବରୋଧ ହୁଏ।</p>
+<h4 id="dns_address">dns_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 ଠାରୁ"></aside>
+<p><a href="#dns_mode"><code>dns_mode</code></a> ଦ୍ୱାରା ବ୍ୟବହୃତ DNS ସର୍ଭର ଠିକଣାଗୁଡ଼ିକର ତାଲିକା।</p>
+<p>ସେଟ୍ ନଥିଲେ, <a href="#address"><code>address</code></a> ରେ ଥିବା ପ୍ରଥମ IPv4 ଏବଂ IPv6 ଏଣ୍ଟ୍ରି ପରର ପରବର୍ତ୍ତୀ ଠିକଣା ବ୍ୟବହୃତ ହୁଏ,
+ଏବଂ ଏହା ସହ ସଂଯୋଗଗୁଡ଼ିକ ଏକ <a href="/or/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a> ରୁଟ୍ କାର୍ଯ୍ୟ ଭାବରେ ପରିଚାଳିତ ହୁଏ।</p>
+<p>ସେଟ୍ ଥିଲେ, ଏହି ଠିକଣାଗୁଡ଼ିକୁ DNS ଟ୍ରାଫିକ୍ ପରିଚାଳନା କରିବାକୁ ଏକ <a href="/or/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a> ରୁଟ୍ ନିୟମ କନଫିଗର୍ କରନ୍ତୁ।</p>
+<h4 id="gso">gso</h4>
+<aside data-type="error" data-title="sing-box 1.11.0 ରେ ଅପ୍ରଚଳିତ">
+<p>ସ୍ୱଚ୍ଛ ପ୍ରକ୍ସି ପରିସ୍ଥିତି ପାଇଁ GSO ର କୌଣସି ସୁବିଧା ନାହିଁ, ଏହା ଅପ୍ରଚଳିତ ଏବଂ ଆଉ କାମ କରେ ନାହିଁ, ଏବଂ sing-box 1.12.0 ରେ ହଟାଯିବ।</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>କେବଳ <code>auto_route</code> ସକ୍ଷମ ଥିବା Linux ରେ ସମର୍ଥିତ।</p>
+</aside>
+<p>ଜେନେରିକ୍ ସେଗମେଣ୍ଟେସନ୍ ଅଫଲୋଡ୍ (GSO) ସକ୍ଷମ କରନ୍ତୁ।</p>
+<h4 id="auto_route">auto_route</h4>
+<p>Tun କୁ ଡିଫଲ୍ଟ ରୁଟ୍ ସେଟ୍ କରନ୍ତୁ।</p>
+<aside data-type="info" data-title="">
+<p>ଟ୍ରାଫିକ୍ ଲୁପବ୍ୟାକ୍ ଏଡ଼ାଇବାକୁ, <code>route.auto_detect_interface</code> କିମ୍ବା <code>route.default_interface</code> କିମ୍ବା <code>outbound.bind_interface</code> ସେଟ୍ କରନ୍ତୁ</p>
+</aside>
+<aside data-type="info" data-title="Android VPN ସହ ବ୍ୟବହାର">
+<p>ଡିଫଲ୍ଟ ଭାବରେ, VPN tun ଅପେକ୍ଷା ଅଗ୍ରାଧିକାର ପାଏ। tun କୁ VPN ଦେଇ ପଠାଇବାକୁ, <code>route.override_android_vpn</code> ସକ୍ଷମ କରନ୍ତୁ।</p>
+</aside>
+<aside data-type="info" data-title="auto_redirect ମଧ୍ୟ ସକ୍ଷମ କରନ୍ତୁ">
+<p>Linux ରେ ସର୍ବଦା <code>auto_redirect</code> ସୁପାରିଶ କରାଯାଏ, ଏହା ଉତ୍ତମ ରାଉଟିଂ, ଉଚ୍ଚ କାର୍ଯ୍ୟଦକ୍ଷତା (tproxy ଅପେକ୍ଷା ଭଲ) ପ୍ରଦାନ କରେ, ଏବଂ TUN ଓ Docker ବ୍ରିଜ୍ ନେଟୱର୍କ ମଧ୍ୟରେ ବିରୋଧ ଏଡ଼ାଏ।</p>
+</aside>
+<h4 id="iproute2_table_index">iproute2_table_index</h4>
+<p><code>auto_route</code> ଦ୍ୱାରା ଉତ୍ପନ୍ନ Linux iproute2 ଟେବୁଲ୍ ଇଣ୍ଡେକ୍ସ।</p>
+<p>ଡିଫଲ୍ଟ ଭାବରେ <code>2022</code> ବ୍ୟବହୃତ ହୁଏ।</p>
+<h4 id="iproute2_rule_index">iproute2_rule_index</h4>
+<p><code>auto_route</code> ଦ୍ୱାରା ଉତ୍ପନ୍ନ Linux iproute2 ନିୟମ ଆରମ୍ଭ ଇଣ୍ଡେକ୍ସ।</p>
+<p>ଡିଫଲ୍ଟ ଭାବରେ <code>9000</code> ବ୍ୟବହୃତ ହୁଏ।</p>
+<h4 id="auto_redirect">auto_redirect</h4>
+<aside data-type="info" data-title="">
+<p>କେବଳ <code>auto_route</code> ସକ୍ଷମ ଥିବା Linux ରେ ସମର୍ଥିତ।</p>
+</aside>
+<p>nftables ବ୍ୟବହାର କରି TUN ରାଉଟିଂ ଏବଂ କାର୍ଯ୍ୟଦକ୍ଷତା ଉନ୍ନତ କରନ୍ତୁ।</p>
+<p>Linux ରେ ସର୍ବଦା <code>auto_redirect</code> ସୁପାରିଶ କରାଯାଏ, ଏହା ଉତ୍ତମ ରାଉଟିଂ,
+ଉଚ୍ଚ କାର୍ଯ୍ୟଦକ୍ଷତା (tproxy ଅପେକ୍ଷା ଭଲ) ପ୍ରଦାନ କରେ,
+ଏବଂ TUN ଓ Docker ବ୍ରିଜ୍ ନେଟୱର୍କ ମଧ୍ୟରେ ବିରୋଧ ଏଡ଼ାଏ।</p>
+<p>ପ୍ରି-ମ୍ୟାଚିଂ ପାଇଁ କର୍ଣ୍ଣେଲ୍‌ରେ nfqueue ସମର୍ଥନ (<code>nfnetlink_queue</code>) ଆବଶ୍ୟକ।</p>
+<p>ଗ୍ରାଫିକାଲ୍ କ୍ଲାଏଣ୍ଟର ରୁଟ୍ ସେବା କିମ୍ବା ରୁଟ୍ ସେଲ୍ ମାଧ୍ୟମରେ Android ରେ <code>auto_redirect</code> ସମ୍ପୂର୍ଣ୍ଣ ସମର୍ଥିତ, ଫରୱାର୍ଡ ହୋଇଥିବା ଟ୍ରାଫିକ୍ (ହଟସ୍ପଟ୍, ରିପିଟର୍) ସମେତ।</p>
+<p><code>auto_redirect</code> OpenWrt fw4 ଟେବୁଲ୍‌ରେ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ସୁସଙ୍ଗତତା ନିୟମ ମଧ୍ୟ ଯୋଗ କରେ, ଅର୍ଥାତ୍
+ଏହା କୌଣସି ଅତିରିକ୍ତ କନଫିଗରେସନ୍ ବିନା ରାଉଟର୍‌ରେ କାମ କରିବ।</p>
+<p><code>route.default_mark</code> ଏବଂ <code>[dialOptions].routing_mark</code> ସହ ବିରୋଧ କରେ।</p>
+<h4 id="auto_redirect_input_mark">auto_redirect_input_mark</h4>
+<p><code>auto_redirect</code> ଦ୍ୱାରା ବ୍ୟବହୃତ ସଂଯୋଗ ଇନପୁଟ୍ ମାର୍କ।</p>
+<p>ଡିଫଲ୍ଟ ଭାବରେ <code>0x2023</code> ବ୍ୟବହୃତ ହୁଏ (Android ରେ <code>0x400000</code>)।</p>
+<h4 id="auto_redirect_output_mark">auto_redirect_output_mark</h4>
+<p><code>auto_redirect</code> ଦ୍ୱାରା ବ୍ୟବହୃତ ସଂଯୋଗ ଆଉଟପୁଟ୍ ମାର୍କ।</p>
+<p>ଡିଫଲ୍ଟ ଭାବରେ <code>0x2024</code> ବ୍ୟବହୃତ ହୁଏ (Android ରେ <code>0x200000</code>)।</p>
+<h4 id="auto_redirect_reset_mark">auto_redirect_reset_mark</h4>
+<p><code>auto_redirect</code> ପ୍ରି-ମ୍ୟାଚିଂ ଦ୍ୱାରା ବ୍ୟବହୃତ ସଂଯୋଗ ରିସେଟ୍ ମାର୍କ।</p>
+<p>ଡିଫଲ୍ଟ ଭାବରେ <code>0x2025</code> ବ୍ୟବହୃତ ହୁଏ (Android ରେ <code>0x600000</code>)।</p>
+<h4 id="auto_redirect_nfqueue">auto_redirect_nfqueue</h4>
+<p><code>auto_redirect</code> ପ୍ରି-ମ୍ୟାଚିଂ ଦ୍ୱାରା ବ୍ୟବହୃତ NFQueue ସଂଖ୍ୟା।</p>
+<p>ଡିଫଲ୍ଟ ଭାବରେ <code>100</code> ବ୍ୟବହୃତ ହୁଏ।</p>
+<h4 id="auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</h4>
+<p><code>auto_redirect</code> ଦ୍ୱାରା ଉତ୍ପନ୍ନ Linux iproute2 ଫଲବ୍ୟାକ୍ ନିୟମ ଇଣ୍ଡେକ୍ସ।</p>
+<p>ଏହି ନିୟମ ସିଷ୍ଟମ୍ ଡିଫଲ୍ଟ ନିୟମ (32766: main, 32767: default) ପରେ ଯାଞ୍ଚ ହୁଏ,
+ସିଷ୍ଟମ୍ ଟେବୁଲ୍‌ରେ କୌଣସି ରୁଟ୍ ନମିଳିଲେ ହିଁ sing-box ଟେବୁଲ୍‌କୁ ଟ୍ରାଫିକ୍ ରୁଟ୍ କରେ।</p>
+<p>ଡିଫଲ୍ଟ ଭାବରେ <code>32768</code> ବ୍ୟବହୃତ ହୁଏ।</p>
+<h4 id="exclude_mptcp">exclude_mptcp</h4>
+<aside data-type="info" data-title="">
+<p>କେବଳ nftables ଥିବା Linux ରେ ସମର୍ଥିତ ଏବଂ <code>auto_route</code> ଓ <code>auto_redirect</code> ସକ୍ଷମ ହେବା ଆବଶ୍ୟକ।</p>
+</aside>
+<p>ପ୍ରୋଟୋକଲ୍ ସୀମାବଦ୍ଧତା ହେତୁ MPTCP ସ୍ୱଚ୍ଛ ଭାବରେ ପ୍ରକ୍ସି ହୋଇପାରିବ ନାହିଁ।</p>
+<p>ଏହିପରି ଟ୍ରାଫିକ୍ ସାଧାରଣତଃ Apple ସିଷ୍ଟମ୍ ଦ୍ୱାରା ସୃଷ୍ଟି ହୁଏ।</p>
+<p>ସକ୍ଷମ ହେଲେ, MPTCP ସଂଯୋଗଗୁଡ଼ିକ sing-box କୁ ବାଇପାସ୍ କରି ସିଧାସଳଖ ସଂଯୋଗ ହେବ, ଅନ୍ୟଥା ତ୍ରୁଟି ଏଡ଼ାଇବା ପାଇଁ ଡିଫଲ୍ଟ ଭାବରେ ପ୍ରତ୍ୟାଖ୍ୟାନ ହେବ।</p>
+<h4 id="loopback_address">loopback_address</h4>
+<p>ଲୁପବ୍ୟାକ୍ ଠିକଣାଗୁଡ଼ିକ ନିର୍ଦ୍ଦିଷ୍ଟ ଠିକଣାକୁ TCP ସଂଯୋଗଗୁଡ଼ିକୁ ଉତ୍ସ ଠିକଣା ସହ ସଂଯୋଗ କରାଏ।</p>
+<p>ବିକଳ୍ପ ମୂଲ୍ୟକୁ <code>10.7.0.1</code> ରେ ସେଟ୍ କରିବା SideStore/StosVPN ସହ ସମାନ ଆଚରଣ ପ୍ରାପ୍ତ କରେ।</p>
+<p><code>auto_redirect</code> ସକ୍ଷମ ଥିଲେ, ଗେଟୱେ ଭାବରେ LAN ଡିଭାଇସ୍ (କେବଳ ସ୍ଥାନୀୟ ନୁହେଁ) ପାଇଁ ସମାନ ଆଚରଣ ପ୍ରାପ୍ତ କରାଯାଇପାରିବ।</p>
+<h4 id="strict_route">strict_route</h4>
+<p><code>auto_route</code> ସକ୍ଷମ ଥିଲେ କଠୋର ରାଉଟିଂ ନିୟମ ଲାଗୁ କରନ୍ତୁ:</p>
+<p><em>Linux ରେ</em>:</p>
+<ul>
+<li>ଅସମର୍ଥିତ ନେଟୱର୍କକୁ ଅପହଞ୍ଚ କରନ୍ତୁ</li>
+<li>ପୁରୁଣା କାରଣରୁ, <code>strict_route</code> କିମ୍ବା <code>auto_redirect</code> ସକ୍ଷମ ନଥିଲେ, ସମସ୍ତ ICMP ଟ୍ରାଫିକ୍ TUN ଦେଇ ଯିବ ନାହିଁ।</li>
+<li><code>auto_redirect</code> ସକ୍ଷମ ଥିଲେ, <code>strict_route</code> <code>SO_BINDTODEVICE</code> ଟ୍ରାଫିକ୍‌କୁ ମଧ୍ୟ ପ୍ରଭାବିତ କରେ:
+<ul>
+<li>ସକ୍ଷମ: <code>SO_BINDTODEVICE</code> ଟ୍ରାଫିକ୍ sing-box ମାଧ୍ୟମରେ ରିଡାଇରେକ୍ଟ ହୁଏ।</li>
+<li>ଅକ୍ଷମ: <code>SO_BINDTODEVICE</code> ଟ୍ରାଫିକ୍ sing-box କୁ ବାଇପାସ୍ କରେ।</li>
+</ul>
+</li>
+</ul>
+<p><em>Windows ରେ</em>:</p>
+<ul>
+<li>ଅସମର୍ଥିତ ନେଟୱର୍କକୁ ଅପହଞ୍ଚ କରନ୍ତୁ</li>
+<li>Windows ର <a href="https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd197552%28v%3Dws.10%29">ସାଧାରଣ ମଲ୍ଟିହୋମ୍ଡ୍ DNS ସମାଧାନ ଆଚରଣ</a>
+ଦ୍ୱାରା ହେଉଥିବା DNS ଲିକ୍ ରୋକନ୍ତୁ</li>
+</ul>
+<p>ଏହା କିଛି ପରିସ୍ଥିତିରେ କେତେକ Windows ଆପ୍ଲିକେସନ୍ (ଯେପରିକି VirtualBox) କୁ ସଠିକ୍ ଭାବରେ କାମ କରିବାରୁ ରୋକିପାରେ।</p>
+<h4 id="route_address">route_address</h4>
+<p><code>auto_route</code> ସକ୍ଷମ ଥିଲେ ଡିଫଲ୍ଟ ପରିବର୍ତ୍ତେ କଷ୍ଟମ୍ ରୁଟ୍ ବ୍ୟବହାର କରନ୍ତୁ।</p>
+<h4 id="inet4_route_address">inet4_route_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 ରେ ଅପ୍ରଚଳିତ">
+<p><code>inet4_route_address</code> ଅପ୍ରଚଳିତ ଏବଂ sing-box 1.12.0 ରେ ହଟାଯିବ, ଦୟାକରି ଏହା ବଦଳରେ <a href="#route_address">route_address</a>
+ବ୍ୟବହାର କରନ୍ତୁ।</p>
+</aside>
+<p><code>auto_route</code> ସକ୍ଷମ ଥିଲେ ଡିଫଲ୍ଟ ପରିବର୍ତ୍ତେ କଷ୍ଟମ୍ ରୁଟ୍ ବ୍ୟବହାର କରନ୍ତୁ।</p>
+<h4 id="inet6_route_address">inet6_route_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 ରେ ଅପ୍ରଚଳିତ">
+<p><code>inet6_route_address</code> ଅପ୍ରଚଳିତ ଏବଂ sing-box 1.12.0 ରେ ହଟାଯିବ, ଦୟାକରି ଏହା ବଦଳରେ <a href="#route_address">route_address</a>
+ବ୍ୟବହାର କରନ୍ତୁ।</p>
+</aside>
+<p><code>auto_route</code> ସକ୍ଷମ ଥିଲେ ଡିଫଲ୍ଟ ପରିବର୍ତ୍ତେ କଷ୍ଟମ୍ ରୁଟ୍ ବ୍ୟବହାର କରନ୍ତୁ।</p>
+<h4 id="route_exclude_address">route_exclude_address</h4>
+<p><code>auto_route</code> ସକ୍ଷମ ଥିଲେ କଷ୍ଟମ୍ ରୁଟ୍ ବାଦ୍ ଦିଅନ୍ତୁ।</p>
+<h4 id="inet4_route_exclude_address">inet4_route_exclude_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 ରେ ଅପ୍ରଚଳିତ">
+<p><code>inet4_route_exclude_address</code> ଅପ୍ରଚଳିତ ଏବଂ sing-box 1.12.0 ରେ ହଟାଯିବ, ଦୟାକରି
+ଏହା ବଦଳରେ <a href="#route_exclude_address">route_exclude_address</a> ବ୍ୟବହାର କରନ୍ତୁ।</p>
+</aside>
+<p><code>auto_route</code> ସକ୍ଷମ ଥିଲେ କଷ୍ଟମ୍ ରୁଟ୍ ବାଦ୍ ଦିଅନ୍ତୁ।</p>
+<h4 id="inet6_route_exclude_address">inet6_route_exclude_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 ରେ ଅପ୍ରଚଳିତ">
+<p><code>inet6_route_exclude_address</code> ଅପ୍ରଚଳିତ ଏବଂ sing-box 1.12.0 ରେ ହଟାଯିବ, ଦୟାକରି
+ଏହା ବଦଳରେ <a href="#route_exclude_address">route_exclude_address</a> ବ୍ୟବହାର କରନ୍ତୁ।</p>
+</aside>
+<p><code>auto_route</code> ସକ୍ଷମ ଥିଲେ କଷ୍ଟମ୍ ରୁଟ୍ ବାଦ୍ ଦିଅନ୍ତୁ।</p>
+<h4 id="route_address_set">route_address_set</h4>
+<section>
+<section data-tab="auto_redirect ସକ୍ଷମ ଥିଲେ">
+<aside data-type="info" data-title="">
+<p>କେବଳ Linux ରେ ସମର୍ଥିତ ଏବଂ <code>auto_route</code> ଓ <code>auto_redirect</code> ସକ୍ଷମ ହେବା ଆବଶ୍ୟକ।</p>
+</aside>
+<p>ପ୍ରି-ମ୍ୟାଚିଂ ସମୟରେ ନିର୍ଦ୍ଦିଷ୍ଟ ନିୟମ ସେଟ୍‌ରେ ଥିବା ଗନ୍ତବ୍ୟସ୍ଥଳ IP CIDR ନିୟମଗୁଡ଼ିକୁ ମେଳ କରନ୍ତୁ।
+ମେଳ ନଖାଇଥିବା ଟ୍ରାଫିକ୍ sing-box ରୁଟ୍ ବାଇପାସ୍ କରିବ।</p>
+<p><code>route.default_mark</code> ଏବଂ <code>[dialOptions].routing_mark</code> ସହ ବିରୋଧ କରେ।</p>
+</section>
+<section data-tab="auto_redirect ସକ୍ଷମ ନଥିଲେ">
+<p>ନିର୍ଦ୍ଦିଷ୍ଟ ନିୟମ ସେଟ୍‌ରେ ଥିବା ଗନ୍ତବ୍ୟସ୍ଥଳ IP CIDR ନିୟମଗୁଡ଼ିକୁ ରୁଟ୍‌ରେ ଯୋଡ଼ନ୍ତୁ, ଯାହା <code>route_address</code> ରେ ଯୋଡ଼ିବା ସହ ସମାନ।
+ମେଳ ନଖାଇଥିବା ଟ୍ରାଫିକ୍ sing-box ରୁଟ୍ ବାଇପାସ୍ କରିବ।</p>
+<p>ଧ୍ୟାନ ଦିଅନ୍ତୁ ଯେ ଏହା <strong>Android ଏବଂ Apple ଗ୍ରାଫିକାଲ୍ କ୍ଲାଏଣ୍ଟରେ କାମ କରେ ନାହିଁ</strong>
+କାରଣ ସେଗୁଡ଼ିକ ବହୁ ସଂଖ୍ୟକ ରୁଟ୍ ପରିଚାଳନା କରିପାରନ୍ତି ନାହିଁ,
+କିନ୍ତୁ ଅନ୍ୟଥା ଏହା ସମସ୍ତ କମାଣ୍ଡ ଲାଇନ୍ କ୍ଲାଏଣ୍ଟ ଏବଂ Linux ଓ Windows ଗ୍ରାଫିକାଲ୍ କ୍ଲାଏଣ୍ଟରେ ଭଲ କାମ କରେ।</p>
+</section>
+</section>
+<h4 id="route_exclude_address_set">route_exclude_address_set</h4>
+<section>
+<section data-tab="auto_redirect ସକ୍ଷମ ଥିଲେ">
+<aside data-type="info" data-title="">
+<p>କେବଳ Linux ରେ ସମର୍ଥିତ ଏବଂ <code>auto_route</code> ଓ <code>auto_redirect</code> ସକ୍ଷମ ହେବା ଆବଶ୍ୟକ।</p>
+</aside>
+<p>ପ୍ରି-ମ୍ୟାଚିଂ ସମୟରେ ନିର୍ଦ୍ଦିଷ୍ଟ ନିୟମ ସେଟ୍‌ରେ ଥିବା ଗନ୍ତବ୍ୟସ୍ଥଳ IP CIDR ନିୟମଗୁଡ଼ିକୁ ମେଳ କରନ୍ତୁ।
+ମେଳ ଖାଇଥିବା ଟ୍ରାଫିକ୍ sing-box ରୁଟ୍ ବାଇପାସ୍ କରିବ।</p>
+</section>
+<section data-tab="auto_redirect ସକ୍ଷମ ନଥିଲେ">
+<p>ନିର୍ଦ୍ଦିଷ୍ଟ ନିୟମ ସେଟ୍‌ରେ ଥିବା ଗନ୍ତବ୍ୟସ୍ଥଳ IP CIDR ନିୟମଗୁଡ଼ିକୁ ରୁଟ୍‌ରେ ଯୋଡ଼ନ୍ତୁ, ଯାହା <code>route_exclude_address</code> ରେ ଯୋଡ଼ିବା ସହ ସମାନ।
+ମେଳ ଖାଇଥିବା ଟ୍ରାଫିକ୍ sing-box ରୁଟ୍ ବାଇପାସ୍ କରିବ।</p>
+<p>ଧ୍ୟାନ ଦିଅନ୍ତୁ ଯେ ଏହା <strong>Android ଏବଂ Apple ଗ୍ରାଫିକାଲ୍ କ୍ଲାଏଣ୍ଟରେ କାମ କରେ ନାହିଁ</strong>
+କାରଣ ସେଗୁଡ଼ିକ ବହୁ ସଂଖ୍ୟକ ରୁଟ୍ ପରିଚାଳନା କରିପାରନ୍ତି ନାହିଁ,
+କିନ୍ତୁ ଅନ୍ୟଥା ଏହା ସମସ୍ତ କମାଣ୍ଡ ଲାଇନ୍ କ୍ଲାଏଣ୍ଟ ଏବଂ Linux ଓ Windows ଗ୍ରାଫିକାଲ୍ କ୍ଲାଏଣ୍ଟରେ ଭଲ କାମ କରେ।</p>
+</section>
+</section>
+<h4 id="endpoint_independent_nat">endpoint_independent_nat</h4>
+<p>ଏହି ବିକଳ୍ପର କୌଣସି ପ୍ରଭାବ ନାହିଁ ଏବଂ କନଫିଗରେସନ୍‌ରୁ ହଟାଯାଇପାରିବ।</p>
+<p>sing-box 1.14.0 ଠାରୁ, ମ୍ୟାପିଂ ଏବଂ ଫିଲ୍ଟରିଂ ଆଚରଣ କଷ୍ଟମାଇଜ୍ କରିବାକୁ <a href="/or/docs/configuration/shared/udp-nat/">UDP NAT ଫିଲ୍ଡଗୁଡ଼ିକ</a> ବ୍ୟବହାର କରନ୍ତୁ।</p>
+<h4 id="stack">stack</h4>
+<aside data-type="error" data-title="sing-box 1.15.0 ରେ ଅପ୍ରଚଳିତ">
+<p><code>stack</code> ଅପ୍ରଚଳିତ ଏବଂ sing-box 1.17.0 ରେ ହଟାଯିବ।
+sing-tun ର ନିଜସ୍ୱ TCP/IP ଷ୍ଟାକ୍ ବ୍ୟବହାର କରିବାକୁ <code>stack</code> ବିକଳ୍ପ ହଟାନ୍ତୁ।
+<a href="/or/docs/migration/#migrate-tun-stack">ମାଇଗ୍ରେସନ୍</a> ଦେଖନ୍ତୁ।</p>
+</aside>
+<aside data-type="info" data-title="sing-box 1.15.0 ରେ ପରିବର୍ତ୍ତନ">
+<p>1.15.0 ଠାରୁ, sing-tun ନିଜର TCP/IP ଷ୍ଟାକ୍ ବ୍ୟବହାର କରେ, ଯାହା ସର୍ବାଧିକ କାର୍ଯ୍ୟଦକ୍ଷତା, ଶକ୍ତି ଦକ୍ଷତା ଏବଂ ମେମୋରୀ ବ୍ୟବହାରରେ ପୂର୍ବର ସମସ୍ତ କାର୍ଯ୍ୟାନ୍ୱୟନ ଅପେକ୍ଷା ଯଥେଷ୍ଟ ଉନ୍ନତ।</p>
+<p>⚠️ <code>with_gvisor</code> <a href="/or/docs/installation/build-from-source/#%E0%AC%AC%E0%AC%BF%E0%AC%B2%E0%AD%8D%E0%AC%A1-%E0%AC%9F%E0%AD%8D%E0%AD%9F%E0%AC%BE%E0%AC%97%E0%AD%8D">ବିଲ୍ଡ ଟ୍ୟାଗ୍</a> ଆଉ ଡିଫଲ୍ଟ ଭାବରେ ଅନ୍ତର୍ଭୁକ୍ତ ନୁହେଁ;
+ଏହା ବିନା <code>gvisor</code> କିମ୍ବା <code>mixed</code> କନଫିଗର୍ କଲେ ଏକ ଅପ୍ରଚଳନ ଚେତାବନୀ ଦେଖାଯାଏ ଏବଂ sing-tun ର ନିଜସ୍ୱ TCP/IP ଷ୍ଟାକ୍ ବ୍ୟବହୃତ ହୁଏ।</p>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0 ରେ ପରିବର୍ତ୍ତନ">
+<p>🗑️ ପୁରୁଣା LWIP ଷ୍ଟାକ୍ ଅପ୍ରଚଳିତ ହୋଇ ହଟାଯାଇଛି।</p>
+</aside>
+<p>TCP/IP ଷ୍ଟାକ୍।</p>
+<table>
+<thead>
+<tr><th>ଷ୍ଟାକ୍</th><th>ବିବରଣୀ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>system</code></td><td>ସିଷ୍ଟମ୍ ନେଟୱର୍କ ଷ୍ଟାକ୍ ବ୍ୟବହାର କରି L3 ରୁ L4 ଅନୁବାଦ କରନ୍ତୁ</td></tr>
+<tr><td><code>gvisor</code></td><td><a href="https://github.com/google/gvisor">gVisor</a> ର ଭର୍ଚୁଆଲ୍ ନେଟୱର୍କ ଷ୍ଟାକ୍ ବ୍ୟବହାର କରି L3 ରୁ L4 ଅନୁବାଦ କରନ୍ତୁ</td></tr>
+<tr><td><code>mixed</code></td><td>ମିଶ୍ରିତ <code>system</code> TCP ଷ୍ଟାକ୍ ଏବଂ <code>gvisor</code> UDP ଷ୍ଟାକ୍</td></tr>
+</tbody>
+</table>
+<h4 id="multi_queue">multi_queue</h4>
+<aside data-type="info" data-title="">
+<p>କେବଳ Linux ରେ ସମର୍ଥିତ, ଏବଂ sing-tun ର ନିଜସ୍ୱ TCP/IP ଷ୍ଟାକ୍ ଆବଶ୍ୟକ।</p>
+</aside>
+<p><code>IFF_MULTI_QUEUE</code> ଉପରେ ଆଧାରିତ ମଲ୍ଟି-କ୍ୟୁ ସମର୍ଥନ ସକ୍ଷମ କରନ୍ତୁ, ଯାହା CPU କୋର୍ ସଂଖ୍ୟା ସହିତ ଥ୍ରୁପୁଟ୍ ବୃଦ୍ଧି କରିବାକୁ ଅନୁମତି ଦିଏ।</p>
+<h4 id="include_interface">include_interface</h4>
+<aside data-type="info" data-title="">
+<p>ଇଣ୍ଟରଫେସ୍ ନିୟମଗୁଡ଼ିକ କେବଳ Linux ରେ ସମର୍ଥିତ ଏବଂ auto_route ଆବଶ୍ୟକ।</p>
+</aside>
+<p>ରୁଟ୍‌ରେ ଇଣ୍ଟରଫେସ୍ ସୀମିତ କରନ୍ତୁ। ଡିଫଲ୍ଟ ଭାବରେ ସୀମିତ ନୁହେଁ।</p>
+<p><code>exclude_interface</code> ସହ ବିରୋଧ କରେ।</p>
+<h4 id="exclude_interface">exclude_interface</h4>
+<aside data-type="warn" data-title="">
+<p><code>strict_route</code> ସକ୍ଷମ ଥିଲେ, ବାଦ୍ ଦିଆଯାଇଥିବା ଇଣ୍ଟରଫେସ୍‌କୁ ଫେରସ୍ତ ଟ୍ରାଫିକ୍ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ବାଦ୍ ପଡ଼ିବ ନାହିଁ, ତେଣୁ ସେଗୁଡ଼ିକୁ ମଧ୍ୟ ଯୋଡ଼ନ୍ତୁ (ଉଦାହରଣ: <code>br-lan</code> ଏବଂ <code>pppoe-wan</code>)।</p>
+</aside>
+<p>ରୁଟ୍‌ରେ ଇଣ୍ଟରଫେସ୍ ବାଦ୍ ଦିଅନ୍ତୁ।</p>
+<p><code>include_interface</code> ସହ ବିରୋଧ କରେ।</p>
+<h4 id="include_uid">include_uid</h4>
+<aside data-type="info" data-title="">
+<p>UID ନିୟମଗୁଡ଼ିକ କେବଳ Linux ରେ ସମର୍ଥିତ ଏବଂ auto_route ଆବଶ୍ୟକ।</p>
+</aside>
+<p>ରୁଟ୍‌ରେ ବ୍ୟବହାରକାରୀ ସୀମିତ କରନ୍ତୁ। ଡିଫଲ୍ଟ ଭାବରେ ସୀମିତ ନୁହେଁ।</p>
+<h4 id="include_uid_range">include_uid_range</h4>
+<p>ରୁଟ୍‌ରେ ବ୍ୟବହାରକାରୀ ସୀମିତ କରନ୍ତୁ, କିନ୍ତୁ ପରିସରରେ।</p>
+<h4 id="exclude_uid">exclude_uid</h4>
+<p>ରୁଟ୍‌ରେ ବ୍ୟବହାରକାରୀ ବାଦ୍ ଦିଅନ୍ତୁ।</p>
+<h4 id="exclude_uid_range">exclude_uid_range</h4>
+<p>ରୁଟ୍‌ରେ ବ୍ୟବହାରକାରୀ ବାଦ୍ ଦିଅନ୍ତୁ, କିନ୍ତୁ ପରିସରରେ।</p>
+<h4 id="include_android_user">include_android_user</h4>
+<aside data-type="info" data-title="">
+<p>Android ବ୍ୟବହାରକାରୀ ଏବଂ ପ୍ୟାକେଜ୍ ନିୟମଗୁଡ଼ିକ କେବଳ Android ରେ ସମର୍ଥିତ ଏବଂ auto_route ଆବଶ୍ୟକ।</p>
+</aside>
+<p>ରୁଟ୍‌ରେ Android ବ୍ୟବହାରକାରୀ ସୀମିତ କରନ୍ତୁ।</p>
+<table>
+<thead>
+<tr><th>ସାଧାରଣ ବ୍ୟବହାରକାରୀ</th><th>ID</th></tr>
+</thead>
+<tbody>
+<tr><td>ମୁଖ୍ୟ</td><td>0</td></tr>
+<tr><td>କାର୍ଯ୍ୟ ପ୍ରୋଫାଇଲ୍</td><td>10</td></tr>
+</tbody>
+</table>
+<h4 id="include_package">include_package</h4>
+<p>ରୁଟ୍‌ରେ Android ପ୍ୟାକେଜ୍ ସୀମିତ କରନ୍ତୁ।</p>
+<h4 id="exclude_package">exclude_package</h4>
+<p>ରୁଟ୍‌ରେ Android ପ୍ୟାକେଜ୍ ବାଦ୍ ଦିଅନ୍ତୁ।</p>
+<h4 id="include_mac_address">include_mac_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 ଠାରୁ"></aside>
+<aside data-type="info" data-title="">
+<p>କେବଳ <code>auto_route</code> ଏବଂ <code>auto_redirect</code> ସକ୍ଷମ ଥିବା Linux ରେ ସମର୍ଥିତ।</p>
+</aside>
+<p>ରୁଟ୍‌ରେ MAC ଠିକଣା ସୀମିତ କରନ୍ତୁ। ଡିଫଲ୍ଟ ଭାବରେ ସୀମିତ ନୁହେଁ।</p>
+<p><code>exclude_mac_address</code> ସହ ବିରୋଧ କରେ।</p>
+<h4 id="exclude_mac_address">exclude_mac_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 ଠାରୁ"></aside>
+<aside data-type="info" data-title="">
+<p>କେବଳ <code>auto_route</code> ଏବଂ <code>auto_redirect</code> ସକ୍ଷମ ଥିବା Linux ରେ ସମର୍ଥିତ।</p>
+</aside>
+<p>ରୁଟ୍‌ରେ MAC ଠିକଣା ବାଦ୍ ଦିଅନ୍ତୁ।</p>
+<p><code>include_mac_address</code> ସହ ବିରୋଧ କରେ।</p>
+<h4 id="platform">platform</h4>
+<p>ପ୍ଲାଟଫର୍ମ-ନିର୍ଦ୍ଦିଷ୍ଟ ସେଟିଂସ୍, କ୍ଲାଏଣ୍ଟ ଆପ୍ଲିକେସନ୍ ଦ୍ୱାରା ପ୍ରଦାନ କରାଯାଏ।</p>
+<h4 id="platformhttp_proxy">platform.http_proxy</h4>
+<p>ସିଷ୍ଟମ୍ HTTP ପ୍ରକ୍ସି ସେଟିଂସ୍।</p>
+<h4 id="platformhttp_proxyenabled">platform.http_proxy.enabled</h4>
+<p>ସିଷ୍ଟମ୍ HTTP ପ୍ରକ୍ସି ସକ୍ଷମ କରନ୍ତୁ।</p>
+<h4 id="platformhttp_proxyserver">platform.http_proxy.server</h4>
+<p><strong>ଆବଶ୍ୟକ</strong></p>
+<p>HTTP ପ୍ରକ୍ସି ସର୍ଭର ଠିକଣା।</p>
+<h4 id="platformhttp_proxyserver_port">platform.http_proxy.server_port</h4>
+<p><strong>ଆବଶ୍ୟକ</strong></p>
+<p>HTTP ପ୍ରକ୍ସି ସର୍ଭର ପୋର୍ଟ।</p>
+<h4 id="platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</h4>
+<aside data-type="info" data-title="">
+<p>Apple ପ୍ଲାଟଫର୍ମରେ, <code>bypass_domain</code> ଆଇଟମ୍‌ଗୁଡ଼ିକ ହୋଷ୍ଟନାମ <strong>ସଫିକ୍ସ</strong> ମେଳ କରେ।</p>
+</aside>
+<p>HTTP ପ୍ରକ୍ସି ବାଇପାସ୍ କରୁଥିବା ହୋଷ୍ଟନାମ।</p>
+<h4 id="platformhttp_proxymatch_domain">platform.http_proxy.match_domain</h4>
+<aside data-type="info" data-title="">
+<p>କେବଳ Apple ପ୍ଲାଟଫର୍ମରେ ଗ୍ରାଫିକାଲ୍ କ୍ଲାଏଣ୍ଟରେ ସମର୍ଥିତ।</p>
+</aside>
+<p>HTTP ପ୍ରକ୍ସି ବ୍ୟବହାର କରୁଥିବା ହୋଷ୍ଟନାମ।</p>
+<h3 id="udp-nat-ଫିଲ୍ଡଗୁଡ଼ିକ">UDP NAT ଫିଲ୍ଡଗୁଡ଼ିକ</h3>
+<p>ବିବରଣୀ ପାଇଁ <a href="/or/docs/configuration/shared/udp-nat/">UDP NAT ଫିଲ୍ଡଗୁଡ଼ିକ</a> ଦେଖନ୍ତୁ।</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"or","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Tun","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/tun","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"or","slug":["configuration","inbound","tun"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"or","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"or","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tun · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/or/docs/configuration/inbound/tun/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

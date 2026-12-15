@@ -1,0 +1,171 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T46b0,<h2 id="1150">1.15.0</h2>
+<h4 id="tun-stack-ବିକଳ୍ପ">TUN <code>stack</code> ବିକଳ୍ପ</h4>
+<p>TUN <code>stack</code> ବିକଳ୍ପଟି ଅପ୍ରଚଳିତ ଏବଂ sing-box 1.17.0 ରେ ହଟାଯିବ।</p>
+<p>1.15.0 ଠାରୁ, sing-tun ନିଜର TCP/IP ଷ୍ଟାକ୍ ବ୍ୟବହାର କରେ, ଯାହା ସର୍ବାଧିକ କାର୍ଯ୍ୟଦକ୍ଷତା, ଶକ୍ତି ଦକ୍ଷତା ଏବଂ ମେମୋରୀ ବ୍ୟବହାରରେ ପୂର୍ବର ସମସ୍ତ କାର୍ଯ୍ୟାନ୍ୱୟନ ଅପେକ୍ଷା ଯଥେଷ୍ଟ ଉନ୍ନତ।
+ଏହାକୁ ବ୍ୟବହାର କରିବା ପାଇଁ <code>stack</code> ବିକଳ୍ପ ହଟାନ୍ତୁ, <a href="/or/docs/migration/#migrate-tun-stack">ମାଇଗ୍ରେସନ୍</a> ଦେଖନ୍ତୁ।</p>
+<p><code>with_gvisor</code> <a href="/or/docs/installation/build-from-source/#%E0%AC%AC%E0%AC%BF%E0%AC%B2%E0%AD%8D%E0%AC%A1-%E0%AC%9F%E0%AD%8D%E0%AD%9F%E0%AC%BE%E0%AC%97%E0%AD%8D">ବିଲ୍ଡ ଟ୍ୟାଗ୍</a> ଆଉ ଡିଫଲ୍ଟ ଭାବରେ ଅନ୍ତର୍ଭୁକ୍ତ ନୁହେଁ;
+ଏହା ବିନା <code>gvisor</code> କିମ୍ବା <code>mixed</code> କନଫିଗର୍ କଲେ ଏକ ଅପ୍ରଚଳନ ଚେତାବନୀ ଦେଖାଯାଏ ଏବଂ sing-tun ର ନିଜସ୍ୱ TCP/IP ଷ୍ଟାକ୍ ବ୍ୟବହୃତ ହୁଏ।</p>
+<h4 id="ରୁଟ୍-ନିୟମ-କାର୍ଯ୍ୟରେ-ସାଂଖ୍ୟିକ-fallback_delay">ରୁଟ୍ ନିୟମ କାର୍ଯ୍ୟରେ ସାଂଖ୍ୟିକ <code>fallback_delay</code></h4>
+<p>ରୁଟ୍ ନିୟମ କାର୍ଯ୍ୟରେ ସାଂଖ୍ୟିକ <code>fallback_delay</code> ଅପ୍ରଚଳିତ,
+ଏହା ବଦଳରେ ଏକ ଅବଧି ଷ୍ଟ୍ରିଂ (ଯେପରିକି <code>&quot;300ms&quot;</code>) ବ୍ୟବହାର କରନ୍ତୁ।</p>
+<p>ପୁରୁଣା ଫର୍ମାଟ୍ sing-box 1.17.0 ରେ ହଟାଯିବ।</p>
+<h2 id="11410">1.14.10</h2>
+<h4 id="ccm-ଏବଂ-ocm-ସେବା">CCM ଏବଂ OCM ସେବା</h4>
+<p>CCM ଏବଂ OCM ସେବାଗୁଡ଼ିକ sing-box 1.14.10 ରେ ହଟାଯାଇଛି।</p>
+<p>ଏହି ବ୍ୟବହାରର କୌଣସି ମୂଲ୍ୟ ନାହିଁ; ଏହା ବଦଳରେ ADE ବ୍ୟବହାର କରନ୍ତୁ। ଉଭୟ ସେବା ଦୀର୍ଘ ସମୟ ଧରି ସଠିକ୍ ଭାବରେ କାମ କରିପାରୁନାହାନ୍ତି ଏବଂ ଏଥିରେ ବିପଦ ରହିଛି।</p>
+<h2 id="1140">1.14.0</h2>
+<h4 id="ପୁରୁଣା-download_detour-ରିମୋଟ୍-ନିୟମ-ସେଟ୍-ବିକଳ୍ପ">ପୁରୁଣା <code>download_detour</code> ରିମୋଟ୍ ନିୟମ ସେଟ୍ ବିକଳ୍ପ</h4>
+<p>ପୁରୁଣା <code>download_detour</code> ରିମୋଟ୍ ନିୟମ ସେଟ୍ ବିକଳ୍ପ ଅପ୍ରଚଳିତ,
+ଏହା ବଦଳରେ <code>http_client</code> ବ୍ୟବହାର କରନ୍ତୁ।</p>
+<p>ପୁରୁଣା ଫିଲ୍ଡ sing-box 1.16.0 ରେ ହଟାଯିବ।</p>
+<h4 id="ଅନ୍ତର୍ନିହିତ-ଡିଫଲ୍ଟ-http-କ୍ଲାଏଣ୍ଟ">ଅନ୍ତର୍ନିହିତ ଡିଫଲ୍ଟ HTTP କ୍ଲାଏଣ୍ଟ</h4>
+<p>ରିମୋଟ୍ ନିୟମ ସେଟ୍ ପାଇଁ ଡିଫଲ୍ଟ ଆଉଟବାଉଣ୍ଡ ବ୍ୟବହାର କରୁଥିବା ଅନ୍ତର୍ନିହିତ ଡିଫଲ୍ଟ HTTP କ୍ଲାଏଣ୍ଟ ଅପ୍ରଚଳିତ।
+ସ୍ପଷ୍ଟ ଭାବରେ <code>http_clients</code> ଏବଂ <code>route.default_http_client</code> କନଫିଗର୍ କରନ୍ତୁ।</p>
+<p>ପୁରୁଣା ଆଚରଣ sing-box 1.16.0 ରେ ହଟାଯିବ।</p>
+<h4 id="tls-ରେ-ଇନଲାଇନ୍-acme-ବିକଳ୍ପ">TLS ରେ ଇନଲାଇନ୍ ACME ବିକଳ୍ପ</h4>
+<p>TLS ରେ ଥିବା ଇନଲାଇନ୍ ACME ବିକଳ୍ପ (<code>tls.acme</code>) ଅପ୍ରଚଳିତ
+ଏବଂ ACME ସାର୍ଟିଫିକେଟ୍ ପ୍ରଦାନକାରୀ ଦ୍ୱାରା ପ୍ରତିସ୍ଥାପିତ କରାଯାଇପାରିବ,
+<a href="/or/docs/migration/#migrate-inline-acme-to-certificate-provider">ମାଇଗ୍ରେସନ୍</a> ଦେଖନ୍ତୁ।</p>
+<p>ପୁରୁଣା ଫିଲ୍ଡଗୁଡ଼ିକ sing-box 1.16.0 ରେ ହଟାଯିବ।</p>
+<h4 id="ପୁରୁଣା-strategy-dns-ନିୟମ-କାର୍ଯ୍ୟ-ବିକଳ୍ପ">ପୁରୁଣା <code>strategy</code> DNS ନିୟମ କାର୍ଯ୍ୟ ବିକଳ୍ପ</h4>
+<p>ପୁରୁଣା <code>strategy</code> DNS ନିୟମ କାର୍ଯ୍ୟ ବିକଳ୍ପ ଅପ୍ରଚଳିତ।</p>
+<p>ପୁରୁଣା ଫିଲ୍ଡଗୁଡ଼ିକ sing-box 1.16.0 ରେ ହଟାଯିବ।</p>
+<h4 id="ପୁରୁଣା-rule_set_ip_cidr_accept_empty-dns-ନିୟମ-ଆଇଟମ୍">ପୁରୁଣା <code>rule_set_ip_cidr_accept_empty</code> DNS ନିୟମ ଆଇଟମ୍</h4>
+<p>ପୁରୁଣା <code>rule_set_ip_cidr_accept_empty</code> DNS ନିୟମ ଆଇଟମ୍ ଅପ୍ରଚଳିତ,
+<a href="/or/docs/migration/#migrate-address-filter-fields-to-response-matching">ମାଇଗ୍ରେସନ୍</a> ଦେଖନ୍ତୁ।</p>
+<p>ପୁରୁଣା ଫିଲ୍ଡଗୁଡ଼ିକ sing-box 1.16.0 ରେ ହଟାଯିବ।</p>
+<h4 id="independent_cache-dns-ବିକଳ୍ପ"><code>independent_cache</code> DNS ବିକଳ୍ପ</h4>
+<p><code>independent_cache</code> DNS ବିକଳ୍ପ ଅପ୍ରଚଳିତ,
+<a href="/or/docs/migration/#migrate-independent-dns-cache">ମାଇଗ୍ରେସନ୍</a> ଦେଖନ୍ତୁ।</p>
+<p>ପୁରୁଣା ଫିଲ୍ଡଗୁଡ଼ିକ sing-box 1.16.0 ରେ ହଟାଯିବ।</p>
+<h4 id="store_rdrc-କ୍ୟାଶ୍-ଫାଇଲ୍-ବିକଳ୍ପ"><code>store_rdrc</code> କ୍ୟାଶ୍ ଫାଇଲ୍ ବିକଳ୍ପ</h4>
+<p><code>store_rdrc</code> କ୍ୟାଶ୍ ଫାଇଲ୍ ବିକଳ୍ପ ଅପ୍ରଚଳିତ,
+<a href="/or/docs/migration/#migrate-store_rdrc">ମାଇଗ୍ରେସନ୍</a> ଦେଖନ୍ତୁ।</p>
+<p>ପୁରୁଣା ଫିଲ୍ଡଗୁଡ଼ିକ sing-box 1.16.0 ରେ ହଟାଯିବ।</p>
+<h4 id="dns-ନିୟମରେ-ପୁରୁଣା-ଠିକଣା-ଫିଲ୍ଟର-ଫିଲ୍ଡ">DNS ନିୟମରେ ପୁରୁଣା ଠିକଣା ଫିଲ୍ଟର ଫିଲ୍ଡ</h4>
+<p>DNS ନିୟମରେ ଥିବା ପୁରୁଣା ଠିକଣା ଫିଲ୍ଟର ଫିଲ୍ଡ (<code>match_response</code> ବିନା <code>ip_cidr</code>, <code>ip_is_private</code>) ଅପ୍ରଚଳିତ,
+<a href="/or/docs/migration/#migrate-address-filter-fields-to-response-matching">ମାଇଗ୍ରେସନ୍</a> ଦେଖନ୍ତୁ।</p>
+<p>ପୁରୁଣା ଆଚରଣ sing-box 1.16.0 ରେ ହଟାଯିବ।</p>
+<h2 id="1120">1.12.0</h2>
+<h4 id="ପୁରୁଣା-dns-ସର୍ଭର-ଫର୍ମାଟ୍">ପୁରୁଣା DNS ସର୍ଭର ଫର୍ମାଟ୍</h4>
+<p>DNS ସର୍ଭରଗୁଡ଼ିକ ପୁନଃଗଠିତ ହୋଇଛି,
+<a href="/or/docs/migration/#migrate-to-new-dns-server-formats">ମାଇଗ୍ରେସନ୍</a> ଦେଖନ୍ତୁ।</p>
+<p>ପୁରୁଣା ଫର୍ମାଟ୍‌ଗୁଡ଼ିକ sing-box 1.14.0 ରେ ହଟାଯାଇଛି।</p>
+<h4 id="outbound-dns-ନିୟମ-ଆଇଟମ୍"><code>outbound</code> DNS ନିୟମ ଆଇଟମ୍</h4>
+<p>ପୁରୁଣା <code>outbound</code> DNS ନିୟମଗୁଡ଼ିକ ଅପ୍ରଚଳିତ
+ଏବଂ ଡାଏଲ୍ ଫିଲ୍ଡ ଦ୍ୱାରା ପ୍ରତିସ୍ଥାପିତ କରାଯାଇପାରିବ,
+<a href="/or/docs/migration/#migrate-outbound-dns-rule-items-to-domain-resolver">ମାଇଗ୍ରେସନ୍</a> ଦେଖନ୍ତୁ।</p>
+<h4 id="ପୁରୁଣା-ech-ଫିଲ୍ଡ">ପୁରୁଣା ECH ଫିଲ୍ଡ</h4>
+<p>sing-box 1.12.0 ରେ ECH ସମର୍ଥନ stdlib ବ୍ୟବହାର କରିବାକୁ ସ୍ଥାନାନ୍ତରିତ ହୋଇଛି,
+ଯାହା PQ ସିଗ୍ନେଚର୍ ସ୍କିମ୍ ସମର୍ଥନ କରେ ନାହିଁ,
+ତେଣୁ <code>pq_signature_schemes_enabled</code> ଅପ୍ରଚଳିତ ହୋଇଛି ଏବଂ ଆଉ କାମ କରେ ନାହିଁ।</p>
+<p>ସେହିପରି, <code>dynamic_record_sizing_disabled</code> ର ECH ସହ କୌଣସି ସମ୍ପର୍କ ନାହିଁ,
+ଭୁଲ୍‌ରେ ଯୋଗ କରାଯାଇଥିଲା, ଅପ୍ରଚଳିତ ହୋଇଛି ଏବଂ ଆଉ କାମ କରେ ନାହିଁ।</p>
+<p>ଏହି ଫିଲ୍ଡଗୁଡ଼ିକ sing-box 1.13.0 ରେ ହଟାଯାଇଛି।</p>
+<h2 id="1110">1.11.0</h2>
+<h4 id="ପୁରୁଣା-ବିଶେଷ-ଆଉଟବାଉଣ୍ଡ">ପୁରୁଣା ବିଶେଷ ଆଉଟବାଉଣ୍ଡ</h4>
+<p>ପୁରୁଣା ବିଶେଷ ଆଉଟବାଉଣ୍ଡ (<code>block</code> / <code>dns</code>) ଅପ୍ରଚଳିତ
+ଏବଂ ନିୟମ କାର୍ଯ୍ୟ ଦ୍ୱାରା ପ୍ରତିସ୍ଥାପିତ କରାଯାଇପାରିବ,
+<a href="/or/docs/migration/#migrate-legacy-special-outbounds-to-rule-actions">ମାଇଗ୍ରେସନ୍</a> ଦେଖନ୍ତୁ।</p>
+<p>ପୁରୁଣା ଫିଲ୍ଡଗୁଡ଼ିକ sing-box 1.13.0 ରେ ହଟାଯାଇଛି।</p>
+<h4 id="ପୁରୁଣା-ଇନବାଉଣ୍ଡ-ଫିଲ୍ଡ">ପୁରୁଣା ଇନବାଉଣ୍ଡ ଫିଲ୍ଡ</h4>
+<p>ପୁରୁଣା ଇନବାଉଣ୍ଡ ଫିଲ୍ଡ (<code>inbound.&lt;sniff/domain_strategy/...&gt;</code>) ଅପ୍ରଚଳିତ
+ଏବଂ ନିୟମ କାର୍ଯ୍ୟ ଦ୍ୱାରା ପ୍ରତିସ୍ଥାପିତ କରାଯାଇପାରିବ,
+<a href="/or/docs/migration/#migrate-legacy-inbound-fields-to-rule-actions">ମାଇଗ୍ରେସନ୍</a> ଦେଖନ୍ତୁ।</p>
+<p>ପୁରୁଣା ଫିଲ୍ଡଗୁଡ଼ିକ sing-box 1.13.0 ରେ ହଟାଯାଇଛି।</p>
+<h4 id="direct-ଆଉଟବାଉଣ୍ଡରେ-ଗନ୍ତବ୍ୟସ୍ଥଳ-ଓଭରରାଇଡ୍-ଫିଲ୍ଡ">direct ଆଉଟବାଉଣ୍ଡରେ ଗନ୍ତବ୍ୟସ୍ଥଳ ଓଭରରାଇଡ୍ ଫିଲ୍ଡ</h4>
+<p>direct ଆଉଟବାଉଣ୍ଡରେ ଥିବା ଗନ୍ତବ୍ୟସ୍ଥଳ ଓଭରରାଇଡ୍ ଫିଲ୍ଡ (<code>override_address</code> / <code>override_port</code>) ଅପ୍ରଚଳିତ
+ଏବଂ ନିୟମ କାର୍ଯ୍ୟ ଦ୍ୱାରା ପ୍ରତିସ୍ଥାପିତ କରାଯାଇପାରିବ,
+<a href="/or/docs/migration/#migrate-destination-override-fields-to-route-options">ମାଇଗ୍ରେସନ୍</a> ଦେଖନ୍ତୁ।</p>
+<p>ପୁରୁଣା ଫିଲ୍ଡଗୁଡ଼ିକ sing-box 1.13.0 ରେ ହଟାଯାଇଛି।</p>
+<h4 id="wireguard-ଆଉଟବାଉଣ୍ଡ">WireGuard ଆଉଟବାଉଣ୍ଡ</h4>
+<p>WireGuard ଆଉଟବାଉଣ୍ଡ ଅପ୍ରଚଳିତ ଏବଂ ଏଣ୍ଡପଏଣ୍ଟ ଦ୍ୱାରା ପ୍ରତିସ୍ଥାପିତ କରାଯାଇପାରିବ,
+<a href="/or/docs/migration/#migrate-wireguard-outbound-to-endpoint">ମାଇଗ୍ରେସନ୍</a> ଦେଖନ୍ତୁ।</p>
+<p>ପୁରୁଣା ଆଉଟବାଉଣ୍ଡ sing-box 1.13.0 ରେ ହଟାଯାଇଛି।</p>
+<h4 id="tun-ରେ-gso-ବିକଳ୍ପ">TUN ରେ GSO ବିକଳ୍ପ</h4>
+<p>ସ୍ୱଚ୍ଛ ପ୍ରକ୍ସି ପରିସ୍ଥିତି ପାଇଁ GSO ର କୌଣସି ସୁବିଧା ନାହିଁ, ଏହା ଅପ୍ରଚଳିତ ଏବଂ TUN ରେ ଆଉ କାମ କରେ ନାହିଁ।</p>
+<p>ପୁରୁଣା ଫିଲ୍ଡଗୁଡ଼ିକ sing-box 1.13.0 ରେ ହଟାଯାଇଛି।</p>
+<h2 id="1100">1.10.0</h2>
+<h4 id="tun-ଠିକଣା-ଫିଲ୍ଡଗୁଡ଼ିକ-ମିଶ୍ରିତ-ହୋଇଛି">TUN ଠିକଣା ଫିଲ୍ଡଗୁଡ଼ିକ ମିଶ୍ରିତ ହୋଇଛି</h4>
+<p><code>inet4_address</code> ଏବଂ <code>inet6_address</code> କୁ <code>address</code> ରେ ମିଶ୍ରିତ କରାଯାଇଛି,
+<code>inet4_route_address</code> ଏବଂ <code>inet6_route_address</code> କୁ <code>route_address</code> ରେ ମିଶ୍ରିତ କରାଯାଇଛି,
+<code>inet4_route_exclude_address</code> ଏବଂ <code>inet6_route_exclude_address</code> କୁ <code>route_exclude_address</code> ରେ ମିଶ୍ରିତ କରାଯାଇଛି।</p>
+<p>ପୁରୁଣା ଫିଲ୍ଡଗୁଡ଼ିକ sing-box 1.12.0 ରେ ହଟାଯାଇଛି।</p>
+<h4 id="ଉତ୍ସ-ମେଳ-ନିୟମ-ଆଇଟମ୍ଗୁଡ଼ିକର-ନାମ-ପରିବର୍ତ୍ତନ-ହୋଇଛି">ଉତ୍ସ ମେଳ ନିୟମ ଆଇଟମ୍‌ଗୁଡ଼ିକର ନାମ ପରିବର୍ତ୍ତନ ହୋଇଛି</h4>
+<p><code>rule_set_ipcidr_match_source</code> ରୁଟ୍ ଏବଂ DNS ନିୟମ ଆଇଟମ୍‌ଗୁଡ଼ିକର ନାମ ପରିବର୍ତ୍ତନ କରି
+<code>rule_set_ip_cidr_match_source</code> କରାଯାଇଛି ଏବଂ sing-box 1.11.0 ରେ ହଟାଯାଇଛି।</p>
+<h4 id="go118-ଏବଂ-go119-ପାଇଁ-ସମର୍ଥନ-ବନ୍ଦ">go1.18 ଏବଂ go1.19 ପାଇଁ ସମର୍ଥନ ବନ୍ଦ</h4>
+<p>ରକ୍ଷଣାବେକ୍ଷଣ ଅସୁବିଧା ହେତୁ, sing-box 1.10.0 କମ୍ପାଇଲ୍ କରିବା ପାଇଁ ଅତି କମ୍‌ରେ Go 1.20 ଆବଶ୍ୟକ।</p>
+<h2 id="180">1.8.0</h2>
+<h4 id="clash-api-ରେ-କ୍ୟାଶ୍-ଫାଇଲ୍-ଏବଂ-ସମ୍ପର୍କିତ-ବୈଶିଷ୍ଟ୍ୟ">Clash API ରେ କ୍ୟାଶ୍ ଫାଇଲ୍ ଏବଂ ସମ୍ପର୍କିତ ବୈଶିଷ୍ଟ୍ୟ</h4>
+<p>Clash API ରେ ଥିବା <code>cache_file</code> ଏବଂ ସମ୍ପର୍କିତ ବୈଶିଷ୍ଟ୍ୟଗୁଡ଼ିକୁ ସ୍ୱତନ୍ତ୍ର <code>cache_file</code> ବିକଳ୍ପକୁ ସ୍ଥାନାନ୍ତରିତ କରାଯାଇଛି,
+<a href="/or/docs/migration/#migrate-cache-file-from-clash-api-to-independent-options">ମାଇଗ୍ରେସନ୍</a> ଦେଖନ୍ତୁ।</p>
+<h4 id="geoip">GeoIP</h4>
+<p>GeoIP ଅପ୍ରଚଳିତ ଏବଂ sing-box 1.12.0 ରେ ହଟାଯାଇଛି।</p>
+<p>MaxMind GeoIP ଜାତୀୟ ଡାଟାବେସ୍, ଏକ IP ବର୍ଗୀକରଣ ଡାଟାବେସ୍ ଭାବରେ,
+ଟ୍ରାଫିକ୍ ବାଇପାସିଂ ପାଇଁ ସମ୍ପୂର୍ଣ୍ଣ ଉପଯୁକ୍ତ ନୁହେଁ,
+ଏବଂ ସମସ୍ତ ବିଦ୍ୟମାନ କାର୍ଯ୍ୟାନ୍ୱୟନରେ ଅଧିକ ମେମୋରୀ ବ୍ୟବହାର ଏବଂ ପରିଚାଳନା ଜଟିଳତା ରହିଛି।</p>
+<p>sing-box 1.8.0 <a href="/or/docs/configuration/rule-set/">ନିୟମ ସେଟ୍</a> ପ୍ରଚଳନ କରିଛି, ଯାହା GeoIP କୁ ସମ୍ପୂର୍ଣ୍ଣ ପ୍ରତିସ୍ଥାପିତ କରିପାରିବ,
+<a href="/or/docs/migration/#migrate-geoip-to-rule-sets">ମାଇଗ୍ରେସନ୍</a> ଦେଖନ୍ତୁ।</p>
+<h4 id="geosite">Geosite</h4>
+<p>Geosite ଅପ୍ରଚଳିତ ଏବଂ sing-box 1.12.0 ରେ ହଟାଯାଇଛି।</p>
+<p>Geosite, ଯାହା ପ୍ରାରମ୍ଭିକ ଟ୍ରାଫିକ୍ ବାଇପାସିଂ ସମାଧାନ ଭାବରେ V2Ray ଦ୍ୱାରା ପରିଚାଳିତ <code>domain-list-community</code> ପ୍ରକଳ୍ପ,
+ରକ୍ଷଣାବେକ୍ଷଣ ଅଭାବ, ଅସଠିକ୍ ନିୟମ ଏବଂ ପରିଚାଳନା ଜଟିଳତା ସମେତ ଅନେକ ସମସ୍ୟାର ସମ୍ମୁଖୀନ ହେଉଛି।</p>
+<p>sing-box 1.8.0 <a href="/or/docs/configuration/rule-set/">ନିୟମ ସେଟ୍</a> ପ୍ରଚଳନ କରିଛି, ଯାହା Geosite କୁ ସମ୍ପୂର୍ଣ୍ଣ ପ୍ରତିସ୍ଥାପିତ କରିପାରିବ,
+<a href="/or/docs/migration/#migrate-geosite-to-rule-sets">ମାଇଗ୍ରେସନ୍</a> ଦେଖନ୍ତୁ।</p>
+<h2 id="160">1.6.0</h2>
+<p>ନିମ୍ନଲିଖିତ ବୈଶିଷ୍ଟ୍ୟଗୁଡ଼ିକ 1.5.0 ରେ ଅପ୍ରଚଳିତ ଭାବରେ ଚିହ୍ନିତ ହେବ ଏବଂ 1.6.0 ରେ ସମ୍ପୂର୍ଣ୍ଣ ହଟାଯିବ।</p>
+<h4 id="shadowsocksr">ShadowsocksR</h4>
+<p>ShadowsocksR ସମର୍ଥନ କେବେ ବି ଡିଫଲ୍ଟ ଭାବରେ ସକ୍ଷମ ହୋଇନାହିଁ; ଯେହେତୁ ବେଆଇନ ଶିଳ୍ପରେ ସବୁଠାରୁ ଅଧିକ ବ୍ୟବହୃତ ପ୍ରକ୍ସି ବିକ୍ରୟ ପ୍ୟାନେଲ୍ ଏହି ପ୍ରୋଟୋକଲ୍ ବ୍ୟବହାର ବନ୍ଦ କରିଦେଇଛି, ଏହାକୁ ଆଉ ରକ୍ଷଣାବେକ୍ଷଣ କରିବାର କୌଣସି ଅର୍ଥ ନାହିଁ।</p>
+<h4 id="proxy-protocol">Proxy Protocol</h4>
+<p>Proxy Protocol Pull Request ଦ୍ୱାରା ଯୋଗ କରାଯାଇଥିଲା, ଏଥିରେ ସମସ୍ୟା ରହିଛି, କେବଳ nginx ପରି HTTP ମଲ୍ଟିପ୍ଲେକ୍ସର୍‌ର ବ୍ୟାକଏଣ୍ଡ୍ ଦ୍ୱାରା ବ୍ୟବହୃତ ହୁଏ,
+ଏହା ହସ୍ତକ୍ଷେପକାରୀ, ଏବଂ ପ୍ରକ୍ସି ଉଦ୍ଦେଶ୍ୟରେ ଅର୍ଥହୀନ।</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"or","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"ଅପ୍ରଚଳିତ ବୈଶିଷ୍ଟ୍ୟ ତାଲିକା","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"deprecated","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"or","slug":["deprecated"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"or","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"or","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ଅପ୍ରଚଳିତ ବୈଶିଷ୍ଟ୍ୟ ତାଲିକା · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/or/docs/deprecated/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

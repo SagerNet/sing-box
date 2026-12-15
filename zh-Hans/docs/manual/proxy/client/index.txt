@@ -1,0 +1,680 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"manual/proxy/client","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"zh-Hans","slug":["manual","proxy","client"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"zh-Hans","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","zh-Hans","docs","manual","proxy","client",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"zh-Hans","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T93ef,<h3 id="简介">简介</h3>
+<p>长期以来，图形操作系统上代理客户端的现代用法与原理一直没有被清晰地描述。
+不过，我们可以将它们分为三类：
+系统代理、防火墙重定向和虚拟接口。</p>
+<h3 id="系统代理">系统代理</h3>
+<p>几乎所有图形环境都支持系统级代理，
+其本质上是仅支持 TCP 的普通 HTTP 代理。</p>
+<table>
+<thead>
+<tr><th align="left">操作系统 / 桌面环境</th><th align="left">系统代理</th><th align="left">应用程序支持</th></tr>
+</thead>
+<tbody>
+<tr><td align="left">Windows</td><td align="left">✅</td><td align="left">✅</td></tr>
+<tr><td align="left">macOS</td><td align="left">✅</td><td align="left">✅</td></tr>
+<tr><td align="left">GNOME/KDE</td><td align="left">✅</td><td align="left">✅</td></tr>
+<tr><td align="left">Android</td><td align="left">需要 ROOT 或 adb（权限）</td><td align="left">✅</td></tr>
+<tr><td align="left">Android/iOS（使用 sing-box 图形界面客户端）</td><td align="left">通过 <code>tun.platform.http_proxy</code></td><td align="left">✅</td></tr>
+</tbody>
+</table>
+<p>作为最广为人知的代理方式之一，它有许多缺点：
+许多不基于 HTTP 的 TCP 客户端不会检查并使用系统代理。
+此外，UDP 和 ICMP 流量会绕过代理。</p>
+<div dir="ltr" class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 548.7719999999999 275.32500000000005" width="548.7719999999999" height="275.32500000000005" style="--bg:var(--color-fd-card);--fg:var(--color-fd-foreground);--accent:var(--color-fd-primary);background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=system-ui:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'system-ui', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="dns" data-to="proxy" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="是 HTTP 请求？" points="238.14499999999998,216.175 387.39099999999996,216.175 387.39099999999996,93.525 399.39099999999996,93.525" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="dns" data-to="leak" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="238.14499999999998,210.02499999999998 270.97299999999996,210.02499999999998 270.97299999999996,145.125 303.80099999999993,145.125" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="tcp" data-to="proxy" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="是 HTTP 请求？" points="145.07899999999998,71 176.48899999999998,71 176.48899999999998,51 387.39099999999996,51 387.39099999999996,75.07499999999999 399.39099999999996,75.07499999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="tcp" data-to="proxy" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="检查并使用 HTTP CONNECT？" points="145.07899999999998,80.225 176.48899999999998,80.225 176.48899999999998,84.30000000000001 399.39099999999996,84.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="tcp" data-to="leak" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="145.079,80.225 270.97299999999996,80.225 270.97299999999996,145.125 303.80099999999993,145.125" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="udp" data-to="leak" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="159.899,145.125 270.97299999999996,145.125 270.97299999999996,145.125 303.80099999999993,145.125" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="dns" data-to="proxy" data-label="是 HTTP 请求？">
+  <rect x="282.145" y="200.175" width="97.24600000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="330.768" y="215.32500000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">是 HTTP 请求？</text>
+</g>
+<g class="edge-label" data-from="tcp" data-to="proxy" data-label="是 HTTP 请求？">
+  <rect x="258.145" y="35" width="97.24600000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="306.768" y="50.15" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">是 HTTP 请求？</text>
+</g>
+<g class="edge-label" data-from="tcp" data-to="proxy" data-label="检查并使用 HTTP CONNECT？">
+  <rect x="184.48899999999995" y="68.30000000000001" width="170.902" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="269.93999999999994" y="83.45000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">检查并使用 HTTP CONNECT？</text>
+</g>
+<g class="node" data-id="dns" data-label="DNS 查询" data-shape="rectangle">
+  <rect x="137.65599999999998" y="191.575" width="100.48899999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="187.90049999999997" y="210.02499999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">DNS 查询</text>
+</g>
+<g class="node" data-id="proxy" data-label="HTTP 代理" data-shape="rectangle">
+  <rect x="399.39099999999996" y="65.85" width="109.381" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="454.08149999999995" y="84.3" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">HTTP 代理</text>
+</g>
+<g class="node" data-id="leak" data-label="泄漏" data-shape="rectangle">
+  <rect x="303.80099999999993" y="126.675" width="71.59" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="339.59599999999995" y="145.125" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">泄漏</text>
+</g>
+<g class="node" data-id="tcp" data-label="TCP 连接" data-shape="rectangle">
+  <rect x="44.59" y="61.775" width="100.48899999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="94.83449999999999" y="80.225" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">TCP 连接</text>
+</g>
+<g class="node" data-id="udp" data-label="UDP 数据包" data-shape="rectangle">
+  <rect x="44.59" y="126.675" width="115.30899999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="102.24449999999999" y="145.125" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">UDP 数据包</text>
+</g>
+</svg></div>
+<h3 id="防火墙重定向">防火墙重定向</h3>
+<p>此类用法通常依赖操作系统提供的防火墙或 hook 接口，
+例如 Windows 的 WFP、Linux 的 redirect、TProxy 和 eBPF，以及 macOS 的 pf。
+尽管它具有侵入性且配置繁琐，
+但由于对软件的技术要求较低，
+它在 V2Ray 等业余代理开源项目社区中仍然很流行。</p>
+<h3 id="虚拟接口">虚拟接口</h3>
+<p>所有 L2/L3 代理（严格定义的 VPN，例如 OpenVPN、WireGuard）都基于虚拟网络接口，
+这也是所有 L4 代理在 Android、iOS 等移动平台上作为 VPN 工作的唯一方式。</p>
+<p>sing-box 继承并发展了 clash-premium 的 TUN 入站（L3 到 L4 转换），
+作为执行透明代理最合理的方式。</p>
+<div dir="ltr" class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 454.7031666666666 1119.1" width="454.7031666666666" height="1119.1" style="--bg:var(--color-fd-card);--fg:var(--color-fd-foreground);--accent:var(--color-fd-primary);background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=system-ui:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'system-ui', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="packet" data-to="windows" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="280.77891666666665,76.9 280.77891666666665,106.9 202.67781666666664,106.9 202.67781666666664,136.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="packet" data-to="linux" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="280.77891666666665,76.9 280.77891666666665,106.9 340.79981666666663,106.9 340.79981666666663,136.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="windows" data-to="tun" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="路由" points="202.67781666666664,173.8 202.67781666666664,266.1 264.03074999999995,266.1 264.03074999999995,278.1" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="linux" data-to="tun" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="iproute2 路由/规则" points="340.79981666666663,173.8 340.79981666666663,266.1 297.5270833333333,266.1 297.5270833333333,278.1" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="tun" data-to="stack" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="280.77891666666665,315 280.77891666666665,363" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="stack" data-to="assemble" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="280.77891666666665,399.9 280.77891666666665,447.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="assemble" data-to="conn" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="280.77891666666665,484.79999999999995 280.77891666666665,532.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="conn" data-to="router" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="280.77891666666665,569.6999999999999 280.77891666666665,617.6999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="router" data-to="direct" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="243.29631666666666,654.5999999999999 243.29631666666666,678.6 90.615,678.6 90.615,702.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="router" data-to="proxy" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="268.2847166666666,654.5999999999999 268.2847166666666,690.6 219.84499999999997,690.6 219.84499999999997,702.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="router" data-to="dns_out" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="DNS 劫持" points="293.2731166666666,654.5999999999999 293.2731166666666,690.5999999999999 334.33641666666665,690.5999999999999 334.33641666666665,779.1999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="dns_out" data-to="dns_router" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="334.33641666666665,816.0999999999999 334.33641666666665,843.7999999999998 347.71049999999997,843.7999999999998 347.71049999999997,864.0999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="dns_router" data-to="router" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="381.2068333333333,864.0999999999999 381.2068333333333,843.7999999999998 394.5809166666666,843.7999999999998 394.5809166666666,678.5999999999999 318.26151666666664,678.5999999999999 318.26151666666664,654.5999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="direct" data-to="adi" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="90.615,739.5 90.615,759.3499999999999 153.18546666666666,759.3499999999999 153.18546666666666,779.1999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="proxy" data-to="adi" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="219.84499999999997,739.5 219.84499999999997,759.3499999999999 153.18546666666666,759.3499999999999 153.18546666666666,779.1999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="adi" data-to="default" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="153.18546666666666,816.0999999999999 153.18546666666666,864.0999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="default" data-to="destination" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="153.18546666666666,900.9999999999999 153.18546666666666,929.1499999999999 153.18546666666666,929.1499999999999 153.18546666666666,1042.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="default" data-to="proxy_server" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="153.18546666666666,900.9999999999999 153.18546666666666,929.1499999999999 187.69796666666664,929.1499999999999 187.69796666666664,957.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="proxy_server" data-to="destination" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="187.69796666666664,994.1999999999999 187.69796666666664,1030.2 172.52713333333332,1030.2 172.52713333333332,1042.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="windows" data-to="tun" data-label="路由">
+  <rect x="181.67781666666667" y="228.8" width="41.41" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="202.38281666666666" y="243.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">路由</text>
+</g>
+<g class="edge-label" data-from="linux" data-to="tun" data-label="iproute2 路由/规则">
+  <rect x="285.79981666666663" y="204.8" width="109.12600000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="340.3628166666666" y="219.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">iproute2 路由/规则</text>
+</g>
+<g class="edge-label" data-from="router" data-to="dns_out" data-label="DNS 劫持">
+  <rect x="301.83641666666665" y="697.5999999999999" width="64.576" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="334.12441666666666" y="712.7499999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">DNS 劫持</text>
+</g>
+<g class="node" data-id="packet" data-label="IP 数据包" data-shape="rectangle">
+  <rect x="230.53441666666663" y="40" width="100.489" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="280.77891666666665" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">IP 数据包</text>
+</g>
+<g class="node" data-id="windows" data-label="Windows / macOS" data-shape="rectangle">
+  <rect x="130.57381666666666" y="136.9" width="144.20799999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="202.67781666666664" y="155.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Windows / macOS</text>
+</g>
+<g class="node" data-id="linux" data-label="Linux" data-shape="rectangle">
+  <rect x="302.7818166666666" y="136.9" width="76.036" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="340.79981666666663" y="155.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Linux</text>
+</g>
+<g class="node" data-id="tun" data-label="TUN 接口" data-shape="rectangle">
+  <rect x="230.53441666666666" y="278.1" width="100.48899999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="280.77891666666665" y="296.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">TUN 接口</text>
+</g>
+<g class="node" data-id="stack" data-label="sing-tun TCP/IP 栈" data-shape="rectangle">
+  <rect x="205.71091666666666" y="363" width="150.13599999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="280.77891666666665" y="381.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">sing-tun TCP/IP 栈</text>
+</g>
+<g class="node" data-id="assemble" data-label="L3 到 L4 组装" data-shape="stadium">
+  <rect x="217.93741666666665" y="447.9" width="125.68299999999999" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="280.77891666666665" y="466.34999999999997" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">L3 到 L4 组装</text>
+</g>
+<g class="node" data-id="conn" data-label="TCP 和 UDP 连接" data-shape="rectangle">
+  <rect x="207.56341666666665" y="532.8" width="146.43099999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="280.77891666666665" y="551.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">TCP 和 UDP 连接</text>
+</g>
+<g class="node" data-id="router" data-label="sing-box 路由" data-shape="rectangle">
+  <rect x="218.30791666666664" y="617.6999999999999" width="124.942" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="280.77891666666665" y="636.15" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">sing-box 路由</text>
+</g>
+<g class="node" data-id="direct" data-label="直连出站" data-shape="rectangle">
+  <rect x="40" y="702.6" width="101.22999999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="90.615" y="721.0500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">直连出站</text>
+</g>
+<g class="node" data-id="proxy" data-label="代理出站" data-shape="rectangle">
+  <rect x="169.23" y="702.6" width="101.22999999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="219.84499999999997" y="721.0500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">代理出站</text>
+</g>
+<g class="node" data-id="dns_out" data-label="DNS 出站" data-shape="rectangle">
+  <rect x="284.09191666666663" y="779.1999999999999" width="100.48899999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="334.33641666666665" y="797.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">DNS 出站</text>
+</g>
+<g class="node" data-id="dns_router" data-label="DNS 路由" data-shape="rectangle">
+  <rect x="314.21416666666664" y="864.0999999999999" width="100.48899999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="364.45866666666666" y="882.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">DNS 路由</text>
+</g>
+<g class="node" data-id="adi" data-label="自动检测接口" data-shape="stadium">
+  <rect x="87.75046666666665" y="779.1999999999999" width="130.87" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="153.18546666666666" y="797.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">自动检测接口</text>
+</g>
+<g class="node" data-id="default" data-label="系统默认网络接口" data-shape="rectangle">
+  <rect x="72.93046666666666" y="864.0999999999999" width="160.51" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="153.18546666666666" y="882.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">系统默认网络接口</text>
+</g>
+<g class="node" data-id="destination" data-label="目标服务器" data-shape="rectangle">
+  <rect x="95.16046666666665" y="1042.2" width="116.05" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="153.18546666666666" y="1060.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">目标服务器</text>
+</g>
+<g class="node" data-id="proxy_server" data-label="代理服务器" data-shape="rectangle">
+  <rect x="129.67296666666664" y="957.3" width="116.05" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="187.69796666666664" y="975.75" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">代理服务器</text>
+</g>
+</svg></div>
+<h2 id="示例">示例</h2>
+<h3 id="中国用户的基础-tun-用法">中国用户的基础 TUN 用法</h3>
+<section>
+<section data-tab="仅 IPv4">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;type&quot;: &quot;tls&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;local&quot;,
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;223.5.5.5&quot;
+      }
+    ],
+    &quot;strategy&quot;: &quot;ipv4_only&quot;
+  },
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.19.0.1/30&quot;],
+      &quot;auto_route&quot;: true,
+      // &quot;auto_redirect&quot;: true, // 在 Linux 上
+      &quot;strict_route&quot;: true
+    }
+  ],
+  &quot;outbounds&quot;: [
+    // ...
+    {
+      &quot;type&quot;: &quot;direct&quot;,
+      &quot;tag&quot;: &quot;direct&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;sniff&quot;
+      },
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;action&quot;: &quot;hijack-dns&quot;
+      },
+      {
+        &quot;ip_is_private&quot;: true,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;default_domain_resolver&quot;: &quot;local&quot;,
+    &quot;auto_detect_interface&quot;: true
+  }
+}
+</code></pre>
+</section>
+<section data-tab="IPv4 和 IPv6">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;type&quot;: &quot;tls&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;local&quot;,
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;223.5.5.5&quot;
+      }
+    ]
+  },
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.19.0.1/30&quot;, &quot;fdfe:dcba:9876::1/126&quot;],
+      &quot;auto_route&quot;: true,
+      // &quot;auto_redirect&quot;: true, // 在 Linux 上
+      &quot;strict_route&quot;: true
+    }
+  ],
+  &quot;outbounds&quot;: [
+    // ...
+    {
+      &quot;type&quot;: &quot;direct&quot;,
+      &quot;tag&quot;: &quot;direct&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;sniff&quot;
+      },
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;action&quot;: &quot;hijack-dns&quot;
+      },
+      {
+        &quot;ip_is_private&quot;: true,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;default_domain_resolver&quot;: &quot;local&quot;,
+    &quot;auto_detect_interface&quot;: true
+  }
+}
+</code></pre>
+</section>
+<section data-tab="FakeIP">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;type&quot;: &quot;tls&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;local&quot;,
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;223.5.5.5&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;remote&quot;,
+        &quot;type&quot;: &quot;fakeip&quot;,
+        &quot;inet4_range&quot;: &quot;198.18.0.0/15&quot;,
+        &quot;inet6_range&quot;: &quot;2001:2::/48&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;AAAA&quot;
+        ],
+        &quot;server&quot;: &quot;remote&quot;
+      }
+    ],
+    &quot;independent_cache&quot;: true
+  },
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.19.0.1/30&quot;,&quot;fdfe:dcba:9876::1/126&quot;],
+      &quot;auto_route&quot;: true,
+      // &quot;auto_redirect&quot;: true, // 在 Linux 上
+      &quot;strict_route&quot;: true
+    }
+  ],
+  &quot;outbounds&quot;: [
+    // ...
+    {
+      &quot;type&quot;: &quot;direct&quot;,
+      &quot;tag&quot;: &quot;direct&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;sniff&quot;
+      },
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;action&quot;: &quot;hijack-dns&quot;
+      },
+      {
+        &quot;ip_is_private&quot;: true,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;default_domain_resolver&quot;: &quot;local&quot;,
+    &quot;auto_detect_interface&quot;: true
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="中国用户的流量分流用法">中国用户的流量分流用法</h3>
+<section>
+<section data-tab="DNS 规则">
+<section>
+<section data-tab="有 DNS 泄漏">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;type&quot;: &quot;tls&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;local&quot;,
+        &quot;type&quot;: &quot;https&quot;,
+        &quot;server&quot;: &quot;223.5.5.5&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;rule_set&quot;: &quot;geosite-geolocation-cn&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;and&quot;,
+        &quot;rules&quot;: [
+          {
+            &quot;rule_set&quot;: &quot;geosite-geolocation-!cn&quot;,
+            &quot;invert&quot;: true
+          },
+          {
+            &quot;rule_set&quot;: &quot;geoip-cn&quot;
+          }
+        ],
+        &quot;server&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;route&quot;: {
+    &quot;default_domain_resolver&quot;: &quot;local&quot;,
+    &quot;rule_set&quot;: [
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geosite-geolocation-cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs&quot;
+      },
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geosite-geolocation-!cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-!cn.srs&quot;
+      },
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geoip-cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs&quot;
+      }
+    ]
+  },
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;store_rdrc&quot;: true
+    },
+    &quot;clash_api&quot;: {
+      &quot;default_mode&quot;: &quot;Enhanced&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="无 DNS 泄漏，但更慢">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;type&quot;: &quot;tls&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;local&quot;,
+        &quot;type&quot;: &quot;https&quot;,
+        &quot;server&quot;: &quot;223.5.5.5&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;rule_set&quot;: &quot;geosite-geolocation-cn&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;and&quot;,
+        &quot;rules&quot;: [
+          {
+            &quot;rule_set&quot;: &quot;geosite-geolocation-!cn&quot;,
+            &quot;invert&quot;: true
+          },
+          {
+            &quot;rule_set&quot;: &quot;geoip-cn&quot;
+          }
+        ],
+        &quot;server&quot;: &quot;google&quot;,
+        &quot;client_subnet&quot;: &quot;114.114.114.114/24&quot; // 任意中国客户端 IP 地址
+      }
+    ]
+  },
+  &quot;route&quot;: {
+    &quot;default_domain_resolver&quot;: &quot;local&quot;,
+    &quot;rule_set&quot;: [
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geosite-geolocation-cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs&quot;
+      },
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geosite-geolocation-!cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-!cn.srs&quot;
+      },
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geoip-cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs&quot;
+      }
+    ]
+  },
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;store_rdrc&quot;: true
+    },
+    &quot;clash_api&quot;: {
+      &quot;default_mode&quot;: &quot;Enhanced&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="路由规则">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;direct&quot;,
+      &quot;tag&quot;: &quot;direct&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;sniff&quot;
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;or&quot;,
+        &quot;rules&quot;: [
+          {
+            &quot;protocol&quot;: &quot;dns&quot;
+          },
+          {
+            &quot;port&quot;: 53
+          }
+        ],
+        &quot;action&quot;: &quot;hijack-dns&quot;
+      },
+      {
+        &quot;ip_is_private&quot;: true,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;or&quot;,
+        &quot;rules&quot;: [
+          {
+            &quot;port&quot;: 853
+          },
+          {
+            &quot;network&quot;: &quot;udp&quot;,
+            &quot;port&quot;: 443
+          },
+          {
+            &quot;protocol&quot;: &quot;stun&quot;
+          }
+        ],
+        &quot;action&quot;: &quot;reject&quot;
+      },
+      {
+        &quot;rule_set&quot;: &quot;geosite-geolocation-cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;and&quot;,
+        &quot;rules&quot;: [
+          {
+            &quot;rule_set&quot;: &quot;geoip-cn&quot;
+          },
+          {
+            &quot;rule_set&quot;: &quot;geosite-geolocation-!cn&quot;,
+            &quot;invert&quot;: true
+          }
+        ],
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;rule_set&quot;: [
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geoip-cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs&quot;
+      },
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geosite-geolocation-cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs&quot;
+      },
+      {
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;tag&quot;: &quot;geosite-geolocation-!cn&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-!cn.srs&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+14:["$","$L23",null,{"lang":"zh-Hans","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"客户端","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"客户端 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-Hans/docs/manual/proxy/client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

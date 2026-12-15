@@ -1,0 +1,143 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/masque-client","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"hu","slug":["configuration","endpoint","masque-client"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"hu","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","hu","docs","configuration","endpoint","masque-client",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"hu","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T1747,<aside data-type="info" data-title="A sing-box 1.15.0 verziója óta"></aside>
+<p>A <code>masque-client</code> végpont egy HTTP feletti IP-proxyzás (<a href="https://datatracker.ietf.org/doc/html/rfc9484">RFC 9484</a>, CONNECT-IP) kliens.</p>
+<h2 id="structure">Szerkezet</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;masque-client&quot;,
+  &quot;tag&quot;: &quot;masque-client&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 443,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;protocol&quot;: &quot;connect-ip&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;version&quot;: 0,
+  &quot;disable_version_fallback&quot;: false,
+  &quot;http2_connect_mode&quot;: &quot;extended&quot;,
+  &quot;capsule_include_context_id&quot;: true,
+  &quot;tls&quot;: {},
+  &quot;address&quot;: [],
+  &quot;advertise_routes&quot;: [],
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1280,
+  &quot;on_demand&quot;: false,
+
+  ... // HTTP2-mezők / QUIC-mezők
+  ... // UDP NAT-mezők
+  ... // Dial-mezők
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Ha a tartalom csak egy elemből áll, a JSON-tömb [] jelölés elhagyható</p>
+</aside>
+<h2 id="fields">Mezők</h2>
+<h3 id="server">server</h3>
+<p><strong>Kötelező</strong></p>
+<p>A kiszolgáló címe.</p>
+<h3 id="server_port">server_port</h3>
+<p><strong>Kötelező</strong></p>
+<p>A kiszolgáló portja.</p>
+<h3 id="username">username</h3>
+<p>Basic hitelesítési felhasználónév.</p>
+<h3 id="password">password</h3>
+<p>Basic hitelesítési jelszó.</p>
+<h3 id="protocol">protocol</h3>
+<p>A HTTP/1.1 <code>Upgrade</code> fejlécében, illetve a HTTP/2 és HTTP/3 Extended CONNECT <code>:protocol</code> pszeudofejlécében küldött protokolltoken.</p>
+<p>Alapértelmezés szerint <code>connect-ip</code>.</p>
+<h3 id="path">path</h3>
+<p>Az IP-proxyzási erőforrás URI-sablon elérési útja; tartalmazhatja a <code>target</code> és <code>ipproto</code> változókat.</p>
+<p>Alapértelmezés szerint <code>/.well-known/masque/ip/{target}/{ipproto}/</code>.</p>
+<h3 id="headers">headers</h3>
+<p>A HTTP-kérés további fejlécei.</p>
+<h3 id="version">version</h3>
+<p>HTTP-verzió.</p>
+<p>Lehetséges értékek: <code>1</code>, <code>2</code>, <code>3</code>.</p>
+<p>Alapértelmezés szerint <code>3</code>.</p>
+<p><code>2</code> esetén a <a href="#quic-fields">QUIC-mezők</a> helyett a <a href="#http2-fields">HTTP2-mezők</a> érvényesek.</p>
+<h3 id="disable_version_fallback">disable_version_fallback</h3>
+<p>Az alacsonyabb HTTP-verzióra való automatikus visszalépés letiltása.</p>
+<h3 id="http2_connect_mode">http2_connect_mode</h3>
+<p>Kiválasztja a CONNECT kérés formátumát HTTP/2 esetén, beleértve a HTTP/3-ról való visszalépést is.</p>
+<ul>
+<li>Az <code>extended</code> (alapértelmezett) Extended CONNECT kérést használ a <a href="#protocol">protocol</a> és a <a href="#path">path</a> beállítással.</li>
+<li>A <code>plain</code> hagyományos CONNECT kérést küld a gazdagépre és portra. Elhagyja a <code>:protocol</code>, <code>:scheme</code> és <code>:path</code> mezőket, és nem adja hozzá a <code>Capsule-Protocol</code> fejlécet.
+A kiszolgáló által igényelt fejlécekhez használja a <a href="#headers">headers</a> beállítást.</li>
+</ul>
+<h3 id="capsule_include_context_id">capsule_include_context_id</h3>
+<p>A 0-s Context ID beillesztése minden IP-csomag elé a DATAGRAM kapszulákban. Alapértelmezés szerint engedélyezve.</p>
+<p>Tiltsa le ezt a beállítást olyan kiszolgálóknál, amelyek nyers IP-csomagokat küldenek és fogadnak a DATAGRAM kapszulákban.
+A natív HTTP/3 datagramok mindig tartalmazzák a Context ID-t.</p>
+<h3 id="tls">tls</h3>
+<p>TLS-konfiguráció, lásd: <a href="/hu/docs/configuration/shared/tls/#outbound">TLS</a>.</p>
+<p>HTTP/3 esetén kötelező.</p>
+<h3 id="address">address</h3>
+<p>Statikus helyi alagútcímek CIDR-jelöléssel, például <code>192.0.2.2/32</code> és <code>2001:db8::2/128</code>.</p>
+<p>Ha üres, a kliens a kiszolgálótól kér címeket.
+Ha meg van adva, a kliens minden kapcsolatnál ezeket a címeket használja, és figyelmen kívül hagyja a kiszolgáló címkiosztását.
+A kliens az <a href="#advertise_routes">advertise_routes</a> mellett az ezekre az előtagokra irányuló csomagokat is fogadja.</p>
+<h3 id="advertise_routes">advertise_routes</h3>
+<p>A kiszolgálónak meghirdetendő IP-előtagok listája.</p>
+<p>A kiszolgáló az ezekre az előtagokra irányuló forgalmat ebbe a végpontba irányítja, ahol az bejövő forgalomként kerül kezelésre.</p>
+<h3 id="system">system</h3>
+<p>Rendszerinterfész használata.</p>
+<p>Jogosultságot igényel, és nem ütközhet meglévő rendszerinterfészekkel.</p>
+<p>Ha le van tiltva, a sing-box a belső hálózati vermet használja.</p>
+<h3 id="name">name</h3>
+<p>A rendszerinterfész egyéni neve.</p>
+<p>Alapértelmezés szerint egy automatikusan generált <code>masque</code> interfésznév lesz használva.</p>
+<h3 id="mtu">mtu</h3>
+<p>Az alagút MTU-ja.</p>
+<p>Alapértelmezés szerint <code>1280</code>.</p>
+<h3 id="on_demand">on_demand</h3>
+<p>Lehetővé teszi a végpont szükség szerinti bontását.</p>
+<h2 id="http2-fields">HTTP2-mezők</h2>
+<p>Ha a <code>version</code> értéke <code>2</code>.</p>
+<p>Részletekért lásd: <a href="/hu/docs/configuration/shared/http2/">HTTP2-mezők</a>.</p>
+<h2 id="quic-fields">QUIC-mezők</h2>
+<p>Ha a <code>version</code> értéke <code>3</code> (alapértelmezett).</p>
+<p>Részletekért lásd: <a href="/hu/docs/configuration/shared/quic/">QUIC-mezők</a>.</p>
+<h2 id="udp-nat-fields">UDP NAT-mezők</h2>
+<p>Részletekért lásd: <a href="/hu/docs/configuration/shared/udp-nat/">UDP NAT-mezők</a>.</p>
+<h2 id="dial-fields">Dial-mezők</h2>
+<p>Részletekért lásd: <a href="/hu/docs/configuration/shared/dial/">Dial-mezők</a>.</p>
+14:["$","$L23",null,{"lang":"hu","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"MASQUE-kliens","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"MASQUE-kliens · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/hu/docs/configuration/endpoint/masque-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

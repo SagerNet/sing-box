@@ -1,0 +1,85 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"manual/misc/anytls-client-metadata","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"it","slug":["manual","misc","anytls-client-metadata"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"it","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","it","docs","manual","misc","anytls-client-metadata",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"it","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:Teb1,<p>Il protocollo AnyTLS presenta un difetto di progettazione: il suo frame di impostazioni richiede che il client
+invii al server il nome e la versione del proprio software, e la specifica del protocollo
+impone che i client non mascherino queste informazioni.</p>
+<p>Questo campo non ha alcuno scopo protocollare: AnyTLS dispone già di un campo versione separato
+per la negoziazione della compatibilità e l’implementazione server open source
+non utilizza i metadati del client. Tuttavia, il campo consente ai fornitori di raccogliere e tracciare i tipi di client e, per
+i client specifici per piattaforma, di dedurre potenzialmente informazioni private come il tipo di sistema operativo e l’intervallo di versioni:
+qualcosa che non dovrebbe comparire, e che gli utenti non si aspettano compaia, in un
+protocollo anti-censura. Abbiamo ricevuto segnalazioni secondo cui
+fornitori di proxy commerciali utilizzano queste informazioni per identificare e bloccare
+le connessioni provenienti dalla libreria ufficiale fornita da AnyTLS per l’integrazione con sing-box,
+presumibilmente perché utenti abusivi si connettono ai loro server con
+sing-box o con client che usano la stessa libreria ufficiale. Ciò dimostra che
+i metadati del client vengono raccolti e utilizzati in pratica per discriminare gli utenti.</p>
+<p>La specifica del protocollo afferma che “mascherarlo non ha alcun valore”. Non siamo
+d’accordo: la situazione è analoga a quella dei browser che implementano TLS ECH GREASE:
+senza di esso, i client che tutelano la privacy possono essere identificati tramite fingerprinting e trattati
+in modo diverso.</p>
+<h2 id="status">Stato</h2>
+<h3 id="2025-02-20">2025-02-20</h3>
+<p>Abbiamo integrato la
+<a href="https://github.com/SagerNet/sing-box/pull/2615">pull request che aggiunge questo protocollo</a>.
+Poiché nell’implementazione fornita per il nostro utilizzo i metadati erano fissati a <code>sing-anytls/&lt;library version&gt;</code>
+e non avevamo esaminato con attenzione la specifica del protocollo e le altre implementazioni, abbiamo erroneamente ritenuto che non si trattasse
+di informazioni private.</p>
+<h3 id="2025-04-05">2025-04-05</h3>
+<p>Il documento del protocollo
+<a href="https://github.com/anytls/anytls-go/commit/8812aae7ab29dd88bb89067b9ca676e2e7e29171">ha aggiunto</a>
+il requisito per le implementazioni di terze parti di inserire il nome reale del software
+e la versione, sostenendo che “mascherarlo non ha alcun valore”.</p>
+<h3 id="2026-07-18">2026-07-18</h3>
+<p>È stato scoperto che una <a href="https://github.com/SagerNet/sing-box/pull/4311">pull request inviata a sing-box</a>
+inviava inoltre il nome <code>sing-box</code> e la versione effettiva;
+la modifica è stata successivamente annullata e non è mai stata rilasciata.</p>
+<h3 id="2026-08-03">2026-08-03</h3>
+<p>Sono state rilasciate le versioni sing-box 1.13.16 e 1.14.0-beta.5; i metadati del client nelle
+richieste AnyTLS sono ora vuoti per impostazione predefinita. Per compatibilità, l’opzione outbound
+<a href="/it/docs/configuration/outbound/anytls/#client_metadata">client_metadata</a>
+consente agli utenti di impostare un valore personalizzato.</p>
+<p>Poiché l’implementazione server open source non utilizza queste informazioni e
+non hanno alcun uso legittimo, questa non è considerata una modifica che interrompe la compatibilità.</p>
+<h2 id="recommendations">Raccomandazioni</h2>
+<p>Raccomandiamo che il protocollo AnyTLS rimuova i metadati del client o li sostituisca
+con un’opzione non inviata per impostazione predefinita e personalizzabile dall’utente,
+e che anche le altre implementazioni client intervengano per fermare congiuntamente
+la raccolta statistica e la discriminazione basata sui metadati del client.</p>
+14:["$","$L23",null,{"lang":"it","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Metadati del client AnyTLS","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Metadati del client AnyTLS · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/it/docs/manual/misc/anytls-client-metadata/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

@@ -1,0 +1,271 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/route/rule_action","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ms","slug":["configuration","route","rule_action"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ms","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ms","docs","configuration","route","rule_action",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ms","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T2d43,<aside data-type="info" data-title="Perubahan dalam sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+<li>⚠️ <a href="#reject">reject</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Perubahan dalam sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#disable_optimistic_cache">resolve.disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">resolve.timeout</a></li>
+<li>➕ <a href="#tls_spoof">tls_spoof</a></li>
+<li>➕ <a href="#tls_spoof_method">tls_spoof_method</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Perubahan dalam sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#tls_fragment">tls_fragment</a></li>
+<li>➕ <a href="#tls_fragment_fallback_delay">tls_fragment_fallback_delay</a></li>
+<li>➕ <a href="#tls_record_fragment">tls_record_fragment</a></li>
+<li>➕ <a href="#disable_cache">resolve.disable_cache</a></li>
+<li>➕ <a href="#rewrite_ttl">resolve.rewrite_ttl</a></li>
+<li>➕ <a href="#client_subnet">resolve.client_subnet</a></li>
+</ul>
+</aside>
+<h2 id="final-actions">Tindakan akhir</h2>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;, // lalai
+  &quot;outbound&quot;: &quot;&quot;,
+ 
+  ... // Medan route-options
+}
+</code></pre>
+<p><code>route</code> mewarisi tingkah laku peraturan klasik untuk menghalakan sambungan ke outbound yang ditentukan.</p>
+<h4 id="outbound">outbound</h4>
+<p><strong>Wajib</strong></p>
+<p>Tag outbound sasaran.</p>
+<h4 id="route-options-fields">Medan route-options</h4>
+<p>Lihat medan <code>route-options</code> di bawah.</p>
+<h3 id="bypass">bypass</h3>
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux dengan <code>auto_redirect</code> didayakan.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;bypass&quot;,
+  &quot;outbound&quot;: &quot;&quot;,
+
+  ... // Medan route-options
+}
+</code></pre>
+<p><code>bypass</code> memintas sing-box pada peringkat kernel untuk sambungan pengalihan automatik dalam pra-padanan.</p>
+<p>Bagi sambungan bukan pengalihan automatik dan sambungan yang telah terjalin,
+jika <code>outbound</code> ditentukan, tingkah lakunya sama seperti <code>route</code>;
+jika tidak, peraturan akan dilangkau.</p>
+<h4 id="outbound-1">outbound</h4>
+<p>Tag outbound sasaran.</p>
+<p>Jika tidak ditentukan, peraturan hanya sepadan dalam <a href="/ms/docs/configuration/shared/pre-match/">pra-padanan</a>
+daripada pengalihan automatik dan akan dilangkau dalam konteks lain.</p>
+<h4 id="route-options-fields-1">Medan route-options</h4>
+<p>Lihat medan <code>route-options</code> di bawah.</p>
+<h3 id="reject">reject</h3>
+<aside data-type="info" data-title="Perubahan dalam sing-box 1.13.0">
+<p>Anda boleh menolak (atau membalas terus) permintaan gema ICMP (ping) menggunakan tindakan <code>reject</code>.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;default&quot;, // lalai
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code> menolak sambungan.</p>
+<p>Kaedah yang ditentukan digunakan untuk menolak sambungan TUN jika tindakan <code>sniff</code> belum dijalankan lagi.</p>
+<p>Bagi sambungan bukan TUN dan sambungan yang telah terjalin, sambungan akan ditutup sahaja.</p>
+<h4 id="method">method</h4>
+<p>Untuk sambungan TCP dan UDP:</p>
+<ul>
+<li><code>default</code>: Balas dengan TCP RST untuk sambungan TCP dan ICMP port tidak dapat dicapai untuk paket UDP.</li>
+<li><code>drop</code>: Gugurkan paket.</li>
+</ul>
+<p>Untuk permintaan gema ICMP:</p>
+<ul>
+<li><code>default</code>: Balas dengan ICMP hos tidak dapat dicapai.</li>
+<li><code>drop</code>: Gugurkan paket.</li>
+<li><code>reply</code>: Balas dengan balasan gema ICMP.</li>
+</ul>
+<h4 id="no_drop">no_drop</h4>
+<p>Jika tidak didayakan, <code>method</code> akan ditulis ganti sementara kepada <code>drop</code> selepas 50 cetusan dalam 30 saat.</p>
+<p>Tidak tersedia apabila <code>method</code> ditetapkan kepada <code>drop</code>.</p>
+<h3 id="hijack-dns">hijack-dns</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;hijack-dns&quot;
+}
+</code></pre>
+<p><code>hijack-dns</code> merampas permintaan DNS ke modul DNS sing-box.</p>
+<h2 id="non-final-actions">Tindakan bukan akhir</h2>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;override_address&quot;: &quot;&quot;,
+  &quot;override_port&quot;: 0,
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;fallback_delay&quot;: &quot;&quot;,
+  &quot;udp_disable_domain_unmapping&quot;: false,
+  &quot;udp_connect&quot;: false,
+  &quot;udp_timeout&quot;: &quot;&quot;,
+  &quot;tls_fragment&quot;: false,
+  &quot;tls_fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;tls_record_fragment&quot;: false,
+  &quot;tls_spoof&quot;: &quot;&quot;,
+  &quot;tls_spoof_method&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>route-options</code> menetapkan pilihan untuk penghalaan.</p>
+<h4 id="override_address">override_address</h4>
+<p>Tulis ganti alamat destinasi sambungan.</p>
+<h4 id="override_port">override_port</h4>
+<p>Tulis ganti port destinasi sambungan.</p>
+<h4 id="network_strategy">network_strategy</h4>
+<p>Lihat <a href="/ms/docs/configuration/shared/dial/#network_strategy">Medan Dail</a> untuk butiran.</p>
+<p>Hanya berkuat kuasa jika outbound ialah <code>direct</code> tanpa <code>outbound.bind_interface</code>,
+<code>outbound.inet4_bind_address</code> dan <code>outbound.inet6_bind_address</code> ditetapkan.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<p>Lihat <a href="/ms/docs/configuration/shared/dial/#fallback_delay">Medan Dail</a> untuk butiran.</p>
+<h4 id="udp_disable_domain_unmapping">udp_disable_domain_unmapping</h4>
+<p>Jika didayakan, bagi permintaan proksi UDP yang dialamatkan kepada domain,
+alamat paket asal akan dihantar dalam respons dan bukannya domain yang dipetakan.</p>
+<p>Pilihan ini digunakan untuk keserasian dengan klien yang
+tidak menyokong penerimaan paket UDP dengan alamat domain, seperti Surge.</p>
+<h4 id="udp_connect">udp_connect</h4>
+<p>Jika didayakan, cuba menyambungkan sambungan UDP ke destinasi dan bukannya mendengar.</p>
+<h4 id="udp_timeout">udp_timeout</h4>
+<p>Tamat masa untuk sambungan UDP.</p>
+<p>Menetapkan nilai yang lebih besar daripada tamat masa UDP dalam inbound tidak akan memberi kesan.</p>
+<p>Nilai lalai untuk sambungan yang protokolnya dihidu:</p>
+<table>
+<thead>
+<tr><th>Tamat Masa</th><th>Protokol</th></tr>
+</thead>
+<tbody>
+<tr><td><code>10s</code></td><td><code>dns</code>, <code>ntp</code>, <code>stun</code></td></tr>
+<tr><td><code>30s</code></td><td><code>quic</code>, <code>dtls</code></td></tr>
+</tbody>
+</table>
+<p>Jika tiada protokol dihidu, port berikut akan dikenali sebagai protokol secara lalai:</p>
+<table>
+<thead>
+<tr><th>Port</th><th>Protokol</th></tr>
+</thead>
+<tbody>
+<tr><td>53</td><td><code>dns</code></td></tr>
+<tr><td>123</td><td><code>ntp</code></td></tr>
+<tr><td>443</td><td><code>quic</code></td></tr>
+<tr><td>3478</td><td><code>stun</code></td></tr>
+</tbody>
+</table>
+<h4 id="tls_fragment">tls_fragment</h4>
+<p>Pecahkan jabat tangan TLS untuk memintas tembok api.</p>
+<p>Ciri ini bertujuan memintas tembok api ringkas berasaskan <strong>pemadanan paket teks biasa</strong>
+dan tidak seharusnya digunakan untuk memintas penapisan sebenar.</p>
+<p>Disebabkan prestasi yang lemah, cuba <code>tls_record_fragment</code> dahulu dan hanya gunakan pada nama pelayan yang diketahui disekat.</p>
+<p>Pada Linux, platform Apple dan Windows (memerlukan keistimewaan pentadbir),
+masa menunggu boleh dikesan secara automatik. Jika tidak, ia akan berundur kepada
+menunggu tempoh tetap yang ditentukan oleh <code>tls_fragment_fallback_delay</code>.</p>
+<p>Selain itu, jika masa menunggu sebenar kurang daripada 20ms, ia juga akan berundur kepada menunggu tempoh tetap
+kerana sasaran dianggap setempat atau berada di belakang proksi lutsinar.</p>
+<h4 id="tls_fragment_fallback_delay">tls_fragment_fallback_delay</h4>
+<p>Nilai sandaran yang digunakan apabila pembahagian TLS tidak dapat menentukan masa menunggu secara automatik.</p>
+<p><code>500ms</code> digunakan secara lalai.</p>
+<h4 id="tls_record_fragment">tls_record_fragment</h4>
+<p>Pecahkan jabat tangan TLS kepada beberapa rekod TLS untuk memintas tembok api.</p>
+<h4 id="tls_spoof">tls_spoof</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux, macOS dan Windows serta memerlukan keistimewaan tinggi.</p>
+</aside>
+<p>Suntik TLS ClientHello palsu yang membawa SNI ini sebelum yang sebenar
+untuk memperdaya middlebox penapis SNI yang membenarkan nama hos tertentu.</p>
+<p>Lihat <a href="/ms/docs/configuration/shared/tls/#spoof"><code>spoof</code></a> TLS outbound untuk butiran
+dan keistimewaan yang diperlukan.</p>
+<h4 id="tls_spoof_method">tls_spoof_method</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<p>Cara segmen palsu ditolak oleh pelayan sebenar. Lihat
+<a href="/ms/docs/configuration/shared/tls/#spoof_method"><code>spoof_method</code></a> TLS outbound untuk jadual penuh
+nilai yang diterima dan nota platform.</p>
+<h3 id="sniff">sniff</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;sniff&quot;,
+  &quot;sniffer&quot;: [],
+  &quot;timeout&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>sniff</code> melakukan penghiduan protokol pada sambungan.</p>
+<h4 id="sniffer">sniffer</h4>
+<p>Penghidu yang didayakan.</p>
+<p>Semua penghidu didayakan secara lalai.</p>
+<p>Nilai protokol yang tersedia boleh didapati dalam <a href="/ms/docs/configuration/route/sniff/">Hidu Protokol</a>.</p>
+<h4 id="timeout">timeout</h4>
+<p>Tamat masa untuk penghiduan.</p>
+<p><code>300ms</code> digunakan secara lalai.</p>
+<h3 id="resolve">resolve</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;resolve&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null
+}
+</code></pre>
+<p><code>resolve</code> menyelesaikan destinasi permintaan daripada domain kepada alamat IP.</p>
+<h4 id="server">server</h4>
+<p>Menentukan tag pelayan DNS untuk digunakan dan bukannya memilih melalui penghalaan DNS.</p>
+<h4 id="strategy">strategy</h4>
+<p>Strategi penyelesaian DNS, nilai yang tersedia ialah: <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>.</p>
+<p><code>dns.strategy</code> akan digunakan secara lalai.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>Nyahaktifkan cache dan penyimpanan cache dalam pertanyaan ini.</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<p>Nyahaktifkan pengcachean DNS optimistik dalam pertanyaan ini.</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>Tulis semula TTL dalam respons DNS.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<p>Tulis ganti tamat masa pertanyaan DNS untuk carian ini.</p>
+<p>Akan menulis ganti <code>dns.timeout</code>.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>Tambahkan rekod tambahan OPT <code>edns0-subnet</code> dengan awalan IP yang ditentukan pada setiap pertanyaan secara lalai.</p>
+<p>Jika nilai ialah alamat IP dan bukannya awalan, <code>/32</code> atau <code>/128</code> akan ditambah secara automatik.</p>
+<p>Akan menulis ganti <code>dns.client_subnet</code>.</p>
+14:["$","$L23",null,{"lang":"ms","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Tindakan Peraturan","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Tindakan Peraturan · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ms/docs/configuration/route/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

@@ -1,0 +1,3876 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T44c1d,<h4 id="1150-beta1">1.15.0-beta.1</h4>
+<ul>
+<li>IKEv2クライアントとサーバに対応 <strong>1</strong></li>
+<li>MASQUEクライアントの相互運用性を向上 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/endpoint/ikev2-client/">IKEv2クライアント</a>と<a href="/ja/docs/configuration/endpoint/ikev2-server/">IKEv2サーバ</a>のエンドポイントでIKEv2/IPsec VPNに対応しました。新しい<a href="/ja/docs/configuration/dns/server/ikev2/">IKEv2 DNSサーバ</a>では、VPNサーバから提供されるDNS設定を使用します。</p>
+<p><strong>2</strong>:</p>
+<p>より多くのサーバと接続できるようにするため、<a href="/ja/docs/configuration/endpoint/masque-client/">MASQUEクライアント</a>で静的トンネルアドレスと新しいプロトコルオプションに対応しました。</p>
+<h4 id="1150-alpha18">1.15.0-alpha.18</h4>
+<ul>
+<li>Tailscaleエンドポイントの再認証に対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>GUIクライアント、ダッシュボード、または<code>sing-box api tailscale reauthenticate</code>から、ログアウトせずに<a href="/ja/docs/configuration/endpoint/tailscale/">Tailscale</a>エンドポイントを再認証できるようになりました。</p>
+<h4 id="1149">1.14.9</h4>
+<ul>
+<li>iOS/tvOSのApp Store版で<code>tun.loopback_address</code>の指定を禁止</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1150-alpha17">1.15.0-alpha.17</h4>
+<ul>
+<li>Tailscaleをv1.106.3に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1148">1.14.8</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1150-alpha16">1.15.0-alpha.16</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1147">1.14.7</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1150-alpha15">1.15.0-alpha.15</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1146">1.14.6</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1150-alpha14">1.15.0-alpha.14</h4>
+<ul>
+<li>Go 1.25のサポートを終了 <strong>1</strong></li>
+<li>Linux版デスクトップクライアントのパッケージがCLIパッケージと競合する問題を修正 <strong>2</strong></li>
+<li>quic-goをv0.66.0に更新</li>
+<li>Tailscaleをv1.106.1に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>メンテナンス上の理由により、sing-box 1.15.0のコンパイルにはGo 1.26.11以降が必要です。</p>
+<p><strong>2</strong>:</p>
+<p>Linux版<a href="/ja/docs/clients/desktop/">デスクトップクライアント</a>（<code>SFL</code>）のパッケージ名を<code>sing-box</code>から<code>sfl</code>に変更し、<code>/usr/bin/sing-box</code>をインストールしないようにしました。すでにSFLをお使いの場合は、新しいパッケージをインストールする前に一度、古い<code>sing-box</code>パッケージを削除してください（<code>/var/lib/sing-box-daemon</code>内のデーモンのデータは保持されます）。</p>
+<h4 id="1145">1.14.5</h4>
+<ul>
+<li>NaiveProxyを154.0.8037.49-2に更新</li>
+<li>Linux版デスクトップクライアントのパッケージがCLIパッケージと競合する問題を修正 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Linux版<a href="/ja/docs/clients/desktop/">デスクトップクライアント</a>（<code>SFL</code>）のパッケージ名を<code>sing-box</code>から<code>sfl</code>に変更し、<code>/usr/bin/sing-box</code>をインストールしないようにしました。すでにSFLをお使いの場合は、新しいパッケージをインストールする前に一度、古い<code>sing-box</code>パッケージを削除してください（<code>/var/lib/sing-box-daemon</code>内のデーモンのデータは保持されます）。</p>
+<h4 id="1150-alpha13">1.15.0-alpha.13</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1144">1.14.4</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1150-alpha12">1.15.0-alpha.12</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1150-alpha11">1.15.0-alpha.11</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1143">1.14.3</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1150-alpha10">1.15.0-alpha.10</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1150-alpha9">1.15.0-alpha.9</h4>
+<ul>
+<li>NaiveProxyを154.0.8037.49-2に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1150-alpha8">1.15.0-alpha.8</h4>
+<ul>
+<li>ルール項目<code>dns_server_address</code>と<code>dns_search_domain</code>を追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>DNSサーバがシステム、DHCP、またはVPNから取得したサーバアドレスと検索ドメインをマッチングに使用できます。</p>
+<p><a href="/ja/docs/configuration/route/rule/#dns_server_address">ルーティングルール</a>と<a href="/ja/docs/configuration/dns/rule/#dns_server_address">DNSルール</a>を参照してください。</p>
+<h4 id="1142">1.14.2</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1150-alpha7">1.15.0-alpha.7</h4>
+<ul>
+<li>MASQUEクライアントとサーバに対応 <strong>1</strong></li>
+<li>HTTPプロキシでHTTP/2、HTTP/3、およびUDPに対応 <strong>2</strong></li>
+<li>TLSで証明書全体のピンニングに対応 <strong>3</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/endpoint/masque-client/">MASQUEクライアント</a>と<a href="/ja/docs/configuration/endpoint/masque-server/">MASQUEサーバ</a>のエンドポイントでは、HTTP経由でIPをプロキシするCONNECT-IPを利用できます。HTTP/1.1、HTTP/2、HTTP/3、アドレスの割り当て、経路の広告に対応し、内部ネットワークスタックまたはシステムのTUNインターフェイスを使用できます。</p>
+<p><strong>2</strong>:</p>
+<p>HTTPプロキシの実装を書き直し、HTTPインバウンドとアウトバウンドでHTTP/2、HTTP/3、およびCONNECT-UDPによるUDPのプロキシに対応しました。</p>
+<p>HTTPアウトバウンドではデフォルトでHTTP/2を使用し、必要に応じてHTTP/1.1に自動的にフォールバックします。<code>path</code>または<code>Host</code>ヘッダを使用する設定では、引き続きHTTP/1.1を使用します。<code>version</code>オプションでHTTP/3を有効にできます。</p>
+<p>“MASQUE VPN”は通常、CONNECT-IPを指します。CONNECTとCONNECT-UDPの組み合わせはHTTPプロキシの拡張です。IETFではCONNECT-UDPとCONNECT-IPを総称して<a href="https://datatracker.ietf.org/wg/masque/about/">MASQUE</a>と呼びます。TCPのプロキシに使われる従来のCONNECTメソッド自体はMASQUEプロトコルには含まれません。</p>
+<p><a href="/ja/docs/configuration/inbound/http/">HTTPインバウンド</a>と<a href="/ja/docs/configuration/outbound/http/">HTTPアウトバウンド</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p>既存の公開鍵ピンニングオプションに加え、新しいTLSオプション<code>certificate_sha256</code>と<code>client_certificate_sha256</code>で証明書全体のSHA-256ハッシュを固定できるようになりました。</p>
+<p><a href="/ja/docs/configuration/shared/tls/">TLS</a>を参照してください。</p>
+<h4 id="1150-alpha6">1.15.0-alpha.6</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1150-alpha5">1.15.0-alpha.5</h4>
+<ul>
+<li>Tailcatに対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="https://github.com/tailscale/tailcat">Tailcat</a>はTailscaleからコントロールプレーンを除いたデータプレーンです。DERPを介してポイントツーポイントのWireGuardトンネルを確立し、NATトラバーサルにも対応しています。</p>
+<p><a href="/ja/docs/configuration/inbound/tailcat/">Tailcatインバウンド</a>と<a href="/ja/docs/configuration/outbound/tailcat/">Tailcatアウトバウンド</a>を参照してください。</p>
+<p>DERPサービスの新しいオプション<code>verify_client_inbound</code>と<code>verify_client_key</code>でTailcatクライアントを検証できます。<a href="/ja/docs/configuration/service/derp/#verify_client_inbound">DERPサービス</a>を参照してください。</p>
+<h4 id="1150-alpha4">1.15.0-alpha.4</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1141">1.14.1</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1150-alpha3">1.15.0-alpha.3</h4>
+<ul>
+<li>新しいTCP/IPスタックでTUNのパフォーマンスを大幅に向上 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>1.15.0以降、sing-tunは独自のTCP/IPスタックを使用しており、ピーク性能、エネルギー効率、メモリ使用量のいずれにおいても従来のすべての実装を大幅に上回っています。使用するには<code>stack</code>オプションを削除してください。</p>
+<p><code>stack</code>オプションは非推奨となり、sing-box 1.17.0で削除される予定です。<a href="/ja/docs/migration/#tun%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AF%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+<h4 id="1150-alpha1">1.15.0-alpha.1</h4>
+<ul>
+<li>Androidで<code>auto_redirect</code>の全機能を実装 <strong>1</strong></li>
+<li>エンドポイントに<code>on_demand</code>オプションを追加 <strong>2</strong></li>
+<li>キャッシュファイルへの書き込みをバッファリング <strong>3</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Androidでも、GUIクライアントのrootサービスまたはrootシェルから<code>auto_redirect</code>の全機能を利用できるようになりました。</p>
+<p><a href="/ja/docs/configuration/inbound/tun/#auto_redirect">TUN</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p>必要に応じてエンドポイントを切断できるようにします。</p>
+<p><a href="/ja/docs/configuration/endpoint/wireguard/#on_demand">WireGuard</a>、<a href="/ja/docs/configuration/endpoint/tailscale/#on_demand">Tailscale</a>、<a href="/ja/docs/configuration/endpoint/openvpn-client/#on_demand">OpenVPNクライアント</a>、<a href="/ja/docs/configuration/endpoint/openconnect/#on_demand">OpenConnect</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p><a href="/ja/docs/configuration/experimental/cache-file/#buffer_size">キャッシュファイル</a>を参照してください。</p>
+<h4 id="1140">1.14.0</h4>
+<p>1.13以降の主な変更点</p>
+<ul>
+<li>iOS版とtvOS版のクライアントを<a href="https://apps.apple.com/us/app/sing-box-mt/id6785326793">App Store</a>で再び公開 <strong>1</strong></li>
+<li>OpenVPNクライアントとサーバに対応 <strong>2</strong></li>
+<li>OpenConnectクライアントに対応 <strong>3</strong></li>
+<li>Snellプロトコルに対応 <strong>4</strong></li>
+<li>L3転送に対応し、bridgeアウトバウンドを追加 <strong>5</strong></li>
+<li>ネットワーク名前空間に対応 <strong>6</strong></li>
+<li>sing-box APIサービス、ダッシュボード、リモート制御を導入 <strong>7</strong></li>
+<li><code>api</code>コマンドを追加 <strong>8</strong></li>
+<li>USB/IPサービスを追加 <strong>9</strong></li>
+<li>Hysteria Realmサービスを追加し、Hysteria2のNATトラバーサルに対応 <strong>10</strong></li>
+<li>Hysteria2にChromeのQUICフィンガープリントの模倣、BBRプロファイル、ホップ間隔のランダム化、gecko難読化を追加 <strong>11</strong></li>
+<li><code>evaluate</code> DNSルールアクション、レスポンスマッチフィールド、DNSレスポンスの並列評価を追加 <strong>12</strong></li>
+<li>内部DNSルックアップにも<code>ip_version</code>と<code>query_type</code>を適用 <strong>13</strong></li>
+<li>ルールセットのマッチングで動作が未定義だったケースを修正 <strong>14</strong></li>
+<li>楽観的DNSキャッシュを追加 <strong>15</strong></li>
+<li>DNSクエリのタイムアウトオプションを追加 <strong>16</strong></li>
+<li>mDNSサーバと<code>preferred_by</code> DNSルール項目を追加 <strong>17</strong></li>
+<li>ルール項目<code>source_mac_address</code>と<code>source_hostname</code>を追加 <strong>18</strong></li>
+<li>TUNのDNSモードをカスタマイズ可能にし、デフォルトでインターフェイスのDNSをハイジャック <strong>19</strong></li>
+<li>新しいUDP NATオプションを追加 <strong>20</strong></li>
+<li>事前マッチで<code>sniff</code>に対応 <strong>21</strong></li>
+<li>HTTPクライアントを統一 <strong>22</strong></li>
+<li>HTTP/2とQUICのパラメータを統一 <strong>23</strong></li>
+<li>ACMEの実装を証明書プロバイダ方式に移行 <strong>24</strong></li>
+<li>Cloudflare Origin CAとTailscaleの証明書プロバイダを追加 <strong>25</strong></li>
+<li>TLS偽装機能を追加 <strong>26</strong></li>
+<li>WindowsとAppleのTLSエンジンおよびAppleのHTTPエンジンを追加 <strong>27</strong></li>
+<li>Tailscale SSHサーバとTaildropに対応 <strong>28</strong></li>
+<li>JSON Schemaに対応 <strong>29</strong></li>
+<li>ルールセットで複数のタグと<code>initial_path</code>に対応 <strong>30</strong></li>
+<li>ルーティングルール、DNSルール、ヘッドレスルールに<code>package_name_regex</code>項目を追加</li>
+<li>DNSルール項目<code>query_client_subnet</code>と<code>query_dnssec</code>、DNSルールアクションオプション<code>remove_client_subnet</code>を追加</li>
+<li>SSHアウトバウンドに暗号、MAC、鍵交換のアルゴリズムを指定するオプションを追加</li>
+<li>cloudflaredインバウンドを追加</li>
+<li>TUNオプション<code>include_mac_address</code>と<code>exclude_mac_address</code>を追加</li>
+<li>TLSオプション<code>handshake_timeout</code>を追加</li>
+<li>Tailscaleに<code>listen_port</code>と<code>accept_search_domain</code>のオプションを追加</li>
+<li>設定の整形時にコメントを保持</li>
+<li>予告どおり<a href="/ja/docs/deprecated/">非推奨機能一覧</a>に記載の機能を削除</li>
+<li>WindowsおよびLinux向けに<a href="/ja/docs/clients/desktop/">sing-box for Desktop</a>をリリース <strong>31</strong></li>
+<li>脱獄済みiOS向けのリリースを追加 <strong>32</strong></li>
+<li>Apple/Android/デスクトップ版でJSONエディタの入力補完、消費電力レポート、レポートの暗号化エクスポートを追加し、アップデータを改善</li>
+<li>LinuxパッケージとDockerにbeta、testing、oldstableのリリースチャネルを追加 <strong>33</strong></li>
+<li>Go 1.24のサポートを終了 <strong>34</strong></li>
+<li>quic-goをv0.61.0に更新</li>
+<li>gVisorを20260727.0に更新</li>
+<li>Tailscaleをv1.102.1に更新</li>
+<li>uTLSをv1.8.7に更新</li>
+<li>NaiveProxyをv150.0.7871.63-2に更新</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Appleプラットフォームのクライアントを新しいApple開発者アカウントに移行し、iOS版とtvOS版をsing-box MTとしてApp Storeで再び公開しました。以前のApp Store版（sing-box VT）をお使いの場合は、新しいアプリをインストールしてください。</p>
+<p>エンタイトルメントの制約により、SFMのmacOS App Storeでの配信を終了しました。<a href="/ja/docs/clients/apple/#%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89macos-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%82%A2%E3%83%AD%E3%83%B3%E7%89%88">スタンドアロン版</a>をご利用ください。以前のアプリからプロファイルと設定は引き継がれません。詳しくは<a href="/ja/docs/migration/#macos%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%82%A2%E3%83%AD%E3%83%B3%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/endpoint/openvpn-client/">OpenVPNクライアント</a>と<a href="/ja/docs/configuration/endpoint/openvpn-server/">OpenVPNサーバ</a>のエンドポイントは、標準のOpenVPNクライアントおよびサーバと互換性があります。静的鍵モード、従来の暗号とダイジェスト、OpenVPN互換の証明書検証に対応し、トンネルのアドレス割り当て、MSSの計算、リプレイウィンドウ、タイマー、TLS再ネゴシエーションを設定できます。新しい<a href="/ja/docs/configuration/dns/server/openvpn/">OpenVPN DNSサーバ</a>では、OpenVPNサーバからプッシュされたDNSオプションを使用します。sing-boxのGUIクライアントと<a href="https://github.com/SagerNet/sing-box-dashboard">ダッシュボード</a>から対話式のクライアント認証を行えます。</p>
+<p><strong>3</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/endpoint/openconnect/">OpenConnectクライアント</a>エンドポイントは、Cisco AnyConnect、GlobalProtect、Fortinet、F5、Pulse Connect Secure、Juniper Network ConnectのVPNサーバに対応しています。AnyConnectのSSO（シングルサインオン）、既存の認証セッション、OIDC Bearer認証、AnyConnectの圧縮、<a href="/ja/docs/configuration/endpoint/openconnect/#fortinet_host_check"><code>fortinet_host_check</code></a>によるFortinetのホストチェックを利用できます。新しい<a href="/ja/docs/configuration/dns/server/openconnect/">OpenConnect DNSサーバ</a>では、プッシュされたスプリットDNSリゾルバを使用します。sing-boxのGUIクライアントと<a href="https://github.com/SagerNet/sing-box-dashboard">ダッシュボード</a>から対話式認証を行えます。</p>
+<p><strong>4</strong>:</p>
+<p>Surgeはソースコードの非公開と普及の抑制によって<a href="https://kb.nssurge.com/surge-knowledge-base/release-notes/snell">Snell</a>の秘匿性を維持できると考えていますが、2026年にはすでにそれは不可能です。それでもSnellには、TCPのセマンティクスを完全に保った多重化やトラフィック特性の多様性など、ランダムなトラフィックを生成するほかのプロトコルにはない利点があります。そこで、車輪の再発明を避け、Snellを<a href="https://github.com/SagerNet/sing-snell">Goで実装しました</a>。v5のQUICプロキシを除く全機能を備え、動作を公式実装にできる限り近づけ、公式実装と同等以上の性能を実現しました。</p>
+<p><a href="/ja/docs/configuration/inbound/snell/">Snellインバウンド</a>と<a href="/ja/docs/configuration/outbound/snell/">Snellアウトバウンド</a>を参照してください。</p>
+<p><strong>5</strong>:</p>
+<p>sing-box 1.13.0で導入したICMPプロキシに続き、L3インバウンド（TUN、WireGuard、Tailscale）からのTCPおよびUDPトラフィックを、L3からL4への変換を経ずに、L3のままWireGuardおよびTailscaleエンドポイントに直接転送できるようになりました。</p>
+<p>新しい<a href="/ja/docs/configuration/outbound/bridge/"><code>bridge</code></a>アウトバウンドは<code>direct</code>のL3版で、TUNやほかのL3エンドポイントからのL3トラフィック（TCP、UDP、ICMP）をネットワークインターフェイスから直接送出します。利用には特権が必要です。Linux、macOS、Windows（WinDivert経由）、root化済みのAndroid、脱獄済みのiOSに対応しています。<a href="/ja/docs/configuration/route/rule/#preferred_by"><code>preferred_by</code></a>ルーティングルール項目と組み合わせて使用することもできます。</p>
+<p><a href="/ja/docs/configuration/shared/pre-match/">事前マッチ</a>を参照してください。</p>
+<p><strong>6</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/network-namespace/"><code>network_namespaces</code></a>オプションで、インバウンドとアウトバウンド用のLinuxネットワーク名前空間を定義できます。TUNの新しい<a href="/ja/docs/configuration/inbound/tun/#netns"><code>netns</code></a>フィールド、および<a href="/ja/docs/configuration/shared/listen/#netns">リッスン</a>と<a href="/ja/docs/configuration/shared/dial/#netns">ダイヤル</a>の既存の<code>netns</code>フィールドからタグで参照します。</p>
+<p><a href="/ja/docs/configuration/network-namespace/unshare/"><code>unshare</code></a>タイプでは、root権限なしで起動時に名前空間を作成します。root権限のないsing-boxでも名前空間内にTUN（<code>auto_route</code>と<code>auto_redirect</code>を含む）を用意でき、<code>nsenter</code>でその名前空間に入ることができます。</p>
+<p><strong>7</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/service/api/">sing-box APIサービス</a>は、実行中のsing-boxインスタンスの監視と制御を行うgRPCサーバです。GUIクライアントがローカルで使用するものと同じインターフェイスを公開します。サービスの状態、ログ、アウトバウンドグループ（選択とURLテスト）、Clashモード、接続追跡に加え、ネットワーク品質テスト、STUNテスト、Tailscaleの操作などのツールも利用できます。<a href="/ja/docs/configuration/service/api/#dashboard"><code>dashboard</code></a>オプションを使用すると、<a href="/ja/docs/configuration/service/api/#dashboard">sing-box-dashboard</a>をダウンロード、更新し、サービスのリスナーから直接配信できます。</p>
+<p>GUIクライアントから、APIサービスを実行しているリモートのsing-boxインスタンスを制御できます。<a href="https://github.com/SagerNet/sing-box-dashboard">sing-box Dashboard</a>はAPIサービス用の新しいWebクライアントで、GUIクライアントとほぼ同じ操作感で使用できます。公開インスタンスは <a href="http://sing-box-dashboard.sagernet.org">http://sing-box-dashboard.sagernet.org</a> から利用できます（短縮アドレスはdash.sing-box.app）。</p>
+<p><strong>8</strong>:</p>
+<p>新しい<code>sing-box api</code>コマンドは<a href="/ja/docs/configuration/service/api/">APIサービス</a>用のCLIクライアントで、GUIクライアントやダッシュボードと同じ操作ができます。</p>
+<p><strong>9</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/service/usbip-server/">USB/IPサーバ</a>サービスと<a href="/ja/docs/configuration/service/usbip-client/">USB/IPクライアント</a>サービスでは、<a href="https://usbip.sourceforge.net/">USB/IP</a>プロトコル経由でUSBデバイスをエクスポートおよびインポートできます。標準のUSB/IPとの相互運用性を維持しながらホットプラグに対応した<a href="https://github.com/SagerNet/sing-usbip">sing-usbip</a>をベースにしています。設定で指定したローカルデバイスのエクスポート（<code>provider: default</code>）はLinux、Windows、macOSのCLIから実行でき、管理者権限が必要です（macOSではさらにCGOビルドを使用し、システム整合性保護を無効にする必要があります）。<code>provider: dynamic</code>では、GUIクライアントまたは<a href="https://github.com/SagerNet/sing-box-dashboard">sing-box Dashboard</a>からAPIサービス経由で実行時にデバイスを提供します。</p>
+<p><strong>10</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/service/hysteria-realm/">Hysteria Realmサービス</a>は、Hysteria2でNATトラバーサルを行うためのランデブーサービスです。NATの背後にあるHysteria2サーバは新しいインバウンドフィールド<a href="/ja/docs/configuration/inbound/hysteria2/#realm"><code>realm</code></a>でRealmに登録し、クライアントは新しいアウトバウンドフィールド<a href="/ja/docs/configuration/outbound/hysteria2/#realm"><code>realm</code></a>でRealm経由でサーバに接続します。<a href="/ja/docs/configuration/outbound/hysteria2/#realmip_version"><code>realm.ip_version</code></a>でRealm接続を単一のIPバージョンに制限し、<a href="/ja/docs/configuration/outbound/hysteria2/#realmport_mapping"><code>realm.port_mapping</code></a>でUPnPまたはNAT-PMPを介してローカルゲートウェイ上のUDPポートマッピングを維持できます。</p>
+<p><strong>11</strong>:</p>
+<p>Hysteria2のクライアント接続ではデフォルトでChromeのQUICハンドシェイクを模倣し、ハンドシェイクのフィンガープリントによるトラフィックの識別を難しくします。ChromeはEd25519のサポートを宣言しないため、Ed25519証明書を使用するサーバではハンドシェイクに失敗します。<a href="/ja/docs/configuration/outbound/hysteria2/#disable_chrome_parrot">disable_chrome_parrot</a>を参照してください。</p>
+<p><a href="/ja/docs/configuration/outbound/hysteria2/#bbr_profile"><code>bbr_profile</code></a>と<a href="/ja/docs/configuration/outbound/hysteria2/#hop_interval_max"><code>hop_interval_max</code></a>も追加しました。また、QUICトラフィックの難読化方式として、新たに<code>gecko</code>を既存の<code>salamander</code>に加えました。<a href="/ja/docs/configuration/inbound/hysteria2/#obfsmin_packet_size"><code>min_packet_size</code></a>と<a href="/ja/docs/configuration/inbound/hysteria2/#obfsmax_packet_size"><code>max_packet_size</code></a>を設定できます。</p>
+<p><strong>12</strong>:</p>
+<p>レスポンスマッチフィールド（<a href="/ja/docs/configuration/dns/rule/#response_rcode"><code>response_rcode</code></a>、<a href="/ja/docs/configuration/dns/rule/#response_answer"><code>response_answer</code></a>、<a href="/ja/docs/configuration/dns/rule/#response_ns"><code>response_ns</code></a>、<a href="/ja/docs/configuration/dns/rule/#response_extra"><code>response_extra</code></a>）は評価済みのDNSレスポンスと照合します。新しい<a href="/ja/docs/configuration/dns/rule/#match_response"><code>match_response</code></a>フィールドで有効にすると、先行する<a href="/ja/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> DNSルールアクションによって値が設定されます。評価済みのレスポンスは<a href="/ja/docs/configuration/dns/rule_action/#respond"><code>respond</code></a>アクションでそのまま返すこともできます。</p>
+<p><code>evaluate</code>で各レスポンスに<code>tag</code>を割り当てられるため、複数の評価済みレスポンスを保持し、タグを指定した<code>match_response</code>ルールで選択できます。新しい<a href="/ja/docs/configuration/dns/rule_action/#race"><code>race</code></a>フィールドを使用すると、レスポンスに依存するルールが並列に評価され、最初にマッチしたルールが適用されて残りのクエリはキャンセルされます。<code>speculative</code>オプションを使用すると、並列評価の完了を待たずに<code>evaluate</code>と<code>route</code>のクエリを開始できます。</p>
+<p>これに伴い、DNSルールの従来のアドレスフィルタフィールド（<code>ip_cidr</code>、<code>ip_is_private</code>を<code>match_response</code>なしで使用する場合）、従来のDNSルールアクションオプション<code>strategy</code>、従来のDNSルール項目<code>rule_set_ip_cidr_accept_empty</code>は非推奨となりました。いずれもsing-box 1.16.0で削除される予定です。<a href="/ja/docs/migration/#%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%8B%E3%82%89%E3%83%AC%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B9%E3%83%9E%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+<p><strong>13</strong>:</p>
+<p>DNSルールの<code>ip_version</code>と<code>query_type</code>、および参照先のルールセットの<code>query_type</code>が、すべてのDNSルール評価で有効になりました。特定のDNSサーバを対象としない内部ドメイン解決（例として、<code>server</code>を設定していない<code>resolve</code>ルーティングルールアクション）でのマッチングも含みます。同じDNS設定でこれらのフィールドと <strong>12</strong> で非推奨になった従来のDNSフィールドを併用することはできなくなり、起動時にエラーになります。<a href="/ja/docs/migration/#dns%E3%83%AB%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8Bip_version%E3%81%A8query_type%E3%81%AE%E5%8B%95%E4%BD%9C%E5%A4%89%E6%9B%B4">移行</a>を参照してください。</p>
+<p><strong>14</strong>:</p>
+<p>ルールセットのマッチングについては従来、ルールセット内のルールのフィールドを参照元のルールにマージして照合すると説明してきました。しかし、この説明が直感に合うのは、ルールセットに<code>invert</code>を指定しない<code>default</code>ルールが1つだけある場合に限られます。今後はこの場合にのみマージして照合します。それ以外のルールセットは<code>other field</code>として扱われ、含まれるルールのいずれかが単独でマッチすればマッチします。今回修正したケースでの従来の動作は事実上未定義で、直感に反し、理解が難しいものでした。そのため、設定した本人にもなぜ動作するのか分からなかったケースを除き、破壊的変更とは考えていません。</p>
+<p><strong>15</strong>:</p>
+<p>楽観的DNSキャッシュでは、期限切れのキャッシュ済みレスポンスを直ちに返し、バックグラウンドで更新します。これにより、繰り返し実行するクエリのテールレイテンシを短縮できます。DNSオプションの<a href="/ja/docs/configuration/dns/#optimistic"><code>optimistic</code></a>で有効にでき、新しいキャッシュファイルオプション<a href="/ja/docs/configuration/experimental/cache-file/#store_dns"><code>store_dns</code></a>で再起動後も保持できます。DNSルールアクションと<code>resolve</code>ルーティングルールアクションでは、クエリごとに<a href="/ja/docs/configuration/dns/rule_action/#disable_optimistic_cache"><code>disable_optimistic_cache</code></a>フィールドも使用できます。</p>
+<p>これに伴い、DNSオプション<code>independent_cache</code>とキャッシュファイルオプション<code>store_rdrc</code>（<code>store_dns</code>に置き換え）は非推奨となりました。両方ともsing-box 1.16.0で削除される予定です。<a href="/ja/docs/migration/#%E7%8B%AC%E7%AB%8Bdns%E3%82%AD%E3%83%A3%E3%83%83%E3%82%B7%E3%83%A5%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+<p><strong>16</strong>:</p>
+<p><a href="/ja/docs/configuration/dns/#timeout"><code>dns.timeout</code></a>を追加しました。<a href="/ja/docs/configuration/dns/rule_action/#timeout">DNSルールアクション</a>と<a href="/ja/docs/configuration/route/rule_action/#timeout"><code>resolve</code>ルーティングルールアクション</a>でクエリごとに上書きできます。また、<a href="/ja/docs/configuration/shared/dial/#domain_resolver"><code>domain_resolver</code></a>に<code>timeout</code>フィールドを追加しました。</p>
+<p><strong>17</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/dns/server/mdns/">mDNSサーバ</a>はローカルネットワーク上でマルチキャストを使用してクエリを送信します。デフォルトの<a href="/ja/docs/configuration/dns/server/local/">ローカルDNSサーバ</a>でも<code>*.local.</code>とIPv4/IPv6のリンクローカル逆引きゾーンを解決できるようになりました。新しい<a href="/ja/docs/configuration/dns/server/local/#neighbor_domain"><code>neighbor_domain</code></a>オプションでは、単一ラベルのホスト名に対して<a href="/ja/docs/configuration/shared/neighbor/">近隣リゾルバ</a>の情報を使って応答します。</p>
+<p>新しいDNSルール項目<a href="/ja/docs/configuration/dns/rule/#preferred_by"><code>preferred_by</code></a>は、指定したDNSサーバが優先的に解決するドメインにマッチします。対応するサーバタイプは<code>hosts</code>、<code>local</code>、<code>mdns</code>、<code>tailscale</code>、<code>openvpn</code>、<code>openconnect</code>、<code>resolved</code>です。</p>
+<p><strong>18</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/neighbor/">近隣解決</a>により、LAN内のデバイスをMACアドレスとホスト名で照合する新しいルール項目を追加しました。LinuxとmacOS、およびAndroidとmacOSのGUIクライアントで利用できます。</p>
+<p><a href="/ja/docs/configuration/route/rule/#source_mac_address">ルーティングルール</a>と<a href="/ja/docs/configuration/dns/rule/#source_mac_address">DNSルール</a>を参照してください。</p>
+<p><strong>19</strong>:</p>
+<p>TUNインバウンドに<a href="/ja/docs/configuration/inbound/tun/#dns_mode"><code>dns_mode</code></a>と<a href="/ja/docs/configuration/inbound/tun/#dns_address"><code>dns_address</code></a>を追加しました。デフォルトの<code>hijack</code>モードでは、プラットフォーム標準のインターフェイスDNS（Linuxでは<code>systemd-resolved</code>、WindowsおよびAppleではインターフェイスごとのDNS）を設定し、OSレベルでDNSをハイジャックします。Linuxでは<code>iproute2</code>ルール、<code>auto_redirect</code>が有効な場合はnftablesのDNAT、Windowsで<code>strict_route</code>が有効な場合はWFPフィルタを使用します。</p>
+<p><strong>20</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/shared/udp-nat/">UDP NAT</a>フィールド<a href="/ja/docs/configuration/shared/udp-nat/#udp_mapping"><code>udp_mapping</code></a>、<a href="/ja/docs/configuration/shared/udp-nat/#udp_filtering"><code>udp_filtering</code></a>、<a href="/ja/docs/configuration/shared/udp-nat/#udp_nat_max"><code>udp_nat_max</code></a>で、TUNおよびTProxyインバウンドとWireGuardエンドポイントのNATマッピングとフィルタリングの動作、およびUDP NATセッションの最大数を設定できます。</p>
+<p><strong>21</strong>:</p>
+<p>UDP接続の事前マッチで<code>sniff</code>アクションが使用できるようになりました。</p>
+<p><a href="/ja/docs/configuration/shared/pre-match/#sniff">事前マッチ</a>を参照してください。</p>
+<p><strong>22</strong>:</p>
+<p>新しいトップレベルオプション<a href="/ja/docs/configuration/shared/http-client/"><code>http_clients</code></a>で、再利用可能なHTTPクライアント（エンジン、バージョン、ダイヤラー、TLS、HTTP/2およびQUICのパラメータ）を定義できます。外部にHTTPリクエストを送信するコンポーネント（リモートルールセット、ACMEとCloudflare Origin CAの証明書プロバイダ、DERPの<code>verify_client_url</code>）では、各コンポーネントに直接記述していたダイヤルとTLSのフィールドに代わり、インラインのHTTPクライアントオブジェクトまたは<code>http_clients</code>のエントリのタグを指定できます。</p>
+<p><a href="/ja/docs/configuration/route/#default_http_client"><code>route.default_http_client</code></a>でリモートルールセットのデフォルトクライアントを選択します。従来のフォールバック動作（<code>http_clients</code>が空の場合にデフォルトのアウトバウンドを使用）は非推奨となり、リモートルールセットの従来の<code>download_detour</code>オプションとともにsing-box 1.16.0で削除される予定です。</p>
+<p><strong>23</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/http2/">HTTP/2</a>と<a href="/ja/docs/configuration/shared/quic/">QUIC</a>のパラメータを、QUICベースのアウトバウンド（<a href="/ja/docs/configuration/outbound/hysteria/">Hysteria</a>、<a href="/ja/docs/configuration/outbound/hysteria2/">Hysteria2</a>、<a href="/ja/docs/configuration/outbound/tuic/">TUIC</a>）とHTTP/2またはHTTP/3を使用するHTTPクライアントで共通化しました。</p>
+<p>これに伴い、Hysteria v1の調整用フィールド<code>recv_window_conn</code>、<code>recv_window</code>、<code>recv_window_client</code>、<code>max_conn_client</code>、<code>disable_mtu_discovery</code>は非推奨となり、sing-box 1.16.0で削除される予定です。</p>
+<p><strong>24</strong>:</p>
+<p>TLSのインラインACMEオプションは非推奨となり、新しいTLSフィールド<a href="/ja/docs/configuration/shared/tls/#certificate_provider"><code>certificate_provider</code></a>から参照する<a href="/ja/docs/configuration/shared/tls/#certificate_provider">証明書プロバイダ</a>方式に置き換えられました。<a href="/ja/docs/configuration/shared/certificate-provider/acme/">ACME</a>プロバイダに<code>account_key</code>、<code>key_type</code>、<code>profile</code>（IPアドレス証明書にも対応）、<code>http_client</code>のオプションを、<a href="/ja/docs/configuration/shared/dns01_challenge/">DNS-01チャレンジ</a>プロバイダに<code>ttl</code>、<code>propagation_delay</code>、<code>propagation_timeout</code>、<code>resolvers</code>、<code>override_domain</code>のオプションを追加しました。<a href="/ja/docs/migration/#%E3%82%A4%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3acme%E3%81%8B%E3%82%89%E8%A8%BC%E6%98%8E%E6%9B%B8%E3%83%97%E3%83%AD%E3%83%90%E3%82%A4%E3%83%80%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+<p><strong>25</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/certificate-provider/cloudflare-origin-ca/">Cloudflare Origin CA</a>と<a href="/ja/docs/configuration/shared/certificate-provider/tailscale/">Tailscale</a>を参照してください。</p>
+<p><strong>26</strong>:</p>
+<p>アウトバウンドTLSに<a href="/ja/docs/configuration/shared/tls/#spoof"><code>spoof</code></a>と<a href="/ja/docs/configuration/shared/tls/#spoof_method"><code>spoof_method</code></a>、ルーティングルールアクションに<a href="/ja/docs/configuration/route/rule_action/#tls_spoof"><code>tls_spoof</code></a>と<a href="/ja/docs/configuration/route/rule_action/#tls_spoof_method"><code>tls_spoof_method</code></a>のフィールドを追加しました。有効にすると、実際のハンドシェイクの前に、許可リストにあるSNIを含む偽のClientHelloを送信し、SNIフィルタリングを行うミドルボックスを欺きます。LinuxとmacOSでは<code>CAP_NET_RAW</code>と<code>CAP_NET_ADMIN</code>またはroot権限が、Windowsでは管理者権限が必要です（ARM64には未対応）。</p>
+<p><strong>27</strong>:</p>
+<p>Windowsビルド17763以降では、アウトバウンドTLSの<a href="/ja/docs/configuration/shared/tls/#engine"><code>engine</code></a>に新しい値<code>windows</code>を指定すると、SSPI経由でSchannelを使用してTLSハンドシェイクを行います。</p>
+<p>アウトバウンドTLSの<code>engine</code>に新しい値<code>apple</code>を指定すると、<code>Network.framework</code>経由でTLSハンドシェイクを行います。また、<a href="/ja/docs/configuration/shared/http-client/#engine">HTTPクライアントの<code>engine</code></a>に新しい値<code>apple</code>を指定すると、<code>NSURLSession</code>経由でHTTPリクエストを送信します。</p>
+<p><strong>28</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/endpoint/tailscale/#ssh_server"><code>ssh_server</code></a>フィールドで、tailnetのポート22で動作するTailscale SSHサーバを起動できます。アクセスはTailscale管理コンソールのSSH ACLで制御します。</p>
+<p><a href="/ja/docs/configuration/endpoint/tailscale/">Tailscale</a>エンドポイントで<a href="https://tailscale.com/kb/1106/taildrop">Taildrop</a>も利用できるようになりました。受信したファイルは<a href="/ja/docs/configuration/endpoint/tailscale/#taildrop_directory"><code>taildrop_directory</code></a>で指定したディレクトリに保存されます。GUIクライアント、ダッシュボード、または<code>sing-box api</code>コマンドからファイルの送信と管理ができます。</p>
+<p><strong>29</strong>:</p>
+<p>sing-boxの設定用に<a href="/ja/docs/configuration/schema/">JSON Schema</a>を提供するようになりました。対応エディタで入力補完と検証ができます。ドキュメントとともに公開されるスキーマは、新しいトップレベルフィールド<code>$schema</code>で選択できます。また、新しい<code>sing-box schema</code>コマンドで、現在のバイナリとそのビルドタグに合ったスキーマを生成できます。</p>
+<p><strong>30</strong>:</p>
+<p>ルールセットの<a href="/ja/docs/configuration/rule-set/#tag"><code>tag</code></a>フィールドにタグのリストを指定し、ほかのオプションを共有する複数のルールセットを一度に定義できるようになりました。<code>path</code>または<code>url</code>内のプレースホルダ<code>{tag}</code>は各タグに置き換えられます。新しい<a href="/ja/docs/configuration/rule-set/#initial_path"><code>initial_path</code></a>オプションでリモートルールセットの初期コンテンツを指定できます。</p>
+<p><strong>31</strong>:</p>
+<p>新しい<a href="/ja/docs/clients/desktop/">sing-box for Desktop</a>は、sing-boxのほかの標準GUIクライアントと同等の操作性を備えています。Windows 10以降（x64 / x86 / arm64）とLinux（x64 / arm64 / armv7l）に対応し、<a href="https://github.com/SagerNet/sing-box/releases">GitHub Releases</a>で配布しています。</p>
+<p><strong>32</strong>:</p>
+<p>iOS版<a href="/ja/docs/clients/apple/">sing-box for Apple</a>に脱獄環境向けのビルドを追加しました。ルートレス脱獄済みのiOS 15.0以降向けに<code>.deb</code>パッケージを<a href="https://github.com/SagerNet/sing-box/releases">GitHub Releases</a>（<code>SFI-iphoneos-arm64.deb</code>）で配布しています。App Store版やTestFlight版では利用できない機能として、デバイス上での<a href="/ja/docs/configuration/endpoint/tailscale/#ssh_server">Tailscale SSHサーバ</a>の実行と、ルーティングルールおよびDNSルールでの<a href="/ja/docs/configuration/route/rule/#process_name">プロセスのマッチング</a>に対応しています。</p>
+<p><strong>33</strong>:</p>
+<p>LinuxパッケージとDockerイメージを4つのチャネルで公開するようになりました。<code>sing-box</code> / <code>latest</code>（安定版）、<code>sing-box-beta</code> / <code>latest-beta</code>（安定版のプレリリース）、<code>sing-box-testing</code> / <code>latest-testing</code>（testingブランチ）、<code>sing-box-oldstable</code> / <code>latest-oldstable</code>（1つ前の安定版ブランチ）です。</p>
+<p><strong>34</strong>:</p>
+<p>メンテナンス上の理由により、sing-box 1.14.0のコンパイルにはGo 1.25以降が必要です。</p>
+<h4 id="1140-rc5">1.14.0-rc.5</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="11321">1.13.21</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-rc4">1.14.0-rc.4</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="11320">1.13.20</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-rc2">1.14.0-rc.2</h4>
+<ul>
+<li>Appleプラットフォームのクライアントを新しいApple開発者アカウントに移行 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>macOSスタンドアロンクライアントのプロファイルと設定は引き継がれません。<a href="/ja/docs/migration/#macos%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%82%A2%E3%83%AD%E3%83%B3%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+<h4 id="1140-rc1">1.14.0-rc.1</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="11319">1.13.19</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-beta16">1.14.0-beta.16</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-beta15">1.14.0-beta.15</h4>
+<ul>
+<li><code>api</code>コマンドを追加 <strong>1</strong></li>
+<li>Taildropに対応 <strong>2</strong></li>
+<li>Tailscaleエンドポイントに<code>listen_port</code>オプションを追加</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新しい<code>sing-box api</code>コマンドは<a href="/ja/docs/configuration/service/api/">APIサービス</a>用のCLIクライアントで、GUIクライアントやダッシュボードと同じ操作ができます。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/ja/docs/configuration/endpoint/tailscale/">Tailscale</a>エンドポイントで、Tailscaleのファイル共有機能<a href="https://tailscale.com/kb/1106/taildrop">Taildrop</a>を利用できるようになりました。受信したファイルは新しい<a href="/ja/docs/configuration/endpoint/tailscale/#taildrop_directory"><code>taildrop_directory</code></a>オプションで指定したディレクトリ（デフォルトは<code>Taildrop</code>）に保存されます。GUIクライアント、ダッシュボード、または新しい<code>sing-box api</code>コマンドからファイルの送信と管理ができます。</p>
+<h4 id="1140-beta14">1.14.0-beta.14</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="11318">1.13.18</h4>
+<ul>
+<li>NaiveProxyをv150.0.7871.63-1に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-beta10">1.14.0-beta.10</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-beta7">1.14.0-beta.7</h4>
+<ul>
+<li>Hysteria2でChromeのQUICフィンガープリントの模倣に対応 <strong>1</strong></li>
+<li>quic-goをv0.61.0に更新</li>
+<li>Tailscaleをv1.102.1に更新</li>
+<li>gVisorを20260727.0に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Hysteria2のクライアント接続ではデフォルトでChromeのQUICハンドシェイクを模倣し、ハンドシェイクのフィンガープリントによるトラフィックの識別を難しくします。ChromeはEd25519のサポートを宣言しないため、Ed25519証明書を使用するサーバではハンドシェイクに失敗します。<a href="/ja/docs/configuration/outbound/hysteria2/#disable_chrome_parrot">disable_chrome_parrot</a>を参照してください。</p>
+<h4 id="1140-beta5">1.14.0-beta.5</h4>
+<ul>
+<li>デフォルトでAnyTLSリクエストからクライアントのメタデータを削除 <strong>1</strong></li>
+<li>NaiveProxyをv150.0.7871.63-1に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>AnyTLSのクライアント実装が <strong>オープンソース版のサーバでは使用されない</strong> メタデータをアップロードしていることが分かりました。一部の事業者がこれをユーザのプロファイリングや差別的な扱いに利用しているとの報告もあります。そこで、デフォルトでは空にし、必要に応じてカスタマイズできるようにしました。<a href="/ja/docs/manual/misc/anytls-client-metadata/">AnyTLSクライアントのメタデータ</a>を参照してください。</p>
+<h4 id="11316">1.13.16</h4>
+<ul>
+<li>デフォルトでAnyTLSリクエストからクライアントのメタデータを削除 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>AnyTLSのクライアント実装が <strong>オープンソース版のサーバでは使用されない</strong> メタデータをアップロードしていることが分かりました。一部の事業者がこれをユーザのプロファイリングや差別的な扱いに利用しているとの報告もあります。そこで、デフォルトでは空にし、必要に応じてカスタマイズできるようにしました。<a href="/ja/docs/manual/misc/anytls-client-metadata/">AnyTLSクライアントのメタデータ</a>を参照してください。</p>
+<h4 id="1140-beta4">1.14.0-beta.4</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="11315">1.13.15</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-beta2">1.14.0-beta.2</h4>
+<ul>
+<li><a href="/ja/docs/configuration/schema/">JSON Schema</a>に対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>sing-boxの設定用にJSON Schemaを提供するようになりました。対応エディタで入力補完と検証ができます。ドキュメントとともに公開されるスキーマは、新しいトップレベルフィールド<code>$schema</code>で選択できます。また、新しい<code>sing-box schema</code>コマンドで、現在のバイナリとそのビルドタグに合ったスキーマを生成できます。</p>
+<p>また、macOS、Android、Windows、LinuxのGUIクライアントでJSONエディタの操作性を改善し、スキーマに基づく入力補完に対応しました。</p>
+<h4 id="1140-beta1">1.14.0-beta.1</h4>
+<ul>
+<li>ルールセットのマッチングで動作が未定義だったケースを修正 <strong>1</strong></li>
+<li>DNSレスポンスの並列評価に対応 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>ルールセットのマッチングについては従来、ルールセット内のルールのフィールドを参照元のルールにマージして照合すると説明してきました。しかし、この説明が直感に合うのは、ルールセットに<code>invert</code>を指定しない<code>default</code>ルールが1つだけある場合に限られます。今後はこの場合にのみマージして照合します。それ以外のルールセットは<code>other field</code>として扱われ、含まれるルールのいずれかが単独でマッチすればマッチします。今回修正したケースでの従来の動作は事実上未定義で、直感に反し、理解が難しいものでした。そのため、設定した本人にもなぜ動作するのか分からなかったケースを除き、破壊的変更とは考えていません。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/ja/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>で各レスポンスに<code>tag</code>を割り当てられるため、複数の評価済みレスポンスを保持し、タグを指定した<a href="/ja/docs/configuration/dns/rule/#match_response"><code>match_response</code></a>ルールで選択できます。新しい<a href="/ja/docs/configuration/dns/rule_action/#race"><code>race</code></a>フィールドを使用すると、レスポンスに依存するルールが並列に評価され、最初にマッチしたルールが適用されて残りのクエリはキャンセルされます。新しい<code>speculative</code>オプションを使用すると、並列評価の完了を待たずに<code>evaluate</code>と<code>route</code>のクエリを開始できます。使われないクエリが発生する可能性と引き換えに、レイテンシを短縮できます。</p>
+<h4 id="1140-alpha50">1.14.0-alpha.50</h4>
+<ul>
+<li>OpenVPNの相互運用性を向上 <strong>1</strong></li>
+<li>OpenConnectの相互運用性を向上 <strong>2</strong></li>
+<li>Fortinetのホストチェックに対応 <strong>3</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>OpenVPNクライアントとサーバで、静的鍵モード、従来の暗号とダイジェストの追加、およびOpenVPN互換の証明書の目的、鍵用途、拡張鍵用途、証明書プロファイルの検証により、より多くの既存環境と相互運用できるようになりました。トンネルのアドレス割り当て、MSSの計算、リプレイウィンドウ、タイマー、TLS再ネゴシエーションについても、対応するOpenVPNオプションが増えました。新しい<a href="/ja/docs/configuration/dns/server/openvpn/">OpenVPN DNSサーバ</a>ではOpenVPNサーバがプッシュする新旧両形式のDNSオプションを使用でき、sing-boxサーバからも両形式をプッシュできます。</p>
+<p><strong>2</strong>:</p>
+<p>OpenConnectクライアントで既存の認証セッション、OIDC Bearer認証、プラットフォームとAnyConnectモバイルクライアントの追加識別フィールド、AnyConnectの圧縮に対応しました。MTU、DPDと再接続のタイミング、TCPキープアライブ、TLSの信頼設定と証明書ピンニングも設定できます。新しい<a href="/ja/docs/configuration/dns/server/openconnect/">OpenConnect DNSサーバ</a>では、プッシュされたスプリットDNSリゾルバに加え、設定で有効にすれば通常のリゾルバも使用できます。</p>
+<p><strong>3</strong>:</p>
+<p><a href="/ja/docs/configuration/endpoint/openconnect/">OpenConnectクライアント</a>エンドポイントの新しい<a href="/ja/docs/configuration/endpoint/openconnect/#fortinet_host_check"><code>fortinet_host_check</code></a>オプションでFortinetのホストチェック結果を送信できるようになりました。</p>
+<h4 id="1140-alpha48">1.14.0-alpha.48</h4>
+<ul>
+<li>AnyConnectでSSOに対応 <strong>1</strong></li>
+<li><a href="/ja/docs/clients/desktop/">デスクトップクライアントアプリ</a>でLinuxに対応 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/endpoint/openconnect/">OpenConnectクライアント</a>エンドポイントでCisco AnyConnectサーバのSSO（シングルサインオン）認証に対応しました。sing-boxのGUIクライアントから利用できます。</p>
+<p><strong>2</strong>:</p>
+<p>Linux版（x64 / arm64 / armv7l）の<a href="/ja/docs/clients/desktop/">sing-box for Desktop</a>を<a href="https://github.com/SagerNet/sing-box/releases">GitHub Releases</a>からダウンロードできるようになりました。</p>
+<h4 id="1140-alpha47">1.14.0-alpha.47</h4>
+<ul>
+<li>OpenVPNクライアントとサーバに対応 <strong>1</strong></li>
+<li>OpenConnectクライアントに対応 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/endpoint/openvpn-client/">OpenVPNクライアント</a>と<a href="/ja/docs/configuration/endpoint/openvpn-server/">OpenVPNサーバ</a>のエンドポイントは、標準のOpenVPNクライアントおよびサーバと互換性があります。sing-boxのGUIクライアントと<a href="https://github.com/SagerNet/sing-box-dashboard">ダッシュボード</a>から対話式のクライアント認証を行えます。</p>
+<p><strong>2</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/endpoint/openconnect/">OpenConnectクライアント</a>エンドポイントは、Cisco AnyConnect、GlobalProtect、Fortinet、F5、Pulse Connect Secure、Juniper Network ConnectのVPNサーバに対応しています。sing-boxのGUIクライアントと<a href="https://github.com/SagerNet/sing-box-dashboard">ダッシュボード</a>から対話式認証を行えます。</p>
+<h4 id="1140-alpha46">1.14.0-alpha.46</h4>
+<ul>
+<li>ルールセットで複数のタグに対応 <strong>1</strong></li>
+<li>新しいUDP NATオプションを追加 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>ルールセットの<a href="/ja/docs/configuration/rule-set/#tag"><code>tag</code></a>フィールドにタグのリストを指定し、ほかのオプションを共有する複数のルールセットを一度に定義できるようになりました。<code>path</code>または<code>url</code>内のプレースホルダ<code>{tag}</code>は各タグに置き換えられます。</p>
+<p><strong>2</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/shared/udp-nat/">UDP NAT</a>フィールド<a href="/ja/docs/configuration/shared/udp-nat/#udp_mapping"><code>udp_mapping</code></a>、<a href="/ja/docs/configuration/shared/udp-nat/#udp_filtering"><code>udp_filtering</code></a>、<a href="/ja/docs/configuration/shared/udp-nat/#udp_nat_max"><code>udp_nat_max</code></a>で、TUNおよびTProxyインバウンドとWireGuardエンドポイントのNATマッピングとフィルタリングの動作、およびUDP NATセッションの最大数を設定できます。</p>
+<h4 id="1140-alpha45">1.14.0-alpha.45</h4>
+<ul>
+<li>Windowsクライアントアプリを改善 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/clients/desktop/">Windowsクライアント</a>にアップデータを追加し、Windows標準の共有機能でsing-boxプロファイルとJSONファイルを共有できるようにしました。Tailscale SSHターミナルも修正しました。GUIクライアントでは、<a href="/ja/docs/configuration/endpoint/tailscale/#ssh_server">Tailscale SSHサーバ</a>が任意のローカルユーザのセッションを開けるようになりました。コマンドラインクライアントでは引き続きsing-boxを実行しているユーザに限られます。また、ネットワークと無関係な特権を使用する設定はデフォルトで拒否されるようになりました。許可するには安全でないモードを使用できます。</p>
+<h4 id="1140-alpha44">1.14.0-alpha.44</h4>
+<ul>
+<li><a href="/ja/docs/clients/desktop/">新しいWindowsクライアントアプリ</a>を公開 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新しい<a href="/ja/docs/clients/desktop/">Windowsクライアント</a>は、sing-boxのほかの標準GUIクライアントと同等の操作性を備えています。Windows 10以降（x64 / x86 / arm64）に対応し、<a href="https://github.com/SagerNet/sing-box/releases">GitHub Releases</a>でインストーラ（<code>SFW-&lt;version&gt;-&lt;architecture&gt;.exe</code>）を配布しています。</p>
+<h4 id="1140-alpha43">1.14.0-alpha.43</h4>
+<ul>
+<li>ネットワーク名前空間に対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/network-namespace/"><code>network_namespaces</code></a>オプションで、インバウンドとアウトバウンド用のLinuxネットワーク名前空間を定義できます。TUNの新しい<a href="/ja/docs/configuration/inbound/tun/#netns"><code>netns</code></a>フィールド、および<a href="/ja/docs/configuration/shared/listen/#netns">リッスン</a>と<a href="/ja/docs/configuration/shared/dial/#netns">ダイヤル</a>の既存の<code>netns</code>フィールドからタグで参照します。</p>
+<p><a href="/ja/docs/configuration/network-namespace/unshare/"><code>unshare</code></a>タイプでは、root権限なしで起動時に名前空間を作成します。root権限のないsing-boxでも名前空間内にTUN（<code>auto_route</code>と<code>auto_redirect</code>を含む）を用意でき、<code>nsenter</code>でその名前空間に入ることができます。</p>
+<h4 id="1140-alpha42">1.14.0-alpha.42</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-alpha41">1.14.0-alpha.41</h4>
+<ul>
+<li>Windowsでbridgeに対応 <strong>1</strong></li>
+<li>bridgeで<code>preferred_by</code>に対応 <strong>2</strong></li>
+<li>Hysteria2 RealmのIPバージョン制限を追加 <strong>3</strong></li>
+<li>Hysteria2 Realmのポートマッピングを追加 <strong>4</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Windowsでも<a href="/ja/docs/configuration/outbound/bridge/"><code>bridge</code></a>アウトバウンドを利用できるようになりました。WinDivertを使用しており、管理者権限が必要です。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/ja/docs/configuration/outbound/bridge/"><code>bridge</code></a>アウトバウンドで<a href="/ja/docs/configuration/route/rule/#preferred_by"><code>preferred_by</code></a>ルーティングルール項目を使用できるようになりました。<code>route</code>ルールの適用条件に<code>preferred_by</code>を使用することをお勧めします。<a href="/ja/docs/configuration/shared/pre-match/">事前マッチ</a>でのみマッチし、ルーティングできないローカルアドレスを除外できます。</p>
+<p><strong>3</strong>:</p>
+<p>インバウンドとアウトバウンドの新しい<a href="/ja/docs/configuration/outbound/hysteria2/#realmip_version"><code>realm.ip_version</code></a>フィールドで、Realm接続（STUN、ホールパンチング、およびその結果確立されるQUICパス）を単一のIPバージョンに制限できます。</p>
+<p><strong>4</strong>:</p>
+<p>インバウンドとアウトバウンドの新しい<a href="/ja/docs/configuration/outbound/hysteria2/#realmport_mapping"><code>realm.port_mapping</code></a>フィールドで、UPnPまたはNAT-PMP経由でローカルゲートウェイのUDPポートマッピングを維持できます。対応ゲートウェイの背後でホールパンチングの成功率が向上します。</p>
+<h4 id="1140-alpha40">1.14.0-alpha.40</h4>
+<ul>
+<li>bridgeアウトバウンドを追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新しい<code>bridge</code>アウトバウンドは<code>direct</code>のL3版で、TUNやほかのL3エンドポイントからのL3トラフィック（TCP、UDP、ICMP）をL3からL4への変換を経ずにネットワークインターフェイスから直接送出します。利用には特権が必要です。Linux、macOS、root化済みのAndroid、脱獄済みのiOSに対応しています。</p>
+<p><a href="/ja/docs/configuration/outbound/bridge/">ブリッジ</a>を参照してください。</p>
+<h4 id="1140-alpha39">1.14.0-alpha.39</h4>
+<ul>
+<li>L3転送に対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>sing-box 1.13.0で導入したICMPプロキシに続き、L3インバウンド（TUN、WireGuard、Tailscale）からのTCPおよびUDPトラフィックを、L3からL4への変換を経ずに、L3のままWireGuardおよびTailscaleエンドポイントに直接転送できるようになりました。</p>
+<p><a href="/ja/docs/configuration/shared/pre-match/">事前マッチ</a>を参照してください。</p>
+<h4 id="1140-alpha38">1.14.0-alpha.38</h4>
+<ul>
+<li>Snellプロトコルに対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Surgeはソースコードの非公開と普及の抑制によって<a href="https://kb.nssurge.com/surge-knowledge-base/release-notes/snell">Snell</a>の秘匿性を維持できると考えていますが、2026年にはすでにそれは不可能です。それでもSnellには、TCPのセマンティクスを完全に保った多重化やトラフィック特性の多様性など、ランダムなトラフィックを生成するほかのプロトコルにはない利点があります。そこで、車輪の再発明を避け、Snellを<a href="https://github.com/SagerNet/sing-snell">Goで実装しました</a>。v5のQUICプロキシを除く全機能を備え、動作を公式実装にできる限り近づけ、公式実装と同等以上の性能を実現しました。</p>
+<p><a href="/ja/docs/configuration/inbound/snell/">Snellインバウンド</a>と<a href="/ja/docs/configuration/outbound/snell/">Snellアウトバウンド</a>を参照してください。</p>
+<h4 id="11314">1.13.14</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-alpha33">1.14.0-alpha.33</h4>
+<ul>
+<li>脱獄済みiOS向けのリリースを追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>iOS版<a href="/ja/docs/clients/apple/">sing-box for Apple</a>に脱獄環境向けのビルドを追加しました。ルートレス脱獄済みのiOS 15.0以降向けに<code>.deb</code>パッケージを<a href="https://github.com/SagerNet/sing-box/releases">GitHub Releases</a>（<code>SFI-iphoneos-arm64.deb</code>）で配布しています。App Store版やTestFlight版では利用できない機能として、デバイス上での<a href="/ja/docs/configuration/endpoint/tailscale/#ssh_server">Tailscale SSHサーバ</a>の実行と、ルーティングルールおよびDNSルールでの<a href="/ja/docs/configuration/route/rule/#process_name">プロセスのマッチング</a>（<code>process_name</code>、<code>process_path</code>、<code>user</code>など）に対応しています。</p>
+<h4 id="1140-alpha32">1.14.0-alpha.32</h4>
+<ul>
+<li>APIサービスでダッシュボードに対応 <strong>1</strong></li>
+<li>USB/IPサービスを追加 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/service/api/">sing-box APIサービス</a>の新しい<a href="/ja/docs/configuration/service/api/#dashboard"><code>dashboard</code></a>オプションで、<a href="/ja/docs/configuration/service/api/#dashboard">sing-box-dashboard</a>をダウンロード、更新し、サービスのリスナーから直接配信できるようになりました。</p>
+<p><strong>2</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/service/usbip-server/">USB/IPサーバ</a>サービスと<a href="/ja/docs/configuration/service/usbip-client/">USB/IPクライアント</a>サービスでは、<a href="https://usbip.sourceforge.net/">USB/IP</a>プロトコル経由でUSBデバイスをエクスポートおよびインポートできます。標準のUSB/IPとの相互運用性を維持しながらホットプラグに対応した<a href="https://github.com/SagerNet/sing-usbip">sing-usbip</a>をベースにしています。設定で指定したローカルデバイスのエクスポート（<code>provider: default</code>）はLinux、Windows、macOSのCLIから実行でき、管理者権限が必要です（macOSではさらにCGOビルドを使用し、システム整合性保護を無効にする必要があります）。<code>provider: dynamic</code>では、macOSとAndroidのGUIクライアントまたは<a href="https://github.com/SagerNet/sing-box-dashboard">sing-box Dashboard</a>からAPIサービス経由で実行時にデバイスを提供します。</p>
+<h4 id="1140-alpha31">1.14.0-alpha.31</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-alpha30">1.14.0-alpha.30</h4>
+<ul>
+<li>sing-box APIサービスを導入 <strong>1</strong></li>
+<li>Apple/Android版にリモート制御を導入 <strong>2</strong></li>
+<li>sing-box Dashboardを公開 <strong>3</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/service/api/">sing-box APIサービス</a>は、実行中のsing-boxインスタンスの監視と制御を行うgRPCサーバです。GUIクライアントがローカルで使用するものと同じインターフェイスを公開します。サービスの状態、ログ、アウトバウンドグループ（選択とURLテスト）、Clashモード、接続追跡に加え、ネットワーク品質テスト、STUNテスト、Tailscaleの操作などのツールも利用できます。</p>
+<p><strong>2</strong>:</p>
+<p>AppleプラットフォームとAndroidのGUIクライアントから、APIサービスを実行しているリモートのsing-boxインスタンスを制御できるようになりました。設定でリモートサーバ（URLとシークレット）を登録すると、ダッシュボード、ログ、接続、グループ、ツールの各ページでローカルサービスとリモートインスタンスを切り替えられます。</p>
+<p><strong>3</strong>:</p>
+<p><a href="https://github.com/SagerNet/sing-box-dashboard">sing-box Dashboard</a>はAPIサービス用の新しいWebクライアントで、GUIクライアントとほぼ同じ操作感で使用できます。公開インスタンスは <a href="http://sing-box-dashboard.sagernet.org">http://sing-box-dashboard.sagernet.org</a> から利用できます（短縮アドレスはdash.sing-box.app）。</p>
+<h4 id="1140-alpha29">1.14.0-alpha.29</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="11313">1.13.13</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-alpha27">1.14.0-alpha.27</h4>
+<ul>
+<li>Tailscale SSHサーバを追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/endpoint/tailscale/#ssh_server">Tailscale</a>エンドポイントに<a href="/ja/docs/configuration/endpoint/tailscale/#ssh_server"><code>ssh_server</code></a>フィールドを追加しました。tailnetのポート22でTailscale SSHサーバを実行します。アクセスはTailscale管理コンソールのSSH ACLで制御し、各接続をローカルユーザにマッピングします（動作はプラットフォームによって異なり、iOSとtvOSにはまだ対応していません）。値には<code>true</code>（<code>{ &quot;enabled&quot;: true }</code>と同等）、または<a href="/ja/docs/configuration/endpoint/tailscale/#ssh_serverdisable_pty"><code>disable_pty</code></a>、<a href="/ja/docs/configuration/endpoint/tailscale/#ssh_serverdisable_sftp"><code>disable_sftp</code></a>、<a href="/ja/docs/configuration/endpoint/tailscale/#ssh_serverdisable_forwarding"><code>disable_forwarding</code></a>を追加で設定できるオブジェクトを指定します。</p>
+<h4 id="1140-alpha26">1.14.0-alpha.26</h4>
+<ul>
+<li>Hysteria2にgecko難読化を追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/inbound/hysteria2/#obfstype">Hysteria2インバウンド</a>と<a href="/ja/docs/configuration/outbound/hysteria2/#obfstype">アウトバウンド</a>に、既存の<code>salamander</code>に加えて新しいQUICトラフィック難読化方式<code>gecko</code>を追加しました。Geckoでは<a href="/ja/docs/configuration/inbound/hysteria2/#obfsmin_packet_size"><code>min_packet_size</code></a>（デフォルトは512）と<a href="/ja/docs/configuration/inbound/hysteria2/#obfsmax_packet_size"><code>max_packet_size</code></a>（デフォルトは1200）を設定できます。</p>
+<h4 id="1140-alpha25">1.14.0-alpha.25</h4>
+<ul>
+<li>Tailscaleエンドポイントのダイヤルフィールドの非推奨指定を撤回し、<code>control_http_client</code>を削除 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><code>1.14.0-alpha.13</code>で導入した<a href="/ja/docs/configuration/endpoint/tailscale/">Tailscale</a>エンドポイントの<code>control_http_client</code>フィールドを削除し、<a href="/ja/docs/configuration/endpoint/tailscale/#%E3%83%80%E3%82%A4%E3%83%A4%E3%83%AB%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89">ダイヤルフィールド</a>の非推奨指定を撤回しました。</p>
+<h4 id="11312">1.13.12</h4>
+<ul>
+<li>NaiveProxyをv148.0.7778.96-1に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-alpha22">1.14.0-alpha.22</h4>
+<ul>
+<li>Hysteria Realmサービスを追加し、Hysteria2のNATトラバーサルに対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/service/hysteria-realm/">Hysteria Realmサービス</a>は、Hysteria2でNATトラバーサルを行うためのランデブーサービスです。NATの背後にあるHysteria2サーバは新しいインバウンドフィールド<a href="/ja/docs/configuration/inbound/hysteria2/#realm"><code>realm</code></a>でRealmに登録し、クライアントは新しいアウトバウンドフィールド<a href="/ja/docs/configuration/outbound/hysteria2/#realm"><code>realm</code></a>でRealm経由でサーバに接続します。</p>
+<h4 id="1140-alpha21">1.14.0-alpha.21</h4>
+<ul>
+<li>TUNのDNSモードをカスタマイズ可能にし、デフォルトでインターフェイスのDNSをハイジャック <strong>1</strong></li>
+<li>mDNSサーバを追加 <strong>2</strong></li>
+<li>DNSルール項目<code>preferred_by</code>を追加 <strong>3</strong></li>
+<li>ローカルDNSサーバで近隣情報に基づくホスト名解決に対応 <strong>4</strong></li>
+<li>NaiveProxyを148.0.7778.96-1に更新</li>
+<li>TLS偽装方式を追加し、ルーティングルールアクションに対応 <strong>5</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>TUNインバウンドに<a href="/ja/docs/configuration/inbound/tun/#dns_mode"><code>dns_mode</code></a>と<a href="/ja/docs/configuration/inbound/tun/#dns_address"><code>dns_address</code></a>を追加しました。デフォルトの<code>hijack</code>モードでは、プラットフォーム標準のインターフェイスDNS（Linuxでは<code>systemd-resolved</code>、WindowsおよびAppleではインターフェイスごとのDNS）を設定し、OSレベルでDNSをハイジャックします。Linuxでは<code>iproute2</code>ルール、<code>auto_redirect</code>が有効な場合はnftablesのDNAT、Windowsで<code>strict_route</code>が有効な場合はWFPフィルタを使用します。</p>
+<p><strong>2</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/dns/server/mdns/">mDNSサーバ</a>はローカルネットワーク上でマルチキャストを使用してクエリを送信します。デフォルトの<a href="/ja/docs/configuration/dns/server/local/">ローカルDNSサーバ</a>でも<code>*.local.</code>とIPv4/IPv6のリンクローカル逆引きゾーンを解決できるようになりました。</p>
+<p><strong>3</strong>:</p>
+<p>新しいDNSルール項目<a href="/ja/docs/configuration/dns/rule/#preferred_by"><code>preferred_by</code></a>は、指定したDNSサーバが優先的に解決するドメインにマッチします。対応するサーバタイプは<code>hosts</code>、<code>local</code>、<code>mdns</code>、<code>tailscale</code>、<code>resolved</code>です。<a href="/ja/docs/configuration/dns/server/tailscale/">Tailscale</a>、<a href="/ja/docs/configuration/dns/server/hosts/">Hosts</a>、<a href="/ja/docs/configuration/dns/server/resolved/">Resolved</a>の設定例を更新し、従来の<code>evaluate</code> + <code>ip_accept_any</code> + <code>respond</code>の組み合わせをこのルール項目に置き換えました。</p>
+<p><strong>4</strong>:</p>
+<p>ローカルDNSサーバに<a href="/ja/docs/configuration/dns/server/local/#neighbor_domain"><code>neighbor_domain</code></a>を追加しました。サフィックス（それぞれ<code>.</code>で始まるもの）を指定すると、その配下の単一ラベルのホストに対するA/AAAAクエリには上流サーバに問い合わせず、<a href="/ja/docs/configuration/shared/neighbor/">近隣リゾルバ</a>の情報を使って応答します（設定例は<code>[&quot;.&quot;, &quot;.lan&quot;]</code>）。</p>
+<p><strong>5</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/tls/#spoof_method">偽装方式</a>に<code>wrong-ack</code>、<code>wrong-md5</code>、<code>wrong-timestamp</code>を追加しました。また、ルーティングルールアクションに<a href="/ja/docs/configuration/route/rule_action/#tls_spoof"><code>tls_spoof</code></a>と<a href="/ja/docs/configuration/route/rule_action/#tls_spoof_method"><code>tls_spoof_method</code></a>を追加し、アウトバウンドのTLS設定なしでルールごとにTLS偽装を行えるようにしました。</p>
+<h4 id="1140-alpha20">1.14.0-alpha.20</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-alpha19">1.14.0-alpha.19</h4>
+<ul>
+<li>設定の整形時にコメントを保持</li>
+<li>SSHアウトバウンドに暗号、MAC、鍵交換のアルゴリズムを指定するオプションを追加 <strong>1</strong></li>
+<li>DNSクエリのタイムアウトオプションを追加 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/outbound/ssh/#cipher">SSH</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/ja/docs/configuration/dns/#timeout"><code>dns.timeout</code></a>を追加しました。<a href="/ja/docs/configuration/dns/rule_action/#timeout">DNSルールアクション</a>と<a href="/ja/docs/configuration/route/rule_action/#timeout"><code>resolve</code>ルーティングルールアクション</a>でクエリごとに上書きできます。また、<a href="/ja/docs/configuration/shared/dial/#domain_resolver"><code>domain_resolver</code></a>に<code>timeout</code>フィールドを追加しました。</p>
+<h4 id="1140-alpha18">1.14.0-alpha.18</h4>
+<ul>
+<li>WindowsのTLSエンジンを追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>アウトバウンドTLSの<a href="/ja/docs/configuration/shared/tls/#engine"><code>engine</code></a>に新しい値<code>windows</code>を指定すると、SSPI経由でSchannelを使用してTLSハンドシェイクを行います。Windowsビルド17763以降（Windows 10バージョン1809、Windows Server 2019以降）でのみ使用できます。TLS 1.3のネゴシエーションにはWindows 11またはWindows Server 2022以降が必要です。</p>
+<h4 id="11311">1.13.11</h4>
+<ul>
+<li>1.13.9で発生したプロセス検索の不具合を修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-alpha16">1.14.0-alpha.16</h4>
+<ul>
+<li>IPアドレス証明書用のACMEプロファイルに対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/certificate-provider/acme/#profile">ACME証明書プロバイダ</a>を参照してください。</p>
+<h4 id="11310">1.13.10</h4>
+<ul>
+<li>1.13.9で発生したプロセス検索の不具合を修正</li>
+</ul>
+<h4 id="1140-alpha15">1.14.0-alpha.15</h4>
+<ul>
+<li>Tailscale DNSで検索ドメインに対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/dns/server/tailscale/#accept_search_domain">Tailscale DNSサーバ</a>を参照してください。</p>
+<h4 id="1139">1.13.9</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-alpha13">1.14.0-alpha.13</h4>
+<ul>
+<li>HTTPクライアントを統一 <strong>1</strong></li>
+<li>AppleのHTTPエンジンとTLSエンジンを追加 <strong>2</strong></li>
+<li>HTTP/2とQUICのパラメータを統一 <strong>3</strong></li>
+<li>TLS偽装機能を追加 <strong>4</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新しいトップレベルオプション<a href="/ja/docs/configuration/shared/http-client/"><code>http_clients</code></a>で、再利用可能なHTTPクライアント（エンジン、バージョン、ダイヤラー、TLS、HTTP/2およびQUICのパラメータ）を定義できます。外部にHTTPリクエストを送信するコンポーネント（リモートルールセット、ACMEとCloudflare Origin CAの証明書プロバイダ、DERPの<code>verify_client_url</code>、Tailscaleの<code>control_http_client</code>）では、各コンポーネントに直接記述していたダイヤルとTLSのフィールドに代わり、インラインのHTTPクライアントオブジェクトまたは<code>http_clients</code>のエントリのタグを指定できます。</p>
+<p><a href="/ja/docs/configuration/route/#default_http_client"><code>route.default_http_client</code></a>でリモートルールセットのデフォルトHTTPクライアントを選択します。空の場合は<code>http_clients</code>の最初のエントリが使用されます。従来のフォールバック動作（<code>http_clients</code>が空の場合にデフォルトのアウトバウンドを使用）は非推奨となり、リモートルールセットの従来の<code>download_detour</code>オプションおよびTailscaleエンドポイントの従来のダイヤラーフィールドとともにsing-box 1.16.0で削除される予定です。</p>
+<p><strong>2</strong>:</p>
+<p>Appleプラットフォームでは、新しい<code>apple</code>エンジンを次の2か所で個別に利用できます。</p>
+<ul>
+<li><a href="/ja/docs/configuration/shared/http-client/#engine">HTTPクライアントの<code>engine</code></a>では、<code>NSURLSession</code>経由でHTTPリクエストを送信します。</li>
+<li>アウトバウンドTLSの<a href="/ja/docs/configuration/shared/tls/#engine"><code>engine</code></a>では、TCPで直接接続するTLSクライアントのハンドシェイクに<code>Network.framework</code>を使用します。</li>
+</ul>
+<p>どちらのエンジンにもプラットフォーム上の制約があります。詳しくは各フィールドの説明を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/http2/">HTTP/2</a>と<a href="/ja/docs/configuration/shared/quic/">QUIC</a>のパラメータ（<code>idle_timeout</code>、<code>keep_alive_period</code>、<code>stream_receive_window</code>、<code>connection_receive_window</code>、<code>max_concurrent_streams</code>、<code>initial_packet_size</code>、<code>disable_path_mtu_discovery</code>）を、QUICベースのアウトバウンド（<a href="/ja/docs/configuration/outbound/hysteria/">Hysteria</a>、<a href="/ja/docs/configuration/outbound/hysteria2/">Hysteria2</a>、<a href="/ja/docs/configuration/outbound/tuic/">TUIC</a>）とHTTP/2またはHTTP/3を使用するHTTPクライアントで共通化しました。</p>
+<p>これに伴い、Hysteria v1の調整用フィールド<code>recv_window_conn</code>、<code>recv_window</code>、<code>recv_window_client</code>、<code>max_conn_client</code>、<code>disable_mtu_discovery</code>は非推奨となり、sing-box 1.16.0で削除される予定です。</p>
+<p><strong>4</strong>:</p>
+<p>アウトバウンドTLSに<a href="/ja/docs/configuration/shared/tls/#spoof"><code>spoof</code></a>と<a href="/ja/docs/configuration/shared/tls/#spoof_method"><code>spoof_method</code></a>のフィールドを追加しました。有効にすると、実際のハンドシェイクの前に、許可リストにあるSNIを含む偽のClientHelloを送信し、SNIフィルタリングを行うミドルボックスを欺きます。LinuxとmacOSでは<code>CAP_NET_RAW</code>と<code>CAP_NET_ADMIN</code>またはroot権限が、Windowsでは管理者権限が必要です（ARM64には未対応）。サーバ名にIPアドレスを直接指定することはできません。</p>
+<h4 id="1140-alpha12">1.14.0-alpha.12</h4>
+<ul>
+<li>fake-ip DNSサーバでアドレスタイプが未設定の場合にSUCCESSを返すよう修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1138">1.13.8</h4>
+<ul>
+<li>NaiveProxyをv147.0.7727.49-1に更新</li>
+<li>fake-ip DNSサーバでアドレスタイプが未設定の場合にSUCCESSを返すよう修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-alpha11">1.14.0-alpha.11</h4>
+<ul>
+<li>楽観的DNSキャッシュを追加 <strong>1</strong></li>
+<li>NaiveProxyを147.0.7727.49に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>楽観的DNSキャッシュでは、期限切れのキャッシュ済みレスポンスを直ちに返し、バックグラウンドで更新します。これにより、繰り返し実行するクエリのテールレイテンシを短縮できます。DNSオプションの<a href="/ja/docs/configuration/dns/#optimistic"><code>optimistic</code></a>で有効にでき、新しいキャッシュファイルオプション<a href="/ja/docs/configuration/experimental/cache-file/#store_dns"><code>store_dns</code></a>で再起動後も保持できます。DNSルールアクションと<code>resolve</code>ルーティングルールアクションでは、クエリごとに<a href="/ja/docs/configuration/dns/rule_action/#disable_optimistic_cache"><code>disable_optimistic_cache</code></a>フィールドも使用できます。</p>
+<p>これに伴い、DNSオプション<code>independent_cache</code>とキャッシュファイルオプション<code>store_rdrc</code>（<code>store_dns</code>に置き換え）は非推奨となりました。両方ともsing-box 1.16.0で削除される予定です。<a href="/ja/docs/migration/#%E7%8B%AC%E7%AB%8Bdns%E3%82%AD%E3%83%A3%E3%83%83%E3%82%B7%E3%83%A5%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+<h4 id="1140-alpha10">1.14.0-alpha.10</h4>
+<ul>
+<li><code>evaluate</code> DNSルールアクションとレスポンスマッチフィールドを追加 <strong>1</strong></li>
+<li>内部DNSルックアップにも<code>ip_version</code>と<code>query_type</code>を適用 <strong>2</strong></li>
+<li>ルーティングルール、DNSルール、ヘッドレスルールに<code>package_name_regex</code>項目を追加 <strong>3</strong></li>
+<li>cloudflaredインバウンドを追加 <strong>4</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>レスポンスマッチフィールド（<a href="/ja/docs/configuration/dns/rule/#response_rcode"><code>response_rcode</code></a>、<a href="/ja/docs/configuration/dns/rule/#response_answer"><code>response_answer</code></a>、<a href="/ja/docs/configuration/dns/rule/#response_ns"><code>response_ns</code></a>、<a href="/ja/docs/configuration/dns/rule/#response_extra"><code>response_extra</code></a>）は評価済みのDNSレスポンスと照合します。新しい<a href="/ja/docs/configuration/dns/rule/#match_response"><code>match_response</code></a>フィールドで有効にすると、先行する<a href="/ja/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> DNSルールアクションによって値が設定されます。評価済みのレスポンスは<a href="/ja/docs/configuration/dns/rule_action/#respond"><code>respond</code></a>アクションでそのまま返すこともできます。</p>
+<p>これに伴い、DNSルールの従来のアドレスフィルタフィールド（<code>ip_cidr</code>、<code>ip_is_private</code>を<code>match_response</code>なしで使用する場合）、従来のDNSルールアクションオプション<code>strategy</code>、従来のDNSルール項目<code>rule_set_ip_cidr_accept_empty</code>は非推奨となりました。いずれもsing-box 1.16.0で削除される予定です。<a href="/ja/docs/migration/#%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%8B%E3%82%89%E3%83%AC%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B9%E3%83%9E%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p>DNSルールの<code>ip_version</code>と<code>query_type</code>、および参照先のルールセットの<code>query_type</code>が、すべてのDNSルール評価で有効になりました。特定のDNSサーバを対象としない内部ドメイン解決（例として、<code>server</code>を設定していない<code>resolve</code>ルーティングルールアクション）でのマッチングも含みます。同じDNS設定でこれらのフィールドと <strong>1</strong> で非推奨になった従来のDNSフィールドを併用することはできなくなり、起動時にエラーになります。<a href="/ja/docs/migration/#dns%E3%83%AB%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8Bip_version%E3%81%A8query_type%E3%81%AE%E5%8B%95%E4%BD%9C%E5%A4%89%E6%9B%B4">移行</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p><a href="/ja/docs/configuration/route/rule/#package_name_regex">ルーティングルール</a>、<a href="/ja/docs/configuration/dns/rule/#package_name_regex">DNSルール</a>、<a href="/ja/docs/configuration/rule-set/headless-rule/#package_name_regex">ヘッドレスルール</a>を参照してください。</p>
+<p><strong>4</strong>:</p>
+<p><a href="/ja/docs/configuration/inbound/cloudflared/">Cloudflared</a>を参照してください。</p>
+<h4 id="1137">1.13.7</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1136">1.13.6</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-alpha8">1.14.0-alpha.8</h4>
+<ul>
+<li>Hysteria2にBBRプロファイルとホップ間隔のランダム化を追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/inbound/hysteria2/#bbr_profile">Hysteria2インバウンド</a>と<a href="/ja/docs/configuration/outbound/hysteria2/#bbr_profile">Hysteria2アウトバウンド</a>を参照してください。</p>
+<h4 id="1135">1.13.5</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-alpha7">1.14.0-alpha.7</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1134">1.13.4</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-alpha4">1.14.0-alpha.4</h4>
+<ul>
+<li>ACMEの実装を証明書プロバイダ方式に移行 <strong>1</strong></li>
+<li>Cloudflare Origin CA証明書プロバイダを追加 <strong>2</strong></li>
+<li>Tailscale証明書プロバイダを追加 <strong>3</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/certificate-provider/">証明書プロバイダ</a>と<a href="/ja/docs/migration/#%E3%82%A4%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3acme%E3%81%8B%E3%82%89%E8%A8%BC%E6%98%8E%E6%9B%B8%E3%83%97%E3%83%AD%E3%83%90%E3%82%A4%E3%83%80%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/certificate-provider/cloudflare-origin-ca/">Cloudflare Origin CA</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/certificate-provider/tailscale/">Tailscale</a>を参照してください。</p>
+<h4 id="1133">1.13.3</h4>
+<ul>
+<li>リリースにOpenWrtとAlpineのAPKパッケージを追加 <strong>1</strong></li>
+<li>macOS 10.13 High Sierraにバックポート <strong>2</strong></li>
+<li>OCMサービスでResponses APIのWebSocketに対応 <strong>3</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>AlpineのAPKファイルは、<code>linux</code>をファイル名に使用することで、<code>openwrt</code>プレフィックスを使用するOpenWrtのAPKファイルと区別しています。</p>
+<ul>
+<li>OpenWrt: <code>sing-box_{version}_openwrt_{architecture}.apk</code></li>
+<li>Alpine: <code>sing-box_{version}_linux_{architecture}.apk</code></li>
+</ul>
+<p><strong>2</strong>:</p>
+<p>従来のmacOS向けバイナリ（サフィックスは<code>-legacy-macos-10.13</code>）がmacOS 10.13 High Sierraに対応しました。<a href="https://github.com/SagerNet/go">SagerNet/go</a>のパッチを適用したGo 1.25でビルドしています。</p>
+<p><strong>3</strong>:</p>
+<p><a href="/ja/docs/configuration/service/ocm/">OCM</a>を参照してください。</p>
+<h4 id="11224">1.12.24</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1140-alpha2">1.14.0-alpha.2</h4>
+<ul>
+<li>リリースにOpenWrtとAlpineのAPKパッケージを追加 <strong>1</strong></li>
+<li>macOS 10.13 High Sierraにバックポート <strong>2</strong></li>
+<li>OCMサービスでResponses APIのWebSocketに対応 <strong>3</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>AlpineのAPKファイルは、<code>linux</code>をファイル名に使用することで、<code>openwrt</code>プレフィックスを使用するOpenWrtのAPKファイルと区別しています。</p>
+<ul>
+<li>OpenWrt: <code>sing-box_{version}_openwrt_{architecture}.apk</code></li>
+<li>Alpine: <code>sing-box_{version}_linux_{architecture}.apk</code></li>
+</ul>
+<p><strong>2</strong>:</p>
+<p>従来のmacOS向けバイナリ（サフィックスは<code>-legacy-macos-10.13</code>）がmacOS 10.13 High Sierraに対応しました。<a href="https://github.com/SagerNet/go">SagerNet/go</a>のパッチを適用したGo 1.25でビルドしています。</p>
+<p><strong>3</strong>:</p>
+<p><a href="/ja/docs/configuration/service/ocm/">OCM</a>を参照してください。</p>
+<h4 id="1140-alpha1">1.14.0-alpha.1</h4>
+<ul>
+<li>ルール項目<code>source_mac_address</code>と<code>source_hostname</code>を追加 <strong>1</strong></li>
+<li>TUNオプション<code>include_mac_address</code>と<code>exclude_mac_address</code>を追加 <strong>2</strong></li>
+<li>NaiveProxyを145.0.7632.159に更新 <strong>3</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>近隣解決により、LAN内のデバイスをMACアドレスとホスト名で照合する新しいルール項目を追加しました。LinuxとmacOS、およびAndroidとmacOSのGUIクライアントで利用できます。</p>
+<p><a href="/ja/docs/configuration/route/rule/#source_mac_address">ルーティングルール</a>、<a href="/ja/docs/configuration/dns/rule/#source_mac_address">DNSルール</a>、<a href="/ja/docs/configuration/shared/neighbor/">近隣解決</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p>MACアドレスでTUNルーティングの対象デバイスを限定または除外できます。Linuxで<code>auto_route</code>と<code>auto_redirect</code>の両方を有効にした場合にのみ使用できます。</p>
+<p><a href="/ja/docs/configuration/inbound/tun/#include_mac_address">TUN</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p>この更新はNaiveProxy公式のものではありません。Project SがメンテナンスしているChromiumのコードベースを更新したものです。</p>
+<h4 id="1132">1.13.2</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1131">1.13.1</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="11214">1.12.14</h4>
+<ul>
+<li>修正をバックポート</li>
+</ul>
+<h4 id="1130">1.13.0</h4>
+<p>1.12以降の主な変更点</p>
+<ul>
+<li>NaiveProxyアウトバウンドを追加 <strong>1</strong></li>
+<li><code>auto_redirect</code>で事前マッチに対応 <strong>2</strong></li>
+<li><code>auto_redirect</code>を改善 <strong>3</strong></li>
+<li>Chrome Root Storeの証明書オプションを追加 <strong>4</strong></li>
+<li>ACME DNS-01チャレンジプロバイダに新しいオプションを追加 <strong>5</strong></li>
+<li>LinuxとWindowsでWi-Fiの状態の取得に対応 <strong>6</strong></li>
+<li>TLSオプションに楕円曲線の優先順位、公開鍵のSHA256によるピンニング、mTLS、ECHの<code>query_server_name</code>を追加 <strong>7</strong></li>
+<li>kTLSに対応 <strong>8</strong></li>
+<li>ICMPエコー（ping）のプロキシに対応 <strong>9</strong></li>
+<li>ルール項目<code>interface_address</code>、<code>network_interface_address</code>、<code>default_interface_address</code>を追加 <strong>10</strong></li>
+<li>ルーティングルール項目<code>preferred_by</code>を追加 <strong>11</strong></li>
+<li><code>local</code> DNSサーバを改善 <strong>12</strong></li>
+<li>リッスンフィールドとダイヤルフィールドに<code>disable_tcp_keep_alive</code>、<code>tcp_keep_alive</code>、<code>tcp_keep_alive_interval</code>のオプションを追加 <strong>13</strong></li>
+<li>ダイヤルフィールドに<code>bind_address_no_port</code>オプションを追加 <strong>14</strong></li>
+<li>Tailscaleエンドポイントにシステムインターフェイス、リレーサーバ、タグ広告のオプションを追加 <strong>15</strong></li>
+<li>Claude Code Multiplexerサービスを追加 <strong>16</strong></li>
+<li>OpenAI Codex Multiplexerサービスを追加 <strong>17</strong></li>
+<li>Apple/Android版のGUIをリファクタリング</li>
+<li>Apple/Android版で<a href="https://github.com/qifi-dev/qrs">QRS</a>を使った設定の共有に対応</li>
+<li>Android版でXposedによるVPN検出対策に対応</li>
+<li>Go 1.23のサポートを終了 <strong>18</strong></li>
+<li>Android 5.0のサポートを終了 <strong>19</strong></li>
+<li>uTLSをv1.8.2に更新 <strong>20</strong></li>
+<li>quic-goをv0.59.0に更新</li>
+<li>gVisorをv20250811に更新</li>
+<li>Tailscaleをv1.92.4に更新</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>NaiveProxyアウトバウンドでQUIC、ECH、UDP over TCP、およびQUIC輻輳制御の設定に対応しました。</p>
+<p>Appleプラットフォーム、Android、Windows、および一部のLinuxアーキテクチャでのみ利用できます。Windows版のリリースには毎回<code>libcronet.dll</code>が含まれます。このファイルは<code>sing-box.exe</code>と同じディレクトリ、または<code>PATH</code>に含まれるディレクトリに置いてください。</p>
+<p><a href="/ja/docs/configuration/outbound/naive/">NaiveProxyアウトバウンド</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p><code>auto_redirect</code>でルーティングルールに基づき、接続ごとにsing-boxをバイパスできるようになりました。</p>
+<p>この機能のために新しいルールアクション<code>bypass</code>を導入しました。事前マッチでマッチすると、sing-boxをバイパスして直接接続します。</p>
+<p>この機能はLinuxで<code>auto_redirect</code>を有効にした場合に利用できます。</p>
+<p><a href="/ja/docs/configuration/shared/pre-match/">事前マッチ</a>と<a href="/ja/docs/configuration/route/rule_action/#bypass">ルールアクション</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p>互換性の問題を解消するため、<code>auto_redirect</code>ではデフォルトでMPTCP接続を拒否するようになりました。新しい<code>exclude_mptcp</code>オプションで、sing-boxをバイパスするように変更できます。</p>
+<p>システムのデフォルトルール（32766はmain、32767はdefault）の後に評価されるフォールバック用のiproute2ルールを追加しました。システムのテーブルに経路が見つからなかった場合に、トラフィックが確実にsing-boxのテーブルに送られます。ルールのインデックスは<code>auto_redirect_iproute2_fallback_rule_index</code>（デフォルトは32768）で変更できます。</p>
+<p><a href="/ja/docs/configuration/inbound/tun/#exclude_mptcp">TUN</a>を参照してください。</p>
+<p><strong>4</strong>:</p>
+<p>証明書ストアの選択肢として<code>mozilla</code>に加え、<code>chrome</code>を追加しました。どちらのストアでも中国に拠点を置く認証局の証明書を除外します。</p>
+<p><a href="/ja/docs/configuration/certificate/#store">証明書</a>を参照してください。</p>
+<p><strong>5</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/dns01_challenge/">DNS-01チャレンジ</a>を参照してください。</p>
+<p><strong>6</strong>:</p>
+<p>LinuxとWindowsでsing-boxがWi-Fiの状態を監視し、<code>wifi_ssid</code>と<code>wifi_bssid</code>に基づくルーティングルールを使用できるようになりました。</p>
+<p><a href="/ja/docs/configuration/shared/wifi-state/">Wi-Fiの状態</a>を参照してください。</p>
+<p><strong>7</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/tls/">TLS</a>を参照してください。</p>
+<p><strong>8</strong>:</p>
+<p>TLSインバウンドに<code>kernel_tx</code>と<code>kernel_rx</code>のオプションを追加しました。Linux 5.1以降でTLS 1.3を使用する場合に、<code>splice(2)</code>によるカーネルレベルのTLSオフロードを有効にできます。</p>
+<p><a href="/ja/docs/configuration/shared/tls/">TLS</a>を参照してください。</p>
+<p><strong>9</strong>:</p>
+<p>sing-boxでICMPエコー（ping）リクエストをプロキシできるようになりました。ルーティングルールで新しいネットワークタイプ<code>icmp</code>を使用できます。TUN、WireGuard、Tailscaleの各インバウンドからDirect、WireGuard、Tailscaleの各アウトバウンドへの転送に対応しています。<code>reject</code>アクションでもICMPエコーリクエストに応答できます。</p>
+<p><strong>10</strong>:</p>
+<p>インターフェイスのIPアドレスに基づいてマッチする新しいルール項目を追加しました。ルーティングルール、DNSルール、ルールセットで使用できます。</p>
+<p><strong>11</strong>:</p>
+<p>アウトバウンドが優先する経路にマッチします。TailscaleではMagicDNSドメインとピアの許可IP、WireGuardではピアの許可IPが対象です。</p>
+<p><strong>12</strong>:</p>
+<p><code>local</code> DNSサーバでプラットフォーム標準の名前解決を使用するようになりました。Appleプラットフォームでは<code>getaddrinfo</code>/libresolv、Linuxではsystemd-resolvedのD-Busを使用します。新しい<code>prefer_go</code>オプションでこの動作を無効にできます。</p>
+<p><a href="/ja/docs/configuration/dns/server/local/">ローカルDNS</a>を参照してください。</p>
+<p><strong>13</strong>:</p>
+<p>TCPキープアライブを開始するまでのデフォルトの待ち時間を10分から5分に変更しました。</p>
+<p><a href="/ja/docs/configuration/shared/dial/#tcp_keep_alive">ダイヤルフィールド</a>を参照してください。</p>
+<p><strong>14</strong>:</p>
+<p>送信元アドレスに明示的にバインドする際に、Linuxのソケットオプション<code>IP_BIND_ADDRESS_NO_PORT</code>を使用できるようになりました。</p>
+<p>これにより、複数の接続で同じ送信元ポートを再利用できるため、多数の同時接続を処理するプロキシのスケーラビリティが向上します。</p>
+<p><a href="/ja/docs/configuration/shared/dial/#bind_address_no_port">ダイヤルフィールド</a>を参照してください。</p>
+<p><strong>15</strong>:</p>
+<p>TailscaleエンドポイントでシステムのTUNインターフェイスを作成し、トラフィックを直接処理できるようになりました。リレー接続の受け入れ用に<code>relay_server_port</code>と<code>relay_server_static_endpoints</code>、ACLタグの広告用に<code>advertise_tags</code>のオプションを追加しました。</p>
+<p><a href="/ja/docs/configuration/endpoint/tailscale/">Tailscaleエンドポイント</a>を参照してください。</p>
+<p><strong>16</strong>:</p>
+<p>CCM（Claude Code Multiplexer）サービスでは、カスタムトークンを使ってローカルのClaude Codeサブスクリプションにリモートからアクセスできます。リモートクライアントでのOAuth認証が不要になります。</p>
+<p><a href="/ja/docs/configuration/service/ccm/">CCM</a>を参照してください。</p>
+<p><strong>17</strong>:</p>
+<p><a href="/ja/docs/configuration/service/ocm/">OCM</a>を参照してください。</p>
+<p><strong>18</strong>:</p>
+<p>メンテナンス上の理由により、sing-box 1.13.0のコンパイルにはGo 1.24以降が必要です。</p>
+<p><strong>19</strong>:</p>
+<p>メンテナンス上の理由により、Android 5.0のサポートはsing-box 1.13.0で終了します。このバージョンでも別途提供するレガシービルド（サフィックスは<code>-legacy-android-5</code>）でのみ対応します。</p>
+<p>TermuxにはAndroid 7.0以降が必要なため、スタンドアロンバイナリの最小対応バージョンをAndroid 6.0に引き上げました。</p>
+<p><strong>20</strong>:</p>
+<p>この更新で、Chrome 120以降のフィンガープリントにパディング拡張が欠けていた問題を修正しました。</p>
+<p>また、uTLSのフィンガープリントに関する脆弱性について、ドキュメントに警告を追加しました。uTLSにはアーキテクチャ上の根本的な制約があり、検閲回避には推奨されません。TLSフィンガープリンティング対策にはNaiveProxyを使用してください。</p>
+<h4 id="11223">1.12.23</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1130-rc5">1.13.0-rc.5</h4>
+<ul>
+<li>NaiveProxyアウトバウンドで<code>mipsle</code>、<code>mips64le</code>、<code>riscv64</code>、<code>loong64</code>に対応</li>
+</ul>
+<h4 id="11222">1.12.22</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1130-rc3">1.13.0-rc.3</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="11221">1.12.21</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1130-rc2">1.13.0-rc.2</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="11220">1.12.20</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1130-rc1">1.13.0-rc.1</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="11219">1.12.19</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1130-beta8">1.13.0-beta.8</h4>
+<ul>
+<li><code>auto_redirect</code>にフォールバック用のルーティングルールを追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>システムのデフォルトルール（32766はmain、32767はdefault）の後に評価されるフォールバック用のiproute2ルールを追加しました。システムのテーブルに経路が見つからなかった場合に、トラフィックが確実にsing-boxのテーブルに送られます。</p>
+<p>ルールのインデックスは<code>auto_redirect_iproute2_fallback_rule_index</code>（デフォルトは32768）で変更できます。</p>
+<h4 id="11218">1.12.18</h4>
+<ul>
+<li><code>auto_redirect</code>にフォールバック用のルーティングルールを追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>システムのデフォルトルール（32766はmain、32767はdefault）の後に評価されるフォールバック用のiproute2ルールを追加しました。システムのテーブルに経路が見つからなかった場合に、トラフィックが確実にsing-boxのテーブルに送られます。</p>
+<p>ルールのインデックスは<code>auto_redirect_iproute2_fallback_rule_index</code>（デフォルトは32768）で変更できます。</p>
+<h4 id="1130-beta6">1.13.0-beta.6</h4>
+<ul>
+<li>uTLSをv1.8.2に更新 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>この更新で、Chrome 120以降のフィンガープリントにパディング拡張が欠けていた問題を修正しました。</p>
+<p>また、uTLSのフィンガープリントに関する脆弱性について、ドキュメントに警告を追加しました。uTLSにはアーキテクチャ上の根本的な制約があり、検閲回避には推奨されません。TLSフィンガープリンティング対策にはNaiveProxyを使用してください。</p>
+<h4 id="11217">1.12.17</h4>
+<ul>
+<li>uTLSをv1.8.2に更新 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>この更新で、Chrome 120以降のフィンガープリントにパディング拡張が欠けていた問題を修正しました。</p>
+<p>また、uTLSのフィンガープリントに関する脆弱性について、ドキュメントに警告を追加しました。uTLSにはアーキテクチャ上の根本的な制約があり、検閲回避には推奨されません。TLSフィンガープリンティング対策にはNaiveProxyを使用してください。</p>
+<h4 id="1130-beta5">1.13.0-beta.5</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="11216">1.12.16</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1130-beta4">1.13.0-beta.4</h4>
+<ul>
+<li>Apple/Android版で<a href="https://github.com/qifi-dev/qrs">QRS</a>を使った設定の共有に対応</li>
+<li>Android版でXposedによるVPN検出対策に対応</li>
+<li>quic-goをv0.59.0に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1130-beta2">1.13.0-beta.2</h4>
+<ul>
+<li>ダイヤルフィールドに<code>bind_address_no_port</code>オプションを追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>送信元アドレスに明示的にバインドする際に、Linuxのソケットオプション<code>IP_BIND_ADDRESS_NO_PORT</code>を使用できるようになりました。</p>
+<p>これにより、複数の接続で同じ送信元ポートを再利用できるため、多数の同時接続を処理するプロキシのスケーラビリティが向上します。</p>
+<p><a href="/ja/docs/configuration/shared/dial/#bind_address_no_port">ダイヤルフィールド</a>を参照してください。</p>
+<h4 id="1130-beta1">1.13.0-beta.1</h4>
+<ul>
+<li>Tailscaleエンドポイントでシステムインターフェイスに対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>TailscaleエンドポイントでシステムのTUNインターフェイスを作成し、トラフィックを直接処理できるようになりました。</p>
+<p><a href="/ja/docs/configuration/endpoint/tailscale/#system_interface">Tailscaleエンドポイント</a>を参照してください。</p>
+<h4 id="11215">1.12.15</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1130-alpha36">1.13.0-alpha.36</h4>
+<ul>
+<li>quic-goをv0.57.1にダウングレード</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1130-alpha35">1.13.0-alpha.35</h4>
+<ul>
+<li><code>auto_redirect</code>で事前マッチに対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><code>auto_redirect</code>でルーティングルールに基づき、接続ごとにsing-boxをバイパスできるようになりました。</p>
+<p>この機能のために新しいルールアクション<code>bypass</code>を導入しました。事前マッチでマッチすると、sing-boxをバイパスして直接接続します。</p>
+<p>この機能はLinuxで<code>auto_redirect</code>を有効にした場合に利用できます。</p>
+<p><a href="/ja/docs/configuration/shared/pre-match/">事前マッチ</a>と<a href="/ja/docs/configuration/route/rule_action/#bypass">ルールアクション</a>を参照してください。</p>
+<h4 id="1130-alpha34">1.13.0-alpha.34</h4>
+<ul>
+<li>Chrome Root Storeの証明書オプションを追加 <strong>1</strong></li>
+<li>ACME DNS-01チャレンジプロバイダに新しいオプションを追加 <strong>2</strong></li>
+<li>LinuxとWindowsでWi-Fiの状態の取得に対応 <strong>3</strong></li>
+<li>NaiveProxyを143.0.7499.109に更新</li>
+<li>quic-goをv0.58.0に更新</li>
+<li>Tailscaleをv1.92.4に更新</li>
+<li>Go 1.23のサポートを終了 <strong>4</strong></li>
+<li>Android 5.0のサポートを終了 <strong>5</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>証明書ストアの選択肢として<code>mozilla</code>に加え、<code>chrome</code>を追加しました。どちらのストアでも中国に拠点を置く認証局の証明書を除外します。</p>
+<p><a href="/ja/docs/configuration/certificate/#store">証明書</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/dns01_challenge/">DNS-01チャレンジ</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p>LinuxとWindowsでsing-boxがWi-Fiの状態を監視し、<code>wifi_ssid</code>と<code>wifi_bssid</code>に基づくルーティングルールを使用できるようになりました。</p>
+<p><a href="/ja/docs/configuration/shared/wifi-state/">Wi-Fiの状態</a>を参照してください。</p>
+<p><strong>4</strong>:</p>
+<p>メンテナンス上の理由により、sing-box 1.13.0のコンパイルにはGo 1.24以降が必要です。</p>
+<p><strong>5</strong>:</p>
+<p>メンテナンス上の理由により、Android 5.0のサポートはsing-box 1.13.0で終了します。このバージョンでも別途提供するレガシービルド（サフィックスは<code>-legacy-android-5</code>）でのみ対応します。</p>
+<p>TermuxにはAndroid 7.0以降が必要なため、スタンドアロンバイナリの最小対応バージョンをAndroid 6.0に引き上げました。</p>
+<h4 id="11214-1">1.12.14</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1130-alpha33">1.13.0-alpha.33</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1130-alpha32">1.13.0-alpha.32</h4>
+<ul>
+<li>NaiveProxyアウトバウンドの<code>certificate_public_key_sha256</code>オプションを削除 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>自己署名証明書を使用するとトラフィックの挙動が大きく変化し、トラフィック分析に耐えるというNaiveProxyの設計目的が損なわれます。この点とメンテナンスコストを考慮し、自己署名証明書の利用を簡単にするために設けた<code>certificate_public_key_sha256</code>のサポートを継続する理由はないと判断しました。</p>
+<h4 id="1130-alpha31">1.13.0-alpha.31</h4>
+<ul>
+<li>NaiveProxyアウトバウンドでQUICに対応 <strong>1</strong></li>
+<li>NaiveProxyにQUIC輻輳制御オプションを追加 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>NaiveProxyアウトバウンドでQUICに対応しました。</p>
+<p><a href="/ja/docs/configuration/outbound/naive/#quic">NaiveProxyアウトバウンド</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p>NaiveProxyのインバウンドとアウトバウンドで、BBRやBBRv2などのQUIC輻輳制御アルゴリズムを設定できるようになりました。</p>
+<p><a href="/ja/docs/configuration/inbound/naive/#quic_congestion_control">NaiveProxyインバウンド</a>と<a href="/ja/docs/configuration/outbound/naive/#quic_congestion_control">NaiveProxyアウトバウンド</a>を参照してください。</p>
+<h4 id="1130-alpha30">1.13.0-alpha.30</h4>
+<ul>
+<li>NaiveProxyアウトバウンドでECHに対応 <strong>1</strong></li>
+<li><code>tls.ech.query_server_name</code>オプションを追加 <strong>2</strong></li>
+<li>WindowsでのNaiveProxyアウトバウンドの不具合を修正 <strong>3</strong></li>
+<li>OpenAI Codex Multiplexerサービスを追加 <strong>4</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/outbound/naive/#tls">NaiveProxyアウトバウンド</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/tls/#query_server_name">TLS</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p>Windows版のリリースには毎回<code>libcronet.dll</code>が含まれます。このファイルは<code>sing-box.exe</code>と同じディレクトリ、または<code>PATH</code>に含まれるディレクトリに置いてください。</p>
+<p><strong>4</strong>:</p>
+<p><a href="/ja/docs/configuration/service/ocm/">OCM</a>を参照してください。</p>
+<h4 id="1130-alpha29">1.13.0-alpha.29</h4>
+<ul>
+<li>NaiveProxyアウトバウンドでUDP over TCPに対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/outbound/naive/#udp_over_tcp">NaiveProxyアウトバウンド</a>を参照してください。</p>
+<h4 id="1130-alpha28">1.13.0-alpha.28</h4>
+<ul>
+<li>NaiveProxyアウトバウンドを追加 <strong>1</strong></li>
+<li>ダイヤルフィールドに<code>disable_tcp_keep_alive</code>、<code>tcp_keep_alive</code>、<code>tcp_keep_alive_interval</code>のオプションを追加 <strong>2</strong></li>
+<li>TCPキープアライブを開始するまでのデフォルトの待ち時間を10分から5分に変更</li>
+<li>quic-goをv0.57.1に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Appleプラットフォーム、Android、Windows、および一部のLinuxアーキテクチャでのみ利用できます。</p>
+<p><a href="/ja/docs/configuration/outbound/naive/">NaiveProxyアウトバウンド</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/dial/#tcp_keep_alive">ダイヤルフィールド</a>を参照してください。</p>
+<ul>
+<li><strong>残念ながら、技術面以外の事情により、現在macOSクライアントのスタンドアロン版の公証を受けられません。システム拡張の動作には署名が必要なため、やむを得ず一時的にリリースを停止しています。</strong></li>
+</ul>
+<p><strong>App Storeでのリリースに関する問題を解決し、新しいスタンドアロンのデスクトップクライアントを公開する予定です。それまでは、Apple Developer Programに加入してソースコードからコンパイルする場合を除き、TestFlight版クライアントのみ利用できます。</strong></p>
+<h4 id="11213">1.12.13</h4>
+<ul>
+<li>Naiveインバウンドの不具合を修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>残念ながら、技術面以外の事情により、現在macOSクライアントのスタンドアロン版の公証を受けられません。システム拡張の動作には署名が必要なため、やむを得ず一時的にリリースを停止しています。</strong></p>
+<p><strong>App Storeでのリリースに関する問題を解決し、新しいスタンドアロンのデスクトップクライアントを公開する予定です。それまでは、Apple Developer Programに加入してソースコードからコンパイルする場合を除き、TestFlight版クライアントのみ利用できます。</strong></p>
+<h4 id="11212">1.12.12</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1130-alpha26">1.13.0-alpha.26</h4>
+<ul>
+<li>quic-goをv0.55.0に更新</li>
+<li>Hysteria2のメモリリークを修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="11211">1.12.11</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1130-alpha24">1.13.0-alpha.24</h4>
+<ul>
+<li>Claude Code Multiplexerサービスを追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>CCM（Claude Code Multiplexer）サービスでは、カスタムトークンを使ってローカルのClaude Codeサブスクリプションにリモートからアクセスできます。リモートクライアントでのOAuth認証が不要になります。</p>
+<p><a href="/ja/docs/configuration/service/ccm/">CCM</a>を参照してください。</p>
+<h4 id="1130-alpha23">1.13.0-alpha.23</h4>
+<ul>
+<li>MPTCPとの互換性の問題を修正 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>互換性の問題を解消するため、<code>auto_redirect</code>ではデフォルトでMPTCP接続を拒否するようになりました。新しい<code>exclude_mptcp</code>オプションで、sing-boxをバイパスするように変更できます。</p>
+<p><a href="/ja/docs/configuration/inbound/tun/#exclude_mptcp">TUN</a>を参照してください。</p>
+<h4 id="1130-alpha22">1.13.0-alpha.22</h4>
+<ul>
+<li>uTLSをv1.8.1に更新 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>この更新で、模倣したChromeのフィンガープリントが検出される可能性のある重大な問題を修正しました。詳しくは <a href="https://github.com/refraction-networking/utls/pull/375">https://github.com/refraction-networking/utls/pull/375</a> を参照してください。</p>
+<h4 id="11210">1.12.10</h4>
+<ul>
+<li>uTLSをv1.8.1に更新 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>この更新で、模倣したChromeのフィンガープリントが検出される可能性のある重大な問題を修正しました。詳しくは <a href="https://github.com/refraction-networking/utls/pull/375">https://github.com/refraction-networking/utls/pull/375</a> を参照してください。</p>
+<h4 id="1130-alpha21">1.13.0-alpha.21</h4>
+<ul>
+<li>クライアントオプションでmTLSへの対応が欠けていた問題を修正 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><a href="/ja/docs/configuration/shared/tls/">TLS</a>を参照してください。</p>
+<h4 id="1129">1.12.9</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1130-alpha16">1.13.0-alpha.16</h4>
+<ul>
+<li>TLSオプションに楕円曲線の優先順位、公開鍵のSHA256によるピンニング、mTLSを追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><a href="/ja/docs/configuration/shared/tls/">TLS</a>を参照してください。</p>
+<h4 id="1130-alpha15">1.13.0-alpha.15</h4>
+<ul>
+<li>quic-goをv0.54.0に更新</li>
+<li>gVisorをv20250811に更新</li>
+<li>Tailscaleをv1.86.5に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1128">1.12.8</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1130-alpha11">1.13.0-alpha.11</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1125">1.12.5</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1130-alpha10">1.13.0-alpha.10</h4>
+<ul>
+<li>kTLSのサポートを改善 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>kTLSがuTLS以外のカスタムTLS実装にも対応しました。</p>
+<h4 id="1124">1.12.4</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1123">1.12.3</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1122">1.12.2</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1121">1.12.1</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1120">1.12.0</h4>
+<ul>
+<li>DNSサーバをリファクタリング <strong>1</strong></li>
+<li>ドメインリゾルバのオプションを追加 <strong>2</strong></li>
+<li>ルーティングオプションとアウトバウンドTLSオプションでTLSのフラグメント化とレコードのフラグメント化に対応 <strong>3</strong></li>
+<li>証明書オプションを追加 <strong>4</strong></li>
+<li>TailscaleエンドポイントとDNSサーバを追加 <strong>5</strong></li>
+<li>Go 1.22のサポートを終了 <strong>6</strong></li>
+<li>AnyTLSプロトコルを追加 <strong>7</strong></li>
+<li>標準ライブラリのECH実装に移行 <strong>8</strong></li>
+<li>NTPスニッファーを追加 <strong>9</strong></li>
+<li>ShadowTLSインバウンドでワイルドカードSNIに対応 <strong>10</strong></li>
+<li><code>auto_redirect</code>を改善 <strong>11</strong></li>
+<li>リスナーに制御オプションを追加 <strong>12</strong></li>
+<li>DERPサービスを追加 <strong>13</strong></li>
+<li>ResolvedサービスとDNSサーバを追加 <strong>14</strong></li>
+<li>SSM APIサービスを追加 <strong>15</strong></li>
+<li>TUNでループバックアドレスに対応 <strong>16</strong></li>
+<li>AppleプラットフォームでTUNのパフォーマンスを向上 <strong>17</strong></li>
+<li>quic-goをv0.52.0に更新</li>
+<li>gVisorを20250319.0に更新</li>
+<li>各ストアでのGUIクライアントの配信状況を更新 <strong>18</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>パフォーマンスとスケーラビリティを向上させるため、DNSサーバをリファクタリングしました。</p>
+<p><a href="/ja/docs/configuration/dns/server/">DNSサーバ</a>を参照してください。</p>
+<p>移行方法については、<a href="/ja/docs/migration/#%E6%96%B0%E3%81%97%E3%81%84dns%E3%82%B5%E3%83%BC%E3%83%90%E5%BD%A2%E5%BC%8F%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">新しいDNSサーバ形式への移行</a>を参照してください。</p>
+<p>旧形式のサポートはsing-box 1.14.0で終了します。</p>
+<p><strong>2</strong>:</p>
+<p>従来の<code>outbound</code> DNSルールは非推奨となりました。新しい<code>domain_resolver</code>オプションに置き換えることができます。</p>
+<p><a href="/ja/docs/configuration/shared/dial/#domain_resolver">ダイヤルフィールド</a>と<a href="/ja/docs/configuration/route/#default_domain_resolver">ルーティング</a>を参照してください。</p>
+<p>移行方法については、<a href="/ja/docs/migration/#outbound-dns%E3%83%AB%E3%83%BC%E3%83%AB%E9%A0%85%E7%9B%AE%E3%81%8B%E3%82%89%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%BE%E3%83%AB%E3%83%90%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">outbound DNSルール項目からドメインリゾルバへの移行</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p><a href="/ja/docs/configuration/route/rule_action/#tls_fragment">ルーティングアクション</a>と<a href="/ja/docs/configuration/shared/tls/">TLS</a>を参照してください。</p>
+<p><strong>4</strong>:</p>
+<p>新しい証明書オプションで、デフォルトで信頼するX509 CA証明書のリストを管理できるようになりました。</p>
+<p>システムの証明書リストについて、GoがAndroidの信頼済み証明書を正しく読み込めない問題を修正しました。</p>
+<p>代わりにMozilla Included Listを使用したり、信頼する証明書を自分で追加したりすることもできます。</p>
+<p><a href="/ja/docs/configuration/certificate/">証明書</a>を参照してください。</p>
+<p><strong>5</strong>:</p>
+<p><a href="/ja/docs/configuration/endpoint/tailscale/">Tailscale</a>を参照してください。</p>
+<p><strong>6</strong>:</p>
+<p>メンテナンス上の理由により、sing-box 1.12.0のコンパイルにはGo 1.23以降が必要です。</p>
+<p>Windows 7向けのレガシーバイナリは、Go 1.23と<a href="https://github.com/MetaCubeX/go">MetaCubeX/go</a>のパッチを使って引き続きビルドします。</p>
+<p><strong>7</strong>:</p>
+<p>新しいAnyTLSプロトコルは、TLSプロキシ特有のトラフィックの特徴を軽減できるとうたっており、新しい多重化方式を採用しています。</p>
+<p><a href="/ja/docs/configuration/inbound/anytls/">AnyTLSインバウンド</a>と<a href="/ja/docs/configuration/outbound/anytls/">AnyTLSアウトバウンド</a>を参照してください。</p>
+<p><strong>8</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/tls/">TLS</a>を参照してください。</p>
+<p>ビルドタグ<code>with_ech</code>は不要になったため削除しました。</p>
+<p><strong>9</strong>:</p>
+<p><a href="/ja/docs/configuration/route/sniff/">プロトコルスニッフィング</a>を参照してください。</p>
+<p><strong>10</strong>:</p>
+<p><a href="/ja/docs/configuration/inbound/shadowtls/#wildcard_sni">ShadowTLS</a>を参照してください。</p>
+<p><strong>11</strong>:</p>
+<p><code>auto_redirect</code>でTUNとDockerブリッジネットワーク間の互換性の問題を解消しました。<a href="/ja/docs/configuration/inbound/tun/#auto_redirect">TUN</a>を参照してください。</p>
+<p><strong>12</strong>:</p>
+<p>リッスンフィールドで<code>bind_interface</code>、<code>routing_mark</code>、<code>reuse_addr</code>を設定できるようになりました。</p>
+<p><a href="/ja/docs/configuration/shared/listen/">リッスンフィールド</a>を参照してください。</p>
+<p><strong>13</strong>:</p>
+<p>DERPサービスは<a href="https://pkg.go.dev/tailscale.com/cmd/derper">derper</a>と同様のTailscale DERPサーバです。</p>
+<p><a href="/ja/docs/configuration/service/derp/">DERPサービス</a>を参照してください。</p>
+<p><strong>14</strong>:</p>
+<p>Resolvedサービスは、ほかのプログラム（NetworkManagerなど）からDNS設定を受け取り、DNS名前解決を提供するためにsystemd-resolvedのD-Busサービスを模倣します。</p>
+<p><a href="/ja/docs/configuration/service/resolved/">Resolvedサービス</a>と<a href="/ja/docs/configuration/dns/server/resolved/">Resolved DNSサーバ</a>を参照してください。</p>
+<p><strong>15</strong>:</p>
+<p>SSM APIサービスはShadowsocksサーバを管理するためのRESTful APIサーバです。</p>
+<p><a href="/ja/docs/configuration/service/ssm-api/">SSM APIサービス</a>を参照してください。</p>
+<p><strong>16</strong>:</p>
+<p>TUNにSideStoreのStosVPNを実装しました。</p>
+<p><a href="/ja/docs/configuration/inbound/tun/#loopback_address">TUN</a>を参照してください。</p>
+<p><strong>17</strong>:</p>
+<p>AppleプラットフォームでTUNインバウンドのパフォーマンスを大幅に向上させました。特にgVisorスタックでの改善が顕著です。</p>
+<p>以下はM4搭載MacBook Proで<a href="https://github.com/SagerNet/sing-box/blob/dev-next/cmd/internal/tun_bench/main.go">tun_bench</a>を使って測定した結果です。</p>
+<table>
+<thead>
+<tr><th>バージョン</th><th>スタック</th><th>MTU</th><th>アップロード</th><th>ダウンロード</th></tr>
+</thead>
+<tbody>
+<tr><td>1.11.15</td><td>gvisor</td><td>1500</td><td>852M</td><td>2.57G</td></tr>
+<tr><td>1.12.0-rc.4</td><td>gvisor</td><td>1500</td><td>2.90G</td><td>4.68G</td></tr>
+<tr><td>1.11.15</td><td>gvisor</td><td>4064</td><td>2.31G</td><td>6.34G</td></tr>
+<tr><td>1.12.0-rc.4</td><td>gvisor</td><td>4064</td><td>7.54G</td><td>12.2G</td></tr>
+<tr><td>1.11.15</td><td>gvisor</td><td>65535</td><td>27.6G</td><td>18.1G</td></tr>
+<tr><td>1.12.0-rc.4</td><td>gvisor</td><td>65535</td><td>39.8G</td><td>34.7G</td></tr>
+<tr><td>1.11.15</td><td>system</td><td>1500</td><td>664M</td><td>706M</td></tr>
+<tr><td>1.12.0-rc.4</td><td>system</td><td>1500</td><td>2.44G</td><td>2.51G</td></tr>
+<tr><td>1.11.15</td><td>system</td><td>4064</td><td>1.88G</td><td>1.94G</td></tr>
+<tr><td>1.12.0-rc.4</td><td>system</td><td>4064</td><td>6.45G</td><td>6.27G</td></tr>
+<tr><td>1.11.15</td><td>system</td><td>65535</td><td>26.2G</td><td>17.4G</td></tr>
+<tr><td>1.12.0-rc.4</td><td>system</td><td>65535</td><td>17.6G</td><td>21.0G</td></tr>
+</tbody>
+</table>
+<p><strong>18</strong>:</p>
+<p>App StoreとPlayストアでsing-boxアプリを更新できない問題が続いています。アプリを書き直して再提出するまでは復旧の見込みがありません。このため、今回のリリースを最後に、新しい情報がない限りこのお知らせは掲載しません。</p>
+<h3 id="11115">1.11.15</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>審査担当者が規約違反と誤認したため、一時的にApp Storeでsing-boxアプリを更新できなくなっています（TestFlightユーザへの影響はありません）。</em></p>
+<h4 id="1120-beta32">1.12.0-beta.32</h4>
+<ul>
+<li>AppleプラットフォームでTUNのパフォーマンスを向上 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>AppleプラットフォームでTUNインバウンドのパフォーマンスを大幅に向上させました。特にgVisorスタックでの改善が顕著です。</p>
+<h3 id="11114">1.11.14</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>審査担当者が規約違反と誤認したため、一時的にApp Storeでsing-boxアプリを更新できなくなっています（TestFlightユーザへの影響はありません）。</em></p>
+<h4 id="1120-beta24">1.12.0-beta.24</h4>
+<ul>
+<li><code>tls_fragment</code>と<code>tls_record_fragment</code>の同時有効化に対応 <strong>1</strong></li>
+<li>TLSクライアント設定にもフラグメント化オプションを追加 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>デバッグ専用です。レコードのフラグメント化が機能する場合は無効にすることをお勧めします。</p>
+<p><a href="/ja/docs/configuration/route/rule_action/#tls_fragment">ルーティングアクション</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/tls/">TLS</a>を参照してください。</p>
+<h4 id="1120-beta23">1.12.0-beta.23</h4>
+<ul>
+<li>TUNでループバックアドレスに対応 <strong>1</strong></li>
+<li>ssm-apiでキャッシュに対応 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>TUNにSideStoreのStosVPNを実装しました。</p>
+<p><a href="/ja/docs/configuration/inbound/tun/#loopback_address">TUN</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/ja/docs/configuration/service/ssm-api/#cache_path">SSM APIサービス</a>を参照してください。</p>
+<h4 id="1120-beta21">1.12.0-beta.21</h4>
+<ul>
+<li>DERPサービスで<code>home</code>オプションが欠けていた問題を修正 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>derperの<code>-home</code>フラグと同様に、DERPホームページの表示内容を選択できるようになりました。</p>
+<p><a href="/ja/docs/configuration/service/derp/#home">DERP</a>を参照してください。</p>
+<h3 id="11113">1.11.13</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>審査担当者が規約違反と誤認したため、一時的にApp Storeでsing-boxアプリを更新できなくなっています（TestFlightユーザへの影響はありません）。</em></p>
+<h4 id="1120-beta17">1.12.0-beta.17</h4>
+<ul>
+<li>quic-goをv0.52.0に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1120-beta15">1.12.0-beta.15</h4>
+<ul>
+<li>DERPサービスを追加 <strong>1</strong></li>
+<li>ResolvedサービスとDNSサーバを追加 <strong>2</strong></li>
+<li>SSM APIサービスを追加 <strong>3</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>DERPサービスは<a href="https://pkg.go.dev/tailscale.com/cmd/derper">derper</a>と同様のTailscale DERPサーバです。</p>
+<p><a href="/ja/docs/configuration/service/derp/">DERPサービス</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p>Resolvedサービスは、ほかのプログラム（NetworkManagerなど）からDNS設定を受け取り、DNS名前解決を提供するためにsystemd-resolvedのD-Busサービスを模倣します。</p>
+<p><a href="/ja/docs/configuration/service/resolved/">Resolvedサービス</a>と<a href="/ja/docs/configuration/dns/server/resolved/">Resolved DNSサーバ</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p>SSM APIサービスはShadowsocksサーバを管理するためのRESTful APIサーバです。</p>
+<p><a href="/ja/docs/configuration/service/ssm-api/">SSM APIサービス</a>を参照してください。</p>
+<h3 id="11111">1.11.11</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>審査担当者が規約違反と誤認したため、一時的にApp Storeでsing-boxアプリを更新できなくなっています（TestFlightユーザへの影響はありません）。</em></p>
+<h4 id="1120-beta13">1.12.0-beta.13</h4>
+<ul>
+<li>TLSレコードのフラグメント化用ルーティングオプションを追加 <strong>1</strong></li>
+<li>Tailscaleで欠けていた<code>accept_routes</code>オプションを追加 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/route/rule_action/#tls_record_fragment">ルーティングアクション</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/ja/docs/configuration/endpoint/tailscale/#accept_routes">Tailscale</a>を参照してください。</p>
+<h4 id="1120-beta10">1.12.0-beta.10</h4>
+<ul>
+<li>リスナーに制御オプションを追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>リッスンフィールドで<code>bind_interface</code>、<code>routing_mark</code>、<code>reuse_addr</code>を設定できるようになりました。</p>
+<p><a href="/ja/docs/configuration/shared/listen/">リッスンフィールド</a>を参照してください。</p>
+<h3 id="11110">1.11.10</h3>
+<ul>
+<li><code>block</code>アウトバウンドの非推奨指定を撤回 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>セレクタで使える<code>block</code>アウトバウンドの代替手段がまだないため、代替手段を提供できるようになるまで<code>block</code>アウトバウンドの非推奨指定を撤回することにしました。</p>
+<p><em>審査担当者が規約違反と誤認したため、一時的にApp Storeでsing-boxアプリを更新できなくなっています（TestFlightユーザへの影響はありません）。</em></p>
+<h4 id="1120-beta9">1.12.0-beta.9</h4>
+<ul>
+<li>quic-goをv0.51.0に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h3 id="1119">1.11.9</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>審査担当者が規約違反と誤認したため、一時的にApp Storeでsing-boxアプリを更新できなくなっています（TestFlightユーザへの影響はありません）。</em></p>
+<h4 id="1120-beta5">1.12.0-beta.5</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h3 id="1118">1.11.8</h3>
+<ul>
+<li><code>auto_redirect</code>を改善 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><code>auto_redirect</code>でTUNとDockerブリッジネットワーク間の互換性の問題を解消しました。<a href="/ja/docs/configuration/inbound/tun/#auto_redirect">TUN</a>を参照してください。</p>
+<p><em>審査担当者が規約違反と誤認したため、一時的にApp Storeでsing-boxアプリを更新できなくなっています（TestFlightユーザへの影響はありません）。</em></p>
+<h4 id="1120-beta3">1.12.0-beta.3</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h3 id="1117">1.11.7</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>審査担当者が規約違反と誤認したため、一時的にApp Storeでsing-boxアプリを更新できなくなっています（TestFlightユーザへの影響はありません）。</em></p>
+<h4 id="1120-beta1">1.12.0-beta.1</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><code>auto_redirect</code>でTUNとDockerブリッジネットワーク間の互換性の問題を解消しました。<a href="/ja/docs/configuration/inbound/tun/#auto_redirect">TUN</a>を参照してください。</p>
+<h3 id="1116">1.11.6</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>審査担当者が規約違反と誤認したため、一時的にApp Storeでsing-boxアプリを更新できなくなっています（TestFlightユーザへの影響はありません）。</em></p>
+<h4 id="1120-alpha19">1.12.0-alpha.19</h4>
+<ul>
+<li>gVisorを20250319.0に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1120-alpha18">1.12.0-alpha.18</h4>
+<ul>
+<li>ShadowTLSインバウンドでワイルドカードSNIに対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/inbound/shadowtls/#wildcard_sni">ShadowTLS</a>を参照してください。</p>
+<h4 id="1120-alpha17">1.12.0-alpha.17</h4>
+<ul>
+<li>NTPスニッファーを追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/route/sniff/">プロトコルスニッフィング</a>を参照してください。</p>
+<h4 id="1120-alpha16">1.12.0-alpha.16</h4>
+<ul>
+<li><code>domain_resolver</code>の動作を更新 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>DNSサーバを1つだけ設定している場合は、<code>route.default_domain_resolver</code>または<code>outbound.domain_resolver</code>の指定を省略できるようになりました。</p>
+<p><a href="/ja/docs/configuration/shared/dial/#domain_resolver">ダイヤルフィールド</a>を参照してください。</p>
+<h3 id="1115">1.11.5</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>審査担当者が規約違反と誤認したため、一時的にApp Storeでsing-boxアプリを更新できなくなっています（TestFlightユーザへの影響はありません）。</em></p>
+<h4 id="1120-alpha13">1.12.0-alpha.13</h4>
+<ul>
+<li><code>predefined</code> DNSサーバをDNSルールアクションに移行 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/dns/rule_action/#predefined">DNSルールアクション</a>を参照してください。</p>
+<h3 id="1114">1.11.4</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1120-alpha11">1.12.0-alpha.11</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1120-alpha10">1.12.0-alpha.10</h4>
+<ul>
+<li>AnyTLSプロトコルを追加 <strong>1</strong></li>
+<li><code>resolve</code>ルーティングアクションを改善 <strong>2</strong></li>
+<li>標準ライブラリのECH実装に移行 <strong>3</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新しいAnyTLSプロトコルは、TLSプロキシ特有のトラフィックの特徴を軽減できるとうたっており、新しい多重化方式を採用しています。</p>
+<p><a href="/ja/docs/configuration/inbound/anytls/">AnyTLSインバウンド</a>と<a href="/ja/docs/configuration/outbound/anytls/">AnyTLSアウトバウンド</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p><code>resolve</code>ルーティングアクションで、DNSルーティングアクションと同様に<code>disable_cache</code>などのオプションを指定できるようになりました。<a href="/ja/docs/configuration/route/rule_action/">ルーティングアクション</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/tls/">TLS</a>を参照してください。</p>
+<p>ビルドタグ<code>with_ech</code>は不要になったため削除しました。</p>
+<h4 id="1120-alpha7">1.12.0-alpha.7</h4>
+<ul>
+<li>Tailscale DNSサーバを追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/dns/server/tailscale/">Tailscale</a>を参照してください。</p>
+<h4 id="1120-alpha6">1.12.0-alpha.6</h4>
+<ul>
+<li>Tailscaleエンドポイントを追加 <strong>1</strong></li>
+<li>Go 1.22のサポートを終了 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/endpoint/tailscale/">Tailscale</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p>メンテナンス上の理由により、sing-box 1.12.0のコンパイルにはGo 1.23以降が必要です。</p>
+<p>Windows 7向けのレガシーバイナリは、Go 1.23と<a href="https://github.com/MetaCubeX/go">MetaCubeX/go</a>のパッチを使って引き続きビルドします。</p>
+<h3 id="1113">1.11.3</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>継続的インテグレーションの不具合により誤ったバイナリが公開されたため、このバージョンで1.11.2を置き換えます。</em></p>
+<h4 id="1120-alpha5">1.12.0-alpha.5</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h3 id="1111">1.11.1</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1120-alpha2">1.12.0-alpha.2</h4>
+<ul>
+<li>quic-goをv0.49.0に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1120-alpha1">1.12.0-alpha.1</h4>
+<ul>
+<li>DNSサーバをリファクタリング <strong>1</strong></li>
+<li>ドメインリゾルバのオプションを追加 <strong>2</strong></li>
+<li>TLSフラグメント化用ルーティングオプションを追加 <strong>3</strong></li>
+<li>証明書オプションを追加 <strong>4</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>パフォーマンスとスケーラビリティを向上させるため、DNSサーバをリファクタリングしました。</p>
+<p><a href="/ja/docs/configuration/dns/server/">DNSサーバ</a>を参照してください。</p>
+<p>移行方法については、<a href="/ja/docs/migration/#%E6%96%B0%E3%81%97%E3%81%84dns%E3%82%B5%E3%83%BC%E3%83%90%E5%BD%A2%E5%BC%8F%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">新しいDNSサーバ形式への移行</a>を参照してください。</p>
+<p>旧形式のサポートはsing-box 1.14.0で終了します。</p>
+<p><strong>2</strong>:</p>
+<p>従来の<code>outbound</code> DNSルールは非推奨となりました。新しい<code>domain_resolver</code>オプションに置き換えることができます。</p>
+<p><a href="/ja/docs/configuration/shared/dial/#domain_resolver">ダイヤルフィールド</a>と<a href="/ja/docs/configuration/route/#default_domain_resolver">ルーティング</a>を参照してください。</p>
+<p>移行方法については、<a href="/ja/docs/migration/#outbound-dns%E3%83%AB%E3%83%BC%E3%83%AB%E9%A0%85%E7%9B%AE%E3%81%8B%E3%82%89%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%BE%E3%83%AB%E3%83%90%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">outbound DNSルール項目からドメインリゾルバへの移行</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p>新しいTLSフラグメント化用ルーティングオプションで、TLSハンドシェイクを分割してファイアウォールを回避できます。</p>
+<p>この機能は <strong>平文パケットのマッチング</strong> に基づく単純なファイアウォールを回避するためのものです。実際の検閲回避には使用しないでください。</p>
+<p>パフォーマンスを重視した設計ではないため、すべての接続への適用は避け、ブロックされていることが分かっているサーバ名にのみ適用してください。</p>
+<p><a href="/ja/docs/configuration/route/rule_action/#tls_fragment">ルーティングアクション</a>を参照してください。</p>
+<p><strong>4</strong>:</p>
+<p>新しい証明書オプションで、デフォルトで信頼するX509 CA証明書のリストを管理できるようになりました。</p>
+<p>システムの証明書リストについて、GoがAndroidの信頼済み証明書を正しく読み込めない問題を修正しました。</p>
+<p>代わりにMozilla Included Listを使用したり、信頼する証明書を自分で追加したりすることもできます。</p>
+<p><a href="/ja/docs/configuration/certificate/">証明書</a>を参照してください。</p>
+<h3 id="1110">1.11.0</h3>
+<p>1.10以降の主な変更点</p>
+<ul>
+<li>ルールアクションを導入 <strong>1</strong></li>
+<li>TUNの互換性を改善 <strong>3</strong></li>
+<li>ルーティングオプションをルーティングアクションに統合 <strong>4</strong></li>
+<li>ルール項目<code>network_type</code>、<code>network_is_expensive</code>、<code>network_is_constrainted</code>を追加 <strong>5</strong></li>
+<li>複数ネットワークを使ったダイヤルに対応 <strong>6</strong></li>
+<li>DNSオプション<code>cache_capacity</code>を追加 <strong>7</strong></li>
+<li>ルーティングオプション<code>override_address</code>と<code>override_port</code>を追加 <strong>8</strong></li>
+<li>WireGuardアウトバウンドをエンドポイントにアップグレード <strong>9</strong></li>
+<li>WireGuardでUDP GSOに対応</li>
+<li>GSOを動的に調整 <strong>10</strong></li>
+<li>UDPタイムアウトのルーティングオプションを追加 <strong>11</strong></li>
+<li>Hysteria2のマスカレードオプションを拡充 <strong>12</strong></li>
+<li><code>rule-set merge</code>コマンドを追加</li>
+<li>Hysteria2でポートホッピングに対応 <strong>13</strong></li>
+<li>Hysteria2の<code>ignore_client_bandwidth</code>の動作を更新 <strong>14</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新しいルールアクションは従来のインバウンドフィールドと特殊アウトバウンドフィールドに代わるもので、事前マッチ <strong>2</strong> にも使用できます。</p>
+<p><a href="/ja/docs/configuration/route/rule/">ルール</a>、<a href="/ja/docs/configuration/route/rule_action/">ルールアクション</a>、<a href="/ja/docs/configuration/dns/rule/">DNSルール</a>、<a href="/ja/docs/configuration/dns/rule_action/">DNSルールアクション</a>を参照してください。</p>
+<p>移行方法については、<a href="/ja/docs/migration/#%E5%BE%93%E6%9D%A5%E3%81%AE%E7%89%B9%E6%AE%8A%E3%82%A2%E3%82%A6%E3%83%88%E3%83%90%E3%82%A6%E3%83%B3%E3%83%89%E3%81%8B%E3%82%89%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">従来の特殊アウトバウンドからルールアクションへの移行</a>、<a href="/ja/docs/migration/#%E5%BE%93%E6%9D%A5%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%90%E3%82%A6%E3%83%B3%E3%83%89%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%8B%E3%82%89%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">従来のインバウンドフィールドからルールアクションへの移行</a>、<a href="https://github.com/SagerNet/sing-box/blob/05ea0ca00effea4a8e58acdc6c239e153218acfe/docs/migration.md#migrate-legacy-dns-route-options-to-rule-actions">従来のDNSルーティングオプションからルールアクションへの移行</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p>Surgeの事前マッチと同様の機能です。</p>
+<p>具体的には、新しいルールアクションで接続の確立前にTCP RST（TCP接続の場合）またはICMPポート到達不能（UDPパケットの場合）を返して接続を拒否できるようになり、TUNの互換性が向上します。</p>
+<p><a href="/ja/docs/configuration/route/rule_action/">ルールアクション</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p><code>gvisor</code>のTUNスタックを有効にすると、リクエストがルーティングを通過しても、アウトバウンド接続の確立に失敗した場合は接続を確立せずにTCP RSTを返します。</p>
+<p><strong>4</strong>:</p>
+<p>DNSルーティングアクションのルーティングオプションは非推奨ではなくなりました。<a href="/ja/docs/configuration/dns/rule_action/">DNSルーティングアクション</a>を参照してください。</p>
+<p>また、ルーティングアクションでも<code>udp_disable_domain_unmapping</code>と<code>udp_connect</code>を設定できるようになりました。<a href="/ja/docs/configuration/route/rule_action/">ルーティングアクション</a>を参照してください。</p>
+<p><strong>5</strong>:</p>
+<p>GUIクライアントでは、新しいルーティングルール項目で、ネットワークタイプ（Wi-Fi、モバイル通信など）、従量課金の有無、省データモードの有効/無効をマッチング条件に指定できます。</p>
+<p><a href="/ja/docs/configuration/route/rule/">ルーティングルール</a>、<a href="/ja/docs/configuration/dns/rule/">DNSルーティングルール</a>、<a href="/ja/docs/configuration/rule-set/headless-rule/">ヘッドレスルール</a>を参照してください。</p>
+<p><strong>6</strong>:</p>
+<p>Surgeの戦略と同様の機能です。</p>
+<p>新しいオプションで、複数のネットワークインターフェイスを使った接続、特定の種類のインターフェイスの優先使用または限定使用、ほかのインターフェイスにフォールバックするまでのタイムアウトを設定できます。</p>
+<p><a href="/ja/docs/configuration/shared/dial/#network_strategy">ダイヤルフィールド</a>、<a href="/ja/docs/configuration/route/rule_action/#network_strategy">ルールアクション</a>、<a href="/ja/docs/configuration/route/#default_network_strategy">ルーティング</a>を参照してください。</p>
+<p><strong>7</strong>:</p>
+<p><a href="/ja/docs/configuration/dns/#cache_capacity">DNS</a>を参照してください。</p>
+<p><strong>8</strong>:</p>
+<p><a href="/ja/docs/configuration/route/rule_action/#override_address">ルールアクション</a>と<a href="/ja/docs/migration/#%E5%AE%9B%E5%85%88%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%89%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%8B%E3%82%89%E3%83%AB%E3%83%BC%E3%83%88%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">宛先の上書きフィールドからルーティングオプションへの移行</a>を参照してください。</p>
+<p><strong>9</strong>:</p>
+<p>新しいWireGuardエンドポイントではインバウンドとアウトバウンドの機能を統合しました。従来のアウトバウンドはsing-box 1.13.0で削除される予定です。</p>
+<p><a href="/ja/docs/configuration/endpoint/">エンドポイント</a>、<a href="/ja/docs/configuration/endpoint/wireguard/">WireGuardエンドポイント</a>、<a href="/ja/docs/migration/#wireguard%E3%82%A2%E3%82%A6%E3%83%88%E3%83%90%E3%82%A6%E3%83%B3%E3%83%89%E3%81%8B%E3%82%89%E3%82%A8%E3%83%B3%E3%83%89%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">WireGuardアウトバウンドフィールドからルーティングオプションへの移行</a>を参照してください。</p>
+<p><strong>10</strong>:</p>
+<p>WireGuardアウトバウンドとエンドポイントでは、GSOが利用可能な場合に自動で有効になります。<a href="/ja/docs/configuration/outbound/wireguard/#gso">WireGuardアウトバウンド</a>を参照してください。</p>
+<p>TUNではGSOを削除しました。<a href="/ja/docs/deprecated/#tun%E3%81%AEgso%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3">非推奨機能一覧</a>を参照してください。</p>
+<p><strong>11</strong>:</p>
+<p><a href="/ja/docs/configuration/route/rule_action/#udp_timeout">ルールアクション</a>を参照してください。</p>
+<p><strong>12</strong>:</p>
+<p><a href="/ja/docs/configuration/inbound/hysteria2/#masquerade">Hysteria2</a>を参照してください。</p>
+<p><strong>13</strong>:</p>
+<p><a href="/ja/docs/configuration/outbound/hysteria2/">Hysteria2</a>を参照してください。</p>
+<p><strong>14</strong>:</p>
+<p><code>up_mbps</code>と<code>down_mbps</code>を設定した場合、<code>ignore_client_bandwidth</code>はクライアントによるBBR輻輳制御の使用を禁止するオプションとして機能します。</p>
+<h3 id="1107">1.10.7</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1110-beta20">1.11.0-beta.20</h4>
+<ul>
+<li>Hysteria2の<code>ignore_client_bandwidth</code>の動作を更新 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><code>up_mbps</code>と<code>down_mbps</code>を設定した場合、<code>ignore_client_bandwidth</code>はクライアントによるBBR輻輳制御の使用を禁止するオプションとして機能します。</p>
+<p><a href="/ja/docs/configuration/inbound/hysteria2/#ignore_client_bandwidth">Hysteria2</a>を参照してください。</p>
+<h4 id="1110-beta17">1.11.0-beta.17</h4>
+<ul>
+<li>Hysteria2でポートホッピングに対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/outbound/hysteria2/">Hysteria2</a>を参照してください。</p>
+<h4 id="1110-beta14">1.11.0-beta.14</h4>
+<ul>
+<li>ルートに対象または除外アドレスセットを追加できるように変更 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><code>auto_redirect</code>が無効な場合は、<code>route[_exclude]_address_set</code>を直接TUNのルートに追加します（<code>route[_exclude]_address</code>と同等）。</p>
+<p>AndroidのVpnServiceは大量のルートを処理できないため（DeadSystemException）、<strong>AndroidのGUIクライアントでは機能しません</strong>。それ以外のすべてのコマンドラインクライアントとAppleプラットフォームでは正常に動作します。</p>
+<p><a href="/ja/docs/configuration/inbound/tun/#route_address_set">route_address_set</a>と<a href="/ja/docs/configuration/inbound/tun/#route_exclude_address_set">route_exclude_address_set</a>を参照してください。</p>
+<h4 id="1110-beta12">1.11.0-beta.12</h4>
+<ul>
+<li><code>rule-set merge</code>コマンドを追加</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1110-beta3">1.11.0-beta.3</h4>
+<ul>
+<li>Hysteria2のマスカレードオプションを拡充 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/inbound/hysteria2/#masquerade">Hysteria2</a>を参照してください。</p>
+<h4 id="1110-alpha25">1.11.0-alpha.25</h4>
+<ul>
+<li>quic-goをv0.48.2に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1110-alpha22">1.11.0-alpha.22</h4>
+<ul>
+<li>UDPタイムアウトのルーティングオプションを追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/route/rule_action/#udp_timeout">ルールアクション</a>を参照してください。</p>
+<h4 id="1110-alpha20">1.11.0-alpha.20</h4>
+<ul>
+<li>WireGuardでUDP GSOに対応</li>
+<li>GSOを動的に調整 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>WireGuardアウトバウンドとエンドポイントでは、GSOが利用可能な場合に自動で有効になります。<a href="/ja/docs/configuration/outbound/wireguard/#gso">WireGuardアウトバウンド</a>を参照してください。</p>
+<p>TUNではGSOを削除しました。<a href="/ja/docs/deprecated/#tun%E3%81%AEgso%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3">非推奨機能一覧</a>を参照してください。</p>
+<h4 id="1110-alpha19">1.11.0-alpha.19</h4>
+<ul>
+<li>WireGuardアウトバウンドをエンドポイントにアップグレード <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新しいWireGuardエンドポイントではインバウンドとアウトバウンドの機能を統合しました。従来のアウトバウンドはsing-box 1.13.0で削除される予定です。</p>
+<p><a href="/ja/docs/configuration/endpoint/">エンドポイント</a>、<a href="/ja/docs/configuration/endpoint/wireguard/">WireGuardエンドポイント</a>、<a href="/ja/docs/migration/#wireguard%E3%82%A2%E3%82%A6%E3%83%88%E3%83%90%E3%82%A6%E3%83%B3%E3%83%89%E3%81%8B%E3%82%89%E3%82%A8%E3%83%B3%E3%83%89%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">WireGuardアウトバウンドフィールドからルーティングオプションへの移行</a>を参照してください。</p>
+<h3 id="1102">1.10.2</h3>
+<ul>
+<li>非推奨の警告を追加</li>
+<li>HTTP/mixedインバウンドでWebSocket接続をプロキシする際の不具合を修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1110-alpha18">1.11.0-alpha.18</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1110-alpha16">1.11.0-alpha.16</h4>
+<ul>
+<li>DNSオプション<code>cache_capacity</code>を追加 <strong>1</strong></li>
+<li>ルーティングオプション<code>override_address</code>と<code>override_port</code>を追加 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/dns/#cache_capacity">DNS</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/ja/docs/configuration/route/rule_action/#override_address">ルールアクション</a>と<a href="/ja/docs/migration/#%E5%AE%9B%E5%85%88%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%89%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%8B%E3%82%89%E3%83%AB%E3%83%BC%E3%83%88%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">宛先の上書きフィールドからルーティングオプションへの移行</a>を参照してください。</p>
+<h4 id="1110-alpha15">1.11.0-alpha.15</h4>
+<ul>
+<li>複数ネットワークを使ったダイヤルを改善 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新しいオプションでネットワーク戦略を柔軟に設定できます。</p>
+<p><a href="/ja/docs/configuration/shared/dial/#network_strategy">ダイヤルフィールド</a>、<a href="/ja/docs/configuration/route/rule_action/#network_strategy">ルールアクション</a>、<a href="/ja/docs/configuration/route/#default_network_strategy">ルーティング</a>を参照してください。</p>
+<h4 id="1110-alpha14">1.11.0-alpha.14</h4>
+<ul>
+<li>複数ネットワークを使ったダイヤルに対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Surgeの戦略と同様の機能です。</p>
+<p>新しいオプションで、複数のネットワークインターフェイスを使った接続、特定の種類のインターフェイスの優先使用または限定使用、ほかのインターフェイスにフォールバックするまでのタイムアウトを設定できます。</p>
+<p><a href="/ja/docs/configuration/shared/dial/#network_strategy">ダイヤルフィールド</a>、<a href="/ja/docs/configuration/route/rule_action/#network_strategy">ルールアクション</a>、<a href="/ja/docs/configuration/route/#default_network_strategy">ルーティング</a>を参照してください。</p>
+<h4 id="1110-alpha13">1.11.0-alpha.13</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1110-alpha12">1.11.0-alpha.12</h4>
+<ul>
+<li>ルーティングオプションをルーティングアクションに統合 <strong>1</strong></li>
+<li>ルール項目<code>network_type</code>、<code>network_is_expensive</code>、<code>network_is_constrainted</code>を追加 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>DNSルーティングアクションのルーティングオプションは非推奨ではなくなりました。<a href="/ja/docs/configuration/dns/rule_action/">DNSルーティングアクション</a>を参照してください。</p>
+<p>また、ルーティングアクションでも<code>udp_disable_domain_unmapping</code>と<code>udp_connect</code>を設定できるようになりました。<a href="/ja/docs/configuration/route/rule_action/">ルーティングアクション</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p>GUIクライアントでは、新しいルーティングルール項目で、ネットワークタイプ（Wi-Fi、モバイル通信など）、従量課金の有無、省データモードの有効/無効をマッチング条件に指定できます。</p>
+<p><a href="/ja/docs/configuration/route/rule/">ルーティングルール</a>、<a href="/ja/docs/configuration/dns/rule/">DNSルーティングルール</a>、<a href="/ja/docs/configuration/rule-set/headless-rule/">ヘッドレスルール</a>を参照してください。</p>
+<h4 id="1110-alpha9">1.11.0-alpha.9</h4>
+<ul>
+<li>TUNの互換性を改善 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><code>gvisor</code>のTUNスタックを有効にすると、リクエストがルーティングを通過しても、アウトバウンド接続の確立に失敗した場合は接続を確立せずにTCP RSTを返します。</p>
+<h4 id="1110-alpha7">1.11.0-alpha.7</h4>
+<ul>
+<li>ルールアクションを導入 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新しいルールアクションは従来のインバウンドフィールドと特殊アウトバウンドフィールドに代わるもので、事前マッチ <strong>2</strong> にも使用できます。</p>
+<p><a href="/ja/docs/configuration/route/rule/">ルール</a>、<a href="/ja/docs/configuration/route/rule_action/">ルールアクション</a>、<a href="/ja/docs/configuration/dns/rule/">DNSルール</a>、<a href="/ja/docs/configuration/dns/rule_action/">DNSルールアクション</a>を参照してください。</p>
+<p>移行方法については、<a href="/ja/docs/migration/#%E5%BE%93%E6%9D%A5%E3%81%AE%E7%89%B9%E6%AE%8A%E3%82%A2%E3%82%A6%E3%83%88%E3%83%90%E3%82%A6%E3%83%B3%E3%83%89%E3%81%8B%E3%82%89%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">従来の特殊アウトバウンドからルールアクションへの移行</a>、<a href="/ja/docs/migration/#%E5%BE%93%E6%9D%A5%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%90%E3%82%A6%E3%83%B3%E3%83%89%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%8B%E3%82%89%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">従来のインバウンドフィールドからルールアクションへの移行</a>、<a href="https://github.com/SagerNet/sing-box/blob/05ea0ca00effea4a8e58acdc6c239e153218acfe/docs/migration.md#migrate-legacy-dns-route-options-to-rule-actions">従来のDNSルーティングオプションからルールアクションへの移行</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p>Surgeの事前マッチと同様の機能です。</p>
+<p>具体的には、新しいルールアクションで接続の確立前にTCP RST（TCP接続の場合）またはICMPポート到達不能（UDPパケットの場合）を返して接続を拒否できるようになり、TUNの互換性が向上します。</p>
+<p><a href="/ja/docs/configuration/route/rule_action/">ルールアクション</a>を参照してください。</p>
+<h4 id="1110-alpha6">1.11.0-alpha.6</h4>
+<ul>
+<li>quic-goをv0.48.1に更新</li>
+<li>TUNのゲートウェイが正しく設定されるよう修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1110-alpha2">1.11.0-alpha.2</h4>
+<ul>
+<li>非推奨機能の使用時に警告を表示</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1110-alpha1">1.11.0-alpha.1</h4>
+<ul>
+<li>quic-goをv0.48.0に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h3 id="1101">1.10.1</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h3 id="1100">1.10.0</h3>
+<p>1.9以降の主な変更点</p>
+<ul>
+<li>自動リダイレクトを導入 <strong>1</strong></li>
+<li>AdGuard DNSフィルタに対応 <strong>2</strong></li>
+<li>TUNのアドレスフィールドを統合 <strong>3</strong></li>
+<li><code>auto-route</code>と<code>auto-redirect</code>にカスタムオプションを追加 <strong>4</strong></li>
+<li>Go 1.18とGo 1.19のサポートを終了 <strong>5</strong></li>
+<li>JSON設定で末尾のカンマを許可</li>
+<li>スニッファーを改善 <strong>6</strong></li>
+<li>新しいルールセットタイプ<code>inline</code>を追加 <strong>7</strong></li>
+<li>Clash APIにアクセス制御オプションを追加 <strong>8</strong></li>
+<li>DNSアドレスフィルタのルール項目<code>rule_set_ip_cidr_accept_empty</code>を追加 <strong>9</strong></li>
+<li>ローカルルールセットの自動再読み込みに対応</li>
+<li>fsnotifyの使用方法を更新 <strong>10</strong></li>
+<li><code>rule-set match</code>コマンドでIPアドレスに対応</li>
+<li><code>rule-set decompile</code>コマンドを追加</li>
+<li>ルール項目<code>process_path_regex</code>を追加</li>
+<li>uTLSをv1.6.7に更新 <strong>11</strong></li>
+<li>ルールセットのメモリ使用量を最適化 <strong>12</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新しい自動リダイレクト機能では、TUNが接続のリダイレクトを自動設定し、プロキシのパフォーマンスを向上させます。</p>
+<p>自動リダイレクトが有効な場合、新しいルートアドレスセットオプションで、指定したルールセットの宛先IP CIDRルールをファイアウォールに自動設定できます。</p>
+<p>指定した宛先または指定外の宛先への通信がsing-boxのルートをバイパスするため、パフォーマンスが向上します。例えば、ルーター上で直接通信のハードウェアオフロードを維持できます。</p>
+<p><a href="/ja/docs/configuration/inbound/tun/">TUN</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p>この新機能により、AdGuard Homeを使わずにsing-boxでAdGuard DNSフィルタリストを使用できます。</p>
+<p><a href="/ja/docs/configuration/rule-set/adguard/">AdGuard DNS Filter</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p><a href="/ja/docs/migration/#tun%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%AE%E7%B5%B1%E5%90%88">移行</a>を参照してください。</p>
+<p><strong>4</strong>:</p>
+<p><a href="/ja/docs/configuration/inbound/tun/#iproute2_table_index">iproute2_table_index</a>、<a href="/ja/docs/configuration/inbound/tun/#iproute2_rule_index">iproute2_rule_index</a>、<a href="/ja/docs/configuration/inbound/tun/#auto_redirect_input_mark">auto_redirect_input_mark</a>、<a href="/ja/docs/configuration/inbound/tun/#auto_redirect_output_mark">auto_redirect_output_mark</a>を参照してください。</p>
+<p><strong>5</strong>:</p>
+<p>メンテナンス上の理由により、sing-box 1.10.0のコンパイルにはGo 1.20以降が必要です。</p>
+<p><strong>6</strong>:</p>
+<p>BitTorrent、DTLS、RDP、SSHのスニッファーを追加しました。</p>
+<p>QUICスニッファーがChromiumのリクエストからサーバ名を正しく抽出できるようになりました。また、Chromium、Safari、Firefox、quic-go（Chromeを模倣するuquicを含む）など、一般的なQUICクライアントを識別できるようになりました。</p>
+<p><strong>7</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/rule-set/">ルールセット</a>タイプinline（新しいデフォルトタイプ）では、ルールセットファイルを作成せずにヘッドレスルールを直接記述できます。</p>
+<p><strong>8</strong>:</p>
+<p>新しいアクセス制御オプションで、ローカルネットワーク上のClashダッシュボードからClash APIへのアクセスを許可できます。また、すべてのWebサイトにアクセスを許可する代わりに、APIにアクセスできるWebサイトを手動で制限できます。</p>
+<p><a href="/ja/docs/configuration/experimental/clash-api/">Clash API</a>を参照してください。</p>
+<p><strong>9</strong>:</p>
+<p><a href="/ja/docs/configuration/dns/rule/#rule_set_ip_cidr_accept_empty">DNSルール</a>を参照してください。</p>
+<p><strong>10</strong>:</p>
+<p>sing-boxでのfsnotifyの使い方を修正し、対象ファイルが削除された場合や名前変更（<code>mv</code>など）によって再作成された場合にも監視を継続するようにしました。</p>
+<p>この変更は、<code>tls.certificate_path</code>、<code>tls.key_path</code>、<code>tls.ech.key_path</code>、<code>rule_set.path</code>を含む、再読み込みに対応したすべてのパスオプションに適用されます。</p>
+<p><strong>11</strong>:</p>
+<p>一部の古いChromeフィンガープリントを削除しました。指定した場合はchromeにフォールバックします。<a href="/ja/docs/configuration/shared/tls/#utls">utls</a>を参照してください。</p>
+<p><strong>12</strong>:</p>
+<p><a href="/ja/docs/configuration/rule-set/source-format/#version">ソース形式</a>を参照してください。</p>
+<h3 id="197">1.9.7</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1100-beta11">1.10.0-beta.11</h4>
+<ul>
+<li>uTLSをv1.6.7に更新 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>一部の古いChromeフィンガープリントを削除しました。指定した場合はchromeにフォールバックします。<a href="/ja/docs/configuration/shared/tls/#utls">utls</a>を参照してください。</p>
+<h4 id="1100-beta10">1.10.0-beta.10</h4>
+<ul>
+<li>ルール項目<code>process_path_regex</code>を追加</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>Appleのセキュリティポリシーの変更が原因とみられますが、macOSスタンドアロン版のsing-box（1.9.5以上、1.10.0-beta.11未満）は、システム拡張に <strong>フルディスクアクセス</strong> 権限を手動で付与しないと、エラーを表示せずに起動に失敗するようになりました。今後のバージョンでは、この点をユーザに案内する予定です。</em></p>
+<h3 id="196">1.9.6</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h3 id="195">1.9.5</h3>
+<ul>
+<li>quic-goをv0.47.0に更新</li>
+<li>directダイヤラーでドメインを解決できない問題を修正</li>
+<li>空のDNSキャッシュを取得してもエラーが返らない問題を修正</li>
+<li>Go 1.23でのビルドを修正</li>
+<li>ストリームスニッファーの不具合を修正</li>
+<li>clash-apiの誤ったリダイレクトを修正</li>
+<li>WireGuardのイベントチャネルのリークを修正</li>
+<li>キャッシュされた接続で読み取り期限が失われる問題を修正</li>
+<li>Windowsで切断済みのインターフェイスがデフォルトに選択される問題を修正</li>
+<li>AppleプラットフォームのクライアントのバンドルIDを更新 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/migration/#apple%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%81%AEbundle-identifier%E3%81%AE%E6%9B%B4%E6%96%B0">移行</a>を参照してください。</p>
+<p>すべてのsing-boxアプリをApp Storeで再公開するための作業を続けています。1週間以内に完了する見込みです（SFIはApp Storeで、ほかのアプリはTestFlightですでに利用できます）。</p>
+<h4 id="1100-beta8">1.10.0-beta.8</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>インターネットを通じて協力してくださった方の助けを借りて、sing-boxアプリのApp Storeでの再公開を進めています。1か月以内に完了する見込みです（TestFlightではすでに利用できます）。</em></p>
+<h4 id="1100-beta7">1.10.0-beta.7</h4>
+<ul>
+<li>quic-goをv0.47.0に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1100-beta6">1.10.0-beta.6</h4>
+<ul>
+<li>RDPスニッファーを追加</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1100-beta5">1.10.0-beta.5</h4>
+<ul>
+<li><a href="/ja/docs/configuration/experimental/clash-api/">Clash API</a>でPNAに対応</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1100-beta3">1.10.0-beta.3</h4>
+<ul>
+<li>SSHスニッファーを追加</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1100-beta2">1.10.0-beta.2</h4>
+<ul>
+<li>Go 1.23でビルド</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h3 id="194">1.9.4</h3>
+<ul>
+<li>quic-goをv0.46.0に更新</li>
+<li>Hysteria2のBBR輻輳制御を更新</li>
+<li>ドメイン戦略に基づいてHTTPSレコードのipv4hint/ipv6hintをフィルタリング</li>
+<li>Androidでプロセスルールの使用時にクラッシュする問題を修正</li>
+<li>アドレスフィルタルールがIP以外のクエリを受け入れる問題を修正</li>
+<li>Shadowsocks AEADマルチユーザインバウンドのUDPサーバを修正</li>
+<li>V2Ray QUICトランスポートのデフォルトのNextProtosを修正</li>
+<li>ポート範囲設定の終了値のデフォルトを修正</li>
+<li>V2Rayトランスポートのリセット処理を修正</li>
+<li>ルールセットが<code>domain_suffix</code>の重複キーを生成してパニックが発生する問題を修正</li>
+<li>スニッフィング時のUDP接続のリークを修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>Apple開発者アカウントの問題により、Appleプラットフォームのsing-boxアプリを一時的にダウンロードおよび更新できなくなっています。App Storeでの再公開にご協力いただける企業や団体の方は、ぜひ<a href="mailto:contact@sagernet.org">お問い合わせください</a>。</em></p>
+<h4 id="1100-alpha29">1.10.0-alpha.29</h4>
+<ul>
+<li>quic-goをv0.46.0に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1100-alpha25">1.10.0-alpha.25</h4>
+<ul>
+<li>AdGuard DNSフィルタに対応 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>この新機能により、AdGuard Homeを使わずにsing-boxでAdGuard DNSフィルタリストを使用できます。</p>
+<p><a href="/ja/docs/configuration/rule-set/adguard/">AdGuard DNS Filter</a>を参照してください。</p>
+<h4 id="1100-alpha23">1.10.0-alpha.23</h4>
+<ul>
+<li>QUICスニッファーでChromiumに対応</li>
+<li>QUICスニッファーでクライアントタイプの検出に対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>QUICスニッファーがChromiumのリクエストからサーバ名を正しく抽出できるようになりました。また、Chromium、Safari、Firefox、quic-go（Chromeを模倣するuquicを含む）など、一般的なQUICクライアントを識別できるようになりました。</p>
+<p><a href="/ja/docs/configuration/route/sniff/">プロトコルスニッフィング</a>と<a href="/ja/docs/configuration/route/rule/#client">ルーティングルール</a>を参照してください。</p>
+<h4 id="1100-alpha22">1.10.0-alpha.22</h4>
+<ul>
+<li>ルールセットのメモリ使用量を最適化 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/rule-set/source-format/#version">ソース形式</a>を参照してください。</p>
+<h4 id="1100-alpha20">1.10.0-alpha.20</h4>
+<ul>
+<li>DTLSスニッファーを追加</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1100-alpha19">1.10.0-alpha.19</h4>
+<ul>
+<li><code>rule-set decompile</code>コマンドを追加</li>
+<li><code>rule-set match</code>コマンドでIPアドレスに対応</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1100-alpha18">1.10.0-alpha.18</h4>
+<ul>
+<li>新しいルールセットタイプ<code>inline</code>を追加 <strong>1</strong></li>
+<li>ローカルルールセットの自動再読み込みに対応</li>
+<li>fsnotifyの使用方法を更新 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/rule-set/">ルールセット</a>タイプinline（新しいデフォルトタイプ）では、ルールセットファイルを作成せずにヘッドレスルールを直接記述できます。</p>
+<p><strong>2</strong>:</p>
+<p>sing-boxでのfsnotifyの使い方を修正し、対象ファイルが削除された場合や名前変更（<code>mv</code>など）によって再作成された場合にも監視を継続するようにしました。</p>
+<p>この変更は、<code>tls.certificate_path</code>、<code>tls.key_path</code>、<code>tls.ech.key_path</code>、<code>rule_set.path</code>を含む、再読み込みに対応したすべてのパスオプションに適用されます。</p>
+<h4 id="1100-alpha17">1.10.0-alpha.17</h4>
+<ul>
+<li>いくつかの混乱を招きかねない変更 <strong>1</strong></li>
+<li><code>rule_set_ipcidr_match_source</code>ルール項目の名前を変更 <strong>2</strong></li>
+<li>DNSアドレスフィルタのルール項目<code>rule_set_ip_cidr_accept_empty</code>を追加 <strong>3</strong></li>
+<li>quic-goをv0.45.1に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>一部の機能が動作しなくなっている可能性があります。このバージョンで問題が発生した場合は、ぜひご報告ください。</p>
+<p><strong>2</strong>:</p>
+<p>ルーティングルールとDNSルールの<code>rule_set_ipcidr_match_source</code>項目の名前を<code>rule_set_ip_cidr_match_source</code>に変更しました。旧名はsing-box 1.11.0で削除される予定です。</p>
+<p><strong>3</strong>:</p>
+<p><a href="/ja/docs/configuration/dns/rule/#rule_set_ip_cidr_accept_empty">DNSルール</a>を参照してください。</p>
+<h4 id="1100-alpha16">1.10.0-alpha.16</h4>
+<ul>
+<li><code>auto-route</code>と<code>auto-redirect</code>にカスタムオプションを追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/inbound/tun/#iproute2_table_index">iproute2_table_index</a>、<a href="/ja/docs/configuration/inbound/tun/#iproute2_rule_index">iproute2_rule_index</a>、<a href="/ja/docs/configuration/inbound/tun/#auto_redirect_input_mark">auto_redirect_input_mark</a>、<a href="/ja/docs/configuration/inbound/tun/#auto_redirect_output_mark">auto_redirect_output_mark</a>を参照してください。</p>
+<h4 id="1100-alpha13">1.10.0-alpha.13</h4>
+<ul>
+<li>TUNのアドレスフィールドを統合 <strong>1</strong></li>
+<li>自動リダイレクトでルートアドレスセットに対応 <strong>2</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/migration/#tun%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%AE%E7%B5%B1%E5%90%88">移行</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p>この新機能により、指定したルールセットの宛先IP CIDRルールをファイアウォールに自動設定できるようになります。</p>
+<p>指定した宛先または指定外の宛先への通信がsing-boxのルートをバイパスするため、パフォーマンスが向上します。例えば、ルーター上で直接通信のハードウェアオフロードを維持できます。</p>
+<p><a href="/ja/docs/configuration/inbound/tun/#route_address_set">route_address_set</a>と<a href="/ja/docs/configuration/inbound/tun/#route_exclude_address_set">route_exclude_address_set</a>を参照してください。</p>
+<h4 id="1100-alpha12">1.10.0-alpha.12</h4>
+<ul>
+<li>自動リダイレクトでnftablesのforwardチェーンが正しく設定されない問題を修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h3 id="193">1.9.3</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1100-alpha10">1.10.0-alpha.10</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h3 id="192">1.9.2</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1100-alpha8">1.10.0-alpha.8</h4>
+<ul>
+<li>Go 1.18とGo 1.19のサポートを終了 <strong>1</strong></li>
+<li>quic-goをv0.45.0に更新</li>
+<li>Hysteria2のBBR輻輳制御を更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>メンテナンス上の理由により、sing-box 1.10.0のコンパイルにはGo 1.20以降が必要です。</p>
+<h3 id="191">1.9.1</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1100-alpha7">1.10.0-alpha.7</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1100-alpha5">1.10.0-alpha.5</h4>
+<ul>
+<li>自動リダイレクトを改善 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>nftablesとDNSハイジャックに対応しました。</p>
+<p><code>auto_route</code>と<code>auto_redirect</code>を有効にしたTUNインバウンドが、ルーター上で <strong>手動の調整なしで</strong> 期待どおりに動作するようになりました。</p>
+<h4 id="1100-alpha4">1.10.0-alpha.4</h4>
+<ul>
+<li>自動リダイレクトの不具合を修正 <strong>1</strong></li>
+<li>Linuxで自動ルーティングを改善 <strong>2</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><code>auto_route</code>と<code>auto_redirect</code>を有効にしたTUNインバウンドが、ルーター上で期待どおりに動作するようになりました。</p>
+<p><strong>2</strong>:</p>
+<p><code>auto_route</code>と<code>strict_route</code>を有効にしたTUNインバウンドが、ルーターとサーバ上で期待どおりに動作するようになりました。ただし、<a href="/ja/docs/configuration/inbound/tun/#exclude_interface">exclude_interface</a>の使い方を変更する必要があります。</p>
+<h4 id="1100-alpha2">1.10.0-alpha.2</h4>
+<ul>
+<li>自動リダイレクトをTUNに移動 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Linuxに対応しました。</p>
+<p><a href="/ja/docs/configuration/inbound/tun/#auto_redirect">TUN</a>を参照してください。</p>
+<h4 id="1100-alpha1">1.10.0-alpha.1</h4>
+<ul>
+<li>JSON設定で末尾のカンマを許可</li>
+<li>Androidに簡易自動リダイレクト機能を追加 <strong>1</strong></li>
+<li>BitTorrentスニッファーを追加 <strong>2</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>sing-boxのAndroidクライアントでredirectインバウンドを使用できるようになり、su経由でIPv4 TCPのリダイレクトが自動設定されます。</p>
+<p>システムのHTTPプロキシよりもリダイレクトの方が効果的に節電できると考えている一部の強迫性障害の方には、これで少し症状が和らぐかもしれません。</p>
+<p><a href="/ja/docs/configuration/inbound/redirect/">Redirect</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/ja/docs/configuration/route/sniff/">プロトコルスニッフィング</a>を参照してください。</p>
+<h3 id="190">1.9.0</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p>1.8以降の主な変更点</p>
+<ul>
+<li><code>domain_suffix</code>の動作を更新 <strong>1</strong></li>
+<li>Windowsでの<code>process_path</code>の形式を更新 <strong>2</strong></li>
+<li>アドレスフィルタ用のDNSルール項目を追加 <strong>3</strong></li>
+<li>DNSオプション<code>client-subnet</code>に対応 <strong>4</strong></li>
+<li>拒否したDNSレスポンスのキャッシュに対応 <strong>5</strong></li>
+<li>プラットフォームのHTTPプロキシオプションに<code>bypass_domain</code>と<code>search_domain</code>を追加 <strong>6</strong></li>
+<li>DNSルールで<code>rule_set_ipcidr_match_source</code>項目が欠けていた問題を修正 <strong>7</strong></li>
+<li>Windowsの電源イベントを処理</li>
+<li><code>dns.independent_cache</code>が無効な場合はfake-ip DNSトランスポートのキャッシュを常に無効化</li>
+<li>DNSレスポンスの切り詰め処理を改善</li>
+<li>Hysteriaプロトコルを更新</li>
+<li>quic-goをv0.43.1に更新</li>
+<li>gVisorを20240422.0に更新</li>
+<li>TunnelVision攻撃の影響を緩和 <strong>8</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/migration/#domain_suffix%E3%81%AE%E5%8B%95%E4%BD%9C%E3%81%AE%E6%9B%B4%E6%96%B0">移行</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/ja/docs/migration/#windows%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8Bprocess_path%E5%BD%A2%E5%BC%8F%E3%81%AE%E6%9B%B4%E6%96%B0">移行</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p>新しいDNS機能により、<strong>DNSリーク</strong> を利用して、中国のWebサイトへの通信をより正確にプロキシの対象から外せるようになりました。この方法を使用する場合は、平文のローカルDNSを使用しないでください。</p>
+<p><a href="/ja/docs/configuration/dns/rule/#%E3%83%AC%E3%82%AC%E3%82%B7%E3%83%BC%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89">従来のアドレスフィルタフィールド</a>を参照してください。</p>
+<p><a href="/ja/docs/manual/proxy/client/#%E4%B8%AD%E5%9B%BD%E3%81%AE%E3%83%A6%E3%83%BC%E3%82%B6%E5%90%91%E3%81%91%E3%81%AE%E3%83%88%E3%83%A9%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%83%90%E3%82%A4%E3%83%91%E3%82%B9%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9">クライアントの設定例</a>を更新しました。</p>
+<p><strong>4</strong>:</p>
+<p><a href="/ja/docs/configuration/dns/">DNS</a>、<a href="/ja/docs/configuration/dns/server/">DNSサーバ</a>、<a href="/ja/docs/configuration/dns/rule/">DNSルール</a>を参照してください。</p>
+<p>この機能により、<code>alpha.1</code>で言及した状況でDNSリクエストが漏れなくなったため、<a href="/ja/docs/manual/proxy/client/#%E4%B8%AD%E5%9B%BD%E3%81%AE%E3%83%A6%E3%83%BC%E3%82%B6%E5%90%91%E3%81%91%E3%81%AE%E3%83%88%E3%83%A9%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%83%90%E3%82%A4%E3%83%91%E3%82%B9%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9">クライアントの設定例</a>を更新しました。</p>
+<p><strong>5</strong>:</p>
+<p>この新機能により、<a href="/ja/docs/configuration/dns/rule/#%E3%83%AC%E3%82%AC%E3%82%B7%E3%83%BC%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89">従来のアドレスフィルタフィールド</a>のチェック結果を有効期限までキャッシュできます。</p>
+<p><strong>6</strong>:</p>
+<p><a href="/ja/docs/configuration/inbound/tun/">TUN</a>インバウンドを参照してください。</p>
+<p><strong>7</strong>:</p>
+<p><a href="/ja/docs/configuration/dns/rule/">DNSルール</a>を参照してください。</p>
+<p><strong>8</strong>:</p>
+<p><a href="/ja/docs/manual/misc/tunnelvision/">TunnelVision</a>を参照してください。</p>
+<h4 id="190-rc22">1.9.0-rc.22</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="190-rc20">1.9.0-rc.20</h4>
+<ul>
+<li>Linuxの自動ルーティングで<code>*_route_address</code>を優先</li>
+<li>Darwinの自動ルーティングで<code>*_route_address</code>の処理を修正</li>
+</ul>
+<h4 id="1814">1.8.14</h4>
+<ul>
+<li>Hysteria2のパニックを修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="190-rc18">1.9.0-rc.18</h4>
+<ul>
+<li>EDNS0クライアントサブネットオプションでカスタムプレフィックスに対応</li>
+<li>Hysteria2のクラッシュを修正</li>
+<li><code>store_rdrc</code>が破損する問題を修正</li>
+<li>quic-goをv0.43.1に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="190-rc16">1.9.0-rc.16</h4>
+<ul>
+<li>TunnelVision攻撃の影響を緩和 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/manual/misc/tunnelvision/">TunnelVision</a>を参照してください。</p>
+<h4 id="190-rc15">1.9.0-rc.15</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1813">1.8.13</h4>
+<ul>
+<li>fake-ipのマッピングを修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="190-rc14">1.9.0-rc.14</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="190-rc13">1.9.0-rc.13</h4>
+<ul>
+<li>Hysteriaプロトコルを更新</li>
+<li>quic-goをv0.43.0に更新</li>
+<li>gVisorを20240422.0に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1812">1.8.12</h4>
+<ul>
+<li>公式APTおよびDNFリポジトリを開設 <strong>1</strong></li>
+<li>QUICプロトコルのパケットMTUを修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>安定版とベータ版の両方を提供しています。詳しくは <a href="/ja/docs/installation/package-manager/">https://sing-box.sagernet.org/installation/package-manager/</a> を参照してください。</p>
+<h4 id="190-rc11">1.9.0-rc.11</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1811">1.8.11</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="1810">1.8.10</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="190-beta17">1.9.0-beta.17</h4>
+<ul>
+<li><code>quic-go</code>をv0.42.0に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="190-beta16">1.9.0-beta.16</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>AppleによりTestFlightでの配信が一時的にブロックされました（ベータ版が多すぎるためかもしれません）。現在はテストへの参加、sing-boxベータ版アプリのインストールおよび更新ができません。対応が完了するまでしばらくお待ちください。</em></p>
+<h4 id="190-beta14">1.9.0-beta.14</h4>
+<ul>
+<li>gVisorを20240212.0-65-g71212d503に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="189">1.8.9</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="188">1.8.8</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="190-beta7">1.9.0-beta.7</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="190-beta6">1.9.0-beta.6</h4>
+<ul>
+<li>アドレスフィルタ用のDNSルール項目を修正 <strong>1</strong></li>
+<li>DNSアウトバウンドが誤ったデータを返す問題を修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>特定の状況でアドレスフィルタのDNSルールが誤って拒否される問題を修正しました。結果を保存するために<code>store_rdrc</code>を有効にしている場合は、キャッシュファイルの消去をご検討ください。</p>
+<h4 id="187">1.8.7</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="190-alpha15">1.9.0-alpha.15</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="190-alpha14">1.9.0-alpha.14</h4>
+<ul>
+<li>DNSレスポンスの切り詰め処理を改善</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="190-alpha13">1.9.0-alpha.13</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="186">1.8.6</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="190-alpha12">1.9.0-alpha.12</h4>
+<ul>
+<li>Windowsの電源イベントを処理</li>
+<li><code>dns.independent_cache</code>が無効な場合はfake-ip DNSトランスポートのキャッシュを常に無効化</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="190-alpha11">1.9.0-alpha.11</h4>
+<ul>
+<li>DNSルールで<code>rule_set_ipcidr_match_source</code>項目が欠けていた問題を修正 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/dns/rule/">DNSルール</a>を参照してください。</p>
+<h4 id="190-alpha10">1.9.0-alpha.10</h4>
+<ul>
+<li>プラットフォームのHTTPプロキシオプションに<code>bypass_domain</code>と<code>search_domain</code>を追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/inbound/tun/">TUN</a>インバウンドを参照してください。</p>
+<h4 id="190-alpha8">1.9.0-alpha.8</h4>
+<ul>
+<li>拒否したDNSレスポンスのキャッシュに対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>この新機能により、<a href="/ja/docs/configuration/dns/rule/#%E3%83%AC%E3%82%AC%E3%82%B7%E3%83%BC%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89">従来のアドレスフィルタフィールド</a>のチェック結果を有効期限までキャッシュできます。</p>
+<h4 id="190-alpha7">1.9.0-alpha.7</h4>
+<ul>
+<li>gVisorを20240206.0に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="190-alpha6">1.9.0-alpha.6</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="190-alpha3">1.9.0-alpha.3</h4>
+<ul>
+<li><code>quic-go</code>をv0.41.0に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="190-alpha2">1.9.0-alpha.2</h4>
+<ul>
+<li>DNSオプション<code>client-subnet</code>に対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/dns/">DNS</a>、<a href="/ja/docs/configuration/dns/server/">DNSサーバ</a>、<a href="/ja/docs/configuration/dns/rule/">DNSルール</a>を参照してください。</p>
+<p>この機能により、<code>alpha.1</code>で言及した状況でDNSリクエストが漏れなくなったため、<a href="/ja/docs/manual/proxy/client/#%E4%B8%AD%E5%9B%BD%E3%81%AE%E3%83%A6%E3%83%BC%E3%82%B6%E5%90%91%E3%81%91%E3%81%AE%E3%83%88%E3%83%A9%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%83%90%E3%82%A4%E3%83%91%E3%82%B9%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9">クライアントの設定例</a>を更新しました。</p>
+<h4 id="190-alpha1">1.9.0-alpha.1</h4>
+<ul>
+<li><code>domain_suffix</code>の動作を更新 <strong>1</strong></li>
+<li>Windowsでの<code>process_path</code>の形式を更新 <strong>2</strong></li>
+<li>アドレスフィルタ用のDNSルール項目を追加 <strong>3</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/migration/#domain_suffix%E3%81%AE%E5%8B%95%E4%BD%9C%E3%81%AE%E6%9B%B4%E6%96%B0">移行</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p><a href="/ja/docs/migration/#windows%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8Bprocess_path%E5%BD%A2%E5%BC%8F%E3%81%AE%E6%9B%B4%E6%96%B0">移行</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p>新しいDNS機能により、<strong>DNSリーク</strong> を利用して、中国のWebサイトへの通信をより正確にプロキシの対象から外せるようになりました。この方法を使用する場合は、平文のローカルDNSを使用しないでください。</p>
+<p><a href="/ja/docs/configuration/dns/rule/#%E3%83%AC%E3%82%AC%E3%82%B7%E3%83%BC%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89">従来のアドレスフィルタフィールド</a>を参照してください。</p>
+<p><a href="/ja/docs/manual/proxy/client/#%E4%B8%AD%E5%9B%BD%E3%81%AE%E3%83%A6%E3%83%BC%E3%82%B6%E5%90%91%E3%81%91%E3%81%AE%E3%83%88%E3%83%A9%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%83%90%E3%82%A4%E3%83%91%E3%82%B9%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9">クライアントの設定例</a>を更新しました。</p>
+<h4 id="185">1.8.5</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="184">1.8.4</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="182">1.8.2</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="181">1.8.1</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h3 id="180">1.8.0</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p>1.7以降の主な変更点</p>
+<ul>
+<li>キャッシュファイル設定をClash APIから独立したオプションに移行 <strong>1</strong></li>
+<li><a href="/ja/docs/configuration/rule-set/">ルールセット</a>を導入 <strong>2</strong></li>
+<li><code>sing-box geoip</code>、<code>sing-box geosite</code>、<code>sing-box rule-set</code>コマンドを追加 <strong>3</strong></li>
+<li>論理ルールのネストを許可 <strong>4</strong></li>
+<li><code>source_ip_is_private</code>と<code>ip_is_private</code>を独立したルールに変更 <strong>5</strong></li>
+<li>JSONデコードのエラーメッセージにコンテキストを追加 <strong>6</strong></li>
+<li>内部からのfake-ipクエリを拒否 <strong>7</strong></li>
+<li>TUNとWireGuardのシステムインターフェイスでGSOに対応 <strong>8</strong></li>
+<li>URLTestアウトバウンドに<code>idle_timeout</code>を追加 <strong>9</strong></li>
+<li>簡易ループバック検出を追加</li>
+<li>アイドル接続のメモリ使用量を最適化</li>
+<li>uTLSを1.5.4に更新 <strong>10</strong></li>
+<li>依存関係を更新 <strong>11</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/experimental/cache-file/">キャッシュファイル</a>と<a href="/ja/docs/migration/#clash-api%E3%81%AE%E3%82%AD%E3%83%A3%E3%83%83%E3%82%B7%E3%83%A5%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%8B%E3%82%89%E7%8B%AC%E7%AB%8B%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p>ルールセットは独立したルールの集合で、バイナリにコンパイルしてパフォーマンスを向上させることができます。従来のGeoIPやGeositeリソースより多くの種類のルールを含めることができ、読み込みが速く、メモリ使用量が少なく、自動更新も可能です。</p>
+<p><a href="/ja/docs/configuration/route/#rule_set">ルーティング#rule_set</a>、<a href="/ja/docs/configuration/route/rule/">ルーティングルール</a>、<a href="/ja/docs/configuration/dns/rule/">DNSルール</a>、<a href="/ja/docs/configuration/rule-set/">ルールセット</a>、<a href="/ja/docs/configuration/rule-set/source-format/">ソース形式</a>、<a href="/ja/docs/configuration/rule-set/headless-rule/">ヘッドレスルール</a>を参照してください。</p>
+<p>GEOリソースの移行については、<a href="/ja/docs/migration/#geoip%E3%81%8B%E3%82%89%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%BB%E3%83%83%E3%83%88%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">GeoIPからルールセットへの移行</a>と<a href="/ja/docs/migration/#geosite%E3%81%8B%E3%82%89%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%BB%E3%83%83%E3%83%88%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">Geositeからルールセットへの移行</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p>新しいコマンドでGeoIP、Geosite、ルールセットの各リソースを管理でき、GEOリソースからルールセットへの移行も簡単になります。</p>
+<p><strong>4</strong>:</p>
+<p>ルーティングルール、DNSルール、および新しいヘッドレスルールで、論理ルールの中に論理ルールをネストできるようになりました。</p>
+<p><strong>5</strong>:</p>
+<p>GeoIPの国コード<code>private</code>はもともと存在せず、実際にはV2Ray内部で実装されていたものです。GeoIPの非推奨化に伴い、このルールを独立させました。<a href="/ja/docs/migration/#geoip%E3%81%8B%E3%82%89%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%BB%E3%83%83%E3%83%88%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+<p><strong>6</strong>:</p>
+<p>JSONの解析エラーに現在のキーのパスが含まれるようになりました。Go 1.21以降でコンパイルした場合にのみ有効です。</p>
+<p><strong>7</strong>:</p>
+<p>すべての内部DNSクエリで、<code>server</code>のタイプが<code>fakeip</code>のDNSルールをスキップするようになりました。また、デフォルトのDNSサーバに<code>fakeip</code>を指定できなくなりました。</p>
+<p>誤った使い方をできなくするための変更であり、基本的に対応は不要です。</p>
+<p><strong>8</strong>:</p>
+<p><a href="/ja/docs/configuration/inbound/tun/">TUN</a>インバウンドと<a href="/ja/docs/configuration/outbound/wireguard/">WireGuard</a>アウトバウンドを参照してください。</p>
+<p><strong>9</strong>:</p>
+<p>URLTestが一定時間アイドル状態になると、定期的な遅延テストが一時停止します。</p>
+<p><strong>10</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/shared/tls/#utls">フィンガープリント</a>をいくつか追加しました。また、このリリース以降、uTLSにはGo 1.20以降が必要です。</p>
+<p><strong>11</strong>:</p>
+<p><code>cloudflare-tls</code>、<code>gomobile</code>、<code>smux</code>、<code>tfo-go</code>、<code>wireguard-go</code>を最新版に、<code>quic-go</code>を<code>0.40.1</code>に、<code>gvisor</code>を<code>20231204.0</code>に更新しました。</p>
+<h4 id="180-rc11">1.8.0-rc.11</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="178">1.7.8</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="180-rc10">1.8.0-rc.10</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="177">1.7.7</h4>
+<ul>
+<li>V2Rayトランスポートの<code>path</code>の検証動作を修正 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/v2ray-transport/">V2Rayトランスポート</a>を参照してください。</p>
+<h4 id="180-rc7">1.8.0-rc.7</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="180-rc3">1.8.0-rc.3</h4>
+<ul>
+<li>V2Rayトランスポートの<code>path</code>の検証動作を修正 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/shared/v2ray-transport/">V2Rayトランスポート</a>を参照してください。</p>
+<h4 id="176">1.7.6</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="180-rc1">1.8.0-rc.1</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="180-beta9">1.8.0-beta.9</h4>
+<ul>
+<li>簡易ループバック検出を追加</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="175">1.7.5</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="180-alpha17">1.8.0-alpha.17</h4>
+<ul>
+<li>TUNとWireGuardのシステムインターフェイスでGSOに対応 <strong>1</strong></li>
+<li>uTLSを1.5.4に更新 <strong>2</strong></li>
+<li>依存関係を更新 <strong>3</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/inbound/tun/">TUN</a>インバウンドと<a href="/ja/docs/configuration/outbound/wireguard/">WireGuard</a>アウトバウンドを参照してください。</p>
+<p><strong>2</strong>:</p>
+<p>新しい<a href="/ja/docs/configuration/shared/tls/#utls">フィンガープリント</a>をいくつか追加しました。また、このリリース以降、uTLSにはGo 1.20以降が必要です。</p>
+<p><strong>3</strong>:</p>
+<p><code>cloudflare-tls</code>、<code>gomobile</code>、<code>smux</code>、<code>tfo-go</code>、<code>wireguard-go</code>を最新版に、<code>gvisor</code>を<code>20231204.0</code>に更新しました。</p>
+<p>何かが壊れるかもしれません。幸運を祈ります!</p>
+<h4 id="174">1.7.4</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>審査の待ち時間が長いため、このバージョンはAppleのApp Storeでの承認を待たずにリリースします。Appleプラットフォーム向けの更新は遅れます。</em></p>
+<h4 id="180-alpha16">1.8.0-alpha.16</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="180-alpha15">1.8.0-alpha.15</h4>
+<ul>
+<li>いくつかの混乱を招きかねない変更 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>アイドル接続のメモリ使用量を最適化するための変更です。次のプロトコルで効果が見込まれます。</p>
+<table>
+<thead>
+<tr><th>プロトコル</th><th>TCP</th><th>UDP</th></tr>
+</thead>
+<tbody>
+<tr><td>HTTPプロキシサーバ</td><td>✓</td><td>/</td></tr>
+<tr><td>SOCKS5</td><td>✗</td><td>✓</td></tr>
+<tr><td>Shadowsocks none/AEAD/AEAD2022</td><td>✓</td><td>✓</td></tr>
+<tr><td>Trojan</td><td>/</td><td>✓</td></tr>
+<tr><td>TUIC/Hysteria/Hysteria2</td><td>✗</td><td>✓</td></tr>
+<tr><td>多重化</td><td>✗</td><td>✓</td></tr>
+<tr><td>通常のTLS（追加サブプロトコルなしのTrojan/VLESS）</td><td>✓</td><td>/</td></tr>
+<tr><td>その他のプロトコル</td><td>✗</td><td>✗</td></tr>
+</tbody>
+</table>
+<p>一方で、既存のどの機能にも不具合が生じる可能性があります。このバージョンで問題が発生した場合は、ぜひご報告ください。</p>
+<h4 id="180-alpha13">1.8.0-alpha.13</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="180-alpha10">1.8.0-alpha.10</h4>
+<ul>
+<li>URLTestアウトバウンドに<code>idle_timeout</code>を追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>URLTestが一定時間アイドル状態になると、定期的な遅延テストが一時停止します。</p>
+<h4 id="172">1.7.2</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="180-alpha8">1.8.0-alpha.8</h4>
+<ul>
+<li>JSONデコードのエラーメッセージにコンテキストを追加 <strong>1</strong></li>
+<li>内部からのfake-ipクエリを拒否 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>JSONの解析エラーに現在のキーのパスが含まれるようになりました。Go 1.21以降でコンパイルした場合にのみ有効です。</p>
+<p><strong>2</strong>:</p>
+<p>すべての内部DNSクエリで、<code>server</code>のタイプが<code>fakeip</code>のDNSルールをスキップするようになりました。また、デフォルトのDNSサーバに<code>fakeip</code>を指定できなくなりました。</p>
+<p>誤った使い方をできなくするための変更であり、基本的に対応は不要です。</p>
+<h4 id="180-alpha7">1.8.0-alpha.7</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="171">1.7.1</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="180-alpha6">1.8.0-alpha.6</h4>
+<ul>
+<li>ルールセットのマッチングロジックを修正 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>今後は<code>rule_set</code>ルール項目内のルールを、常にAND条件で評価するのではなく、ルールセットを使用する側のルールに論理的にマージされたものとして扱えます。</p>
+<h4 id="180-alpha5">1.8.0-alpha.5</h4>
+<ul>
+<li>ルールセットを並列に初期化</li>
+<li><code>source_ip_is_private</code>と<code>ip_is_private</code>を独立したルールに変更 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>GeoIPの国コード<code>private</code>はもともと存在せず、実際にはV2Ray内部で実装されていたものです。GeoIPの非推奨化に伴い、このルールを独立させました。<a href="/ja/docs/migration/#geoip%E3%81%8B%E3%82%89%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%BB%E3%83%83%E3%83%88%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+<h4 id="180-alpha1">1.8.0-alpha.1</h4>
+<ul>
+<li>キャッシュファイル設定をClash APIから独立したオプションに移行 <strong>1</strong></li>
+<li><a href="/ja/docs/configuration/rule-set/">ルールセット</a>を導入 <strong>2</strong></li>
+<li><code>sing-box geoip</code>、<code>sing-box geosite</code>、<code>sing-box rule-set</code>コマンドを追加 <strong>3</strong></li>
+<li>論理ルールのネストを許可 <strong>4</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/experimental/cache-file/">キャッシュファイル</a>と<a href="/ja/docs/migration/#clash-api%E3%81%AE%E3%82%AD%E3%83%A3%E3%83%83%E3%82%B7%E3%83%A5%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%8B%E3%82%89%E7%8B%AC%E7%AB%8B%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p>ルールセットは独立したルールの集合で、バイナリにコンパイルしてパフォーマンスを向上させることができます。従来のGeoIPやGeositeリソースより多くの種類のルールを含めることができ、読み込みが速く、メモリ使用量が少なく、自動更新も可能です。</p>
+<p><a href="/ja/docs/configuration/route/#rule_set">ルーティング#rule_set</a>、<a href="/ja/docs/configuration/route/rule/">ルーティングルール</a>、<a href="/ja/docs/configuration/dns/rule/">DNSルール</a>、<a href="/ja/docs/configuration/rule-set/">ルールセット</a>、<a href="/ja/docs/configuration/rule-set/source-format/">ソース形式</a>、<a href="/ja/docs/configuration/rule-set/headless-rule/">ヘッドレスルール</a>を参照してください。</p>
+<p>GEOリソースの移行については、<a href="/ja/docs/migration/#geoip%E3%81%8B%E3%82%89%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%BB%E3%83%83%E3%83%88%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">GeoIPからルールセットへの移行</a>と<a href="/ja/docs/migration/#geosite%E3%81%8B%E3%82%89%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%BB%E3%83%83%E3%83%88%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">Geositeからルールセットへの移行</a>を参照してください。</p>
+<p><strong>3</strong>:</p>
+<p>新しいコマンドでGeoIP、Geosite、ルールセットの各リソースを管理でき、GEOリソースからルールセットへの移行も簡単になります。</p>
+<p><strong>4</strong>:</p>
+<p>ルーティングルール、DNSルール、および新しいヘッドレスルールで、論理ルールの中に論理ルールをネストできるようになりました。</p>
+<h3 id="170">1.7.0</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p>1.6以降の主な変更点</p>
+<ul>
+<li>TUNインバウンドで<a href="/ja/docs/configuration/inbound/tun/">経路の除外</a>に対応</li>
+<li><a href="/ja/docs/configuration/shared/listen/">インバウンドのリッスンオプション</a>に<code>udp_disable_domain_unmapping</code>を追加 <strong>1</strong></li>
+<li><a href="/ja/docs/configuration/shared/v2ray-transport/#httpupgrade">HTTPUpgrade V2Rayトランスポート</a>に対応 <strong>2</strong></li>
+<li>多重化とUoTのサーバをインバウンドに移行 <strong>3</strong></li>
+<li>多重化でTCP Brutalに対応 <strong>4</strong></li>
+<li>ルーティングルールとDNSルールに<code>wifi_ssid</code>と<code>wifi_bssid</code>を追加 <strong>5</strong></li>
+<li>quic-goをv0.40.0に更新</li>
+<li>gVisorを20231113.0に更新</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>有効にすると、ドメイン宛てのUDPプロキシリクエストに対して、マッピングされたドメインの代わりに元のパケットアドレスを応答に含めて送信します。</p>
+<p>このオプションは、Surgeのようにドメインアドレスを持つUDPパケットの受信に対応していないクライアントとの互換性を保つためのものです。</p>
+<p><strong>2</strong>:</p>
+<p>V2Ray 5.10.0で導入されました。</p>
+<p>新しいHTTPUpgradeトランスポートはWebSocketよりもパフォーマンスが高く、CDNの悪用により適しています。</p>
+<p><strong>3</strong>:</p>
+<p>1.7.0以降、多重化はデフォルトで無効になるため、インバウンドオプションで明示的に有効にする必要があります。</p>
+<p><strong>4</strong></p>
+<p>HysteriaのBrutal輻輳制御アルゴリズムをTCPで使用します。Linuxサーバにカーネルモジュールをインストールする必要があります。詳しくは<a href="/ja/docs/configuration/shared/tcp-brutal/">TCP Brutal</a>を参照してください。</p>
+<p><strong>5</strong>:</p>
+<p>AndroidとAppleプラットフォームのGUIクライアントでのみ利用できます。</p>
+<h4 id="170-rc3">1.7.0-rc.3</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="167">1.6.7</h4>
+<ul>
+<li>macOSのスタンドアロンGUIクライアントにシステム拡張をアンインストールするボタンを追加</li>
+<li>TUIC/Hysteria2インバウンドでUDPのユーザコンテキストが欠けていた問題を修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="170-rc2">1.7.0-rc.2</h4>
+<ul>
+<li>TUIC/Hysteria2インバウンドでUDPのユーザコンテキストが欠けていた問題を修正</li>
+<li>macOSのスタンドアロンGUIクライアントにシステム拡張をアンインストールするボタンを追加</li>
+</ul>
+<h4 id="166">1.6.6</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="170-rc1">1.7.0-rc.1</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="170-beta5">1.7.0-beta.5</h4>
+<ul>
+<li>gVisorを20231113.0に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="170-beta4">1.7.0-beta.4</h4>
+<ul>
+<li>ルーティングルールとDNSルールに<code>wifi_ssid</code>と<code>wifi_bssid</code>を追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>AndroidとAppleプラットフォームのGUIクライアントでのみ利用できます。</p>
+<h4 id="170-beta3">1.7.0-beta.3</h4>
+<ul>
+<li>TTLが0の場合に誤ってリセットされる問題を修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="165">1.6.5</h4>
+<ul>
+<li>TUICインバウンドの認証失敗時にクラッシュする問題を修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="170-beta2">1.7.0-beta.2</h4>
+<ul>
+<li>TUICインバウンドの認証失敗時にクラッシュする問題を修正</li>
+<li>quic-goをv0.40.0に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="164">1.6.4</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="170-beta1">1.7.0-beta.1</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="163">1.6.3</h4>
+<ul>
+<li>iOS/Android版でプロファイルの自動更新を修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="170-alpha11">1.7.0-alpha.11</h4>
+<ul>
+<li>iOS/Android版でプロファイルの自動更新を修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="170-alpha10">1.7.0-alpha.10</h4>
+<ul>
+<li>TLS使用時にtcp-brutalが動作しない問題を修正</li>
+<li>Androidクライアントが終了しないことがある問題を修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="162">1.6.2</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="161">1.6.1</h4>
+<ul>
+<li><a href="/ja/docs/clients/android/">Androidクライアント</a>をGoogle Playストアで公開しました ▶️</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="170-alpha6">1.7.0-alpha.6</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="170-alpha4">1.7.0-alpha.4</h4>
+<ul>
+<li>多重化とUoTのサーバをインバウンドに移行 <strong>1</strong></li>
+<li>多重化でTCP Brutalに対応 <strong>2</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>1.7.0以降、多重化はデフォルトで無効になるため、インバウンドオプションで明示的に有効にする必要があります。</p>
+<p><strong>2</strong></p>
+<p>HysteriaのBrutal輻輳制御アルゴリズムをTCPで使用します。Linuxサーバにカーネルモジュールをインストールする必要があります。詳しくは<a href="/ja/docs/configuration/shared/tcp-brutal/">TCP Brutal</a>を参照してください。</p>
+<h4 id="170-alpha3">1.7.0-alpha.3</h4>
+<ul>
+<li><a href="/ja/docs/configuration/shared/v2ray-transport/#httpupgrade">HTTPUpgrade V2Rayトランスポート</a>に対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>V2Ray 5.10.0で導入されました。</p>
+<p>新しいHTTPUpgradeトランスポートはWebSocketよりもパフォーマンスが高く、CDNの悪用により適しています。</p>
+<h3 id="160">1.6.0</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p>1.5以降の主な変更点</p>
+<ul>
+<li><a href="/ja/docs/clients/apple/">Apple tvOSクライアント</a>をApp Storeで公開しました 🍎</li>
+<li>TUICとHysteria2のBBR輻輳制御を更新 <strong>1</strong></li>
+<li>Hysteria2のBrutal輻輳制御を更新</li>
+<li>Hysteria2に<code>brutal_debug</code>オプションを追加</li>
+<li>従来のHysteriaプロトコルを更新 <strong>2</strong></li>
+<li>TLS自己署名用の鍵ペアを生成するコマンドを追加</li>
+<li>予告どおり<a href="/ja/docs/deprecated/">非推奨機能一覧</a>に記載の機能を削除</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>既存のGo製BBR輻輳制御実装は、いずれもレビューや単体テストを経ていません。この更新は旧実装の複数回送信の不具合に対処するためのものですが、新たな問題が生じる可能性があります。</p>
+<p><strong>2</strong></p>
+<p>原作者との協議に基づき、旧プロトコル（Hysteria 1）のBrutal輻輳制御とQUICプロトコルのパラメータをHysteria 2と一致するように更新しました。</p>
+<h4 id="170-alpha2">1.7.0-alpha.2</h4>
+<ul>
+<li>1.7.0-alpha.1で発生した不具合を修正</li>
+</ul>
+<h4 id="170-alpha1">1.7.0-alpha.1</h4>
+<ul>
+<li>TUNインバウンドで<a href="/ja/docs/configuration/inbound/tun/">経路の除外</a>に対応</li>
+<li><a href="/ja/docs/configuration/shared/listen/">インバウンドのリッスンオプション</a>に<code>udp_disable_domain_unmapping</code>を追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>有効にすると、ドメイン宛てのUDPプロキシリクエストに対して、マッピングされたドメインの代わりに元のパケットアドレスを応答に含めて送信します。</p>
+<p>このオプションは、Surgeのようにドメインアドレスを持つUDPパケットの受信に対応していないクライアントとの互換性を保つためのものです。</p>
+<h4 id="155">1.5.5</h4>
+<ul>
+<li>LinuxでIPv6の<code>auto_route</code>を修正 <strong>1</strong></li>
+<li>旧バージョンのWindowsとmacOS向けのレガシービルドを追加 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><code>auto_route</code>が有効で<code>strict_route</code>が無効の場合に、外部のIPv6アドレスからデバイスにアクセスできるようになりました。</p>
+<p><strong>2</strong>:</p>
+<p>Windows 7、8、Server 2008、Server 2012、およびmacOS 10.13 High Sierra、10.14 Mojaveで動作する最後のバージョンであるGo 1.20でビルドしています。</p>
+<h4 id="160-rc4">1.6.0-rc.4</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="160-rc1">1.6.0-rc.1</h4>
+<ul>
+<li>旧バージョンのWindowsとmacOS向けのレガシービルドを追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>Windows 7、8、Server 2008、Server 2012、およびmacOS 10.13 High Sierra、10.14 Mojaveで動作する最後のバージョンであるGo 1.20でビルドしています。</p>
+<h4 id="160-beta4">1.6.0-beta.4</h4>
+<ul>
+<li>LinuxでIPv6の<code>auto_route</code>を修正 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><code>auto_route</code>が有効で<code>strict_route</code>が無効の場合に、外部のIPv6アドレスからデバイスにアクセスできるようになりました。</p>
+<h4 id="154">1.5.4</h4>
+<ul>
+<li>arm32デバイスでClashキャッシュがクラッシュする問題を修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="160-beta3">1.6.0-beta.3</h4>
+<ul>
+<li>従来のHysteriaプロトコルを更新 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong></p>
+<p>原作者との協議に基づき、旧プロトコル（Hysteria 1）のBrutal輻輳制御とQUICプロトコルのパラメータをHysteria 2と一致するように更新しました。</p>
+<h4 id="160-beta2">1.6.0-beta.2</h4>
+<ul>
+<li>TLS自己署名用の鍵ペアを生成するコマンドを追加</li>
+<li>Hysteria2のBrutal輻輳制御を更新</li>
+<li>arm32デバイスでClashキャッシュがクラッシュする問題を修正</li>
+<li>golang.org/x/netをv0.17.0に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="160-beta3-1">1.6.0-beta.3</h4>
+<ul>
+<li>従来のHysteriaプロトコルを更新 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong></p>
+<p>原作者との協議に基づき、旧プロトコル（Hysteria 1）のBrutal輻輳制御とQUICプロトコルのパラメータをHysteria 2と一致するように更新しました。</p>
+<h4 id="160-beta2-1">1.6.0-beta.2</h4>
+<ul>
+<li>TLS自己署名用の鍵ペアを生成するコマンドを追加</li>
+<li>Hysteria2のBrutal輻輳制御を更新</li>
+<li>arm32デバイスでClashキャッシュがクラッシュする問題を修正</li>
+<li>golang.org/x/netをv0.17.0に更新</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="153">1.5.3</h4>
+<ul>
+<li>Android 14との互換性の問題を修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="160-beta1">1.6.0-beta.1</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="160-alpha5">1.6.0-alpha.5</h4>
+<ul>
+<li>Android 14との互換性の問題を修正</li>
+<li>TUICとHysteria2のBBR輻輳制御を更新 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>既存のGo製BBR輻輳制御実装は、いずれもレビューや単体テストを経ていません。この更新は1.6.0-alpha.1で導入した新しい実装のメモリリークを修正するためのものですが、新たな問題が生じる可能性があります。</p>
+<h4 id="160-alpha4">1.6.0-alpha.4</h4>
+<ul>
+<li>Hysteria2に<code>brutal_debug</code>オプションを追加</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="152">1.5.2</h4>
+<ul>
+<li><a href="/ja/docs/clients/apple/">Apple tvOSクライアント</a>をApp Storeで公開しました 🍎</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="160-alpha3">1.6.0-alpha.3</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="160-alpha2">1.6.0-alpha.2</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="151">1.5.1</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="160-alpha1">1.6.0-alpha.1</h4>
+<ul>
+<li>TUICとHysteria2のBBR輻輳制御を更新 <strong>1</strong></li>
+<li>quic-goをv0.39.0に更新</li>
+<li>gVisorを20230814.0に更新</li>
+<li>予告どおり<a href="/ja/docs/deprecated/">非推奨機能一覧</a>に記載の機能を削除</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>既存のGo製BBR輻輳制御実装は、いずれもレビューや単体テストを経ていません。この更新は旧実装の複数回送信の不具合に対処するためのものですが、新たな問題が生じる可能性があります。</p>
+<h3 id="150">1.5.0</h3>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<p>1.4以降の主な変更点</p>
+<ul>
+<li>TLSで<a href="/ja/docs/configuration/shared/tls/">ECHサーバ</a>に対応</li>
+<li>TLS ECHのクライアント設定を改善</li>
+<li>TLS ECHの鍵ペア生成機能を追加 <strong>1</strong></li>
+<li>QUICベースのプロトコルでTLS ECHに対応 <strong>2</strong></li>
+<li>HTTPインバウンドの<code>set_system_proxy</code>オプションでKDEに対応</li>
+<li>Hysteria2プロトコルに対応 <strong>3</strong></li>
+<li><code>Selector</code>と<code>URLTest</code>のアウトバウンドに<code>interrupt_exist_connections</code>オプションを追加 <strong>4</strong></li>
+<li>ACME TLS証明書発行機能でDNS01チャレンジに対応 <strong>5</strong></li>
+<li><code>merge</code>コマンドを追加 <strong>6</strong></li>
+<li><a href="/ja/docs/deprecated/">非推奨機能一覧</a>に対象機能を明記</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>次のコマンドを使用します。<code>sing-box generate ech-keypair &lt;plain_server_name&gt; [--pq-signature-schemes-enabled]</code></p>
+<p><strong>2</strong>:</p>
+<p><code>Naiveproxy</code>、<code>Hysteria[/2]</code>、<code>TUIC</code>、<code>V2ray QUIC transport</code>を含むすべてのインバウンドとアウトバウンドに対応しています。</p>
+<p><strong>3</strong>:</p>
+<p><a href="/ja/docs/configuration/inbound/hysteria2/">Hysteria2インバウンド</a>と<a href="/ja/docs/configuration/outbound/hysteria2/">Hysteria2アウトバウンド</a>を参照してください。</p>
+<p>プロトコルの説明については<a href="https://v2.hysteria.network">https://v2.hysteria.network</a>を参照してください。</p>
+<p><strong>4</strong>:</p>
+<p>選択したアウトバウンドが変わったときに既存の接続を切断します。</p>
+<p>この設定の影響を受けるのはインバウンド接続のみです。内部接続は常に切断されます。</p>
+<p><strong>5</strong>:</p>
+<p><code>Alibaba Cloud DNS</code>と<code>Cloudflare</code>のみに対応しています。<a href="/ja/docs/configuration/shared/tls/#acme%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89">ACMEフィールド</a>と<a href="/ja/docs/configuration/shared/dns01_challenge/">DNS01チャレンジフィールド</a>を参照してください。</p>
+<p><strong>6</strong>:</p>
+<p>このコマンドは設定ファイル内のパスで参照されるリソースも解析し、TLS証明書やSSH秘密鍵などを設定に直接埋め込んだ形式に置き換えます。</p>
+<h4 id="150-rc6">1.5.0-rc.6</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="146">1.4.6</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="150-rc5">1.5.0-rc.5</h4>
+<ul>
+<li>SOCKS5インバウンドの不適切な認証に関する脆弱性を修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>セキュリティに関するお知らせ</strong></p>
+<p>この更新では、sing-boxのSOCKSインバウンドの不適切な認証に関する脆弱性を修正しました。この脆弱性により、攻撃者は細工したリクエストを送信してユーザ認証を回避できます。安全でない環境でユーザ認証を使用するSOCKSサーバを公開しているすべての方に、直ちに更新することをお勧めします。</p>
+<h4 id="145">1.4.5</h4>
+<ul>
+<li>SOCKS5インバウンドの不適切な認証に関する脆弱性を修正</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>セキュリティに関するお知らせ</strong></p>
+<p>この更新では、sing-boxのSOCKSインバウンドの不適切な認証に関する脆弱性を修正しました。この脆弱性により、攻撃者は細工したリクエストを送信してユーザ認証を回避できます。安全でない環境でユーザ認証を使用するSOCKSサーバを公開しているすべての方に、直ちに更新することをお勧めします。</p>
+<h4 id="150-rc3">1.5.0-rc.3</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="150-beta12">1.5.0-beta.12</h4>
+<ul>
+<li><code>merge</code>コマンドを追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>このコマンドは設定ファイル内のパスで参照されるリソースも解析し、TLS証明書やSSH秘密鍵などを設定に直接埋め込んだ形式に置き換えます。</p>
+<pre><code>Merge configurations
+
+Usage:
+  sing-box merge [output] [flags]
+
+Flags:
+  -h, --help   help for merge
+
+Global Flags:
+  -c, --config stringArray             set configuration file path
+  -C, --config-directory stringArray   set configuration directory path
+  -D, --directory string               set working directory
+      --disable-color                  disable color output
+</code></pre>
+<h4 id="150-beta11">1.5.0-beta.11</h4>
+<ul>
+<li>ACME TLS証明書発行機能でDNS01チャレンジに対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><code>Alibaba Cloud DNS</code>と<code>Cloudflare</code>のみに対応しています。<a href="/ja/docs/configuration/shared/tls/#acme%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89">ACMEフィールド</a>と<a href="/ja/docs/configuration/shared/dns01_challenge/">DNS01チャレンジフィールド</a>を参照してください。</p>
+<h4 id="150-beta10">1.5.0-beta.10</h4>
+<ul>
+<li><code>Selector</code>と<code>URLTest</code>のアウトバウンドに<code>interrupt_exist_connections</code>オプションを追加 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>選択したアウトバウンドが変わったときに既存の接続を切断します。</p>
+<p>この設定の影響を受けるのはインバウンド接続のみです。内部接続は常に切断されます。</p>
+<h4 id="143">1.4.3</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="150-beta8">1.5.0-beta.8</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="142">1.4.2</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="150-beta6">1.5.0-beta.6</h4>
+<ul>
+<li>公式Hysteria2サーバおよびクライアントとの互換性の問題を修正</li>
+<li>不具合の修正と改善</li>
+<li><a href="/ja/docs/deprecated/">非推奨機能一覧</a>に対象機能を明記</li>
+</ul>
+<h4 id="150-beta3">1.5.0-beta.3</h4>
+<ul>
+<li>不具合の修正と改善</li>
+<li>Hysteria2のドキュメントを更新 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><code>fastOpen=false</code>を使用する場合、またはUDP MTUが1200以上の場合に、公式Hysteria2サーバおよびクライアントとの互換性に問題があることを示す注記を追加しました。</p>
+<h4 id="150-beta2">1.5.0-beta.2</h4>
+<ul>
+<li>Hysteria2プロトコルに対応 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><a href="/ja/docs/configuration/inbound/hysteria2/">Hysteria2インバウンド</a>と<a href="/ja/docs/configuration/outbound/hysteria2/">Hysteria2アウトバウンド</a>を参照してください。</p>
+<p>プロトコルの説明については<a href="https://v2.hysteria.network">https://v2.hysteria.network</a>を参照してください。</p>
+<h4 id="150-beta1">1.5.0-beta.1</h4>
+<ul>
+<li>TLSで<a href="/ja/docs/configuration/shared/tls/">ECHサーバ</a>に対応</li>
+<li>TLS ECHのクライアント設定を改善</li>
+<li>TLS ECHの鍵ペア生成機能を追加 <strong>1</strong></li>
+<li>QUICベースのプロトコルでTLS ECHに対応 <strong>2</strong></li>
+<li>HTTPインバウンドの<code>set_system_proxy</code>オプションでKDEに対応</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>次のコマンドを使用します。<code>sing-box generate ech-keypair &lt;plain_server_name&gt; [--pq-signature-schemes-enabled]</code></p>
+<p><strong>2</strong>:</p>
+<p><code>Naiveproxy</code>、<code>Hysteria</code>、<code>TUIC</code>、<code>V2ray QUIC transport</code>を含むすべてのインバウンドとアウトバウンドに対応しています。</p>
+<h4 id="141">1.4.1</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h3 id="140">1.4.0</h3>
+<ul>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<p>1.3以降の主な変更点</p>
+<ul>
+<li>TUICに対応 <strong>1</strong></li>
+<li>TUICクライアントに<code>udp_over_stream</code>オプションを追加 <strong>2</strong></li>
+<li>MultiPath TCPに対応 <strong>3</strong></li>
+<li>TUNインバウンドに<code>include_interface</code>と<code>exclude_interface</code>のオプションを追加</li>
+<li>ネットワーク未接続時やデバイスのアイドル時に定期タスクを一時停止</li>
+<li>AndroidとAppleプラットフォームのクライアントを改善</li>
+</ul>
+<p><em>1</em>:</p>
+<p><a href="/ja/docs/configuration/inbound/tuic/">TUICインバウンド</a>と<a href="/ja/docs/configuration/outbound/tuic/">TUICアウトバウンド</a>を参照してください。</p>
+<p><strong>2</strong>:</p>
+<p>これは<a href="/ja/docs/configuration/shared/udp-over-tcp/">UDP over TCPプロトコル</a>をTUIC向けに移植したもので、TUICにはないQUICストリームベースのUDPリレーモードを提供します。追加のプロトコルであるため、サーバにはsing-boxまたはこのプロトコルと互換性のある別のプログラムを使用する必要があります。</p>
+<p>このモードは通常のUDPプロキシ用途では効果がありません。ストリーミング型のUDPトラフィック（主にQUICストリーム）を中継する場合にのみ使用してください。</p>
+<p><em>3</em>:</p>
+<p>sing-boxをGo 1.21でコンパイルする必要があります。</p>
+<h4 id="140-rc3">1.4.0-rc.3</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="140-rc2">1.4.0-rc.2</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="140-rc1">1.4.0-rc.1</h4>
+<ul>
+<li>TUICのUDP処理を修正</li>
+</ul>
+<h4 id="140-beta6">1.4.0-beta.6</h4>
+<ul>
+<li>TUICクライアントに<code>udp_over_stream</code>オプションを追加 <strong>1</strong></li>
+<li>TUNインバウンドに<code>include_interface</code>と<code>exclude_interface</code>のオプションを追加</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>これは<a href="/ja/docs/configuration/shared/udp-over-tcp/">UDP over TCPプロトコル</a>をTUIC向けに移植したもので、TUICにはないQUICストリームベースのUDPリレーモードを提供します。追加のプロトコルであるため、サーバにはsing-boxまたはこのプロトコルと互換性のある別のプログラムを使用する必要があります。</p>
+<p>このモードは通常のUDPプロキシ用途では効果がありません。ストリーミング型のUDPトラフィック（主にQUICストリーム）を中継する場合にのみ使用してください。</p>
+<h4 id="140-beta5">1.4.0-beta.5</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="140-beta4">1.4.0-beta.4</h4>
+<ul>
+<li>GUIクライアントでグループの展開状態を保存</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="140-beta3">1.4.0-beta.3</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="140-beta2">1.4.0-beta.2</h4>
+<ul>
+<li>MultiPath TCPに対応 <strong>1</strong></li>
+<li>上流の変更に伴い、Go 1.18と1.19でのQUICサポートを終了</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>1</em>:</p>
+<p>sing-boxをGo 1.21でコンパイルする必要があります。</p>
+<h4 id="140-beta1">1.4.0-beta.1</h4>
+<ul>
+<li>TUICに対応 <strong>1</strong></li>
+<li>ネットワーク未接続時やデバイスのアイドル時に定期タスクを一時停止</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>1</em>:</p>
+<p><a href="/ja/docs/configuration/inbound/tuic/">TUICインバウンド</a>と<a href="/ja/docs/configuration/outbound/tuic/">TUICアウトバウンド</a>を参照してください。</p>
+<h4 id="136">1.3.6</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="135">1.3.5</h4>
+<ul>
+<li>不具合の修正と改善</li>
+<li><a href="/ja/docs/clients/apple/">Apple tvOS</a>向けクライアントアプリを公開 <strong>1</strong></li>
+<li>Androidクライアントでアプリごとのプロキシと、アプリのインストール/更新時のトリガーに対応</li>
+<li>Android/iOS/macOSクライアントでプロファイルの共有に対応</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>tvOS 17が必要なため、現時点ではアプリをApp Storeに提出できません。ダウンロードはTestFlightからのみ可能です。</p>
+<h4 id="134">1.3.4</h4>
+<ul>
+<li>不具合の修正と改善</li>
+<li><a href="https://apps.apple.com/us/app/sing-box/id6451272673">App Store</a>で公開しました。これからもずっと無料です! 審査の厳格化と長期化により、ストア版のリリースが遅れる点にご注意ください。</li>
+<li>macOSクライアントのスタンドアロン版を作成しました（従来のアプリ拡張はApp Storeでの配信に依存しています）。リリースページからSFM-version-universal.zipをダウンロードできます。</li>
+</ul>
+<h4 id="133">1.3.3</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="131-rc1">1.3.1-rc.1</h4>
+<ul>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<h4 id="131-beta3">1.3.1-beta.3</h4>
+<ul>
+<li><a href="/ja/docs/clients/apple/">新しいiOS</a>および<a href="/ja/docs/clients/apple/">macOS</a>向けクライアントアプリを公開 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>以前のTestFlightリンクとアプリは無効になりました。</p>
+<h4 id="131-beta2">1.3.1-beta.2</h4>
+<ul>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<h4 id="131-beta1">1.3.1-beta.1</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h3 id="130">1.3.0</h3>
+<ul>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<p>1.2以降の主な変更点</p>
+<ul>
+<li><a href="/ja/docs/configuration/dns/fakeip/">FakeIP</a>に対応 <strong>1</strong></li>
+<li>多重化を改善 <strong>2</strong></li>
+<li><a href="/ja/docs/configuration/dns/#reverse_mapping">DNS逆マッピング</a>に対応</li>
+<li>DNSルールアクション<code>rewrite_ttl</code>を追加</li>
+<li>Clash APIオプション<code>store_fakeip</code>を追加</li>
+<li><a href="/ja/docs/configuration/outbound/wireguard/#peers">WireGuard</a>アウトバウンドで複数のピアに対応</li>
+<li>ループバック検出を追加</li>
+<li>Clash APIにClash.Meta APIとの互換性を追加</li>
+<li>Clashの<code>external_ui</code>で指定したディレクトリが空の場合、デフォルトでYacd-metaをダウンロード</li>
+<li>HTTPアウトバウンドにpathとheadersオプションを追加</li>
+<li>ネットワークの変更後にURLTestを再実行</li>
+<li>iOSで<code>system</code> TUNスタックを修正</li>
+<li>Android/iOSのネットワーク監視を修正</li>
+<li>VLESSとXUDPのプロトコルを更新</li>
+<li>Clash APIなどのトラフィック統計システムとspliceを併用できるように変更</li>
+<li>アイドル接続のメモリ使用量を大幅に削減</li>
+<li>DNSキャッシュを改善</li>
+<li>DNSに<code>independent_cache</code><a href="/ja/docs/configuration/dns/#independent_cache">オプション</a>を追加</li>
+<li>Shadowsocksクライアントを再実装</li>
+<li>VLESSアウトバウンドで多重化に対応</li>
+<li>システムTUNスタックが動作するようにWindowsファイアウォールのルールを自動追加</li>
+<li>ShadowTLSクライアントのTLS 1.2対応を修正</li>
+<li>Clashキャッシュファイルに<code>cache_id</code><a href="/ja/docs/configuration/experimental/cache-file/#cache_id">オプション</a>を追加</li>
+<li>Androidの<code>local</code> DNSトランスポートを修正</li>
+</ul>
+<p><em>1</em>:</p>
+<p>詳しくは<a href="https://github.com/SagerNet/sing-box/blob/v1.3.0/docs/faq/fakeip.md">FAQ</a>を参照してください。</p>
+<p><em>2</em>:</p>
+<p>新しい多重化プロトコル<code>h2mux</code>と多重化オプション<code>padding</code>を追加しました。<a href="/ja/docs/configuration/shared/multiplex/">多重化</a>を参照してください。</p>
+<h4 id="13-rc2">1.3-rc2</h4>
+<ul>
+<li>Androidの<code>local</code> DNSトランスポートを修正</li>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<h4 id="13-rc1">1.3-rc1</h4>
+<ul>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<h4 id="13-beta14">1.3-beta14</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="13-beta13">1.3-beta13</h4>
+<ul>
+<li>fakeipドメインの解決を修正 <strong>1</strong></li>
+<li>L3ルーティングを非推奨に変更</li>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<p><strong>1</strong>:</p>
+<p>接続先アドレスをfakeipから取得した場合は、サーバタイプがfakeipのDNSルールをスキップします。</p>
+<h4 id="13-beta12">1.3-beta12</h4>
+<ul>
+<li>システムTUNスタックが動作するようにWindowsファイアウォールのルールを自動追加</li>
+<li>ShadowTLSクライアントのTLS 1.2対応を修正</li>
+<li>Clashキャッシュファイルに<code>cache_id</code><a href="/ja/docs/configuration/experimental/cache-file/#cache_id">オプション</a>を追加</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="13-beta11">1.3-beta11</h4>
+<ul>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<h4 id="13-beta10">1.3-beta10</h4>
+<ul>
+<li>直接コピーを改善 <strong>1</strong></li>
+<li>DNSキャッシュを改善</li>
+<li>DNSに<code>independent_cache</code><a href="/ja/docs/configuration/dns/#independent_cache">オプション</a>を追加</li>
+<li>Shadowsocksクライアントを再実装 <strong>2</strong></li>
+<li>VLESSアウトバウンドで多重化に対応</li>
+<li>WireGuardのgVisor TCP接続にTCPキープアライブを設定</li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<ul>
+<li>Clash APIなどのトラフィック統計システムとspliceを併用できるように変更</li>
+<li>アイドル接続のメモリ使用量を大幅に削減</li>
+</ul>
+<p><strong>2</strong>:</p>
+<p>パフォーマンスを向上させ、メモリ使用量を削減しました。</p>
+<h4 id="13-beta9">1.3-beta9</h4>
+<ul>
+<li>多重化を改善 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>1</em>:</p>
+<p>新しい多重化プロトコル<code>h2mux</code>と多重化オプション<code>padding</code>を追加しました。<a href="/ja/docs/configuration/shared/multiplex/">多重化</a>を参照してください。</p>
+<h4 id="126">1.2.6</h4>
+<ul>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<h4 id="13-beta8">1.3-beta8</h4>
+<ul>
+<li>iOSで<code>system</code> TUNスタックを修正</li>
+<li>Android/iOSのネットワーク監視を修正</li>
+<li>VLESSとXUDPのプロトコルを更新 <strong>1</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><em>1</em>:</p>
+<p>visionフローが有効な場合、この更新によりVLESSのXUDPに互換性のない変更が加わります。</p>
+<h4 id="13-beta7">1.3-beta7</h4>
+<ul>
+<li>HTTPアウトバウンドに<code>path</code>と<code>headers</code>のオプションを追加</li>
+<li>Shadowsocksの従来のAEADインバウンドで複数ユーザに対応</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="124">1.2.4</h4>
+<ul>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="13-beta6">1.3-beta6</h4>
+<ul>
+<li>WireGuardの再接続を修正</li>
+<li>ネットワークの変更後にURLTestを再実行</li>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<h4 id="13-beta5">1.3-beta5</h4>
+<ul>
+<li>Clash APIにClash.Meta APIとの互換性を追加</li>
+<li>Clashの<code>external_ui</code>で指定したディレクトリが空の場合、デフォルトでYacd-metaをダウンロード</li>
+<li>HTTPアウトバウンドにpathとheadersオプションを追加</li>
+<li>不具合の修正と改善</li>
+</ul>
+<h4 id="13-beta4">1.3-beta4</h4>
+<ul>
+<li>不具合を修正</li>
+</ul>
+<h4 id="13-beta2">1.3-beta2</h4>
+<ul>
+<li>Clashの<code>external_ui</code>で指定したディレクトリが空の場合、clash-dashboardをダウンロード</li>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<h4 id="13-beta1">1.3-beta1</h4>
+<ul>
+<li><a href="/ja/docs/configuration/dns/#reverse_mapping">DNS逆マッピング</a>に対応</li>
+<li><a href="https://github.com/SagerNet/sing-box/blob/v1.3.0/docs/configuration/route/ip-rule.md">L3ルーティング</a>に対応 <strong>1</strong></li>
+<li>DNSルールアクション<code>rewrite_ttl</code>を追加</li>
+<li><a href="/ja/docs/configuration/dns/fakeip/">FakeIP</a>に対応 <strong>2</strong></li>
+<li>Clash APIオプション<code>store_fakeip</code>を追加</li>
+<li><a href="/ja/docs/configuration/outbound/wireguard/#peers">WireGuard</a>アウトバウンドで複数のピアに対応</li>
+<li>ループバック検出を追加</li>
+</ul>
+<p><em>1</em>:</p>
+<p>現在は、<a href="https://github.com/SagerNet/sing-box/blob/v1.3.0/docs/examples/wireguard-direct.md">接続を直接WireGuardにルーティング</a>したり、IP層で接続をブロックしたりするために使用できます。</p>
+<p><em>2</em>:</p>
+<p>詳しくは<a href="https://github.com/SagerNet/sing-box/blob/v1.3.0/docs/faq/fakeip.md">FAQ</a>を参照してください。</p>
+<h4 id="123">1.2.3</h4>
+<ul>
+<li><a href="/ja/docs/clients/android/">新しいAndroidクライアントアプリ</a>を公開</li>
+<li>UDPのドメイン宛先NATを改善</li>
+<li>realityプロトコルを更新</li>
+<li>DNSレスポンスのTTL計算を修正</li>
+<li>V2Ray HTTPトランスポートの互換性を修正</li>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<h4 id="122">1.2.2</h4>
+<ul>
+<li>DNSルールで<code>any</code>アウトバウンドを許可 <strong>1</strong></li>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<p><em>1</em>:</p>
+<p>サーバのアドレスを解決するクエリにマッチさせるには、<code>any</code>アウトバウンドルールを使用できるようになりました。すべてのサーバドメインを<code>domain</code>ルールに列挙する必要がなくなります。</p>
+<h4 id="121">1.2.1</h4>
+<ul>
+<li>V2Ray HTTPトランスポートのリクエストでデフォルトホストが欠けていた問題を修正</li>
+<li>macOSでTUNの起動時と終了時にDNSキャッシュを消去</li>
+<li>TUNのDNSハイジャックとsystemd-resolvedの互換性の問題を修正</li>
+</ul>
+<h3 id="120">1.2.0</h3>
+<ul>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<p>1.1以降の主な変更点</p>
+<ul>
+<li><a href="/ja/docs/clients/apple/">新しいiOSクライアントアプリ</a>を公開</li>
+<li><a href="/ja/docs/configuration/shared/udp-over-tcp/">UDP over TCPプロトコルバージョン2</a>を導入</li>
+<li>TUNインバウンドに<a href="/ja/docs/configuration/inbound/tun/#platform">プラットフォームオプション</a>を追加</li>
+<li><a href="https://github.com/ihciah/shadow-tls/blob/master/docs/protocol-v3-en.md">ShadowTLSプロトコルv3</a>を追加</li>
+<li><a href="/ja/docs/configuration/inbound/vless/">VLESSサーバ</a>と<a href="/ja/docs/configuration/outbound/vless/#flow">vision</a>に対応</li>
+<li><a href="/ja/docs/configuration/shared/tls/">reality TLS</a>に対応</li>
+<li><a href="/ja/docs/configuration/ntp/">NTPサービス</a>を追加</li>
+<li><a href="/ja/docs/configuration/dns/server/">DHCP DNSサーバ</a>に対応</li>
+<li>SSHの<a href="/ja/docs/configuration/outbound/ssh/">ホスト鍵の検証</a>に対応</li>
+<li>DNSルール項目<a href="/ja/docs/configuration/dns/rule/">query_type</a>を追加</li>
+<li>V2Rayトランスポートでフォールバックに対応</li>
+<li>HTTPベースのV2RayトランスポートでカスタムTLSサーバに対応</li>
+<li>HTTPベースのV2Rayトランスポートでヘルスチェックに対応</li>
+<li>複数の設定ファイルに対応</li>
+</ul>
+<h4 id="12-rc1">1.2-rc1</h4>
+<ul>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<h4 id="12-beta10">1.2-beta10</h4>
+<ul>
+<li>複数の設定ファイルに対応 <strong>1</strong></li>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<p><em>1</em>:</p>
+<p><code>--config</code>または<code>-c</code>パラメータを複数回指定できるようになりました。新しい<code>--config-directory</code>または<code>-C</code>パラメータを使って、ディレクトリ内のすべての設定ファイルを読み込むこともできます。</p>
+<p>読み込んだ設定ファイルは名前順に並べ替えられます。マージの順序を指定したい場合はファイル名の先頭に数字を付けてください。</p>
+<h4 id="117">1.1.7</h4>
+<ul>
+<li>VMessサーバの安定性を向上</li>
+<li>Windowsで<code>auto_detect_interface</code>がデフォルトインターフェイスを誤認する問題を修正</li>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<h4 id="12-beta9">1.2-beta9</h4>
+<ul>
+<li><a href="/ja/docs/configuration/shared/udp-over-tcp/">UDP over TCPプロトコルバージョン2</a>を導入</li>
+<li>HTTPベースのV2Rayトランスポートでヘルスチェックに対応</li>
+<li>reality TLS設定のshort_idの長さ制限を撤廃</li>
+<li>不具合を修正し、依存関係を更新</li>
+</ul>
+<h4 id="12-beta8">1.2-beta8</h4>
+<ul>
+<li>realityとuTLSのライブラリを更新</li>
+<li>Windowsで<code>auto_detect_interface</code>がデフォルトインターフェイスを誤認する問題を修正</li>
+</ul>
+<h4 id="12-beta7">1.2-beta7</h4>
+<ul>
+<li>VLESSのvisionサブプロトコルとXray-coreクライアント間の互換性の問題を修正</li>
+<li>VMessサーバの安定性を向上</li>
+</ul>
+<h4 id="12-beta6">1.2-beta6</h4>
+<ul>
+<li><a href="/ja/docs/clients/apple/">新しいiOSクライアントアプリ</a>を公開</li>
+<li>TUNインバウンドに<a href="/ja/docs/configuration/inbound/tun/#platform">プラットフォームオプション</a>を追加</li>
+<li>HTTPベースのV2RayトランスポートでカスタムTLSサーバに対応</li>
+<li>generateコマンドを追加</li>
+<li>VLESSでXUDPをデフォルトで有効化</li>
+<li>realityサーバを更新</li>
+<li>visionプロトコルを更新</li>
+<li><a href="/ja/docs/configuration/inbound/vless/#usersflow">VLESSサーバのユーザフロー</a>を修正</li>
+<li>不具合を修正</li>
+<li>依存関係を更新</li>
+</ul>
+<h4 id="12-beta5">1.2-beta5</h4>
+<ul>
+<li><a href="/ja/docs/configuration/inbound/vless/">VLESSサーバ</a>と<a href="/ja/docs/configuration/outbound/vless/#flow">vision</a>に対応</li>
+<li><a href="/ja/docs/configuration/shared/tls/">reality TLS</a>に対応</li>
+<li>プライベートアドレスのマッチングを修正</li>
+</ul>
+<h4 id="116">1.1.6</h4>
+<ul>
+<li>VMessリクエストを改善</li>
+<li>LinuxでのIPv6リダイレクトを修正</li>
+<li>GeoIPのprivateのマッチングを修正</li>
+<li>HysteriaのUDPメッセージの解析を修正</li>
+<li>SOCKSの接続応答を修正</li>
+<li>トランスポートが有効な場合はVMessのヘッダ保護を無効化</li>
+<li>QUIC v2のバージョン番号と初期ソルトを更新</li>
+</ul>
+<h4 id="12-beta4">1.2-beta4</h4>
+<ul>
+<li><a href="/ja/docs/configuration/ntp/">NTPサービス</a>を追加</li>
+<li>ShadowTLSで複数のサーバ名と複数のユーザに対応</li>
+<li>ShadowTLS v3で厳格モードに対応</li>
+<li>ShadowTLS v3でuTLSに対応</li>
+</ul>
+<h4 id="12-beta3">1.2-beta3</h4>
+<ul>
+<li>QUIC v2のバージョン番号と初期ソルトを更新</li>
+<li>ShadowTLS v3の実装を修正</li>
+</ul>
+<h4 id="12-beta2">1.2-beta2</h4>
+<ul>
+<li><a href="https://github.com/ihciah/shadow-tls/blob/master/docs/protocol-v3-en.md">ShadowTLSプロトコルv3</a>を追加</li>
+<li>V2Rayトランスポートでフォールバックに対応</li>
+<li>HysteriaのUDPメッセージの解析を修正</li>
+<li>SOCKSの接続応答を修正</li>
+<li>トランスポートが有効な場合はVMessのヘッダ保護を無効化</li>
+</ul>
+<h4 id="12-beta1">1.2-beta1</h4>
+<ul>
+<li><a href="/ja/docs/configuration/dns/server/">DHCP DNSサーバ</a>に対応</li>
+<li>SSHの<a href="/ja/docs/configuration/outbound/ssh/">ホスト鍵の検証</a>に対応</li>
+<li>DNSルール項目<a href="/ja/docs/configuration/dns/rule/">query_type</a>を追加</li>
+<li>V2Rayの<a href="/ja/docs/configuration/experimental/v2ray-api/#statsusers">ユーザ統計</a>APIを追加</li>
+<li>新しいClash DNSクエリAPIを追加</li>
+<li>VMessリクエストを改善</li>
+<li>LinuxでのIPv6リダイレクトを修正</li>
+<li>GeoIPのprivateのマッチングを修正</li>
+</ul>
+<h4 id="115">1.1.5</h4>
+<ul>
+<li>Go 1.20に対応</li>
+<li>インバウンドのDFのデフォルト値を修正</li>
+<li>Naiveインバウンドのauth_userルーティングを修正</li>
+<li>gRPC Liteのヘッダを修正</li>
+<li>ルーティングルールでドメイン名の大文字と小文字を区別しないように変更</li>
+</ul>
+<h4 id="114">1.1.4</h4>
+<ul>
+<li>DNSログを修正</li>
+<li>クローズ後のHTTP/2接続に書き込む問題を修正</li>
+<li>IPv6アドレスを直接指定したときのUDP DNSトランスポートの作成処理を修正</li>
+</ul>
+<h4 id="112">1.1.2</h4>
+<ul>
+<li>HTTPプロキシ認証を修正</li>
+<li>ストリームパケット接続からのユーザ取得を修正</li>
+<li>DNSレスポンスのTTLを修正</li>
+<li>パケット接続の上書き処理を修正</li>
+<li>システムプロキシのバイパスリストを上書きしないように変更</li>
+<li>DNSログを改善</li>
+</ul>
+<h4 id="111">1.1.1</h4>
+<ul>
+<li>ACME設定を修正</li>
+<li>VMessのパケット接続を修正</li>
+<li>quic-goのDF設定エラーを抑制</li>
+</ul>
+<h4 id="11">1.1</h4>
+<ul>
+<li>Clashキャッシュの終了処理を修正</li>
+</ul>
+<p>1.0以降の主な変更点</p>
+<ul>
+<li>AndroidのVpnServiceとの併用に対応</li>
+<li>WireGuardアウトバウンドでTUNに対応</li>
+<li>システムTUNスタックを追加</li>
+<li>設定ファイルにコメントフィルタを追加</li>
+<li>PROXYプロトコルヘッダを省略可能にするオプションを追加</li>
+<li>Clashモードとその永続化に対応</li>
+<li>アウトバウンドのTLSオプションでTLS ECHとuTLSに対応</li>
+<li>simple-obfsとv2ray-pluginを内蔵</li>
+<li>ShadowsocksRアウトバウンドを追加</li>
+<li>VLESSアウトバウンドとXUDPを追加</li>
+<li>HysteriaのTCPハンドシェイク応答待ちを省略</li>
+<li>すべてのインバウンドでV2Ray Muxに対応</li>
+<li>VMessでXUDPに対応</li>
+<li>WebSocketの書き込み処理を改善</li>
+<li>TProxyの書き戻し処理を改善</li>
+<li>Windowsのマルチホーム環境での標準のDNS名前解決動作によるDNSリークを修正</li>
+<li>リッスンオプションsniff_timeoutを追加</li>
+<li>TUNでカスタムルートに対応</li>
+<li>WireGuardの予約バイトをカスタマイズするオプションを追加</li>
+<li>bind_addressをIPv4用とIPv6用に分割</li>
+<li>ShadowTLS v1とv2に対応</li>
+</ul>
+<h4 id="11-rc1">1.1-rc1</h4>
+<ul>
+<li>HTTP/2サーバのTLS設定を修正</li>
+<li>Shadowsocksマルチユーザインバウンドで無効な暗号方式を入力するとクラッシュする問題を修正</li>
+<li>UDPのリッスン処理を修正</li>
+<li>macOSで無効なパケットのチェックを修正</li>
+</ul>
+<h4 id="11-beta18">1.1-beta18</h4>
+<ul>
+<li>ShadowTLSサーバのアクティブプロービング対策を強化 <strong>1</strong></li>
+</ul>
+<p><strong>1</strong>:</p>
+<p><code>fallback_after</code>オプションを削除しました。</p>
+<h4 id="11-beta17">1.1-beta17</h4>
+<ul>
+<li>ShadowTLSサーバを修正 <strong>1</strong></li>
+</ul>
+<p><em>1</em>:</p>
+<p><a href="https://github.com/SagerNet/sing-box/blob/ffd54eef6c71a4e847d53fb38d3622d689ea026d/docs/configuration/inbound/shadowtls.md#fallback_after">fallback_after</a>オプションを追加しました。</p>
+<h4 id="107">1.0.7</h4>
+<ul>
+<li>x/h2の新しいデッドラインに対応</li>
+<li>パイプのコピー処理を修正</li>
+<li>XPlusパケットの復号処理を修正</li>
+<li>macOS Venturaでプロセス名のマッチングを修正</li>
+<li>smuxのキープアライブを修正</li>
+<li>VMessリクエストのバッファを修正</li>
+<li>h2cトランスポートを修正</li>
+<li>TorのGeoIPを修正</li>
+<li>MuxクライアントのUDP接続を修正</li>
+<li>DNSトランスポートのデフォルト戦略を修正</li>
+</ul>
+<h4 id="11-beta16">1.1-beta16</h4>
+<ul>
+<li>ShadowTLSサーバを改善</li>
+<li>DNSトランスポートのデフォルト戦略を修正</li>
+<li>uTLSをv1.2.0に更新</li>
+</ul>
+<h4 id="11-beta15">1.1-beta15</h4>
+<ul>
+<li>x/h2の新しいデッドラインに対応</li>
+<li>MuxクライアントのUDP接続を修正</li>
+<li>DNSバッファを修正</li>
+<li>QUIC DNSの再試行処理を修正</li>
+<li>TLS設定の作成処理を修正</li>
+<li>WebSocketのALPNを修正</li>
+<li>TorのGeoIPを修正</li>
+</ul>
+<h4 id="11-beta14">1.1-beta14</h4>
+<ul>
+<li>Hysteriaインバウンドで複数ユーザに対応 <strong>1</strong></li>
+<li>標準のgRPCでカスタムTLSクライアントに対応</li>
+<li>smuxのキープアライブを修正</li>
+<li>VMessリクエストのバッファを修正</li>
+<li>デフォルトのローカルDNSサーバの動作を修正</li>
+<li>h2cトランスポートを修正</li>
+</ul>
+<p><em>1</em>:</p>
+<p><code>auth</code>フィールドと<code>auth_str</code>フィールドを<code>users</code>フィールドに置き換えました。</p>
+<h4 id="11-beta13">1.1-beta13</h4>
+<ul>
+<li>WireGuardアウトバウンドにワーカー数を指定するオプションを追加</li>
+<li>bind_addressをIPv4用とIPv6用に分割</li>
+<li>WFPの操作を厳格なルーティングに移動</li>
+<li>WireGuardアウトバウンドの終了時にパニックが発生する問題を修正</li>
+<li>macOS Venturaでプロセス名のマッチングを修正</li>
+<li>QUICの接続マイグレーションを修正（@HyNetwork）</li>
+<li>QUICクライアントのSNI処理を修正（@HyNetwork）</li>
+</ul>
+<h4 id="11-beta12">1.1-beta12</h4>
+<ul>
+<li>uTLS設定を修正</li>
+<li>quic-goをv0.30.0に更新</li>
+<li>cloudflare-tlsをgo1.18.7に更新</li>
+</ul>
+<h4 id="11-beta11">1.1-beta11</h4>
+<ul>
+<li>WireGuardの予約バイトをカスタマイズするオプションを追加</li>
+<li>ShadowTLS v2を修正</li>
+<li>HTTP/3 DNSトランスポートを修正</li>
+<li>パイプのコピー処理を修正</li>
+<li>XPlusパケットの復号処理を修正</li>
+<li>V2Ray APIを修正</li>
+<li>ネットワーク未接続時のエラーを抑制</li>
+<li>ローカルDNSトランスポートを改善</li>
+</ul>
+<h4 id="11-beta10">1.1-beta10</h4>
+<ul>
+<li>リッスンオプション<a href="/ja/docs/configuration/shared/listen/#sniff_timeout">sniff_timeout</a>を追加</li>
+<li>TUNで<a href="/ja/docs/configuration/inbound/tun/#inet4_route_address">カスタムルート</a>に対応 <strong>1</strong></li>
+<li>インターフェイス監視を修正</li>
+<li>WebSocketのヘッドルームを修正</li>
+<li>uTLSハンドシェイクを修正</li>
+<li>SSHアウトバウンドを修正</li>
+<li>分割されたQUIC ClientHelloのスニッフィングを修正</li>
+<li>HysteriaのDFを修正</li>
+<li>Naiveのオーバーフローを修正</li>
+<li>UDP接続の前に宛先を確認</li>
+<li>uTLSをv1.1.5に更新</li>
+<li>tfo-goをv2.0.2に更新</li>
+<li>fsnotifyをv1.6.0に更新</li>
+<li>grpcをv1.50.1に更新</li>
+</ul>
+<p><em>1</em>:</p>
+<p>Windowsの<code>strict_route</code>を削除しました。</p>
+<h4 id="106">1.0.6</h4>
+<ul>
+<li>SSHアウトバウンドを修正</li>
+<li>分割されたQUIC ClientHelloのスニッフィングを修正</li>
+<li>Naiveのオーバーフローを修正</li>
+<li>UDP接続の前に宛先を確認</li>
+</ul>
+<h4 id="11-beta9">1.1-beta9</h4>
+<ul>
+<li>Windowsのルーティングを修正 <strong>1</strong></li>
+<li><a href="/ja/docs/configuration/experimental/v2ray-api/">V2Ray統計API</a>を追加</li>
+<li>ShadowTLS v2に対応 <strong>2</strong></li>
+<li>不具合の修正と改善</li>
+</ul>
+<p><strong>1</strong>:</p>
+<ul>
+<li>Windowsの<a href="https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd197552%28v%3Dws.10%29">マルチホーム環境での標準のDNS名前解決動作</a>によるDNSリークを修正</li>
+<li>起動時と終了時にWindowsのDNSキャッシュを消去</li>
+</ul>
+<p><strong>2</strong>:</p>
+<p><a href="/ja/docs/configuration/inbound/shadowtls/#version">ShadowTLSインバウンド</a>と<a href="/ja/docs/configuration/outbound/shadowtls/#version">ShadowTLSアウトバウンド</a>を参照してください。</p>
+<h4 id="11-beta8">1.1-beta8</h4>
+<ul>
+<li>終了時のリークを修正</li>
+<li>WebSocketの書き込み処理を改善</li>
+<li>TProxyの書き戻し処理を改善</li>
+<li>4in6の処理を改善</li>
+<li>Shadowsocksプラグインを修正</li>
+<li>トランスポート接続の送信元アドレスが欠けていた問題を修正</li>
+<li>FQDNを使用するSOCKS5アウトバウンド接続を修正</li>
+<li>grpc-goからの送信元アドレスの読み取りを修正</li>
+</ul>
+<h4 id="105">1.0.5</h4>
+<ul>
+<li>トランスポート接続の送信元アドレスが欠けていた問題を修正</li>
+<li>FQDNを使用するSOCKS5アウトバウンド接続を修正</li>
+<li>grpc-goからの送信元アドレスの読み取りを修正</li>
+</ul>
+<h4 id="11-beta7">1.1-beta7</h4>
+<ul>
+<li>VMessインバウンドでV2Ray MuxとXUDPに対応</li>
+<li>VMessアウトバウンドでXUDPに対応</li>
+<li>directアウトバウンドでデフォルトでDFを無効化</li>
+<li>1.1-beta6の不具合を修正</li>
+</ul>
+<h4 id="11-beta6">1.1-beta6</h4>
+<ul>
+<li><a href="/ja/docs/configuration/outbound/urltest/">URLTestアウトバウンド</a>を追加</li>
+<li>1.1-beta5の不具合を修正</li>
+</ul>
+<h4 id="11-beta5">1.1-beta5</h4>
+<ul>
+<li>versionコマンドでタグを表示</li>
+<li>Clashのhelloを外部UIにリダイレクト</li>
+<li>ShadowsocksRの実装をClashに移行</li>
+<li>gVisorをオプション化 <strong>1</strong></li>
+<li>miekg/dnsを使用するようにリファクタリング</li>
+<li>バインド制御をリファクタリング</li>
+<li>Go 1.18でのビルドを修正</li>
+<li>Clashのstore-selectedを修正</li>
+<li>gRPC接続の終了処理を修正</li>
+<li>ポートルールのマッチングロジックを修正</li>
+<li>Clash APIのプロキシタイプを修正</li>
+</ul>
+<p><em>1</em>:</p>
+<p>ビルドタグ<code>no_gvisor</code>を<code>with_gvisor</code>に置き換えました。</p>
+<p>デフォルトのTUNスタックをsystemに変更しました。</p>
+<h4 id="104">1.0.4</h4>
+<ul>
+<li>gRPC接続の終了処理を修正</li>
+<li>ポートルールのマッチングロジックを修正</li>
+<li>Clash APIのプロキシタイプを修正</li>
+</ul>
+<h4 id="11-beta4">1.1-beta4</h4>
+<ul>
+<li><a href="/ja/docs/configuration/outbound/shadowsocks/#plugin">Shadowsocksプラグイン</a>としてsimple-obfsとv2ray-pluginを内蔵</li>
+<li><a href="https://github.com/SagerNet/sing-box/blob/v1.1.0/docs/configuration/outbound/shadowsocksr.md">ShadowsocksRアウトバウンド</a>を追加</li>
+<li><a href="/ja/docs/configuration/outbound/vless/">VLESSアウトバウンドとXUDP</a>を追加</li>
+<li>HysteriaのTCPハンドシェイク応答待ちを省略</li>
+<li>SOCKS4クライアントを修正</li>
+<li>Hysteriaインバウンドを修正</li>
+<li>同時書き込みの不具合を修正</li>
+</ul>
+<h4 id="103">1.0.3</h4>
+<ul>
+<li>SOCKS4クライアントを修正</li>
+<li>Hysteriaインバウンドを修正</li>
+<li>同時書き込みの不具合を修正</li>
+</ul>
+<h4 id="11-beta3">1.1-beta3</h4>
+<ul>
+<li>HTTP/2クライアントでカスタムTLSクライアントを使用する際の不具合を修正</li>
+<li>1.1-beta2の不具合を修正</li>
+</ul>
+<h4 id="11-beta2">1.1-beta2</h4>
+<ul>
+<li>Clashモードとその永続化に対応 <strong>1</strong></li>
+<li>アウトバウンドのTLSオプションでTLS ECHとuTLSに対応 <strong>2</strong></li>
+<li>SOCKS4リクエストを修正</li>
+<li>空のDNS結果の処理を修正</li>
+</ul>
+<p><em>1</em>:</p>
+<p>Clash APIを使ったモード切り替えと<code>store-selected</code>に対応しました。<a href="/ja/docs/configuration/experimental/">実験的機能</a>を参照してください。</p>
+<p><em>2</em>:</p>
+<p>ECH（Encrypted Client Hello）は、クライアントがClientHelloメッセージの先頭部分を暗号化できるようにするTLS拡張です。<a href="/ja/docs/configuration/shared/tls/#ech%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89">TLS#ECH</a>を参照してください。</p>
+<p>uTLSは“crypto/tls”のフォークで、ClientHelloのフィンガープリンティングに対する耐性を提供します。<a href="/ja/docs/configuration/shared/tls/#utls">TLS#uTLS</a>を参照してください。</p>
+<h4 id="102">1.0.2</h4>
+<ul>
+<li>SOCKS4リクエストを修正</li>
+<li>空のDNS結果の処理を修正</li>
+</ul>
+<h4 id="11-beta1">1.1-beta1</h4>
+<ul>
+<li>AndroidのVpnServiceとの併用に対応 <strong>1</strong></li>
+<li>WireGuardアウトバウンドでTUNに対応 <strong>2</strong></li>
+<li>システムTUNスタックを追加 <strong>3</strong></li>
+<li>設定ファイルにコメントフィルタを追加 <strong>4</strong></li>
+<li>PROXYプロトコルヘッダを省略可能にするオプションを追加</li>
+<li>smuxに半クローズを追加</li>
+<li>UDPでDFをデフォルトで設定 <strong>5</strong></li>
+<li>TUNのデフォルトMTUを9000に設定</li>
+<li>gVisorを20220905.0に更新</li>
+</ul>
+<p><em>1</em>:</p>
+<p>以前のバージョンでは、TUNを有効にするとAndroid VPNが動作しませんでした。</p>
+<p>VPN上でのTUNの使用と、TUN上でのVPNの使用に対応しました。<a href="/ja/docs/configuration/inbound/tun/#auto_route">TUNインバウンド</a>を参照してください。</p>
+<p><em>2</em>:</p>
+<p>以前のリリースでは、WireGuardアウトバウンドにパフォーマンスの低いgVisor仮想インターフェイスを使用していました。</p>
+<p>システムインターフェイスを自動的に利用できるようにしたことで、wireguard-goと同等のパフォーマンスを実現しました。</p>
+<p><em>3</em>:</p>
+<p>gVisorに依存せず、状況によってはパフォーマンスが向上します。</p>
+<p>互換性は低く、一部の環境では利用できない場合があります。</p>
+<p><em>4</em>:</p>
+<p>コメント付きのJSON設定ファイルに対応しました。</p>
+<p><em>5</em>:</p>
+<p>デフォルトでUDPのフラグメント化を禁止するようになりました。</p>
+<p>shadowsocks-libev、shadowsocks-rust、quic-goなども、デフォルトで分割を無効にしています。</p>
+<p><a href="/ja/docs/configuration/shared/dial/#udp_fragment">ダイヤルフィールド</a>と<a href="/ja/docs/configuration/shared/listen/#udp_fragment">リッスンフィールド</a>を参照してください。</p>
+<h4 id="101">1.0.1</h4>
+<ul>
+<li>ip_cidrでの4in6アドレスのマッチングを修正</li>
+<li>Clash APIのログレベルの形式エラーを修正</li>
+<li>Clash APIでプロキシタイプが不明になる問題を修正</li>
+</ul>
+<h4 id="10">1.0</h4>
+<ul>
+<li>WireGuardの再接続を修正</li>
+<li>Naiveインバウンドの不具合を修正</li>
+<li>JSONの形式エラーメッセージを修正</li>
+<li>VMessの終了シグナルの処理を修正</li>
+<li>Hysteriaのストリームエラーを修正</li>
+<li>proxyprotoの失敗時にリスナーが閉じる問題を修正</li>
+</ul>
+<h4 id="10-rc1">1.0-rc1</h4>
+<ul>
+<li>ログのタイムスタンプの書き込みを修正</li>
+<li>ゼロの書き込み処理を修正</li>
+<li>directアウトバウンドの並列ダイヤルを修正</li>
+<li>TrojanのUDP書き込み処理を修正</li>
+<li>DNSルーティングを修正</li>
+<li>Geositeで属性に対応</li>
+<li><a href="/ja/docs/configuration/shared/dial/">ダイヤルフィールド</a>のドキュメントを更新</li>
+</ul>
+<h4 id="10-beta3">1.0-beta3</h4>
+<ul>
+<li><a href="/ja/docs/configuration/shared/listen/#detour">インバウンドの連結</a>に対応</li>
+<li>ルール項目process_pathを追加</li>
+<li>macOSでリダイレクトに対応</li>
+<li>ShadowTLSの<a href="/ja/docs/configuration/inbound/shadowtls/">インバウンド</a>、<a href="/ja/docs/configuration/outbound/shadowtls/">アウトバウンド</a>、<a href="https://github.com/SagerNet/sing-box/blob/v1.1.0/docs/examples/shadowtls.md">設定例</a>を追加</li>
+<li>所有者以外のユーザでのAndroidパッケージ検索を修正</li>
+<li>socksaddrの型判定条件を修正</li>
+<li>smuxのセッション状態を修正</li>
+<li>インバウンドとアウトバウンドのドキュメントを再構成</li>
+<li>軽微な不具合を修正</li>
+</ul>
+<h4 id="10-beta2">1.0-beta2</h4>
+<ul>
+<li><a href="/ja/docs/configuration/inbound/tun/#strict_route">TUNインバウンド</a>にstrict_routeオプションを追加</li>
+<li><a href="/ja/docs/configuration/outbound/vmess/#packet_encoding">VMessアウトバウンド</a>でpacketaddrに対応</li>
+<li>より高性能な代替gRPC実装を追加</li>
+<li><a href="https://github.com/SagerNet/sing-box/pkgs/container/sing-box">Dockerイメージ</a>を追加</li>
+<li>スニッフィングによる宛先の上書きを修正</li>
+</ul>
+<h4 id="10-beta1">1.0-beta1</h4>
+<ul>
+<li>初回リリース</li>
+</ul>
+<h5 id="20220826">2022/08/26</h5>
+<ul>
+<li>LinuxでのIPv6ルーティングを修正</li>
+<li>DNSメッセージの読み取りを修正</li>
+</ul>
+<h5 id="20220825">2022/08/25</h5>
+<ul>
+<li>TLSが有効な場合はVMessでautoの代わりにzeroを使用</li>
+<li>TrojanにALPN用のフォールバックを追加</li>
+<li>ip_cidrルールを改善</li>
+<li>bind_addressのフォーマットを修正</li>
+<li>圧縮レスポンスを受け取る場合のHTTPプロキシの不具合を修正</li>
+<li>接続のルーティングを修正</li>
+</ul>
+<h5 id="20220824">2022/08/24</h5>
+<ul>
+<li>Naiveのパディングを修正</li>
+<li>Unixの検索パスを修正</li>
+<li>双方向通信に対応しない接続の終了処理を修正</li>
+<li>ACME EABに対応</li>
+<li>Windowsで接続が早期に閉じる問題を修正し、すべての例外を捕捉</li>
+<li>ドキュメントの簡体字中国語（zh-CN）訳を初公開</li>
+</ul>
+<h5 id="20220823">2022/08/23</h5>
+<ul>
+<li>VMessとTrojanで<a href="/ja/docs/configuration/shared/v2ray-transport/">V2Rayトランスポート</a>に対応</li>
+<li>Naiveインバウンドで平文のHTTPリクエストを許可（nginxと併用可能に）</li>
+<li>PROXYプロトコルに対応</li>
+<li>起動後にメモリを解放</li>
+<li>HTTPリクエストのX-Forward-Forを解析</li>
+<li>SIGHUPシグナルを処理</li>
+</ul>
+<h5 id="20220822">2022/08/22</h5>
+<ul>
+<li><a href="/ja/docs/configuration/dns/server/">DNSサーバ</a>ごとに戦略設定を追加</li>
+<li>アウトバウンドオプションにバインドアドレスを追加</li>
+</ul>
+<h5 id="20220821">2022/08/21</h5>
+<ul>
+<li><a href="/ja/docs/configuration/outbound/tor/">Torアウトバウンド</a>を追加</li>
+<li><a href="/ja/docs/configuration/outbound/ssh/">SSHアウトバウンド</a>を追加</li>
+</ul>
+<h5 id="20220820">2022/08/20</h5>
+<ul>
+<li>socksaddrのFQDNに含まれるIPアドレスの取り出しを試行</li>
+<li>Android 12でのパッケージの読み取りを修正</li>
+<li>一部のAndroidデバイスでのルーティングを修正</li>
+<li>Linuxのプロセス検索を改善</li>
+<li>SOCKS5のユーザ名/パスワード認証リクエストの書き込みを修正</li>
+<li>宛先がプライベートアドレスの場合は接続のインターフェイスへのバインドを省略</li>
+<li><a href="/ja/docs/configuration/inbound/trojan/#fallback">Trojan接続のフォールバック</a>を追加</li>
+</ul>
+<h5 id="20220819">2022/08/19</h5>
+<ul>
+<li>Hysteriaの<a href="/ja/docs/configuration/inbound/hysteria/">インバウンド</a>と<a href="/ja/docs/configuration/outbound/hysteria/">アウトバウンド</a>を追加</li>
+<li><a href="/ja/docs/configuration/shared/tls/">ACME TLS証明書発行機能</a>を追加</li>
+<li>標準入力からの設定の読み込みを許可（-c stdin）</li>
+<li>gVisorを20220815.0に更新</li>
+</ul>
+<h5 id="20220818">2022/08/18</h5>
+<ul>
+<li>lwIPスタックでのプロセス検索を修正</li>
+<li>Shadowsocksサーバのクラッシュを修正</li>
+<li>DarwinでのTUNのクラッシュを修正</li>
+<li>ファイルへのログの書き込みを修正</li>
+</ul>
+<h5 id="20220817">2022/08/17</h5>
+<ul>
+<li>非同期DNSトランスポートを改善</li>
+</ul>
+<h5 id="20220816">2022/08/16</h5>
+<ul>
+<li>ルーティングルールとDNSルールにip_version項目を追加</li>
+<li><a href="/ja/docs/configuration/outbound/wireguard/">WireGuard</a>アウトバウンドを追加</li>
+</ul>
+<h5 id="20220815">2022/08/15</h5>
+<ul>
+<li><a href="/ja/docs/configuration/inbound/tun/">TUN</a>のルーティングでUID、Androidユーザ、パッケージのルールに対応</li>
+</ul>
+<h5 id="20220813">2022/08/13</h5>
+<ul>
+<li>DNSの同時書き込みを修正</li>
+</ul>
+<h5 id="20220812">2022/08/12</h5>
+<ul>
+<li>パフォーマンスを向上</li>
+<li><a href="/ja/docs/configuration/outbound/socks/">SOCKS</a>アウトバウンドにUoTオプションを追加</li>
+</ul>
+<h5 id="20220811">2022/08/11</h5>
+<ul>
+<li><a href="/ja/docs/configuration/outbound/shadowsocks/">Shadowsocks</a>アウトバウンドにUoTオプションを追加し、すべてのインバウンドでUoTに対応</li>
+</ul>
+<h5 id="20220810">2022/08/10</h5>
+<ul>
+<li>全機能を備えた<a href="/ja/docs/configuration/inbound/naive/">Naive</a>インバウンドを追加</li>
+<li>デフォルトDNSサーバのオプションを修正 <a href="https://github.com/SagerNet/sing-box/pull/9">#9</a>（iKirby）</li>
+</ul>
+<h5 id="20220809">2022/08/09</h5>
+<p>これより前の変更履歴はありません。</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ja","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"変更履歴","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"changelog","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ja","slug":["changelog"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ja","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ja","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"変更履歴 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ja/docs/changelog/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

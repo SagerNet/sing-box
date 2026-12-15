@@ -1,0 +1,116 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/udp-over-tcp","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"pl","slug":["configuration","shared","udp-over-tcp"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"pl","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","pl","docs","configuration","shared","udp-over-tcp",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"pl","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:Tb70,<aside data-type="warn" data-title="">
+<p>Jest to autorski protokół stworzony przez SagerNet, niebędący częścią shadowsocks.</p>
+</aside>
+<p>Protokół UDP przez TCP służy do przesyłania pakietów UDP w TCP.</p>
+<h3 id="structure">Struktura</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;version&quot;: 2
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Gdy wersja nie jest określona, strukturę można zastąpić wartością logiczną.</p>
+</aside>
+<h3 id="fields">Pola</h3>
+<h4 id="enabled">enabled</h4>
+<p>Włącza protokół UDP przez TCP.</p>
+<h4 id="version">version</h4>
+<p>Wersja protokołu, <code>1</code> lub <code>2</code>.</p>
+<p>Domyślnie używana jest wersja 2.</p>
+<h3 id="application-support">Obsługa w aplikacjach</h3>
+<table>
+<thead>
+<tr><th>Projekt</th><th>UoT v1</th><th>UoT v2</th></tr>
+</thead>
+<tbody>
+<tr><td>sing-box</td><td>v0 (2022/08/11)</td><td>v1.2-beta9</td></tr>
+<tr><td>Clash.Meta</td><td>v1.12.0 (2022/07/02)</td><td>v1.14.3 (2023/03/31)</td></tr>
+<tr><td>Shadowrocket</td><td>v2.2.12 (2022/08/13)</td><td>/</td></tr>
+</tbody>
+</table>
+<h3 id="protocol-details">Szczegóły protokołu</h3>
+<h4 id="protocol-version-1">Protokół w wersji 1</h4>
+<p>Klient żąda od protokołu proxy wyższej warstwy magicznego adresu, aby zasygnalizować żądanie: <code>sp.udp-over-tcp.arpa</code></p>
+<h4 id="stream-format">Format strumienia</h4>
+<table>
+<thead>
+<tr><th>ATYP</th><th>adres</th><th>port</th><th>długość</th><th>dane</th></tr>
+</thead>
+<tbody>
+<tr><td>u8</td><td>zmienny</td><td>u16be</td><td>u16be</td><td>zmienny</td></tr>
+</tbody>
+</table>
+<p><strong>ATYP / adres / port</strong>: używa formatu adresu SOCKS, ale z innymi typami adresów:</p>
+<table>
+<thead>
+<tr><th>ATYP</th><th>Typ adresu</th></tr>
+</thead>
+<tbody>
+<tr><td><code>0x00</code></td><td>Adres IPv4</td></tr>
+<tr><td><code>0x01</code></td><td>Adres IPv6</td></tr>
+<tr><td><code>0x02</code></td><td>Nazwa domeny</td></tr>
+</tbody>
+</table>
+<h4 id="protocol-version-2">Protokół w wersji 2</h4>
+<p>Protokół w wersji 2 używa nowego magicznego adresu: <code>sp.v2.udp-over-tcp.arpa</code></p>
+<h5 id="request-format">Format żądania</h5>
+<table>
+<thead>
+<tr><th>isConnect</th><th>ATYP</th><th>adres</th><th>port</th></tr>
+</thead>
+<tbody>
+<tr><td>u8</td><td>u8</td><td>zmienny</td><td>u16be</td></tr>
+</tbody>
+</table>
+<p><strong>isConnect</strong>: ustaw na 1, aby wskazać, że strumień używa formatu connect, lub 0, aby to wyłączyć.</p>
+<p><strong>ATYP / adres / port</strong>: cel żądania, używa formatu adresu SOCKS.</p>
+<h5 id="connect-stream-format">Format strumienia connect</h5>
+<table>
+<thead>
+<tr><th>długość</th><th>dane</th></tr>
+</thead>
+<tbody>
+<tr><td>u16be</td><td>zmienny</td></tr>
+</tbody>
+</table>
+<h5 id="non-connect-stream-format">Format strumienia innego niż connect</h5>
+<p>Taki sam jak format strumienia w protokole w wersji 1.</p>
+14:["$","$L23",null,{"lang":"pl","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"UDP przez TCP","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"UDP przez TCP · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/pl/docs/configuration/shared/udp-over-tcp/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

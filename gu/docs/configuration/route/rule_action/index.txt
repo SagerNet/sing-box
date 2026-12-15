@@ -1,0 +1,269 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/route/rule_action","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"gu","slug":["configuration","route","rule_action"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"gu","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","gu","docs","configuration","route","rule_action",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"gu","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T42c2,<aside data-type="info" data-title="sing-box 1.13.0 માં ફેરફારો">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+<li>⚠️ <a href="#reject">reject</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0 માં ફેરફારો">
+<ul>
+<li>➕ <a href="#disable_optimistic_cache">resolve.disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">resolve.timeout</a></li>
+<li>➕ <a href="#tls_spoof">tls_spoof</a></li>
+<li>➕ <a href="#tls_spoof_method">tls_spoof_method</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 માં ફેરફારો">
+<ul>
+<li>➕ <a href="#tls_fragment">tls_fragment</a></li>
+<li>➕ <a href="#tls_fragment_fallback_delay">tls_fragment_fallback_delay</a></li>
+<li>➕ <a href="#tls_record_fragment">tls_record_fragment</a></li>
+<li>➕ <a href="#disable_cache">resolve.disable_cache</a></li>
+<li>➕ <a href="#rewrite_ttl">resolve.rewrite_ttl</a></li>
+<li>➕ <a href="#client_subnet">resolve.client_subnet</a></li>
+</ul>
+</aside>
+<h2 id="final-actions">અંતિમ ઍક્શન</h2>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;, // ડિફૉલ્ટ
+  &quot;outbound&quot;: &quot;&quot;,
+ 
+  ... // route-options ફીલ્ડ
+}
+</code></pre>
+<p><code>route</code> નિર્દિષ્ટ આઉટબાઉન્ડ પર કનેક્શન રૂટ કરવાનું પરંપરાગત નિયમ વર્તન વારસામાં લે છે.</p>
+<h4 id="outbound">outbound</h4>
+<p><strong>આવશ્યક</strong></p>
+<p>લક્ષ્ય આઉટબાઉન્ડનો ટૅગ.</p>
+<h4 id="route-options-fields">route-options ફીલ્ડ</h4>
+<p>નીચેના <code>route-options</code> ફીલ્ડ જુઓ.</p>
+<h3 id="bypass">bypass</h3>
+<aside data-type="info" data-title="">
+<p>ફક્ત <code>auto_redirect</code> સક્ષમ હોય ત્યારે Linux પર સમર્થિત.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;bypass&quot;,
+  &quot;outbound&quot;: &quot;&quot;,
+
+  ... // route-options ફીલ્ડ
+}
+</code></pre>
+<p><code>bypass</code> પ્રી-મૅચમાં auto redirect કનેક્શન માટે કર્નેલ સ્તરે sing-boxને બાયપાસ કરે છે.</p>
+<p>નૉન-auto-redirect કનેક્શન અને પહેલેથી સ્થાપિત કનેક્શન માટે,
+જો <code>outbound</code> સ્પષ્ટ હોય તો વર્તન <code>route</code> જેવું જ રહે છે;
+અન્યથા, નિયમ છોડી દેવામાં આવશે.</p>
+<h4 id="outbound-1">outbound</h4>
+<p>લક્ષ્ય આઉટબાઉન્ડનો ટૅગ.</p>
+<p>જો સ્પષ્ટ ન હોય, તો નિયમ ફક્ત auto redirectમાંથી આવતા <a href="/gu/docs/configuration/shared/pre-match/">પ્રી-મૅચ</a>માં
+મૅચ થાય છે અને અન્ય સંદર્ભોમાં છોડી દેવામાં આવશે.</p>
+<h4 id="route-options-fields-1">route-options ફીલ્ડ</h4>
+<p>નીચેના <code>route-options</code> ફીલ્ડ જુઓ.</p>
+<h3 id="reject">reject</h3>
+<aside data-type="info" data-title="sing-box 1.13.0 માં ફેરફારો">
+<p>તમે <code>reject</code> ઍક્શન દ્વારા ICMP ઇકો (પિંગ) વિનંતીઓ નકારી શકો છો (અથવા સીધો જવાબ આપી શકો છો).</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;default&quot;, // ડિફૉલ્ટ
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code> કનેક્શન નકારે છે</p>
+<p>જો <code>sniff</code> ઍક્શન હજી સુધી ન થયું હોય, તો tun કનેક્શન નકારવા માટે નિર્દિષ્ટ પદ્ધતિ વપરાય છે.</p>
+<p>નૉન-tun કનેક્શન અને પહેલેથી સ્થાપિત કનેક્શન ફક્ત બંધ કરી દેવામાં આવશે.</p>
+<h4 id="method">method</h4>
+<p>TCP અને UDP કનેક્શન માટે :</p>
+<ul>
+<li><code>default</code>: TCP કનેક્શન માટે TCP RST, અને UDP પૅકેટ માટે ICMP port unreachable દ્વારા જવાબ આપો.</li>
+<li><code>drop</code>: પૅકેટ ડ્રૉપ કરો.</li>
+</ul>
+<p>ICMP ઇકો વિનંતીઓ માટે :</p>
+<ul>
+<li><code>default</code>: ICMP host unreachable દ્વારા જવાબ આપો.</li>
+<li><code>drop</code>: પૅકેટ ડ્રૉપ કરો.</li>
+<li><code>reply</code>: ICMP echo reply દ્વારા જવાબ આપો.</li>
+</ul>
+<h4 id="no_drop">no_drop</h4>
+<p>સક્ષમ ન હોય તો, 30sમાં 50 ટ્રિગર પછી <code>method</code> અસ્થાયી રૂપે <code>drop</code> પર ઓવરરાઇટ થઈ જશે.</p>
+<p><code>method</code> drop સેટ હોય ત્યારે ઉપલબ્ધ નથી.</p>
+<h3 id="hijack-dns">hijack-dns</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;hijack-dns&quot;
+}
+</code></pre>
+<p><code>hijack-dns</code> DNS વિનંતીઓને sing-boxના DNS મૉડ્યૂલમાં હાઇજૅક કરે છે.</p>
+<h2 id="non-final-actions">બિન-અંતિમ ઍક્શન</h2>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;override_address&quot;: &quot;&quot;,
+  &quot;override_port&quot;: 0,
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;fallback_delay&quot;: &quot;&quot;,
+  &quot;udp_disable_domain_unmapping&quot;: false,
+  &quot;udp_connect&quot;: false,
+  &quot;udp_timeout&quot;: &quot;&quot;,
+  &quot;tls_fragment&quot;: false,
+  &quot;tls_fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;tls_record_fragment&quot;: false,
+  &quot;tls_spoof&quot;: &quot;&quot;,
+  &quot;tls_spoof_method&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>route-options</code> રૂટિંગ માટે વિકલ્પો સેટ કરે છે.</p>
+<h4 id="override_address">override_address</h4>
+<p>કનેક્શનનું ગંતવ્ય ઍડ્રેસ ઓવરરાઇડ કરો.</p>
+<h4 id="override_port">override_port</h4>
+<p>કનેક્શનનો ગંતવ્ય પોર્ટ ઓવરરાઇડ કરો.</p>
+<h4 id="network_strategy">network_strategy</h4>
+<p>વિગતો માટે <a href="/gu/docs/configuration/shared/dial/#network_strategy">ડાયલ ફીલ્ડ</a> જુઓ.</p>
+<p>ફક્ત ત્યારે જ અસરકારક જ્યારે આઉટબાઉન્ડ <code>outbound.bind_interface</code>, <code>outbound.inet4_bind_address</code>
+અને <code>outbound.inet6_bind_address</code> સેટ કર્યા વિના direct હોય.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<p>વિગતો માટે <a href="/gu/docs/configuration/shared/dial/#fallback_delay">ડાયલ ફીલ્ડ</a> જુઓ.</p>
+<h4 id="udp_disable_domain_unmapping">udp_disable_domain_unmapping</h4>
+<p>સક્ષમ કરવા પર, ડોમેનને સંબોધિત UDP પ્રોક્સી વિનંતીઓ માટે,
+પ્રતિસાદમાં મૅપ કરાયેલા ડોમેનને બદલે મૂળ પૅકેટ ઍડ્રેસ મોકલાશે.</p>
+<p>આ વિકલ્પ ડોમેન ઍડ્રેસવાળા UDP પૅકેટ પ્રાપ્ત કરવાનું સમર્થન ન આપતા ક્લાયન્ટ સાથે
+સુસંગતતા માટે વપરાય છે, જેમ કે Surge.</p>
+<h4 id="udp_connect">udp_connect</h4>
+<p>સક્ષમ કરવા પર, લિસન કરવાને બદલે UDP કનેક્શનને ગંતવ્ય સાથે કનેક્ટ કરવાનો પ્રયાસ કરે છે.</p>
+<h4 id="udp_timeout">udp_timeout</h4>
+<p>UDP કનેક્શન માટે ટાઇમઆઉટ.</p>
+<p>ઇનબાઉન્ડમાં UDP ટાઇમઆઉટ કરતાં મોટું મૂલ્ય સેટ કરવાથી કોઈ અસર થશે નહીં.</p>
+<p>પ્રોટોકૉલ સ્નિફ કરાયેલા કનેક્શન માટે ડિફૉલ્ટ મૂલ્ય :</p>
+<table>
+<thead>
+<tr><th>ટાઇમઆઉટ</th><th>પ્રોટોકૉલ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>10s</code></td><td><code>dns</code>, <code>ntp</code>, <code>stun</code></td></tr>
+<tr><td><code>30s</code></td><td><code>quic</code>, <code>dtls</code></td></tr>
+</tbody>
+</table>
+<p>જો કોઈ પ્રોટોકૉલ સ્નિફ ન થયો હોય, તો નીચેના પોર્ટ ડિફૉલ્ટ રૂપે પ્રોટોકૉલ તરીકે ઓળખાશે :</p>
+<table>
+<thead>
+<tr><th>પોર્ટ</th><th>પ્રોટોકૉલ</th></tr>
+</thead>
+<tbody>
+<tr><td>53</td><td><code>dns</code></td></tr>
+<tr><td>123</td><td><code>ntp</code></td></tr>
+<tr><td>443</td><td><code>quic</code></td></tr>
+<tr><td>3478</td><td><code>stun</code></td></tr>
+</tbody>
+</table>
+<h4 id="tls_fragment">tls_fragment</h4>
+<p>ફાયરવૉલ બાયપાસ કરવા માટે TLS હૅન્ડશેકને ફ્રૅગમેન્ટ કરો.</p>
+<p>આ સુવિધા <strong>પ્લેનટેક્સ્ટ પૅકેટ મૅચિંગ</strong> પર આધારિત સાદા ફાયરવૉલને ટાળવા માટે છે,
+અને વાસ્તવિક સેન્સરશિપ ટાળવા માટે વાપરવી ન જોઈએ.</p>
+<p>નબળા પ્રદર્શનને કારણે, પહેલા <code>tls_record_fragment</code> અજમાવો, અને ફક્ત બ્લૉક હોવાનું જાણતા સર્વર નામો પર જ લાગુ કરો.</p>
+<p>Linux, Apple પ્લેટફોર્મ અને (ઍડમિનિસ્ટ્રેટર વિશેષાધિકાર આવશ્યક) Windows પર,
+રાહ જોવાનો સમય આપમેળે શોધી શકાય છે. અન્યથા, તે <code>tls_fragment_fallback_delay</code> દ્વારા
+નિર્દિષ્ટ નિશ્ચિત સમયની રાહ જોવાના ફૉલબૅક પર જશે.</p>
+<p>વધુમાં, જો વાસ્તવિક રાહ જોવાનો સમય 20msથી ઓછો હોય, તો પણ તે નિશ્ચિત સમયની રાહ જોવાના ફૉલબૅક પર જશે,
+કારણ કે લક્ષ્યને લોકલ અથવા ટ્રાન્સપરન્ટ પ્રોક્સીની પાછળ માનવામાં આવે છે.</p>
+<h4 id="tls_fragment_fallback_delay">tls_fragment_fallback_delay</h4>
+<p>જ્યારે TLS સેગ્મેન્ટેશન આપમેળે રાહ જોવાનો સમય નક્કી ન કરી શકે ત્યારે વપરાતું ફૉલબૅક મૂલ્ય.</p>
+<p>ડિફૉલ્ટ રૂપે <code>500ms</code> વપરાય છે.</p>
+<h4 id="tls_record_fragment">tls_record_fragment</h4>
+<p>ફાયરવૉલ બાયપાસ કરવા માટે TLS હૅન્ડશેકને અનેક TLS રેકૉર્ડમાં ફ્રૅગમેન્ટ કરો.</p>
+<h4 id="tls_spoof">tls_spoof</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 થી"></aside>
+<aside data-type="info" data-title="">
+<p>ફક્ત Linux, macOS અને Windows પર સમર્થિત, અને તેના માટે ઉચ્ચ વિશેષાધિકાર આવશ્યક છે.</p>
+</aside>
+<p>અસલી TLS ClientHello પહેલાં આ SNI ધરાવતું બનાવટી ClientHello ઇન્જેક્ટ કરો,
+જેથી ચોક્કસ હોસ્ટનેમને મંજૂરી આપતા SNI-ફિલ્ટરિંગ મિડલબૉક્સને છેતરી શકાય.</p>
+<p>વિગતો અને આવશ્યક વિશેષાધિકારો માટે આઉટબાઉન્ડ TLS <a href="/gu/docs/configuration/shared/tls/#spoof"><code>spoof</code></a> જુઓ.</p>
+<h4 id="tls_spoof_method">tls_spoof_method</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 થી"></aside>
+<p>અસલી સર્વર બનાવટી સેગ્મેન્ટને કેવી રીતે નકારે છે. સ્વીકૃત મૂલ્યોના સંપૂર્ણ કોષ્ટક અને
+પ્લેટફોર્મ નોંધો માટે આઉટબાઉન્ડ TLS <a href="/gu/docs/configuration/shared/tls/#spoof_method"><code>spoof_method</code></a> જુઓ.</p>
+<h3 id="sniff">sniff</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;sniff&quot;,
+  &quot;sniffer&quot;: [],
+  &quot;timeout&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>sniff</code> કનેક્શન પર પ્રોટોકૉલ સ્નિફિંગ કરે છે.</p>
+<h4 id="sniffer">sniffer</h4>
+<p>સક્ષમ સ્નિફર.</p>
+<p>ડિફૉલ્ટ રૂપે તમામ સ્નિફર સક્ષમ રહે છે.</p>
+<p>ઉપલબ્ધ પ્રોટોકૉલ મૂલ્યો <a href="/gu/docs/configuration/route/sniff/">પ્રોટોકૉલ સ્નિફ</a>માં મળી શકે છે</p>
+<h4 id="timeout">timeout</h4>
+<p>સ્નિફિંગ માટે ટાઇમઆઉટ.</p>
+<p>ડિફૉલ્ટ રૂપે <code>300ms</code> વપરાય છે.</p>
+<h3 id="resolve">resolve</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;resolve&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null
+}
+</code></pre>
+<p><code>resolve</code> વિનંતીના ગંતવ્યને ડોમેનમાંથી IP ઍડ્રેસમાં રિઝૉલ્વ કરે છે.</p>
+<h4 id="server">server</h4>
+<p>DNS રૂટિંગ દ્વારા પસંદ કરવાને બદલે વાપરવા માટે DNS સર્વર ટૅગ સ્પષ્ટ કરે છે.</p>
+<h4 id="strategy">strategy</h4>
+<p>DNS રિઝૉલ્યુશન વ્યૂહરચના, ઉપલબ્ધ મૂલ્યો છે : <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>.</p>
+<p>ડિફૉલ્ટ રૂપે <code>dns.strategy</code> વપરાશે.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>આ ક્વેરીમાં કૅશ અક્ષમ કરો અને કૅશ સાચવવાનું રોકો.</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 થી"></aside>
+<p>આ ક્વેરીમાં ઑપ્ટિમિસ્ટિક DNS કૅશિંગ અક્ષમ કરો.</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>DNS પ્રતિસાદોમાં TTL ફરી લખો.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 થી"></aside>
+<p>આ લુકઅપ માટે DNS ક્વેરી ટાઇમઆઉટ ઓવરરાઇડ કરો.</p>
+<p><code>dns.timeout</code>ને ઓવરરાઇડ કરશે.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>ડિફૉલ્ટ રૂપે દરેક ક્વેરીમાં સ્પષ્ટ કરાયેલા IP પ્રિફિક્સ સાથે <code>edns0-subnet</code> OPT વધારાનો રેકૉર્ડ ઉમેરો.</p>
+<p>જો મૂલ્ય પ્રિફિક્સને બદલે IP ઍડ્રેસ હોય, તો <code>/32</code> અથવા <code>/128</code> આપમેળે ઉમેરાઈ જશે.</p>
+<p><code>dns.client_subnet</code>ને ઓવરરાઇડ કરશે.</p>
+14:["$","$L23",null,{"lang":"gu","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"નિયમ ઍક્શન","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"નિયમ ઍક્શન · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/gu/docs/configuration/route/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

@@ -1,0 +1,197 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1b4d,<p>V2Ray 전송은 v2ray가 고안한 비공개 프로토콜 모음이며, clash의 <code>trojan-grpc</code>처럼 다른 프로토콜의 이름까지
+오염시켰습니다.</p>
+<h3 id="구조">구조</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;&quot;
+}
+</code></pre>
+<p>사용 가능한 전송:</p>
+<ul>
+<li>HTTP</li>
+<li>WebSocket</li>
+<li>QUIC</li>
+<li>gRPC</li>
+<li>HTTPUpgrade</li>
+</ul>
+<aside data-type="warn" data-title="v2ray-core와의 차이점">
+<ul>
+<li>TCP 전송이 없으며, 일반 HTTP는 HTTP 전송에 통합되었습니다.</li>
+<li>mKCP 전송이 없습니다.</li>
+<li>DomainSocket 전송이 없습니다.</li>
+</ul>
+</aside>
+<aside data-type="info" data-title="">
+<p>내용이 하나의 항목뿐인 경우 JSON 배열 [] 표기를 생략할 수 있습니다.</p>
+</aside>
+<h3 id="http">HTTP</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;http&quot;,
+  &quot;host&quot;: [],
+  &quot;path&quot;: &quot;&quot;,
+  &quot;method&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;idle_timeout&quot;: &quot;15s&quot;,
+  &quot;ping_timeout&quot;: &quot;15s&quot;
+}
+</code></pre>
+<aside data-type="warn" data-title="v2ray-core와의 차이점">
+<p>TLS가 강제되지 않습니다. TLS가 구성되지 않은 경우 일반 HTTP 1.1이 사용됩니다.</p>
+</aside>
+<h4 id="host">host</h4>
+<p>호스트 도메인 목록입니다.</p>
+<p>비어 있지 않으면 클라이언트는 무작위로 선택하고 서버는 검증합니다.</p>
+<h4 id="path">path</h4>
+<aside data-type="warn" data-title="">
+<p>V2Ray 문서에는 서버와 클라이언트 간의 경로가 일치해야 한다고 되어 있지만,
+실제 코드는 클라이언트가 경로에 임의의 접미사를 추가하는 것을 허용합니다.
+sing-box는 V2Ray와 동일하게 동작하지만, 이 동작은 <code>WebSocket</code> 및 <code>HTTPUpgrade</code> 전송에는 존재하지 않는다는 점에 유의하세요.</p>
+</aside>
+<p>HTTP 요청의 경로입니다.</p>
+<p>서버가 검증합니다.</p>
+<h4 id="method">method</h4>
+<p>HTTP 요청의 메서드입니다.</p>
+<p>비어 있지 않으면 서버가 검증합니다.</p>
+<h4 id="headers">headers</h4>
+<p>HTTP 요청의 추가 헤더입니다.</p>
+<p>비어 있지 않으면 서버가 응답에 기록합니다.</p>
+<h4 id="idle_timeout">idle_timeout</h4>
+<p>HTTP2 서버의 경우:</p>
+<p>유휴 클라이언트를 GOAWAY 프레임으로 닫기까지의 시간을 지정합니다. PING 프레임은 활동으로 간주되지 않습니다.</p>
+<p>HTTP2 클라이언트의 경우:</p>
+<p>연결에서 프레임을 수신하지 못한 경우 ping 프레임으로 상태 확인을 수행하기까지의 시간을 지정합니다.
+ping 응답도 수신된 프레임으로 간주되므로, 연결에 다른 트래픽이 없으면 상태 확인이 매 간격마다 실행됩니다.
+값이 0이면 상태 확인을 수행하지 않습니다.</p>
+<p>기본값은 0입니다.</p>
+<h4 id="ping_timeout">ping_timeout</h4>
+<p>HTTP2 클라이언트의 경우:</p>
+<p>PING 프레임을 보낸 후 응답을 받아야 하는 시간 제한을 지정합니다.
+지정된 시간 내에 PING 프레임에 대한 응답을 받지 못하면 연결이 닫힙니다.
+기본 시간 제한은 15초입니다.</p>
+<h3 id="websocket">WebSocket</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ws&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;max_early_data&quot;: 0,
+  &quot;early_data_header_name&quot;: &quot;&quot;
+}
+</code></pre>
+<h4 id="path-1">path</h4>
+<p>HTTP 요청의 경로입니다.</p>
+<p>서버가 검증합니다.</p>
+<h4 id="headers-1">headers</h4>
+<p>HTTP 요청의 추가 헤더입니다.</p>
+<p>비어 있지 않으면 서버가 응답에 기록합니다.</p>
+<h4 id="max_early_data">max_early_data</h4>
+<p>요청에 허용되는 페이로드 크기입니다. 0이 아니면 활성화됩니다.</p>
+<h4 id="early_data_header_name">early_data_header_name</h4>
+<p>기본적으로 early data는 헤더 대신 경로로 전송됩니다.</p>
+<p>Xray-core와 호환되려면 이 값을 <code>Sec-WebSocket-Protocol</code>로 설정하세요.</p>
+<p>서버와 일치해야 합니다.</p>
+<h3 id="quic">QUIC</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;quic&quot;
+}
+</code></pre>
+<aside data-type="warn" data-title="v2ray-core와의 차이점">
+<p>추가 암호화를 지원하지 않습니다.
+사실상 중복 암호화이며, 이 부분에서 Xray-core는 v2ray-core와 호환되지 않습니다.</p>
+</aside>
+<h3 id="grpc">gRPC</h3>
+<aside data-type="info" data-title="">
+<p>표준 gRPC는 호환성은 좋지만 성능이 낮아 기본적으로 포함되지 않습니다. <a href="/ko/docs/installation/build-from-source/#%EB%B9%8C%EB%93%9C-%ED%83%9C%EA%B7%B8">설치</a>를 참조하세요.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;grpc&quot;,
+  &quot;service_name&quot;: &quot;TunService&quot;,
+  &quot;idle_timeout&quot;: &quot;15s&quot;,
+  &quot;ping_timeout&quot;: &quot;15s&quot;,
+  &quot;permit_without_stream&quot;: false
+}
+</code></pre>
+<h4 id="service_name">service_name</h4>
+<p>gRPC의 서비스 이름입니다.</p>
+<h4 id="idle_timeout-1">idle_timeout</h4>
+<p>표준 gRPC 서버/클라이언트의 경우:</p>
+<p>이 시간 동안 전송에서 아무런 활동이 없으면
+클라이언트에 ping을 보내 연결이 아직 활성 상태인지 확인합니다.</p>
+<p>기본 gRPC 서버/클라이언트의 경우:</p>
+<p>HTTP 전송의 해당 설정과 동일하게 동작합니다.</p>
+<h4 id="ping_timeout-1">ping_timeout</h4>
+<p>표준 gRPC 서버/클라이언트의 경우:</p>
+<p>keepalive 확인을 수행한 후 클라이언트가 활동을 기다리는 시간 제한입니다.
+활동이 감지되지 않으면 연결이 닫힙니다.</p>
+<p>기본 gRPC 서버/클라이언트의 경우:</p>
+<p>HTTP 전송의 해당 설정과 동일하게 동작합니다.</p>
+<h4 id="permit_without_stream">permit_without_stream</h4>
+<p>표준 gRPC 클라이언트의 경우:</p>
+<p>활성화하면 활성 연결이 없어도 클라이언트 전송이 keepalive ping을 보냅니다.
+비활성화하면 활성 연결이 없을 때 <code>idle_timeout</code>과 <code>ping_timeout</code>이 무시되며 keepalive ping을
+보내지 않습니다.</p>
+<p>기본적으로 비활성화되어 있습니다.</p>
+<h3 id="httpupgrade">HTTPUpgrade</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;httpupgrade&quot;,
+  &quot;host&quot;: &quot;&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {}
+}
+</code></pre>
+<h4 id="host-1">host</h4>
+<p>호스트 도메인입니다.</p>
+<p>비어 있지 않으면 서버가 검증합니다.</p>
+<h4 id="path-2">path</h4>
+<p>HTTP 요청의 경로입니다.</p>
+<p>서버가 검증합니다.</p>
+<h4 id="headers-2">headers</h4>
+<p>HTTP 요청의 추가 헤더입니다.</p>
+<p>비어 있지 않으면 서버가 응답에 기록합니다.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ko","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"V2Ray 전송","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/v2ray-transport","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ko","slug":["configuration","shared","v2ray-transport"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ko","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"V2Ray 전송 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ko/docs/configuration/shared/v2ray-transport/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

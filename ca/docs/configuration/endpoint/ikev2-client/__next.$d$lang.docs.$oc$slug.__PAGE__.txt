@@ -1,0 +1,233 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2b2f,<aside data-type="info" data-title="Des de sing-box 1.15.0"></aside>
+<p>El punt final <code>ikev2-client</code> és un client IKEv2/IPsec (<a href="https://datatracker.ietf.org/doc/html/rfc7296">RFC 7296</a>).</p>
+<h2 id="structure">Estructura</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ikev2-client&quot;,
+  &quot;tag&quot;: &quot;ikev2-client&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 500,
+  &quot;transport&quot;: &quot;udp&quot;,
+  &quot;nat_traversal_port&quot;: 4500,
+  &quot;tcp_fallback&quot;: true,
+  &quot;tcp_fallback_port&quot;: 4500,
+  &quot;local_id&quot;: &quot;&quot;,
+  &quot;remote_id&quot;: &quot;&quot;,
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;pre_shared_key&quot;: &quot;&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;client_key&quot;: [],
+  &quot;client_key_path&quot;: &quot;&quot;,
+  &quot;eap_tls&quot;: {
+    &quot;identity&quot;: &quot;&quot;,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;
+  },
+  &quot;ike_proposals&quot;: [],
+  &quot;esp_proposals&quot;: [],
+  &quot;post_quantum&quot;: &quot;&quot;,
+  &quot;dpd_interval&quot;: &quot;2m&quot;,
+  &quot;ike_lifetime&quot;: &quot;4h&quot;,
+  &quot;child_lifetime&quot;: &quot;2h&quot;,
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 0,
+  &quot;on_demand&quot;: false,
+
+  ... // Camps de NAT UDP
+  ... // Camps de connexió
+}
+</code></pre>
+<h2 id="fields">Camps</h2>
+<h3 id="server">server</h3>
+<p><strong>Obligatori</strong></p>
+<p>L’adreça del servidor.</p>
+<h3 id="server_port">server_port</h3>
+<p>Port inicial per al transport seleccionat. Per defecte és <code>500</code> per a <code>udp</code> i <code>4500</code> per a <code>udp_encapsulation</code> i <code>tcp</code>.</p>
+<h3 id="transport">transport</h3>
+<table>
+<thead>
+<tr><th>Valor</th><th>Comportament</th></tr>
+</thead>
+<tbody>
+<tr><td><code>udp</code></td><td>Comença a <code>server_port</code> i després canvia a <code>nat_traversal_port</code> (<a href="https://datatracker.ietf.org/doc/html/rfc3948">RFC 3948</a>).</td></tr>
+<tr><td><code>udp_encapsulation</code></td><td>Utilitza l’encapsulació UDP a <code>server_port</code> des del primer missatge.</td></tr>
+<tr><td><code>tcp</code></td><td>Utilitza l’encapsulació TCP a <code>server_port</code> (<a href="https://datatracker.ietf.org/doc/html/rfc9329">RFC 9329</a>).</td></tr>
+</tbody>
+</table>
+<p>Per defecte és <code>udp</code>.</p>
+<h3 id="nat_traversal_port">nat_traversal_port</h3>
+<p>Port UDP per al travessament de NAT. Només disponible amb <code>udp</code>. Per defecte és <code>4500</code>.</p>
+<p>Si es defineix el mateix port que <code>server_port</code>, l’encapsulació UDP comença amb el primer missatge.</p>
+<h3 id="tcp_fallback">tcp_fallback</h3>
+<p>Torna-ho a provar per TCP si el transport <code>udp</code> o <code>udp_encapsulation</code> falla durant l’establiment de la connexió.</p>
+<p>Desactivat per defecte.</p>
+<h3 id="tcp_fallback_port">tcp_fallback_port</h3>
+<p>Port TCP que s’utilitza quan <code>tcp_fallback</code> està activat. Per defecte és <code>4500</code>.</p>
+<h3 id="local_id">local_id</h3>
+<p>Identitat IKE del client.</p>
+<table>
+<thead>
+<tr><th>Format</th><th>Tipus d’identitat</th></tr>
+</thead>
+<tbody>
+<tr><td>Adreça IP</td><td><code>ID_IPV4_ADDR</code> / <code>ID_IPV6_ADDR</code></td></tr>
+<tr><td>Nom de domini, o <code>@</code> seguit d’un domini</td><td><code>ID_FQDN</code></td></tr>
+<tr><td>Adreça electrònica, o <code>@@</code> seguit d’un valor</td><td><code>ID_RFC822_ADDR</code></td></tr>
+<tr><td><code>@#</code> seguit de xifres hexadecimals</td><td><code>ID_KEY_ID</code></td></tr>
+<tr><td><code>dn:</code> seguit d’un nom distintiu</td><td><code>ID_DER_ASN1_DN</code></td></tr>
+<tr><td><code>%null</code></td><td><code>ID_NULL</code></td></tr>
+</tbody>
+</table>
+<p>Un nom distintiu s’escriu en l’ordre del subjecte del certificat, tal com el mostra <code>openssl x509 -subject</code>, per exemple <code>dn:C=US, O=Example, CN=client</code>.</p>
+<p>El valor per defecte és la identitat del certificat per a l’autenticació amb certificat, la identitat EAP per a EAP-TLS, <code>username</code> per a EAP-MSCHAPv2 i un ID de clau aleatori per a una clau precompartida.</p>
+<p>En autenticar-se amb un certificat, ha de coincidir amb el certificat.</p>
+<h3 id="remote_id">remote_id</h3>
+<p>Identitat IKE del servidor, en el mateix format que <code>local_id</code>.</p>
+<p>Si es defineix, el servidor s’ha d’autenticar amb aquesta identitat.</p>
+<p>Per defecte, el certificat del servidor ha de ser vàlid per a <code>server</code>.</p>
+<h3 id="certificate">certificate</h3>
+<p>Matriu de línies de certificats de CA de confiança per verificar el certificat del servidor, en format PEM.</p>
+<p>Si és buit, s’utilitzen els certificats de CA de confiança configurats a <a href="/ca/docs/configuration/certificate/">Certificat</a>.</p>
+<p>Amb una clau precompartida no es verifica el certificat del servidor.</p>
+<h3 id="certificate_path">certificate_path</h3>
+<p>Camí dels certificats de CA de confiança per verificar el certificat del servidor, en format PEM.</p>
+<h3 id="pre_shared_key">pre_shared_key</h3>
+<p>Autentica’t amb una clau precompartida.</p>
+<p>El servidor s’autentica amb la mateixa clau.</p>
+<p>S’ha de definir exactament un de <code>pre_shared_key</code>, <code>username</code>, <code>client_certificate</code> o <code>client_certificate_path</code>, i <code>eap_tls</code>.</p>
+<h3 id="username">username</h3>
+<p>Nom d’usuari d’EAP-MSCHAPv2.</p>
+<h3 id="password">password</h3>
+<p>Contrasenya d’EAP-MSCHAPv2.</p>
+<h3 id="client_certificate">client_certificate</h3>
+<p>Matriu de línies de la cadena de certificats del client per a l’autenticació IKEv2 amb certificat, en format PEM.</p>
+<h3 id="client_certificate_path">client_certificate_path</h3>
+<p>Camí de la cadena de certificats del client per a l’autenticació IKEv2 amb certificat, en format PEM.</p>
+<h3 id="client_key">client_key</h3>
+<p>Matriu de línies de la clau privada del client per a l’autenticació IKEv2 amb certificat, en format PEM.</p>
+<h3 id="client_key_path">client_key_path</h3>
+<p>Camí de la clau privada del client per a l’autenticació IKEv2 amb certificat, en format PEM.</p>
+<h3 id="eap_tls">eap_tls</h3>
+<p>Autentica’t amb EAP-TLS.</p>
+<p>Dins d’<code>eap_tls</code>, defineix <code>client_certificate</code> o <code>client_certificate_path</code> i <code>client_key</code> o <code>client_key_path</code>.</p>
+<h4 id="identity">identity</h4>
+<p>Identitat EAP.</p>
+<p>Per defecte s’utilitza la identitat del certificat del client.</p>
+<h4 id="server_name">server_name</h4>
+<p>Nom del servidor per verificar el certificat del servidor TLS intern.</p>
+<p>Per defecte s’utilitza <code>remote_id</code> o <code>server</code>.</p>
+<h4 id="certificate-1">certificate</h4>
+<p>Matriu de línies de certificats de CA de confiança per verificar el certificat del servidor TLS intern, en format PEM.</p>
+<p>Per defecte s’utilitzen els certificats de CA de confiança exteriors.</p>
+<h4 id="certificate_path-1">certificate_path</h4>
+<p>Camí dels certificats de CA de confiança per verificar el certificat del servidor TLS intern, en format PEM.</p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p>Matriu de línies de la cadena de certificats del client, en format PEM.</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p>El camí de la cadena de certificats del client, en format PEM.</p>
+<h4 id="client_key-1">client_key</h4>
+<p>Matriu de línies de la clau privada del client, en format PEM.</p>
+<h4 id="client_key_path-1">client_key_path</h4>
+<p>El camí de la clau privada del client, en format PEM.</p>
+<h3 id="ike_proposals">ike_proposals</h3>
+<p>Propostes d’IKE SA en format strongSwan.</p>
+<p>Per als iguals més antics, les propostes IKE i ESP admeten <code>sha1</code> i <code>modp1024</code>. Les propostes IKE també admeten <code>prfsha1</code>. Aquests algorismes estan desactivats per defecte.</p>
+<p>Mútuament excloent amb <code>post_quantum</code>.</p>
+<h3 id="esp_proposals">esp_proposals</h3>
+<p>Propostes ESP (Child SA) en format strongSwan. Els mètodes d’intercanvi de claus d’aquestes propostes s’apliquen en renovar les claus d’una Child SA.</p>
+<h3 id="post_quantum">post_quantum</h3>
+<p>Utilitza ML-KEM com a intercanvi de claus addicional per a l’IKE SA (<a href="https://datatracker.ietf.org/doc/html/rfc9370">RFC 9370</a>).</p>
+<table>
+<thead>
+<tr><th>Valor</th><th>Comportament</th></tr>
+</thead>
+<tbody>
+<tr><td><code>preferred</code></td><td>Prefereix l’intercanvi de claus híbrid i permet l’intercanvi clàssic.</td></tr>
+<tr><td><code>required</code></td><td>Requereix l’intercanvi de claus híbrid.</td></tr>
+</tbody>
+</table>
+<p>Desactivat per defecte. Aquesta opció no modifica les propostes ESP.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Interval d’inactivitat abans de sondejar l’igual. Per defecte és <code>2m</code>.</p>
+<h3 id="ike_lifetime">ike_lifetime</h3>
+<p>Durada màxima d’una IKE SA. Per defecte és <code>4h</code>.</p>
+<h3 id="child_lifetime">child_lifetime</h3>
+<p>Durada màxima d’una Child SA. Per defecte és <code>2h</code>.</p>
+<h3 id="system">system</h3>
+<p>Utilitza una interfície del sistema.</p>
+<p>Requereix privilegis i no pot entrar en conflicte amb les interfícies del sistema existents.</p>
+<p>El punt final configura les adreces i l’MTU de la interfície, però no instal·la
+rutes ni configuració DNS del sistema operatiu.</p>
+<p>Si està desactivat, sing-box utilitza la pila de xarxa interna.</p>
+<h3 id="name">name</h3>
+<p>Nom personalitzat de la interfície del sistema.</p>
+<p>Per defecte s’utilitza un nom d’interfície <code>ikev2</code> generat automàticament.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU del túnel.</p>
+<p>Si es defineix, s’utilitza encara que un camí de 1500 bytes no la pugui transportar (per exemple, en enllaços amb trames jumbo), i només es redueix quan es detecta una MTU de camí més petita.</p>
+<p>Per defecte s’utilitza l’MTU més gran que cap en un camí de 1500 bytes, i es redueix quan es detecta una MTU de camí més petita.</p>
+<h3 id="on_demand">on_demand</h3>
+<p>Permet desconnectar el punt final quan calgui.</p>
+<h2 id="udp-nat-fields">Camps de NAT UDP</h2>
+<p>Consulta <a href="/ca/docs/configuration/shared/udp-nat/">Camps de NAT UDP</a> per a més detalls.</p>
+<h2 id="dial-fields">Camps de connexió</h2>
+<p>Consulta <a href="/ca/docs/configuration/shared/dial/">Camps de connexió</a> per a més detalls.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ca","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Client IKEv2","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/ikev2-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ca","slug":["configuration","endpoint","ikev2-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ca","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ca","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Client IKEv2 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ca/docs/configuration/endpoint/ikev2-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

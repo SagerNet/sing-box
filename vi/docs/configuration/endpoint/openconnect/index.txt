@@ -1,0 +1,432 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openconnect","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"vi","slug":["configuration","endpoint","openconnect"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"vi","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","vi","docs","configuration","endpoint","openconnect",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"vi","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T68c6,<aside data-type="info" data-title="Kể từ sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Thay đổi trong sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<p><strong>Chỉ dành cho ứng dụng khách</strong></p>
+<h2 id="structure">Cấu trúc</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openconnect&quot;,
+  &quot;tag&quot;: &quot;oc-client&quot;,
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+
+  ... // Trường UDP NAT
+
+  &quot;server&quot;: &quot;vpn.example.com&quot;,
+  &quot;flavor&quot;: &quot;anyconnect&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_group&quot;: &quot;&quot;,
+  &quot;cookie&quot;: &quot;&quot;,
+  &quot;token&quot;: {
+    &quot;mode&quot;: &quot;&quot;,
+    &quot;secret&quot;: &quot;&quot;,
+    &quot;secret_path&quot;: &quot;&quot;,
+    &quot;pin&quot;: &quot;&quot;,
+    &quot;password&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;counter&quot;: 0
+  },
+  &quot;reported_os&quot;: &quot;&quot;,
+  &quot;user_agent&quot;: &quot;&quot;,
+  &quot;version&quot;: &quot;&quot;,
+  &quot;local_hostname&quot;: &quot;&quot;,
+  &quot;mobile&quot;: {
+    &quot;platform_version&quot;: &quot;&quot;,
+    &quot;device_type&quot;: &quot;&quot;,
+    &quot;device_unique_id&quot;: &quot;&quot;
+  },
+  &quot;csd&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;hip&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;tncc&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;user_agent&quot;: &quot;&quot;,
+    &quot;machine_identification_enabled&quot;: false,
+    &quot;certificates&quot;: [
+      {
+        &quot;certificate&quot;: [],
+        &quot;certificate_path&quot;: &quot;&quot;
+      }
+    ]
+  },
+  &quot;fortinet_host_check&quot;: {
+    &quot;hostcheck&quot;: &quot;&quot;,
+    &quot;check_virtual_desktop&quot;: &quot;&quot;
+  },
+  &quot;no_udp&quot;: false,
+  &quot;dtls_local_port&quot;: 0,
+  &quot;compression_disabled&quot;: false,
+  &quot;compression_mode&quot;: &quot;&quot;,
+  &quot;ipv6_disabled&quot;: false,
+  &quot;http_keepalive_disabled&quot;: false,
+  &quot;xml_post_disabled&quot;: false,
+  &quot;external_auth_disabled&quot;: false,
+  &quot;password_authentication_disabled&quot;: false,
+  &quot;tcp_keep_alive_enabled&quot;: false,
+  &quot;pfs&quot;: false,
+  &quot;mtu&quot;: 0,
+  &quot;base_mtu&quot;: 0,
+  &quot;dpd_interval&quot;: &quot;&quot;,
+  &quot;reconnect_timeout&quot;: &quot;&quot;,
+  &quot;trojan_interval&quot;: &quot;&quot;,
+  &quot;queue_length&quot;: 0,
+  &quot;allow_insecure_crypto&quot;: false,
+  &quot;tls&quot;: {
+    &quot;insecure&quot;: false,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;system_trust_disabled&quot;: false,
+    &quot;certificate_authority&quot;: [],
+    &quot;certificate_authority_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;client_key_password&quot;: &quot;&quot;,
+    &quot;mca_certificate&quot;: [],
+    &quot;mca_certificate_path&quot;: &quot;&quot;,
+    &quot;mca_key&quot;: [],
+    &quot;mca_key_path&quot;: &quot;&quot;,
+    &quot;mca_key_password&quot;: &quot;&quot;
+  },
+  &quot;form_entries&quot;: [
+    {
+      &quot;form_id&quot;: &quot;&quot;,
+      &quot;submission_key&quot;: &quot;&quot;,
+      &quot;name&quot;: &quot;&quot;,
+      &quot;value&quot;: &quot;&quot;,
+      &quot;promote&quot;: false
+    }
+  ],
+  &quot;on_demand&quot;: false,
+
+  ... // Trường Dial
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Bạn có thể bỏ qua dấu mảng JSON <code>[]</code> khi nội dung chỉ có một mục.</p>
+</aside>
+<h2 id="fields">Các trường</h2>
+<h3 id="system">system</h3>
+<p>Sử dụng giao diện hệ thống.</p>
+<p>Yêu cầu quyền nâng cao và không thể xung đột với các giao diện hệ thống hiện có.</p>
+<p>Nếu tắt, sing-box sử dụng ngăn xếp mạng nội bộ.</p>
+<h3 id="name">name</h3>
+<p>Tên giao diện tùy chỉnh cho giao diện hệ thống.</p>
+<p>Mặc định sử dụng tên giao diện <code>oc</code> được tạo tự động.</p>
+<h3 id="server">server</h3>
+<p><strong>Bắt buộc</strong></p>
+<p>URL HTTPS của máy chủ VPN OpenConnect.</p>
+<p>Lược đồ <code>https://</code> sẽ được thêm vào nếu bỏ qua. Không hỗ trợ thông tin người dùng, chuỗi truy vấn và đoạn phân mảnh trong URL.</p>
+<h3 id="flavor">flavor</h3>
+<p>Biến thể giao thức OpenConnect, một trong <code>anyconnect</code>, <code>gp</code>, <code>fortinet</code>, <code>f5</code>, <code>pulse</code> hoặc <code>nc</code>.</p>
+<p>Mặc định sử dụng <code>anyconnect</code>.</p>
+<h3 id="username">username</h3>
+<p>Tên người dùng được dùng để điền các trường biểu mẫu xác thực tương ứng.</p>
+<h3 id="password">password</h3>
+<p>Mật khẩu được dùng để điền các trường biểu mẫu xác thực tương ứng.</p>
+<h3 id="auth_group">auth_group</h3>
+<p>Nhóm xác thực dùng để chọn trước nhóm, realm, tên miền hoặc cổng phù hợp khi được biến thể đã chọn hỗ trợ.</p>
+<h3 id="cookie">cookie</h3>
+<p>Phiên xác thực hiện có dùng để kết nối mà không cần yêu cầu nhập thông tin xác thực trước.</p>
+<p>Định dạng được chấp nhận tùy thuộc vào <code>flavor</code>:</p>
+<ul>
+<li><code>anyconnect</code>: Giá trị <code>webvpn</code>, hoặc danh sách cookie phân tách bằng dấu chấm phẩy có chứa <code>webvpn</code>.</li>
+<li><code>gp</code>: Chuỗi truy vấn đã xác thực đầy đủ do quá trình xác thực GlobalProtect trả về.</li>
+<li><code>nc</code>: Giá trị <code>DSID</code>, hoặc danh sách cookie phân tách bằng dấu chấm phẩy có chứa <code>DSID</code>.</li>
+<li><code>pulse</code>: Giá trị cookie xác thực Pulse thô.</li>
+<li><code>f5</code>: Giá trị <code>MRHSession</code>, hoặc danh sách cookie phân tách bằng dấu chấm phẩy có chứa <code>MRHSession</code> và tùy chọn <code>F5_ST</code>.</li>
+<li><code>fortinet</code>: Giá trị <code>SVPNCOOKIE</code>, hoặc danh sách cookie phân tách bằng dấu chấm phẩy có chứa <code>SVPNCOOKIE</code>.</li>
+</ul>
+<p>Nếu máy chủ từ chối phiên được cung cấp, quá trình xác thực thông thường sẽ được thử.</p>
+<h3 id="token">token</h3>
+<p>Cấu hình token để tự động trả lời các trường token tương ứng hoặc xác thực HTTP Bearer.</p>
+<p>Cần một trong <code>token.secret</code> hoặc <code>token.secret_path</code>.</p>
+<h3 id="tokenmode">token.mode</h3>
+<p><strong>Bắt buộc</strong></p>
+<p>Chế độ token, một trong:</p>
+<ul>
+<li><code>totp</code>: Mật khẩu dùng một lần theo thời gian (Time-based One-Time Password).</li>
+<li><code>hotp</code>: Mật khẩu dùng một lần theo HMAC (HMAC-based One-Time Password).</li>
+<li><code>stoken</code>: Token phần mềm RSA SecurID.</li>
+<li><code>oidc</code>: Access token OIDC dùng cho xác thực HTTP Bearer.</li>
+</ul>
+<h3 id="tokensecret">token.secret</h3>
+<p>Khóa bí mật của token phần mềm.</p>
+<p>Đối với <code>totp</code> và <code>hotp</code>, giá trị này có thể là khóa bí mật Base32, khóa bí mật có tiền tố <code>base32:</code>, hoặc URI <code>otpauth://</code> cùng loại.</p>
+<p>Đối với <code>stoken</code>, đây là nội dung token CTF RSA SecurID đã mã hóa.</p>
+<p>Đối với <code>oidc</code>, đây là giá trị access token.</p>
+<p>Xung đột với <code>token.secret_path</code>.</p>
+<h3 id="tokensecret_path">token.secret_path</h3>
+<p>Đường dẫn đến khóa bí mật token phần mềm hoặc access token OIDC.</p>
+<p>Xung đột với <code>token.secret</code>.</p>
+<h3 id="tokenpin">token.pin</h3>
+<p>Mã PIN RSA SecurID cho chế độ <code>stoken</code>.</p>
+<h3 id="tokenpassword">token.password</h3>
+<p>Mật khẩu để giải mã token RSA SecurID được bảo vệ bằng mật khẩu trong chế độ <code>stoken</code>.</p>
+<h3 id="tokendevice_id">token.device_id</h3>
+<p>ID thiết bị để giải mã token RSA SecurID gắn với thiết bị trong chế độ <code>stoken</code>.</p>
+<h3 id="tokencounter">token.counter</h3>
+<p>Bộ đếm ban đầu cho chế độ <code>hotp</code>.</p>
+<p>Nếu bằng 0, bộ đếm từ URI <code>otpauth://</code> sẽ được dùng nếu có; nếu không, bộ đếm bắt đầu từ 0.</p>
+<h3 id="reported_os">reported_os</h3>
+<p>Định danh hệ điều hành báo cáo tới máy chủ VPN khi được biến thể đã chọn hỗ trợ.</p>
+<p>Đối với <code>anyconnect</code>, <code>gp</code> và <code>pulse</code>, các giá trị được hỗ trợ là <code>linux</code>, <code>linux-64</code>, <code>win</code>, <code>mac-intel</code>, <code>android</code> và <code>apple-ios</code>.</p>
+<p>Giá trị mặc định được chọn theo nền tảng hệ thống: <code>win</code> trên Windows, <code>mac-intel</code> trên macOS, <code>android</code> trên Android, <code>apple-ios</code> trên iOS, và <code>linux-64</code> hoặc <code>linux</code> trên các hệ thống 64-bit hoặc 32-bit khác.</p>
+<h3 id="user_agent">user_agent</h3>
+<p>User agent báo cáo tới máy chủ VPN khi được biến thể đã chọn hỗ trợ.</p>
+<p>Giá trị mặc định tùy theo biến thể. AnyConnect, Network Connect, Pulse và F5 sử dụng <code>AnyConnect-compatible OpenConnect VPN Agent v9.21</code>; GlobalProtect sử dụng <code>PAN GlobalProtect</code>; Fortinet sử dụng <code>Mozilla/5.0 SV1</code>.</p>
+<h3 id="version">version</h3>
+<p>Phiên bản ứng dụng khách được báo cáo riêng với <code>user_agent</code> khi được biến thể đã chọn hỗ trợ.</p>
+<p>Mặc định sử dụng <code>v9.21</code>.</p>
+<h3 id="local_hostname">local_hostname</h3>
+<p>Tên máy chủ cục bộ báo cáo tới máy chủ VPN khi được biến thể đã chọn hỗ trợ.</p>
+<p>Mặc định sử dụng tên máy chủ hệ thống, hoặc <code>localhost</code> nếu không khả dụng.</p>
+<h3 id="mobile">mobile</h3>
+<p>Định danh ứng dụng khách di động AnyConnect. Khi được cấu hình, cả ba trường đều bắt buộc.</p>
+<h3 id="mobileplatform_version">mobile.platform_version</h3>
+<p>Phiên bản hệ điều hành di động báo cáo tới máy chủ AnyConnect.</p>
+<h3 id="mobiledevice_type">mobile.device_type</h3>
+<p>Mẫu hoặc loại thiết bị di động báo cáo tới máy chủ AnyConnect.</p>
+<h3 id="mobiledevice_unique_id">mobile.device_unique_id</h3>
+<p>Mã định danh thiết bị di động báo cáo tới máy chủ AnyConnect.</p>
+<h3 id="csd">csd</h3>
+<p>Tùy chọn tuân thủ CSD/quét máy chủ AnyConnect.</p>
+<p>Mặc định sử dụng bộ xử lý CSD tích hợp khi máy chủ yêu cầu.</p>
+<h3 id="csdwrapper_path">csd.wrapper_path</h3>
+<p>Đường dẫn đến tệp thực thi wrapper CSD AnyConnect bên ngoài.</p>
+<p>Sử dụng bộ xử lý CSD tích hợp nếu để trống.</p>
+<h3 id="hip">hip</h3>
+<p>Tùy chọn kiểm tra và báo cáo HIP của GlobalProtect.</p>
+<p>Mặc định sử dụng báo cáo HIP tích hợp khi máy chủ yêu cầu.</p>
+<h3 id="hipwrapper_path">hip.wrapper_path</h3>
+<p>Đường dẫn đến tệp thực thi wrapper báo cáo HIP GlobalProtect bên ngoài.</p>
+<p>Sử dụng báo cáo HIP tích hợp nếu để trống.</p>
+<h3 id="tncc">tncc</h3>
+<p>Tùy chọn tuân thủ TNCC của Network Connect.</p>
+<p>Mặc định sử dụng bộ xử lý TNCC tích hợp khi máy chủ yêu cầu.</p>
+<h3 id="tnccwrapper_path">tncc.wrapper_path</h3>
+<p>Đường dẫn đến tệp thực thi wrapper TNCC Network Connect bên ngoài.</p>
+<p>Sử dụng bộ xử lý TNCC tích hợp nếu để trống.</p>
+<p>Xung đột với <code>tncc.device_id</code>, <code>tncc.user_agent</code>, <code>tncc.machine_identification_enabled</code> và <code>tncc.certificates</code>.</p>
+<h3 id="tnccdevice_id">tncc.device_id</h3>
+<p>ID thiết bị được báo cáo bởi bộ xử lý TNCC tích hợp.</p>
+<p>Xung đột với <code>tncc.wrapper_path</code>.</p>
+<h3 id="tnccuser_agent">tncc.user_agent</h3>
+<p>User agent được sử dụng bởi bộ xử lý TNCC tích hợp.</p>
+<p>Mặc định sử dụng <code>Neoteris HC Http</code>.</p>
+<p>Xung đột với <code>tncc.wrapper_path</code>.</p>
+<h3 id="tnccmachine_identification_enabled">tncc.machine_identification_enabled</h3>
+<p>Bật nhận dạng máy TNCC tích hợp, bao gồm nền tảng, tên máy chủ và các địa chỉ MAC quan sát được.</p>
+<p>Xung đột với <code>tncc.wrapper_path</code>.</p>
+<h3 id="tncccertificates">tncc.certificates</h3>
+<p>Chứng chỉ máy được bộ xử lý TNCC tích hợp sử dụng để trả lời các yêu cầu chứng chỉ.</p>
+<p>Yêu cầu <code>tncc.machine_identification_enabled</code>.</p>
+<p>Xung đột với <code>tncc.wrapper_path</code>.</p>
+<h3 id="tncccertificatescertificate">tncc.certificates.certificate</h3>
+<p>Nội dung chứng chỉ máy TNCC ở định dạng PEM.</p>
+<p>Xung đột với <code>tncc.certificates.certificate_path</code>.</p>
+<h3 id="tncccertificatescertificate_path">tncc.certificates.certificate_path</h3>
+<p>Đường dẫn chứng chỉ máy TNCC ở định dạng PEM.</p>
+<p>Xung đột với <code>tncc.certificates.certificate</code>.</p>
+<h3 id="fortinet_host_check">fortinet_host_check</h3>
+<p>Ghi đè kết quả hostcheck Fortinet, được gửi khi máy chủ yêu cầu.</p>
+<p>Bị tắt nếu <code>fortinet_host_check.hostcheck</code> để trống.</p>
+<p>Một số máy chủ Fortinet chỉ yêu cầu hostcheck từ các user agent FortiClient được nhận dạng. Hãy cấu hình <code>user_agent</code> khi chính sách máy chủ yêu cầu.</p>
+<h3 id="fortinet_host_checkhostcheck">fortinet_host_check.hostcheck</h3>
+<p>Chuỗi kết quả hostcheck Fortinet.</p>
+<p>Định dạng thông thường là <code>&lt;security-status&gt;,&lt;os-version&gt;</code>, ví dụ <code>0100,10.0.19042</code>. <code>security-status</code> gồm bốn ký tự <code>0</code> hoặc <code>1</code> đại diện lần lượt cho tường lửa bên thứ ba, phần mềm diệt virus bên thứ ba, tường lửa FortiClient và phần mềm diệt virus FortiClient.</p>
+<h3 id="fortinet_host_checkcheck_virtual_desktop">fortinet_host_check.check_virtual_desktop</h3>
+<p>Chuỗi kết quả kiểm tra máy tính ảo Fortinet.</p>
+<p>FortiClient thường gửi các địa chỉ MAC phân tách bằng dấu hai chấm và nối bằng <code>|</code>, ví dụ <code>74:78:27:4d:81:93|84:1b:77:3a:95:84</code>.</p>
+<h3 id="no_udp">no_udp</h3>
+<p>Tắt kênh dữ liệu phụ DTLS hoặc ESP và chỉ sử dụng kênh dữ liệu TLS.</p>
+<h3 id="dtls_local_port">dtls_local_port</h3>
+<p>Cổng UDP cục bộ được dùng bởi kênh dữ liệu phụ DTLS hoặc ESP trực tiếp.</p>
+<p>Mặc định sử dụng một cổng tạm thời được chọn tự động.</p>
+<h3 id="compression_disabled">compression_disabled</h3>
+<p>Tắt thương lượng nén AnyConnect.</p>
+<p>Theo mặc định, nén không trạng thái <code>oc-lz4</code> và <code>lzs</code> được thương lượng cho CSTP và DTLS khi máy chủ hỗ trợ.</p>
+<p>Xung đột với <code>compression_mode</code> được đặt thành <code>all</code>.</p>
+<h3 id="compression_mode">compression_mode</h3>
+<p>Chế độ nén AnyConnect, một trong:</p>
+<ul>
+<li><code>stateless</code>: Quảng bá nén không trạng thái <code>oc-lz4</code> và <code>lzs</code>.</li>
+<li><code>all</code>: Quảng bá thêm nén có trạng thái <code>deflate</code> cho CSTP.</li>
+</ul>
+<p>Mặc định sử dụng <code>stateless</code>.</p>
+<h3 id="ipv6_disabled">ipv6_disabled</h3>
+<p>Tắt yêu cầu và sử dụng cấu hình đường hầm IPv6.</p>
+<h3 id="http_keepalive_disabled">http_keepalive_disabled</h3>
+<p>Tắt tái sử dụng kết nối HTTP trong quá trình gửi yêu cầu xác thực và cấu hình.</p>
+<h3 id="xml_post_disabled">xml_post_disabled</h3>
+<p>Tắt xác thực XML POST của AnyConnect và bắt đầu xác thực bằng luồng GET cũ.</p>
+<h3 id="external_auth_disabled">external_auth_disabled</h3>
+<p>Tắt xác thực bằng trình duyệt bên ngoài như SSO và SAML cho AnyConnect, GlobalProtect và Fortinet.</p>
+<h3 id="password_authentication_disabled">password_authentication_disabled</h3>
+<p>Hủy xác thực AnyConnect nếu máy chủ trả về biểu mẫu xác thực không thành công, tương ứng hành vi <code>--no-passwd</code> của OpenConnect.</p>
+<h3 id="tcp_keep_alive_enabled">tcp_keep_alive_enabled</h3>
+<p>Bật TCP keep alive cho kết nối trực tiếp tới máy chủ VPN.</p>
+<p>Đặt <code>tcp_keep_alive</code> hoặc <code>tcp_keep_alive_interval</code> cũng sẽ bật tùy chọn này. Khi bật mà không đặt thời lượng nào, giá trị mặc định của hệ điều hành sẽ được sử dụng.</p>
+<p>Xung đột với <code>disable_tcp_keep_alive</code>.</p>
+<h3 id="pfs">pfs</h3>
+<p>Yêu cầu các bộ mã hóa TLS có bí mật chuyển tiếp (forward-secret) cho TLS 1.2 trở về trước.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU đường hầm ưu tiên.</p>
+<p>MTU được thương lượng sẽ bị giới hạn không vượt quá giá trị này.</p>
+<p>Các giá trị khác 0 nhỏ hơn <code>576</code> được coi là <code>576</code>. Giá trị tối đa là <code>65535</code>.</p>
+<h3 id="base_mtu">base_mtu</h3>
+<p>MTU đường dẫn cơ sở dùng để tính MTU đường hầm AnyConnect, GlobalProtect, F5 và Fortinet sau khi trừ phần tiêu đề IP ngoài, giao thức truyền tải và giao thức VPN.</p>
+<p>Mặc định sử dụng <code>1406</code>.</p>
+<p>Các biến thể này coi giá trị nhỏ hơn <code>1280</code> là <code>1280</code>. Giá trị tối đa là <code>65535</code>.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Ghi đè khoảng thời gian Phát hiện peer chết (Dead Peer Detection).</p>
+<p>Mặc định sử dụng khoảng thời gian do máy chủ cung cấp hoặc theo từng biến thể.</p>
+<p>Các giá trị dương nhỏ hơn <code>2s</code> được coi là <code>2s</code>. Giá trị không được âm.</p>
+<h3 id="reconnect_timeout">reconnect_timeout</h3>
+<p>Tổng thời gian chờ lùi (backoff) tích lũy tối đa sau các lần thử kết nối lại thất bại.</p>
+<p>Mặc định sử dụng <code>300s</code>.</p>
+<p>Giá trị không được âm.</p>
+<h3 id="trojan_interval">trojan_interval</h3>
+<p>Ghi đè khoảng thời gian giữa các lần gửi báo cáo HIP của GlobalProtect hoặc kiểm tra TNCC của Network Connect.</p>
+<p>Mặc định sử dụng khoảng thời gian do máy chủ cung cấp. GlobalProtect dùng <code>1h</code> khi máy chủ không cung cấp.</p>
+<p>Giá trị không được âm.</p>
+<h3 id="queue_length">queue_length</h3>
+<p>Độ dài hàng đợi gói tin inbound và outbound giữa lớp truyền tải VPN và giao diện đường hầm.</p>
+<p>Mặc định sử dụng <code>32</code>.</p>
+<h3 id="allow_insecure_crypto">allow_insecure_crypto</h3>
+<p>Bật các bộ mã hóa TLS và DTLS yếu cũng như khả năng tương thích TLS 1.0 cần thiết cho các máy chủ VPN cũ.</p>
+<p>Tắt theo mặc định; nếu tắt, các phiên bản TLS dưới 1.2 sẽ bị từ chối.</p>
+<h3 id="tls">tls</h3>
+<p>Cấu hình TLS của OpenConnect.</p>
+<h3 id="tlsinsecure">tls.insecure</h3>
+<p>Tắt xác minh chứng chỉ và tên máy chủ của máy chủ VPN.</p>
+<p>Tắt theo mặc định. Nên ưu tiên <code>tls.certificate_authority</code> hoặc <code>tls.peer_fingerprint</code> khi có thể.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>Tên máy chủ dùng cho TLS SNI và xác minh tên máy chủ chứng chỉ.</p>
+<p>Mặc định sử dụng tên máy chủ từ <code>server</code>.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Các dấu vân tay chứng chỉ máy chủ được phép. Có thể chỉ định một chuỗi đơn hoặc một danh sách.</p>
+<p>Các định dạng được hỗ trợ:</p>
+<ul>
+<li>Dấu vân tay chứng chỉ SHA-1 không tiền tố tương thích với <code>--servercert</code> của OpenConnect.</li>
+<li><code>sha1:&lt;hex&gt;</code>: Dấu vân tay SPKI SHA-1.</li>
+<li><code>sha256:&lt;hex&gt;</code>: Dấu vân tay SPKI SHA-256.</li>
+<li><code>pin-sha256:&lt;base64&gt;</code>: Ghim SPKI SHA-256 mã hóa Base64.</li>
+</ul>
+<p>Dấu vân tay đã mã hóa ở mọi định dạng có thể viết tắt thành tiền tố tối thiểu 4 ký tự. Khi được cấu hình, chứng chỉ peer phải khớp một trong các dấu vân tay này; một kết quả khớp có thể cho phép chứng chỉ vốn không được tin cậy.</p>
+<h3 id="tlssystem_trust_disabled">tls.system_trust_disabled</h3>
+<p>Tắt kho chứng chỉ CA hệ thống.</p>
+<p>Sử dụng <code>tls.certificate_authority</code> hoặc <code>tls.peer_fingerprint</code> để thiết lập độ tin cậy khi bật tùy chọn này.</p>
+<h3 id="tlscertificate_authority">tls.certificate_authority</h3>
+<p>Nội dung chứng chỉ CA đáng tin cậy bổ sung ở định dạng PEM.</p>
+<p>Các chứng chỉ này được thêm vào kho chứng chỉ hệ thống.</p>
+<p>Xung đột với <code>tls.certificate_authority_path</code>.</p>
+<h3 id="tlscertificate_authority_path">tls.certificate_authority_path</h3>
+<p>Đường dẫn đến các chứng chỉ CA đáng tin cậy bổ sung ở định dạng PEM.</p>
+<p>Các chứng chỉ này được thêm vào kho chứng chỉ hệ thống.</p>
+<p>Xung đột với <code>tls.certificate_authority</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Nội dung chuỗi chứng chỉ ứng dụng khách ở định dạng PEM.</p>
+<p>Xung đột với <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Đường dẫn chuỗi chứng chỉ ứng dụng khách ở định dạng PEM.</p>
+<p>Xung đột với <code>tls.client_certificate</code>.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>Nội dung khóa riêng tư ứng dụng khách ở định dạng PEM.</p>
+<p>Xung đột với <code>tls.client_key_path</code>.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>Đường dẫn khóa riêng tư ứng dụng khách ở định dạng PEM.</p>
+<p>Xung đột với <code>tls.client_key</code>.</p>
+<p>Chứng chỉ và khóa ứng dụng khách phải cùng được đặt hoặc cùng để trống.</p>
+<h3 id="tlsclient_key_password">tls.client_key_password</h3>
+<p>Mật khẩu cho khóa riêng tư ứng dụng khách đã mã hóa.</p>
+<h3 id="tlsmca_certificate">tls.mca_certificate</h3>
+<p>Nội dung chuỗi chứng chỉ xác thực đa chứng chỉ (MCA) của AnyConnect ở định dạng PEM.</p>
+<p>Xung đột với <code>tls.mca_certificate_path</code>.</p>
+<h3 id="tlsmca_certificate_path">tls.mca_certificate_path</h3>
+<p>Đường dẫn chuỗi chứng chỉ xác thực đa chứng chỉ (MCA) của AnyConnect ở định dạng PEM.</p>
+<p>Xung đột với <code>tls.mca_certificate</code>.</p>
+<h3 id="tlsmca_key">tls.mca_key</h3>
+<p>Nội dung khóa riêng tư xác thực đa chứng chỉ (MCA) của AnyConnect ở định dạng PEM.</p>
+<p>Xung đột với <code>tls.mca_key_path</code>.</p>
+<h3 id="tlsmca_key_path">tls.mca_key_path</h3>
+<p>Đường dẫn khóa riêng tư xác thực đa chứng chỉ (MCA) của AnyConnect ở định dạng PEM.</p>
+<p>Xung đột với <code>tls.mca_key</code>.</p>
+<p>Chứng chỉ và khóa MCA phải cùng được đặt hoặc cùng để trống.</p>
+<h3 id="tlsmca_key_password">tls.mca_key_password</h3>
+<p>Mật khẩu cho khóa riêng tư MCA đã mã hóa.</p>
+<h3 id="form_entries">form_entries</h3>
+<p>Các giá trị ghi đè cho trường biểu mẫu xác thực.</p>
+<p>Một mục khớp theo <code>submission_key</code> khi được đặt, hoặc theo tổ hợp <code>form_id</code> và <code>name</code>. Các mục khớp sau sẽ được ưu tiên.</p>
+<h3 id="form_entriesform_id">form_entries.form_id</h3>
+<p>Mã định danh biểu mẫu xác thực dùng cùng <code>form_entries.name</code> khi <code>form_entries.submission_key</code> trống.</p>
+<h3 id="form_entriessubmission_key">form_entries.submission_key</h3>
+<p>Khóa gửi trường xác thực.</p>
+<p>Bắt buộc có <code>form_entries.submission_key</code> hoặc cả hai trường <code>form_entries.form_id</code> và <code>form_entries.name</code>.</p>
+<h3 id="form_entriesname">form_entries.name</h3>
+<p>Tên trường xác thực dùng cùng <code>form_entries.form_id</code> khi <code>form_entries.submission_key</code> trống.</p>
+<h3 id="form_entriesvalue">form_entries.value</h3>
+<p>Giá trị được cung cấp tự động cho trường xác thực tương ứng.</p>
+<p>Xung đột với <code>form_entries.promote</code>.</p>
+<h3 id="form_entriespromote">form_entries.promote</h3>
+<p>Yêu cầu nhập tương tác cho trường xác thực tương ứng thay vì cung cấp giá trị tự động.</p>
+<p>Xung đột với <code>form_entries.value</code>.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="Kể từ sing-box 1.15.0"></aside>
+<p>Cho phép ngắt kết nối điểm cuối khi cần thiết.</p>
+<h2 id="udp-nat-fields">Trường UDP NAT</h2>
+<p>Xem <a href="/vi/docs/configuration/shared/udp-nat/">Trường UDP NAT</a> để biết chi tiết.</p>
+<h2 id="dial-fields">Trường Dial</h2>
+<p>Xem <a href="/vi/docs/configuration/shared/dial/">Trường Dial</a> để biết chi tiết.</p>
+<h2 id="interactive-authentication">Xác thực tương tác</h2>
+<p>Sử dụng <code>Công cụ</code> &gt; <code>Điểm cuối</code> trong bảng điều khiển sing-box hoặc bất kỳ ứng dụng khách đồ họa sing-box nào để xác thực và quản lý điểm cuối.</p>
+<h2 id="dns">DNS</h2>
+<p>Cấu hình một <a href="/vi/docs/configuration/dns/server/openconnect/">máy chủ DNS OpenConnect</a> để sử dụng các cài đặt DNS được đẩy xuống.</p>
+14:["$","$L23",null,{"lang":"vi","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Ứng dụng khách OpenConnect","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Ứng dụng khách OpenConnect · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/vi/docs/configuration/endpoint/openconnect/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

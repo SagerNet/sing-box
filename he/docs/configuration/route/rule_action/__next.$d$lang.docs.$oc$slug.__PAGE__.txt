@@ -1,0 +1,281 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T31e7,<aside data-type="info" data-title="שינויים ב-sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+<li>⚠️ <a href="#reject">reject</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="שינויים ב-sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#disable_optimistic_cache">resolve.disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">resolve.timeout</a></li>
+<li>➕ <a href="#tls_spoof">tls_spoof</a></li>
+<li>➕ <a href="#tls_spoof_method">tls_spoof_method</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="שינויים ב-sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#tls_fragment">tls_fragment</a></li>
+<li>➕ <a href="#tls_fragment_fallback_delay">tls_fragment_fallback_delay</a></li>
+<li>➕ <a href="#tls_record_fragment">tls_record_fragment</a></li>
+<li>➕ <a href="#disable_cache">resolve.disable_cache</a></li>
+<li>➕ <a href="#rewrite_ttl">resolve.rewrite_ttl</a></li>
+<li>➕ <a href="#client_subnet">resolve.client_subnet</a></li>
+</ul>
+</aside>
+<h2 id="final-actions">פעולות סופיות</h2>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;, // ברירת מחדל
+  &quot;outbound&quot;: &quot;&quot;,
+ 
+  ... // שדות route-options
+}
+</code></pre>
+<p>‏<code>route</code> יורש את ההתנהגות הקלאסית של הכללים: ניתוב החיבור ל-Outbound שצוין.</p>
+<h4 id="outbound">outbound</h4>
+<p><strong>חובה</strong></p>
+<p>ה-tag של ה-Outbound היעד.</p>
+<h4 id="route-options-fields">שדות route-options</h4>
+<p>ראו את שדות <code>route-options</code> בהמשך.</p>
+<h3 id="bypass">bypass</h3>
+<aside data-type="info" data-title="">
+<p>נתמך רק ב-Linux כאשר <code>auto_redirect</code> מופעל.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;bypass&quot;,
+  &quot;outbound&quot;: &quot;&quot;,
+
+  ... // שדות route-options
+}
+</code></pre>
+<p>‏<code>bypass</code> עוקף את sing-box ברמת הליבה עבור חיבורי auto redirect בשלב ה-pre-match.</p>
+<p>עבור חיבורים שאינם auto redirect וחיבורים שכבר נוצרו,
+אם צוין <code>outbound</code>, ההתנהגות זהה ל-<code>route</code>;
+אחרת, המערכת תדלג על הכלל.</p>
+<h4 id="outbound-1">outbound</h4>
+<p>ה-tag של ה-Outbound היעד.</p>
+<p>אם לא צוין, הכלל מותאם רק ב-<a href="/he/docs/configuration/shared/pre-match/">pre-match</a>
+של auto redirect, וידולג בהקשרים אחרים.</p>
+<h4 id="route-options-fields-1">שדות route-options</h4>
+<p>ראו את שדות <code>route-options</code> בהמשך.</p>
+<h3 id="reject">reject</h3>
+<aside data-type="info" data-title="שינויים ב-sing-box 1.13.0">
+<p>ניתן לדחות בקשות ICMP echo ‏(ping) (או להשיב להן ישירות) באמצעות הפעולה <code>reject</code>.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;default&quot;, // ברירת מחדל
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p>‏<code>reject</code> דוחה חיבורים</p>
+<p>השיטה שצוינה משמשת לדחיית חיבורי tun אם פעולת <code>sniff</code> טרם בוצעה.</p>
+<p>חיבורים שאינם tun וחיבורים שכבר נוצרו פשוט ייסגרו.</p>
+<h4 id="method">method</h4>
+<p>עבור חיבורי TCP ו-UDP:</p>
+<ul>
+<li><code>default</code>: מענה ב-TCP RST עבור חיבורי TCP, וב-ICMP port unreachable עבור מנות UDP.</li>
+<li><code>drop</code>: השלכת המנות.</li>
+</ul>
+<p>עבור בקשות ICMP echo:</p>
+<ul>
+<li><code>default</code>: מענה ב-ICMP host unreachable.</li>
+<li><code>drop</code>: השלכת המנות.</li>
+<li><code>reply</code>: מענה ב-ICMP echo reply.</li>
+</ul>
+<h4 id="no_drop">no_drop</h4>
+<p>אם האפשרות אינה מופעלת, <code>method</code> יוחלף זמנית ל-<code>drop</code> לאחר 50 הפעלות בתוך 30 שניות.</p>
+<p>לא זמין כאשר <code>method</code> מוגדר ל-drop.</p>
+<h3 id="hijack-dns">hijack-dns</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;hijack-dns&quot;
+}
+</code></pre>
+<p>‏<code>hijack-dns</code> חוטף בקשות DNS ומעביר אותן למודול ה-DNS של sing-box.</p>
+<h2 id="non-final-actions">פעולות שאינן סופיות</h2>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;override_address&quot;: &quot;&quot;,
+  &quot;override_port&quot;: 0,
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;fallback_delay&quot;: &quot;&quot;,
+  &quot;udp_disable_domain_unmapping&quot;: false,
+  &quot;udp_connect&quot;: false,
+  &quot;udp_timeout&quot;: &quot;&quot;,
+  &quot;tls_fragment&quot;: false,
+  &quot;tls_fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;tls_record_fragment&quot;: false,
+  &quot;tls_spoof&quot;: &quot;&quot;,
+  &quot;tls_spoof_method&quot;: &quot;&quot;
+}
+</code></pre>
+<p>‏<code>route-options</code> מגדיר אפשרויות לניתוב.</p>
+<h4 id="override_address">override_address</h4>
+<p>דריסת כתובת היעד של החיבור.</p>
+<h4 id="override_port">override_port</h4>
+<p>דריסת פורט היעד של החיבור.</p>
+<h4 id="network_strategy">network_strategy</h4>
+<p>לפרטים ראו <a href="/he/docs/configuration/shared/dial/#network_strategy">שדות חיוג</a>.</p>
+<p>חל רק אם ה-Outbound הוא direct ולא הוגדרו <code>outbound.bind_interface</code>,
+‏<code>outbound.inet4_bind_address</code> ו-<code>outbound.inet6_bind_address</code>.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<p>לפרטים ראו <a href="/he/docs/configuration/shared/dial/#fallback_delay">שדות חיוג</a>.</p>
+<h4 id="udp_disable_domain_unmapping">udp_disable_domain_unmapping</h4>
+<p>כאשר האפשרות מופעלת, עבור בקשות Proxy של UDP המיועדות לדומיין,
+כתובת המנה המקורית תישלח בתגובה במקום הדומיין הממופה.</p>
+<p>אפשרות זו משמשת לתאימות עם לקוחות
+שאינם תומכים בקבלת מנות UDP עם כתובות דומיין, כגון Surge.</p>
+<h4 id="udp_connect">udp_connect</h4>
+<p>כאשר האפשרות מופעלת, המערכת מנסה לבצע connect לחיבור ה-UDP אל היעד במקום listen.</p>
+<h4 id="udp_timeout">udp_timeout</h4>
+<p>זמן קצוב לחיבורי UDP.</p>
+<p>הגדרת ערך גדול יותר מהזמן הקצוב של UDP ב-Inbounds לא תשפיע.</p>
+<p>ערך ברירת המחדל לחיבורים שהפרוטוקול שלהם זוהה:</p>
+<table>
+<thead>
+<tr><th>זמן קצוב</th><th>פרוטוקול</th></tr>
+</thead>
+<tbody>
+<tr><td><code>10s</code></td><td><code>dns</code>, <code>ntp</code>, <code>stun</code></td></tr>
+<tr><td><code>30s</code></td><td><code>quic</code>, <code>dtls</code></td></tr>
+</tbody>
+</table>
+<p>אם לא זוהה פרוטוקול, הפורטים הבאים יזוהו כברירת מחדל כפרוטוקולים הבאים:</p>
+<table>
+<thead>
+<tr><th>פורט</th><th>פרוטוקול</th></tr>
+</thead>
+<tbody>
+<tr><td>53</td><td><code>dns</code></td></tr>
+<tr><td>123</td><td><code>ntp</code></td></tr>
+<tr><td>443</td><td><code>quic</code></td></tr>
+<tr><td>3478</td><td><code>stun</code></td></tr>
+</tbody>
+</table>
+<h4 id="tls_fragment">tls_fragment</h4>
+<p>פיצול לחיצות היד של TLS כדי לעקוף חומות אש.</p>
+<p>תכונה זו נועדה לעקוף חומות אש פשוטות המבוססות על <strong>התאמת מנות בטקסט גלוי</strong>,
+ואין להשתמש בה לעקיפת צנזורה אמיתית.</p>
+<p>בשל ביצועים ירודים, כדאי לנסות קודם את <code>tls_record_fragment</code>, ולהחיל רק על שמות שרתים שידוע שהם חסומים.</p>
+<p>ב-Linux, בפלטפורמות Apple וב-Windows (נדרשות הרשאות מנהל),
+ניתן לזהות את זמן ההמתנה אוטומטית. אחרת, המערכת תחזור
+להמתנה לפרק זמן קבוע שצוין ב-<code>tls_fragment_fallback_delay</code>.</p>
+<p>בנוסף, אם זמן ההמתנה בפועל קצר מ-20ms, המערכת תחזור גם כן להמתנה לפרק זמן קבוע,
+מכיוון שהיעד נחשב מקומי או נמצא מאחורי Proxy שקוף.</p>
+<h4 id="tls_fragment_fallback_delay">tls_fragment_fallback_delay</h4>
+<p>ערך הגיבוי שמשמש כאשר פיצול TLS אינו יכול לקבוע אוטומטית את זמן ההמתנה.</p>
+<p>כברירת מחדל נעשה שימוש ב-<code>500ms</code>.</p>
+<h4 id="tls_record_fragment">tls_record_fragment</h4>
+<p>פיצול לחיצת היד של TLS לכמה רשומות TLS כדי לעקוף חומות אש.</p>
+<h4 id="tls_spoof">tls_spoof</h4>
+<aside data-type="info" data-title="החל מ-sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>נתמך רק ב-Linux, ב-macOS וב-Windows, ודורש הרשאות מוגברות.</p>
+</aside>
+<p>הזרקת ClientHello מזויף של TLS הנושא SNI זה לפני ה-ClientHello האמיתי,
+כדי להטעות רכיבי ביניים המסננים SNI ומתירים שמות מארחים מסוימים.</p>
+<p>לפרטים ולהרשאות הנדרשות ראו <a href="/he/docs/configuration/shared/tls/#spoof"><code>spoof</code></a>
+ב-TLS של Outbound.</p>
+<h4 id="tls_spoof_method">tls_spoof_method</h4>
+<aside data-type="info" data-title="החל מ-sing-box 1.14.0"></aside>
+<p>האופן שבו השרת האמיתי דוחה את המקטע המזויף. לטבלה המלאה
+של הערכים המותרים ולהערות לפי פלטפורמה ראו <a href="/he/docs/configuration/shared/tls/#spoof_method"><code>spoof_method</code></a>
+ב-TLS של Outbound.</p>
+<h3 id="sniff">sniff</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;sniff&quot;,
+  &quot;sniffer&quot;: [],
+  &quot;timeout&quot;: &quot;&quot;
+}
+</code></pre>
+<p>‏<code>sniff</code> מבצע זיהוי פרוטוקול על החיבורים.</p>
+<h4 id="sniffer">sniffer</h4>
+<p>מזהי הפרוטוקולים המופעלים.</p>
+<p>כל מזהי הפרוטוקולים מופעלים כברירת מחדל.</p>
+<p>את ערכי הפרוטוקולים הזמינים ניתן למצוא ב-<a href="/he/docs/configuration/route/sniff/">זיהוי פרוטוקול</a></p>
+<h4 id="timeout">timeout</h4>
+<p>זמן קצוב לזיהוי.</p>
+<p>כברירת מחדל נעשה שימוש ב-<code>300ms</code>.</p>
+<h3 id="resolve">resolve</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;resolve&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null
+}
+</code></pre>
+<p>‏<code>resolve</code> מתרגם את יעד הבקשה מדומיין לכתובות IP.</p>
+<h4 id="server">server</h4>
+<p>ציון ה-tag של שרת ה-DNS שבו יש להשתמש, במקום בחירה באמצעות ניתוב DNS.</p>
+<h4 id="strategy">strategy</h4>
+<p>אסטרטגיית תרגום DNS; הערכים הזמינים: <code>prefer_ipv4</code>, ‏<code>prefer_ipv6</code>, ‏<code>ipv4_only</code>, ‏<code>ipv6_only</code>.</p>
+<p>כברירת מחדל נעשה שימוש ב-<code>dns.strategy</code>.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>השבתת המטמון ושמירת המטמון בשאילתה זו.</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="החל מ-sing-box 1.14.0"></aside>
+<p>השבתת מטמון DNS אופטימי בשאילתה זו.</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>שכתוב ה-TTL בתגובות DNS.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="החל מ-sing-box 1.14.0"></aside>
+<p>דריסת הזמן הקצוב של שאילתת ה-DNS עבור חיפוש זה.</p>
+<p>דורס את <code>dns.timeout</code>.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>הוספת רשומת OPT נוספת מסוג <code>edns0-subnet</code> עם קידומת ה-IP שצוינה לכל שאילתה כברירת מחדל.</p>
+<p>אם הערך הוא כתובת IP במקום קידומת, יתווסף אוטומטית <code>/32</code> או <code>/128</code>.</p>
+<p>דורס את <code>dns.client_subnet</code>.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"he","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"פעולת כלל","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/route/rule_action","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"he","slug":["configuration","route","rule_action"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"he","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"he","dir":"rtl","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"פעולת כלל · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/he/docs/configuration/route/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

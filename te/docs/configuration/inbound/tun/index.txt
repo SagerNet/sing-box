@@ -1,0 +1,534 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/tun","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"te","slug":["configuration","inbound","tun"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"te","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","te","docs","configuration","inbound","tun",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"te","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:Ta873,<aside data-type="info" data-title="sing-box 1.15.0 లో మార్పులు">
+<ul>
+<li>➕ <a href="#multi_queue">multi_queue</a></li>
+<li>⏳ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0 లో మార్పులు">
+<ul>
+<li>➕ <a href="#include_mac_address">include_mac_address</a></li>
+<li>➕ <a href="#exclude_mac_address">exclude_mac_address</a></li>
+<li>➕ <a href="#dns_mode">dns_mode</a></li>
+<li>➕ <a href="#dns_address">dns_address</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+<li>➕ <a href="/te/docs/configuration/shared/udp-nat/#udp_mapping">udp_mapping</a></li>
+<li>➕ <a href="/te/docs/configuration/shared/udp-nat/#udp_filtering">udp_filtering</a></li>
+<li>➕ <a href="/te/docs/configuration/shared/udp-nat/#udp_nat_max">udp_nat_max</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.3 లో మార్పులు">
+<ul>
+<li>⚠️ <a href="#strict_route">strict_route</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0 లో మార్పులు">
+<ul>
+<li>➕ <a href="#auto_redirect_reset_mark">auto_redirect_reset_mark</a></li>
+<li>➕ <a href="#auto_redirect_nfqueue">auto_redirect_nfqueue</a></li>
+<li>➕ <a href="#exclude_mptcp">exclude_mptcp</a></li>
+<li>➕ <a href="#auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 లో మార్పులు">
+<ul>
+<li>➕ <a href="#loopback_address">loopback_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0 లో మార్పులు">
+<ul>
+<li>🗑️ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#route_address_set">route_address_set</a></li>
+<li>⚠️ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.10.0 లో మార్పులు">
+<ul>
+<li>➕ <a href="#address">address</a></li>
+<li>⏳ <a href="#inet4_address">inet4_address</a></li>
+<li>⏳ <a href="#inet6_address">inet6_address</a></li>
+<li>➕ <a href="#route_address">route_address</a></li>
+<li>⏳ <a href="#inet4_route_address">inet4_route_address</a></li>
+<li>⏳ <a href="#inet6_route_address">inet6_route_address</a></li>
+<li>➕ <a href="#route_exclude_address">route_exclude_address</a></li>
+<li>⏳ <a href="#inet4_route_exclude_address">inet4_route_exclude_address</a></li>
+<li>⏳ <a href="#inet6_route_exclude_address">inet6_route_exclude_address</a></li>
+<li>➕ <a href="#iproute2_table_index">iproute2_table_index</a></li>
+<li>➕ <a href="#iproute2_rule_index">iproute2_rule_index</a></li>
+<li>➕ <a href="#auto_redirect">auto_redirect</a></li>
+<li>➕ <a href="#auto_redirect_input_mark">auto_redirect_input_mark</a></li>
+<li>➕ <a href="#auto_redirect_output_mark">auto_redirect_output_mark</a></li>
+<li>➕ <a href="#route_address_set">route_address_set</a></li>
+<li>➕ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.9.0 లో మార్పులు">
+<ul>
+<li>➕ <a href="#platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</a></li>
+<li>➕ <a href="#platformhttp_proxymatch_domain">platform.http_proxy.match_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0 లో మార్పులు">
+<ul>
+<li>➕ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="">
+<p>Linux, Windows మరియు macOS లో మాత్రమే మద్దతు ఉంది.</p>
+</aside>
+<h3 id="structure">నిర్మాణం</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;tun&quot;,
+  &quot;tag&quot;: &quot;tun-in&quot;,
+  &quot;interface_name&quot;: &quot;tun0&quot;,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;address&quot;: [
+    &quot;172.18.0.1/30&quot;,
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;mtu&quot;: 9000,
+  &quot;dns_mode&quot;: &quot;hijack&quot;,
+  &quot;dns_address&quot;: [
+    &quot;172.18.0.2&quot;,
+    &quot;fdfe:dcba:9876::2&quot;
+  ],
+  &quot;auto_route&quot;: true,
+  &quot;iproute2_table_index&quot;: 2022,
+  &quot;iproute2_rule_index&quot;: 9000,
+  &quot;auto_redirect&quot;: true,
+  &quot;auto_redirect_input_mark&quot;: &quot;0x2023&quot;,
+  &quot;auto_redirect_output_mark&quot;: &quot;0x2024&quot;,
+  &quot;auto_redirect_reset_mark&quot;: &quot;0x2025&quot;,
+  &quot;auto_redirect_nfqueue&quot;: 100,
+  &quot;auto_redirect_iproute2_fallback_rule_index&quot;: 32768,
+  &quot;exclude_mptcp&quot;: false,
+  &quot;loopback_address&quot;: [
+    &quot;10.7.0.1&quot;
+  ],
+  &quot;strict_route&quot;: true,
+  &quot;route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;,
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;,
+    &quot;fc00::/7&quot;
+  ],
+  &quot;route_address_set&quot;: [
+    &quot;geoip-cloudflare&quot;
+  ],
+  &quot;route_exclude_address_set&quot;: [
+    &quot;geoip-cn&quot;
+  ],
+  &quot;endpoint_independent_nat&quot;: false,
+
+  ... // UDP NAT ఫీల్డ్‌లు
+
+  &quot;multi_queue&quot;: false,
+  &quot;include_interface&quot;: [
+    &quot;lan0&quot;
+  ],
+  &quot;exclude_interface&quot;: [
+    &quot;lan1&quot;
+  ],
+  &quot;include_uid&quot;: [
+    0
+  ],
+  &quot;include_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;exclude_uid&quot;: [
+    1000
+  ],
+  &quot;exclude_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;include_android_user&quot;: [
+    0,
+    10
+  ],
+  &quot;include_package&quot;: [
+    &quot;com.android.chrome&quot;
+  ],
+  &quot;exclude_package&quot;: [
+    &quot;com.android.captiveportallogin&quot;
+  ],
+  &quot;include_mac_address&quot;: [
+    &quot;00:11:22:33:44:55&quot;
+  ],
+  &quot;exclude_mac_address&quot;: [
+    &quot;66:77:88:99:aa:bb&quot;
+  ],
+  &quot;platform&quot;: {
+    &quot;http_proxy&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 8080,
+      &quot;bypass_domain&quot;: [],
+      &quot;match_domain&quot;: []
+    }
+  },
+  // వాడుకలో లేదు
+  &quot;stack&quot;: &quot;system&quot;,
+  &quot;gso&quot;: false,
+  &quot;inet4_address&quot;: [
+    &quot;172.19.0.1/30&quot;
+  ],
+  &quot;inet6_address&quot;: [
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;inet4_route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;
+  ],
+  &quot;inet6_route_address&quot;: [
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;inet4_route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;
+  ],
+  &quot;inet6_route_exclude_address&quot;: [
+    &quot;fc00::/7&quot;
+  ]
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>కంటెంట్ కేవలం ఒకే అంశంగా ఉన్నప్పుడు JSON Array [] ట్యాగ్‌ను వదిలివేయవచ్చు</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>tun నాన్-ప్రివిలేజ్డ్ మోడ్‌లో నడుస్తుంటే, అడ్రస్‌లు మరియు MTU స్వయంచాలకంగా కాన్ఫిగర్ చేయబడవు; సెట్టింగ్‌లు ఖచ్చితంగా ఉన్నాయని నిర్ధారించుకోండి.</p>
+</aside>
+<h3 id="fields">ఫీల్డ్‌లు</h3>
+<h4 id="interface_name">interface_name</h4>
+<p>వర్చువల్ డివైజ్ పేరు; ఖాళీగా ఉంటే స్వయంచాలకంగా ఎంచుకోబడుతుంది.</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 నుండి"></aside>
+<aside data-type="info" data-title="">
+<p>Linux లో మాత్రమే మద్దతు ఉంది.</p>
+</aside>
+<p>నిర్దేశించిన నెట్‌వర్క్ నేమ్‌స్పేస్ పేరు, మార్గం లేదా <a href="/te/docs/configuration/network-namespace/">నెట్‌వర్క్ నేమ్‌స్పేస్</a> ట్యాగ్‌లో tun ఇంటర్‌ఫేస్‌ను సృష్టించండి.</p>
+<p>సెట్ చేసినప్పుడు, <code>auto_route</code> మరియు <code>auto_redirect</code> నేమ్‌స్పేస్ లోపల పనిచేస్తాయి, మరియు నేమ్‌స్పేస్ ప్రస్తుత వినియోగదారు యాజమాన్యంలో ఉంటే root అనుమతి అవసరం లేదు.</p>
+<p><code>platform</code> తో విరుద్ధం.</p>
+<h4 id="address">address</h4>
+<p>tun ఇంటర్‌ఫేస్ కోసం IPv4 మరియు IPv6 ప్రిఫిక్స్.</p>
+<h4 id="inet4_address">inet4_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 లో నిలిపివేయబడింది">
+<p><code>inet4_address</code> <code>address</code> లో విలీనం చేయబడింది మరియు sing-box 1.12.0 లో తొలగించబడుతుంది.</p>
+</aside>
+<p>tun ఇంటర్‌ఫేస్ కోసం IPv4 ప్రిఫిక్స్.</p>
+<h4 id="inet6_address">inet6_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 లో నిలిపివేయబడింది">
+<p><code>inet6_address</code> <code>address</code> లో విలీనం చేయబడింది మరియు sing-box 1.12.0 లో తొలగించబడుతుంది.</p>
+</aside>
+<p>tun ఇంటర్‌ఫేస్ కోసం IPv6 ప్రిఫిక్స్.</p>
+<h4 id="mtu">mtu</h4>
+<p>గరిష్ఠ ట్రాన్స్‌మిషన్ యూనిట్ (MTU).</p>
+<h4 id="dns_mode">dns_mode</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 నుండి"></aside>
+<p>TUN ఇంటర్‌ఫేస్‌లో DNS ఎలా నిర్వహించబడుతుంది.</p>
+<table>
+<thead>
+<tr><th>మోడ్</th><th>వివరణ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>disabled</code></td><td>స్థానిక DNS ను కాన్ఫిగర్ చేయవద్దు మరియు DNS ట్రాఫిక్‌ను హైజాక్ చేయవద్దు.</td></tr>
+<tr><td><code>native</code></td><td>సాధ్యమైన చోట ప్లాట్‌ఫామ్ యొక్క స్థానిక ఇంటర్‌ఫేస్ DNS ను సెట్ చేయండి: Windows మరియు Apple ప్లాట్‌ఫామ్‌లలో ప్రతి-ఇంటర్‌ఫేస్ DNS, Linux లో <code>systemd-resolved</code> ఇంటర్‌ఫేస్ DNS.</td></tr>
+<tr><td><code>hijack</code></td><td><code>native</code> మాదిరిగానే, కింద వివరించిన అదనపు పోర్ట్ 53 హైజాకింగ్‌తో.</td></tr>
+</tbody>
+</table>
+<p><a href="#auto_route"><code>auto_route</code></a> ప్రారంభించబడినప్పుడు డిఫాల్ట్‌గా <code>hijack</code> ఉపయోగించబడుతుంది; లేకపోతే <code>disabled</code> ఉపయోగించబడుతుంది.</p>
+<p><code>hijack</code> అనేది <code>native</code> పైన కింది వాటిని జోడిస్తుంది:</p>
+<p><em>Linux లో</em>: హోస్ట్ స్వయంగా తన స్వంత ఇంటర్‌ఫేస్‌లలోని అడ్రస్‌లకు (ఉదాహరణకు <code>127.0.0.53</code> లేదా హోస్ట్ యొక్క LAN-సైడ్ IP) పంపే DNS హైజాక్ చేయబడదు.</p>
+<ul>
+<li><code>auto_redirect</code> లేకుండా, నేరుగా కనెక్ట్ అయిన సబ్‌నెట్‌లకు పోర్ట్ 53 ట్రాఫిక్ కూడా TUN ద్వారా రూట్ చేయబడుతుంది. ఇతర డివైజ్‌లు హోస్ట్ ఇంటర్‌ఫేస్‌లలోని అడ్రస్‌లకు (ఉదాహరణకు గేట్‌వే LAN-సైడ్ IP ని తమ DNS సర్వర్‌గా ఉపయోగించే LAN క్లయెంట్‌లు) పంపే DNS హైజాక్ చేయబడదు.</li>
+<li><code>auto_redirect</code> తో, ఇతర డివైజ్‌లు హోస్ట్ ఇంటర్‌ఫేస్‌లలోని అడ్రస్‌లకు పంపే DNS తో సహా పోర్ట్ 53 ట్రాఫిక్ <a href="#dns_address"><code>dns_address</code></a> కు రీడైరెక్ట్ చేయబడుతుంది.</li>
+</ul>
+<p><em><a href="#strict_route"><code>strict_route</code></a> తో Windows లో</em>: TUN కాకుండా ఇతర ఇంటర్‌ఫేస్‌ల ద్వారా వెళ్లే పోర్ట్ 53 ట్రాఫిక్ బ్లాక్ చేయబడుతుంది.</p>
+<h4 id="dns_address">dns_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 నుండి"></aside>
+<p><a href="#dns_mode"><code>dns_mode</code></a> ఉపయోగించే DNS సర్వర్ అడ్రస్‌ల జాబితా.</p>
+<p>సెట్ చేయనప్పుడు, <a href="#address"><code>address</code></a> లోని మొదటి IPv4 మరియు IPv6 ఎంట్రీ తర్వాత వచ్చే అడ్రస్ ఉపయోగించబడుతుంది, మరియు దానికి వచ్చే కనెక్షన్‌లు <a href="/te/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a> రూట్ చర్యగా నిర్వహించబడతాయి.</p>
+<p>సెట్ చేసినప్పుడు, ఈ అడ్రస్‌లకు వచ్చే DNS ట్రాఫిక్‌ను నిర్వహించడానికి <a href="/te/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a> రూట్ నియమాన్ని కాన్ఫిగర్ చేయండి.</p>
+<h4 id="gso">gso</h4>
+<aside data-type="error" data-title="sing-box 1.11.0 లో నిలిపివేయబడింది">
+<p>పారదర్శక ప్రాక్సీ సందర్భాలకు GSO వల్ల ఎలాంటి ప్రయోజనం లేదు; ఇది నిలిపివేయబడింది, ఇక పని చేయదు మరియు sing-box 1.12.0 లో తొలగించబడుతుంది.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p><code>auto_route</code> ప్రారంభించబడిన Linux లో మాత్రమే మద్దతు ఉంది.</p>
+</aside>
+<p>జెనరిక్ సెగ్మెంటేషన్ ఆఫ్‌లోడ్ (GSO) ను ప్రారంభించండి.</p>
+<h4 id="auto_route">auto_route</h4>
+<p>డిఫాల్ట్ రూట్‌ను Tun కు సెట్ చేయండి.</p>
+<aside data-type="info" data-title="">
+<p>ట్రాఫిక్ లూప్‌బ్యాక్‌ను నివారించడానికి, <code>route.auto_detect_interface</code> లేదా <code>route.default_interface</code> లేదా <code>outbound.bind_interface</code> సెట్ చేయండి.</p>
+</aside>
+<aside data-type="info" data-title="Android VPN తో ఉపయోగించడం">
+<p>డిఫాల్ట్‌గా, tun కంటే VPN కు ప్రాధాన్యత ఉంటుంది. tun ను VPN ద్వారా పంపడానికి, <code>route.override_android_vpn</code> ప్రారంభించండి.</p>
+</aside>
+<aside data-type="info" data-title="auto_redirect ను కూడా ప్రారంభించండి">
+<p>Linux లో <code>auto_redirect</code> ఎల్లప్పుడూ సిఫార్సు చేయబడుతుంది; ఇది మెరుగైన రూటింగ్, అధిక పనితీరు (tproxy కంటే మెరుగైనది) అందిస్తుంది మరియు TUN, Docker bridge నెట్‌వర్క్‌ల మధ్య విభేదాలను నివారిస్తుంది.</p>
+</aside>
+<h4 id="iproute2_table_index">iproute2_table_index</h4>
+<p><code>auto_route</code> రూపొందించే Linux iproute2 టేబుల్ ఇండెక్స్.</p>
+<p>డిఫాల్ట్‌గా <code>2022</code> ఉపయోగించబడుతుంది.</p>
+<h4 id="iproute2_rule_index">iproute2_rule_index</h4>
+<p><code>auto_route</code> రూపొందించే Linux iproute2 నియమ ప్రారంభ ఇండెక్స్.</p>
+<p>డిఫాల్ట్‌గా <code>9000</code> ఉపయోగించబడుతుంది.</p>
+<h4 id="auto_redirect">auto_redirect</h4>
+<aside data-type="info" data-title="">
+<p><code>auto_route</code> ప్రారంభించబడిన Linux లో మాత్రమే మద్దతు ఉంది.</p>
+</aside>
+<p>nftables ఉపయోగించి TUN రూటింగ్ మరియు పనితీరును మెరుగుపరచండి.</p>
+<p>Linux లో <code>auto_redirect</code> ఎల్లప్పుడూ సిఫార్సు చేయబడుతుంది; ఇది మెరుగైన రూటింగ్, అధిక పనితీరు (tproxy కంటే మెరుగైనది) అందిస్తుంది మరియు TUN, Docker bridge నెట్‌వర్క్‌ల మధ్య విభేదాలను నివారిస్తుంది.</p>
+<p>ప్రీ-మ్యాచింగ్ కోసం కెర్నల్‌లో nfqueue మద్దతు (<code>nfnetlink_queue</code>) అవసరం.</p>
+<p>గ్రాఫికల్ క్లయెంట్ యొక్క root సేవ లేదా root షెల్ ద్వారా Android లో <code>auto_redirect</code> కు పూర్తి మద్దతు ఉంది, ఫార్వార్డ్ చేయబడిన ట్రాఫిక్ (హాట్‌స్పాట్, రిపీటర్) తో సహా.</p>
+<p><code>auto_redirect</code> స్వయంచాలకంగా OpenWrt fw4 టేబుల్‌లో అనుకూలత నియమాలను కూడా చేర్చుతుంది, అంటే అదనపు కాన్ఫిగరేషన్ లేకుండా రౌటర్‌లలో పనిచేస్తుంది.</p>
+<p><code>route.default_mark</code> మరియు <code>[dialOptions].routing_mark</code> తో విరుద్ధం.</p>
+<h4 id="auto_redirect_input_mark">auto_redirect_input_mark</h4>
+<p><code>auto_redirect</code> ఉపయోగించే కనెక్షన్ ఇన్‌పుట్ మార్క్.</p>
+<p>డిఫాల్ట్‌గా <code>0x2023</code> ఉపయోగించబడుతుంది (Android లో <code>0x400000</code>).</p>
+<h4 id="auto_redirect_output_mark">auto_redirect_output_mark</h4>
+<p><code>auto_redirect</code> ఉపయోగించే కనెక్షన్ అవుట్‌పుట్ మార్క్.</p>
+<p>డిఫాల్ట్‌గా <code>0x2024</code> ఉపయోగించబడుతుంది (Android లో <code>0x200000</code>).</p>
+<h4 id="auto_redirect_reset_mark">auto_redirect_reset_mark</h4>
+<p><code>auto_redirect</code> ప్రీ-మ్యాచింగ్ ఉపయోగించే కనెక్షన్ రీసెట్ మార్క్.</p>
+<p>డిఫాల్ట్‌గా <code>0x2025</code> ఉపయోగించబడుతుంది (Android లో <code>0x600000</code>).</p>
+<h4 id="auto_redirect_nfqueue">auto_redirect_nfqueue</h4>
+<p><code>auto_redirect</code> ప్రీ-మ్యాచింగ్ ఉపయోగించే NFQueue సంఖ్య.</p>
+<p>డిఫాల్ట్‌గా <code>100</code> ఉపయోగించబడుతుంది.</p>
+<h4 id="auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</h4>
+<p><code>auto_redirect</code> రూపొందించే Linux iproute2 ఫాల్‌బ్యాక్ నియమ ఇండెక్స్.</p>
+<p>ఈ నియమం సిస్టమ్ డిఫాల్ట్ నియమాల (32766: main, 32767: default) తర్వాత తనిఖీ చేయబడుతుంది; సిస్టమ్ టేబుల్స్‌లో రూట్ కనుగొనబడనప్పుడు మాత్రమే ట్రాఫిక్‌ను sing-box టేబుల్‌కు రూట్ చేస్తుంది.</p>
+<p>డిఫాల్ట్‌గా <code>32768</code> ఉపయోగించబడుతుంది.</p>
+<h4 id="exclude_mptcp">exclude_mptcp</h4>
+<aside data-type="info" data-title="">
+<p>nftables ఉన్న Linux లో మాత్రమే మద్దతు ఉంది మరియు <code>auto_route</code>, <code>auto_redirect</code> ప్రారంభించబడాలి.</p>
+</aside>
+<p>ప్రోటోకాల్ పరిమితుల కారణంగా MPTCP ని పారదర్శకంగా ప్రాక్సీ చేయలేము.</p>
+<p>ఇటువంటి ట్రాఫిక్ సాధారణంగా Apple సిస్టమ్‌ల ద్వారా సృష్టించబడుతుంది.</p>
+<p>ప్రారంభించినప్పుడు, MPTCP కనెక్షన్‌లు sing-box ను బైపాస్ చేసి నేరుగా కనెక్ట్ అవుతాయి; లేకపోతే లోపాలను నివారించడానికి డిఫాల్ట్‌గా తిరస్కరించబడతాయి.</p>
+<h4 id="loopback_address">loopback_address</h4>
+<p>లూప్‌బ్యాక్ అడ్రస్‌లు నిర్దేశించిన అడ్రస్‌కు వచ్చే TCP కనెక్షన్‌లను సోర్స్ అడ్రస్‌కు కనెక్ట్ అయ్యేలా చేస్తాయి.</p>
+<p>ఎంపిక విలువను <code>10.7.0.1</code> గా సెట్ చేయడం SideStore/StosVPN మాదిరిగానే పనిచేస్తుంది.</p>
+<p><code>auto_redirect</code> ప్రారంభించబడినప్పుడు, గేట్‌వేగా LAN డివైజ్‌లకు కూడా (కేవలం స్థానికమే కాదు) ఇదే ప్రవర్తనను పొందవచ్చు.</p>
+<h4 id="strict_route">strict_route</h4>
+<p><code>auto_route</code> ప్రారంభించబడినప్పుడు కఠినమైన రూటింగ్ నియమాలను అమలు చేయండి:</p>
+<p><em>Linux లో</em>:</p>
+<ul>
+<li>మద్దతు లేని నెట్‌వర్క్‌ను చేరుకోలేనిదిగా చేయండి</li>
+<li>పాత కారణాల వల్ల, <code>strict_route</code> మరియు <code>auto_redirect</code> రెండూ ప్రారంభించబడనప్పుడు అన్ని ICMP ట్రాఫిక్ TUN ద్వారా వెళ్లదు.</li>
+<li><code>auto_redirect</code> ప్రారంభించబడినప్పుడు, <code>strict_route</code> <code>SO_BINDTODEVICE</code> ట్రాఫిక్‌ను కూడా ప్రభావితం చేస్తుంది:
+<ul>
+<li>ప్రారంభించబడింది: <code>SO_BINDTODEVICE</code> ట్రాఫిక్ sing-box ద్వారా రీడైరెక్ట్ చేయబడుతుంది.</li>
+<li>నిలిపివేయబడింది: <code>SO_BINDTODEVICE</code> ట్రాఫిక్ sing-box ను బైపాస్ చేస్తుంది.</li>
+</ul>
+</li>
+</ul>
+<p><em>Windows లో</em>:</p>
+<ul>
+<li>మద్దతు లేని నెట్‌వర్క్‌ను చేరుకోలేనిదిగా చేయండి</li>
+<li>Windows యొక్క <a href="https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd197552%28v%3Dws.10%29">సాధారణ మల్టీహోమ్డ్ DNS పరిష్కార ప్రవర్తన</a> వల్ల కలిగే DNS లీక్‌ను నివారించండి</li>
+</ul>
+<p>కొన్ని పరిస్థితులలో కొన్ని Windows అప్లికేషన్‌లు (ఉదాహరణకు VirtualBox) సరిగ్గా పని చేయకుండా ఇది నిరోధించవచ్చు.</p>
+<h4 id="route_address">route_address</h4>
+<p><code>auto_route</code> ప్రారంభించబడినప్పుడు డిఫాల్ట్‌కు బదులుగా కస్టమ్ రూట్‌లను ఉపయోగించండి.</p>
+<h4 id="inet4_route_address">inet4_route_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 లో నిలిపివేయబడింది">
+<p><code>inet4_route_address</code> నిలిపివేయబడింది మరియు sing-box 1.12.0 లో తొలగించబడుతుంది; దయచేసి బదులుగా <a href="#route_address">route_address</a> ఉపయోగించండి.</p>
+</aside>
+<p><code>auto_route</code> ప్రారంభించబడినప్పుడు డిఫాల్ట్‌కు బదులుగా కస్టమ్ రూట్‌లను ఉపయోగించండి.</p>
+<h4 id="inet6_route_address">inet6_route_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 లో నిలిపివేయబడింది">
+<p><code>inet6_route_address</code> నిలిపివేయబడింది మరియు sing-box 1.12.0 లో తొలగించబడుతుంది; దయచేసి బదులుగా <a href="#route_address">route_address</a> ఉపయోగించండి.</p>
+</aside>
+<p><code>auto_route</code> ప్రారంభించబడినప్పుడు డిఫాల్ట్‌కు బదులుగా కస్టమ్ రూట్‌లను ఉపయోగించండి.</p>
+<h4 id="route_exclude_address">route_exclude_address</h4>
+<p><code>auto_route</code> ప్రారంభించబడినప్పుడు కస్టమ్ రూట్‌లను మినహాయించండి.</p>
+<h4 id="inet4_route_exclude_address">inet4_route_exclude_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 లో నిలిపివేయబడింది">
+<p><code>inet4_route_exclude_address</code> నిలిపివేయబడింది మరియు sing-box 1.12.0 లో తొలగించబడుతుంది; దయచేసి బదులుగా <a href="#route_exclude_address">route_exclude_address</a> ఉపయోగించండి.</p>
+</aside>
+<p><code>auto_route</code> ప్రారంభించబడినప్పుడు కస్టమ్ రూట్‌లను మినహాయించండి.</p>
+<h4 id="inet6_route_exclude_address">inet6_route_exclude_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 లో నిలిపివేయబడింది">
+<p><code>inet6_route_exclude_address</code> నిలిపివేయబడింది మరియు sing-box 1.12.0 లో తొలగించబడుతుంది; దయచేసి బదులుగా <a href="#route_exclude_address">route_exclude_address</a> ఉపయోగించండి.</p>
+</aside>
+<p><code>auto_route</code> ప్రారంభించబడినప్పుడు కస్టమ్ రూట్‌లను మినహాయించండి.</p>
+<h4 id="route_address_set">route_address_set</h4>
+<section>
+<section data-tab="auto_redirect ప్రారంభించబడినప్పుడు">
+<aside data-type="info" data-title="">
+<p>Linux లో మాత్రమే మద్దతు ఉంది మరియు <code>auto_route</code>, <code>auto_redirect</code> ప్రారంభించబడాలి.</p>
+</aside>
+<p>ప్రీ-మ్యాచింగ్ సమయంలో నిర్దేశించిన రూల్ సెట్‌లలోని గమ్యస్థాన IP CIDR నియమాలను మ్యాచ్ చేయండి. మ్యాచ్ కాని ట్రాఫిక్ sing-box రూట్‌లను బైపాస్ చేస్తుంది.</p>
+<p><code>route.default_mark</code> మరియు <code>[dialOptions].routing_mark</code> తో విరుద్ధం.</p>
+</section>
+<section data-tab="auto_redirect ప్రారంభించబడనప్పుడు">
+<p>నిర్దేశించిన రూల్ సెట్‌లలోని గమ్యస్థాన IP CIDR నియమాలను రూట్‌లకు జోడించండి; ఇది <code>route_address</code> కు జోడించడానికి సమానం. మ్యాచ్ కాని ట్రాఫిక్ sing-box రూట్‌లను బైపాస్ చేస్తుంది.</p>
+<p>పెద్ద సంఖ్యలో రూట్‌లను నిర్వహించలేనందున ఇది <strong>Android మరియు Apple గ్రాఫికల్ క్లయెంట్‌లలో పని చేయదు</strong> అని గమనించండి; అయితే అన్ని కమాండ్ లైన్ క్లయెంట్‌లు మరియు Linux, Windows గ్రాఫికల్ క్లయెంట్‌లలో బాగా పనిచేస్తుంది.</p>
+</section>
+</section>
+<h4 id="route_exclude_address_set">route_exclude_address_set</h4>
+<section>
+<section data-tab="auto_redirect ప్రారంభించబడినప్పుడు">
+<aside data-type="info" data-title="">
+<p>Linux లో మాత్రమే మద్దతు ఉంది మరియు <code>auto_route</code>, <code>auto_redirect</code> ప్రారంభించబడాలి.</p>
+</aside>
+<p>ప్రీ-మ్యాచింగ్ సమయంలో నిర్దేశించిన రూల్ సెట్‌లలోని గమ్యస్థాన IP CIDR నియమాలను మ్యాచ్ చేయండి. మ్యాచ్ అయిన ట్రాఫిక్ sing-box రూట్‌లను బైపాస్ చేస్తుంది.</p>
+</section>
+<section data-tab="auto_redirect ప్రారంభించబడనప్పుడు">
+<p>నిర్దేశించిన రూల్ సెట్‌లలోని గమ్యస్థాన IP CIDR నియమాలను రూట్‌లకు జోడించండి; ఇది <code>route_exclude_address</code> కు జోడించడానికి సమానం. మ్యాచ్ అయిన ట్రాఫిక్ sing-box రూట్‌లను బైపాస్ చేస్తుంది.</p>
+<p>పెద్ద సంఖ్యలో రూట్‌లను నిర్వహించలేనందున ఇది <strong>Android మరియు Apple గ్రాఫికల్ క్లయెంట్‌లలో పని చేయదు</strong> అని గమనించండి; అయితే అన్ని కమాండ్ లైన్ క్లయెంట్‌లు మరియు Linux, Windows గ్రాఫికల్ క్లయెంట్‌లలో బాగా పనిచేస్తుంది.</p>
+</section>
+</section>
+<h4 id="endpoint_independent_nat">endpoint_independent_nat</h4>
+<p>ఈ ఎంపికకు ఎలాంటి ప్రభావం లేదు మరియు కాన్ఫిగరేషన్ నుండి తొలగించవచ్చు.</p>
+<p>sing-box 1.14.0 నుండి, మ్యాపింగ్ మరియు ఫిల్టరింగ్ ప్రవర్తనను అనుకూలీకరించడానికి <a href="/te/docs/configuration/shared/udp-nat/">UDP NAT ఫీల్డ్‌లు</a> ఉపయోగించండి.</p>
+<h4 id="stack">stack</h4>
+<aside data-type="error" data-title="sing-box 1.15.0 లో నిలిపివేయబడింది">
+<p><code>stack</code> నిలిపివేయబడింది మరియు sing-box 1.17.0 లో తొలగించబడుతుంది. sing-tun యొక్క స్వంత TCP/IP స్టాక్‌ను ఉపయోగించడానికి <code>stack</code> ఎంపికను తొలగించండి. <a href="/te/docs/migration/#migrate-tun-stack">మైగ్రేషన్</a> చూడండి.</p>
+</aside>
+<aside data-type="info" data-title="sing-box 1.15.0 లో మార్పులు">
+<p>1.15.0 నుండి, sing-tun తన స్వంత TCP/IP స్టాక్‌ను ఉపయోగిస్తుంది; ఇది గరిష్ఠ పనితీరు, శక్తి సామర్థ్యం మరియు మెమరీ వినియోగంలో మునుపటి అన్ని అమలుల కంటే గణనీయమైన మెరుగుదలలను కలిగి ఉంది.</p>
+<p>⚠️ <code>with_gvisor</code> <a href="/te/docs/installation/build-from-source/#build-tags">బిల్డ్ ట్యాగ్</a> ఇకపై డిఫాల్ట్‌గా చేర్చబడదు; అది లేకుండా <code>gvisor</code> లేదా <code>mixed</code> కాన్ఫిగర్ చేస్తే నిలిపివేత హెచ్చరిక వచ్చి sing-tun యొక్క స్వంత TCP/IP స్టాక్‌కు మారుతుంది.</p>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0 లో మార్పులు">
+<p>🗑️ పాత LWIP స్టాక్ నిలిపివేయబడి తొలగించబడింది.</p>
+</aside>
+<p>TCP/IP స్టాక్.</p>
+<table>
+<thead>
+<tr><th>స్టాక్</th><th>వివరణ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>system</code></td><td>సిస్టమ్ నెట్‌వర్క్ స్టాక్ ఉపయోగించి L3 నుండి L4 అనువాదం చేయండి</td></tr>
+<tr><td><code>gvisor</code></td><td><a href="https://github.com/google/gvisor">gVisor</a> యొక్క వర్చువల్ నెట్‌వర్క్ స్టాక్ ఉపయోగించి L3 నుండి L4 అనువాదం చేయండి</td></tr>
+<tr><td><code>mixed</code></td><td><code>system</code> TCP స్టాక్ మరియు <code>gvisor</code> UDP స్టాక్ కలయిక</td></tr>
+</tbody>
+</table>
+<h4 id="multi_queue">multi_queue</h4>
+<aside data-type="info" data-title="">
+<p>Linux లో మాత్రమే మద్దతు ఉంది మరియు sing-tun యొక్క స్వంత TCP/IP స్టాక్ అవసరం.</p>
+</aside>
+<p><code>IFF_MULTI_QUEUE</code> ఆధారంగా మల్టీ-క్యూ మద్దతును ప్రారంభించండి; ఇది CPU కోర్‌ల సంఖ్యతో త్రూపుట్‌ను పెంచడానికి అనుమతిస్తుంది.</p>
+<h4 id="include_interface">include_interface</h4>
+<aside data-type="info" data-title="">
+<p>ఇంటర్‌ఫేస్ నియమాలు Linux లో మాత్రమే మద్దతు ఇస్తాయి మరియు auto_route అవసరం.</p>
+</aside>
+<p>రూట్‌లో ఇంటర్‌ఫేస్‌లను పరిమితం చేయండి. డిఫాల్ట్‌గా పరిమితి లేదు.</p>
+<p><code>exclude_interface</code> తో విరుద్ధం.</p>
+<h4 id="exclude_interface">exclude_interface</h4>
+<aside data-type="warn" data-title="">
+<p><code>strict_route</code> ప్రారంభించబడినప్పుడు, మినహాయించబడిన ఇంటర్‌ఫేస్‌లకు తిరిగి వచ్చే ట్రాఫిక్ స్వయంచాలకంగా మినహాయించబడదు; కాబట్టి వాటిని కూడా జోడించండి (ఉదాహరణ: <code>br-lan</code> మరియు <code>pppoe-wan</code>).</p>
+</aside>
+<p>రూట్ నుండి ఇంటర్‌ఫేస్‌లను మినహాయించండి.</p>
+<p><code>include_interface</code> తో విరుద్ధం.</p>
+<h4 id="include_uid">include_uid</h4>
+<aside data-type="info" data-title="">
+<p>UID నియమాలు Linux లో మాత్రమే మద్దతు ఇస్తాయి మరియు auto_route అవసరం.</p>
+</aside>
+<p>రూట్‌లో వినియోగదారులను పరిమితం చేయండి. డిఫాల్ట్‌గా పరిమితి లేదు.</p>
+<h4 id="include_uid_range">include_uid_range</h4>
+<p>రూట్‌లో వినియోగదారులను పరిధిలో (range) పరిమితం చేయండి.</p>
+<h4 id="exclude_uid">exclude_uid</h4>
+<p>రూట్ నుండి వినియోగదారులను మినహాయించండి.</p>
+<h4 id="exclude_uid_range">exclude_uid_range</h4>
+<p>రూట్ నుండి వినియోగదారులను పరిధిలో మినహాయించండి.</p>
+<h4 id="include_android_user">include_android_user</h4>
+<aside data-type="info" data-title="">
+<p>Android వినియోగదారు మరియు ప్యాకేజీ నియమాలు Android లో మాత్రమే మద్దతు ఇస్తాయి మరియు auto_route అవసరం.</p>
+</aside>
+<p>రూట్‌లో Android వినియోగదారులను పరిమితం చేయండి.</p>
+<table>
+<thead>
+<tr><th>సాధారణ వినియోగదారు</th><th>ID</th></tr>
+</thead>
+<tbody>
+<tr><td>ప్రధాన (Main)</td><td>0</td></tr>
+<tr><td>వర్క్ ప్రొఫైల్</td><td>10</td></tr>
+</tbody>
+</table>
+<h4 id="include_package">include_package</h4>
+<p>రూట్‌లో Android ప్యాకేజీలను పరిమితం చేయండి.</p>
+<h4 id="exclude_package">exclude_package</h4>
+<p>రూట్ నుండి Android ప్యాకేజీలను మినహాయించండి.</p>
+<h4 id="include_mac_address">include_mac_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 నుండి"></aside>
+<aside data-type="info" data-title="">
+<p><code>auto_route</code> మరియు <code>auto_redirect</code> ప్రారంభించబడిన Linux లో మాత్రమే మద్దతు ఉంది.</p>
+</aside>
+<p>రూట్‌లో MAC అడ్రస్‌లను పరిమితం చేయండి. డిఫాల్ట్‌గా పరిమితి లేదు.</p>
+<p><code>exclude_mac_address</code> తో విరుద్ధం.</p>
+<h4 id="exclude_mac_address">exclude_mac_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 నుండి"></aside>
+<aside data-type="info" data-title="">
+<p><code>auto_route</code> మరియు <code>auto_redirect</code> ప్రారంభించబడిన Linux లో మాత్రమే మద్దతు ఉంది.</p>
+</aside>
+<p>రూట్ నుండి MAC అడ్రస్‌లను మినహాయించండి.</p>
+<p><code>include_mac_address</code> తో విరుద్ధం.</p>
+<h4 id="platform">platform</h4>
+<p>క్లయెంట్ అప్లికేషన్‌లు అందించే ప్లాట్‌ఫామ్-నిర్దిష్ట సెట్టింగ్‌లు.</p>
+<h4 id="platformhttp_proxy">platform.http_proxy</h4>
+<p>సిస్టమ్ HTTP ప్రాక్సీ సెట్టింగ్‌లు.</p>
+<h4 id="platformhttp_proxyenabled">platform.http_proxy.enabled</h4>
+<p>సిస్టమ్ HTTP ప్రాక్సీని ప్రారంభించండి.</p>
+<h4 id="platformhttp_proxyserver">platform.http_proxy.server</h4>
+<p><strong>అవసరం</strong></p>
+<p>HTTP ప్రాక్సీ సర్వర్ అడ్రస్.</p>
+<h4 id="platformhttp_proxyserver_port">platform.http_proxy.server_port</h4>
+<p><strong>అవసరం</strong></p>
+<p>HTTP ప్రాక్సీ సర్వర్ పోర్ట్.</p>
+<h4 id="platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</h4>
+<aside data-type="info" data-title="">
+<p>Apple ప్లాట్‌ఫామ్‌లలో, <code>bypass_domain</code> అంశాలు హోస్ట్‌పేరు <strong>సఫిక్స్‌లను</strong> మ్యాచ్ చేస్తాయి.</p>
+</aside>
+<p>HTTP ప్రాక్సీని బైపాస్ చేసే హోస్ట్‌పేర్లు.</p>
+<h4 id="platformhttp_proxymatch_domain">platform.http_proxy.match_domain</h4>
+<aside data-type="info" data-title="">
+<p>Apple ప్లాట్‌ఫామ్‌ల గ్రాఫికల్ క్లయెంట్‌లలో మాత్రమే మద్దతు ఉంది.</p>
+</aside>
+<p>HTTP ప్రాక్సీని ఉపయోగించే హోస్ట్‌పేర్లు.</p>
+<h3 id="udp-nat-fields">UDP NAT ఫీల్డ్‌లు</h3>
+<p>వివరాల కోసం <a href="/te/docs/configuration/shared/udp-nat/">UDP NAT ఫీల్డ్‌లు</a> చూడండి.</p>
+14:["$","$L23",null,{"lang":"te","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Tun","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Tun · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/te/docs/configuration/inbound/tun/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

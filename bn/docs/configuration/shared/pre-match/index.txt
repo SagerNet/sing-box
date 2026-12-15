@@ -1,0 +1,91 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/pre-match","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"bn","slug":["configuration","shared","pre-match"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"bn","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","bn","docs","configuration","shared","pre-match",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"bn","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T168b,<aside data-type="info" data-title="sing-box 1.14.0-এ পরিবর্তন">
+<ul>
+<li>⚠️ <a href="#route">route</a></li>
+<li>➕ <a href="#sniff">sniff</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0-এ পরিবর্তন">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+</ul>
+</aside>
+<p>প্রি-ম্যাচ হলো সংযোগ স্থাপিত হওয়ার আগেই চালিত রুল ম্যাচিং।</p>
+<h3 id="how-it-works">এটি কীভাবে কাজ করে</h3>
+<p>যখন একটি L3 ইনবাউন্ড (TUN, WireGuard বা Tailscale) কোনো সংযোগের অনুরোধ পায়, তখনও সংযোগটি স্থাপিত হয়নি:
+TCP সংযোগের জন্য কোনো সংযোগ ডেটা উপলব্ধ থাকে না, আর UDP সংযোগের জন্য শুধুমাত্র প্রথম প্যাকেটটি উপলব্ধ থাকে।
+এই পর্যায়ে sing-box প্রি-ম্যাচ মোডে রাউটিং রুলগুলি চালায়।</p>
+<p>যখন কোনো রুল এমন একটি অ্যাকশন ম্যাচ করে যার জন্য উপলব্ধ ডেটার চেয়ে বেশি সংযোগ ডেটা প্রয়োজন, তখন প্রি-ম্যাচ সেই রুলেই থেমে যায়।</p>
+<h3 id="supported-actions">সমর্থিত অ্যাকশন</h3>
+<h4 id="reject">reject</h4>
+<p>TCP RST / ICMP unreachable দিয়ে প্রত্যাখ্যান করে।</p>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/route/rule_action/#reject">reject</a> দেখুন।</p>
+<h4 id="route">route</h4>
+<aside data-type="info" data-title="sing-box 1.14.0-এ পরিবর্তন">
+<p>sing-box 1.14.0 থেকে TCP ও UDP সংযোগগুলিও L3 স্তরে ফরোয়ার্ড করা যায়;
+পূর্বে শুধুমাত্র ICMP সংযোগ সমর্থিত ছিল।</p>
+</aside>
+<p>L3 থেকে L4 রূপান্তরের মধ্য দিয়ে না গিয়েই সরাসরি L3 স্তরে নির্দিষ্ট আউটবাউন্ডে সংযোগ ফরোয়ার্ড করে।</p>
+<p>সমর্থিত টার্গেট:</p>
+<ul>
+<li>ICMP সংযোগ: Direct ও Bridge আউটবাউন্ড, এবং WireGuard / Tailscale এন্ডপয়েন্ট।</li>
+<li>TCP ও UDP সংযোগ: Bridge আউটবাউন্ড, এবং WireGuard / Tailscale এন্ডপয়েন্ট।</li>
+</ul>
+<p>কোনো রুল ম্যাচ না হলে এবং ডিফল্ট আউটবাউন্ড একটি সমর্থিত টার্গেট হলে তখনও L3 ফরোয়ার্ডিং প্রযোজ্য হয়;
+আউটবাউন্ড গ্রুপের ক্ষেত্রে বর্তমানে নির্বাচিত আউটবাউন্ডটি ব্যবহৃত হয়।</p>
+<p>FakeIP গন্তব্যগুলির জন্য প্রি-ম্যাচে একটি <code>resolve</code> অ্যাকশন সম্পাদন করা আবশ্যক,
+অন্যথায় সংযোগগুলি প্রত্যাখ্যান করা হবে।</p>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/route/rule_action/#route">route</a> দেখুন।</p>
+<h4 id="sniff">sniff</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p>UDP সংযোগের ক্ষেত্রে প্রথম প্যাকেটেই স্নিফিং চলে এবং স্নিফ করা মেটাডেটা নিয়ে রুল ম্যাচিং চলতে থাকে।</p>
+<p>স্নিফারগুলির যখন আরও ডেটার প্রয়োজন হয় (যেমন খণ্ডিত QUIC Client Hello), তখন প্রি-ম্যাচ সেই রুলেই থেমে যায়।</p>
+<p>TCP সংযোগের ক্ষেত্রে প্রি-ম্যাচ সর্বদা সেই রুলেই থেমে যায়।</p>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/route/rule_action/#sniff">sniff</a> দেখুন।</p>
+<h4 id="bypass">bypass</h4>
+<aside data-type="info" data-title="">
+<p>শুধুমাত্র <code>auto_redirect</code> চালু থাকা Linux-এ সমর্থিত।</p>
+</aside>
+<p>sing-box বাইপাস করে এবং কার্নেল স্তরে সরাসরি সংযুক্ত হয়।</p>
+<p><code>outbound</code> নির্দিষ্ট না থাকলে রুলটি শুধুমাত্র auto redirect থেকে আসা প্রি-ম্যাচে ম্যাচ হয়,
+এবং অন্যান্য ক্ষেত্রে এড়িয়ে যাওয়া হবে।</p>
+<p>অন্যান্য সব ক্ষেত্রে <code>outbound</code>-সহ bypass <code>route</code> অ্যাকশনের মতো আচরণ করে।</p>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/route/rule_action/#bypass">bypass</a> দেখুন।</p>
+14:["$","$L23",null,{"lang":"bn","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"প্রি-ম্যাচ","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"প্রি-ম্যাচ · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/bn/docs/configuration/shared/pre-match/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

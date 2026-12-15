@@ -1,0 +1,484 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/route/rule","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"el","slug":["configuration","route","rule"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"el","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","el","docs","configuration","route","rule",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"el","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T5e73,<aside data-type="info" data-title="Αλλαγές στο sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#dns_server_address">dns_server_address</a></li>
+<li>➕ <a href="#dns_search_domain">dns_search_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Αλλαγές στο sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#source_mac_address">source_mac_address</a></li>
+<li>➕ <a href="#source_hostname">source_hostname</a></li>
+<li>➕ <a href="#package_name_regex">package_name_regex</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Αλλαγές στο sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#interface_address">interface_address</a></li>
+<li>➕ <a href="#network_interface_address">network_interface_address</a></li>
+<li>➕ <a href="#default_interface_address">default_interface_address</a></li>
+<li>➕ <a href="#preferred_by">preferred_by</a></li>
+<li>⚠️ <a href="#network">network</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Αλλαγές στο sing-box 1.11.0">
+<ul>
+<li>➕ <a href="#action">action</a></li>
+<li>⚠️ <a href="#outbound">outbound</a></li>
+<li>➕ <a href="#network_type">network_type</a></li>
+<li>➕ <a href="#network_is_expensive">network_is_expensive</a></li>
+<li>➕ <a href="#network_is_constrained">network_is_constrained</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Αλλαγές στο sing-box 1.10.0">
+<ul>
+<li>➕ <a href="#client">client</a></li>
+<li>⏳ <a href="#rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</a></li>
+<li>➕ <a href="#rule_set_ip_cidr_match_source">rule_set_ip_cidr_match_source</a></li>
+<li>➕ <a href="#process_path_regex">process_path_regex</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Αλλαγές στο sing-box 1.8.0">
+<ul>
+<li>➕ <a href="#rule_set">rule_set</a></li>
+<li>➕ <a href="#rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</a></li>
+<li>➕ <a href="#source_ip_is_private">source_ip_is_private</a></li>
+<li>➕ <a href="#ip_is_private">ip_is_private</a></li>
+<li>⏳ <a href="#source_geoip">source_geoip</a></li>
+<li>⏳ <a href="#geoip">geoip</a></li>
+<li>⏳ <a href="#geosite">geosite</a></li>
+</ul>
+</aside>
+<h3 id="structure">Δομή</h3>
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;inbound&quot;: [
+          &quot;mixed-in&quot;
+        ],
+        &quot;ip_version&quot;: 6,
+        &quot;network&quot;: [
+          &quot;tcp&quot;
+        ],
+        &quot;auth_user&quot;: [
+          &quot;usera&quot;,
+          &quot;userb&quot;
+        ],
+        &quot;protocol&quot;: [
+          &quot;tls&quot;,
+          &quot;http&quot;,
+          &quot;quic&quot;
+        ],
+        &quot;client&quot;: [
+          &quot;chromium&quot;,
+          &quot;safari&quot;,
+          &quot;firefox&quot;,
+          &quot;quic-go&quot;
+        ],
+        &quot;domain&quot;: [
+          &quot;test.com&quot;
+        ],
+        &quot;domain_suffix&quot;: [
+          &quot;.cn&quot;
+        ],
+        &quot;domain_keyword&quot;: [
+          &quot;test&quot;
+        ],
+        &quot;domain_regex&quot;: [
+          &quot;^stun\\..+&quot;
+        ],
+        &quot;geosite&quot;: [
+          &quot;cn&quot;
+        ],
+        &quot;source_geoip&quot;: [
+          &quot;private&quot;
+        ],
+        &quot;geoip&quot;: [
+          &quot;cn&quot;
+        ],
+        &quot;source_ip_cidr&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;source_ip_is_private&quot;: false,
+        &quot;ip_cidr&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;ip_is_private&quot;: false,
+        &quot;source_port&quot;: [
+          12345
+        ],
+        &quot;source_port_range&quot;: [
+          &quot;1000:2000&quot;,
+          &quot;:3000&quot;,
+          &quot;4000:&quot;
+        ],
+        &quot;port&quot;: [
+          80,
+          443
+        ],
+        &quot;port_range&quot;: [
+          &quot;1000:2000&quot;,
+          &quot;:3000&quot;,
+          &quot;4000:&quot;
+        ],
+        &quot;process_name&quot;: [
+          &quot;curl&quot;
+        ],
+        &quot;process_path&quot;: [
+          &quot;/usr/bin/curl&quot;
+        ],
+        &quot;process_path_regex&quot;: [
+          &quot;^/usr/bin/.+&quot;
+        ],
+        &quot;package_name&quot;: [
+          &quot;com.termux&quot;
+        ],
+        &quot;package_name_regex&quot;: [
+          &quot;^com\\.termux.*&quot;
+        ],
+        &quot;user&quot;: [
+          &quot;sekai&quot;
+        ],
+        &quot;user_id&quot;: [
+          1000
+        ],
+        &quot;clash_mode&quot;: &quot;direct&quot;,
+        &quot;network_type&quot;: [
+          &quot;wifi&quot;
+        ],
+        &quot;network_is_expensive&quot;: false,
+        &quot;network_is_constrained&quot;: false,
+        &quot;interface_address&quot;: {
+          &quot;en0&quot;: [
+            &quot;2000::/3&quot;
+          ]
+        },
+        &quot;network_interface_address&quot;: {
+          &quot;wifi&quot;: [
+            &quot;2000::/3&quot;
+          ]
+        },
+        &quot;default_interface_address&quot;: [
+          &quot;2000::/3&quot;
+        ],
+        &quot;wifi_ssid&quot;: [
+          &quot;My WIFI&quot;
+        ],
+        &quot;wifi_bssid&quot;: [
+          &quot;00:00:00:00:00:00&quot;
+        ],
+        &quot;preferred_by&quot;: [
+          &quot;tailscale&quot;,
+          &quot;wireguard&quot;
+        ],
+        &quot;dns_server_address&quot;: {
+          &quot;local&quot;: [
+            &quot;192.168.1.1/32&quot;
+          ]
+        },
+        &quot;dns_search_domain&quot;: {
+          &quot;ts-dns&quot;: [
+            &quot;example.ts.net&quot;
+          ]
+        },
+        &quot;source_mac_address&quot;: [
+          &quot;00:11:22:33:44:55&quot;
+        ],
+        &quot;source_hostname&quot;: [
+          &quot;my-device&quot;
+        ],
+        &quot;rule_set&quot;: [
+          &quot;geoip-cn&quot;,
+          &quot;geosite-cn&quot;
+        ],
+        // Παρωχημένο
+        &quot;rule_set_ipcidr_match_source&quot;: false,
+        &quot;rule_set_ip_cidr_match_source&quot;: false,
+        &quot;invert&quot;: false,
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;and&quot;,
+        &quot;rules&quot;: [],
+        &quot;invert&quot;: false,
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ]
+  }
+}
+
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Μπορείτε να παραλείψετε τον πίνακα JSON [] όταν το περιεχόμενο είναι μόνο ένα στοιχείο</p>
+</aside>
+<h3 id="default-fields">Προεπιλεγμένα πεδία</h3>
+<aside data-type="info" data-title="">
+<p>Ο προεπιλεγμένος κανόνας χρησιμοποιεί την ακόλουθη λογική αντιστοίχισης:<br />
+(<code>domain</code> || <code>domain_suffix</code> || <code>domain_keyword</code> || <code>domain_regex</code> || <code>geosite</code> || <code>geoip</code> || <code>ip_cidr</code> || <code>ip_is_private</code>) &amp;&amp;<br />
+(<code>port</code> || <code>port_range</code>) &amp;&amp;<br />
+(<code>source_geoip</code> || <code>source_ip_cidr</code> || <code>source_ip_is_private</code>) &amp;&amp;<br />
+(<code>source_port</code> || <code>source_port_range</code>) &amp;&amp;<br />
+<code>άλλα πεδία</code></p>
+<p>Όταν ένα σύνολο κανόνων περιέχει μόνο έναν προεπιλεγμένο κανόνα χωρίς <code>invert</code>, τα πεδία του θεωρούνται συγχωνευμένα στον εξωτερικό κανόνα σύμφωνα με την παραπάνω λογική· διαφορετικά, αντιστοιχίζεται ως ένα <code>άλλο πεδίο</code>· διαφορετικά σύνολα κανόνων διατηρούν πάντα τη σημασιολογία OR.</p>
+</aside>
+<h4 id="inbound">inbound</h4>
+<p>Ετικέτες <a href="/el/docs/configuration/inbound/">Εισερχόμενων</a>.</p>
+<h4 id="ip_version">ip_version</h4>
+<p>4 ή 6.</p>
+<p>Χωρίς περιορισμό αν είναι κενό.</p>
+<h4 id="auth_user">auth_user</h4>
+<p>Αντιστοίχιση του ονόματος του χρήστη που έχει περάσει τον έλεγχο ταυτότητας. Για λεπτομέρειες δείτε κάθε inbound.</p>
+<h4 id="protocol">protocol</h4>
+<p>Ανιχνευμένο πρωτόκολλο· για λεπτομέρειες δείτε <a href="/el/docs/configuration/route/sniff/">Ανίχνευση πρωτοκόλλου</a>.</p>
+<h4 id="client">client</h4>
+<p>Ανιχνευμένος τύπος προγράμματος-πελάτη· για λεπτομέρειες δείτε <a href="/el/docs/configuration/route/sniff/">Ανίχνευση πρωτοκόλλου</a>.</p>
+<h4 id="network">network</h4>
+<aside data-type="info" data-title="Αλλαγές στο sing-box 1.13.0">
+<p>Μπορείτε να αντιστοιχίζετε αιτήματα ICMP echo (ping) μέσω του νέου δικτύου <code>icmp</code>.</p>
+<p>Αυτή η κίνηση προέρχεται από inbounds <code>TUN</code>, <code>WireGuard</code> και <code>Tailscale</code> και μπορεί να δρομολογηθεί σε outbounds <code>Direct</code>, <code>WireGuard</code> και <code>Tailscale</code>.</p>
+</aside>
+<p>Αντιστοίχιση τύπου δικτύου.</p>
+<p><code>tcp</code>, <code>udp</code> ή <code>icmp</code>.</p>
+<h4 id="domain">domain</h4>
+<p>Αντιστοίχιση πλήρους τομέα.</p>
+<h4 id="domain_suffix">domain_suffix</h4>
+<p>Αντιστοίχιση επιθήματος τομέα.</p>
+<h4 id="domain_keyword">domain_keyword</h4>
+<p>Αντιστοίχιση τομέα με λέξη-κλειδί.</p>
+<h4 id="domain_regex">domain_regex</h4>
+<p>Αντιστοίχιση τομέα με κανονική έκφραση.</p>
+<h4 id="geosite">geosite</h4>
+<aside data-type="error" data-title="Παρωχημένο στο sing-box 1.8.0">
+<p>Το Geosite είναι παρωχημένο και θα αφαιρεθεί στο sing-box 1.12.0· δείτε <a href="/el/docs/migration/#migrate-geosite-to-rule-sets">Μετεγκατάσταση</a>.</p>
+</aside>
+<p>Αντιστοίχιση geosite.</p>
+<h4 id="source_geoip">source_geoip</h4>
+<aside data-type="error" data-title="Παρωχημένο στο sing-box 1.8.0">
+<p>Το GeoIP είναι παρωχημένο και θα αφαιρεθεί στο sing-box 1.12.0· δείτε <a href="/el/docs/migration/#migrate-geoip-to-rule-sets">Μετεγκατάσταση</a>.</p>
+</aside>
+<p>Αντιστοίχιση geoip προέλευσης.</p>
+<h4 id="geoip">geoip</h4>
+<aside data-type="error" data-title="Παρωχημένο στο sing-box 1.8.0">
+<p>Το GeoIP είναι παρωχημένο και θα αφαιρεθεί στο sing-box 1.12.0· δείτε <a href="/el/docs/migration/#migrate-geoip-to-rule-sets">Μετεγκατάσταση</a>.</p>
+</aside>
+<p>Αντιστοίχιση geoip.</p>
+<h4 id="source_ip_cidr">source_ip_cidr</h4>
+<p>Αντιστοίχιση IP CIDR προέλευσης.</p>
+<h4 id="ip_is_private">ip_is_private</h4>
+<p>Αντιστοίχιση μη δημόσιας IP.</p>
+<h4 id="ip_cidr">ip_cidr</h4>
+<p>Αντιστοίχιση IP CIDR.</p>
+<h4 id="source_ip_is_private">source_ip_is_private</h4>
+<p>Αντιστοίχιση μη δημόσιας IP προέλευσης.</p>
+<h4 id="source_port">source_port</h4>
+<p>Αντιστοίχιση θύρας προέλευσης.</p>
+<h4 id="source_port_range">source_port_range</h4>
+<p>Αντιστοίχιση εύρους θυρών προέλευσης.</p>
+<h4 id="port">port</h4>
+<p>Αντιστοίχιση θύρας.</p>
+<h4 id="port_range">port_range</h4>
+<p>Αντιστοίχιση εύρους θυρών.</p>
+<h4 id="process_name">process_name</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο σε Linux, Windows και macOS.</p>
+</aside>
+<p>Αντιστοίχιση ονόματος διεργασίας.</p>
+<h4 id="process_path">process_path</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο σε Linux, Windows και macOS.</p>
+</aside>
+<p>Αντιστοίχιση διαδρομής διεργασίας.</p>
+<h4 id="process_path_regex">process_path_regex</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο σε Linux, Windows και macOS.</p>
+</aside>
+<p>Αντιστοίχιση διαδρομής διεργασίας με κανονική έκφραση.</p>
+<h4 id="package_name">package_name</h4>
+<p>Αντιστοίχιση ονόματος πακέτου Android.</p>
+<h4 id="package_name_regex">package_name_regex</h4>
+<aside data-type="info" data-title="Από το sing-box 1.14.0"></aside>
+<p>Αντιστοίχιση ονόματος πακέτου Android με κανονική έκφραση.</p>
+<h4 id="user">user</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο σε Linux.</p>
+</aside>
+<p>Αντιστοίχιση ονόματος χρήστη.</p>
+<h4 id="user_id">user_id</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο σε Linux.</p>
+</aside>
+<p>Αντιστοίχιση αναγνωριστικού χρήστη.</p>
+<h4 id="clash_mode">clash_mode</h4>
+<p>Αντιστοίχιση λειτουργίας Clash.</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο στα γραφικά προγράμματα-πελάτες σε Android και πλατφόρμες Apple.</p>
+</aside>
+<p>Αντιστοίχιση τύπου δικτύου.</p>
+<p>Διαθέσιμες τιμές: <code>wifi</code>, <code>cellular</code>, <code>ethernet</code> και <code>other</code>.</p>
+<h4 id="network_is_expensive">network_is_expensive</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο στα γραφικά προγράμματα-πελάτες σε Android και πλατφόρμες Apple.</p>
+</aside>
+<p>Αντιστοίχιση αν το δίκτυο θεωρείται με ογκοχρέωση (σε Android) ή ακριβό, όπως κινητό δίκτυο ή Προσωπικό hotspot (σε πλατφόρμες Apple).</p>
+<h4 id="network_is_constrained">network_is_constrained</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο στα γραφικά προγράμματα-πελάτες σε πλατφόρμες Apple.</p>
+</aside>
+<p>Αντιστοίχιση αν το δίκτυο βρίσκεται σε Λειτουργία χαμηλών δεδομένων.</p>
+<h4 id="interface_address">interface_address</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο σε Linux, Windows και macOS.</p>
+</aside>
+<p>Αντιστοίχιση διεύθυνσης διεπαφής.</p>
+<h4 id="network_interface_address">network_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο στα γραφικά προγράμματα-πελάτες σε Android και πλατφόρμες Apple.</p>
+</aside>
+<p>Αντιστοίχιση διεύθυνσης διεπαφής δικτύου (ίδιες τιμές με το <code>network_type</code>).</p>
+<h4 id="default_interface_address">default_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο σε Linux, Windows και macOS.</p>
+</aside>
+<p>Αντιστοίχιση διεύθυνσης προεπιλεγμένης διεπαφής.</p>
+<h4 id="wifi_ssid">wifi_ssid</h4>
+<p>Αντιστοίχιση WiFi SSID.</p>
+<p>Για λεπτομέρειες, ανατρέξτε στην <a href="/el/docs/configuration/shared/wifi-state/">Κατάσταση Wi-Fi</a>.</p>
+<h4 id="wifi_bssid">wifi_bssid</h4>
+<p>Αντιστοίχιση WiFi BSSID.</p>
+<p>Για λεπτομέρειες, ανατρέξτε στην <a href="/el/docs/configuration/shared/wifi-state/">Κατάσταση Wi-Fi</a>.</p>
+<h4 id="preferred_by">preferred_by</h4>
+<p>Αντιστοίχιση προτιμώμενων διαδρομών καθορισμένων outbounds.</p>
+<table>
+<thead>
+<tr><th>Τύπος</th><th>Αντιστοίχιση</th></tr>
+</thead>
+<tbody>
+<tr><td><code>tailscale</code></td><td>Αντιστοίχιση τομέων MagicDNS και επιτρεπόμενων IP των κόμβων</td></tr>
+<tr><td><code>wireguard</code></td><td>Αντιστοίχιση επιτρεπόμενων IP των κόμβων</td></tr>
+<tr><td><code>openvpn-client</code></td><td>Αντιστοίχιση διαδρομών σήραγγας, τομέων split DNS και τομέων αναζήτησης</td></tr>
+<tr><td><code>openconnect</code></td><td>Αντιστοίχιση διαδρομών σήραγγας, τομέων split DNS και τομέων αναζήτησης</td></tr>
+<tr><td><code>masque-client</code></td><td>Αντιστοίχιση διαδρομών που ανακοινώνει ο διακομιστής</td></tr>
+<tr><td><code>masque-server</code></td><td>Αντιστοίχιση διευθύνσεων που εκχωρούνται στα προγράμματα-πελάτες και διαδρομών που ανακοινώνουν τα προγράμματα-πελάτες</td></tr>
+<tr><td><code>ikev2-client</code></td><td>Αντιστοίχιση διαπραγματευμένων διαδρομών και τομέων split DNS</td></tr>
+<tr><td><code>ikev2-server</code></td><td>Αντιστοίχιση διευθύνσεων που εκχωρούνται στα προγράμματα-πελάτες</td></tr>
+<tr><td><code>bridge</code></td><td>Αντιστοίχιση όλων των διευθύνσεων εκτός των τοπικών διευθύνσεων του υπολογιστή, μόνο στην <a href="/el/docs/configuration/shared/pre-match/">προαντιστοίχιση</a></td></tr>
+</tbody>
+</table>
+<h4 id="dns_server_address">dns_server_address</h4>
+<aside data-type="info" data-title="Από το sing-box 1.15.0"></aside>
+<p>Αντιστοίχιση διευθύνσεων διακομιστή καθορισμένων διακομιστών DNS.</p>
+<table>
+<thead>
+<tr><th>Τύπος</th><th>Αντιστοίχιση</th></tr>
+</thead>
+<tbody>
+<tr><td><code>local</code></td><td>Αντιστοίχιση διακομιστών DNS συστήματος</td></tr>
+<tr><td><code>dhcp</code></td><td>Αντιστοίχιση διακομιστών DNS από DHCP</td></tr>
+<tr><td><code>resolved</code></td><td>Αντιστοίχιση διακομιστών DNS από συνδέσεις systemd-resolved</td></tr>
+<tr><td><code>tailscale</code></td><td>Αντιστοίχιση επιλυτών DNS του tailnet</td></tr>
+<tr><td><code>openvpn</code></td><td>Αντιστοίχιση διακομιστών DNS που προωθούνται από τον διακομιστή VPN</td></tr>
+<tr><td><code>openconnect</code></td><td>Αντιστοίχιση διακομιστών DNS που προωθούνται από τον διακομιστή VPN</td></tr>
+<tr><td><code>ikev2</code></td><td>Αντιστοίχιση διακομιστών DNS που προωθούνται από τον διακομιστή VPN</td></tr>
+</tbody>
+</table>
+<h4 id="dns_search_domain">dns_search_domain</h4>
+<aside data-type="info" data-title="Από το sing-box 1.15.0"></aside>
+<p>Αντιστοίχιση τομέων αναζήτησης καθορισμένων διακομιστών DNS.</p>
+<table>
+<thead>
+<tr><th>Τύπος</th><th>Αντιστοίχιση</th></tr>
+</thead>
+<tbody>
+<tr><td><code>local</code></td><td>Αντιστοίχιση τομέων αναζήτησης συστήματος</td></tr>
+<tr><td><code>dhcp</code></td><td>Αντιστοίχιση τομέων αναζήτησης από DHCP</td></tr>
+<tr><td><code>resolved</code></td><td>Αντιστοίχιση τομέων αναζήτησης από συνδέσεις systemd-resolved</td></tr>
+<tr><td><code>tailscale</code></td><td>Αντιστοίχιση τομέων αναζήτησης του tailnet</td></tr>
+<tr><td><code>openvpn</code></td><td>Αντιστοίχιση τομέων αναζήτησης που προωθούνται από τον διακομιστή VPN</td></tr>
+<tr><td><code>openconnect</code></td><td>Αντιστοίχιση τομέων αναζήτησης που προωθούνται από τον διακομιστή VPN</td></tr>
+<tr><td><code>ikev2</code></td><td>Αντιστοίχιση τομέων split DNS που προωθούνται από τον διακομιστή VPN</td></tr>
+</tbody>
+</table>
+<h4 id="source_mac_address">source_mac_address</h4>
+<aside data-type="info" data-title="Από το sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο σε Linux, macOS ή στα γραφικά προγράμματα-πελάτες σε Android και macOS. Για τη ρύθμιση, δείτε <a href="/el/docs/configuration/shared/neighbor/">Επίλυση γειτονικών συσκευών</a>.</p>
+</aside>
+<p>Αντιστοίχιση διεύθυνσης MAC συσκευής προέλευσης.</p>
+<h4 id="source_hostname">source_hostname</h4>
+<aside data-type="info" data-title="Από το sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Υποστηρίζεται μόνο σε Linux, macOS ή στα γραφικά προγράμματα-πελάτες σε Android και macOS. Για τη ρύθμιση, δείτε <a href="/el/docs/configuration/shared/neighbor/">Επίλυση γειτονικών συσκευών</a>.</p>
+</aside>
+<p>Αντιστοίχιση ονόματος κεντρικού υπολογιστή συσκευής προέλευσης από μισθώσεις DHCP.</p>
+<h4 id="rule_set">rule_set</h4>
+<p>Αντιστοίχιση <a href="/el/docs/configuration/route/#rule_set">συνόλου κανόνων</a>.</p>
+<h4 id="rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</h4>
+<aside data-type="error" data-title="Παρωχημένο στο sing-box 1.10.0">
+<p>Το <code>rule_set_ipcidr_match_source</code> μετονομάστηκε σε <code>rule_set_ip_cidr_match_source</code> και θα αφαιρεθεί στο sing-box 1.11.0.</p>
+</aside>
+<p>Κάνει το <code>ip_cidr</code> στα σύνολα κανόνων να αντιστοιχίζει την IP προέλευσης.</p>
+<h4 id="rule_set_ip_cidr_match_source">rule_set_ip_cidr_match_source</h4>
+<p>Κάνει το <code>ip_cidr</code> στα σύνολα κανόνων να αντιστοιχίζει την IP προέλευσης.</p>
+<h4 id="invert">invert</h4>
+<p>Αντιστροφή αποτελέσματος αντιστοίχισης.</p>
+<h4 id="action">action</h4>
+<p><strong>Υποχρεωτικό</strong></p>
+<p>Για λεπτομέρειες, ανατρέξτε στις <a href="/el/docs/configuration/route/rule_action/">Ενέργειες κανόνα</a>.</p>
+<h4 id="outbound">outbound</h4>
+<aside data-type="error" data-title="Παρωχημένο στο sing-box 1.11.0">
+<p>Μεταφέρθηκε στην <a href="/el/docs/configuration/route/rule_action/#route">Ενέργεια κανόνα</a>.</p>
+</aside>
+<h3 id="logical-fields">Λογικά πεδία</h3>
+<h4 id="type">type</h4>
+<p><code>logical</code></p>
+<h4 id="mode">mode</h4>
+<p><strong>Υποχρεωτικό</strong></p>
+<p><code>and</code> ή <code>or</code></p>
+<h4 id="rules">rules</h4>
+<p><strong>Υποχρεωτικό</strong></p>
+<p>Συμπεριλαμβανόμενοι κανόνες.</p>
+14:["$","$L23",null,{"lang":"el","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Κανόνας δρομολόγησης","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Κανόνας δρομολόγησης · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/el/docs/configuration/route/rule/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

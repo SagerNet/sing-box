@@ -1,0 +1,225 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T16ed,<p>Hysteria 2 是一種簡單、中國製、以 QUIC 為基礎的協定。其賣點是 Brutal，一種即使在封包遺失的情況下仍嘗試達到用戶定義頻寬的擠塞控制算法。</p>
+<aside data-type="warn" data-title="">
+<p>儘管 GFW 很少封鎖以 UDP 為基礎的代理，但這類協定的特徵其實遠比以 TCP 為基礎的代理明顯。</p>
+</aside>
+<table>
+<thead>
+<tr><th>規格</th><th>抵抗被動偵測</th><th>抵抗主動探測</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://v2.hysteria.network/docs/developers/Protocol/">hysteria.network</a></td><td>⚠️</td><td>✅</td></tr>
+</tbody>
+</table>
+<h2 id="密碼生成器">密碼生成器</h2>
+<div data-password="false"></div>
+<h2 id="與官方-hysteria-的分別">與官方 Hysteria 的分別</h2>
+<p>官方程式支援一種名為 <strong>userpass</strong> 的認證方式，其本質上是將 <code>&lt;username&gt;:&lt;password&gt;</code> 組合用作實際密碼，而 sing-box 不提供此別名。如要將 sing-box 與官方程式配合使用，你需要將該組合填寫為實際密碼。</p>
+<h2 id="伺服器範例">伺服器範例</h2>
+<aside data-type="info" data-title="">
+<p>將 <code>up_mbps</code> 及 <code>down_mbps</code> 的值替換為你的伺服器的實際頻寬。</p>
+</aside>
+<section>
+<section data-tab="使用本地證書">
+<pre><code class="language-json"> {
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;hysteria2&quot;,
+      &quot;listen&quot;: &quot;::&quot;,
+      &quot;listen_port&quot;: 8080,
+      &quot;up_mbps&quot;: 100,
+      &quot;down_mbps&quot;: 100,
+      &quot;users&quot;: [
+        {
+          &quot;name&quot;: &quot;sekai&quot;,
+          &quot;password&quot;: &quot;&lt;password&gt;&quot;
+        }
+      ],
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;server_name&quot;: &quot;example.org&quot;,
+        &quot;key_path&quot;: &quot;/path/to/key.pem&quot;,
+        &quot;certificate_path&quot;: &quot;/path/to/certificate.pem&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="使用 ACME">
+<pre><code class="language-json"> {
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;hysteria2&quot;,
+      &quot;listen&quot;: &quot;::&quot;,
+      &quot;listen_port&quot;: 8080,
+      &quot;up_mbps&quot;: 100,
+      &quot;down_mbps&quot;: 100,
+      &quot;users&quot;: [
+        {
+          &quot;name&quot;: &quot;sekai&quot;,
+          &quot;password&quot;: &quot;&lt;password&gt;&quot;
+        }
+      ],
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;server_name&quot;: &quot;example.org&quot;,
+        &quot;acme&quot;: {
+          &quot;domain&quot;: &quot;example.org&quot;,
+          &quot;email&quot;: &quot;admin@example.org&quot;
+        }
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="使用 ACME 及 Cloudflare API">
+<pre><code class="language-json"> {
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;hysteria2&quot;,
+      &quot;listen&quot;: &quot;::&quot;,
+      &quot;listen_port&quot;: 8080,
+      &quot;up_mbps&quot;: 100,
+      &quot;down_mbps&quot;: 100,
+      &quot;users&quot;: [
+        {
+          &quot;name&quot;: &quot;sekai&quot;,
+          &quot;password&quot;: &quot;&lt;password&gt;&quot;
+        }
+      ],
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;server_name&quot;: &quot;example.org&quot;,
+        &quot;acme&quot;: {
+          &quot;domain&quot;: &quot;example.org&quot;,
+          &quot;email&quot;: &quot;admin@example.org&quot;,
+          &quot;dns01_challenge&quot;: {
+            &quot;provider&quot;: &quot;cloudflare&quot;,
+            &quot;api_token&quot;: &quot;my_token&quot;
+          }
+        }
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="用戶端範例">用戶端範例</h2>
+<aside data-type="info" data-title="">
+<p>將 <code>up_mbps</code> 及 <code>down_mbps</code> 的值替換為你的用戶端的實際頻寬。</p>
+</aside>
+<section>
+<section data-tab="使用有效證書">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;hysteria2&quot;,
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 8080,
+      &quot;up_mbps&quot;: 100,
+      &quot;down_mbps&quot;: 100,
+      &quot;password&quot;: &quot;&lt;password&gt;&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;server_name&quot;: &quot;example.org&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="使用自簽證書">
+<aside data-type="info" data-title="提示">
+<p>使用 <code>sing-box merge</code> 指令將設定及證書合併為單一檔案。</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;hysteria2&quot;,
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 8080,
+      &quot;up_mbps&quot;: 100,
+      &quot;down_mbps&quot;: 100,
+      &quot;password&quot;: &quot;&lt;password&gt;&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;server_name&quot;: &quot;example.org&quot;,
+        &quot;certificate_path&quot;: &quot;/path/to/certificate.pem&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="略過證書驗證">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;hysteria2&quot;,
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 8080,
+      &quot;up_mbps&quot;: 100,
+      &quot;down_mbps&quot;: 100,
+      &quot;password&quot;: &quot;&lt;password&gt;&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;server_name&quot;: &quot;example.org&quot;,
+        &quot;insecure&quot;: true
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"zh-HK","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Hysteria 2","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"manual/proxy-protocol/hysteria2","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"zh-HK","slug":["manual","proxy-protocol","hysteria2"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"zh-HK","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"zh-HK","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hysteria 2 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-HK/docs/manual/proxy-protocol/hysteria2/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

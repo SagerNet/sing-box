@@ -1,0 +1,278 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T3075,<aside data-type="info" data-title="Változások a sing-box 1.13.0 verziójában">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+<li>⚠️ <a href="#reject">reject</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Változások a sing-box 1.14.0 verziójában">
+<ul>
+<li>➕ <a href="#disable_optimistic_cache">resolve.disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">resolve.timeout</a></li>
+<li>➕ <a href="#tls_spoof">tls_spoof</a></li>
+<li>➕ <a href="#tls_spoof_method">tls_spoof_method</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Változások a sing-box 1.12.0 verziójában">
+<ul>
+<li>➕ <a href="#tls_fragment">tls_fragment</a></li>
+<li>➕ <a href="#tls_fragment_fallback_delay">tls_fragment_fallback_delay</a></li>
+<li>➕ <a href="#tls_record_fragment">tls_record_fragment</a></li>
+<li>➕ <a href="#disable_cache">resolve.disable_cache</a></li>
+<li>➕ <a href="#rewrite_ttl">resolve.rewrite_ttl</a></li>
+<li>➕ <a href="#client_subnet">resolve.client_subnet</a></li>
+</ul>
+</aside>
+<h2 id="final-actions">Végleges műveletek</h2>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;, // alapértelmezett
+  &quot;outbound&quot;: &quot;&quot;,
+ 
+  ... // route-options mezők
+}
+</code></pre>
+<p>A <code>route</code> örökli a klasszikus szabályviselkedést, amely a kapcsolatot a megadott outboundra irányítja.</p>
+<h4 id="outbound">outbound</h4>
+<p><strong>Kötelező</strong></p>
+<p>A cél outbound címkéje.</p>
+<h4 id="route-options-fields">route-options mezők</h4>
+<p>Lásd az alábbi <code>route-options</code> mezőket.</p>
+<h3 id="bypass">bypass</h3>
+<aside data-type="info" data-title="">
+<p>Csak Linux rendszeren támogatott, engedélyezett <code>auto_redirect</code> mellett.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;bypass&quot;,
+  &quot;outbound&quot;: &quot;&quot;,
+
+  ... // route-options mezők
+}
+</code></pre>
+<p>A <code>bypass</code> kernelszinten kikerüli a sing-boxot az automatikusan átirányított kapcsolatoknál az előillesztés (pre-match) során.</p>
+<p>Nem automatikusan átirányított és már létrejött kapcsolatok esetén,
+ha az <code>outbound</code> meg van adva, a viselkedés megegyezik a <code>route</code> művelettel;
+ellenkező esetben a szabály kihagyásra kerül.</p>
+<h4 id="outbound-1">outbound</h4>
+<p>A cél outbound címkéje.</p>
+<p>Ha nincs megadva, a szabály csak az automatikus átirányításból származó <a href="/hu/docs/configuration/shared/pre-match/">előillesztésben</a> illeszkedik, más kontextusokban kihagyásra kerül.</p>
+<h4 id="route-options-fields-1">route-options mezők</h4>
+<p>Lásd az alábbi <code>route-options</code> mezőket.</p>
+<h3 id="reject">reject</h3>
+<aside data-type="info" data-title="Változások a sing-box 1.13.0 verziójában">
+<p>A <code>reject</code> művelettel elutasíthatók (vagy közvetlenül megválaszolhatók) az ICMP echo (ping) kérések.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;default&quot;, // alapértelmezett
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p>A <code>reject</code> elutasítja a kapcsolatokat.</p>
+<p>A megadott módszer tun-kapcsolatok elutasítására szolgál, ha a <code>sniff</code> művelet még nem történt meg.</p>
+<p>Nem tun és már létrejött kapcsolatok egyszerűen lezárásra kerülnek.</p>
+<h4 id="method">method</h4>
+<p>TCP- és UDP-kapcsolatokhoz:</p>
+<ul>
+<li><code>default</code>: TCP-kapcsolatok esetén TCP RST válasszal, UDP-csomagok esetén ICMP port unreachable üzenettel válaszol.</li>
+<li><code>drop</code>: Csomagok eldobása.</li>
+</ul>
+<p>ICMP echo kérésekhez:</p>
+<ul>
+<li><code>default</code>: ICMP host unreachable üzenettel válaszol.</li>
+<li><code>drop</code>: Csomagok eldobása.</li>
+<li><code>reply</code>: ICMP echo reply üzenettel válaszol.</li>
+</ul>
+<h4 id="no_drop">no_drop</h4>
+<p>Ha nincs engedélyezve, 30 másodperc alatt 50 kiváltás után a <code>method</code> ideiglenesen <code>drop</code> értékre íródik felül.</p>
+<p>Nem érhető el, ha a <code>method</code> értéke <code>drop</code>.</p>
+<h3 id="hijack-dns">hijack-dns</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;hijack-dns&quot;
+}
+</code></pre>
+<p>A <code>hijack-dns</code> a sing-box DNS-moduljához téríti el a DNS-kéréseket.</p>
+<h2 id="non-final-actions">Nem végleges műveletek</h2>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;override_address&quot;: &quot;&quot;,
+  &quot;override_port&quot;: 0,
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;fallback_delay&quot;: &quot;&quot;,
+  &quot;udp_disable_domain_unmapping&quot;: false,
+  &quot;udp_connect&quot;: false,
+  &quot;udp_timeout&quot;: &quot;&quot;,
+  &quot;tls_fragment&quot;: false,
+  &quot;tls_fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;tls_record_fragment&quot;: false,
+  &quot;tls_spoof&quot;: &quot;&quot;,
+  &quot;tls_spoof_method&quot;: &quot;&quot;
+}
+</code></pre>
+<p>A <code>route-options</code> útválasztási beállításokat ad meg.</p>
+<h4 id="override_address">override_address</h4>
+<p>A kapcsolat célcímének felülbírálása.</p>
+<h4 id="override_port">override_port</h4>
+<p>A kapcsolat célportjának felülbírálása.</p>
+<h4 id="network_strategy">network_strategy</h4>
+<p>Részletekért lásd: <a href="/hu/docs/configuration/shared/dial/#network_strategy">Dial-mezők</a>.</p>
+<p>Csak akkor lép életbe, ha az outbound <code>direct</code>, és nincs beállítva az <code>outbound.bind_interface</code>,
+<code>outbound.inet4_bind_address</code> vagy <code>outbound.inet6_bind_address</code>.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<p>Részletekért lásd: <a href="/hu/docs/configuration/shared/dial/#fallback_delay">Dial-mezők</a>.</p>
+<h4 id="udp_disable_domain_unmapping">udp_disable_domain_unmapping</h4>
+<p>Engedélyezésekor a tartománynévre címzett UDP proxykéréseknél
+a válaszban a leképezett tartománynév helyett az eredeti csomagcím kerül elküldésre.</p>
+<p>Ez a beállítás olyan kliensekkel való kompatibilitásra szolgál, amelyek
+nem támogatják a tartományneves UDP-csomagok fogadását, például a Surge.</p>
+<h4 id="udp_connect">udp_connect</h4>
+<p>Engedélyezésekor figyelés (listen) helyett megpróbálja a célhoz csatlakoztatni (connect) az UDP-kapcsolatot.</p>
+<h4 id="udp_timeout">udp_timeout</h4>
+<p>Időkorlát UDP-kapcsolatokhoz.</p>
+<p>Az inboundokban beállított UDP-időkorlátnál nagyobb érték megadásának nincs hatása.</p>
+<p>Alapértelmezett érték protokollészlelt kapcsolatokhoz:</p>
+<table>
+<thead>
+<tr><th>Időkorlát</th><th>Protokoll</th></tr>
+</thead>
+<tbody>
+<tr><td><code>10s</code></td><td><code>dns</code>, <code>ntp</code>, <code>stun</code></td></tr>
+<tr><td><code>30s</code></td><td><code>quic</code>, <code>dtls</code></td></tr>
+</tbody>
+</table>
+<p>Ha nem történt protokollészlelés, az alábbi portok alapértelmezés szerint protokollként lesznek felismerve:</p>
+<table>
+<thead>
+<tr><th>Port</th><th>Protokoll</th></tr>
+</thead>
+<tbody>
+<tr><td>53</td><td><code>dns</code></td></tr>
+<tr><td>123</td><td><code>ntp</code></td></tr>
+<tr><td>443</td><td><code>quic</code></td></tr>
+<tr><td>3478</td><td><code>stun</code></td></tr>
+</tbody>
+</table>
+<h4 id="tls_fragment">tls_fragment</h4>
+<p>TLS kézfogások darabolása a tűzfalak megkerüléséhez.</p>
+<p>Ez a funkció az egyszerű, <strong>egyszerű szöveges csomagillesztésen</strong> alapuló tűzfalak megkerülésére szolgál,
+és nem valódi cenzúra megkerülésére használatos.</p>
+<p>A gyenge teljesítmény miatt először próbálja ki a <code>tls_record_fragment</code> beállítást, és csak ismerten blokkolt szervernevekre alkalmazza.</p>
+<p>Linuxon, Apple-platformokon és (rendszergazdai jogosultsággal) Windowson
+a várakozási idő automatikusan észlelhető. Ellenkező esetben a <code>tls_fragment_fallback_delay</code>
+által megadott rögzített várakozási időre esik vissza.</p>
+<p>Ezenkívül, ha a tényleges várakozási idő 20 ms-nál kevesebb, szintén a rögzített várakozási időre esik vissza,
+mivel a cél helyinek vagy transzparens proxy mögöttinek minősül.</p>
+<h4 id="tls_fragment_fallback_delay">tls_fragment_fallback_delay</h4>
+<p>A tartalék érték, amely akkor használatos, ha a TLS-darabolás nem tudja automatikusan meghatározni a várakozási időt.</p>
+<p>Alapértelmezés szerint <code>500ms</code>.</p>
+<h4 id="tls_record_fragment">tls_record_fragment</h4>
+<p>A TLS kézfogás több TLS rekordba való darabolása a tűzfalak megkerüléséhez.</p>
+<h4 id="tls_spoof">tls_spoof</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<aside data-type="info" data-title="">
+<p>Csak Linux, macOS és Windows rendszeren támogatott, és emelt jogosultságot igényel.</p>
+</aside>
+<p>Egy hamisított, ezt az SNI-t hordozó TLS ClientHello befecskendezése a valódi elé,
+hogy megtévessze a meghatározott állomásneveket engedélyező SNI-szűrő közbenső eszközöket.</p>
+<p>Részletekért és a szükséges jogosultságokért lásd a kimenő TLS <a href="/hu/docs/configuration/shared/tls/#spoof"><code>spoof</code></a> beállítását.</p>
+<h4 id="tls_spoof_method">tls_spoof_method</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>Hogyan utasítja el a valódi szerver a hamisított szegmenst. Az elfogadott értékek teljes táblázatát és a platformmegjegyzéseket lásd a kimenő TLS
+<a href="/hu/docs/configuration/shared/tls/#spoof_method"><code>spoof_method</code></a> beállításánál.</p>
+<h3 id="sniff">sniff</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;sniff&quot;,
+  &quot;sniffer&quot;: [],
+  &quot;timeout&quot;: &quot;&quot;
+}
+</code></pre>
+<p>A <code>sniff</code> protokollészlelést végez a kapcsolatokon.</p>
+<h4 id="sniffer">sniffer</h4>
+<p>Engedélyezett észlelők (snifferek).</p>
+<p>Alapértelmezés szerint minden észlelő engedélyezett.</p>
+<p>Az elérhető protokollértékek a <a href="/hu/docs/configuration/route/sniff/">Protokollészlelés</a> oldalon találhatók.</p>
+<h4 id="timeout">timeout</h4>
+<p>Időkorlát az észleléshez.</p>
+<p>Alapértelmezés szerint <code>300ms</code>.</p>
+<h3 id="resolve">resolve</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;resolve&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null
+}
+</code></pre>
+<p>A <code>resolve</code> feloldja a kérés célját tartománynévről IP-címekre.</p>
+<h4 id="server">server</h4>
+<p>Megadja a használandó DNS-kiszolgáló címkéjét a DNS-útválasztáson keresztüli kiválasztás helyett.</p>
+<h4 id="strategy">strategy</h4>
+<p>DNS-feloldási stratégia; elérhető értékek: <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>.</p>
+<p>Alapértelmezés szerint a <code>dns.strategy</code> kerül felhasználásra.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>A gyorsítótár használatának és mentésének letiltása ebben a lekérdezésben.</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>Az optimista DNS-gyorsítótárazás letiltása ebben a lekérdezésben.</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>A TTL átírása a DNS-válaszokban.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>A DNS-lekérdezés időkorlátjának felülbírálása ennél a feloldásnál.</p>
+<p>Felülírja a <code>dns.timeout</code> beállítást.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>Alapértelmezés szerint minden lekérdezéshez hozzáfűz egy <code>edns0-subnet</code> OPT kiegészítő rekordot a megadott IP-előtaggal.</p>
+<p>Ha az érték előtag helyett IP-cím, automatikusan <code>/32</code> vagy <code>/128</code> kerül hozzáfűzésre.</p>
+<p>Felülírja a <code>dns.client_subnet</code> beállítást.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"hu","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Szabályművelet","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/route/rule_action","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"hu","slug":["configuration","route","rule_action"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"hu","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"hu","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Szabályművelet · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/hu/docs/configuration/route/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

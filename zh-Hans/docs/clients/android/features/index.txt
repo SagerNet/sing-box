@@ -1,0 +1,111 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"clients/android/features","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"zh-Hans","slug":["clients","android","features"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"zh-Hans","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","zh-Hans","docs","clients","android","features",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"zh-Hans","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T103a,<h4 id="ui-选项">UI 选项</h4>
+<ul>
+<li>在通知中显示实时网络速度</li>
+</ul>
+<h4 id="服务">服务</h4>
+<p>SFA 允许你通过 ForegroundService 或 VpnService（需要 TUN 时）运行 sing-box。</p>
+<h4 id="tun">TUN</h4>
+<p>SFA 通过 Android VpnService 提供非特权的 TUN 实现。</p>
+<table>
+<thead>
+<tr><th>TUN 入站选项</th><th>可用</th><th>备注</th></tr>
+</thead>
+<tbody>
+<tr><td><code>interface_name</code></td><td>❌</td><td>由 Android 管理</td></tr>
+<tr><td><code>address</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>mtu</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>auto_route</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>strict_route</code></td><td>❌</td><td>未实现</td></tr>
+<tr><td><code>route_address</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>route_exclude_address</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>stack</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>include_interface</code></td><td>❌</td><td>无权限</td></tr>
+<tr><td><code>exclude_interface</code></td><td>❌</td><td>无权限</td></tr>
+<tr><td><code>include_uid</code></td><td>❌</td><td>无权限</td></tr>
+<tr><td><code>exclude_uid</code></td><td>❌</td><td>无权限</td></tr>
+<tr><td><code>include_android_user</code></td><td>❌</td><td>无权限</td></tr>
+<tr><td><code>include_package</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>exclude_package</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>platform</code></td><td>✅</td><td>/</td></tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr><th>路由/DNS 规则选项</th><th>可用</th><th>备注</th></tr>
+</thead>
+<tbody>
+<tr><td><code>process_name</code></td><td>❌</td><td>无权限</td></tr>
+<tr><td><code>process_path</code></td><td>❌</td><td>无权限</td></tr>
+<tr><td><code>process_path_regex</code></td><td>❌</td><td>无权限</td></tr>
+<tr><td><code>package_name</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>package_name_regex</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>user</code></td><td>❌</td><td>使用 <code>package_name</code> 代替</td></tr>
+<tr><td><code>user_id</code></td><td>❌</td><td>使用 <code>package_name</code> 代替</td></tr>
+<tr><td><code>wifi_ssid</code></td><td>✅</td><td>需要精确位置权限</td></tr>
+<tr><td><code>wifi_bssid</code></td><td>✅</td><td>需要精确位置权限</td></tr>
+</tbody>
+</table>
+<aside data-type="info" data-title="Google Play 版本">
+<p>Google Play 不允许 SFA 使用 <code>QUERY_ALL_PACKAGES</code> 权限，
+因此 Google Play 版本需要配合 Shizuku、Root 或 Xposed 才能使用分应用代理与 <code>package_name</code> 规则。</p>
+</aside>
+<aside data-type="info" data-title="系统 DNS">
+<p>Android 标准系统 DNS 查询由 <code>netd</code> 代替应用发出，
+DNS 规则无法看到发起查询的应用；请将 <code>package_name</code> 配置在 <code>route.rules</code> 中。</p>
+</aside>
+<h3 id="覆盖">覆盖</h3>
+<p>使用平台特定的值覆盖配置文件中的配置项。</p>
+<h4 id="分应用代理">分应用代理</h4>
+<p>SFA 允许你在图形界面中选择需要代理或绕过的 Android 应用列表，
+以覆盖 <code>include_package</code> 和 <code>exclude_package</code> 配置项。</p>
+<p>特别地，选择器还提供「中国应用」扫描功能，为中国用户提供绕过无需代理的应用的出色体验。
+具体来说，通过 dex 类路径等方式扫描中国应用或 SDK 特征，几乎不会出现漏报。</p>
+<aside data-type="warn" data-title="锁定模式">
+<p>分应用代理不能与系统的「始终开启的 VPN」及「屏蔽未使用 VPN 的所有连接」（Lockdown）同时使用，
+因为 Android 会阻止被排除在 VPN 之外的应用访问网络。
+请改为在 <code>route.rules</code> 中使用 <code>package_name</code> 绕过应用，并将其路由到 <code>direct</code> 出站。</p>
+</aside>
+<h3 id="杂项">杂项</h3>
+<ul>
+<li>工作目录位于 <code>/sdcard/Android/data/io.nekohasekai.sfa/files</code>（外部文件目录）</li>
+<li>崩溃日志归档在 <code>$working_directory/crash_reports</code> 下</li>
+</ul>
+14:["$","$L23",null,{"lang":"zh-Hans","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"功能","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"功能 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-Hans/docs/clients/android/features/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

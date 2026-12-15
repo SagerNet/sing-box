@@ -1,0 +1,1389 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:Ta784,<h2 id="1150">1.15.0</h2>
+<h3 id="migrate-tun-stack">ترحيل مكدس TUN</h3>
+<p>منذ الإصدار 1.15.0، يستخدم sing-tun مكدس TCP/IP خاصًا به، مع تحسينات كبيرة مقارنةً بجميع التطبيقات السابقة
+في ذروة الأداء وكفاءة استهلاك الطاقة واستخدام الذاكرة.
+لاستخدامه، يرجى إزالة الخيار <code>stack</code>.</p>
+<p>الخيار <code>stack</code> مُهمَل في sing-box 1.15.0 وستتم إزالته في sing-box 1.17.0.</p>
+<p>لم يعد <a href="/ar/docs/installation/build-from-source/#build-tags">وسم البناء</a> <code>with_gvisor</code> مُضمَّنًا افتراضيًا؛
+وتعيين <code>gvisor</code> أو <code>mixed</code> بدونه يُطلق تحذير إهمال ويعود إلى مكدس TCP/IP الخاص بـ sing-tun.</p>
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.18.0.1/30&quot;],
+      &quot;stack&quot;: &quot;system&quot;
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="بعد الترحيل">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.18.0.1/30&quot;]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1140">1.14.0</h2>
+<h3 id="migrate-the-macos-standalone-client-data">ترحيل بيانات عميل macOS المستقل</h3>
+<p>انتقلت عملاء منصات Apple إلى حساب مطوّر Apple جديد، لذا فإن عميل macOS المستقل
+تطبيق جديد، ولا تُورَث ملفات التعريف والإعدادات.</p>
+<p>قبل تشغيل sing-box 1.14.0-rc.2 أو أحدث، يمكن ترحيلها باستخدام الأوامر التالية:</p>
+<pre><code class="language-bash">mv ~/Library/Group\ Containers/287TTNZF8L.io.nekohasekai.sfavt \
+  ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+xattr -c ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+rm ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt/.com.apple.containermanagerd.metadata.plist
+</code></pre>
+<p>إذا كنت قد رحّلت البيانات بالفعل باستخدام إصدار سابق من هذا الأمر وظهرت مطالبة بالإذن
+عند بدء التشغيل، فشغّل الأوامر التالية ثم أعد تشغيل التطبيق:</p>
+<pre><code class="language-bash">xattr -c ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+rm ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt/.com.apple.containermanagerd.metadata.plist
+tccutil reset All io.nekohasekai.sfamt.standalone
+</code></pre>
+<h3 id="migrate-inline-acme-to-certificate-provider">ترحيل ACME المضمّن إلى موفّر الشهادات</h3>
+<p>خيارات ACME المضمّنة في TLS مُهمَلة ويمكن استبدالها بموفّري الشهادات.</p>
+<p>يمكن نقل معظم حقول <code>tls.acme</code> إلى موفّر شهادات ACME دون تغيير.
+راجع <a href="/ar/docs/configuration/shared/certificate-provider/acme/">ACME</a> للاطلاع على الحقول المضافة حديثًا في sing-box 1.14.0.</p>
+<aside data-type="info" data-title="المراجع">
+<p><a href="/ar/docs/configuration/shared/tls/#certificate_provider">TLS</a> /
+<a href="/ar/docs/configuration/shared/certificate-provider/">موفّر الشهادات</a></p>
+</aside>
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;acme&quot;: {
+          &quot;domain&quot;: [&quot;example.com&quot;],
+          &quot;email&quot;: &quot;admin@example.com&quot;
+        }
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="مضمّن">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;certificate_provider&quot;: {
+          &quot;type&quot;: &quot;acme&quot;,
+          &quot;domain&quot;: [&quot;example.com&quot;],
+          &quot;email&quot;: &quot;admin@example.com&quot;
+        }
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="مشترك">
+<pre><code class="language-json">{
+  &quot;certificate_providers&quot;: [
+    {
+      &quot;type&quot;: &quot;acme&quot;,
+      &quot;tag&quot;: &quot;my-cert&quot;,
+      &quot;domain&quot;: [&quot;example.com&quot;],
+      &quot;email&quot;: &quot;admin@example.com&quot;
+    }
+  ],
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;certificate_provider&quot;: &quot;my-cert&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-address-filter-fields-to-response-matching">ترحيل حقول تصفية العناوين إلى مطابقة الاستجابة</h3>
+<p>حقول تصفية العناوين القديمة (<code>ip_cidr</code> و<code>ip_is_private</code> بدون <code>match_response</code>) في قواعد DNS مُهمَلة،
+وكذلك عنصر قاعدة DNS القديم <code>rule_set_ip_cidr_accept_empty</code>. كما تُرفَض عند بدء التشغيل قاعدة DNS التي تشير إلى مجموعة قواعد
+لا تحتوي إلا على عناصر <code>ip_cidr</code> (مثل مجموعة قواعد GeoIP) دون <code>match_response</code>،
+وذلك عندما تستخدم قواعد DNS ميزات أُضيفت في sing-box 1.14.0، مثل <code>evaluate</code> أو <code>match_response</code>
+أو <code>ip_version</code>.</p>
+<p>في sing-box 1.14.0، استخدم الإجراء <a href="/ar/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>
+لجلب استجابة DNS، ثم طابِقها صراحةً باستخدام <code>match_response</code>.</p>
+<aside data-type="info" data-title="المراجع">
+<p><a href="/ar/docs/configuration/dns/rule/">قاعدة DNS</a> /
+<a href="/ar/docs/configuration/dns/rule_action/#evaluate">إجراء قاعدة DNS</a></p>
+</aside>
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      },
+      {
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;evaluate&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      },
+      {
+        &quot;match_response&quot;: true,
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      },
+      {
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-independent-dns-cache">ترحيل ذاكرة DNS المؤقتة المستقلة</h3>
+<p><code>independent_cache</code> مُهمَل، يرجى إزالة هذا الحقل.</p>
+<aside data-type="info" data-title="المراجع">
+<p><a href="/ar/docs/configuration/dns/">DNS</a></p>
+</aside>
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;independent_cache&quot;: true
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {}
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-store_rdrc">ترحيل store_rdrc</h3>
+<p><code>store_rdrc</code> مُهمَل ويمكن استبداله بـ <code>store_dns</code>،
+الذي يحفظ ذاكرة DNS المؤقتة الكاملة في ملف التخزين المؤقت.</p>
+<aside data-type="info" data-title="المراجع">
+<p><a href="/ar/docs/configuration/experimental/cache-file/">ملف التخزين المؤقت</a></p>
+</aside>
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;store_rdrc&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;store_dns&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="ip_version-and-query_type-behavior-changes-in-dns-rules">تغييرات سلوك ip_version وquery_type في قواعد DNS</h3>
+<p>في sing-box 1.14.0، يتغير سلوك
+<a href="/ar/docs/configuration/dns/rule/#ip_version"><code>ip_version</code></a> و
+<a href="/ar/docs/configuration/dns/rule/#query_type"><code>query_type</code></a> في قواعد DNS، إلى جانب
+<a href="/ar/docs/configuration/rule-set/headless-rule/#query_type"><code>query_type</code></a> في مجموعات القواعد
+المُشار إليها، بطريقتين.</p>
+<p>أولًا، أصبحت هذه الحقول تسري أيضًا عند مطابقة قاعدة DNS أثناء
+تحليل نطاق داخلي لا يستهدف خادم DNS محددًا، مثل
+إجراء قاعدة التوجيه <a href="/ar/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a>
+دون تعيين <code>server</code>.</p>
+<p>ثانيًا، لم يعد تعيين <code>ip_version</code> أو <code>query_type</code> في قاعدة DNS، أو الإشارة إلى
+مجموعة قواعد تحتوي على <code>query_type</code>، متوافقًا في إعدادات DNS نفسها
+مع حقول تصفية العناوين القديمة في قواعد DNS، أو خيار <code>strategy</code> القديم في إجراء قاعدة DNS،
+أو عنصر قاعدة DNS القديم <code>rule_set_ip_cidr_accept_empty</code>. وستُرفَض هذه الإعدادات عند بدء التشغيل. ولدمج
+هذه الحقول مع التصفية المعتمدة على العناوين، يرجى الترحيل إلى مطابقة الاستجابة عبر
+الإجراء <a href="/ar/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> و
+<a href="/ar/docs/configuration/dns/rule/#match_response"><code>match_response</code></a>، راجع
+<a href="#migrate-address-filter-fields-to-response-matching">ترحيل حقول تصفية العناوين إلى مطابقة الاستجابة</a>.</p>
+<aside data-type="info" data-title="المراجع">
+<p><a href="/ar/docs/configuration/dns/rule/">قاعدة DNS</a> /
+<a href="/ar/docs/configuration/rule-set/headless-rule/">قاعدة بلا ترويسة</a> /
+<a href="/ar/docs/configuration/route/rule_action/#resolve">إجراء قاعدة التوجيه</a></p>
+</aside>
+<h2 id="1120">1.12.0</h2>
+<h3 id="migrate-to-new-dns-server-formats">الترحيل إلى تنسيقات خوادم DNS الجديدة</h3>
+<p>أُعيدت هيكلة خوادم DNS لتحسين الأداء وقابلية التوسع.</p>
+<aside data-type="info" data-title="المراجع">
+<p><a href="/ar/docs/configuration/dns/server/">خادم DNS</a> /
+<a href="/ar/docs/configuration/dns/server/legacy/">خادم DNS القديم</a></p>
+</aside>
+<section>
+<section data-tab="محلي">
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="TCP">
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;tcp://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;tcp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="UDP">
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="TLS">
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;tls://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;tls&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="HTTPS">
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;https://1.1.1.1/dns-query&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;https&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="QUIC">
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;quic://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;quic&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="HTTP3">
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;h3://1.1.1.1/dns-query&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;h3&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="DHCP">
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;dhcp://auto&quot;
+      },
+      {
+        &quot;address&quot;: &quot;dhcp://en0&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;dhcp&quot;,
+      },
+      {
+        &quot;type&quot;: &quot;dhcp&quot;,
+        &quot;interface&quot;: &quot;en0&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="FakeIP">
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;address&quot;: &quot;fakeip&quot;,
+        &quot;tag&quot;: &quot;fakeip&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;AAAA&quot;
+        ],
+        &quot;server&quot;: &quot;fakeip&quot;
+      }
+    ],
+    &quot;fakeip&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;inet4_range&quot;: &quot;198.18.0.0/15&quot;,
+      &quot;inet6_range&quot;: &quot;2001:2::/48&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;fakeip&quot;,
+        &quot;tag&quot;: &quot;fakeip&quot;,
+        &quot;inet4_range&quot;: &quot;198.18.0.0/15&quot;,
+        &quot;inet6_range&quot;: &quot;2001:2::/48&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;AAAA&quot;
+        ],
+        &quot;server&quot;: &quot;fakeip&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="RCode">
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;rcode://refused&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: [
+          &quot;example.com&quot;
+        ],
+        // قواعد أخرى
+
+        &quot;action&quot;: &quot;predefined&quot;,
+        &quot;rcode&quot;: &quot;REFUSED&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="خوادم بعنوان نطاق">
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;https://dns.google/dns-query&quot;,
+        &quot;address_resolver&quot;: &quot;google&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;https&quot;,
+        &quot;server&quot;: &quot;dns.google&quot;,
+        &quot;domain_resolver&quot;: &quot;google&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="خوادم تستخدم استراتيجية">
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;,
+        &quot;strategy&quot;: &quot;ipv4_only&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;8.8.8.8&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv6&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv6&quot;
+      }
+    ],
+    &quot;strategy&quot;: &quot;ipv4_only&quot;
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="خوادم تستخدم الشبكة الفرعية للعميل">
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;8.8.8.8&quot;,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+</section>
+<h3 id="migrate-outbound-dns-rule-items-to-domain-resolver">ترحيل عناصر <code>outbound</code> في قواعد DNS إلى محلّل أسماء النطاقات</h3>
+<p>قواعد DNS القديمة التي تستخدم <code>outbound</code> مُهمَلة ويمكن استبدالها بخيارات محلّل أسماء النطاقات الجديدة.</p>
+<aside data-type="info" data-title="المراجع">
+<p><a href="/ar/docs/configuration/dns/rule/#outbound">قاعدة DNS</a> /
+<a href="/ar/docs/configuration/shared/dial/#domain_resolver">حقول الاتصال</a> /
+<a href="/ar/docs/configuration/route/#default_domain_resolver">التوجيه</a></p>
+</aside>
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;outbound&quot;: &quot;any&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_resolver&quot;: {
+        &quot;server&quot;: &quot;local&quot;,
+        &quot;rewrite_ttl&quot;: 60,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      },
+      // أو &quot;domain_resolver&quot;: &quot;local&quot;,
+    }
+  ],
+
+  // أو
+
+  &quot;route&quot;: {
+    &quot;default_domain_resolver&quot;: {
+      &quot;server&quot;: &quot;local&quot;,
+      &quot;rewrite_ttl&quot;: 60,
+      &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-outbound-domain-strategy-option-to-domain-resolver">ترحيل خيار استراتيجية النطاق في الصادر إلى محلّل أسماء النطاقات</h3>
+<aside data-type="info" data-title="المراجع">
+<p><a href="/ar/docs/configuration/shared/dial/#domain_strategy">حقول الاتصال</a></p>
+</aside>
+<p>خيار <code>domain_strategy</code> في حقول الاتصال (Dial Fields) مُهمَل ويمكن استبداله بخيار محلّل أسماء النطاقات الجديد.</p>
+<p>لاحظ أنه بسبب استخدام بعض خوادم DNS الجديدة التي قُدّمت في sing-box 1.12 لحقول الاتصال،
+يعتقد بعض الأشخاص خطأً أن <code>domain_strategy</code> هي الميزة نفسها الموجودة في خوادم DNS القديمة.</p>
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_strategy&quot;: &quot;prefer_ipv4&quot;,
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json"> {
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_resolver&quot;: {
+        &quot;server&quot;: &quot;local&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv4&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1110">1.11.0</h2>
+<h3 id="migrate-legacy-special-outbounds-to-rule-actions">ترحيل الصادرات الخاصة القديمة إلى إجراءات القواعد</h3>
+<p>الصادرات الخاصة القديمة مُهمَلة ويمكن استبدالها بإجراءات القواعد.</p>
+<aside data-type="info" data-title="المراجع">
+<p><a href="/ar/docs/configuration/route/rule_action/">إجراء القاعدة</a> / 
+<a href="/ar/docs/configuration/outbound/block/">Block</a> / 
+<a href="/ar/docs/configuration/outbound/dns/">DNS</a></p>
+</aside>
+<section>
+<section data-tab="Block">
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;block&quot;,
+      &quot;tag&quot;: &quot;block&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        ...,
+
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        ...,
+
+        &quot;action&quot;: &quot;reject&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="DNS">
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;inbound&quot;: [
+    {
+      ...,
+
+      &quot;sniff&quot;: true
+    }
+  ],
+  &quot;outbounds&quot;: [
+    {
+      &quot;tag&quot;: &quot;dns&quot;,
+      &quot;type&quot;: &quot;dns&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;outbound&quot;: &quot;dns&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;sniff&quot;
+      },
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;action&quot;: &quot;hijack-dns&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+</section>
+<h3 id="migrate-legacy-inbound-fields-to-rule-actions">ترحيل حقول الوارد القديمة إلى إجراءات القواعد</h3>
+<p>حقول الوارد مُهمَلة ويمكن استبدالها بإجراءات القواعد.</p>
+<aside data-type="info" data-title="المراجع">
+<p><a href="/ar/docs/configuration/shared/listen/">حقول الاستماع</a> /
+<a href="/ar/docs/configuration/route/rule/">القاعدة</a> / 
+<a href="/ar/docs/configuration/route/rule_action/">إجراء القاعدة</a> / 
+<a href="/ar/docs/configuration/dns/rule/">قاعدة DNS</a> / 
+<a href="/ar/docs/configuration/dns/rule_action/">إجراء قاعدة DNS</a></p>
+</aside>
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;mixed&quot;,
+      &quot;sniff&quot;: true,
+      &quot;sniff_timeout&quot;: &quot;1s&quot;,
+      &quot;domain_strategy&quot;: &quot;prefer_ipv4&quot;
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;mixed&quot;,
+      &quot;tag&quot;: &quot;in&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;inbound&quot;: &quot;in&quot;,
+        &quot;action&quot;: &quot;resolve&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv4&quot;
+      },
+      {
+        &quot;inbound&quot;: &quot;in&quot;,
+        &quot;action&quot;: &quot;sniff&quot;,
+        &quot;timeout&quot;: &quot;1s&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-destination-override-fields-to-route-options">ترحيل حقول تجاوز الوجهة إلى خيارات التوجيه</h3>
+<p>حقول تجاوز الوجهة في الصادر direct مُهمَلة ويمكن استبدالها بخيارات التوجيه.</p>
+<aside data-type="info" data-title="المراجع">
+<p><a href="/ar/docs/configuration/route/rule_action/">إجراء القاعدة</a> /
+<a href="/ar/docs/configuration/outbound/direct/">Direct</a></p>
+</aside>
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;direct&quot;,
+      &quot;override_address&quot;: &quot;1.1.1.1&quot;,
+      &quot;override_port&quot;: 443
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;route-options&quot;, // أو route
+        &quot;override_address&quot;: &quot;1.1.1.1&quot;,
+        &quot;override_port&quot;: 443
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-wireguard-outbound-to-endpoint">ترحيل الصادر WireGuard إلى نقطة نهاية</h3>
+<p>الصادر WireGuard مُهمَل ويمكن استبداله بنقطة نهاية (endpoint).</p>
+<aside data-type="info" data-title="المراجع">
+<p><a href="/ar/docs/configuration/endpoint/">نقطة النهاية</a> /
+<a href="/ar/docs/configuration/endpoint/wireguard/">نقطة النهاية WireGuard</a> /
+<a href="/ar/docs/configuration/outbound/wireguard/">الصادر WireGuard</a></p>
+</aside>
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;wireguard&quot;,
+      &quot;tag&quot;: &quot;wg-out&quot;,
+
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 10001,
+      &quot;system_interface&quot;: true,
+      &quot;gso&quot;: true,
+      &quot;interface_name&quot;: &quot;wg0&quot;,
+      &quot;local_address&quot;: [
+        &quot;10.0.0.1/32&quot;
+      ],
+      &quot;private_key&quot;: &quot;&lt;private_key&gt;&quot;,
+      &quot;peer_public_key&quot;: &quot;&lt;peer_public_key&gt;&quot;,
+      &quot;pre_shared_key&quot;: &quot;&lt;pre_shared_key&gt;&quot;,
+      &quot;reserved&quot;: [0, 0, 0],
+      &quot;mtu&quot;: 1408
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;endpoints&quot;: [
+    {
+      &quot;type&quot;: &quot;wireguard&quot;,
+      &quot;tag&quot;: &quot;wg-ep&quot;,
+      &quot;system&quot;: true,
+      &quot;name&quot;: &quot;wg0&quot;,
+      &quot;mtu&quot;: 1408,
+      &quot;address&quot;: [
+        &quot;10.0.0.2/32&quot;
+      ],
+      &quot;private_key&quot;: &quot;&lt;private_key&gt;&quot;,
+      &quot;listen_port&quot;: 10000,
+      &quot;peers&quot;: [
+        {
+          &quot;address&quot;: &quot;127.0.0.1&quot;,
+          &quot;port&quot;: 10001,
+          &quot;public_key&quot;: &quot;&lt;peer_public_key&gt;&quot;,
+          &quot;pre_shared_key&quot;: &quot;&lt;pre_shared_key&gt;&quot;,
+          &quot;allowed_ips&quot;: [
+            &quot;0.0.0.0/0&quot;
+          ],
+          &quot;persistent_keepalive_interval&quot;: 30,
+          &quot;reserved&quot;: [0, 0, 0]
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1100">1.10.0</h2>
+<h3 id="tun-address-fields-are-merged">دمج حقول عناوين TUN</h3>
+<p>دُمج <code>inet4_address</code> و<code>inet6_address</code> في <code>address</code>،
+ودُمج <code>inet4_route_address</code> و<code>inet6_route_address</code> في <code>route_address</code>،
+ودُمج <code>inet4_route_exclude_address</code> و<code>inet6_route_exclude_address</code> في <code>route_exclude_address</code>.</p>
+<aside data-type="info" data-title="المراجع">
+<p><a href="/ar/docs/configuration/inbound/tun/">TUN</a></p>
+</aside>
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;inet4_address&quot;: &quot;172.19.0.1/30&quot;,
+      &quot;inet6_address&quot;: &quot;fdfe:dcba:9876::1/126&quot;,
+      &quot;inet4_route_address&quot;: [
+        &quot;0.0.0.0/1&quot;,
+        &quot;128.0.0.0/1&quot;
+      ],
+      &quot;inet6_route_address&quot;: [
+        &quot;::/1&quot;,
+        &quot;8000::/1&quot;
+      ],
+      &quot;inet4_route_exclude_address&quot;: [
+        &quot;192.168.0.0/16&quot;
+      ],
+      &quot;inet6_route_exclude_address&quot;: [
+        &quot;fc00::/7&quot;
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [
+        &quot;172.19.0.1/30&quot;,
+        &quot;fdfe:dcba:9876::1/126&quot;
+      ],
+      &quot;route_address&quot;: [
+        &quot;0.0.0.0/1&quot;,
+        &quot;128.0.0.0/1&quot;,
+        &quot;::/1&quot;,
+        &quot;8000::/1&quot;
+      ],
+      &quot;route_exclude_address&quot;: [
+        &quot;192.168.0.0/16&quot;,
+        &quot;fc00::/7&quot;
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="195">1.9.5</h2>
+<h3 id="bundle-identifier-updates-in-apple-platform-clients">تحديثات Bundle Identifier في عملاء منصات Apple</h3>
+<p>بسبب مشكلات في حساب مطوّر Apple القديم الخاص بنا،
+لم يكن أمامنا سوى تغيير معرّفات الحزم (Bundle Identifiers) لإعادة إدراج تطبيقات sing-box،
+ما يعني أن البيانات لن تُورَث تلقائيًا.</p>
+<p>على iOS، يجب عليك نسخ بياناتك القديمة احتياطيًا بنفسك (إن كان لا يزال بإمكانك الوصول إليها)؛<br />
+وعلى tvOS، يجب عليك إعادة استيراد ملفات التعريف من iPhone أو iPad أو إنشاؤها يدويًا؛<br />
+وعلى macOS، يمكنك ترحيل مجلد البيانات باستخدام الأمر التالي:</p>
+<pre><code class="language-bash">cd ~/Library/Group\ Containers &amp;&amp; \ 
+  mv group.io.nekohasekai.sfa group.io.nekohasekai.sfavt
+</code></pre>
+<h2 id="190">1.9.0</h2>
+<h3 id="domain_suffix-behavior-update">تحديث سلوك <code>domain_suffix</code></h3>
+<p>قبل sing-box 1.9.0، كان <code>domain_suffix</code> يطابق اللواحق الحرفية.</p>
+<p>يعدّل sing-box 1.9.0 سلوك <code>domain_suffix</code>: إذا كانت قيمة القاعدة تبدأ بـ <code>.</code>،
+فلا يتغير السلوك، وإلا فإنه يطابق <code>(domain|.+\.domain)</code> بدلًا من ذلك.</p>
+<h3 id="process_path-format-update-on-windows">تحديث تنسيق <code>process_path</code> على Windows</h3>
+<p>قاعدة <code>process_path</code> في sing-box موروثة من Clash،
+وتستخدم الشيفرة الأصلية تنسيق المسار المحلي للنظام (مثل <code>\Device\HarddiskVolume1\folder\program.exe</code>)،
+لكن عندما يحتوي الجهاز على عدة أقراص، لا يكون الرقم التسلسلي لـ HarddiskVolume ثابتًا.</p>
+<p>يجعل sing-box 1.9.0 الدالة QueryFullProcessImageNameW تُخرج مسار Win32 (مثل <code>C:\folder\program.exe</code>)،
+وهو ما سيُخِلّ بحالات استخدام <code>process_path</code> الحالية على Windows.</p>
+<h2 id="180">1.8.0</h2>
+<h3 id="migrate-cache-file-from-clash-api-to-independent-options">ترحيل ملف التخزين المؤقت من Clash API إلى خيارات مستقلة</h3>
+<aside data-type="info" data-title="المراجع">
+<p><a href="/ar/docs/configuration/experimental/clash-api/">Clash API</a> / 
+<a href="/ar/docs/configuration/experimental/cache-file/">ملف التخزين المؤقت</a></p>
+</aside>
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;clash_api&quot;: {
+      &quot;cache_file&quot;: &quot;cache.db&quot;, // القيمة الافتراضية
+      &quot;cahce_id&quot;: &quot;my_profile2&quot;,
+      &quot;store_mode&quot;: true,
+      &quot;store_selected&quot;: true,
+      &quot;store_fakeip&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;experimental&quot;  : {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;path&quot;: &quot;cache.db&quot;, // القيمة الافتراضية
+      &quot;cache_id&quot;: &quot;my_profile2&quot;,
+      &quot;store_fakeip&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-geoip-to-rule-sets">ترحيل GeoIP إلى مجموعات القواعد</h3>
+<aside data-type="info" data-title="المراجع">
+<p><a href="/ar/docs/configuration/route/geoip/">GeoIP</a> / 
+<a href="/ar/docs/configuration/route/">التوجيه</a> / 
+<a href="/ar/docs/configuration/route/rule/">قاعدة التوجيه</a> / 
+<a href="/ar/docs/configuration/dns/rule/">قاعدة DNS</a> / 
+<a href="/ar/docs/configuration/rule-set/">مجموعة القواعد</a></p>
+</aside>
+<aside data-type="idea" data-title="">
+<p>يمكن أن تساعدك أوامر <code>sing-box geoip</code> في تحويل GeoIP المخصص إلى مجموعات قواعد.</p>
+</aside>
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;geoip&quot;: &quot;private&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;geoip&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;source_geoip&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ],
+    &quot;geoip&quot;: {
+      &quot;download_detour&quot;: &quot;proxy&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;ip_is_private&quot;: true,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;rule_set&quot;: &quot;geoip-us&quot;,
+        &quot;rule_set_ipcidr_match_source&quot;: true,
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ],
+    &quot;rule_set&quot;: [
+      {
+        &quot;tag&quot;: &quot;geoip-cn&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;geoip-us&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-us.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      }
+    ]
+  },
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true // مطلوب لحفظ ذاكرة التخزين المؤقت لمجموعات القواعد
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-geosite-to-rule-sets">ترحيل Geosite إلى مجموعات القواعد</h3>
+<aside data-type="info" data-title="المراجع">
+<p><a href="/ar/docs/configuration/route/geosite/">Geosite</a> / 
+<a href="/ar/docs/configuration/route/">التوجيه</a> / 
+<a href="/ar/docs/configuration/route/rule/">قاعدة التوجيه</a> / 
+<a href="/ar/docs/configuration/dns/rule/">قاعدة DNS</a> / 
+<a href="/ar/docs/configuration/rule-set/">مجموعة القواعد</a></p>
+</aside>
+<aside data-type="idea" data-title="">
+<p>يمكن أن تساعدك أوامر <code>sing-box geosite</code> في تحويل Geosite المخصص إلى مجموعات قواعد.</p>
+</aside>
+<section>
+<section data-tab="مُهمَل">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;geosite&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;geosite&quot;: {
+      &quot;download_detour&quot;: &quot;proxy&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="جديد">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;rule_set&quot;: &quot;geosite-cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;rule_set&quot;: [
+      {
+        &quot;tag&quot;: &quot;geosite-cn&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      }
+    ]
+  },
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true // مطلوب لحفظ ذاكرة التخزين المؤقت لمجموعات القواعد
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ar","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"الترحيل","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"migration","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ar","slug":["migration"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ar","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ar","dir":"rtl","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"الترحيل · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ar/docs/migration/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,153 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1854,<aside data-type="info" data-title="sing-box 1.15.0부터"></aside>
+<p><code>masque-client</code> 엔드포인트는 HTTP를 통한 IP 프록시(<a href="https://datatracker.ietf.org/doc/html/rfc9484">RFC 9484</a>, CONNECT-IP) 클라이언트입니다.</p>
+<h2 id="구조">구조</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;masque-client&quot;,
+  &quot;tag&quot;: &quot;masque-client&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 443,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;protocol&quot;: &quot;connect-ip&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;version&quot;: 0,
+  &quot;disable_version_fallback&quot;: false,
+  &quot;http2_connect_mode&quot;: &quot;extended&quot;,
+  &quot;capsule_include_context_id&quot;: true,
+  &quot;tls&quot;: {},
+  &quot;address&quot;: [],
+  &quot;advertise_routes&quot;: [],
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1280,
+  &quot;on_demand&quot;: false,
+
+  ... // HTTP2 필드 / QUIC 필드
+  ... // UDP NAT 필드
+  ... // 다이얼 필드
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>내용이 하나뿐인 경우 JSON 배열 []을 생략할 수 있습니다.</p>
+</aside>
+<h2 id="필드">필드</h2>
+<h3 id="server">server</h3>
+<p><strong>필수</strong></p>
+<p>서버 주소입니다.</p>
+<h3 id="server_port">server_port</h3>
+<p><strong>필수</strong></p>
+<p>서버 포트입니다.</p>
+<h3 id="username">username</h3>
+<p>Basic 인증 사용자 이름입니다.</p>
+<h3 id="password">password</h3>
+<p>Basic 인증 암호입니다.</p>
+<h3 id="protocol">protocol</h3>
+<p>HTTP/1.1 <code>Upgrade</code> 헤더 또는 HTTP/2 및 HTTP/3 Extended CONNECT의 <code>:protocol</code> 의사 헤더로 전송되는 프로토콜 토큰입니다.</p>
+<p>기본값은 <code>connect-ip</code>입니다.</p>
+<h3 id="path">path</h3>
+<p>IP 프록시 리소스의 URI 템플릿 경로이며, <code>target</code> 및 <code>ipproto</code> 변수를 포함할 수 있습니다.</p>
+<p>기본적으로 <code>/.well-known/masque/ip/{target}/{ipproto}/</code>가 사용됩니다.</p>
+<h3 id="headers">headers</h3>
+<p>HTTP 요청의 추가 헤더입니다.</p>
+<h3 id="version">version</h3>
+<p>HTTP 버전입니다.</p>
+<p>사용 가능한 값: <code>1</code>, <code>2</code>, <code>3</code></p>
+<p>기본적으로 <code>3</code>이 사용됩니다.</p>
+<p><code>2</code>인 경우 <a href="#quic-%ED%95%84%EB%93%9C">QUIC 필드</a>가 <a href="#http2-%ED%95%84%EB%93%9C">HTTP2 필드</a>로 대체됩니다.</p>
+<h3 id="disable_version_fallback">disable_version_fallback</h3>
+<p>하위 HTTP 버전으로의 자동 폴백을 비활성화합니다.</p>
+<h3 id="http2_connect_mode">http2_connect_mode</h3>
+<p>HTTP/3에서의 폴백을 포함하여 HTTP/2의 CONNECT 요청 형식을 선택합니다.</p>
+<ul>
+<li><code>extended</code>(기본값)는 <a href="#protocol">protocol</a>과 <a href="#path">path</a>를 사용하는 Extended CONNECT를 사용합니다.</li>
+<li><code>plain</code>은 호스트와 포트로 일반 CONNECT 요청을 전송합니다. <code>:protocol</code>, <code>:scheme</code>, <code>:path</code>를 생략하며 <code>Capsule-Protocol</code> 헤더를 추가하지 않습니다.
+서버에 필요한 헤더는 <a href="#headers">headers</a>를 사용하여 지정하십시오.</li>
+</ul>
+<h3 id="capsule_include_context_id">capsule_include_context_id</h3>
+<p>DATAGRAM 캡슐의 각 IP 패킷 앞에 Context ID 0을 포함합니다. 기본적으로 활성화되어 있습니다.</p>
+<p>DATAGRAM 캡슐로 원시 IP 패킷을 주고받는 서버에서는 이 옵션을 비활성화하십시오.
+기본 HTTP/3 데이터그램에는 항상 Context ID가 포함됩니다.</p>
+<h3 id="tls">tls</h3>
+<p>TLS 구성입니다. <a href="/ko/docs/configuration/shared/tls/#%EC%95%84%EC%9B%83%EB%B0%94%EC%9A%B4%EB%93%9C">TLS</a>를 참조하십시오.</p>
+<p>HTTP/3에서는 필수입니다.</p>
+<h3 id="address">address</h3>
+<p>CIDR 표기법의 정적 로컬 터널 주소입니다(예: <code>192.0.2.2/32</code>, <code>2001:db8::2/128</code>).</p>
+<p>비어 있으면 클라이언트가 서버에 주소를 요청합니다.
+구성하면 클라이언트는 모든 연결에서 이 주소를 사용하며 서버의 주소 할당을 무시합니다.
+클라이언트는 <a href="#advertise_routes">advertise_routes</a> 외에 이 접두사로 향하는 패킷도 수락합니다.</p>
+<h3 id="advertise_routes">advertise_routes</h3>
+<p>서버에 알릴 IP 접두사 목록입니다.</p>
+<p>서버는 이 접두사에 대한 트래픽을 이 엔드포인트로 라우팅하며, 해당 트래픽은 인바운드 트래픽으로 처리됩니다.</p>
+<h3 id="system">system</h3>
+<p>시스템 인터페이스를 사용합니다.</p>
+<p>권한이 필요하며 기존 시스템 인터페이스와 충돌하지 않아야 합니다.</p>
+<p>비활성화하면 sing-box는 내부 네트워크 스택을 사용합니다.</p>
+<h3 id="name">name</h3>
+<p>시스템 인터페이스의 사용자 지정 인터페이스 이름입니다.</p>
+<p>기본적으로 자동 생성된 <code>masque</code> 인터페이스 이름이 사용됩니다.</p>
+<h3 id="mtu">mtu</h3>
+<p>터널 MTU입니다.</p>
+<p>기본적으로 <code>1280</code>이 사용됩니다.</p>
+<h3 id="on_demand">on_demand</h3>
+<p>필요할 때 엔드포인트의 연결 해제를 허용합니다.</p>
+<h2 id="http2-필드">HTTP2 필드</h2>
+<p><code>version</code>이 <code>2</code>인 경우입니다.</p>
+<p>자세한 내용은 <a href="/ko/docs/configuration/shared/http2/">HTTP2 필드</a>를 참조하십시오.</p>
+<h2 id="quic-필드">QUIC 필드</h2>
+<p><code>version</code>이 <code>3</code>(기본값)인 경우입니다.</p>
+<p>자세한 내용은 <a href="/ko/docs/configuration/shared/quic/">QUIC 필드</a>를 참조하십시오.</p>
+<h2 id="udp-nat-필드">UDP NAT 필드</h2>
+<p>자세한 내용은 <a href="/ko/docs/configuration/shared/udp-nat/">UDP NAT 필드</a>를 참조하십시오.</p>
+<h2 id="다이얼-필드">다이얼 필드</h2>
+<p>자세한 내용은 <a href="/ko/docs/configuration/shared/dial/">다이얼 필드</a>를 참조하십시오.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ko","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"MASQUE 클라이언트","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/masque-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ko","slug":["configuration","endpoint","masque-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ko","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"MASQUE 클라이언트 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ko/docs/configuration/endpoint/masque-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

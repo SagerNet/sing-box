@@ -1,0 +1,231 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/dial","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"uk","slug":["configuration","shared","dial"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"uk","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","uk","docs","configuration","shared","dial",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"uk","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T3297,<aside data-type="info" data-title="Зміни в sing-box 1.14.0">
+<ul>
+<li>⚠️ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⚠️ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Зміни в sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#disable_tcp_keep_alive">disable_tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive">tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive_interval">tcp_keep_alive_interval</a></li>
+<li>➕ <a href="#bind_address_no_port">bind_address_no_port</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Зміни в sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⏳ <a href="#domain_strategy">domain_strategy</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Зміни в sing-box 1.11.0">
+<ul>
+<li>➕ <a href="#network_strategy">network_strategy</a></li>
+<li>⚠️ <a href="#fallback_delay">fallback_delay</a></li>
+<li>⚠️ <a href="#network_type">network_type</a></li>
+<li>⚠️ <a href="#fallback_network_type">fallback_network_type</a></li>
+</ul>
+</aside>
+<h3 id="structure">Структура</h3>
+<pre><code class="language-json">{
+  &quot;detour&quot;: &quot;&quot;,
+  &quot;bind_interface&quot;: &quot;&quot;,
+  &quot;inet4_bind_address&quot;: &quot;&quot;,
+  &quot;inet6_bind_address&quot;: &quot;&quot;,
+  &quot;bind_address_no_port&quot;: false,
+  &quot;routing_mark&quot;: 0,
+  &quot;reuse_addr&quot;: false,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;connect_timeout&quot;: &quot;&quot;,
+  &quot;tcp_fast_open&quot;: false,
+  &quot;tcp_multi_path&quot;: false,
+  &quot;disable_tcp_keep_alive&quot;: false,
+  &quot;tcp_keep_alive&quot;: &quot;&quot;,
+  &quot;tcp_keep_alive_interval&quot;: &quot;&quot;,
+  &quot;udp_fragment&quot;: false,
+
+  &quot;domain_resolver&quot;: &quot;&quot;, // або {}
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;network_type&quot;: [],
+  &quot;fallback_network_type&quot;: [],
+  &quot;fallback_delay&quot;: &quot;&quot;,
+
+  // Застаріло
+  
+  &quot;domain_strategy&quot;: &quot;&quot;
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Якщо вміст складається лише з одного елемента, JSON-масив [] можна не вказувати</p>
+</aside>
+<h3 id="fields">Поля</h3>
+<h4 id="detour">detour</h4>
+<p>Тег вищого вихідного.</p>
+<p>Якщо задано, усі інші поля ігноруються.</p>
+<h4 id="bind_interface">bind_interface</h4>
+<p>Мережевий інтерфейс для привʼязки.</p>
+<h4 id="inet4_bind_address">inet4_bind_address</h4>
+<p>IPv4-адреса для привʼязки.</p>
+<h4 id="inet6_bind_address">inet6_bind_address</h4>
+<p>IPv6-адреса для привʼязки.</p>
+<h4 id="bind_address_no_port">bind_address_no_port</h4>
+<aside data-type="info" data-title="">
+<p>Підтримується лише в Linux.</p>
+</aside>
+<p>Не резервувати порт під час привʼязки до адреси джерела.</p>
+<p>Це дає змогу повторно використовувати той самий порт джерела для кількох підключень, якщо повний кортеж із чотирьох елементів (IP джерела, порт джерела, IP призначення, порт призначення) залишається унікальним.</p>
+<h4 id="routing_mark">routing_mark</h4>
+<aside data-type="info" data-title="">
+<p>Підтримується лише в Linux.</p>
+</aside>
+<p>Задати мітку маршрутизації netfilter.</p>
+<p>Підтримуються цілі числа (наприклад, <code>1234</code>) і шістнадцяткові рядки (наприклад, <code>&quot;0x1234&quot;</code>).</p>
+<h4 id="reuse_addr">reuse_addr</h4>
+<p>Повторно використовувати адресу прослуховувача.</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="">
+<p>Підтримується лише в Linux.</p>
+</aside>
+<p>Задати мережевий простір імен: імʼя або шлях.</p>
+<p>Починаючи з sing-box 1.14.0, також можна використовувати тег <a href="/uk/docs/configuration/network-namespace/">мережевого простору імен</a>.
+Посилатися на мережевий простір імен <code>unshare</code> не рекомендується.</p>
+<h4 id="connect_timeout">connect_timeout</h4>
+<p>Тайм-аут підключення у форматі Duration мови Go.</p>
+<p>Рядок тривалості — це послідовність десяткових чисел (можливо, зі знаком),
+кожне з яких може мати дробову частину й суфікс одиниці,
+наприклад «300ms», «-1.5h» або «2h45m».
+Допустимі одиниці часу: «ns», «us» (або «µs»), «ms», «s», «m», «h».</p>
+<h4 id="tcp_fast_open">tcp_fast_open</h4>
+<p>Увімкнути TCP Fast Open.</p>
+<h4 id="tcp_multi_path">tcp_multi_path</h4>
+<aside data-type="warn" data-title="">
+<p>Потрібен Go 1.21.</p>
+</aside>
+<p>Увімкнути TCP Multi Path.</p>
+<h4 id="disable_tcp_keep_alive">disable_tcp_keep_alive</h4>
+<p>Вимкнути TCP keep alive.</p>
+<h4 id="tcp_keep_alive">tcp_keep_alive</h4>
+<aside data-type="info" data-title="">
+<p>Стандартне значення змінено з <code>10m</code> на <code>5m</code>.</p>
+</aside>
+<p>Початковий період TCP keep alive.</p>
+<p>За замовчуванням використовується <code>5m</code>.</p>
+<h4 id="tcp_keep_alive_interval">tcp_keep_alive_interval</h4>
+<p>Інтервал TCP keep alive.</p>
+<p>За замовчуванням використовується <code>75s</code>.</p>
+<h4 id="udp_fragment">udp_fragment</h4>
+<p>Увімкнути фрагментацію UDP.</p>
+<h4 id="domain_resolver">domain_resolver</h4>
+<aside data-type="warn" data-title="">
+<p>Елементи правил DNS <code>outbound</code> застаріли й будуть видалені в sing-box 1.14.0, тому починаючи з sing-box 1.14.0 цей параметр буде обовʼязковим для вихідних/кінцевих точок, що використовують доменне імʼя в адресі сервера.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p><code>domain_resolver</code> або <code>route.default_domain_resolver</code> необовʼязкові, якщо налаштовано лише один DNS-сервер.</p>
+</aside>
+<p>Задати резолвер доменів для розвʼязання доменних імен.</p>
+<p>Цей параметр використовує той самий формат, що й <a href="/uk/docs/configuration/dns/rule_action/#route">дія правила DNS route</a>, але без поля <code>action</code>.</p>
+<p>Якщо задати цьому параметру рядок, це еквівалентно заданню <code>server</code> у цьому параметрі.</p>
+<table>
+<thead>
+<tr><th>Вихідні/кінцеві точки</th><th>Домени, яких це стосується</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>Домен у запиті</td></tr>
+<tr><td>інші</td><td>Домен в адресі сервера, домен запиту конфігурації ECH</td></tr>
+</tbody>
+</table>
+<h4 id="network_strategy">network_strategy</h4>
+<aside data-type="info" data-title="">
+<p>Підтримується лише в графічних клієнтах для Android і платформ Apple з увімкненим <code>auto_detect_interface</code>.</p>
+</aside>
+<p>Стратегія вибору мережевих інтерфейсів.</p>
+<p>Доступні значення:</p>
+<ul>
+<li><code>default</code> (за замовчуванням): послідовно підключатися до стандартної мережі або до мереж, вказаних у <code>network_type</code>.</li>
+<li><code>hybrid</code>: одночасно підключатися до всіх мереж або до мереж, вказаних у <code>network_type</code>.</li>
+<li><code>fallback</code>: одночасно підключатися до стандартної мережі або до пріоритетних мереж, вказаних у <code>network_type</code>, а в разі їхньої недоступності чи тайм-ауту пробувати резервні мережі.</li>
+</ul>
+<p>У режимі fallback у разі збою або тайм-ауту пріоритетних інтерфейсів
+вмикається 15-секундний стан швидкого переходу на резерв (одночасне підключення до всіх пріоритетних і резервних мереж),
+з якого виконується негайний вихід після відновлення пріоритетних мереж.</p>
+<p>Конфліктує з <code>bind_interface</code>, <code>inet4_bind_address</code> і <code>inet6_bind_address</code>.</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p>Підтримується лише в графічних клієнтах для Android і платформ Apple з увімкненим <code>auto_detect_interface</code>.</p>
+</aside>
+<p>Типи мереж, що використовуються за мережевої стратегії <code>default</code> або <code>hybrid</code>, або
+пріоритетні типи мереж за мережевої стратегії <code>fallback</code>.</p>
+<p>Доступні значення: <code>wifi</code>, <code>cellular</code>, <code>ethernet</code>, <code>other</code>.</p>
+<p>За замовчуванням використовується стандартна мережа пристрою.</p>
+<h4 id="fallback_network_type">fallback_network_type</h4>
+<aside data-type="info" data-title="">
+<p>Підтримується лише в графічних клієнтах для Android і платформ Apple з увімкненим <code>auto_detect_interface</code>.</p>
+</aside>
+<p>Резервні типи мереж у разі недоступності або тайм-ауту пріоритетних мереж за мережевої стратегії <code>fallback</code>.</p>
+<p>За замовчуванням використовуються всі мережі, крім пріоритетних.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<aside data-type="info" data-title="">
+<p>Підтримується лише в графічних клієнтах для Android і платформ Apple з увімкненим <code>auto_detect_interface</code>.</p>
+</aside>
+<p>Час очікування перед створенням підключення RFC 6555 Fast Fallback.</p>
+<p>Для <code>domain_strategy</code> — час очікування успішного підключення, після якого
+вважається, що IPv4/IPv6 налаштовано неправильно, і виконується перехід на адреси іншого типу.</p>
+<p>Для <code>network_strategy</code> — час очікування успішного підключення, після якого виконується перехід
+на інші інтерфейси.</p>
+<p>Діє, лише якщо задано <code>domain_strategy</code> або <code>network_strategy</code>.</p>
+<p>За замовчуванням використовується <code>300ms</code>.</p>
+<h4 id="domain_strategy">domain_strategy</h4>
+<aside data-type="error" data-title="Застаріло в sing-box 1.12.0">
+<p><code>domain_strategy</code> застарів і буде видалений у sing-box 1.14.0, див. розділ <a href="/uk/docs/migration/#migrate-outbound-domain-strategy-option-to-domain-resolver">Міграція</a>.</p>
+</aside>
+<p>Доступні значення: <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>.</p>
+<p>Якщо задано, запитане доменне імʼя розвʼязується в IP перед підключенням.</p>
+<table>
+<thead>
+<tr><th>Вихідне</th><th>Домени, яких це стосується</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>Домен у запиті</td></tr>
+<tr><td>інші</td><td>Домен в адресі сервера</td></tr>
+</tbody>
+</table>
+14:["$","$L23",null,{"lang":"uk","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Поля підключення","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Поля підключення · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/uk/docs/configuration/shared/dial/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

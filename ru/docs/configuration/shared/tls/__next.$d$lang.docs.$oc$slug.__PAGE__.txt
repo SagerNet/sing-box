@@ -1,0 +1,630 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T8e18,<aside data-type="info" data-title="Изменения в sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#certificate_sha256">certificate_sha256</a></li>
+<li>➕ <a href="#client_certificate_sha256">client_certificate_sha256</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Изменения в sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#certificate_provider">certificate_provider</a></li>
+<li>➕ <a href="#handshake_timeout">handshake_timeout</a></li>
+<li>➕ <a href="#spoof">spoof</a></li>
+<li>➕ <a href="#spoof_method">spoof_method</a></li>
+<li>➕ <a href="#engine">engine</a></li>
+<li>⏳ <a href="#acme-fields">acme</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Изменения в sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#kernel_tx">kernel_tx</a></li>
+<li>➕ <a href="#kernel_rx">kernel_rx</a></li>
+<li>➕ <a href="#curve_preferences">curve_preferences</a></li>
+<li>➕ <a href="#certificate_public_key_sha256">certificate_public_key_sha256</a></li>
+<li>➕ <a href="#client_certificate">client_certificate</a></li>
+<li>➕ <a href="#client_certificate_path">client_certificate_path</a></li>
+<li>➕ <a href="#client_key">client_key</a></li>
+<li>➕ <a href="#client_key_path">client_key_path</a></li>
+<li>➕ <a href="#client_authentication">client_authentication</a></li>
+<li>➕ <a href="#client_certificate_public_key_sha256">client_certificate_public_key_sha256</a></li>
+<li>➕ <a href="#query_server_name">ech.query_server_name</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Изменения в sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#fragment">fragment</a></li>
+<li>➕ <a href="#fragment_fallback_delay">fragment_fallback_delay</a></li>
+<li>➕ <a href="#record_fragment">record_fragment</a></li>
+<li>⏳ <a href="#pq_signature_schemes_enabled">ech.pq_signature_schemes_enabled</a></li>
+<li>⏳ <a href="#dynamic_record_sizing_disabled">ech.dynamic_record_sizing_disabled</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Изменения в sing-box 1.10.0">
+<ul>
+<li>⚠️ <a href="#utls">utls</a></li>
+</ul>
+</aside>
+<h3 id="inbound">Входящие</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;client_authentication&quot;: &quot;&quot;,
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: [],
+  &quot;client_certificate_sha256&quot;: [],
+  &quot;client_certificate_public_key_sha256&quot;: [],
+  &quot;key&quot;: [],
+  &quot;key_path&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;certificate_provider&quot;: &quot;&quot;,
+
+  // Устарело
+
+  &quot;acme&quot;: {
+    &quot;domain&quot;: [],
+    &quot;data_directory&quot;: &quot;&quot;,
+    &quot;default_server_name&quot;: &quot;&quot;,
+    &quot;email&quot;: &quot;&quot;,
+    &quot;provider&quot;: &quot;&quot;,
+    &quot;disable_http_challenge&quot;: false,
+    &quot;disable_tls_alpn_challenge&quot;: false,
+    &quot;alternative_http_port&quot;: 0,
+    &quot;alternative_tls_port&quot;: 0,
+    &quot;external_account&quot;: {
+      &quot;key_id&quot;: &quot;&quot;,
+      &quot;mac_key&quot;: &quot;&quot;
+    },
+    &quot;dns01_challenge&quot;: {}
+  },
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;key&quot;: [],
+    &quot;key_path&quot;: &quot;&quot;,
+
+    // Устарело
+    
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;handshake&quot;: {
+      &quot;server&quot;: &quot;google.com&quot;,
+      &quot;server_port&quot;: 443,
+
+      ... // Поля подключения
+    },
+    &quot;private_key&quot;: &quot;UuMBgl7MXTPx9inmQp2UC7Jcnwc6XYbwDNebonM-FCc&quot;,
+    &quot;short_id&quot;: [
+      &quot;0123456789abcdef&quot;
+    ],
+    &quot;max_time_difference&quot;: &quot;1m&quot;
+  }
+}
+</code></pre>
+<h3 id="outbound">Исходящие</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;engine&quot;: &quot;&quot;,
+  &quot;disable_sni&quot;: false,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;insecure&quot;: false,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: &quot;&quot;,
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;certificate_sha256&quot;: [],
+  &quot;certificate_public_key_sha256&quot;: [],
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;client_key&quot;: [],
+  &quot;client_key_path&quot;: &quot;&quot;,
+  &quot;fragment&quot;: false,
+  &quot;fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;record_fragment&quot;: false,
+  &quot;spoof&quot;: &quot;&quot;,
+  &quot;spoof_method&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;config&quot;: [],
+    &quot;config_path&quot;: &quot;&quot;,
+    &quot;query_server_name&quot;: &quot;&quot;,
+
+    // Устарело
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;utls&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;fingerprint&quot;: &quot;&quot;
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;public_key&quot;: &quot;jNXHt1yRo0vDuchQlIP6Z0ZvjT3KtzVI-T4E7RoLJS0&quot;,
+    &quot;short_id&quot;: &quot;0123456789abcdef&quot;
+  }
+}
+</code></pre>
+<p>Значения версии TLS:</p>
+<ul>
+<li><code>1.0</code></li>
+<li><code>1.1</code></li>
+<li><code>1.2</code></li>
+<li><code>1.3</code></li>
+</ul>
+<p>Значения наборов шифров:</p>
+<ul>
+<li><code>TLS_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p>Если содержимое состоит только из одного элемента, JSON-массив [] можно не указывать</p>
+</aside>
+<h3 id="fields">Поля</h3>
+<h4 id="enabled">enabled</h4>
+<p>Включить TLS.</p>
+<h4 id="engine">engine</h4>
+<aside data-type="info" data-title="Начиная с sing-box 1.14.0"></aside>
+<p><strong>Только для клиента</strong></p>
+<p>Используемый движок TLS.</p>
+<p>Значения:</p>
+<ul>
+<li><code>go</code> (по умолчанию)</li>
+<li><code>apple</code></li>
+<li><code>windows</code></li>
+</ul>
+<p>Поддерживаемые поля:</p>
+<ul>
+<li><code>server_name</code></li>
+<li><code>insecure</code></li>
+<li><code>alpn</code></li>
+<li><code>min_version</code></li>
+<li><code>max_version</code></li>
+<li><code>certificate</code> / <code>certificate_path</code></li>
+<li><code>certificate_sha256</code></li>
+<li><code>certificate_public_key_sha256</code></li>
+<li><code>handshake_timeout</code></li>
+</ul>
+<p>Неподдерживаемые поля:</p>
+<ul>
+<li><code>disable_sni</code></li>
+<li><code>cipher_suites</code></li>
+<li><code>curve_preferences</code></li>
+<li><code>client_certificate</code> / <code>client_certificate_path</code> / <code>client_key</code> / <code>client_key_path</code></li>
+<li><code>fragment</code> / <code>record_fragment</code></li>
+<li><code>kernel_tx</code> / <code>kernel_rx</code></li>
+<li><code>ech</code></li>
+<li><code>utls</code></li>
+<li><code>reality</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p><code>windows</code> использует Schannel через SSPI. Доступно только в Windows сборки 17763 или новее (Windows 10 версии 1809, Windows Server 2019 или новее).</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>TLS 1.3 согласуется только в Windows 11 или Windows Server 2022 и новее.</p>
+</aside>
+<p>Диапазон версий по умолчанию — от TLS 1.2 до TLS 1.3, как у движка <code>go</code>.</p>
+<h4 id="disable_sni">disable_sni</h4>
+<p><strong>Только для клиента</strong></p>
+<p>Не отправлять имя сервера в ClientHello.</p>
+<h4 id="server_name">server_name</h4>
+<p>Используется для проверки имени хоста в полученных сертификатах, если не задан insecure.</p>
+<p>Оно также включается в рукопожатие клиента для поддержки виртуального хостинга, если это не IP-адрес.</p>
+<h4 id="insecure">insecure</h4>
+<p><strong>Только для клиента</strong></p>
+<p>Принимать любой сертификат сервера.</p>
+<h4 id="alpn">alpn</h4>
+<p>Список поддерживаемых протоколов прикладного уровня в порядке предпочтения.</p>
+<p>Если обе стороны поддерживают ALPN, выбранный протокол будет одним из этого списка, а при отсутствии
+протокола, поддерживаемого обеими сторонами, подключение завершится ошибкой.</p>
+<p>См. <a href="https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation">Application-Layer Protocol Negotiation</a>.</p>
+<h4 id="min_version">min_version</h4>
+<p>Минимальная допустимая версия TLS.</p>
+<p>По умолчанию используется TLS 1.2.</p>
+<h4 id="max_version">max_version</h4>
+<p>Максимальная допустимая версия TLS.</p>
+<p>По умолчанию максимальной версией сейчас является TLS 1.3.</p>
+<h4 id="cipher_suites">cipher_suites</h4>
+<p>Список включенных наборов шифров TLS 1.0–1.2. Порядок в списке игнорируется.
+Обратите внимание, что наборы шифров TLS 1.3 не настраиваются.</p>
+<p>Если не задано, используется безопасный список по умолчанию. Наборы шифров по умолчанию могут со временем меняться.</p>
+<h4 id="curve_preferences">curve_preferences</h4>
+<p>Набор поддерживаемых механизмов обмена ключами. Порядок в списке игнорируется, а механизмы обмена ключами выбираются
+из этого списка согласно внутреннему порядку предпочтения Go.</p>
+<p>Доступные значения (они же — список по умолчанию):</p>
+<ul>
+<li><code>P256</code></li>
+<li><code>P384</code></li>
+<li><code>P521</code></li>
+<li><code>X25519</code></li>
+<li><code>X25519MLKEM768</code></li>
+</ul>
+<h4 id="certificate">certificate</h4>
+<p>Массив строк цепочки сертификатов сервера в формате PEM.</p>
+<h4 id="certificate_path">certificate_path</h4>
+<aside data-type="info" data-title="">
+<p>Автоматически перезагружается при изменении файла.</p>
+</aside>
+<p>Путь к цепочке сертификатов сервера в формате PEM.</p>
+<h4 id="certificate_sha256">certificate_sha256</h4>
+<aside data-type="info" data-title="Начиная с sing-box 1.15.0"></aside>
+<p><strong>Только для клиента</strong></p>
+<p>Список хешей SHA-256 сертификатов сервера в формате base64.</p>
+<p>Хеш вычисляется по всему сертификату в кодировке DER. Чтобы закрепить только открытый ключ, используйте <code>certificate_public_key_sha256</code>.</p>
+<p>Чтобы получить хеш SHA-256 сертификата, используйте следующие команды:</p>
+<pre><code class="language-bash"># Для файла сертификата
+openssl x509 -in certificate.pem -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# Для сертификата с удаленного сервера
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="certificate_public_key_sha256">certificate_public_key_sha256</h4>
+<p><strong>Только для клиента</strong></p>
+<p>Список хешей SHA-256 открытых ключей сертификатов сервера в формате base64.</p>
+<p>Чтобы получить хеш SHA-256 открытого ключа сертификата, используйте следующие команды:</p>
+<pre><code class="language-bash"># Для файла сертификата
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# Для сертификата с удаленного сервера
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="client_certificate">client_certificate</h4>
+<p><strong>Только для клиента</strong></p>
+<p>Массив строк цепочки сертификатов клиента в формате PEM.</p>
+<h4 id="client_certificate_path">client_certificate_path</h4>
+<p><strong>Только для клиента</strong></p>
+<p>Путь к цепочке сертификатов клиента в формате PEM.</p>
+<h4 id="client_key">client_key</h4>
+<p><strong>Только для клиента</strong></p>
+<p>Массив строк закрытого ключа клиента в формате PEM.</p>
+<h4 id="client_key_path">client_key_path</h4>
+<p><strong>Только для клиента</strong></p>
+<p>Путь к закрытому ключу клиента в формате PEM.</p>
+<h4 id="key">key</h4>
+<p><strong>Только для сервера</strong></p>
+<p>Массив строк закрытого ключа сервера в формате PEM.</p>
+<h4 id="key_path">key_path</h4>
+<p><strong>Только для сервера</strong></p>
+<aside data-type="info" data-title="">
+<p>Автоматически перезагружается при изменении файла.</p>
+</aside>
+<p>Путь к закрытому ключу сервера в формате PEM.</p>
+<h4 id="client_authentication">client_authentication</h4>
+<p><strong>Только для сервера</strong></p>
+<p>Используемый тип аутентификации клиента.</p>
+<p>Доступные значения:</p>
+<ul>
+<li><code>no</code> (по умолчанию)</li>
+<li><code>request</code></li>
+<li><code>require-any</code></li>
+<li><code>verify-if-given</code></li>
+<li><code>require-and-verify</code></li>
+</ul>
+<p>Если этот параметр имеет значение <code>verify-if-given</code> или <code>require-and-verify</code>, требуется один из параметров
+<code>client_certificate</code>, <code>client_certificate_path</code>, <code>client_certificate_sha256</code> или <code>client_certificate_public_key_sha256</code>.</p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p><strong>Только для сервера</strong></p>
+<p>Массив строк цепочки сертификатов клиента в формате PEM.</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p><strong>Только для сервера</strong></p>
+<aside data-type="info" data-title="">
+<p>Автоматически перезагружается при изменении файла.</p>
+</aside>
+<p>Список путей к цепочкам сертификатов клиента в формате PEM.</p>
+<h4 id="client_certificate_sha256">client_certificate_sha256</h4>
+<aside data-type="info" data-title="Начиная с sing-box 1.15.0"></aside>
+<p><strong>Только для сервера</strong></p>
+<p>Список хешей SHA-256 сертификатов клиента в формате base64.</p>
+<p>Хеш вычисляется по всему сертификату в кодировке DER, см. <a href="#certificate_sha256">certificate_sha256</a>.</p>
+<h4 id="client_certificate_public_key_sha256">client_certificate_public_key_sha256</h4>
+<p><strong>Только для сервера</strong></p>
+<p>Список хешей SHA-256 открытых ключей сертификатов клиента в формате base64.</p>
+<p>Чтобы получить хеш SHA-256 открытого ключа сертификата, используйте следующие команды:</p>
+<pre><code class="language-bash"># Для файла сертификата
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# Для сертификата с удаленного сервера
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="kernel_tx">kernel_tx</h4>
+<aside data-type="info" data-title="">
+<p>Поддерживается только в Linux 5.1+; по возможности используйте более новое ядро.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Поддерживается только TLS 1.3.</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>kTLS TX может повысить производительность, только если доступен <code>splice(2)</code> (обе стороны должны быть TCP или TLS без дополнительных протоколов после рукопожатия); в противном случае производительность гарантированно снизится.</p>
+</aside>
+<p>Включить поддержку передачи через TLS ядра.</p>
+<h4 id="kernel_rx">kernel_rx</h4>
+<aside data-type="info" data-title="">
+<p>Поддерживается только в Linux 5.1+; по возможности используйте более новое ядро.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Поддерживается только TLS 1.3.</p>
+</aside>
+<aside data-type="error" data-title="">
+<p>kTLS RX гарантированно снижает производительность даже при использовании <code>splice(2)</code>, поэтому включать его не рекомендуется.</p>
+</aside>
+<p>Включить поддержку приема через TLS ядра.</p>
+<h4 id="handshake_timeout">handshake_timeout</h4>
+<aside data-type="info" data-title="Начиная с sing-box 1.14.0"></aside>
+<p>Тайм-аут рукопожатия TLS в формате Duration языка Go.</p>
+<p>По умолчанию используется <code>15s</code>.</p>
+<h4 id="certificate_provider">certificate_provider</h4>
+<aside data-type="info" data-title="Начиная с sing-box 1.14.0"></aside>
+<p><strong>Только для сервера</strong></p>
+<p>Строка или объект.</p>
+<p>Если строка — тег общего <a href="/ru/docs/configuration/shared/certificate-provider/">поставщика сертификатов</a>.</p>
+<p>Если объект — встроенный поставщик сертификатов. Доступные типы и поля см. в разделе <a href="/ru/docs/configuration/shared/certificate-provider/">Поставщик сертификатов</a>.</p>
+<h2 id="custom-tls-support">Поддержка пользовательского TLS</h2>
+<aside data-type="info" data-title="Поддержка QUIC">
+<p>В QUIC поддерживается только ECH.</p>
+</aside>
+<h4 id="utls">utls</h4>
+<p><strong>Только для клиента</strong></p>
+<aside data-type="error" data-title="Не рекомендуется">
+<p>Исследователи неоднократно обнаруживали в uTLS уязвимости, позволяющие определить отпечаток.</p>
+<p>uTLS — это библиотека Go, которая пытается имитировать TLS-отпечатки браузеров, копируя
+структуру ClientHello. Однако браузеры используют совершенно другие стеки TLS
+(Chrome — BoringSSL, Firefox — NSS) с особенностями реализации,
+которые невозможно воспроизвести простым копированием формата рукопожатия, поэтому обнаружение возможно.
+Кроме того, библиотека не поддерживается активно и имеет низкое качество кода,
+что делает ее непригодной для обхода цензуры.</p>
+<p>Для защиты от определения TLS-отпечатка используйте <a href="/ru/docs/configuration/inbound/naive/">NaiveProxy</a>.</p>
+</aside>
+<p>uTLS — это форк «crypto/tls», обеспечивающий защиту от определения отпечатка ClientHello.</p>
+<p>Доступные значения отпечатков:</p>
+<aside data-type="warn" data-title="Удалено начиная с sing-box 1.10.0">
+<p>Некоторые устаревшие отпечатки chrome удалены, вместо них используется chrome:</p>
+<ul>
+<li>❌ chrome_psk</li>
+<li>❌ chrome_psk_shuffle</li>
+<li>❌ chrome_padding_psk_shuffle</li>
+<li>❌ chrome_pq</li>
+<li>❌ chrome_pq_psk</li>
+</ul>
+</aside>
+<ul>
+<li>chrome</li>
+<li>firefox</li>
+<li>edge</li>
+<li>safari</li>
+<li>360</li>
+<li>qq</li>
+<li>ios</li>
+<li>android</li>
+<li>random</li>
+<li>randomized</li>
+</ul>
+<p>Если не задано, используется отпечаток Chrome.</p>
+<h3 id="ech-fields">Поля ECH</h3>
+<p>ECH (Encrypted Client Hello) — расширение TLS, позволяющее клиенту шифровать первую часть сообщения
+ClientHello.</p>
+<p>Ключ и конфигурацию ECH можно сгенерировать командой <code>sing-box generate ech-keypair</code>.</p>
+<h4 id="pq_signature_schemes_enabled">pq_signature_schemes_enabled</h4>
+<aside data-type="error" data-title="Устарело в sing-box 1.12.0">
+<p><code>pq_signature_schemes_enabled</code> объявлен устаревшим в sing-box 1.12.0 и удален в sing-box 1.13.0.</p>
+</aside>
+<p>Включить поддержку постквантовых схем подписи сертификатов узла.</p>
+<h4 id="dynamic_record_sizing_disabled">dynamic_record_sizing_disabled</h4>
+<aside data-type="error" data-title="Устарело в sing-box 1.12.0">
+<p><code>dynamic_record_sizing_disabled</code> объявлен устаревшим в sing-box 1.12.0 и удален в sing-box 1.13.0.</p>
+</aside>
+<p>Отключает адаптивный выбор размера записей TLS.</p>
+<p>Если true, всегда используется максимально возможный размер записи TLS.<br />
+Если false, размер записей TLS может подстраиваться для снижения задержки.</p>
+<h4 id="key-1">key</h4>
+<p><strong>Только для сервера</strong></p>
+<p>Массив строк ключа ECH в формате PEM.</p>
+<h4 id="key_path-1">key_path</h4>
+<p><strong>Только для сервера</strong></p>
+<aside data-type="info" data-title="">
+<p>Автоматически перезагружается при изменении файла.</p>
+</aside>
+<p>Путь к ключу ECH в формате PEM.</p>
+<h4 id="config">config</h4>
+<p><strong>Только для клиента</strong></p>
+<p>Массив строк конфигурации ECH в формате PEM.</p>
+<p>Если не задано, выполняется попытка загрузки из DNS.</p>
+<h4 id="config_path">config_path</h4>
+<p><strong>Только для клиента</strong></p>
+<p>Путь к конфигурации ECH в формате PEM.</p>
+<p>Если не задано, выполняется попытка загрузки из DNS.</p>
+<h4 id="query_server_name">query_server_name</h4>
+<p><strong>Только для клиента</strong></p>
+<p>Переопределяет доменное имя, используемое для запросов записей HTTPS для ECH.</p>
+<p>Если не задано, для запросов используется <code>server_name</code>.</p>
+<h4 id="fragment">fragment</h4>
+<p><strong>Только для клиента</strong></p>
+<p>Фрагментировать рукопожатия TLS для обхода межсетевых экранов.</p>
+<p>Эта функция предназначена для обхода простых межсетевых экранов, основанных на <strong>сопоставлении пакетов в открытом виде</strong>,
+и не должна использоваться для обхода настоящей цензуры.</p>
+<p>Из-за низкой производительности сначала попробуйте <code>record_fragment</code> и применяйте функцию только к именам серверов, о блокировке которых известно.</p>
+<p>В Linux, на платформах Apple и в Windows (требуются права администратора)
+время ожидания может определяться автоматически. В противном случае используется
+ожидание фиксированного времени, заданного <code>fragment_fallback_delay</code>.</p>
+<p>Кроме того, если фактическое время ожидания меньше 20 мс, также используется ожидание фиксированного времени,
+поскольку цель считается локальной или находящейся за прозрачным прокси.</p>
+<h4 id="fragment_fallback_delay">fragment_fallback_delay</h4>
+<p><strong>Только для клиента</strong></p>
+<p>Резервное значение, используемое, когда при сегментации TLS не удается автоматически определить время ожидания.</p>
+<p>По умолчанию используется <code>500ms</code>.</p>
+<h4 id="record_fragment">record_fragment</h4>
+<p><strong>Только для клиента</strong></p>
+<p>Фрагментировать рукопожатие TLS на несколько записей TLS для обхода межсетевых экранов.</p>
+<h4 id="spoof">spoof</h4>
+<aside data-type="info" data-title="Начиная с sing-box 1.14.0"></aside>
+<p><strong>Только для клиента</strong></p>
+<aside data-type="info" data-title="">
+<p>Поддерживается только в Linux, macOS и Windows; требуются повышенные привилегии.</p>
+</aside>
+<p>Внедрять перед настоящим поддельный TLS ClientHello с разрешенным SNI,
+чтобы обмануть промежуточные устройства с фильтрацией SNI, пропускающие определенные имена хостов.</p>
+<p>Требуются <code>CAP_NET_RAW</code> и <code>CAP_NET_ADMIN</code> в Linux, root в macOS и
+права администратора в Windows. Windows на ARM64 не поддерживается.</p>
+<h4 id="spoof_method">spoof_method</h4>
+<aside data-type="info" data-title="Начиная с sing-box 1.14.0"></aside>
+<p><strong>Только для клиента</strong></p>
+<p>Способ, которым настоящий сервер отвергает поддельный сегмент.</p>
+<table>
+<thead>
+<tr><th>Значение</th><th>Поведение</th></tr>
+</thead>
+<tbody>
+<tr><td><code>wrong-sequence</code> (по умолчанию)</td><td>Порядковый номер TCP поддельного сегмента находится перед окном приема сервера.</td></tr>
+<tr><td><code>wrong-checksum</code></td><td>Контрольная сумма TCP поддельного сегмента намеренно неверна.</td></tr>
+<tr><td><code>wrong-ack</code></td><td>Номер подтверждения TCP поддельного сегмента находится перед окном отправки сервера.</td></tr>
+<tr><td><code>wrong-md5</code></td><td>Поддельный сегмент содержит параметр подписи TCP-MD5.</td></tr>
+<tr><td><code>wrong-timestamp</code></td><td>Поддельный сегмент содержит устаревшую временную метку TCP. Только Linux/Windows; в macOS не поддерживается.</td></tr>
+</tbody>
+</table>
+<h3 id="acme-fields">Поля ACME</h3>
+<aside data-type="error" data-title="Устарело в sing-box 1.14.0">
+<p>Встроенные параметры ACME устарели в sing-box 1.14.0 и будут удалены в sing-box 1.16.0, см. раздел <a href="/ru/docs/migration/#migrate-inline-acme-to-certificate-provider">Миграция</a>.</p>
+</aside>
+<h4 id="domain">domain</h4>
+<p>Список доменов.</p>
+<p>Если не задано, ACME отключен.</p>
+<h4 id="data_directory">data_directory</h4>
+<p>Каталог для хранения данных ACME.</p>
+<p>Если не задано, используется <code>$XDG_DATA_HOME/certmagic|$HOME/.local/share/certmagic</code>.</p>
+<h4 id="default_server_name">default_server_name</h4>
+<p>Имя сервера, используемое при выборе сертификата, если поле ServerName в ClientHello пусто.</p>
+<h4 id="email">email</h4>
+<p>Адрес электронной почты, используемый при создании или выборе существующей учетной записи на сервере ACME</p>
+<h4 id="provider">provider</h4>
+<p>Используемый поставщик CA для ACME.</p>
+<table>
+<thead>
+<tr><th>Значение</th><th>Поставщик</th></tr>
+</thead>
+<tbody>
+<tr><td><code>letsencrypt</code> (по умолчанию)</td><td>Let's Encrypt</td></tr>
+<tr><td><code>zerossl</code></td><td>ZeroSSL</td></tr>
+<tr><td><code>https://...</code></td><td>Пользовательский</td></tr>
+</tbody>
+</table>
+<h4 id="disable_http_challenge">disable_http_challenge</h4>
+<p>Отключить все проверки HTTP.</p>
+<h4 id="disable_tls_alpn_challenge">disable_tls_alpn_challenge</h4>
+<p>Отключить все проверки TLS-ALPN</p>
+<h4 id="alternative_http_port">alternative_http_port</h4>
+<p>Альтернативный порт для проверки ACME HTTP; если задан, этот порт используется вместо 80 для запуска
+прослушивателя проверки HTTP.</p>
+<h4 id="alternative_tls_port">alternative_tls_port</h4>
+<p>Альтернативный порт для проверки ACME TLS-ALPN; для успешной проверки система должна перенаправлять порт 443 на этот
+порт.</p>
+<h4 id="external_account">external_account</h4>
+<p>EAB (External Account Binding) содержит информацию, необходимую для привязки или сопоставления учетной записи ACME с другой учетной записью,
+известной CA.</p>
+<p>Привязки внешних учетных записей «используются для связи учетной записи ACME с существующей учетной записью в системе, не относящейся к ACME, например
+в базе данных клиентов CA».</p>
+<p>Чтобы включить привязку учетной записи ACME, CA, управляющий сервером ACME, должен предоставить клиенту ACME ключ MAC и
+идентификатор ключа с помощью механизма вне ACME. §7.3.4</p>
+<h4 id="external_accountkey_id">external_account.key_id</h4>
+<p>Идентификатор ключа.</p>
+<h4 id="external_accountmac_key">external_account.mac_key</h4>
+<p>Ключ MAC.</p>
+<h4 id="dns01_challenge">dns01_challenge</h4>
+<p>Поле проверки ACME DNS01. Если задано, другие методы проверки отключаются.</p>
+<p>Подробнее см. в разделе <a href="/ru/docs/configuration/shared/dns01_challenge/">Поля проверки DNS01</a>.</p>
+<h3 id="reality-fields">Поля Reality</h3>
+<h4 id="handshake">handshake</h4>
+<p><strong>Только для сервера</strong></p>
+<p><strong>Обязательно</strong></p>
+<p>Адрес сервера рукопожатия и <a href="/ru/docs/configuration/shared/dial/">поля подключения</a>.</p>
+<h4 id="private_key">private_key</h4>
+<p><strong>Только для сервера</strong></p>
+<p><strong>Обязательно</strong></p>
+<p>Закрытый ключ, сгенерированный командой <code>sing-box generate reality-keypair</code>.</p>
+<h4 id="public_key">public_key</h4>
+<p><strong>Только для клиента</strong></p>
+<p><strong>Обязательно</strong></p>
+<p>Открытый ключ, сгенерированный командой <code>sing-box generate reality-keypair</code>.</p>
+<h4 id="short_id">short_id</h4>
+<p><strong>Обязательно</strong></p>
+<p>Шестнадцатеричная строка длиной от нуля до восьми символов.</p>
+<h4 id="max_time_difference">max_time_difference</h4>
+<p><strong>Только для сервера</strong></p>
+<p>Максимальная разница во времени между сервером и клиентом.</p>
+<p>Если не задано, проверка отключена.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ru","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"TLS","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/tls","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ru","slug":["configuration","shared","tls"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ru","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ru","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"TLS · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ru/docs/configuration/shared/tls/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,76 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1119,<p><a href="/or/docs/configuration/route/rule/#source_mac_address"><code>source_mac_address</code></a> ଏବଂ
+<a href="/or/docs/configuration/route/rule/#source_hostname"><code>source_hostname</code></a> ନିୟମ ଆଇଟମ୍ ବ୍ୟବହାର କରି MAC ଠିକଣା ଏବଂ ହୋଷ୍ଟନାମ ଦ୍ୱାରା LAN ଡିଭାଇସ୍‌ଗୁଡ଼ିକୁ ମେଳ କରନ୍ତୁ।</p>
+<p>ଏହି ନିୟମ ଆଇଟମ୍‌ଗୁଡ଼ିକ ବିଦ୍ୟମାନ ଥିଲେ କିମ୍ବା ଏକ <a href="/or/docs/configuration/dns/server/local/">ସ୍ଥାନୀୟ DNS ସର୍ଭର</a>
+<a href="/or/docs/configuration/dns/server/local/#neighbor_domain">neighbor_domain</a> ସେଟ୍ କଲେ ନେବର୍ ସମାଧାନ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ସକ୍ଷମ ହୁଏ।
+ନିୟମ ବିନା ଲଗିଂ ପାଇଁ ଏହାକୁ ବାଧ୍ୟତାମୂଳକ ସକ୍ଷମ କରିବାକୁ <a href="/or/docs/configuration/route/#find_neighbor"><code>route.find_neighbor</code></a> ବ୍ୟବହାର କରନ୍ତୁ।</p>
+<h2 id="linux">Linux</h2>
+<p>ସ୍ୱାଭାବିକ ଭାବରେ କାମ କରେ। କୌଣସି ବିଶେଷ ସେଟଅପ୍ ଆବଶ୍ୟକ ନାହିଁ।</p>
+<p>ହୋଷ୍ଟନାମ ସମାଧାନ ପାଇଁ DHCP ଲିଜ୍ ଫାଇଲ୍ ଆବଶ୍ୟକ,
+ଯାହା ସାଧାରଣ DHCP ସର୍ଭରଗୁଡ଼ିକରୁ (dnsmasq, odhcpd, ISC dhcpd, Kea) ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଚିହ୍ନଟ ହୁଏ।
+<a href="/or/docs/configuration/route/#dhcp_lease_files"><code>route.dhcp_lease_files</code></a> ମାଧ୍ୟମରେ କଷ୍ଟମ୍ ପାଥ୍ ସେଟ୍ କରାଯାଇପାରିବ।</p>
+<h2 id="android">Android</h2>
+<aside data-type="info" data-title="">
+<p>କେବଳ ଗ୍ରାଫିକାଲ୍ କ୍ଲାଏଣ୍ଟରେ ସମର୍ଥିତ।</p>
+</aside>
+<p>Android 11 କିମ୍ବା ତଦୁର୍ଦ୍ଧ୍ୱ ଏବଂ ROOT ଆବଶ୍ୟକ।</p>
+<p>VPN ସଂଯୋଗ ଅଂଶୀଦାର କରିବାକୁ <a href="https://github.com/Mygod/VPNHotspot">VPNHotspot</a> ବ୍ୟବହାର କରିବା ଆବଶ୍ୟକ।
+&quot;ସଂଯୁକ୍ତ ଡିଭାଇସ୍‌ଗୁଡ଼ିକ ପାଇଁ VPN ବ୍ୟବହାର କରନ୍ତୁ&quot; ପରି ROM ଅନ୍ତର୍ନିର୍ମିତ ବୈଶିଷ୍ଟ୍ୟଗୁଡ଼ିକ VPN ଅଂଶୀଦାର କରିପାରିବ
+କିନ୍ତୁ MAC ଠିକଣା କିମ୍ବା ହୋଷ୍ଟନାମ ସୂଚନା ପ୍ରଦାନ କରିପାରିବ ନାହିଁ।</p>
+<p>VPNHotspot ସେଟିଂସ୍‌ରେ <strong>IP Masquerade Mode</strong> କୁ <strong>None</strong> ରେ ସେଟ୍ କରନ୍ତୁ।</p>
+<p>କେବଳ ରୁଟ୍/DNS ନିୟମ ସମର୍ଥିତ। TUN ଅନ୍ତର୍ଭୁକ୍ତ/ବାଦ୍ ରୁଟ୍ ସମର୍ଥିତ ନୁହେଁ।</p>
+<h3 id="ହୋଷ୍ଟନାମ-ଦୃଶ୍ୟମାନତା">ହୋଷ୍ଟନାମ ଦୃଶ୍ୟମାନତା</h3>
+<p>ହୋଷ୍ଟନାମ କେବଳ ସେତେବେଳେ sing-box ରେ ଦୃଶ୍ୟମାନ ହୁଏ ଯେତେବେଳେ ଏହା VPNHotspot ରେ ଦୃଶ୍ୟମାନ ହୁଏ।
+Apple ଡିଭାଇସ୍ ପାଇଁ, ସଂଯୁକ୍ତ ନେଟୱର୍କର Wi-Fi ସେଟିଂସ୍‌ରେ <strong>ବ୍ୟକ୍ତିଗତ Wi-Fi ଠିକଣା</strong> କୁ <strong>ପରିବର୍ତ୍ତନଶୀଳ</strong> ରୁ <strong>ସ୍ଥିର</strong> କୁ ପରିବର୍ତ୍ତନ କରନ୍ତୁ।
+ଅଣ-Apple ଡିଭାଇସ୍‌ଗୁଡ଼ିକ ସର୍ବଦା ଦୃଶ୍ୟମାନ ହୁଏ।</p>
+<h2 id="macos">macOS</h2>
+<p>ସ୍ୱତନ୍ତ୍ର ସଂସ୍କରଣ (macOS ସିଷ୍ଟମ୍ ଏକ୍ସଟେନସନ୍) ଆବଶ୍ୟକ।
+App Store ସଂସ୍କରଣ VPN କୁ ହଟସ୍ପଟ୍ ଭାବରେ ଅଂଶୀଦାର କରିପାରିବ କିନ୍ତୁ MAC ଠିକଣା କିମ୍ବା ହୋଷ୍ଟନାମ ପଢ଼ିବାକୁ ସମର୍ଥନ କରେ ନାହିଁ।</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"or","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"ନେବର୍ ସମାଧାନ","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/neighbor","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"or","slug":["configuration","shared","neighbor"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"or","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"or","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ନେବର୍ ସମାଧାନ · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/or/docs/configuration/shared/neighbor/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+23:"$undefined"
+16:"$undefined"

@@ -1,0 +1,143 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1221,<h3 id="结构">结构</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;naive&quot;,
+  &quot;tag&quot;: &quot;naive-out&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 443,
+  &quot;username&quot;: &quot;sekai&quot;,
+  &quot;password&quot;: &quot;password&quot;,
+  &quot;insecure_concurrency&quot;: 0,
+  &quot;extra_headers&quot;: {},
+  &quot;stream_receive_window&quot;: &quot;&quot;,
+  &quot;udp_over_tcp&quot;: false | {},
+  &quot;quic&quot;: false,
+  &quot;quic_congestion_control&quot;: &quot;&quot;,
+  &quot;quic_session_receive_window&quot;: &quot;&quot;,
+  &quot;tls&quot;: {},
+
+  ... // 拨号字段
+}
+</code></pre>
+<aside data-type="warn" data-title="平台支持">
+<p>NaiveProxy 出站仅在 Apple 平台、Android、Windows 和特定 Linux 构建上可用。</p>
+<p><strong>官方发布版本区别：</strong></p>
+<table>
+<thead>
+<tr><th>构建变体</th><th>平台</th><th>说明</th></tr>
+</thead>
+<tbody>
+<tr><td>(无后缀)</td><td>Linux amd64/arm64</td><td>purego 构建，包含 <code>libcronet.so</code></td></tr>
+<tr><td><code>-glibc</code></td><td>Linux 386/amd64/arm/arm64/mipsle/mips64le/riscv64/loong64</td><td>CGO 构建，动态链接 glibc，要求 glibc &gt;= 2.31（loong64: &gt;= 2.36）</td></tr>
+<tr><td><code>-musl</code></td><td>Linux 386/amd64/arm/arm64/mipsle/riscv64/loong64</td><td>CGO 构建，静态链接 musl</td></tr>
+<tr><td>(无后缀)</td><td>Windows amd64/arm64</td><td>purego 构建，包含 <code>libcronet.dll</code></td></tr>
+</tbody>
+</table>
+<p>对于 Linux，请根据发行版的 libc 类型选择 glibc 或 musl 变体。</p>
+<p><strong>运行时要求：</strong></p>
+<ul>
+<li><strong>Linux purego</strong>：<code>libcronet.so</code> 必须位于 sing-box 二进制文件相同目录或系统库路径中</li>
+<li><strong>Windows</strong>：<code>libcronet.dll</code> 必须位于 <code>sing-box.exe</code> 相同目录或 <code>PATH</code> 中的任意目录</li>
+</ul>
+<p>自行构建请参阅 <a href="/zh-Hans/docs/installation/build-from-source/#with_naive_outbound">从源代码构建</a>。</p>
+</aside>
+<h3 id="字段">字段</h3>
+<h4 id="server">server</h4>
+<p><strong>必填</strong></p>
+<p>服务器地址。</p>
+<h4 id="server_port">server_port</h4>
+<p><strong>必填</strong></p>
+<p>服务器端口。</p>
+<h4 id="username">username</h4>
+<p>认证用户名。</p>
+<h4 id="password">password</h4>
+<p>认证密码。</p>
+<h4 id="insecure_concurrency">insecure_concurrency</h4>
+<p>并发隧道连接数。多连接使隧道更容易被流量分析检测，违背 NaiveProxy 抵抗流量分析的设计目的。</p>
+<h4 id="extra_headers">extra_headers</h4>
+<p>HTTP 请求中发送的额外头部。</p>
+<h4 id="stream_receive_window">stream_receive_window</h4>
+<p>流量控制窗口。</p>
+<p>当 <code>quic</code> 启用时，它设置 QUIC 初始流接收窗口，默认使用 <code>6 MB</code>。</p>
+<p>否则，它设置 HTTP/2 会话接收窗口，流接收窗口被设置为它的一半，在 iOS 上默认使用 <code>4 MB</code>，在其他平台上默认使用 <code>128 MB</code>。</p>
+<h4 id="udp_over_tcp">udp_over_tcp</h4>
+<p>UDP over TCP 配置。</p>
+<p>参阅 <a href="/zh-Hans/docs/configuration/shared/udp-over-tcp/">UDP Over TCP</a>。</p>
+<h4 id="quic">quic</h4>
+<p>使用 QUIC 代替 HTTP/2。</p>
+<h4 id="quic_congestion_control">quic_congestion_control</h4>
+<p>QUIC 拥塞控制算法。</p>
+<table>
+<thead>
+<tr><th>算法</th><th>描述</th></tr>
+</thead>
+<tbody>
+<tr><td><code>bbr</code></td><td>BBR</td></tr>
+<tr><td><code>bbr2</code></td><td>BBRv2</td></tr>
+<tr><td><code>cubic</code></td><td>CUBIC</td></tr>
+<tr><td><code>reno</code></td><td>New Reno</td></tr>
+</tbody>
+</table>
+<p>默认使用 <code>cubic</code>（NaiveProxy 基于的 Chromium 的默认值）。</p>
+<h4 id="quic_session_receive_window">quic_session_receive_window</h4>
+<aside data-type="info" data-title="">
+<p>仅在 <code>quic</code> 启用时使用。</p>
+</aside>
+<p>QUIC 初始会话接收窗口。</p>
+<p>默认使用 <code>15 MB</code>。</p>
+<h4 id="tls">tls</h4>
+<p><strong>必填</strong></p>
+<p>TLS 配置, 参阅 <a href="/zh-Hans/docs/configuration/shared/tls/#%E5%87%BA%E7%AB%99">TLS</a>。</p>
+<p>只有 <code>server_name</code>、<code>certificate</code>、<code>certificate_path</code> 和 <code>ech</code> 是被支持的。</p>
+<p>自签名证书会显著改变流量行为，违背了 NaiveProxy 旨在抵抗流量分析的设计初衷，不应该在生产环境中使用。</p>
+<h3 id="拨号字段">拨号字段</h3>
+<p>参阅 <a href="/zh-Hans/docs/configuration/shared/dial/">拨号字段</a>。</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"zh-Hans","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Naive","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/outbound/naive","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"zh-Hans","slug":["configuration","outbound","naive"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"zh-Hans","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"zh-Hans","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Naive · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-Hans/docs/configuration/outbound/naive/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

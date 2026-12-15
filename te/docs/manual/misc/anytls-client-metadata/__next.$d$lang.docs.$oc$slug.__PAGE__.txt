@@ -1,0 +1,64 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1eb0,<p>AnyTLS ప్రోటోకాల్‌లో ఒక డిజైన్ లోపం ఉంది: దీని సెట్టింగ్‌ల ఫ్రేమ్ క్లయింట్ తన సాఫ్ట్‌వేర్ పేరు మరియు వెర్షన్‌ను సర్వర్‌కు పంపాలని కోరుతుంది, మరియు ప్రోటోకాల్ స్పెసిఫికేషన్ క్లయింట్‌లు ఈ సమాచారాన్ని దాచకూడదని నిర్దేశిస్తుంది.</p>
+<p>ఈ ఫీల్డ్‌కు ఎటువంటి ప్రోటోకాల్ ప్రయోజనం లేదు — అనుకూలత నెగోషియేషన్ కోసం AnyTLS ఇప్పటికే ప్రత్యేక వెర్షన్ ఫీల్డ్‌ను కలిగి ఉంది, మరియు ఓపెన్-సోర్స్ సర్వర్ అమలు క్లయింట్ మెటాడేటాను ఉపయోగించదు. అయితే, ఈ ఫీల్డ్ విక్రేతలు క్లయింట్ రకాలను సేకరించడానికి మరియు ట్రాక్ చేయడానికి, అలాగే ప్లాట్‌ఫారమ్-నిర్దిష్ట క్లయింట్‌ల కోసం ఆపరేటింగ్ సిస్టమ్ రకం మరియు వెర్షన్ పరిధి వంటి ప్రైవేట్ సమాచారాన్ని అంచనా వేయడానికి వీలు కల్పిస్తుంది — ఇది సెన్సార్‌షిప్ నిరోధక ప్రోటోకాల్‌లో ఉండకూడనిది మరియు వినియోగదారులు ఆశించనిది. వాణిజ్య ప్రాక్సీ ప్రొవైడర్లు sing-box ఇంటిగ్రేషన్ కోసం AnyTLS అందించిన అధికారిక లైబ్రరీ నుండి వచ్చే కనెక్షన్‌లను గుర్తించి బ్లాక్ చేయడానికి ఈ సమాచారాన్ని ఉపయోగిస్తున్నారని మాకు నివేదికలు అందాయి, దీనికి కారణం దుర్వినియోగదారులు sing-box తో లేదా అదే అధికారిక లైబ్రరీని ఉపయోగించే క్లయింట్‌లతో తమ సర్వర్‌లకు కనెక్ట్ అవుతున్నారనే ఆరోపణ. ఆచరణలో క్లయింట్ మెటాడేటా సేకరించబడి వివక్ష కోసం ఉపయోగించబడుతోందని ఇది సూచిస్తుంది.</p>
+<p>ప్రోటోకాల్ స్పెసిఫికేషన్ &quot;దీనిని మారువేషంలో ఉంచడం వల్ల ఎటువంటి విలువ లేదు&quot; అని పేర్కొంది. మేము దీనితో విభేదిస్తున్నాము: ఈ పరిస్థితి బ్రౌజర్‌లు TLS ECH GREASE ను అమలు చేయడానికి సమానం — అది లేకపోతే, గోప్యతను రక్షించే క్లయింట్‌లను ఫింగర్‌ప్రింట్ చేసి భిన్నంగా పరిగణించవచ్చు.</p>
+<h2 id="status">స్థితి</h2>
+<h3 id="2025-02-20">2025-02-20</h3>
+<p>మేము <a href="https://github.com/SagerNet/sing-box/pull/2615">ఈ ప్రోటోకాల్‌ను జోడించే పుల్ రిక్వెస్ట్</a> ను విలీనం చేసాము. మా ఉపయోగం కోసం అందించిన అమలులో మెటాడేటా <code>sing-anytls/&lt;library version&gt;</code> వద్ద స్థిరంగా ఉన్నందున, మరియు మేము ప్రోటోకాల్ స్పెసిఫికేషన్ మరియు ఇతర అమలులను జాగ్రత్తగా సమీక్షించనందున, అది ప్రైవేట్ సమాచారం కాదని మేము తప్పుగా నమ్మాము.</p>
+<h3 id="2025-04-05">2025-04-05</h3>
+<p>ప్రోటోకాల్ డాక్యుమెంట్ థర్డ్-పార్టీ అమలులు నిజమైన సాఫ్ట్‌వేర్ పేరు మరియు వెర్షన్‌ను పూరించాలనే నిబంధనను <a href="https://github.com/anytls/anytls-go/commit/8812aae7ab29dd88bb89067b9ca676e2e7e29171">జోడించింది</a>, &quot;దీనిని మారువేషంలో ఉంచడం వల్ల ఎటువంటి విలువ లేదు&quot; అని పేర్కొంది.</p>
+<h3 id="2026-07-18">2026-07-18</h3>
+<p><a href="https://github.com/SagerNet/sing-box/pull/4311">sing-box కు సమర్పించిన పుల్ రిక్వెస్ట్</a> అదనంగా <code>sing-box</code> పేరు మరియు అసలు వెర్షన్‌ను అప్‌లోడ్ చేస్తున్నట్లు కనుగొనబడింది; ఆ మార్పు తదనంతరం వెనక్కి తీసుకోబడింది మరియు ఎప్పుడూ విడుదల చేయబడలేదు.</p>
+<h3 id="2026-08-03">2026-08-03</h3>
+<p>sing-box 1.13.16 మరియు 1.14.0-beta.5 విడుదల చేయబడ్డాయి; AnyTLS అభ్యర్థనలలోని క్లయింట్ మెటాడేటా ఇప్పుడు డిఫాల్ట్‌గా ఖాళీగా ఉంటుంది. అనుకూలత కోసం, <a href="/te/docs/configuration/outbound/anytls/#client_metadata">client_metadata</a> అవుట్‌బౌండ్ ఎంపిక వినియోగదారులను కస్టమ్ విలువను సెట్ చేయడానికి అనుమతిస్తుంది.</p>
+<p>ఓపెన్-సోర్స్ సర్వర్ అమలు ఈ సమాచారాన్ని ఉపయోగించనందున మరియు దీనికి చట్టబద్ధమైన ఉపయోగం లేనందున, ఇది బ్రేకింగ్ మార్పుగా పరిగణించబడదు.</p>
+<h2 id="recommendations">సిఫారసులు</h2>
+<p>AnyTLS ప్రోటోకాల్ క్లయింట్ మెటాడేటాను తొలగించాలని, లేదా డిఫాల్ట్‌గా పంపబడని మరియు వినియోగదారు అనుకూలీకరించగల ఎంపికతో భర్తీ చేయాలని మేము సిఫారసు చేస్తున్నాము; మరియు క్లయింట్ మెటాడేటా ఆధారంగా గణాంకాల సేకరణ మరియు వివక్షను సంయుక్తంగా ఆపడానికి ఇతర క్లయింట్ అమలులు కూడా చర్య తీసుకోవాలని సిఫారసు చేస్తున్నాము.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"te","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"AnyTLS క్లయింట్ మెటాడేటా","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"manual/misc/anytls-client-metadata","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"te","slug":["manual","misc","anytls-client-metadata"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"te","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"te","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"AnyTLS క్లయింట్ మెటాడేటా · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/te/docs/manual/misc/anytls-client-metadata/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

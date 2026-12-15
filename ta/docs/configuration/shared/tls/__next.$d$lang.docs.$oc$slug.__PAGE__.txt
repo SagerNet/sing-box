@@ -1,0 +1,609 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:Tb6b7,<aside data-type="info" data-title="sing-box 1.15.0 இல் மாற்றங்கள்">
+<ul>
+<li>➕ <a href="#certificate_sha256">certificate_sha256</a></li>
+<li>➕ <a href="#client_certificate_sha256">client_certificate_sha256</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0 இல் மாற்றங்கள்">
+<ul>
+<li>➕ <a href="#certificate_provider">certificate_provider</a></li>
+<li>➕ <a href="#handshake_timeout">handshake_timeout</a></li>
+<li>➕ <a href="#spoof">spoof</a></li>
+<li>➕ <a href="#spoof_method">spoof_method</a></li>
+<li>➕ <a href="#engine">engine</a></li>
+<li>⏳ <a href="#acme-fields">acme</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0 இல் மாற்றங்கள்">
+<ul>
+<li>➕ <a href="#kernel_tx">kernel_tx</a></li>
+<li>➕ <a href="#kernel_rx">kernel_rx</a></li>
+<li>➕ <a href="#curve_preferences">curve_preferences</a></li>
+<li>➕ <a href="#certificate_public_key_sha256">certificate_public_key_sha256</a></li>
+<li>➕ <a href="#client_certificate">client_certificate</a></li>
+<li>➕ <a href="#client_certificate_path">client_certificate_path</a></li>
+<li>➕ <a href="#client_key">client_key</a></li>
+<li>➕ <a href="#client_key_path">client_key_path</a></li>
+<li>➕ <a href="#client_authentication">client_authentication</a></li>
+<li>➕ <a href="#client_certificate_public_key_sha256">client_certificate_public_key_sha256</a></li>
+<li>➕ <a href="#query_server_name">ech.query_server_name</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 இல் மாற்றங்கள்">
+<ul>
+<li>➕ <a href="#fragment">fragment</a></li>
+<li>➕ <a href="#fragment_fallback_delay">fragment_fallback_delay</a></li>
+<li>➕ <a href="#record_fragment">record_fragment</a></li>
+<li>⏳ <a href="#pq_signature_schemes_enabled">ech.pq_signature_schemes_enabled</a></li>
+<li>⏳ <a href="#dynamic_record_sizing_disabled">ech.dynamic_record_sizing_disabled</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.10.0 இல் மாற்றங்கள்">
+<ul>
+<li>⚠️ <a href="#utls">utls</a></li>
+</ul>
+</aside>
+<h3 id="inbound">உள்வரும்</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;client_authentication&quot;: &quot;&quot;,
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: [],
+  &quot;client_certificate_sha256&quot;: [],
+  &quot;client_certificate_public_key_sha256&quot;: [],
+  &quot;key&quot;: [],
+  &quot;key_path&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;certificate_provider&quot;: &quot;&quot;,
+
+  // வழக்கொழிந்தது
+
+  &quot;acme&quot;: {
+    &quot;domain&quot;: [],
+    &quot;data_directory&quot;: &quot;&quot;,
+    &quot;default_server_name&quot;: &quot;&quot;,
+    &quot;email&quot;: &quot;&quot;,
+    &quot;provider&quot;: &quot;&quot;,
+    &quot;disable_http_challenge&quot;: false,
+    &quot;disable_tls_alpn_challenge&quot;: false,
+    &quot;alternative_http_port&quot;: 0,
+    &quot;alternative_tls_port&quot;: 0,
+    &quot;external_account&quot;: {
+      &quot;key_id&quot;: &quot;&quot;,
+      &quot;mac_key&quot;: &quot;&quot;
+    },
+    &quot;dns01_challenge&quot;: {}
+  },
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;key&quot;: [],
+    &quot;key_path&quot;: &quot;&quot;,
+
+    // வழக்கொழிந்தது
+    
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;handshake&quot;: {
+      &quot;server&quot;: &quot;google.com&quot;,
+      &quot;server_port&quot;: 443,
+
+      ... // டயல் புலங்கள்
+    },
+    &quot;private_key&quot;: &quot;UuMBgl7MXTPx9inmQp2UC7Jcnwc6XYbwDNebonM-FCc&quot;,
+    &quot;short_id&quot;: [
+      &quot;0123456789abcdef&quot;
+    ],
+    &quot;max_time_difference&quot;: &quot;1m&quot;
+  }
+}
+</code></pre>
+<h3 id="outbound">வெளிச்செல்லும்</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;engine&quot;: &quot;&quot;,
+  &quot;disable_sni&quot;: false,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;insecure&quot;: false,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: &quot;&quot;,
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;certificate_sha256&quot;: [],
+  &quot;certificate_public_key_sha256&quot;: [],
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;client_key&quot;: [],
+  &quot;client_key_path&quot;: &quot;&quot;,
+  &quot;fragment&quot;: false,
+  &quot;fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;record_fragment&quot;: false,
+  &quot;spoof&quot;: &quot;&quot;,
+  &quot;spoof_method&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;config&quot;: [],
+    &quot;config_path&quot;: &quot;&quot;,
+    &quot;query_server_name&quot;: &quot;&quot;,
+
+    // வழக்கொழிந்தது
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;utls&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;fingerprint&quot;: &quot;&quot;
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;public_key&quot;: &quot;jNXHt1yRo0vDuchQlIP6Z0ZvjT3KtzVI-T4E7RoLJS0&quot;,
+    &quot;short_id&quot;: &quot;0123456789abcdef&quot;
+  }
+}
+</code></pre>
+<p>TLS பதிப்பு மதிப்புகள்:</p>
+<ul>
+<li><code>1.0</code></li>
+<li><code>1.1</code></li>
+<li><code>1.2</code></li>
+<li><code>1.3</code></li>
+</ul>
+<p>சைஃபர் தொகுப்பு மதிப்புகள்:</p>
+<ul>
+<li><code>TLS_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p>உள்ளடக்கம் ஒரே ஒரு உருப்படியாக இருக்கும்போது JSON அணி [] குறிச்சொல்லைத் தவிர்க்கலாம்</p>
+</aside>
+<h3 id="fields">புலங்கள்</h3>
+<h4 id="enabled">enabled</h4>
+<p>TLS ஐ இயக்கு.</p>
+<h4 id="engine">engine</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<p>பயன்படுத்த வேண்டிய TLS இயந்திரம்.</p>
+<p>மதிப்புகள்:</p>
+<ul>
+<li><code>go</code> (இயல்புநிலை)</li>
+<li><code>apple</code></li>
+<li><code>windows</code></li>
+</ul>
+<p>ஆதரிக்கப்படும் புலங்கள்:</p>
+<ul>
+<li><code>server_name</code></li>
+<li><code>insecure</code></li>
+<li><code>alpn</code></li>
+<li><code>min_version</code></li>
+<li><code>max_version</code></li>
+<li><code>certificate</code> / <code>certificate_path</code></li>
+<li><code>certificate_sha256</code></li>
+<li><code>certificate_public_key_sha256</code></li>
+<li><code>handshake_timeout</code></li>
+</ul>
+<p>ஆதரிக்கப்படாத புலங்கள்:</p>
+<ul>
+<li><code>disable_sni</code></li>
+<li><code>cipher_suites</code></li>
+<li><code>curve_preferences</code></li>
+<li><code>client_certificate</code> / <code>client_certificate_path</code> / <code>client_key</code> / <code>client_key_path</code></li>
+<li><code>fragment</code> / <code>record_fragment</code></li>
+<li><code>kernel_tx</code> / <code>kernel_rx</code></li>
+<li><code>ech</code></li>
+<li><code>utls</code></li>
+<li><code>reality</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p><code>windows</code> என்பது SSPI வழியாக Schannel ஐப் பயன்படுத்துகிறது. Windows build 17763 அல்லது அதற்குப் பிந்தைய பதிப்புகளில் (Windows 10 பதிப்பு 1809, Windows Server 2019 அல்லது புதியது) மட்டுமே கிடைக்கும்.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>TLS 1.3 ஆனது Windows 11 அல்லது Windows Server 2022 மற்றும் புதிய பதிப்புகளில் மட்டுமே பேச்சுவார்த்தை செய்யப்படும்.</p>
+</aside>
+<p>இயல்புநிலை பதிப்பு வரம்பு TLS 1.2 முதல் TLS 1.3 வரை, <code>go</code> இயந்திரத்துடன் பொருந்தும்.</p>
+<h4 id="disable_sni">disable_sni</h4>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<p>ClientHello இல் சர்வர் பெயரை அனுப்ப வேண்டாம்.</p>
+<h4 id="server_name">server_name</h4>
+<p>insecure வழங்கப்படாதவரை, திருப்பி அனுப்பப்பட்ட சான்றிதழ்களில் ஹோஸ்ட்பெயரைச் சரிபார்க்கப் பயன்படுத்தப்படும்.</p>
+<p>IP முகவரியாக இல்லாதவரை மெய்நிகர் ஹோஸ்டிங்கை ஆதரிக்க இது கிளையன்ட்டின் கைகுலுக்கலிலும் சேர்க்கப்படும்.</p>
+<h4 id="insecure">insecure</h4>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<p>எந்தவொரு சர்வர் சான்றிதழையும் ஏற்கும்.</p>
+<h4 id="alpn">alpn</h4>
+<p>ஆதரிக்கப்படும் பயன்பாட்டு-நிலை நெறிமுறைகளின் பட்டியல், விருப்ப வரிசையில்.</p>
+<p>இரு சகாக்களும் ALPN ஐ ஆதரித்தால், தேர்ந்தெடுக்கப்பட்ட நெறிமுறை இந்தப் பட்டியலிலிருந்து ஒன்றாக இருக்கும்; பரஸ்பரம் ஆதரிக்கப்படும் நெறிமுறை இல்லாவிட்டால் இணைப்பு தோல்வியடையும்.</p>
+<p><a href="https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation">Application-Layer Protocol Negotiation</a> ஐப் பார்க்கவும்.</p>
+<h4 id="min_version">min_version</h4>
+<p>ஏற்றுக்கொள்ளக்கூடிய குறைந்தபட்ச TLS பதிப்பு.</p>
+<p>இயல்புநிலையாக TLS 1.2 பயன்படுத்தப்படும்.</p>
+<h4 id="max_version">max_version</h4>
+<p>ஏற்றுக்கொள்ளக்கூடிய அதிகபட்ச TLS பதிப்பு.</p>
+<p>இயல்புநிலையாக, தற்போது அதிகபட்ச பதிப்பு TLS 1.3 ஆகும்.</p>
+<h4 id="cipher_suites">cipher_suites</h4>
+<p>இயக்கப்பட்ட TLS 1.0–1.2 சைஃபர் தொகுப்புகளின் பட்டியல். பட்டியலின் வரிசை புறக்கணிக்கப்படும். TLS 1.3 சைஃபர் தொகுப்புகளை உள்ளமைக்க முடியாது என்பதைக் கவனத்தில் கொள்ளவும்.</p>
+<p>காலியாக இருந்தால், பாதுகாப்பான இயல்புநிலை பட்டியல் பயன்படுத்தப்படும். இயல்புநிலை சைஃபர் தொகுப்புகள் காலப்போக்கில் மாறலாம்.</p>
+<h4 id="curve_preferences">curve_preferences</h4>
+<p>ஆதரிக்கப்படும் விசை பரிமாற்ற வழிமுறைகளின் தொகுப்பு. பட்டியலின் வரிசை புறக்கணிக்கப்படும்; விசை பரிமாற்ற வழிமுறைகள் Golang இன் உள்ளக விருப்ப வரிசையைப் பயன்படுத்தி இந்தப் பட்டியலிலிருந்து தேர்ந்தெடுக்கப்படும்.</p>
+<p>கிடைக்கும் மதிப்புகள், இதுவே இயல்புநிலை பட்டியலும் ஆகும்:</p>
+<ul>
+<li><code>P256</code></li>
+<li><code>P384</code></li>
+<li><code>P521</code></li>
+<li><code>X25519</code></li>
+<li><code>X25519MLKEM768</code></li>
+</ul>
+<h4 id="certificate">certificate</h4>
+<p>PEM வடிவத்தில் சர்வர் சான்றிதழ்கள் சங்கிலி வரி அணி.</p>
+<h4 id="certificate_path">certificate_path</h4>
+<aside data-type="info" data-title="">
+<p>கோப்பு மாற்றப்பட்டால் தானாகவே மீண்டும் ஏற்றப்படும்.</p>
+</aside>
+<p>PEM வடிவத்தில் சர்வர் சான்றிதழ் சங்கிலிக்கான பாதை.</p>
+<h4 id="certificate_sha256">certificate_sha256</h4>
+<aside data-type="info" data-title="sing-box 1.15.0 முதல்"></aside>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<p>base64 வடிவத்தில் சர்வர் சான்றிதழ்களின் SHA-256 ஹாஷ்களின் பட்டியல்.</p>
+<p>முழு DER-குறியாக்கம் செய்யப்பட்ட சான்றிதழின் மீது ஹாஷ் கணக்கிடப்படும். பொது விசையை மட்டும் பின் செய்ய <code>certificate_public_key_sha256</code> ஐப் பயன்படுத்தவும்.</p>
+<p>ஒரு சான்றிதழுக்கு SHA-256 ஹாஷை உருவாக்க, பின்வரும் கட்டளைகளைப் பயன்படுத்தவும்:</p>
+<pre><code class="language-bash"># சான்றிதழ் கோப்புக்கு
+openssl x509 -in certificate.pem -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# தொலைநிலைச் சேவையகத்திலிருந்து பெறப்பட்ட சான்றிதழுக்கு
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="certificate_public_key_sha256">certificate_public_key_sha256</h4>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<p>base64 வடிவத்தில் சர்வர் சான்றிதழ் பொது விசைகளின் SHA-256 ஹாஷ்களின் பட்டியல்.</p>
+<p>ஒரு சான்றிதழின் பொது விசைக்கு SHA-256 ஹாஷை உருவாக்க, பின்வரும் கட்டளைகளைப் பயன்படுத்தவும்:</p>
+<pre><code class="language-bash"># சான்றிதழ் கோப்புக்கு
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# தொலைநிலைச் சேவையகத்திலிருந்து பெறப்பட்ட சான்றிதழுக்கு
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="client_certificate">client_certificate</h4>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<p>PEM வடிவத்தில் கிளையன்ட் சான்றிதழ் சங்கிலி வரி அணி.</p>
+<h4 id="client_certificate_path">client_certificate_path</h4>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<p>PEM வடிவத்தில் கிளையன்ட் சான்றிதழ் சங்கிலிக்கான பாதை.</p>
+<h4 id="client_key">client_key</h4>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<p>PEM வடிவத்தில் கிளையன்ட் தனிப்பட்ட விசை வரி அணி.</p>
+<h4 id="client_key_path">client_key_path</h4>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<p>PEM வடிவத்தில் கிளையன்ட் தனிப்பட்ட விசைக்கான பாதை.</p>
+<h4 id="key">key</h4>
+<p><strong>சர்வர் மட்டும்</strong></p>
+<p>PEM வடிவத்தில் சர்வர் தனிப்பட்ட விசை வரி அணி.</p>
+<h4 id="key_path">key_path</h4>
+<p><strong>சர்வர் மட்டும்</strong></p>
+<aside data-type="info" data-title="">
+<p>கோப்பு மாற்றப்பட்டால் தானாகவே மீண்டும் ஏற்றப்படும்.</p>
+</aside>
+<p>PEM வடிவத்தில் சர்வர் தனிப்பட்ட விசைக்கான பாதை.</p>
+<h4 id="client_authentication">client_authentication</h4>
+<p><strong>சர்வர் மட்டும்</strong></p>
+<p>பயன்படுத்த வேண்டிய கிளையன்ட் அங்கீகார வகை.</p>
+<p>கிடைக்கும் மதிப்புகள்:</p>
+<ul>
+<li><code>no</code> (இயல்புநிலை)</li>
+<li><code>request</code></li>
+<li><code>require-any</code></li>
+<li><code>verify-if-given</code></li>
+<li><code>require-and-verify</code></li>
+</ul>
+<p>இந்த விருப்பம் <code>verify-if-given</code> அல்லது <code>require-and-verify</code> என அமைக்கப்பட்டால் <code>client_certificate</code>, <code>client_certificate_path</code>, <code>client_certificate_sha256</code>, அல்லது <code>client_certificate_public_key_sha256</code> ஆகியவற்றில் ஒன்று அவசியம்.</p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p><strong>சர்வர் மட்டும்</strong></p>
+<p>PEM வடிவத்தில் கிளையன்ட் சான்றிதழ் சங்கிலி வரி அணி.</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p><strong>சர்வர் மட்டும்</strong></p>
+<aside data-type="info" data-title="">
+<p>கோப்பு மாற்றப்பட்டால் தானாகவே மீண்டும் ஏற்றப்படும்.</p>
+</aside>
+<p>PEM வடிவத்தில் கிளையன்ட் சான்றிதழ் சங்கிலிக்கான பாதைகளின் பட்டியல்.</p>
+<h4 id="client_certificate_sha256">client_certificate_sha256</h4>
+<aside data-type="info" data-title="sing-box 1.15.0 முதல்"></aside>
+<p><strong>சர்வர் மட்டும்</strong></p>
+<p>base64 வடிவத்தில் கிளையன்ட் சான்றிதழ்களின் SHA-256 ஹாஷ்களின் பட்டியல்.</p>
+<p>முழு DER-குறியாக்கம் செய்யப்பட்ட சான்றிதழின் மீது ஹாஷ் கணக்கிடப்படும்; <a href="#certificate_sha256">certificate_sha256</a> ஐப் பார்க்கவும்.</p>
+<h4 id="client_certificate_public_key_sha256">client_certificate_public_key_sha256</h4>
+<p><strong>சர்வர் மட்டும்</strong></p>
+<p>base64 வடிவத்தில் கிளையன்ட் சான்றிதழ் பொது விசைகளின் SHA-256 ஹாஷ்களின் பட்டியல்.</p>
+<p>ஒரு சான்றிதழின் பொது விசைக்கு SHA-256 ஹாஷை உருவாக்க, பின்வரும் கட்டளைகளைப் பயன்படுத்தவும்:</p>
+<pre><code class="language-bash"># சான்றிதழ் கோப்புக்கு
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# தொலைநிலைச் சேவையகத்திலிருந்து பெறப்பட்ட சான்றிதழுக்கு
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="kernel_tx">kernel_tx</h4>
+<aside data-type="info" data-title="">
+<p>Linux 5.1+ இல் மட்டுமே ஆதரிக்கப்படுகிறது; இயன்றால் புதிய கர்னலைப் பயன்படுத்தவும்.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>TLS 1.3 மட்டுமே ஆதரிக்கப்படுகிறது.</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p><code>splice(2)</code> கிடைக்கும்போது மட்டுமே kTLS TX செயல்திறனை மேம்படுத்தலாம் (கைகுலுக்கலுக்குப் பிறகு கூடுதல் நெறிமுறைகள் இன்றி இரு முனைகளும் TCP அல்லது TLS ஆக இருக்க வேண்டும்); இல்லையெனில் அது நிச்சயமாக செயல்திறனைக் குறைக்கும்.</p>
+</aside>
+<p>கர்னல் TLS அனுப்புதல் ஆதரவை இயக்கு.</p>
+<h4 id="kernel_rx">kernel_rx</h4>
+<aside data-type="info" data-title="">
+<p>Linux 5.1+ இல் மட்டுமே ஆதரிக்கப்படுகிறது; இயன்றால் புதிய கர்னலைப் பயன்படுத்தவும்.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>TLS 1.3 மட்டுமே ஆதரிக்கப்படுகிறது.</p>
+</aside>
+<aside data-type="error" data-title="">
+<p><code>splice(2)</code> பயன்பாட்டில் இருந்தாலும் kTLS RX நிச்சயமாக செயல்திறனைக் குறைக்கும்; எனவே இதை இயக்குவது பரிந்துரைக்கப்படவில்லை.</p>
+</aside>
+<p>கர்னல் TLS பெறுதல் ஆதரவை இயக்கு.</p>
+<h4 id="handshake_timeout">handshake_timeout</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<p>TLS கைகுலுக்கல் காலாவதி, golang Duration வடிவத்தில்.</p>
+<p>இயல்புநிலையாக <code>15s</code> பயன்படுத்தப்படும்.</p>
+<h4 id="certificate_provider">certificate_provider</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<p><strong>சர்வர் மட்டும்</strong></p>
+<p>ஒரு சரம் அல்லது ஒரு பொருள் (object).</p>
+<p>சரமாக இருக்கும்போது, பகிரப்பட்ட <a href="/ta/docs/configuration/shared/certificate-provider/">சான்றிதழ் வழங்குநர்</a> இன் குறிச்சொல்.</p>
+<p>பொருளாக இருக்கும்போது, ஒரு உள்ளமைந்த சான்றிதழ் வழங்குநர். கிடைக்கும் வகைகள் மற்றும் புலங்களுக்கு <a href="/ta/docs/configuration/shared/certificate-provider/">சான்றிதழ் வழங்குநர்</a> ஐப் பார்க்கவும்.</p>
+<h2 id="custom-tls-support">தனிப்பயன் TLS ஆதரவு</h2>
+<aside data-type="info" data-title="QUIC ஆதரவு">
+<p>QUIC இல் ECH மட்டுமே ஆதரிக்கப்படுகிறது.</p>
+</aside>
+<h4 id="utls">utls</h4>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<aside data-type="error" data-title="பரிந்துரைக்கப்படவில்லை">
+<p>ஆய்வாளர்களால் uTLS இல் மீண்டும் மீண்டும் கைரேகைப் பாதிப்புகள் கண்டறியப்பட்டுள்ளன.</p>
+<p>uTLS என்பது ClientHello கட்டமைப்பை நகலெடுப்பதன் மூலம் உலாவி TLS கைரேகைகளைப் போலியாக்க முயற்சிக்கும் ஒரு Go நூலகம் ஆகும். இருப்பினும், உலாவிகள் முற்றிலும் வேறுபட்ட TLS அடுக்குகளைப் பயன்படுத்துகின்றன (Chrome BoringSSL ஐயும் Firefox NSS ஐயும் பயன்படுத்துகிறது), அவற்றின் தனித்துவமான செயலாக்க நடத்தைகளை கைகுலுக்கல் வடிவத்தை மட்டும் நகலெடுத்துப் பிரதிபலிக்க முடியாது; இதனால் கண்டறிதல் சாத்தியமாகிறது. மேலும், இந்த நூலகத்திற்கு செயலில் உள்ள பராமரிப்பு இல்லை மற்றும் மோசமான குறியீட்டுத் தரத்தைக் கொண்டுள்ளது; இது தணிக்கைத் தவிர்ப்பிற்குப் பொருத்தமற்றது.</p>
+<p>TLS கைரேகை எதிர்ப்பிற்கு இதற்குப் பதிலாக <a href="/ta/docs/configuration/inbound/naive/">NaiveProxy</a> ஐப் பயன்படுத்தவும்.</p>
+</aside>
+<p>uTLS என்பது ClientHello கைரேகை எதிர்ப்பை வழங்கும் &quot;crypto/tls&quot; இன் கிளைப்பதிப்பு (fork) ஆகும்.</p>
+<p>கிடைக்கும் கைரேகை மதிப்புகள்:</p>
+<aside data-type="warn" data-title="sing-box 1.10.0 முதல் அகற்றப்பட்டது">
+<p>சில பழைய chrome கைரேகைகள் அகற்றப்பட்டு chrome க்குத் திரும்பும்:</p>
+<ul>
+<li>❌ chrome_psk</li>
+<li>❌ chrome_psk_shuffle</li>
+<li>❌ chrome_padding_psk_shuffle</li>
+<li>❌ chrome_pq</li>
+<li>❌ chrome_pq_psk</li>
+</ul>
+</aside>
+<ul>
+<li>chrome</li>
+<li>firefox</li>
+<li>edge</li>
+<li>safari</li>
+<li>360</li>
+<li>qq</li>
+<li>ios</li>
+<li>android</li>
+<li>random</li>
+<li>randomized</li>
+</ul>
+<p>காலியாக இருந்தால் Chrome கைரேகை பயன்படுத்தப்படும்.</p>
+<h3 id="ech-fields">ECH புலங்கள்</h3>
+<p>ECH (Encrypted Client Hello) என்பது ஒரு கிளையன்ட் தனது ClientHello செய்தியின் முதல் பகுதியை மறையாக்க அனுமதிக்கும் TLS நீட்டிப்பு ஆகும்.</p>
+<p>ECH விசை மற்றும் உள்ளமைவை <code>sing-box generate ech-keypair</code> மூலம் உருவாக்கலாம்.</p>
+<h4 id="pq_signature_schemes_enabled">pq_signature_schemes_enabled</h4>
+<aside data-type="error" data-title="sing-box 1.12.0 இல் வழக்கொழிந்தது">
+<p><code>pq_signature_schemes_enabled</code> ஆனது sing-box 1.12.0 இல் வழக்கொழிந்து sing-box 1.13.0 இல் அகற்றப்பட்டது.</p>
+</aside>
+<p>பிந்தைய-குவாண்டம் சக சான்றிதழ் கையொப்பத் திட்டங்களுக்கான ஆதரவை இயக்கு.</p>
+<h4 id="dynamic_record_sizing_disabled">dynamic_record_sizing_disabled</h4>
+<aside data-type="error" data-title="sing-box 1.12.0 இல் வழக்கொழிந்தது">
+<p><code>dynamic_record_sizing_disabled</code> ஆனது sing-box 1.12.0 இல் வழக்கொழிந்து sing-box 1.13.0 இல் அகற்றப்பட்டது.</p>
+</aside>
+<p>TLS பதிவுகளின் தகவமைப்பு அளவீட்டை முடக்குகிறது.</p>
+<p>true ஆக இருக்கும்போது, எப்போதும் மிகப்பெரிய சாத்தியமான TLS பதிவு அளவு பயன்படுத்தப்படும்.<br />
+false ஆக இருக்கும்போது, தாமதத்தை மேம்படுத்தும் முயற்சியில் TLS பதிவுகளின் அளவு சரிசெய்யப்படலாம்.</p>
+<h4 id="key-1">key</h4>
+<p><strong>சர்வர் மட்டும்</strong></p>
+<p>PEM வடிவத்தில் ECH விசை வரி அணி.</p>
+<h4 id="key_path-1">key_path</h4>
+<p><strong>சர்வர் மட்டும்</strong></p>
+<aside data-type="info" data-title="">
+<p>கோப்பு மாற்றப்பட்டால் தானாகவே மீண்டும் ஏற்றப்படும்.</p>
+</aside>
+<p>PEM வடிவத்தில் ECH விசைக்கான பாதை.</p>
+<h4 id="config">config</h4>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<p>PEM வடிவத்தில் ECH உள்ளமைவு வரி அணி.</p>
+<p>காலியாக இருந்தால், DNS இலிருந்து ஏற்ற முயற்சிக்கப்படும்.</p>
+<h4 id="config_path">config_path</h4>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<p>PEM வடிவத்தில் ECH உள்ளமைவிற்கான பாதை.</p>
+<p>காலியாக இருந்தால், DNS இலிருந்து ஏற்ற முயற்சிக்கப்படும்.</p>
+<h4 id="query_server_name">query_server_name</h4>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<p>ECH HTTPS பதிவு வினவல்களுக்குப் பயன்படும் டொமைன் பெயரை மேலெழுதுகிறது.</p>
+<p>காலியாக இருந்தால், வினவல்களுக்கு <code>server_name</code> பயன்படுத்தப்படும்.</p>
+<h4 id="fragment">fragment</h4>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<p>ஃபயர்வால்களைத் தவிர்க்க TLS கைகுலுக்கல்களைத் துண்டாக்கு.</p>
+<p>இந்த அம்சம் <strong>எளிய உரை பாக்கெட் பொருத்தம்</strong> அடிப்படையிலான எளிய ஃபயர்வால்களைத் தவிர்ப்பதற்காக மட்டுமே உருவாக்கப்பட்டது; உண்மையான தணிக்கையைத் தவிர்க்க இதைப் பயன்படுத்தக் கூடாது.</p>
+<p>குறைந்த செயல்திறன் காரணமாக, முதலில் <code>record_fragment</code> ஐ முயற்சிக்கவும், மேலும் தடுக்கப்பட்டதாக அறியப்பட்ட சர்வர் பெயர்களுக்கு மட்டுமே பயன்படுத்தவும்.</p>
+<p>Linux, Apple இயங்குதளங்கள், (நிர்வாகி சிறப்புரிமைகள் அவசியம்) Windows ஆகியவற்றில் காத்திருப்பு நேரம் தானாகவே கண்டறியப்படலாம். இல்லையெனில், <code>fragment_fallback_delay</code> குறிப்பிட்ட நிலையான நேரத்திற்குக் காத்திருப்பதற்குத் திரும்பும்.</p>
+<p>மேலும், உண்மையான காத்திருப்பு நேரம் 20ms க்கும் குறைவாக இருந்தால், இலக்கு உள்ளூர் அல்லது வெளிப்படையான ப்ராக்ஸிக்குப் பின்னால் உள்ளதாகக் கருதப்படுவதால் அதுவும் நிலையான நேரத்திற்குக் காத்திருப்பதற்குத் திரும்பும்.</p>
+<h4 id="fragment_fallback_delay">fragment_fallback_delay</h4>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<p>TLS பிரித்தல் தானாகக் காத்திருப்பு நேரத்தைத் தீர்மானிக்க முடியாதபோது பயன்படுத்தப்படும் மாற்று மதிப்பு.</p>
+<p>இயல்புநிலையாக <code>500ms</code> பயன்படுத்தப்படும்.</p>
+<h4 id="record_fragment">record_fragment</h4>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<p>ஃபயர்வால்களைத் தவிர்க்க TLS கைகுலுக்கலைப் பல TLS பதிவுகளாகத் துண்டாக்கு.</p>
+<h4 id="spoof">spoof</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<aside data-type="info" data-title="">
+<p>Linux, macOS மற்றும் Windows இல் மட்டுமே ஆதரிக்கப்படுகிறது, மேலும் உயர்த்தப்பட்ட சிறப்புரிமைகள் தேவை.</p>
+</aside>
+<p>குறிப்பிட்ட ஹோஸ்ட்பெயர்களை அனுமதிக்கும் SNI-வடிகட்டல் இடைச்சாதனங்களை ஏமாற்ற, உண்மையான TLS ClientHello க்கு முன் அனுமதிக்கப்பட்ட SNI ஐக் கொண்ட போலி TLS ClientHello ஐ உட்செலுத்து.</p>
+<p>Linux இல் <code>CAP_NET_RAW</code> மற்றும் <code>CAP_NET_ADMIN</code>, macOS இல் root, மற்றும் Windows இல் நிர்வாகி (Administrator) தேவை. ARM64 இல் Windows ஆதரிக்கப்படாது.</p>
+<h4 id="spoof_method">spoof_method</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<p>போலிப் பிரிவு உண்மையான சர்வரால் எவ்வாறு நிராகரிக்கப்படுகிறது.</p>
+<table>
+<thead>
+<tr><th>மதிப்பு</th><th>நடத்தை</th></tr>
+</thead>
+<tbody>
+<tr><td><code>wrong-sequence</code> (இயல்புநிலை)</td><td>போலிப் பிரிவின் TCP வரிசை எண் சர்வரின் பெறுதல் சாளரத்திற்கு முன் வைக்கப்படும்.</td></tr>
+<tr><td><code>wrong-checksum</code></td><td>போலிப் பிரிவின் TCP செக்சம் வேண்டுமென்றே செல்லாததாக வைக்கப்படும்.</td></tr>
+<tr><td><code>wrong-ack</code></td><td>போலிப் பிரிவின் TCP ஒப்புதல் எண் சர்வரின் அனுப்புதல் சாளரத்திற்கு முன் வைக்கப்படும்.</td></tr>
+<tr><td><code>wrong-md5</code></td><td>போலிப் பிரிவு TCP-MD5 கையொப்ப விருப்பத்தைக் கொண்டிருக்கும்.</td></tr>
+<tr><td><code>wrong-timestamp</code></td><td>போலிப் பிரிவு பின்தேதியிட்ட TCP நேரமுத்திரையைக் கொண்டிருக்கும். Linux/Windows மட்டும்; macOS இல் ஆதரிக்கப்படாது.</td></tr>
+</tbody>
+</table>
+<h3 id="acme-fields">ACME புலங்கள்</h3>
+<aside data-type="error" data-title="sing-box 1.14.0 இல் வழக்கொழிந்தது">
+<p>உள்ளமைந்த ACME விருப்பங்கள் sing-box 1.14.0 இல் வழக்கொழிந்தன, sing-box 1.16.0 இல் அகற்றப்படும்; <a href="/ta/docs/migration/#migrate-inline-acme-to-certificate-provider">இடம்பெயர்வு</a> ஐப் பார்க்கவும்.</p>
+</aside>
+<h4 id="domain">domain</h4>
+<p>டொமைன் பட்டியல்.</p>
+<p>காலியாக இருந்தால் ACME முடக்கப்படும்.</p>
+<h4 id="data_directory">data_directory</h4>
+<p>ACME தரவைச் சேமிப்பதற்கான கோப்பகம்.</p>
+<p>காலியாக இருந்தால் <code>$XDG_DATA_HOME/certmagic|$HOME/.local/share/certmagic</code> பயன்படுத்தப்படும்.</p>
+<h4 id="default_server_name">default_server_name</h4>
+<p>ClientHello இன் ServerName புலம் காலியாக இருந்தால் சான்றிதழைத் தேர்ந்தெடுக்கப் பயன்படும் சர்வர் பெயர்.</p>
+<h4 id="email">email</h4>
+<p>ACME சர்வர் கணக்கை உருவாக்கும்போது அல்லது ஏற்கனவே உள்ள கணக்கைத் தேர்ந்தெடுக்கும்போது பயன்படுத்த வேண்டிய மின்னஞ்சல் முகவரி.</p>
+<h4 id="provider">provider</h4>
+<p>பயன்படுத்த வேண்டிய ACME CA வழங்குநர்.</p>
+<table>
+<thead>
+<tr><th>மதிப்பு</th><th>வழங்குநர்</th></tr>
+</thead>
+<tbody>
+<tr><td><code>letsencrypt</code> (இயல்புநிலை)</td><td>Let's Encrypt</td></tr>
+<tr><td><code>zerossl</code></td><td>ZeroSSL</td></tr>
+<tr><td><code>https://...</code></td><td>தனிப்பயன்</td></tr>
+</tbody>
+</table>
+<h4 id="disable_http_challenge">disable_http_challenge</h4>
+<p>அனைத்து HTTP சவால்களையும் முடக்கு.</p>
+<h4 id="disable_tls_alpn_challenge">disable_tls_alpn_challenge</h4>
+<p>அனைத்து TLS-ALPN சவால்களையும் முடக்கு.</p>
+<h4 id="alternative_http_port">alternative_http_port</h4>
+<p>ACME HTTP சவாலுக்குப் பயன்படும் மாற்று போர்ட்; காலியாக இல்லாவிட்டால், HTTP சவாலுக்காக 80 க்குப் பதிலாக இந்தப் போர்ட்டில் கேட்பாளர் தொடங்கப்படும்.</p>
+<h4 id="alternative_tls_port">alternative_tls_port</h4>
+<p>ACME TLS-ALPN சவாலுக்குப் பயன்படும் மாற்று போர்ட்; சவால் வெற்றியடைய கணினி 443 ஐ இந்தப் போர்ட்டிற்கு முன்னனுப்ப வேண்டும்.</p>
+<h4 id="external_account">external_account</h4>
+<p>EAB (External Account Binding) என்பது ஒரு ACME கணக்கை CA அறிந்த வேறொரு கணக்குடன் பிணைக்க அல்லது இணைக்கத் தேவையான தகவலைக் கொண்டுள்ளது.</p>
+<p>CA வாடிக்கையாளர் தரவுத்தளம் போன்ற ACME அல்லாத அமைப்பில் ஏற்கனவே உள்ள கணக்குடன் ACME கணக்கைத் தொடர்புபடுத்த வெளிப்புற கணக்குப் பிணைப்புகள் பயன்படுத்தப்படுகின்றன.</p>
+<p>ACME கணக்குப் பிணைப்பை இயக்க, ACME சர்வரை இயக்கும் CA ஆனது ACME க்கு வெளியே உள்ள ஏதேனும் ஒரு வழிமுறை மூலம் ACME கிளையன்ட்டுக்கு MAC விசையையும் விசை அடையாளங்காட்டியையும் வழங்க வேண்டும். §7.3.4</p>
+<h4 id="external_accountkey_id">external_account.key_id</h4>
+<p>விசை அடையாளங்காட்டி.</p>
+<h4 id="external_accountmac_key">external_account.mac_key</h4>
+<p>MAC விசை.</p>
+<h4 id="dns01_challenge">dns01_challenge</h4>
+<p>ACME DNS01 சவால் புலம். உள்ளமைக்கப்பட்டால், பிற சவால் முறைகள் முடக்கப்படும்.</p>
+<p>விவரங்களுக்கு <a href="/ta/docs/configuration/shared/dns01_challenge/">DNS01 சவால் புலங்கள்</a> ஐப் பார்க்கவும்.</p>
+<h3 id="reality-fields">Reality புலங்கள்</h3>
+<h4 id="handshake">handshake</h4>
+<p><strong>சர்வர் மட்டும்</strong></p>
+<p><strong>அவசியம்</strong></p>
+<p>கைகுலுக்கல் சர்வர் முகவரி மற்றும் <a href="/ta/docs/configuration/shared/dial/">டயல் புலங்கள்</a>.</p>
+<h4 id="private_key">private_key</h4>
+<p><strong>சர்வர் மட்டும்</strong></p>
+<p><strong>அவசியம்</strong></p>
+<p>தனிப்பட்ட விசை; <code>sing-box generate reality-keypair</code> மூலம் உருவாக்கப்பட்டது.</p>
+<h4 id="public_key">public_key</h4>
+<p><strong>கிளையன்ட் மட்டும்</strong></p>
+<p><strong>அவசியம்</strong></p>
+<p>பொது விசை; <code>sing-box generate reality-keypair</code> மூலம் உருவாக்கப்பட்டது.</p>
+<h4 id="short_id">short_id</h4>
+<p><strong>அவசியம்</strong></p>
+<p>பூஜ்ஜியம் முதல் எட்டு இலக்கங்கள் கொண்ட பதினாறடிச் சரம்.</p>
+<h4 id="max_time_difference">max_time_difference</h4>
+<p><strong>சர்வர் மட்டும்</strong></p>
+<p>சர்வருக்கும் கிளையன்ட்டுக்கும் இடையிலான அதிகபட்ச நேர வேறுபாடு.</p>
+<p>காலியாக இருந்தால் சரிபார்ப்பு முடக்கப்படும்.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ta","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"TLS","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/tls","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ta","slug":["configuration","shared","tls"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ta","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ta","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"TLS · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ta/docs/configuration/shared/tls/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

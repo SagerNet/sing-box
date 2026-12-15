@@ -1,0 +1,454 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-client","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"nb","slug":["configuration","endpoint","openvpn-client"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"nb","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","nb","docs","configuration","endpoint","openvpn-client",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"nb","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T6394,<aside data-type="info" data-title="Siden sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Endringer i sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<h2 id="structure">Struktur</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-client&quot;,
+  &quot;tag&quot;: &quot;ovpn-client&quot;,
+
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1194,
+  &quot;servers&quot;: [
+    {
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 1194,
+      &quot;network&quot;: &quot;udp&quot;
+    }
+  ],
+  &quot;remote_random&quot;: false,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_retry&quot;: &quot;none&quot;,
+  &quot;static_challenge&quot;: &quot;&quot;,
+  &quot;static_challenge_echo&quot;: false,
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;server_name_type&quot;: &quot;name&quot;,
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;fragment&quot;: 0,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;compression&quot;: &quot;&quot;,
+  &quot;compression_lzo&quot;: &quot;&quot;,
+  &quot;allow_compression&quot;: &quot;no&quot;,
+  &quot;route_no_pull&quot;: false,
+  &quot;pull_filters&quot;: [
+    {
+      &quot;action&quot;: &quot;ignore&quot;,
+      &quot;text&quot;: &quot;route &quot;
+    }
+  ],
+  &quot;routes&quot;: [],
+  &quot;route_gateway&quot;: &quot;&quot;,
+  &quot;route_metric&quot;: 0,
+  &quot;redirect_gateway&quot;: false,
+  &quot;redirect_gateway_flags&quot;: [],
+  &quot;redirect_private&quot;: false,
+  &quot;block_ipv6&quot;: false,
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;ping_restart_disabled&quot;: false,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;tls_timeout&quot;: &quot;&quot;,
+  &quot;handshake_window&quot;: &quot;&quot;,
+  &quot;explicit_exit_notify&quot;: 0,
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;on_demand&quot;: false,
+
+  ... // UDP NAT-felt
+
+  ... // Dial-felt
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Du kan utelate JSON-matrisetegnene <code>[]</code> når innholdet bare er ett element.</p>
+</aside>
+<h2 id="fields">Felt</h2>
+<h3 id="mode">mode</h3>
+<p>OpenVPN-øktmodus, enten <code>tls</code> eller <code>static_key</code>.</p>
+<p><code>tls</code> brukes som standard.</p>
+<p><code>static_key</code> er en avviklet OpenVPN-modus uten TLS-kontrollkanal eller fremoverhemmelighold (forward secrecy).</p>
+<h3 id="server">server</h3>
+<p>OpenVPN-serveradresse.</p>
+<p>Enten <code>server</code> eller <code>servers</code> er påkrevd.</p>
+<p>I konflikt med <code>servers</code>.</p>
+<h3 id="server_port">server_port</h3>
+<p>OpenVPN-serverport.</p>
+<p>Påkrevd når <code>server</code> er angitt.</p>
+<h3 id="servers">servers</h3>
+<p>Liste over OpenVPN-servere.</p>
+<p>Klienten prøver serverne i rekkefølge og går videre til neste server når en tilkobling mislykkes.</p>
+<p>Enten <code>server</code> eller <code>servers</code> er påkrevd.</p>
+<p>I konflikt med <code>server</code>.</p>
+<h3 id="serversserver">servers.server</h3>
+<p><strong>Påkrevd</strong></p>
+<p>OpenVPN-serveradresse.</p>
+<h3 id="serversserver_port">servers.server_port</h3>
+<p><strong>Påkrevd</strong></p>
+<p>OpenVPN-serverport.</p>
+<h3 id="serversnetwork">servers.network</h3>
+<p>OpenVPN-transportnettverk for denne serveren, enten <code>udp</code> eller <code>tcp</code>.</p>
+<p>Toppnivåfeltet <code>network</code> brukes som standard.</p>
+<h3 id="remote_random">remote_random</h3>
+<p>Bland rekkefølgen på <code>servers</code> tilfeldig før tilkobling.</p>
+<p>Deaktivert som standard.</p>
+<h3 id="network">network</h3>
+<p>Standard transportnettverk for OpenVPN, enten <code>udp</code> eller <code>tcp</code>.</p>
+<p><code>udp</code> brukes som standard.</p>
+<p>Denne verdien gjelder for <code>server</code> og for oppføringer i <code>servers</code> uten eget <code>network</code>.</p>
+<h3 id="address">address</h3>
+<p>Lokale IPv4- og IPv6-tunnelprefikser.</p>
+<p>Minst én adresse er påkrevd i modusen <code>static_key</code>. I TLS-modus er disse
+adressene valgfrie og kan erstattes av adresser hentet fra
+serveren.</p>
+<h3 id="peer_address">peer_address</h3>
+<p>IPv4-adresse for tunnelmotpart og VPN-gateway.</p>
+<p>Påkrevd når en IPv4-<code>address</code> er konfigurert i modusen <code>static_key</code>.</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>IPv6-adresse for tunnelmotpart og VPN-gateway.</p>
+<p>Påkrevd når en IPv6-<code>address</code> er konfigurert i modusen <code>static_key</code>.</p>
+<h3 id="topology">topology</h3>
+<p>Tunneltopologi, en av <code>net30</code>, <code>p2p</code> eller <code>subnet</code>.</p>
+<p>Topologien som hentes fra serveren brukes hvis feltet er tomt i TLS-modus.</p>
+<h3 id="username">username</h3>
+<p>Brukernavn for OpenVPN-autentisering med brukernavn og passord.</p>
+<p>Bare tilgjengelig i TLS-modus.</p>
+<h3 id="password">password</h3>
+<p>Passord for OpenVPN-autentisering med brukernavn og passord.</p>
+<h3 id="auth_retry">auth_retry</h3>
+<p>Virkemåte etter mislykket autentisering med brukernavn og passord, en av <code>none</code>, <code>nointeract</code> eller <code>interact</code>.</p>
+<p><code>none</code> brukes som standard og behandler en permanent autentiseringsfeil som avsluttende.</p>
+<p><code>nointeract</code> og <code>interact</code> tillater nye autentiseringsforsøk.</p>
+<h3 id="static_challenge">static_challenge</h3>
+<p>Statisk utfordringstekst som vises ved forespørsel om et autentiseringssvar.</p>
+<h3 id="static_challenge_echo">static_challenge_echo</h3>
+<p>Vis svaret på den statiske utfordringen i klartekst.</p>
+<h3 id="static_key">static_key</h3>
+<p>Innhold for statisk OpenVPN-nøkkel.</p>
+<p>Påkrevd i modusen <code>static_key</code>.</p>
+<p>I konflikt med <code>static_key_path</code>.</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>Sti til statisk OpenVPN-nøkkel.</p>
+<p>Påkrevd i modusen <code>static_key</code> når <code>static_key</code> ikke er angitt.</p>
+<p>I konflikt med <code>static_key</code>.</p>
+<h3 id="key_direction">key_direction</h3>
+<p>Retning for statisk nøkkel, enten <code>server</code> eller <code>client</code>.</p>
+<p>Nøkkelen brukes toveis hvis feltet er tomt. Bare tilgjengelig i modusen <code>static_key</code>.</p>
+<h3 id="tls">tls</h3>
+<p>Påkrevd i TLS-modus.</p>
+<p>TLS-konfigurasjon for OpenVPN-kontrollkanalen.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>Forventet navn i serversertifikatet.</p>
+<p>Verifisering av sertifikatnavn er deaktivert hvis feltet er tomt.</p>
+<h3 id="tlsserver_name_type">tls.server_name_type</h3>
+<p>Sertifikatfelt som matches av <code>tls.server_name</code>, en av <code>subject</code>, <code>name</code> eller <code>name-prefix</code>.</p>
+<p><code>name</code> brukes som standard når <code>tls.server_name</code> er angitt.</p>
+<p><code>subject</code> matcher hele sertifikatemnet (subject), <code>name</code> matcher common name nøyaktig, og <code>name-prefix</code> matcher et prefiks av common name.</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>Innhold for klarert CA-sertifikat.</p>
+<p>En av <code>tls.certificate</code>, <code>tls.certificate_path</code> eller <code>tls.peer_fingerprint</code> er påkrevd.</p>
+<p>I konflikt med <code>tls.certificate_path</code>.</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>Sti til klarert CA-sertifikat.</p>
+<p>En av <code>tls.certificate</code>, <code>tls.certificate_path</code> eller <code>tls.peer_fingerprint</code> er påkrevd.</p>
+<p>I konflikt med <code>tls.certificate</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Innhold for klientsertifikat.</p>
+<p>I konflikt med <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Sti til klientsertifikat.</p>
+<p>I konflikt med <code>tls.client_certificate</code>.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>Innhold for klientens private nøkkel.</p>
+<p>I konflikt med <code>tls.client_key_path</code>.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>Sti til klientens private nøkkel.</p>
+<p>I konflikt med <code>tls.client_key</code>.</p>
+<p>Klientsertifikatet og klientnøkkelen må enten begge være angitt eller begge være tomme.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Tillatte SHA-256-fingeravtrykk for serverens bladsertifikat.</p>
+<p>Hvert fingeravtrykk må bestå av 64 små heksadesimale tegn uten skilletegn.</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>Sti til en PEM- eller DER-sertifikatoppkevringsliste (CRL) som brukes til å avvise tilbakekalte serversertifikater.</p>
+<p>Deaktivert som standard.</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>Påkrevde nøkkelbruksmasker for serversertifikatet, skrevet som heksadesimale verdier i OpenVPN-formatet <code>remote-cert-ku</code>.</p>
+<p>Sertifikatet må inneholde alle biter fra minst én konfigurert maske.</p>
+<p>Deaktivert som standard.</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>Påkrevd utvidet nøkkelbruk (EKU) for serversertifikatet.</p>
+<p>OpenSSL-navn, objektidentifikatorer og aliasene <code>server</code> og <code>client</code> godtas.</p>
+<p>Når feltet er angitt, erstatter det standardkontrollen <code>tls.remote_certificate_tls</code>.</p>
+<p>I konflikt med en eksplisitt konfigurert <code>tls.remote_certificate_tls</code>.</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>Formålskontroll for motpartens sertifikat, en av <code>server</code>, <code>client</code> eller <code>none</code>.</p>
+<p><code>server</code> brukes som standard.</p>
+<p><code>none</code> deaktiverer formålskontrollen for sertifikatet.</p>
+<p>I konflikt med <code>tls.remote_certificate_eku</code>.</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>Sertifikatprofil, en av <code>insecure</code>, <code>legacy</code>, <code>preferred</code> eller <code>suiteb</code>.</p>
+<p><code>legacy</code> brukes som standard.</p>
+<p><code>insecure</code> godtar MD5- og SHA-1-signerte sertifikatkjeder og mindre eldre
+nøkler av hensyn til kompatibilitet med uforanderlige motparter. Bruk den bare når motparten ikke kan
+oppgraderes. <code>legacy</code> godtar SHA-1 men avviser MD5-signaturer; <code>preferred</code>
+krever sterkere signaturer og nøkler.</p>
+<p>Når <code>suiteb</code> er valgt, bruker TLS 1.2-chifferlisten som standard Suite B ECDHE-ECDSA AES-GCM-suitene når <code>tls.cipher</code> er tomt, og TLS-gruppene bruker <code>secp256r1</code> og <code>secp384r1</code> som standard når <code>tls.groups</code> er tomt.</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>Avviklet Netscape-sertifikatkontroll, enten <code>server</code> eller <code>client</code>.</p>
+<p>Deaktivert som standard. Foretrekk <code>tls.remote_certificate_tls</code>.</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>Minste TLS-versjon, en av <code>1.0</code>, <code>1.1</code>, <code>1.2</code> eller <code>1.3</code>.</p>
+<p><code>1.2</code> brukes som standard.</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>Høyeste TLS-versjon, en av <code>1.0</code>, <code>1.1</code>, <code>1.2</code> eller <code>1.3</code>.</p>
+<p>Den høyeste støttede versjonen brukes som standard.</p>
+<p>Verdien kan ikke være lavere enn <code>tls.version_min</code>.</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>Kolonseparerte OpenSSL- eller IANA-chiffersuitenavn som tillates for TLS 1.2 og tidligere, for eksempel <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> eller <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>. Rekkefølgen i listen ignoreres.</p>
+<p>Standard TLS-chiffersuiter brukes når feltet er tomt.</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>Kolonseparerte TLS-nøkkelutvekslingsgrupper. Rekkefølgen i listen ignoreres.</p>
+<p>Støttede grupper er <code>X25519</code>, <code>X25519MLKEM768</code>, <code>secp256r1</code>, <code>secp384r1</code> og <code>secp521r1</code>, inkludert deres vanlige OpenSSL- og NIST-aliaser. Navn skiller ikke mellom store og små bokstaver.</p>
+<p>Standard TLS-grupper brukes når feltet er tomt.</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>Innpakning av OpenVPN-kontrollkanalen.</p>
+<p>Tilsvarer OpenVPN <code>tls-auth</code>, <code>tls-crypt</code> og <code>tls-crypt-v2</code>.</p>
+<p>Deaktivert hvis feltet er tomt.</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p>Type kontrollkanalinnpakning, en av <code>tls_auth</code>, <code>tls_crypt</code> eller <code>tls_crypt_v2</code>.</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>Nøkkelinnhold for innpakning av kontrollkanalen.</p>
+<p>I konflikt med <code>tls.control_wrap.key_path</code>.</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>Sti til nøkkel for innpakning av kontrollkanalen.</p>
+<p>I konflikt med <code>tls.control_wrap.key</code>.</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p>Nøkkelretning for <code>tls-auth</code>, enten <code>server</code> eller <code>client</code>.</p>
+<p>Bare tilgjengelig når <code>tls.control_wrap.type</code> er <code>tls_auth</code>. Nøkkelen brukes toveis hvis feltet er tomt.</p>
+<h3 id="cipher">cipher</h3>
+<p>Datakanalchiffer som brukes i modusen <code>static_key</code>.</p>
+<p>Oppstrømsstandarden <code>BF-CBC</code> for statisk nøkkel brukes når feltet er tomt. Chiffere for statisk nøkkel omfatter <code>BF-CBC</code>,
+<code>CAST5-CBC</code>, <code>DES-CBC</code>, <code>DES-EDE-CBC</code>, <code>DES-EDE3-CBC</code>, familiene AES-CBC,
+ARIA-CBC og Camellia-CBC, <code>SEED-CBC</code>, <code>SM4-CBC</code> samt <code>NONE</code>.</p>
+<p>Bare tilgjengelig i modusen <code>static_key</code>.</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>Tillatte datakanalchiffere for OpenVPN.</p>
+<p>Bare tilgjengelig i TLS-modus.</p>
+<p><code>AES-256-GCM</code>, <code>AES-128-GCM</code> og <code>CHACHA20-POLY1305</code> brukes som standard.</p>
+<p>AES-GCM-familien omfatter <code>AES-192-GCM</code>. Bevarte chiffere omfatter CBC-,
+CFB- og OFB-variantene av AES, ARIA, Camellia, DES, Blowfish og CAST5, CBC-,
+CFB- og OFB-variantene av SEED og SM4 samt <code>NONE</code>. CFB og OFB er bare tilgjengelige
+i TLS-modus.</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>Datakanalchiffer for motparter som ikke støtter chifferforhandling.</p>
+<p>Deaktivert som standard.</p>
+<p>Bare tilgjengelig i TLS-modus.</p>
+<h3 id="auth">auth</h3>
+<p>Autentiseringssammendrag (digest) for OpenVPN-datakanalen.</p>
+<p><code>SHA1</code> brukes som standard. Gjelder bare for datachiffere uten AEAD og for <code>tls_auth</code>.</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>Maksimal OpenVPN UDP-pakkestørrelse som brukes til å begrense MSS for TCP-tilkoblinger gjennom tunnelen.</p>
+<p>Når feltet er tomt, brukes OpenVPNs oppstrømsstandard: <code>fragment</code> når det er konfigurert,
+ellers <code>1492</code> for standard tunnel-MTU eller den konfigurerte tunnel-MTU-en.</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>Deaktiver MSS-begrensning, inkludert standardbegrensningen.</p>
+<p>I konflikt med <code>mss_fix</code> og <code>mss_fix_mode</code>.</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>OpenVPN MSS-beregningsmodus for en eksplisitt <code>mss_fix</code>, enten <code>mtu</code> eller <code>fixed</code>.</p>
+<p>En tom verdi bruker OpenVPNs normale innkapslingsbevisste beregning. <code>mtu</code> tar også hensyn til de ytre IP- og UDP/TCP-transporthodene. <code>fixed</code> behandler <code>mss_fix</code> som en indre IPv4-pakkestørrelse.</p>
+<p>Krever <code>mss_fix</code>.</p>
+<h3 id="fragment">fragment</h3>
+<p>Maksimal OpenVPN UDP-pakkestørrelse som brukes til fragmentering i OpenVPN-datakanalen.</p>
+<p>Deaktivert ved <code>0</code>. En verdi ulik null må være minst <code>68</code>.</p>
+<p>I konflikt med TCP-transport.</p>
+<h3 id="replay_window">replay_window</h3>
+<p>Størrelse på replay-vinduet for UDP-datakanalen. <code>64</code> brukes som standard. Maksimum er <code>65536</code>.</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>Varighet for replay-vinduet for UDP-datakanalen. <code>15s</code> brukes som standard, og maksimum er <code>10m</code>.</p>
+<p>Verdien må bruke hele sekunder.</p>
+<h3 id="compression">compression</h3>
+<p>Innrammingsmodus for OpenVPN <code>compress</code>, en av <code>none</code>, <code>no</code>, <code>lz4</code>, <code>lz4-v2</code>, <code>stub</code>, <code>stub-v2</code>, <code>disabled</code> eller <code>off</code>.</p>
+<p>Deaktivert som standard.</p>
+<h3 id="compression_lzo">compression_lzo</h3>
+<p>Modus for OpenVPN <code>comp-lzo</code>, en av <code>none</code>, <code>no</code>, <code>yes</code>, <code>adaptive</code>, <code>asym</code>, <code>disabled</code> eller <code>off</code>.</p>
+<p>Deaktivert som standard.</p>
+<h3 id="allow_compression">allow_compression</h3>
+<p>Retningslinje for komprimering som pushes fra serveren, en av <code>no</code>, <code>asym</code> eller <code>yes</code>.</p>
+<p><code>no</code> brukes som standard og tillater bare komprimeringsstub-innramming. <code>asym</code> godtar komprimerte pakker fra serveren, men komprimerer ikke utgående pakker. <code>yes</code> er et eldre alias for <code>asym</code>.</p>
+<p>I konflikt med ikke-stubkomprimering aktivert av <code>compression</code> eller <code>compression_lzo</code> når satt til <code>no</code>.</p>
+<h3 id="route_no_pull">route_no_pull</h3>
+<p>Ignorer ruter, DNS- og DHCP-innstillinger, rutemetrikker, <code>redirect-gateway</code>,
+<code>redirect-private</code>, <code>block-ipv6</code> og <code>block-outside-dns</code> som pushes fra serveren.</p>
+<p>Deaktivert som standard.</p>
+<h3 id="pull_filters">pull_filters</h3>
+<p>Ordnede filtre for alternativer som pushes fra serveren.</p>
+<p>Det første filteret hvis <code>text</code> er et prefiks (med skille mellom store og små bokstaver) av hele det pushede alternativet blir brukt. Alternativer som ikke matcher noe filter, godtas.</p>
+<h3 id="pull_filtersaction">pull_filters.action</h3>
+<p><strong>Påkrevd</strong></p>
+<p>Filterhandling, en av <code>accept</code>, <code>ignore</code> eller <code>reject</code>.</p>
+<p><code>accept</code> bruker alternativet, <code>ignore</code> forkaster det, og <code>reject</code> avslutter tilkoblingen.</p>
+<h3 id="pull_filterstext">pull_filters.text</h3>
+<p><strong>Påkrevd</strong></p>
+<p>Prefiks med skille mellom store og små bokstaver som matches mot navnet og verdien til det pushede alternativet.</p>
+<p>For eksempel matcher <code>route </code> pushede IPv4-rutealternativer uten å matche <code>route-gateway</code>.</p>
+<h3 id="routes">routes</h3>
+<p>IPv4- og IPv6-prefikser som foretrekkes av sing-box-ruting for dette OpenVPN-endepunktet.</p>
+<p>Disse rutene brukes i tillegg til ruter som godtas fra serveren.</p>
+<h3 id="route_gateway">route_gateway</h3>
+<p>IPv4-gateway for ruter gjennom OpenVPN-endepunktet.</p>
+<p>Når feltet er tomt, brukes VPN-gatewayen mottatt fra serveren.</p>
+<h3 id="route_metric">route_metric</h3>
+<p>Standard metrikk for ruter gjennom OpenVPN-endepunktet.</p>
+<p>Plattformens standard brukes når verdien er <code>0</code>.</p>
+<h3 id="redirect_gateway">redirect_gateway</h3>
+<p>Foretrekk OpenVPN-endepunktet for alle IPv4-destinasjoner i sing-box-ruting.</p>
+<p>Deaktivert som standard.</p>
+<h3 id="redirect_gateway_flags">redirect_gateway_flags</h3>
+<p>Flagg for OpenVPN <code>redirect-gateway</code>.</p>
+<p><code>!ipv4</code> deaktiverer IPv4-preferanse, <code>def1</code> representerer den med to <code>/1</code>-prefikser,
+og <code>ipv6</code> foretrekker også de oppstrømsspesifikke IPv6-prefiksene.
+<code>local</code>, <code>autolocal</code>, <code>bypass-dhcp</code> og <code>bypass-dns</code> har ingen effekt.
+<code>block-local</code> støttes ikke.</p>
+<p>Tomt som standard.</p>
+<h3 id="redirect_private">redirect_private</h3>
+<p>Godta <code>redirect_gateway_flags</code> uten å legge til en preferanse for standardrute.</p>
+<p>Deaktivert som standard.</p>
+<h3 id="block_ipv6">block_ipv6</h3>
+<p>Avvis IPv6-trafikk lokalt i stedet for å sende den gjennom VPN-et.</p>
+<p>Deaktivert som standard.</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>Intervall etter hvilket klienten sender et datakanal-ping når ingen pakke har blitt sendt til serveren.</p>
+<p>En <code>ping</code>-verdi som pushes fra serveren overstyrer denne verdien.</p>
+<p>Verdien må bruke hele sekunder.</p>
+<p>Deaktivert som standard.</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>Tid uten mottak av en pakke etter hvilken klienten kobler til serveren på nytt.</p>
+<p>En <code>ping-restart</code>-verdi som pushes fra serveren overstyrer denne verdien.</p>
+<p>Verdien må bruke hele sekunder.</p>
+<p>Når feltet er tomt, brukes <code>120s</code> for UDP-tilkoblinger med pull aktivert inntil
+serveren pusher en annen verdi. Det brukes ikke noe standard tidsavbrudd for mottak for TCP.</p>
+<h3 id="ping_restart_disabled">ping_restart_disabled</h3>
+<p>Deaktiver det innledende UDP-pull-tidsavbruddet på <code>120s</code> og eventuelle lokalt konfigurerte ping-restart-tidsavbrudd.</p>
+<p>I konflikt med <code>ping_restart</code>.</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>Intervall for TLS-reforhandling i OpenVPN.</p>
+<p>Når feltet er tomt, brukes OpenVPN-standarden <code>1h</code>.</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>Deaktiver tidsbasert TLS-reforhandling, inkludert standardintervallet.</p>
+<p>I konflikt med <code>renegotiate_interval</code>.</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>Reforhandle datakanalnøkler etter dette antallet byte. <code>0</code> bruker OpenVPNs chifferavhengige standard.</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>Reforhandle datakanalnøkler etter dette antallet pakker. <code>0</code> bruker OpenVPNs chifferavhengige standard.</p>
+<h3 id="tls_timeout">tls_timeout</h3>
+<p>Innledende tidsavbrudd for gjensending av TLS-kontrollpakker. OpenVPN-standarden <code>2s</code> brukes når feltet er tomt.</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>Maksimal tillatt tid for det innledende TLS-håndtrykket og hver reforhandling. OpenVPN-standarden <code>1m</code> brukes når feltet er tomt.</p>
+<h3 id="explicit_exit_notify">explicit_exit_notify</h3>
+<p>Antall OpenVPN-avslutningsvarsler som sendes når en UDP-tilkobling lukkes.</p>
+<p>Varsler sendes med ett sekunds mellomrom. Deaktivert ved <code>0</code>.</p>
+<h3 id="system">system</h3>
+<p>Bruk et systemgrensesnitt.</p>
+<p>Krever utvidede rettigheter og kan ikke komme i konflikt med eksisterende systemgrensesnitt.</p>
+<p>Hvis feltet er deaktivert, bruker sing-box den interne nettverksstakken.</p>
+<h3 id="name">name</h3>
+<p>Tilpasset grensesnittnavn for systemgrensesnittet.</p>
+<p>Et automatisk generert <code>ovpn</code>-grensesnittnavn brukes som standard.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU for OpenVPN-grensesnittet.</p>
+<p>Når feltet er tomt, brukes <code>1500</code> inntil en serverpushet MTU mottas.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="Siden sing-box 1.15.0"></aside>
+<p>Tillat at endepunktet kobles fra ved behov.</p>
+<h2 id="udp-nat-fields">UDP NAT-felt</h2>
+<p>Se <a href="/nb/docs/configuration/shared/udp-nat/">UDP NAT-felt</a> for detaljer.</p>
+<h2 id="dial-fields">Dial-felt</h2>
+<p>Se <a href="/nb/docs/configuration/shared/dial/">Dial-felt</a> for detaljer.</p>
+<h2 id="interactive-authentication">Interaktiv autentisering</h2>
+<p>Bruk <code>Verktøy</code> &gt; <code>Endepunkter</code> i sing-box-dashbordet eller en hvilken som helst grafisk sing-box-klient for å autentisere og administrere endepunktet.</p>
+14:["$","$L23",null,{"lang":"nb","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenVPN-klient","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"OpenVPN-klient · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/nb/docs/configuration/endpoint/openvpn-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

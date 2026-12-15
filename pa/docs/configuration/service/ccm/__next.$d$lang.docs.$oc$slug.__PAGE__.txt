@@ -1,0 +1,141 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1a52,<aside data-type="error" data-title="sing-box 1.14.10 ਵਿੱਚ ਹਟਾਇਆ ਗਿਆ">
+<p>CCM ਸੇਵਾ ਨੂੰ sing-box 1.14.10 ਵਿੱਚ ਹਟਾ ਦਿੱਤਾ ਗਿਆ ਸੀ। ਇਸ ਵਰਤੋਂ ਦਾ ਕੋਈ ਮੁੱਲ ਨਹੀਂ ਹੈ; ਇਸ ਦੀ ਬਜਾਏ ADE ਵਰਤੋ। ਇਹ ਸੇਵਾ ਲੰਬੇ ਸਮੇਂ ਤੋਂ ਸਹੀ ਢੰਗ ਨਾਲ ਕੰਮ ਕਰਨ ਵਿੱਚ ਅਸਮਰੱਥ ਰਹੀ ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਜੋਖ਼ਮ ਹਨ।</p>
+</aside>
+<p>CCM (Claude Code Multiplexer) ਸੇਵਾ ਇੱਕ ਮਲਟੀਪਲੈਕਸਿੰਗ ਸੇਵਾ ਹੈ ਜੋ ਤੁਹਾਨੂੰ ਕਸਟਮ ਟੋਕਨਾਂ ਰਾਹੀਂ ਰਿਮੋਟ ਤੌਰ 'ਤੇ ਆਪਣੀ ਲੋਕਲ Claude Code ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਤੱਕ ਪਹੁੰਚ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿੰਦੀ ਹੈ।</p>
+<p>ਇਹ ਤੁਹਾਡੀ ਲੋਕਲ ਮਸ਼ੀਨ 'ਤੇ Claude ਦੇ API ਨਾਲ OAuth ਪ੍ਰਮਾਣੀਕਰਨ ਸੰਭਾਲਦੀ ਹੈ ਜਦੋਂ ਕਿ ਰਿਮੋਟ Claude Code ਨੂੰ <code>ANTHROPIC_AUTH_TOKEN</code> ਵਾਤਾਵਰਨ ਵੇਰੀਏਬਲ ਰਾਹੀਂ ਪ੍ਰਮਾਣੀਕਰਨ ਟੋਕਨ ਵਰਤ ਕੇ ਪ੍ਰਮਾਣਿਤ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿੰਦੀ ਹੈ।</p>
+<h3 id="structure">ਢਾਂਚਾ</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ccm&quot;,
+
+  ... // ਲਿਸਨ ਫ਼ੀਲਡ
+
+  &quot;credential_path&quot;: &quot;&quot;,
+  &quot;usages_path&quot;: &quot;&quot;,
+  &quot;users&quot;: [],
+  &quot;headers&quot;: {},
+  &quot;detour&quot;: &quot;&quot;,
+  &quot;tls&quot;: {}
+}
+</code></pre>
+<h3 id="listen-fields">ਲਿਸਨ ਫ਼ੀਲਡ</h3>
+<p>ਵੇਰਵਿਆਂ ਲਈ <a href="/pa/docs/configuration/shared/listen/">ਲਿਸਨ ਫ਼ੀਲਡ</a> ਦੇਖੋ।</p>
+<h3 id="fields">ਫ਼ੀਲਡ</h3>
+<h4 id="credential_path">credential_path</h4>
+<p>Claude Code OAuth ਪ੍ਰਮਾਣ-ਪੱਤਰ ਫ਼ਾਈਲ ਦਾ ਪਾਥ।</p>
+<p>ਜੇ ਨਿਰਧਾਰਤ ਨਾ ਕੀਤਾ ਜਾਵੇ, ਤਾਂ ਡਿਫ਼ੌਲਟ ਹੈ:</p>
+<ul>
+<li>ਜੇ <code>CLAUDE_CONFIG_DIR</code> ਵਾਤਾਵਰਨ ਵੇਰੀਏਬਲ ਸੈੱਟ ਹੋਵੇ ਤਾਂ <code>$CLAUDE_CONFIG_DIR/.credentials.json</code></li>
+<li>ਨਹੀਂ ਤਾਂ <code>~/.claude/.credentials.json</code></li>
+</ul>
+<p>macOS 'ਤੇ, ਪ੍ਰਮਾਣ-ਪੱਤਰ ਪਹਿਲਾਂ ਸਿਸਟਮ ਕੀਚੇਨ ਤੋਂ ਪੜ੍ਹੇ ਜਾਂਦੇ ਹਨ, ਫਿਰ ਅਣਉਪਲਬਧ ਹੋਣ 'ਤੇ ਫ਼ਾਈਲ 'ਤੇ ਫ਼ਾਲਬੈਕ ਕਰਦੇ ਹਨ।</p>
+<p>ਰਿਫ਼ਰੈਸ਼ ਕੀਤੇ ਟੋਕਨ ਆਪਣੇ ਆਪ ਉਸੇ ਟਿਕਾਣੇ 'ਤੇ ਵਾਪਸ ਲਿਖੇ ਜਾਂਦੇ ਹਨ।</p>
+<h4 id="usages_path">usages_path</h4>
+<p>ਇਕੱਠੇ ਕੀਤੇ API ਵਰਤੋਂ ਅੰਕੜਿਆਂ ਨੂੰ ਸਟੋਰ ਕਰਨ ਲਈ ਫ਼ਾਈਲ ਦਾ ਪਾਥ।</p>
+<p>ਜੇ ਨਿਰਧਾਰਤ ਨਾ ਕੀਤਾ ਜਾਵੇ ਤਾਂ ਵਰਤੋਂ ਟਰੈਕਿੰਗ ਅਸਮਰੱਥ ਹੁੰਦੀ ਹੈ।</p>
+<p>ਜਦੋਂ ਸਮਰੱਥ ਹੋਵੇ, ਤਾਂ ਸੇਵਾ ਵਿਆਪਕ ਅੰਕੜਿਆਂ ਨੂੰ ਟਰੈਕ ਅਤੇ ਸੇਵ ਕਰਦੀ ਹੈ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ:</p>
+<ul>
+<li>ਬੇਨਤੀ ਗਿਣਤੀ</li>
+<li>ਟੋਕਨ ਵਰਤੋਂ (ਇਨਪੁੱਟ, ਆਊਟਪੁੱਟ, ਕੈਸ਼ ਰੀਡ, ਕੈਸ਼ ਕ੍ਰਿਏਸ਼ਨ)</li>
+<li>Claude API ਕੀਮਤ ਦੇ ਆਧਾਰ 'ਤੇ USD ਵਿੱਚ ਗਣਨਾ ਕੀਤੀ ਲਾਗਤ</li>
+</ul>
+<p>ਅੰਕੜਿਆਂ ਨੂੰ ਮਾਡਲ, ਸੰਦਰਭ ਵਿੰਡੋ (200k ਸਟੈਂਡਰਡ ਬਨਾਮ 1M ਪ੍ਰੀਮੀਅਮ) ਅਤੇ ਪ੍ਰਮਾਣੀਕਰਨ ਸਮਰੱਥ ਹੋਣ 'ਤੇ ਵਿਕਲਪਿਕ ਤੌਰ 'ਤੇ ਵਰਤੋਂਕਾਰ ਅਨੁਸਾਰ ਵਿਵਸਥਿਤ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।</p>
+<p>ਅੰਕੜਾ ਫ਼ਾਈਲ ਹਰ ਮਿੰਟ ਅਤੇ ਸੇਵਾ ਬੰਦ ਹੋਣ 'ਤੇ ਆਪਣੇ ਆਪ ਸੇਵ ਹੁੰਦੀ ਹੈ।</p>
+<h4 id="users">users</h4>
+<p>ਟੋਕਨ ਪ੍ਰਮਾਣੀਕਰਨ ਲਈ ਅਧਿਕਾਰਤ ਵਰਤੋਂਕਾਰਾਂ ਦੀ ਸੂਚੀ।</p>
+<p>ਜੇ ਖਾਲੀ ਹੋਵੇ, ਤਾਂ ਕਿਸੇ ਪ੍ਰਮਾਣੀਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ ਹੈ।</p>
+<p>ਆਬਜੈਕਟ ਫ਼ਾਰਮੈਟ:</p>
+<pre><code class="language-json">{
+  &quot;name&quot;: &quot;&quot;,
+  &quot;token&quot;: &quot;&quot;
+}
+</code></pre>
+<p>ਆਬਜੈਕਟ ਫ਼ੀਲਡ:</p>
+<ul>
+<li><code>name</code>: ਟਰੈਕਿੰਗ ਦੇ ਉਦੇਸ਼ਾਂ ਲਈ ਵਰਤੋਂਕਾਰ ਨਾਮ ਪਛਾਣਕਰਤਾ।</li>
+<li><code>token</code>: ਪ੍ਰਮਾਣੀਕਰਨ ਲਈ Bearer ਟੋਕਨ। Claude Code <code>ANTHROPIC_AUTH_TOKEN</code> ਵਾਤਾਵਰਨ ਵੇਰੀਏਬਲ ਨੂੰ ਆਪਣੇ ਟੋਕਨ ਮੁੱਲ 'ਤੇ ਸੈੱਟ ਕਰਕੇ ਪ੍ਰਮਾਣਿਤ ਕਰਦਾ ਹੈ।</li>
+</ul>
+<h4 id="headers">headers</h4>
+<p>Claude API ਨੂੰ ਭੇਜਣ ਲਈ ਕਸਟਮ HTTP ਹੈਡਰ।</p>
+<p>ਇਹ ਹੈਡਰ ਉਸੇ ਨਾਮ ਵਾਲੇ ਕਿਸੇ ਵੀ ਮੌਜੂਦਾ ਹੈਡਰ ਨੂੰ ਓਵਰਰਾਈਡ ਕਰਨਗੇ।</p>
+<h4 id="detour">detour</h4>
+<p>Claude API ਨਾਲ ਕਨੈਕਟ ਕਰਨ ਲਈ ਆਊਟਬਾਊਂਡ ਟੈਗ।</p>
+<h4 id="tls">tls</h4>
+<p>TLS ਸੰਰਚਨਾ, <a href="/pa/docs/configuration/shared/tls/#inbound">TLS</a> ਦੇਖੋ।</p>
+<h3 id="example">ਉਦਾਹਰਨ</h3>
+<h4 id="server">ਸਰਵਰ</h4>
+<pre><code class="language-json">{
+  &quot;services&quot;: [
+    {
+      &quot;type&quot;: &quot;ccm&quot;,
+      &quot;listen&quot;: &quot;0.0.0.0&quot;,
+      &quot;listen_port&quot;: 8080,
+      &quot;usages_path&quot;: &quot;./claude-usages.json&quot;,
+      &quot;users&quot;: [
+        {
+          &quot;name&quot;: &quot;alice&quot;,
+          &quot;token&quot;: &quot;ak-ccm-hello-world&quot;
+        },
+        {
+          &quot;name&quot;: &quot;bob&quot;,
+          &quot;token&quot;: &quot;ak-ccm-hello-bob&quot;
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+<h4 id="client">ਕਲਾਇੰਟ</h4>
+<pre><code class="language-bash">export ANTHROPIC_BASE_URL=&quot;http://127.0.0.1:8080&quot;
+export ANTHROPIC_AUTH_TOKEN=&quot;ak-ccm-hello-world&quot;
+
+claude
+</code></pre>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"pa","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"CCM","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/service/ccm","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"pa","slug":["configuration","service","ccm"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"pa","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"pa","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"CCM · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/pa/docs/configuration/service/ccm/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

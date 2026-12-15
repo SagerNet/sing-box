@@ -1,0 +1,1349 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"migration","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ml","slug":["migration"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ml","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ml","docs","migration",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ml","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:Td011,<h2 id="1150">1.15.0</h2>
+<h3 id="migrate-tun-stack">TUN സ്റ്റാക്ക് മൈഗ്രേറ്റ് ചെയ്യുക</h3>
+<p>1.15.0 മുതൽ, sing-tun അതിന്റെ സ്വന്തം TCP/IP സ്റ്റാക്ക് ഉപയോഗിക്കുന്നു, ഇത് പരമാവധി പ്രകടനം, ഊർജ്ജ കാര്യക്ഷമത, മെമ്മറി ഉപയോഗം എന്നിവയിൽ മുമ്പത്തെ എല്ലാ നടപ്പാക്കലുകളേക്കാളും ഗണ്യമായ പുരോഗതി നൽകുന്നു.
+ഇത് ഉപയോഗിക്കാൻ <code>stack</code> ഓപ്ഷൻ നീക്കം ചെയ്യുക.</p>
+<p><code>stack</code> ഓപ്ഷൻ sing-box 1.15.0-ൽ ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, sing-box 1.17.0-ൽ നീക്കം ചെയ്യപ്പെടും.</p>
+<p><code>with_gvisor</code> <a href="/ml/docs/installation/build-from-source/#build-tags">ബിൽഡ് ടാഗ്</a> ഇനി ഡിഫോൾട്ടായി ഉൾപ്പെടുത്തിയിട്ടില്ല;
+അതില്ലാതെ <code>gvisor</code> അല്ലെങ്കിൽ <code>mixed</code> കോൺഫിഗർ ചെയ്യുന്നത് ഒരു ഒഴിവാക്കൽ മുന്നറിയിപ്പിന് കാരണമാവുകയും sing-tun-ന്റെ സ്വന്തം TCP/IP സ്റ്റാക്കിലേക്ക് ഫോൾബാക്ക് ആകുകയും ചെയ്യുന്നു.</p>
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.18.0.1/30&quot;],
+      &quot;stack&quot;: &quot;system&quot;
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="മൈഗ്രേറ്റ് ചെയ്തത്">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.18.0.1/30&quot;]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1140">1.14.0</h2>
+<h3 id="migrate-the-macos-standalone-client-data">macOS സ്റ്റാൻഡ്‌അലോൺ ക്ലയന്റ് ഡാറ്റ മൈഗ്രേറ്റ് ചെയ്യുക</h3>
+<p>Apple പ്ലാറ്റ്‌ഫോം ക്ലയന്റുകൾ ഒരു പുതിയ Apple ഡെവലപ്പർ അക്കൗണ്ടിലേക്ക് മൈഗ്രേറ്റ് ചെയ്തു, അതിനാൽ macOS സ്റ്റാൻഡ്‌അലോൺ ക്ലയന്റ് ഒരു പുതിയ ആപ്ലിക്കേഷനാണ്, പ്രൊഫൈലുകളും ക്രമീകരണങ്ങളും സ്വയമേവ പകർത്തപ്പെടില്ല.</p>
+<p>sing-box 1.14.0-rc.2 അല്ലെങ്കിൽ അതിനുശേഷമുള്ളത് ആരംഭിക്കുന്നതിന് മുമ്പ്, താഴെ പറയുന്ന കമാൻഡുകൾ ഉപയോഗിച്ച് അവ മൈഗ്രേറ്റ് ചെയ്യാം:</p>
+<pre><code class="language-bash">mv ~/Library/Group\ Containers/287TTNZF8L.io.nekohasekai.sfavt \
+  ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+xattr -c ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+rm ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt/.com.apple.containermanagerd.metadata.plist
+</code></pre>
+<p>ഈ കമാൻഡിന്റെ പഴയ പതിപ്പ് ഉപയോഗിച്ച് നിങ്ങൾ ഇതിനകം മൈഗ്രേറ്റ് ചെയ്തിട്ടുണ്ടെങ്കിൽ, സ്റ്റാർട്ടപ്പിൽ ഒരു അനുമതി പ്രോംപ്റ്റ് ദൃശ്യമാകുകയാണെങ്കിൽ, താഴെ പറയുന്ന കമാൻഡുകൾ പ്രവർത്തിപ്പിച്ച് ആപ്ലിക്കേഷൻ പുനരാരംഭിക്കുക:</p>
+<pre><code class="language-bash">xattr -c ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+rm ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt/.com.apple.containermanagerd.metadata.plist
+tccutil reset All io.nekohasekai.sfamt.standalone
+</code></pre>
+<h3 id="migrate-inline-acme-to-certificate-provider">ഇൻലൈൻ ACME-യെ സർട്ടിഫിക്കറ്റ് ദാതാവിലേക്ക് മൈഗ്രേറ്റ് ചെയ്യുക</h3>
+<p>TLS-ലെ ഇൻലൈൻ ACME ഓപ്ഷനുകൾ ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, അവയ്ക്ക് പകരം സർട്ടിഫിക്കറ്റ് ദാതാക്കളെ ഉപയോഗിക്കാം.</p>
+<p>മിക്ക <code>tls.acme</code> ഫീൽഡുകളും മാറ്റമില്ലാതെ ACME സർട്ടിഫിക്കറ്റ് ദാതാവിലേക്ക് മാറ്റാവുന്നതാണ്.
+sing-box 1.14.0-ൽ പുതുതായി ചേർത്ത ഫീൽഡുകൾക്കായി <a href="/ml/docs/configuration/shared/certificate-provider/acme/">ACME</a> കാണുക.</p>
+<aside data-type="info" data-title="അവലംബങ്ങൾ">
+<p><a href="/ml/docs/configuration/shared/tls/#certificate_provider">TLS</a> /
+<a href="/ml/docs/configuration/shared/certificate-provider/">സർട്ടിഫിക്കറ്റ് ദാതാവ്</a></p>
+</aside>
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;acme&quot;: {
+          &quot;domain&quot;: [&quot;example.com&quot;],
+          &quot;email&quot;: &quot;admin@example.com&quot;
+        }
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="ഇൻലൈൻ">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;certificate_provider&quot;: {
+          &quot;type&quot;: &quot;acme&quot;,
+          &quot;domain&quot;: [&quot;example.com&quot;],
+          &quot;email&quot;: &quot;admin@example.com&quot;
+        }
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="പങ്കിട്ടത്">
+<pre><code class="language-json">{
+  &quot;certificate_providers&quot;: [
+    {
+      &quot;type&quot;: &quot;acme&quot;,
+      &quot;tag&quot;: &quot;my-cert&quot;,
+      &quot;domain&quot;: [&quot;example.com&quot;],
+      &quot;email&quot;: &quot;admin@example.com&quot;
+    }
+  ],
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;certificate_provider&quot;: &quot;my-cert&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-address-filter-fields-to-response-matching">അഡ്രസ് ഫിൽട്ടർ ഫീൽഡുകൾ പ്രതികരണ പൊരുത്തപ്പെടുത്തലിലേക്ക് മൈഗ്രേറ്റ് ചെയ്യുക</h3>
+<p>DNS നിയമങ്ങളിലെ ലെഗസി അഡ്രസ് ഫിൽട്ടർ ഫീൽഡുകൾ (<code>match_response</code> ഇല്ലാതെ <code>ip_cidr</code>, <code>ip_is_private</code>), അതുപോലെ ലെഗസി <code>rule_set_ip_cidr_accept_empty</code> DNS നിയമ ഇനം എന്നിവ ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു. DNS നിയമങ്ങൾ sing-box 1.14.0-ൽ ചേർത്ത <code>evaluate</code>, <code>match_response</code>, അല്ലെങ്കിൽ <code>ip_version</code> പോലുള്ള സവിശേഷതകൾ ഉപയോഗിക്കുമ്പോൾ, <code>match_response</code> ഇല്ലാതെ <code>ip_cidr</code> ഇനങ്ങൾ മാത്രം അടങ്ങിയ ഒരു റൂൾ സെറ്റിനെ (ഉദാഹരണത്തിന്, ഒരു GeoIP റൂൾ സെറ്റ്) പരാമർശിക്കുന്ന DNS നിയമവും സ്റ്റാർട്ടപ്പിൽ നിരസിക്കപ്പെടും.</p>
+<p>sing-box 1.14.0-ൽ, ഒരു DNS പ്രതികരണം ലഭ്യമാക്കാൻ <a href="/ml/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> പ്രവർത്തനം ഉപയോഗിക്കുക, തുടർന്ന് <code>match_response</code> ഉപയോഗിച്ച് അതിനെതിരെ വ്യക്തമായി പൊരുത്തപ്പെടുത്തുക.</p>
+<aside data-type="info" data-title="അവലംബങ്ങൾ">
+<p><a href="/ml/docs/configuration/dns/rule/">DNS നിയമം</a> /
+<a href="/ml/docs/configuration/dns/rule_action/#evaluate">DNS നിയമ പ്രവർത്തനം</a></p>
+</aside>
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      },
+      {
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;evaluate&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      },
+      {
+        &quot;match_response&quot;: true,
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      },
+      {
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-independent-dns-cache">സ്വതന്ത്ര DNS കാഷെ മൈഗ്രേറ്റ് ചെയ്യുക</h3>
+<p><code>independent_cache</code> ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, ആ ഫീൽഡ് നീക്കം ചെയ്യുക.</p>
+<aside data-type="info" data-title="അവലംബങ്ങൾ">
+<p><a href="/ml/docs/configuration/dns/">DNS</a></p>
+</aside>
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;independent_cache&quot;: true
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {}
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-store_rdrc">store_rdrc മൈഗ്രേറ്റ് ചെയ്യുക</h3>
+<p><code>store_rdrc</code> ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, ഇതിന് പകരം <code>store_dns</code> ഉപയോഗിക്കാം, ഇത് പൂർണ്ണ DNS കാഷെ കാഷെ ഫയലിൽ നിലനിർത്തുന്നു.</p>
+<aside data-type="info" data-title="അവലംബങ്ങൾ">
+<p><a href="/ml/docs/configuration/experimental/cache-file/">കാഷെ ഫയൽ</a></p>
+</aside>
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;store_rdrc&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;store_dns&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="ip_version-and-query_type-behavior-changes-in-dns-rules">DNS നിയമങ്ങളിലെ ip_version, query_type സ്വഭാവ മാറ്റങ്ങൾ</h3>
+<p>sing-box 1.14.0-ൽ, DNS നിയമങ്ങളിലെ <a href="/ml/docs/configuration/dns/rule/#ip_version"><code>ip_version</code></a>, <a href="/ml/docs/configuration/dns/rule/#query_type"><code>query_type</code></a> എന്നിവയുടെയും പരാമർശിച്ച റൂൾ സെറ്റുകളിലെ <a href="/ml/docs/configuration/rule-set/headless-rule/#query_type"><code>query_type</code></a> എന്നതിന്റെയും സ്വഭാവം രണ്ട് തരത്തിൽ മാറുന്നു.</p>
+<p>ഒന്നാമതായി, <code>server</code> സജ്ജീകരിച്ചിട്ടില്ലാത്ത <a href="/ml/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a> റൂട്ട് നിയമ പ്രവർത്തനം പോലെ, ഒരു പ്രത്യേക DNS സെർവറിനെ ലക്ഷ്യമിടാത്ത ആന്തരിക ഡൊമെയ്ൻ റെസല്യൂഷനിൽ നിന്ന് ഒരു DNS നിയമം പൊരുത്തപ്പെടുമ്പോഴും ഈ ഫീൽഡുകൾ ഇപ്പോൾ പ്രാബല്യത്തിൽ വരുന്നു.</p>
+<p>രണ്ടാമതായി, ഒരു DNS നിയമത്തിൽ <code>ip_version</code> അല്ലെങ്കിൽ <code>query_type</code> സജ്ജീകരിക്കുന്നത്, അല്ലെങ്കിൽ <code>query_type</code> അടങ്ങിയ ഒരു റൂൾ സെറ്റിനെ പരാമർശിക്കുന്നത്, അതേ DNS കോൺഫിഗറേഷനിൽ DNS നിയമങ്ങളിലെ ലെഗസി അഡ്രസ് ഫിൽട്ടർ ഫീൽഡുകൾ, ലെഗസി <code>strategy</code> DNS നിയമ പ്രവർത്തന ഓപ്ഷൻ, അല്ലെങ്കിൽ ലെഗസി <code>rule_set_ip_cidr_accept_empty</code> DNS നിയമ ഇനം എന്നിവയുമായി ഇനി പൊരുത്തപ്പെടില്ല. അത്തരമൊരു കോൺഫിഗറേഷൻ സ്റ്റാർട്ടപ്പിൽ നിരസിക്കപ്പെടും. ഈ ഫീൽഡുകളെ വിലാസാധിഷ്ഠിത ഫിൽട്ടറിംഗുമായി സംയോജിപ്പിക്കാൻ, <a href="/ml/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> പ്രവർത്തനവും <a href="/ml/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> ഉം വഴി പ്രതികരണ പൊരുത്തപ്പെടുത്തലിലേക്ക് മൈഗ്രേറ്റ് ചെയ്യുക, <a href="#migrate-address-filter-fields-to-response-matching">അഡ്രസ് ഫിൽട്ടർ ഫീൽഡുകൾ പ്രതികരണ പൊരുത്തപ്പെടുത്തലിലേക്ക് മൈഗ്രേറ്റ് ചെയ്യുക</a> കാണുക.</p>
+<aside data-type="info" data-title="അവലംബങ്ങൾ">
+<p><a href="/ml/docs/configuration/dns/rule/">DNS നിയമം</a> /
+<a href="/ml/docs/configuration/rule-set/headless-rule/">ഹെഡ്‌ലെസ് നിയമം</a> /
+<a href="/ml/docs/configuration/route/rule_action/#resolve">റൂട്ട് നിയമ പ്രവർത്തനം</a></p>
+</aside>
+<h2 id="1120">1.12.0</h2>
+<h3 id="migrate-to-new-dns-server-formats">പുതിയ DNS സെർവർ ഫോർമാറ്റുകളിലേക്ക് മൈഗ്രേറ്റ് ചെയ്യുക</h3>
+<p>മികച്ച പ്രകടനത്തിനും സ്കേലബിലിറ്റിക്കുമായി DNS സെർവറുകൾ റീഫാക്ടർ ചെയ്തിരിക്കുന്നു.</p>
+<aside data-type="info" data-title="അവലംബങ്ങൾ">
+<p><a href="/ml/docs/configuration/dns/server/">DNS സെർവർ</a> /
+<a href="/ml/docs/configuration/dns/server/legacy/">ലെഗസി DNS സെർവർ</a></p>
+</aside>
+<section>
+<section data-tab="ലോക്കൽ">
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="TCP">
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;tcp://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;tcp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="UDP">
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="TLS">
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;tls://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;tls&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="HTTPS">
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;https://1.1.1.1/dns-query&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;https&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="QUIC">
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;quic://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;quic&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="HTTP3">
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;h3://1.1.1.1/dns-query&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;h3&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="DHCP">
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;dhcp://auto&quot;
+      },
+      {
+        &quot;address&quot;: &quot;dhcp://en0&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;dhcp&quot;,
+      },
+      {
+        &quot;type&quot;: &quot;dhcp&quot;,
+        &quot;interface&quot;: &quot;en0&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="FakeIP">
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;address&quot;: &quot;fakeip&quot;,
+        &quot;tag&quot;: &quot;fakeip&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;AAAA&quot;
+        ],
+        &quot;server&quot;: &quot;fakeip&quot;
+      }
+    ],
+    &quot;fakeip&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;inet4_range&quot;: &quot;198.18.0.0/15&quot;,
+      &quot;inet6_range&quot;: &quot;2001:2::/48&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;fakeip&quot;,
+        &quot;tag&quot;: &quot;fakeip&quot;,
+        &quot;inet4_range&quot;: &quot;198.18.0.0/15&quot;,
+        &quot;inet6_range&quot;: &quot;2001:2::/48&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;AAAA&quot;
+        ],
+        &quot;server&quot;: &quot;fakeip&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="RCode">
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;rcode://refused&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: [
+          &quot;example.com&quot;
+        ],
+        // മറ്റ് റൂളുകൾ
+
+        &quot;action&quot;: &quot;predefined&quot;,
+        &quot;rcode&quot;: &quot;REFUSED&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="ഡൊമെയ്ൻ വിലാസമുള്ള സെർവറുകൾ">
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;https://dns.google/dns-query&quot;,
+        &quot;address_resolver&quot;: &quot;google&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;https&quot;,
+        &quot;server&quot;: &quot;dns.google&quot;,
+        &quot;domain_resolver&quot;: &quot;google&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="തന്ത്രമുള്ള സെർവറുകൾ">
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;,
+        &quot;strategy&quot;: &quot;ipv4_only&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;8.8.8.8&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv6&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv6&quot;
+      }
+    ],
+    &quot;strategy&quot;: &quot;ipv4_only&quot;
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="ക്ലയന്റ് സബ്നെറ്റുള്ള സെർവറുകൾ">
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;8.8.8.8&quot;,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+</section>
+<h3 id="migrate-outbound-dns-rule-items-to-domain-resolver">ഔട്ട്‌ബൗണ്ട് DNS നിയമ ഇനങ്ങൾ ഡൊമെയ്ൻ റിസോൾവറിലേക്ക് മൈഗ്രേറ്റ് ചെയ്യുക</h3>
+<p>ലെഗസി ഔട്ട്‌ബൗണ്ട് DNS നിയമങ്ങൾ ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, അവയ്ക്ക് പകരം പുതിയ ഡൊമെയ്ൻ റിസോൾവർ ഓപ്ഷനുകൾ ഉപയോഗിക്കാം.</p>
+<aside data-type="info" data-title="അവലംബങ്ങൾ">
+<p><a href="/ml/docs/configuration/dns/rule/#outbound">DNS നിയമം</a> /
+<a href="/ml/docs/configuration/shared/dial/#domain_resolver">ഡയൽ ഫീൽഡുകൾ</a> /
+<a href="/ml/docs/configuration/route/#default_domain_resolver">റൂട്ട്</a></p>
+</aside>
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;outbound&quot;: &quot;any&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_resolver&quot;: {
+        &quot;server&quot;: &quot;local&quot;,
+        &quot;rewrite_ttl&quot;: 60,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      },
+      // അല്ലെങ്കിൽ &quot;domain_resolver&quot;: &quot;local&quot;,
+    }
+  ],
+
+  // അല്ലെങ്കിൽ
+
+  &quot;route&quot;: {
+    &quot;default_domain_resolver&quot;: {
+      &quot;server&quot;: &quot;local&quot;,
+      &quot;rewrite_ttl&quot;: 60,
+      &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-outbound-domain-strategy-option-to-domain-resolver">ഔട്ട്‌ബൗണ്ട് ഡൊമെയ്ൻ തന്ത്ര ഓപ്ഷൻ ഡൊമെയ്ൻ റിസോൾവറിലേക്ക് മൈഗ്രേറ്റ് ചെയ്യുക</h3>
+<aside data-type="info" data-title="അവലംബങ്ങൾ">
+<p><a href="/ml/docs/configuration/shared/dial/#domain_strategy">ഡയൽ ഫീൽഡുകൾ</a></p>
+</aside>
+<p>ഡയൽ ഫീൽഡുകളിലെ <code>domain_strategy</code> ഓപ്ഷൻ ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, ഇതിന് പകരം പുതിയ ഡൊമെയ്ൻ റിസോൾവർ ഓപ്ഷൻ ഉപയോഗിക്കാം.</p>
+<p>sing-box 1.12-ൽ അവതരിപ്പിച്ച ചില പുതിയ DNS സെർവറുകൾ ഡയൽ ഫീൽഡുകൾ ഉപയോഗിക്കുന്നതിനാൽ, <code>domain_strategy</code> ലെഗസി DNS സെർവറുകളിലെ അതേ സവിശേഷതയാണെന്ന് ചിലർ തെറ്റായി വിശ്വസിക്കുന്നുവെന്ന് ശ്രദ്ധിക്കുക.</p>
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_strategy&quot;: &quot;prefer_ipv4&quot;,
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json"> {
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_resolver&quot;: {
+        &quot;server&quot;: &quot;local&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv4&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1110">1.11.0</h2>
+<h3 id="migrate-legacy-special-outbounds-to-rule-actions">ലെഗസി പ്രത്യേക ഔട്ട്‌ബൗണ്ടുകൾ നിയമ പ്രവർത്തനങ്ങളിലേക്ക് മൈഗ്രേറ്റ് ചെയ്യുക</h3>
+<p>ലെഗസി പ്രത്യേക ഔട്ട്‌ബൗണ്ടുകൾ ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, അവയ്ക്ക് പകരം നിയമ പ്രവർത്തനങ്ങൾ ഉപയോഗിക്കാം.</p>
+<aside data-type="info" data-title="അവലംബങ്ങൾ">
+<p><a href="/ml/docs/configuration/route/rule_action/">നിയമ പ്രവർത്തനം</a> / 
+<a href="/ml/docs/configuration/outbound/block/">Block</a> / 
+<a href="/ml/docs/configuration/outbound/dns/">DNS</a></p>
+</aside>
+<section>
+<section data-tab="Block">
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;block&quot;,
+      &quot;tag&quot;: &quot;block&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        ...,
+
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        ...,
+
+        &quot;action&quot;: &quot;reject&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="DNS">
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;inbound&quot;: [
+    {
+      ...,
+
+      &quot;sniff&quot;: true
+    }
+  ],
+  &quot;outbounds&quot;: [
+    {
+      &quot;tag&quot;: &quot;dns&quot;,
+      &quot;type&quot;: &quot;dns&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;outbound&quot;: &quot;dns&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;sniff&quot;
+      },
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;action&quot;: &quot;hijack-dns&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+</section>
+<h3 id="migrate-legacy-inbound-fields-to-rule-actions">ലെഗസി ഇൻബൗണ്ട് ഫീൽഡുകൾ നിയമ പ്രവർത്തനങ്ങളിലേക്ക് മൈഗ്രേറ്റ് ചെയ്യുക</h3>
+<p>ഇൻബൗണ്ട് ഫീൽഡുകൾ ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, അവയ്ക്ക് പകരം നിയമ പ്രവർത്തനങ്ങൾ ഉപയോഗിക്കാം.</p>
+<aside data-type="info" data-title="അവലംബങ്ങൾ">
+<p><a href="/ml/docs/configuration/shared/listen/">ലിസൺ ഫീൽഡുകൾ</a> /
+<a href="/ml/docs/configuration/route/rule/">നിയമം</a> / 
+<a href="/ml/docs/configuration/route/rule_action/">നിയമ പ്രവർത്തനം</a> / 
+<a href="/ml/docs/configuration/dns/rule/">DNS നിയമം</a> / 
+<a href="/ml/docs/configuration/dns/rule_action/">DNS നിയമ പ്രവർത്തനം</a></p>
+</aside>
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;mixed&quot;,
+      &quot;sniff&quot;: true,
+      &quot;sniff_timeout&quot;: &quot;1s&quot;,
+      &quot;domain_strategy&quot;: &quot;prefer_ipv4&quot;
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;mixed&quot;,
+      &quot;tag&quot;: &quot;in&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;inbound&quot;: &quot;in&quot;,
+        &quot;action&quot;: &quot;resolve&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv4&quot;
+      },
+      {
+        &quot;inbound&quot;: &quot;in&quot;,
+        &quot;action&quot;: &quot;sniff&quot;,
+        &quot;timeout&quot;: &quot;1s&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-destination-override-fields-to-route-options">ലക്ഷ്യസ്ഥാന ഓവർറൈഡ് ഫീൽഡുകൾ റൂട്ട് ഓപ്ഷനുകളിലേക്ക് മൈഗ്രേറ്റ് ചെയ്യുക</h3>
+<p>ഡയറക്ട് ഔട്ട്‌ബൗണ്ടിലെ ലക്ഷ്യസ്ഥാന ഓവർറൈഡ് ഫീൽഡുകൾ ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, അവയ്ക്ക് പകരം റൂട്ട് ഓപ്ഷനുകൾ ഉപയോഗിക്കാം.</p>
+<aside data-type="info" data-title="അവലംബങ്ങൾ">
+<p><a href="/ml/docs/configuration/route/rule_action/">നിയമ പ്രവർത്തനം</a> /
+<a href="/ml/docs/configuration/outbound/direct/">ഡയറക്ട്</a></p>
+</aside>
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;direct&quot;,
+      &quot;override_address&quot;: &quot;1.1.1.1&quot;,
+      &quot;override_port&quot;: 443
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;route-options&quot;, // അല്ലെങ്കിൽ route
+        &quot;override_address&quot;: &quot;1.1.1.1&quot;,
+        &quot;override_port&quot;: 443
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-wireguard-outbound-to-endpoint">WireGuard ഔട്ട്‌ബൗണ്ട് എൻഡ്‌പോയിന്റിലേക്ക് മൈഗ്രേറ്റ് ചെയ്യുക</h3>
+<p>WireGuard ഔട്ട്‌ബൗണ്ട് ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, ഇതിന് പകരം എൻഡ്‌പോയിന്റ് ഉപയോഗിക്കാം.</p>
+<aside data-type="info" data-title="അവലംബങ്ങൾ">
+<p><a href="/ml/docs/configuration/endpoint/">എൻഡ്‌പോയിന്റ്</a> /
+<a href="/ml/docs/configuration/endpoint/wireguard/">WireGuard എൻഡ്‌പോയിന്റ്</a> /
+<a href="/ml/docs/configuration/outbound/wireguard/">WireGuard ഔട്ട്‌ബൗണ്ട്</a></p>
+</aside>
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;wireguard&quot;,
+      &quot;tag&quot;: &quot;wg-out&quot;,
+
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 10001,
+      &quot;system_interface&quot;: true,
+      &quot;gso&quot;: true,
+      &quot;interface_name&quot;: &quot;wg0&quot;,
+      &quot;local_address&quot;: [
+        &quot;10.0.0.1/32&quot;
+      ],
+      &quot;private_key&quot;: &quot;&lt;private_key&gt;&quot;,
+      &quot;peer_public_key&quot;: &quot;&lt;peer_public_key&gt;&quot;,
+      &quot;pre_shared_key&quot;: &quot;&lt;pre_shared_key&gt;&quot;,
+      &quot;reserved&quot;: [0, 0, 0],
+      &quot;mtu&quot;: 1408
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;endpoints&quot;: [
+    {
+      &quot;type&quot;: &quot;wireguard&quot;,
+      &quot;tag&quot;: &quot;wg-ep&quot;,
+      &quot;system&quot;: true,
+      &quot;name&quot;: &quot;wg0&quot;,
+      &quot;mtu&quot;: 1408,
+      &quot;address&quot;: [
+        &quot;10.0.0.2/32&quot;
+      ],
+      &quot;private_key&quot;: &quot;&lt;private_key&gt;&quot;,
+      &quot;listen_port&quot;: 10000,
+      &quot;peers&quot;: [
+        {
+          &quot;address&quot;: &quot;127.0.0.1&quot;,
+          &quot;port&quot;: 10001,
+          &quot;public_key&quot;: &quot;&lt;peer_public_key&gt;&quot;,
+          &quot;pre_shared_key&quot;: &quot;&lt;pre_shared_key&gt;&quot;,
+          &quot;allowed_ips&quot;: [
+            &quot;0.0.0.0/0&quot;
+          ],
+          &quot;persistent_keepalive_interval&quot;: 30,
+          &quot;reserved&quot;: [0, 0, 0]
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1100">1.10.0</h2>
+<h3 id="tun-address-fields-are-merged">TUN വിലാസ ഫീൽഡുകൾ ലയിപ്പിച്ചു</h3>
+<p><code>inet4_address</code>, <code>inet6_address</code> എന്നിവ <code>address</code>-ൽ ലയിപ്പിച്ചിരിക്കുന്നു,
+<code>inet4_route_address</code>, <code>inet6_route_address</code> എന്നിവ <code>route_address</code>-ൽ ലയിപ്പിച്ചിരിക്കുന്നു,
+<code>inet4_route_exclude_address</code>, <code>inet6_route_exclude_address</code> എന്നിവ <code>route_exclude_address</code>-ൽ ലയിപ്പിച്ചിരിക്കുന്നു.</p>
+<aside data-type="info" data-title="അവലംബങ്ങൾ">
+<p><a href="/ml/docs/configuration/inbound/tun/">TUN</a></p>
+</aside>
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;inet4_address&quot;: &quot;172.19.0.1/30&quot;,
+      &quot;inet6_address&quot;: &quot;fdfe:dcba:9876::1/126&quot;,
+      &quot;inet4_route_address&quot;: [
+        &quot;0.0.0.0/1&quot;,
+        &quot;128.0.0.0/1&quot;
+      ],
+      &quot;inet6_route_address&quot;: [
+        &quot;::/1&quot;,
+        &quot;8000::/1&quot;
+      ],
+      &quot;inet4_route_exclude_address&quot;: [
+        &quot;192.168.0.0/16&quot;
+      ],
+      &quot;inet6_route_exclude_address&quot;: [
+        &quot;fc00::/7&quot;
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [
+        &quot;172.19.0.1/30&quot;,
+        &quot;fdfe:dcba:9876::1/126&quot;
+      ],
+      &quot;route_address&quot;: [
+        &quot;0.0.0.0/1&quot;,
+        &quot;128.0.0.0/1&quot;,
+        &quot;::/1&quot;,
+        &quot;8000::/1&quot;
+      ],
+      &quot;route_exclude_address&quot;: [
+        &quot;192.168.0.0/16&quot;,
+        &quot;fc00::/7&quot;
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="195">1.9.5</h2>
+<h3 id="bundle-identifier-updates-in-apple-platform-clients">Apple പ്ലാറ്റ്‌ഫോം ക്ലയന്റുകളിലെ Bundle Identifier അപ്ഡേറ്റുകൾ</h3>
+<p>ഞങ്ങളുടെ പഴയ Apple ഡെവലപ്പർ അക്കൗണ്ടിലെ പ്രശ്നങ്ങൾ കാരണം, sing-box ആപ്പുകൾ വീണ്ടും ലിസ്റ്റ് ചെയ്യുന്നതിന് ഞങ്ങൾക്ക് Bundle Identifiers മാറ്റാൻ മാത്രമേ കഴിയൂ, അതിനർത്ഥം ഡാറ്റ സ്വയമേവ പകർത്തപ്പെടില്ല എന്നാണ്.</p>
+<p>iOS-ന്, നിങ്ങളുടെ പഴയ ഡാറ്റ നിങ്ങൾ തന്നെ ബാക്കപ്പ് ചെയ്യേണ്ടതുണ്ട് (നിങ്ങൾക്ക് ഇപ്പോഴും അതിലേക്ക് ആക്സസ് ഉണ്ടെങ്കിൽ);<br />
+tvOS-ന്, നിങ്ങളുടെ iPhone-ൽ നിന്നോ iPad-ൽ നിന്നോ പ്രൊഫൈലുകൾ വീണ്ടും ഇംപോർട്ട് ചെയ്യുകയോ മാനുവലായി സൃഷ്ടിക്കുകയോ ചെയ്യേണ്ടതുണ്ട്;<br />
+macOS-ന്, താഴെ പറയുന്ന കമാൻഡ് ഉപയോഗിച്ച് നിങ്ങൾക്ക് ഡാറ്റ ഫോൾഡർ മൈഗ്രേറ്റ് ചെയ്യാം:</p>
+<pre><code class="language-bash">cd ~/Library/Group\ Containers &amp;&amp; \ 
+  mv group.io.nekohasekai.sfa group.io.nekohasekai.sfavt
+</code></pre>
+<h2 id="190">1.9.0</h2>
+<h3 id="domain_suffix-behavior-update"><code>domain_suffix</code> സ്വഭാവ അപ്ഡേറ്റ്</h3>
+<p>sing-box 1.9.0-ന് മുമ്പ്, <code>domain_suffix</code> അക്ഷരാർത്ഥത്തിലുള്ള സഫിക്സുകളുമായി പൊരുത്തപ്പെട്ടിരുന്നു.</p>
+<p>sing-box 1.9.0 <code>domain_suffix</code>-ന്റെ സ്വഭാവം മാറ്റുന്നു: നിയമ മൂല്യം <code>.</code> ഉപയോഗിച്ച് ആരംഭിക്കുന്നുവെങ്കിൽ സ്വഭാവം മാറില്ല, അല്ലാത്തപക്ഷം പകരം <code>(domain|.+\.domain)</code> പൊരുത്തപ്പെടുത്തുന്നു.</p>
+<h3 id="process_path-format-update-on-windows">Windows-ലെ <code>process_path</code> ഫോർമാറ്റ് അപ്ഡേറ്റ്</h3>
+<p>sing-box-ന്റെ <code>process_path</code> നിയമം Clash-ൽ നിന്ന് പാരമ്പര്യമായി ലഭിച്ചതാണ്, യഥാർത്ഥ കോഡ് ലോക്കൽ സിസ്റ്റത്തിന്റെ പാത ഫോർമാറ്റ് (ഉദാ. <code>\Device\HarddiskVolume1\folder\program.exe</code>) ഉപയോഗിക്കുന്നു, പക്ഷേ ഉപകരണത്തിൽ ഒന്നിലധികം ഡിസ്കുകൾ ഉള്ളപ്പോൾ, HarddiskVolume സീരിയൽ നമ്പർ സ്ഥിരമല്ല.</p>
+<p>sing-box 1.9.0, QueryFullProcessImageNameW ഒരു Win32 പാത (<code>C:\folder\program.exe</code> പോലുള്ളവ) ഔട്ട്പുട്ട് ചെയ്യാൻ പ്രേരിപ്പിക്കുന്നു, ഇത് Windows-ലെ നിലവിലുള്ള <code>process_path</code> ഉപയോഗ കേസുകളെ തടസ്സപ്പെടുത്തും.</p>
+<h2 id="180">1.8.0</h2>
+<h3 id="migrate-cache-file-from-clash-api-to-independent-options">Clash API-യിൽ നിന്ന് കാഷെ ഫയൽ സ്വതന്ത്ര ഓപ്ഷനുകളിലേക്ക് മൈഗ്രേറ്റ് ചെയ്യുക</h3>
+<aside data-type="info" data-title="അവലംബങ്ങൾ">
+<p><a href="/ml/docs/configuration/experimental/clash-api/">Clash API</a> / 
+<a href="/ml/docs/configuration/experimental/cache-file/">കാഷെ ഫയൽ</a></p>
+</aside>
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;clash_api&quot;: {
+      &quot;cache_file&quot;: &quot;cache.db&quot;, // ഡിഫോൾട്ട് മൂല്യം
+      &quot;cahce_id&quot;: &quot;my_profile2&quot;,
+      &quot;store_mode&quot;: true,
+      &quot;store_selected&quot;: true,
+      &quot;store_fakeip&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;experimental&quot;  : {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;path&quot;: &quot;cache.db&quot;, // ഡിഫോൾട്ട് മൂല്യം
+      &quot;cache_id&quot;: &quot;my_profile2&quot;,
+      &quot;store_fakeip&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-geoip-to-rule-sets">GeoIP റൂൾ സെറ്റുകളിലേക്ക് മൈഗ്രേറ്റ് ചെയ്യുക</h3>
+<aside data-type="info" data-title="അവലംബങ്ങൾ">
+<p><a href="/ml/docs/configuration/route/geoip/">GeoIP</a> / 
+<a href="/ml/docs/configuration/route/">റൂട്ട്</a> / 
+<a href="/ml/docs/configuration/route/rule/">റൂട്ട് നിയമം</a> / 
+<a href="/ml/docs/configuration/dns/rule/">DNS നിയമം</a> / 
+<a href="/ml/docs/configuration/rule-set/">റൂൾ സെറ്റ്</a></p>
+</aside>
+<aside data-type="idea" data-title="">
+<p>ഇഷ്ടാനുസൃത GeoIP-യെ റൂൾ സെറ്റുകളാക്കി മാറ്റാൻ <code>sing-box geoip</code> കമാൻഡുകൾ നിങ്ങളെ സഹായിക്കും.</p>
+</aside>
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;geoip&quot;: &quot;private&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;geoip&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;source_geoip&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ],
+    &quot;geoip&quot;: {
+      &quot;download_detour&quot;: &quot;proxy&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;ip_is_private&quot;: true,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;rule_set&quot;: &quot;geoip-us&quot;,
+        &quot;rule_set_ipcidr_match_source&quot;: true,
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ],
+    &quot;rule_set&quot;: [
+      {
+        &quot;tag&quot;: &quot;geoip-cn&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;geoip-us&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-us.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      }
+    ]
+  },
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true // റൂൾ സെറ്റിന്റെ കാഷെ സംരക്ഷിക്കാൻ ആവശ്യമാണ്
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-geosite-to-rule-sets">Geosite റൂൾ സെറ്റുകളിലേക്ക് മൈഗ്രേറ്റ് ചെയ്യുക</h3>
+<aside data-type="info" data-title="അവലംബങ്ങൾ">
+<p><a href="/ml/docs/configuration/route/geosite/">Geosite</a> / 
+<a href="/ml/docs/configuration/route/">റൂട്ട്</a> / 
+<a href="/ml/docs/configuration/route/rule/">റൂട്ട് നിയമം</a> / 
+<a href="/ml/docs/configuration/dns/rule/">DNS നിയമം</a> / 
+<a href="/ml/docs/configuration/rule-set/">റൂൾ സെറ്റ്</a></p>
+</aside>
+<aside data-type="idea" data-title="">
+<p>ഇഷ്ടാനുസൃത Geosite-നെ റൂൾ സെറ്റുകളാക്കി മാറ്റാൻ <code>sing-box geosite</code> കമാൻഡുകൾ നിങ്ങളെ സഹായിക്കും.</p>
+</aside>
+<section>
+<section data-tab="ഒഴിവാക്കിയത്">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;geosite&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;geosite&quot;: {
+      &quot;download_detour&quot;: &quot;proxy&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="പുതിയത്">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;rule_set&quot;: &quot;geosite-cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;rule_set&quot;: [
+      {
+        &quot;tag&quot;: &quot;geosite-cn&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      }
+    ]
+  },
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true // റൂൾ സെറ്റിന്റെ കാഷെ സംരക്ഷിക്കാൻ ആവശ്യമാണ്
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+14:["$","$L23",null,{"lang":"ml","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"മൈഗ്രേഷൻ","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"മൈഗ്രേഷൻ · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ml/docs/migration/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

@@ -1,0 +1,451 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T5d56,<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<aside data-type="info" data-title="sing-box 1.15.0 中的更改">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<h2 id="结构">结构</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-client&quot;,
+  &quot;tag&quot;: &quot;ovpn-client&quot;,
+
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1194,
+  &quot;servers&quot;: [
+    {
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 1194,
+      &quot;network&quot;: &quot;udp&quot;
+    }
+  ],
+  &quot;remote_random&quot;: false,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_retry&quot;: &quot;none&quot;,
+  &quot;static_challenge&quot;: &quot;&quot;,
+  &quot;static_challenge_echo&quot;: false,
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;server_name_type&quot;: &quot;name&quot;,
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;fragment&quot;: 0,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;compression&quot;: &quot;&quot;,
+  &quot;compression_lzo&quot;: &quot;&quot;,
+  &quot;allow_compression&quot;: &quot;no&quot;,
+  &quot;route_no_pull&quot;: false,
+  &quot;pull_filters&quot;: [
+    {
+      &quot;action&quot;: &quot;ignore&quot;,
+      &quot;text&quot;: &quot;route &quot;
+    }
+  ],
+  &quot;routes&quot;: [],
+  &quot;route_gateway&quot;: &quot;&quot;,
+  &quot;route_metric&quot;: 0,
+  &quot;redirect_gateway&quot;: false,
+  &quot;redirect_gateway_flags&quot;: [],
+  &quot;redirect_private&quot;: false,
+  &quot;block_ipv6&quot;: false,
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;ping_restart_disabled&quot;: false,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;tls_timeout&quot;: &quot;&quot;,
+  &quot;handshake_window&quot;: &quot;&quot;,
+  &quot;explicit_exit_notify&quot;: 0,
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;on_demand&quot;: false,
+
+  ... // UDP NAT 字段
+
+  ... // 拨号字段
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>当内容只有一项时，可以忽略 JSON 数组 [] 标签。</p>
+</aside>
+<h2 id="字段">字段</h2>
+<h3 id="mode">mode</h3>
+<p>OpenVPN 会话模式，可选值为 <code>tls</code> 或 <code>static_key</code>。</p>
+<p>默认使用 <code>tls</code>。</p>
+<p><code>static_key</code> 是已弃用的 OpenVPN 模式，不使用 TLS 控制通道且不提供前向保密。</p>
+<h3 id="server">server</h3>
+<p>OpenVPN 服务器地址。</p>
+<p><code>server</code> 和 <code>servers</code> 之一必填。</p>
+<p>与 <code>servers</code> 冲突。</p>
+<h3 id="server_port">server_port</h3>
+<p>OpenVPN 服务器端口。</p>
+<p>设置 <code>server</code> 时必填。</p>
+<h3 id="servers">servers</h3>
+<p>OpenVPN 服务器列表。</p>
+<p>客户端按顺序尝试服务器，并在连接失败时尝试下一台服务器。</p>
+<p><code>server</code> 和 <code>servers</code> 之一必填。</p>
+<p>与 <code>server</code> 冲突。</p>
+<h3 id="serversserver">servers.server</h3>
+<p><strong>必填</strong></p>
+<p>OpenVPN 服务器地址。</p>
+<h3 id="serversserver_port">servers.server_port</h3>
+<p><strong>必填</strong></p>
+<p>OpenVPN 服务器端口。</p>
+<h3 id="serversnetwork">servers.network</h3>
+<p>该服务器的 OpenVPN 传输网络，可选值为 <code>udp</code> 或 <code>tcp</code>。</p>
+<p>默认使用顶层 <code>network</code>。</p>
+<h3 id="remote_random">remote_random</h3>
+<p>连接前随机排列 <code>servers</code> 顺序。</p>
+<p>默认禁用。</p>
+<h3 id="network">network</h3>
+<p>默认 OpenVPN 传输网络，可选值为 <code>udp</code> 或 <code>tcp</code>。</p>
+<p>默认使用 <code>udp</code>。</p>
+<p>该值应用于 <code>server</code> 和未单独设置 <code>network</code> 的 <code>servers</code> 条目。</p>
+<h3 id="address">address</h3>
+<p>本地 IPv4 和 IPv6 隧道前缀。</p>
+<p><code>static_key</code> 模式至少需要一个地址。在 TLS 模式下该字段可选，并可被服务器推送的地址替换。</p>
+<h3 id="peer_address">peer_address</h3>
+<p>IPv4 隧道对端地址及 VPN 网关。</p>
+<p>在 <code>static_key</code> 模式下配置 IPv4 <code>address</code> 时必填。</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>IPv6 隧道对端地址及 VPN 网关。</p>
+<p>在 <code>static_key</code> 模式下配置 IPv6 <code>address</code> 时必填。</p>
+<h3 id="topology">topology</h3>
+<p>隧道拓扑，可选值为 <code>net30</code>、<code>p2p</code> 或 <code>subnet</code>。</p>
+<p>TLS 模式下为空时使用服务器推送的拓扑。</p>
+<h3 id="username">username</h3>
+<p>OpenVPN 用户名/密码认证的用户名。</p>
+<p>仅在 TLS 模式下可用。</p>
+<h3 id="password">password</h3>
+<p>OpenVPN 用户名/密码认证的密码。</p>
+<h3 id="auth_retry">auth_retry</h3>
+<p>用户名/密码认证失败后的行为，可选值为 <code>none</code>、<code>nointeract</code> 或 <code>interact</code>。</p>
+<p>默认使用 <code>none</code>，并将永久认证失败视为终止错误。</p>
+<p><code>nointeract</code> 和 <code>interact</code> 允许重试认证。</p>
+<h3 id="static_challenge">static_challenge</h3>
+<p>请求认证响应时显示的静态质询文本。</p>
+<h3 id="static_challenge_echo">static_challenge_echo</h3>
+<p>以明文显示静态质询响应。</p>
+<h3 id="static_key">static_key</h3>
+<p>OpenVPN 静态密钥内容。</p>
+<p>在 <code>static_key</code> 模式下必填。</p>
+<p>与 <code>static_key_path</code> 冲突。</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>OpenVPN 静态密钥路径。</p>
+<p>在 <code>static_key</code> 模式下未设置 <code>static_key</code> 时必填。</p>
+<p>与 <code>static_key</code> 冲突。</p>
+<h3 id="key_direction">key_direction</h3>
+<p>静态密钥方向，可选值为 <code>server</code> 或 <code>client</code>。</p>
+<p>为空时双向使用密钥。仅在 <code>static_key</code> 模式下可用。</p>
+<h3 id="tls">tls</h3>
+<p>在 TLS 模式下必填。</p>
+<p>OpenVPN 控制通道 TLS 配置。</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>预期的服务器证书名称。</p>
+<p>为空时禁用证书名称验证。</p>
+<h3 id="tlsserver_name_type">tls.server_name_type</h3>
+<p>与 <code>tls.server_name</code> 匹配的证书字段，可选值为 <code>subject</code>、<code>name</code> 或 <code>name-prefix</code>。</p>
+<p>设置 <code>tls.server_name</code> 时默认使用 <code>name</code>。</p>
+<p><code>subject</code> 匹配完整的证书主题，<code>name</code> 精确匹配通用名称，<code>name-prefix</code> 匹配通用名称的前缀。</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>受信任 CA 证书内容。</p>
+<p><code>tls.certificate</code>、<code>tls.certificate_path</code> 和 <code>tls.peer_fingerprint</code> 之一必填。</p>
+<p>与 <code>tls.certificate_path</code> 冲突。</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>受信任 CA 证书路径。</p>
+<p><code>tls.certificate</code>、<code>tls.certificate_path</code> 和 <code>tls.peer_fingerprint</code> 之一必填。</p>
+<p>与 <code>tls.certificate</code> 冲突。</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>客户端证书内容。</p>
+<p>与 <code>tls.client_certificate_path</code> 冲突。</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>客户端证书路径。</p>
+<p>与 <code>tls.client_certificate</code> 冲突。</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>客户端私钥内容。</p>
+<p>与 <code>tls.client_key_path</code> 冲突。</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>客户端私钥路径。</p>
+<p>与 <code>tls.client_key</code> 冲突。</p>
+<p>客户端证书和私钥必须同时设置或同时为空。</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>允许的服务器叶证书 SHA-256 指纹。</p>
+<p>每个指纹必须由 64 个小写十六进制字符组成，不含分隔符。</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>用于拒绝已吊销服务器证书的 PEM 或 DER CRL 文件路径。</p>
+<p>默认禁用。</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>服务器证书所需的密钥用法掩码，使用 OpenVPN <code>remote-cert-ku</code> 格式的十六进制值。</p>
+<p>证书的密钥用法必须包含至少一个已配置掩码中所有置为 1 的位。</p>
+<p>默认禁用。</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>服务器证书所需的扩展密钥用法。</p>
+<p>接受 OpenSSL 名称、对象标识符以及 <code>server</code> 和 <code>client</code> 别名。</p>
+<p>设置后，该字段会替代默认的 <code>tls.remote_certificate_tls</code> 检查。</p>
+<p>与显式配置的 <code>tls.remote_certificate_tls</code> 冲突。</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>对端证书用途检查，可选值为 <code>server</code>、<code>client</code> 或 <code>none</code>。</p>
+<p>默认使用 <code>server</code>。</p>
+<p><code>none</code> 禁用证书用途检查。</p>
+<p>与 <code>tls.remote_certificate_eku</code> 冲突。</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>证书安全级别，可选值为 <code>insecure</code>、<code>legacy</code>、<code>preferred</code> 或 <code>suiteb</code>。</p>
+<p>默认使用 <code>legacy</code>。</p>
+<p><code>insecure</code> 为兼容不可变对端而接受使用 MD5 或 SHA-1 签名的证书链和较小的旧密钥，仅应在对端无法升级时使用。<code>legacy</code> 接受 SHA-1 但拒绝 MD5 签名；<code>preferred</code> 要求更强的签名和密钥。</p>
+<p>选择 <code>suiteb</code> 时，如果 <code>tls.cipher</code> 为空，TLS 1.2 密码套件列表默认使用 Suite B ECDHE-ECDSA AES-GCM 套件。如果 <code>tls.groups</code> 为空，TLS 密钥交换组默认使用 <code>secp256r1</code> 和 <code>secp384r1</code>。</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>已弃用的 Netscape 证书类型检查，<code>server</code> 或 <code>client</code> 之一。</p>
+<p>默认禁用。请优先使用 <code>tls.remote_certificate_tls</code>。</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>最低 TLS 版本，可选值为 <code>1.0</code>、<code>1.1</code>、<code>1.2</code> 或 <code>1.3</code>。</p>
+<p>默认使用 <code>1.2</code>。</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>最高 TLS 版本，可选值为 <code>1.0</code>、<code>1.1</code>、<code>1.2</code> 或 <code>1.3</code>。</p>
+<p>默认使用支持的最高版本。</p>
+<p>该值不能低于 <code>tls.version_min</code>。</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>TLS 1.2 及更低版本允许的 OpenSSL 或 IANA 密码套件名称，以冒号分隔，如 <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> 或 <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>。列表的顺序被忽略。</p>
+<p>为空时使用默认的 TLS 密码套件。</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>以冒号分隔的 TLS 密钥交换组。列表顺序不影响结果。</p>
+<p>支持 <code>X25519</code>、<code>X25519MLKEM768</code>、<code>secp256r1</code>、<code>secp384r1</code> 和 <code>secp521r1</code>，包括其常用 OpenSSL 和 NIST 别名，不区分大小写。</p>
+<p>为空时使用默认的 TLS 密钥交换组。</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>OpenVPN 控制通道封装。</p>
+<p>等价于 OpenVPN <code>tls-auth</code>、<code>tls-crypt</code> 和 <code>tls-crypt-v2</code>。</p>
+<p>为空时禁用。</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p>控制通道封装类型，可选值为 <code>tls_auth</code>、<code>tls_crypt</code> 或 <code>tls_crypt_v2</code>。</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>控制通道封装密钥内容。</p>
+<p>与 <code>tls.control_wrap.key_path</code> 冲突。</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>控制通道封装密钥路径。</p>
+<p>与 <code>tls.control_wrap.key</code> 冲突。</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p><code>tls-auth</code> 密钥方向，可选值为 <code>server</code> 或 <code>client</code>。</p>
+<p>仅当 <code>tls.control_wrap.type</code> 为 <code>tls_auth</code> 时可用。为空时双向使用密钥。</p>
+<h3 id="cipher">cipher</h3>
+<p><code>static_key</code> 模式使用的数据通道加密算法。</p>
+<p>为空时使用上游静态密钥模式的默认值 <code>BF-CBC</code>。静态密钥加密算法包括
+<code>BF-CBC</code>、<code>CAST5-CBC</code>、<code>DES-CBC</code>、<code>DES-EDE-CBC</code>、<code>DES-EDE3-CBC</code>、
+AES-CBC、ARIA-CBC、Camellia-CBC 系列，以及 <code>SEED-CBC</code>、<code>SM4-CBC</code> 和 <code>NONE</code>。</p>
+<p>仅在 <code>static_key</code> 模式下可用。</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>允许的 OpenVPN 数据通道加密算法。</p>
+<p>仅在 TLS 模式下可用。</p>
+<p>默认使用 <code>AES-256-GCM</code>、<code>AES-128-GCM</code> 和 <code>CHACHA20-POLY1305</code>。</p>
+<p>AES-GCM 系列还包括 <code>AES-192-GCM</code>。保留的加密算法包括 AES、ARIA、Camellia、DES、Blowfish、CAST5、SEED 和 SM4 的 CBC、CFB、OFB 形式，以及 <code>NONE</code>。CFB 和 OFB 仅可用于 TLS 模式。</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>对端不支持加密算法协商时使用的数据通道加密算法。</p>
+<p>默认禁用。</p>
+<p>仅在 TLS 模式下可用。</p>
+<h3 id="auth">auth</h3>
+<p>OpenVPN 数据通道认证摘要。</p>
+<p>默认使用 <code>SHA1</code>，仅适用于非 AEAD 数据加密算法和 <code>tls_auth</code>。</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>OpenVPN UDP 数据包的最大长度，用于限制经隧道传输的 TCP 连接的 MSS。</p>
+<p>为空时使用上游 OpenVPN 的默认值。如果配置了 <code>fragment</code>，则使用其值。否则，使用默认隧道 MTU 时取 <code>1492</code>，自定义隧道 MTU 时取所配置的 MTU。</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>禁用 MSS 限制，包括默认限制。</p>
+<p>与 <code>mss_fix</code> 和 <code>mss_fix_mode</code> 冲突。</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>显式 <code>mss_fix</code> 的 OpenVPN MSS 计算模式，<code>mtu</code> 或 <code>fixed</code> 之一。</p>
+<p>空值使用普通的 OpenVPN 封装开销计算。<code>mtu</code> 还会计算外层 IP 和 UDP/TCP 传输头；<code>fixed</code> 将 <code>mss_fix</code> 视为内层 IPv4 数据包大小。</p>
+<p>需要 <code>mss_fix</code>。</p>
+<h3 id="fragment">fragment</h3>
+<p>OpenVPN 数据通道分片时允许的最大 UDP 数据包长度。</p>
+<p>设为 <code>0</code> 时禁用。非零值必须至少为 <code>68</code>。</p>
+<p>与 TCP 传输冲突。</p>
+<h3 id="replay_window">replay_window</h3>
+<p>UDP 数据通道重放窗口大小。默认使用 <code>64</code>，最大值为 <code>65536</code>。</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>UDP 数据通道重放窗口时长。默认使用 <code>15s</code>，最大值为 <code>10m</code>。</p>
+<p>该值必须使用整秒。</p>
+<h3 id="compression">compression</h3>
+<p>OpenVPN <code>compress</code> 成帧模式，可选值为 <code>none</code>、<code>no</code>、<code>lz4</code>、<code>lz4-v2</code>、<code>stub</code>、<code>stub-v2</code>、<code>disabled</code> 或 <code>off</code>。</p>
+<p>默认禁用。</p>
+<h3 id="compression_lzo">compression_lzo</h3>
+<p>OpenVPN <code>comp-lzo</code> 模式，可选值为 <code>none</code>、<code>no</code>、<code>yes</code>、<code>adaptive</code>、<code>asym</code>、<code>disabled</code> 或 <code>off</code>。</p>
+<p>默认禁用。</p>
+<h3 id="allow_compression">allow_compression</h3>
+<p>处理服务器推送的压缩设置的策略，可选值为 <code>no</code>、<code>asym</code> 或 <code>yes</code>。</p>
+<p>默认使用 <code>no</code>，仅允许采用压缩帧格式而不实际压缩数据。<code>asym</code> 接受来自服务器的压缩数据包，但不压缩出站数据包。<code>yes</code> 是 <code>asym</code> 的旧别名。</p>
+<p>设为 <code>no</code> 时，不能通过 <code>compression</code> 或 <code>compression_lzo</code> 启用实际的数据压缩。</p>
+<h3 id="route_no_pull">route_no_pull</h3>
+<p>忽略服务器推送的路由、DNS 和 DHCP 设置、路由度量值、<code>redirect-gateway</code>、
+<code>redirect-private</code>、<code>block-ipv6</code> 和 <code>block-outside-dns</code>。</p>
+<p>默认禁用。</p>
+<h3 id="pull_filters">pull_filters</h3>
+<p>按顺序应用于服务器推送选项的过滤器列表。</p>
+<p>按顺序检查各过滤器的 <code>text</code> 是否与完整推送选项的前缀匹配，区分大小写。应用第一个匹配的过滤器。如果没有匹配的过滤器，则接受该选项。</p>
+<h3 id="pull_filtersaction">pull_filters.action</h3>
+<p><strong>必填</strong></p>
+<p>过滤器操作，可选值为 <code>accept</code>、<code>ignore</code> 或 <code>reject</code>。</p>
+<p><code>accept</code> 应用选项，<code>ignore</code> 丢弃选项，<code>reject</code> 终止连接。</p>
+<h3 id="pull_filterstext">pull_filters.text</h3>
+<p><strong>必填</strong></p>
+<p>用于匹配推送选项名称和值的大小写敏感前缀。</p>
+<p>例如，<code>route </code> 会匹配推送的 IPv4 路由选项，但不会匹配 <code>route-gateway</code>。</p>
+<h3 id="routes">routes</h3>
+<p>对于这些 IPv4 和 IPv6 前缀，sing-box 路由时优先选择此 OpenVPN 端点。</p>
+<p>这些路由会与从服务器接受的路由一起使用。</p>
+<h3 id="route_gateway">route_gateway</h3>
+<p>经 OpenVPN 端点转发的路由所用的 IPv4 网关。</p>
+<p>为空时使用从服务器接收的 VPN 网关。</p>
+<h3 id="route_metric">route_metric</h3>
+<p>经 OpenVPN 端点转发的路由的默认度量值。</p>
+<p>设为 <code>0</code> 时使用平台默认值。</p>
+<h3 id="redirect_gateway">redirect_gateway</h3>
+<p>在 sing-box 路由中对所有 IPv4 目的地优先选择 OpenVPN 端点。</p>
+<p>默认禁用。</p>
+<h3 id="redirect_gateway_flags">redirect_gateway_flags</h3>
+<p>OpenVPN <code>redirect-gateway</code> 标志。</p>
+<p><code>!ipv4</code> 禁用 IPv4 偏好，<code>def1</code> 使用两个 <code>/1</code> 前缀表示，<code>ipv6</code> 还会优先选择上游特定的 IPv6 前缀。<code>local</code>、<code>autolocal</code>、<code>bypass-dhcp</code> 和 <code>bypass-dns</code> 无效果。不支持 <code>block-local</code>。</p>
+<p>默认为空。</p>
+<h3 id="redirect_private">redirect_private</h3>
+<p>接受 <code>redirect_gateway_flags</code>，但不添加默认路由偏好。</p>
+<p>默认禁用。</p>
+<h3 id="block_ipv6">block_ipv6</h3>
+<p>在本地拒绝 IPv6 流量，而不是通过 VPN 发送。</p>
+<p>默认禁用。</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>客户端在此间隔内未向服务器发送任何数据包时，会通过数据通道发送 ping。</p>
+<p>服务器推送的 OpenVPN <code>ping</code> 值优先于该值。</p>
+<p>该值必须使用整秒。</p>
+<p>默认禁用。</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>客户端在此时间内未收到任何数据包时，将重新连接服务器。</p>
+<p>服务器推送的 OpenVPN <code>ping-restart</code> 值优先于该值。</p>
+<p>该值必须使用整秒。</p>
+<p>为空时，启用配置拉取的 UDP 连接会使用 <code>120s</code>，直到服务器推送其他值。TCP 不使用默认接收超时。</p>
+<h3 id="ping_restart_disabled">ping_restart_disabled</h3>
+<p>禁用初始 <code>120s</code> UDP 拉取超时和本地配置的 ping 重启超时。</p>
+<p>与 <code>ping_restart</code> 冲突。</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>OpenVPN TLS 重新协商间隔。</p>
+<p>为空时使用 OpenVPN 默认值 <code>1h</code>。</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>禁用基于时间的 TLS 重新协商，包括默认间隔。</p>
+<p>与 <code>renegotiate_interval</code> 冲突。</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>传输指定字节数后重新协商数据通道密钥。<code>0</code> 使用与密码算法相关的 OpenVPN 默认值。</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>传输指定数据包数后重新协商数据通道密钥。<code>0</code> 使用与密码算法相关的 OpenVPN 默认值。</p>
+<h3 id="tls_timeout">tls_timeout</h3>
+<p>TLS 控制数据包的初始重传超时。为空时使用 OpenVPN 默认值 <code>2s</code>。</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>初始 TLS 握手及每次重新协商的最长允许时间。为空时使用 OpenVPN 默认值 <code>1m</code>。</p>
+<h3 id="explicit_exit_notify">explicit_exit_notify</h3>
+<p>关闭 UDP 连接时发送的 OpenVPN 退出通知数量。</p>
+<p>每隔一秒发送一条通知。设为 <code>0</code> 时禁用。</p>
+<h3 id="system">system</h3>
+<p>使用系统接口。</p>
+<p>需要权限，且不能与现有系统接口冲突。</p>
+<p>禁用时，sing-box 使用内部网络栈。</p>
+<h3 id="name">name</h3>
+<p>系统接口的自定义接口名称。</p>
+<p>默认使用自动生成的 <code>ovpn</code> 接口名称。</p>
+<h3 id="mtu">mtu</h3>
+<p>OpenVPN 接口 MTU。</p>
+<p>为空时使用服务器推送的 MTU；收到服务器配置前使用 <code>1500</code>。</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="自 sing-box 1.15.0 起"></aside>
+<p>允许该端点在需要时断开连接。</p>
+<h2 id="udp-nat-字段">UDP NAT 字段</h2>
+<p>参阅 <a href="/zh-Hans/docs/configuration/shared/udp-nat/">UDP NAT 字段</a>。</p>
+<h2 id="拨号字段">拨号字段</h2>
+<p>参阅<a href="/zh-Hans/docs/configuration/shared/dial/">拨号字段</a>。</p>
+<h2 id="交互式认证">交互式认证</h2>
+<p>在 sing-box 仪表板或任意 sing-box 图形客户端中，通过 <code>工具</code> &gt; <code>端点</code> 进行端点认证和管理。</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"zh-Hans","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenVPN 客户端","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"zh-Hans","slug":["configuration","endpoint","openvpn-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"zh-Hans","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"zh-Hans","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OpenVPN 客户端 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-Hans/docs/configuration/endpoint/openvpn-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

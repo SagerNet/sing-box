@@ -1,0 +1,231 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/dial","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"mr","slug":["configuration","shared","dial"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"mr","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","mr","docs","configuration","shared","dial",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"mr","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T3b98,<aside data-type="info" data-title="sing-box 1.14.0 मधील बदल">
+<ul>
+<li>⚠️ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⚠️ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0 मधील बदल">
+<ul>
+<li>➕ <a href="#disable_tcp_keep_alive">disable_tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive">tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive_interval">tcp_keep_alive_interval</a></li>
+<li>➕ <a href="#bind_address_no_port">bind_address_no_port</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 मधील बदल">
+<ul>
+<li>➕ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⏳ <a href="#domain_strategy">domain_strategy</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0 मधील बदल">
+<ul>
+<li>➕ <a href="#network_strategy">network_strategy</a></li>
+<li>⚠️ <a href="#fallback_delay">fallback_delay</a></li>
+<li>⚠️ <a href="#network_type">network_type</a></li>
+<li>⚠️ <a href="#fallback_network_type">fallback_network_type</a></li>
+</ul>
+</aside>
+<h3 id="structure">रचना</h3>
+<pre><code class="language-json">{
+  &quot;detour&quot;: &quot;&quot;,
+  &quot;bind_interface&quot;: &quot;&quot;,
+  &quot;inet4_bind_address&quot;: &quot;&quot;,
+  &quot;inet6_bind_address&quot;: &quot;&quot;,
+  &quot;bind_address_no_port&quot;: false,
+  &quot;routing_mark&quot;: 0,
+  &quot;reuse_addr&quot;: false,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;connect_timeout&quot;: &quot;&quot;,
+  &quot;tcp_fast_open&quot;: false,
+  &quot;tcp_multi_path&quot;: false,
+  &quot;disable_tcp_keep_alive&quot;: false,
+  &quot;tcp_keep_alive&quot;: &quot;&quot;,
+  &quot;tcp_keep_alive_interval&quot;: &quot;&quot;,
+  &quot;udp_fragment&quot;: false,
+
+  &quot;domain_resolver&quot;: &quot;&quot;, // किंवा {}
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;network_type&quot;: [],
+  &quot;fallback_network_type&quot;: [],
+  &quot;fallback_delay&quot;: &quot;&quot;,
+
+  // कालबाह्य
+  
+  &quot;domain_strategy&quot;: &quot;&quot;
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>मजकुरात फक्त एकच आयटम असल्यास तुम्ही JSON Array [] टॅग वगळू शकता</p>
+</aside>
+<h3 id="fields">फील्ड</h3>
+<h4 id="detour">detour</h4>
+<p>अपस्ट्रीम आउटबाउंडचा टॅग.</p>
+<p>सक्षम केल्यावर, इतर सर्व फील्ड दुर्लक्षित केली जातील.</p>
+<h4 id="bind_interface">bind_interface</h4>
+<p>बाइंड करण्यासाठी नेटवर्क इंटरफेस.</p>
+<h4 id="inet4_bind_address">inet4_bind_address</h4>
+<p>बाइंड करण्यासाठी IPv4 ॲड्रेस.</p>
+<h4 id="inet6_bind_address">inet6_bind_address</h4>
+<p>बाइंड करण्यासाठी IPv6 ॲड्रेस.</p>
+<h4 id="bind_address_no_port">bind_address_no_port</h4>
+<aside data-type="info" data-title="">
+<p>फक्त Linux वर समर्थित.</p>
+</aside>
+<p>सोर्स ॲड्रेसशी बाइंड करताना पोर्ट राखीव ठेवू नका.</p>
+<p>संपूर्ण 4-टपल (सोर्स IP, सोर्स पोर्ट, गंतव्य IP, गंतव्य पोर्ट) अद्वितीय राहिल्यास यामुळे अनेक कनेक्शनसाठी तोच सोर्स पोर्ट पुन्हा वापरता येतो.</p>
+<h4 id="routing_mark">routing_mark</h4>
+<aside data-type="info" data-title="">
+<p>फक्त Linux वर समर्थित.</p>
+</aside>
+<p>netfilter रूटिंग मार्क सेट करा.</p>
+<p>पूर्णांक (उदा. <code>1234</code>) आणि स्ट्रिंग हेक्साडेसिमल (उदा. <code>&quot;0x1234&quot;</code>) समर्थित आहेत.</p>
+<h4 id="reuse_addr">reuse_addr</h4>
+<p>लिसनर ॲड्रेसचा पुनर्वापर करा.</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="">
+<p>फक्त Linux वर समर्थित.</p>
+</aside>
+<p>नेटवर्क नेमस्पेस, नाव किंवा पाथ सेट करा.</p>
+<p>sing-box 1.14.0 पासून, <a href="/mr/docs/configuration/network-namespace/">नेटवर्क नेमस्पेस</a> चा टॅग देखील वापरता येतो.
+<code>unshare</code> नेटवर्क नेमस्पेसचा संदर्भ देणे टाळावे.</p>
+<h4 id="connect_timeout">connect_timeout</h4>
+<p>कनेक्ट टाइमआउट, golang च्या Duration फॉरमॅटमध्ये.</p>
+<p>Duration स्ट्रिंग हा दशांश संख्यांचा चिन्हासह किंवा चिन्हाशिवाय क्रम असतो,
+ज्यामध्ये प्रत्येक संख्येसोबत पर्यायी अपूर्णांक आणि एकक सफिक्स असते,
+जसे की &quot;300ms&quot;, &quot;-1.5h&quot; किंवा &quot;2h45m&quot;.
+वैध वेळ एकके &quot;ns&quot;, &quot;us&quot; (किंवा &quot;µs&quot;), &quot;ms&quot;, &quot;s&quot;, &quot;m&quot;, &quot;h&quot; आहेत.</p>
+<h4 id="tcp_fast_open">tcp_fast_open</h4>
+<p>TCP Fast Open सक्षम करा.</p>
+<h4 id="tcp_multi_path">tcp_multi_path</h4>
+<aside data-type="warn" data-title="">
+<p>Go 1.21 आवश्यक आहे.</p>
+</aside>
+<p>TCP Multi Path सक्षम करा.</p>
+<h4 id="disable_tcp_keep_alive">disable_tcp_keep_alive</h4>
+<p>TCP keep alive अक्षम करा.</p>
+<h4 id="tcp_keep_alive">tcp_keep_alive</h4>
+<aside data-type="info" data-title="">
+<p>डिफॉल्ट मूल्य <code>10m</code> वरून <code>5m</code> केले गेले.</p>
+</aside>
+<p>TCP keep alive प्रारंभिक कालावधी.</p>
+<p>डिफॉल्टनुसार <code>5m</code> वापरला जाईल.</p>
+<h4 id="tcp_keep_alive_interval">tcp_keep_alive_interval</h4>
+<p>TCP keep alive अंतर.</p>
+<p>डिफॉल्टनुसार <code>75s</code> वापरले जाईल.</p>
+<h4 id="udp_fragment">udp_fragment</h4>
+<p>UDP फ्रॅगमेंटेशन सक्षम करा.</p>
+<h4 id="domain_resolver">domain_resolver</h4>
+<aside data-type="warn" data-title="">
+<p><code>outbound</code> DNS नियम आयटम कालबाह्य आहेत आणि sing-box 1.14.0 मध्ये काढून टाकले जातील, त्यामुळे sing-box 1.14.0 पासून सर्व्हर ॲड्रेसमध्ये डोमेन नाव वापरणाऱ्या आउटबाउंड/एंडपॉइंटसाठी हा आयटम आवश्यक असेल.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>फक्त एकच DNS सर्व्हर कॉन्फिगर केलेला असताना <code>domain_resolver</code> किंवा <code>route.default_domain_resolver</code> पर्यायी आहे.</p>
+</aside>
+<p>डोमेन नावे रिझॉल्व्ह करण्यासाठी वापरायचा डोमेन रिझॉल्व्हर सेट करा.</p>
+<p>हा पर्याय <code>action</code> फील्डशिवाय <a href="/mr/docs/configuration/dns/rule_action/#route">route DNS नियम ॲक्शन</a> सारखाच फॉरमॅट वापरतो.</p>
+<p>हा पर्याय थेट स्ट्रिंग म्हणून सेट करणे या पर्यायाचा <code>server</code> सेट करण्यासारखे आहे.</p>
+<table>
+<thead>
+<tr><th>आउटबाउंड/एंडपॉइंट</th><th>प्रभावित डोमेन</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>विनंतीतील डोमेन</td></tr>
+<tr><td>इतर</td><td>सर्व्हर ॲड्रेसमधील डोमेन, ECH कॉन्फिग क्वेरीचे डोमेन</td></tr>
+</tbody>
+</table>
+<h4 id="network_strategy">network_strategy</h4>
+<aside data-type="info" data-title="">
+<p>फक्त <code>auto_detect_interface</code> सक्षम असलेल्या Android आणि Apple प्लॅटफॉर्मवरील ग्राफिकल क्लायंटमध्ये समर्थित.</p>
+</aside>
+<p>नेटवर्क इंटरफेस निवडण्याचे धोरण.</p>
+<p>उपलब्ध मूल्ये :</p>
+<ul>
+<li><code>default</code> (डिफॉल्ट): डिफॉल्ट नेटवर्क किंवा <code>network_type</code> मध्ये नमूद नेटवर्कशी क्रमाने कनेक्ट करा.</li>
+<li><code>hybrid</code>: सर्व नेटवर्क किंवा <code>network_type</code> मध्ये नमूद नेटवर्कशी एकाच वेळी कनेक्ट करा.</li>
+<li><code>fallback</code>: डिफॉल्ट नेटवर्क किंवा <code>network_type</code> मध्ये नमूद पसंतीच्या नेटवर्कशी एकाच वेळी कनेक्ट करा, आणि अनुपलब्ध असल्यास किंवा टाइमआउट झाल्यावर फॉलबॅक नेटवर्क वापरून पहा.</li>
+</ul>
+<p>fallback साठी, पसंतीचे इंटरफेस अयशस्वी झाल्यास किंवा टाइमआउट झाल्यास,
+ते 15s च्या फास्ट फॉलबॅक स्थितीत जाते (सर्व पसंतीचे आणि फॉलबॅक नेटवर्क एकाच वेळी कनेक्ट करते),
+आणि पसंतीचे नेटवर्क पूर्ववत होताच लगेच बाहेर पडते.</p>
+<p><code>bind_interface</code>, <code>inet4_bind_address</code> आणि <code>inet6_bind_address</code> सोबत विसंगत.</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p>फक्त <code>auto_detect_interface</code> सक्षम असलेल्या Android आणि Apple प्लॅटफॉर्मवरील ग्राफिकल क्लायंटमध्ये समर्थित.</p>
+</aside>
+<p><code>default</code> किंवा <code>hybrid</code> नेटवर्क धोरण वापरताना वापरायचे नेटवर्क प्रकार किंवा
+<code>fallback</code> नेटवर्क धोरण वापरताना पसंतीचे नेटवर्क प्रकार.</p>
+<p>उपलब्ध मूल्ये : <code>wifi</code>, <code>cellular</code>, <code>ethernet</code>, <code>other</code>.</p>
+<p>डिफॉल्टनुसार डिव्हाइसचे डिफॉल्ट नेटवर्क वापरले जाते.</p>
+<h4 id="fallback_network_type">fallback_network_type</h4>
+<aside data-type="info" data-title="">
+<p>फक्त <code>auto_detect_interface</code> सक्षम असलेल्या Android आणि Apple प्लॅटफॉर्मवरील ग्राफिकल क्लायंटमध्ये समर्थित.</p>
+</aside>
+<p><code>fallback</code> नेटवर्क धोरण वापरताना पसंतीचे नेटवर्क अनुपलब्ध असल्यास किंवा टाइमआउट झाल्यावर फॉलबॅक नेटवर्क प्रकार.</p>
+<p>डिफॉल्टनुसार पसंतीचे वगळून इतर सर्व नेटवर्क वापरले जातात.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<aside data-type="info" data-title="">
+<p>फक्त <code>auto_detect_interface</code> सक्षम असलेल्या Android आणि Apple प्लॅटफॉर्मवरील ग्राफिकल क्लायंटमध्ये समर्थित.</p>
+</aside>
+<p>RFC 6555 Fast Fallback कनेक्शन सुरू करण्यापूर्वी प्रतीक्षा करण्याचा कालावधी.</p>
+<p><code>domain_strategy</code> साठी, IPv4/IPv6 चुकीचे कॉन्फिगर केलेले आहे असे मानून इतर प्रकारच्या ॲड्रेसवर
+फॉलबॅक करण्यापूर्वी कनेक्शन यशस्वी होण्याची प्रतीक्षा करण्याचा हा वेळ आहे.</p>
+<p><code>network_strategy</code> साठी, इतर इंटरफेसवर फॉलबॅक करण्यापूर्वी कनेक्शन यशस्वी होण्याची
+प्रतीक्षा करण्याचा हा वेळ आहे.</p>
+<p><code>domain_strategy</code> किंवा <code>network_strategy</code> सेट असेल तरच प्रभावी होते.</p>
+<p>डिफॉल्टनुसार <code>300ms</code> वापरले जाते.</p>
+<h4 id="domain_strategy">domain_strategy</h4>
+<aside data-type="error" data-title="sing-box 1.12.0 मध्ये कालबाह्य">
+<p><code>domain_strategy</code> कालबाह्य आहे आणि sing-box 1.14.0 मध्ये काढून टाकले जाईल, <a href="/mr/docs/migration/#migrate-outbound-domain-strategy-option-to-domain-resolver">स्थलांतर</a> पहा.</p>
+</aside>
+<p>उपलब्ध मूल्ये : <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>.</p>
+<p>सेट केल्यावर, कनेक्ट करण्यापूर्वी विनंती केलेले डोमेन नाव IP मध्ये रिझॉल्व्ह केले जाईल.</p>
+<table>
+<thead>
+<tr><th>आउटबाउंड</th><th>प्रभावित डोमेन</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>विनंतीतील डोमेन</td></tr>
+<tr><td>इतर</td><td>सर्व्हर ॲड्रेसमधील डोमेन</td></tr>
+</tbody>
+</table>
+14:["$","$L23",null,{"lang":"mr","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"डायल फील्ड","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"डायल फील्ड · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/mr/docs/configuration/shared/dial/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

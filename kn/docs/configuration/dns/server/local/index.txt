@@ -1,0 +1,102 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/server/local","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"kn","slug":["configuration","dns","server","local"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"kn","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","kn","docs","configuration","dns","server","local",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"kn","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T156a,<aside data-type="info" data-title="sing-box 1.14.0 ನಲ್ಲಿ ಬದಲಾವಣೆಗಳು">
+<ul>
+<li>➕ <a href="#neighbor_domain">neighbor_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0 ನಲ್ಲಿ ಬದಲಾವಣೆಗಳು">
+<ul>
+<li>➕ <a href="#prefer_go">prefer_go</a></li>
+</ul>
+</aside>
+<h3 id="ರಚನೆ">ರಚನೆ</h3>
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;&quot;,
+        &quot;prefer_go&quot;: false,
+        &quot;neighbor_domain&quot;: []
+
+        // ಡಯಲ್ ಕ್ಷೇತ್ರಗಳು
+      }
+    ]
+  }
+}
+</code></pre>
+<aside data-type="info" data-title="ಹಳೆಯ local ಸರ್ವರ್‌ನಿಂದ ವ್ಯತ್ಯಾಸ">
+<ul>
+<li>ಹಳೆಯ local ಸರ್ವರ್ ಕೇವಲ IP ವಿನಂತಿಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ; ಹೊಸದು ಎಲ್ಲಾ ರೀತಿಯ ವಿನಂತಿಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ ಮತ್ತು IP ವಿನಂತಿಗಳಿಗೆ ಏಕಕಾಲಿಕ ಸಂಸ್ಕರಣೆಯನ್ನು ಬೆಂಬಲಿಸುತ್ತದೆ.</li>
+<li>detour ನಿರ್ದಿಷ್ಟಪಡಿಸದಿದ್ದರೆ ಹಳೆಯ local ಸರ್ವರ್ ಡೀಫಾಲ್ಟ್ ಆಗಿ ಡೀಫಾಲ್ಟ್ ಔಟ್‌ಬೌಂಡ್ ಬಳಸುತ್ತದೆ; ಹೊಸದು ಔಟ್‌ಬೌಂಡ್‌ನಂತೆಯೇ dialer ಬಳಸುತ್ತದೆ, ಇದು ಡೀಫಾಲ್ಟ್ ಆಗಿ ಖಾಲಿ direct ಔಟ್‌ಬೌಂಡ್ ಬಳಸುವುದಕ್ಕೆ ಸಮಾನ.</li>
+</ul>
+</aside>
+<h3 id="ಕ್ಷೇತ್ರಗಳು">ಕ್ಷೇತ್ರಗಳು</h3>
+<h4 id="prefer_go">prefer_go</h4>
+<p>ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ, <code>local</code> DNS ಸರ್ವರ್ ಸಾಧ್ಯವಾದಾಗಲೆಲ್ಲಾ ಸ್ವತಃ ಡಯಲ್ ಮಾಡುವ ಮೂಲಕ DNS ಅನ್ನು ಪರಿಹರಿಸುತ್ತದೆ.</p>
+<p>ನಿರ್ದಿಷ್ಟವಾಗಿ, ಇದು sing-box 1.13.0 ನಲ್ಲಿ ವೈಶಿಷ್ಟ್ಯಗಳಾಗಿ ಸೇರಿಸಲಾದ ಕೆಳಗಿನ ನಡವಳಿಕೆಗಳನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ:</p>
+<ol>
+<li>Apple ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ಗಳಲ್ಲಿ: NetworkExtension ನಲ್ಲಿ <code>getaddrinfo</code> ಬಳಸಿ A/AAAA ವಿನಂತಿಗಳನ್ನು ಪರಿಹರಿಸಲು ಪ್ರಯತ್ನಿಸುವುದು.</li>
+<li>Linux ನಲ್ಲಿ: ಲಭ್ಯವಿದ್ದಾಗ <code>systemd-resolved</code> ನ DBus ಇಂಟರ್‌ಫೇಸ್ ಮೂಲಕ ಪರಿಹರಿಸುವುದು.</li>
+</ol>
+<p>ಏಕೈಕ ವಿನಾಯಿತಿಯಾಗಿ, ಇದು ಕೆಳಗಿನ ನಡವಳಿಕೆಯನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ:</p>
+<ol>
+<li>
+<p>Android ಗ್ರಾಫಿಕಲ್ ಕ್ಲೈಂಟ್‌ನಲ್ಲಿ,
+ಅಪ್‌ಸ್ಟ್ರೀಮ್ DNS ಸರ್ವರ್‌ಗಳನ್ನು ಪಡೆಯಲು ಬೇರೆ ಮಾರ್ಗವಿಲ್ಲದ ಕಾರಣ,
+<code>local</code> ಯಾವಾಗಲೂ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಇಂಟರ್‌ಫೇಸ್ ಮೂಲಕ DNS ಅನ್ನು ಪರಿಹರಿಸುತ್ತದೆ;
+Android 10 ಕ್ಕಿಂತ ಕಡಿಮೆ ಆವೃತ್ತಿಗಳನ್ನು ಚಲಾಯಿಸುವ ಸಾಧನಗಳಲ್ಲಿ, ಈ ಇಂಟರ್‌ಫೇಸ್ ಕೇವಲ A/AAAA ವಿನಂತಿಗಳನ್ನು ಪರಿಹರಿಸಬಲ್ಲದು.</p>
+</li>
+<li>
+<p>macOS ನಲ್ಲಿ, <code>local</code> Network Extension ನಲ್ಲಿ ಮೊದಲು DHCP ಪ್ರಯತ್ನಿಸುತ್ತದೆ; DHCP ಡಯಲ್ ಕ್ಷೇತ್ರಗಳನ್ನು ಗೌರವಿಸುವುದರಿಂದ,
+ಇದನ್ನು <code>prefer_go</code> ನಿಷ್ಕ್ರಿಯಗೊಳಿಸುವುದಿಲ್ಲ.</p>
+</li>
+</ol>
+<h4 id="neighbor_domain">neighbor_domain</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 ರಿಂದ"></aside>
+<p>A/AAAA ಪ್ರಶ್ನೆಗಳಿಗೆ ಅಪ್‌ಸ್ಟ್ರೀಮ್ ಬದಲಿಗೆ
+<a href="/kn/docs/configuration/shared/neighbor/">neighbor resolver</a> ನಿಂದ ಉತ್ತರಿಸಲಾಗುವ ಡೊಮೇನ್ ಪ್ರತ್ಯಯಗಳ ಪಟ್ಟಿ.</p>
+<p>ಪ್ರತಿ ನಮೂದು <code>.</code> ನಿಂದ ಪ್ರಾರಂಭವಾಗಬೇಕು. ಹೋಸ್ಟ್ ಭಾಗದಲ್ಲಿ (ಪ್ರತ್ಯಯದ ಹಿಂದಿನ
+ಭಾಗ) ಯಾವುದೇ ಚುಕ್ಕೆಗಳಿಲ್ಲದ ಪ್ರಶ್ನೆಗಳು ಮಾತ್ರ ಹೊಂದಿಕೆಯಾಗುತ್ತವೆ; <code>.</code> ಎಂಬುದು <code>nas</code> ನಂತಹ ಯಾವುದೇ
+ಏಕ-ಲೇಬಲ್ ಹೆಸರಿಗೆ ಹೊಂದಿಕೆಯಾಗುತ್ತದೆ.</p>
+<p>ಉದಾಹರಣೆ: <code>[&quot;.&quot;, &quot;.lan&quot;]</code>.</p>
+<h3 id="ಡಯಲ್-ಕ್ಷೇತ್ರಗಳು">ಡಯಲ್ ಕ್ಷೇತ್ರಗಳು</h3>
+<p>ವಿವರಗಳಿಗಾಗಿ <a href="/kn/docs/configuration/shared/dial/">ಡಯಲ್ ಕ್ಷೇತ್ರಗಳು</a> ನೋಡಿ.</p>
+14:["$","$L23",null,{"lang":"kn","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"ಸ್ಥಳೀಯ","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"ಸ್ಥಳೀಯ · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/kn/docs/configuration/dns/server/local/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

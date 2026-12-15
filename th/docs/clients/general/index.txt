@@ -1,0 +1,81 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"clients/general","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"th","slug":["clients","general"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"th","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","th","docs","clients","general",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"th","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T1120,<p>อธิบายฟังก์ชันที่ไคลเอนต์แบบกราฟิกของ sing-box ใช้งานร่วมกันอย่างเป็นมาตรฐานเดียวกัน</p>
+<h3 id="โปรไฟล์">โปรไฟล์</h3>
+<p>โปรไฟล์อธิบายไฟล์การกำหนดค่า sing-box และสถานะของไฟล์นั้น</p>
+<h4 id="ภายในเครื่อง">ภายในเครื่อง</h4>
+<ul>
+<li>โปรไฟล์ภายในเครื่องแทนการกำหนดค่า sing-box ภายในเครื่องที่มีสถานะน้อยที่สุด</li>
+<li>ไคลเอนต์แบบกราฟิกต้องมีตัวแก้ไขสำหรับแก้ไขเนื้อหาการกำหนดค่า</li>
+</ul>
+<h4 id="icloud-บน-ios-และ-macos">iCloud (บน iOS และ macOS)</h4>
+<ul>
+<li>โปรไฟล์ iCloud แทนการกำหนดค่า sing-box ระยะไกลที่ใช้ iCloud เป็นแหล่งอัปเดต</li>
+<li>ไฟล์การกำหนดค่าจะถูกจัดเก็บในโฟลเดอร์ sing-box บน iCloud</li>
+<li>ไคลเอนต์แบบกราฟิกต้องมีตัวแก้ไขสำหรับแก้ไขเนื้อหาการกำหนดค่า</li>
+</ul>
+<h4 id="ระยะไกล">ระยะไกล</h4>
+<ul>
+<li>โปรไฟล์ระยะไกลแทนการกำหนดค่า sing-box ระยะไกลที่ใช้ URL เป็นแหล่งอัปเดต</li>
+<li>ไคลเอนต์แบบกราฟิกควรมีตัวแสดงเนื้อหาการกำหนดค่า</li>
+<li>ไคลเอนต์แบบกราฟิกต้องรองรับการอัปเดตโปรไฟล์อัตโนมัติ (ช่วงเวลาเริ่มต้นคือ 60 นาที) และการยืนยันตัวตนแบบ
+HTTP Basic</li>
+</ul>
+<p>ในขณะเดียวกัน ไคลเอนต์แบบกราฟิกต้องรองรับการนำเข้าโปรไฟล์ระยะไกล
+ผ่าน URL Scheme เฉพาะ โดย URL มีรูปแบบดังนี้:</p>
+<pre><code>sing-box://import-remote-profile?url=urlEncodedURL#urlEncodedName
+</code></pre>
+<h3 id="แดชบอร์ด">แดชบอร์ด</h3>
+<p>ขณะที่บริการ sing-box กำลังทำงาน ไคลเอนต์แบบกราฟิกควรมีอินเทอร์เฟซแดชบอร์ดสำหรับจัดการบริการ</p>
+<h4 id="สถานะ">สถานะ</h4>
+<p>แดชบอร์ดควรแสดงข้อมูลสถานะ เช่น หน่วยความจำ การเชื่อมต่อ และทราฟฟิก</p>
+<h4 id="โหมด">โหมด</h4>
+<p>แดชบอร์ดควรมีตัวเลือกโหมดสำหรับสลับเมื่อการกำหนดค่าใช้ค่า <code>clash_mode</code> อย่างน้อยสองค่า</p>
+<h4 id="กลุ่ม">กลุ่ม</h4>
+<p>เมื่อการกำหนดค่ามี outbound แบบกลุ่ม (ได้แก่ Selector หรือ URLTest)
+แดชบอร์ดควรมีตัวเลือกกลุ่มสำหรับแสดงสถานะหรือสลับ</p>
+<h3 id="อื่นๆ">อื่นๆ</h3>
+<h4 id="แกนหลัก">แกนหลัก</h4>
+<p>ไคลเอนต์แบบกราฟิกควรมีส่วนแกนหลัก:</p>
+<ul>
+<li>แสดงเวอร์ชัน sing-box ปัจจุบัน</li>
+<li>มีปุ่มสำหรับล้างไดเรกทอรีการทำงาน</li>
+<li>มีสวิตช์จำกัดหน่วยความจำ</li>
+</ul>
+14:["$","$L23",null,{"lang":"th","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"ทั่วไป","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"ทั่วไป · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/th/docs/clients/general/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

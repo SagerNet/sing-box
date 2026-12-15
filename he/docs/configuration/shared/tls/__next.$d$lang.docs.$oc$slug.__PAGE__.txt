@@ -1,0 +1,630 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T7a86,<aside data-type="info" data-title="שינויים ב-sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#certificate_sha256">certificate_sha256</a></li>
+<li>➕ <a href="#client_certificate_sha256">client_certificate_sha256</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="שינויים ב-sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#certificate_provider">certificate_provider</a></li>
+<li>➕ <a href="#handshake_timeout">handshake_timeout</a></li>
+<li>➕ <a href="#spoof">spoof</a></li>
+<li>➕ <a href="#spoof_method">spoof_method</a></li>
+<li>➕ <a href="#engine">engine</a></li>
+<li>⏳ <a href="#acme-fields">acme</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="שינויים ב-sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#kernel_tx">kernel_tx</a></li>
+<li>➕ <a href="#kernel_rx">kernel_rx</a></li>
+<li>➕ <a href="#curve_preferences">curve_preferences</a></li>
+<li>➕ <a href="#certificate_public_key_sha256">certificate_public_key_sha256</a></li>
+<li>➕ <a href="#client_certificate">client_certificate</a></li>
+<li>➕ <a href="#client_certificate_path">client_certificate_path</a></li>
+<li>➕ <a href="#client_key">client_key</a></li>
+<li>➕ <a href="#client_key_path">client_key_path</a></li>
+<li>➕ <a href="#client_authentication">client_authentication</a></li>
+<li>➕ <a href="#client_certificate_public_key_sha256">client_certificate_public_key_sha256</a></li>
+<li>➕ <a href="#query_server_name">ech.query_server_name</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="שינויים ב-sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#fragment">fragment</a></li>
+<li>➕ <a href="#fragment_fallback_delay">fragment_fallback_delay</a></li>
+<li>➕ <a href="#record_fragment">record_fragment</a></li>
+<li>⏳ <a href="#pq_signature_schemes_enabled">ech.pq_signature_schemes_enabled</a></li>
+<li>⏳ <a href="#dynamic_record_sizing_disabled">ech.dynamic_record_sizing_disabled</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="שינויים ב-sing-box 1.10.0">
+<ul>
+<li>⚠️ <a href="#utls">utls</a></li>
+</ul>
+</aside>
+<h3 id="inbound">נכנס</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;client_authentication&quot;: &quot;&quot;,
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: [],
+  &quot;client_certificate_sha256&quot;: [],
+  &quot;client_certificate_public_key_sha256&quot;: [],
+  &quot;key&quot;: [],
+  &quot;key_path&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;certificate_provider&quot;: &quot;&quot;,
+
+  // הוצא משימוש
+
+  &quot;acme&quot;: {
+    &quot;domain&quot;: [],
+    &quot;data_directory&quot;: &quot;&quot;,
+    &quot;default_server_name&quot;: &quot;&quot;,
+    &quot;email&quot;: &quot;&quot;,
+    &quot;provider&quot;: &quot;&quot;,
+    &quot;disable_http_challenge&quot;: false,
+    &quot;disable_tls_alpn_challenge&quot;: false,
+    &quot;alternative_http_port&quot;: 0,
+    &quot;alternative_tls_port&quot;: 0,
+    &quot;external_account&quot;: {
+      &quot;key_id&quot;: &quot;&quot;,
+      &quot;mac_key&quot;: &quot;&quot;
+    },
+    &quot;dns01_challenge&quot;: {}
+  },
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;key&quot;: [],
+    &quot;key_path&quot;: &quot;&quot;,
+
+    // הוצא משימוש
+    
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;handshake&quot;: {
+      &quot;server&quot;: &quot;google.com&quot;,
+      &quot;server_port&quot;: 443,
+
+      ... // שדות חיוג
+    },
+    &quot;private_key&quot;: &quot;UuMBgl7MXTPx9inmQp2UC7Jcnwc6XYbwDNebonM-FCc&quot;,
+    &quot;short_id&quot;: [
+      &quot;0123456789abcdef&quot;
+    ],
+    &quot;max_time_difference&quot;: &quot;1m&quot;
+  }
+}
+</code></pre>
+<h3 id="outbound">יוצא</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;engine&quot;: &quot;&quot;,
+  &quot;disable_sni&quot;: false,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;insecure&quot;: false,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: &quot;&quot;,
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;certificate_sha256&quot;: [],
+  &quot;certificate_public_key_sha256&quot;: [],
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;client_key&quot;: [],
+  &quot;client_key_path&quot;: &quot;&quot;,
+  &quot;fragment&quot;: false,
+  &quot;fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;record_fragment&quot;: false,
+  &quot;spoof&quot;: &quot;&quot;,
+  &quot;spoof_method&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;config&quot;: [],
+    &quot;config_path&quot;: &quot;&quot;,
+    &quot;query_server_name&quot;: &quot;&quot;,
+
+    // הוצא משימוש
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;utls&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;fingerprint&quot;: &quot;&quot;
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;public_key&quot;: &quot;jNXHt1yRo0vDuchQlIP6Z0ZvjT3KtzVI-T4E7RoLJS0&quot;,
+    &quot;short_id&quot;: &quot;0123456789abcdef&quot;
+  }
+}
+</code></pre>
+<p>ערכי גרסת TLS:</p>
+<ul>
+<li><code>1.0</code></li>
+<li><code>1.1</code></li>
+<li><code>1.2</code></li>
+<li><code>1.3</code></li>
+</ul>
+<p>ערכי חבילות הצפנה (Cipher suite):</p>
+<ul>
+<li><code>TLS_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p>ניתן להשמיט את סימון מערך ה-JSON ‏[] כאשר התוכן כולל פריט אחד בלבד</p>
+</aside>
+<h3 id="fields">שדות</h3>
+<h4 id="enabled">enabled</h4>
+<p>הפעלת TLS.</p>
+<h4 id="engine">engine</h4>
+<aside data-type="info" data-title="החל מ-sing-box 1.14.0"></aside>
+<p><strong>לקוח בלבד</strong></p>
+<p>מנוע ה-TLS לשימוש.</p>
+<p>ערכים:</p>
+<ul>
+<li><code>go</code> (ברירת מחדל)</li>
+<li><code>apple</code></li>
+<li><code>windows</code></li>
+</ul>
+<p>שדות נתמכים:</p>
+<ul>
+<li><code>server_name</code></li>
+<li><code>insecure</code></li>
+<li><code>alpn</code></li>
+<li><code>min_version</code></li>
+<li><code>max_version</code></li>
+<li><code>certificate</code> / <code>certificate_path</code></li>
+<li><code>certificate_sha256</code></li>
+<li><code>certificate_public_key_sha256</code></li>
+<li><code>handshake_timeout</code></li>
+</ul>
+<p>שדות לא נתמכים:</p>
+<ul>
+<li><code>disable_sni</code></li>
+<li><code>cipher_suites</code></li>
+<li><code>curve_preferences</code></li>
+<li><code>client_certificate</code> / <code>client_certificate_path</code> / <code>client_key</code> / <code>client_key_path</code></li>
+<li><code>fragment</code> / <code>record_fragment</code></li>
+<li><code>kernel_tx</code> / <code>kernel_rx</code></li>
+<li><code>ech</code></li>
+<li><code>utls</code></li>
+<li><code>reality</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p>‏<code>windows</code> משתמש ב-Schannel דרך SSPI. זמין רק ב-Windows מגרסת build 17763 ואילך (Windows 10 גרסה 1809, Windows Server 2019 או חדש יותר).</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>משא ומתן על TLS 1.3 נתמך רק ב-Windows 11 או ב-Windows Server 2022 ובגרסאות חדשות יותר.</p>
+</aside>
+<p>טווח הגרסאות המוגדר כברירת מחדל הוא מ-TLS 1.2 עד TLS 1.3, בהתאמה למנוע <code>go</code>.</p>
+<h4 id="disable_sni">disable_sni</h4>
+<p><strong>לקוח בלבד</strong></p>
+<p>לא לשלוח את שם השרת בהודעת ClientHello.</p>
+<h4 id="server_name">server_name</h4>
+<p>משמש לאימות שם המארח בתעודות המוחזרות, אלא אם <code>insecure</code> מופעל.</p>
+<p>נכלל גם בלחיצת היד של הלקוח כדי לתמוך באירוח וירטואלי, אלא אם מדובר בכתובת IP.</p>
+<h4 id="insecure">insecure</h4>
+<p><strong>לקוח בלבד</strong></p>
+<p>מקבל כל תעודת שרת.</p>
+<h4 id="alpn">alpn</h4>
+<p>רשימת פרוטוקולי שכבת היישום הנתמכים, לפי סדר העדפה.</p>
+<p>אם שני הצדדים תומכים ב-ALPN, הפרוטוקול הנבחר יהיה אחד מתוך רשימה זו, והחיבור ייכשל אם אין
+פרוטוקול הנתמך הדדית.</p>
+<p>ראו <a href="https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation">Application-Layer Protocol Negotiation</a>.</p>
+<h4 id="min_version">min_version</h4>
+<p>גרסת ה-TLS המינימלית המקובלת.</p>
+<p>ברירת המחדל היא TLS 1.2.</p>
+<h4 id="max_version">max_version</h4>
+<p>גרסת ה-TLS המקסימלית המקובלת.</p>
+<p>כברירת מחדל, הגרסה המקסימלית כיום היא TLS 1.3.</p>
+<h4 id="cipher_suites">cipher_suites</h4>
+<p>רשימת חבילות ההצפנה הפעילות עבור TLS 1.0–1.2. סדר הרשימה אינו נלקח בחשבון.
+שימו לב שחבילות הצפנה של TLS 1.3 אינן ניתנות להגדרה.</p>
+<p>אם ריק, נעשה שימוש ברשימת ברירת מחדל מאובטחת. חבילות ההצפנה של ברירת המחדל עשויות להשתנות עם הזמן.</p>
+<h4 id="curve_preferences">curve_preferences</h4>
+<p>קבוצת מנגנוני החלפת המפתחות הנתמכים. סדר הרשימה אינו נלקח בחשבון, ומנגנוני החלפת המפתחות נבחרים
+מתוך רשימה זו לפי סדר העדפה פנימי של Golang.</p>
+<p>ערכים זמינים (זוהי גם רשימת ברירת המחדל):</p>
+<ul>
+<li><code>P256</code></li>
+<li><code>P384</code></li>
+<li><code>P521</code></li>
+<li><code>X25519</code></li>
+<li><code>X25519MLKEM768</code></li>
+</ul>
+<h4 id="certificate">certificate</h4>
+<p>מערך שורות של שרשרת תעודות השרת, בפורמט PEM.</p>
+<h4 id="certificate_path">certificate_path</h4>
+<aside data-type="info" data-title="">
+<p>ייטען מחדש באופן אוטומטי אם הקובץ ישתנה.</p>
+</aside>
+<p>הנתיב לשרשרת תעודות השרת, בפורמט PEM.</p>
+<h4 id="certificate_sha256">certificate_sha256</h4>
+<aside data-type="info" data-title="החל מ-sing-box 1.15.0"></aside>
+<p><strong>לקוח בלבד</strong></p>
+<p>רשימת גיבובי SHA-256 של תעודות השרת, בפורמט base64.</p>
+<p>הגיבוב מחושב על התעודה המלאה בקידוד DER. יש להשתמש ב-<code>certificate_public_key_sha256</code> כדי להצמיד רק את המפתח הציבורי.</p>
+<p>ליצירת גיבוב SHA-256 עבור תעודה, יש להשתמש בפקודות הבאות:</p>
+<pre><code class="language-bash"># עבור קובץ אישור
+openssl x509 -in certificate.pem -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# עבור אישור משרת מרוחק
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="certificate_public_key_sha256">certificate_public_key_sha256</h4>
+<p><strong>לקוח בלבד</strong></p>
+<p>רשימת גיבובי SHA-256 של המפתחות הציבוריים של תעודות השרת, בפורמט base64.</p>
+<p>ליצירת גיבוב SHA-256 עבור המפתח הציבורי של תעודה, יש להשתמש בפקודות הבאות:</p>
+<pre><code class="language-bash"># עבור קובץ אישור
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# עבור אישור משרת מרוחק
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="client_certificate">client_certificate</h4>
+<p><strong>לקוח בלבד</strong></p>
+<p>מערך שורות של שרשרת תעודות הלקוח, בפורמט PEM.</p>
+<h4 id="client_certificate_path">client_certificate_path</h4>
+<p><strong>לקוח בלבד</strong></p>
+<p>הנתיב לשרשרת תעודות הלקוח, בפורמט PEM.</p>
+<h4 id="client_key">client_key</h4>
+<p><strong>לקוח בלבד</strong></p>
+<p>מערך שורות של המפתח הפרטי של הלקוח, בפורמט PEM.</p>
+<h4 id="client_key_path">client_key_path</h4>
+<p><strong>לקוח בלבד</strong></p>
+<p>הנתיב למפתח הפרטי של הלקוח, בפורמט PEM.</p>
+<h4 id="key">key</h4>
+<p><strong>שרת בלבד</strong></p>
+<p>מערך שורות של המפתח הפרטי של השרת, בפורמט PEM.</p>
+<h4 id="key_path">key_path</h4>
+<p><strong>שרת בלבד</strong></p>
+<aside data-type="info" data-title="">
+<p>ייטען מחדש באופן אוטומטי אם הקובץ ישתנה.</p>
+</aside>
+<p>הנתיב למפתח הפרטי של השרת, בפורמט PEM.</p>
+<h4 id="client_authentication">client_authentication</h4>
+<p><strong>שרת בלבד</strong></p>
+<p>סוג אימות הלקוח לשימוש.</p>
+<p>ערכים זמינים:</p>
+<ul>
+<li><code>no</code> (ברירת מחדל)</li>
+<li><code>request</code></li>
+<li><code>require-any</code></li>
+<li><code>verify-if-given</code></li>
+<li><code>require-and-verify</code></li>
+</ul>
+<p>נדרש אחד מבין <code>client_certificate</code>, <code>client_certificate_path</code>, <code>client_certificate_sha256</code> או <code>client_certificate_public_key_sha256</code>
+אם אפשרות זו מוגדרת כ-<code>verify-if-given</code> או כ-<code>require-and-verify</code>.</p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p><strong>שרת בלבד</strong></p>
+<p>מערך שורות של שרשרת תעודות הלקוח, בפורמט PEM.</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p><strong>שרת בלבד</strong></p>
+<aside data-type="info" data-title="">
+<p>ייטען מחדש באופן אוטומטי אם הקובץ ישתנה.</p>
+</aside>
+<p>רשימת נתיבים לשרשרת תעודות הלקוח, בפורמט PEM.</p>
+<h4 id="client_certificate_sha256">client_certificate_sha256</h4>
+<aside data-type="info" data-title="החל מ-sing-box 1.15.0"></aside>
+<p><strong>שרת בלבד</strong></p>
+<p>רשימת גיבובי SHA-256 של תעודות הלקוח, בפורמט base64.</p>
+<p>הגיבוב מחושב על התעודה המלאה בקידוד DER; ראו <a href="#certificate_sha256">certificate_sha256</a>.</p>
+<h4 id="client_certificate_public_key_sha256">client_certificate_public_key_sha256</h4>
+<p><strong>שרת בלבד</strong></p>
+<p>רשימת גיבובי SHA-256 של המפתחות הציבוריים של תעודות הלקוח, בפורמט base64.</p>
+<p>ליצירת גיבוב SHA-256 עבור המפתח הציבורי של תעודה, יש להשתמש בפקודות הבאות:</p>
+<pre><code class="language-bash"># עבור קובץ אישור
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# עבור אישור משרת מרוחק
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="kernel_tx">kernel_tx</h4>
+<aside data-type="info" data-title="">
+<p>נתמך רק ב-Linux 5.1+‎; מומלץ להשתמש בקרנל חדש יותר במידת האפשר.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>נתמך TLS 1.3 בלבד.</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>‏kTLS TX עשוי לשפר ביצועים רק כאשר <code>splice(2)</code> זמין (שני הקצוות חייבים להיות TCP או TLS ללא פרוטוקולים נוספים לאחר לחיצת היד); אחרת, הוא בהחלט יפגע בביצועים.</p>
+</aside>
+<p>הפעלת תמיכה בשידור kernel TLS (TX).</p>
+<h4 id="kernel_rx">kernel_rx</h4>
+<aside data-type="info" data-title="">
+<p>נתמך רק ב-Linux 5.1+‎; מומלץ להשתמש בקרנל חדש יותר במידת האפשר.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>נתמך TLS 1.3 בלבד.</p>
+</aside>
+<aside data-type="error" data-title="">
+<p>‏kTLS RX בהחלט יפגע בביצועים גם אם נעשה שימוש ב-<code>splice(2)</code>, ולכן לא מומלץ להפעיל אותו.</p>
+</aside>
+<p>הפעלת תמיכה בקליטת kernel TLS (RX).</p>
+<h4 id="handshake_timeout">handshake_timeout</h4>
+<aside data-type="info" data-title="החל מ-sing-box 1.14.0"></aside>
+<p>זמן תפוגה ללחיצת יד של TLS, בפורמט Duration של golang.</p>
+<p>ברירת המחדל היא <code>15s</code>.</p>
+<h4 id="certificate_provider">certificate_provider</h4>
+<aside data-type="info" data-title="החל מ-sing-box 1.14.0"></aside>
+<p><strong>שרת בלבד</strong></p>
+<p>מחרוזת או אובייקט.</p>
+<p>כאשר זו מחרוזת, התג של <a href="/he/docs/configuration/shared/certificate-provider/">ספק תעודות</a> משותף.</p>
+<p>כאשר זה אובייקט, ספק תעודות מוטבע. ראו <a href="/he/docs/configuration/shared/certificate-provider/">ספק תעודות</a> לסוגים ולשדות הזמינים.</p>
+<h2 id="custom-tls-support">תמיכת TLS מותאמת אישית</h2>
+<aside data-type="info" data-title="תמיכה ב-QUIC">
+<p>ב-QUIC נתמך ECH בלבד.</p>
+</aside>
+<h4 id="utls">utls</h4>
+<p><strong>לקוח בלבד</strong></p>
+<aside data-type="error" data-title="לא מומלץ">
+<p>חוקרים גילו שוב ושוב פגיעויות זיהוי טביעת אצבע (fingerprinting) ב-uTLS.</p>
+<p>‏uTLS היא ספריית Go המנסה לחקות טביעות אצבע של TLS בדפדפנים באמצעות העתקת
+מבנה ה-ClientHello. עם זאת, דפדפנים משתמשים במחסניות TLS שונות לחלוטין
+(Chrome משתמש ב-BoringSSL ו-Firefox משתמש ב-NSS) בעלות התנהגויות מימוש ייחודיות
+שלא ניתן לשחזר רק באמצעות העתקת פורמט לחיצת היד, מה שמאפשר לזהות זאת.
+בנוסף, הספרייה אינה מתוחזקת באופן פעיל ואיכות הקוד שלה ירודה,
+מה שהופך אותה ללא מתאימה לעקיפת צנזורה.</p>
+<p>לעמידות בפני זיהוי טביעת אצבע של TLS, יש להשתמש ב-<a href="/he/docs/configuration/inbound/naive/">NaiveProxy</a> במקום זאת.</p>
+</aside>
+<p>‏uTLS היא פיצול (fork) של ״crypto/tls״, המספק עמידות בפני זיהוי טביעת אצבע של ClientHello.</p>
+<p>ערכי טביעת אצבע זמינים:</p>
+<aside data-type="warn" data-title="הוסר החל מ-sing-box 1.10.0">
+<p>חלק מטביעות האצבע הישנות של chrome הוסרו ויעברו אוטומטית ל-chrome:</p>
+<ul>
+<li>❌ chrome_psk</li>
+<li>❌ chrome_psk_shuffle</li>
+<li>❌ chrome_padding_psk_shuffle</li>
+<li>❌ chrome_pq</li>
+<li>❌ chrome_pq_psk</li>
+</ul>
+</aside>
+<ul>
+<li>chrome</li>
+<li>firefox</li>
+<li>edge</li>
+<li>safari</li>
+<li>360</li>
+<li>qq</li>
+<li>ios</li>
+<li>android</li>
+<li>random</li>
+<li>randomized</li>
+</ul>
+<p>אם ריק, ייעשה שימוש בטביעת האצבע של Chrome.</p>
+<h3 id="ech-fields">שדות ECH</h3>
+<p>‏ECH (‏Encrypted Client Hello) היא הרחבת TLS המאפשרת ללקוח להצפין את החלק הראשון של הודעת ה-ClientHello
+שלו.</p>
+<p>ניתן ליצור את מפתח ותצורת ה-ECH באמצעות <code>sing-box generate ech-keypair</code>.</p>
+<h4 id="pq_signature_schemes_enabled">pq_signature_schemes_enabled</h4>
+<aside data-type="error" data-title="הוצא משימוש ב-sing-box 1.12.0">
+<p>‏<code>pq_signature_schemes_enabled</code> הוצא משימוש ב-sing-box 1.12.0 והוסר ב-sing-box 1.13.0.</p>
+</aside>
+<p>הפעלת תמיכה במנגנוני חתימה פוסט-קוונטיים עבור תעודות עמיתים.</p>
+<h4 id="dynamic_record_sizing_disabled">dynamic_record_sizing_disabled</h4>
+<aside data-type="error" data-title="הוצא משימוש ב-sing-box 1.12.0">
+<p>‏<code>dynamic_record_sizing_disabled</code> הוצא משימוש ב-sing-box 1.12.0 והוסר ב-sing-box 1.13.0.</p>
+</aside>
+<p>משבית התאמת גודל אדפטיבית של רשומות TLS.</p>
+<p>כאשר true, ייעשה תמיד שימוש בגודל רשומת ה-TLS הגדול ביותר האפשרי.<br />
+כאשר false, גודל רשומות ה-TLS עשוי להיות מותאם בניסיון לשפר את זמן התגובה.</p>
+<h4 id="key-1">key</h4>
+<p><strong>שרת בלבד</strong></p>
+<p>מערך שורות של מפתח ECH, בפורמט PEM.</p>
+<h4 id="key_path-1">key_path</h4>
+<p><strong>שרת בלבד</strong></p>
+<aside data-type="info" data-title="">
+<p>ייטען מחדש באופן אוטומטי אם הקובץ ישתנה.</p>
+</aside>
+<p>הנתיב למפתח ECH, בפורמט PEM.</p>
+<h4 id="config">config</h4>
+<p><strong>לקוח בלבד</strong></p>
+<p>מערך שורות של תצורת ECH, בפורמט PEM.</p>
+<p>אם ריק, יתבצע ניסיון טעינה מ-DNS.</p>
+<h4 id="config_path">config_path</h4>
+<p><strong>לקוח בלבד</strong></p>
+<p>הנתיב לתצורת ECH, בפורמט PEM.</p>
+<p>אם ריק, יתבצע ניסיון טעינה מ-DNS.</p>
+<h4 id="query_server_name">query_server_name</h4>
+<p><strong>לקוח בלבד</strong></p>
+<p>דורס את שם הדומיין המשמש לשאילתות רשומת HTTPS של ECH.</p>
+<p>אם ריק, ייעשה שימוש ב-<code>server_name</code> עבור שאילתות.</p>
+<h4 id="fragment">fragment</h4>
+<p><strong>לקוח בלבד</strong></p>
+<p>פיצול לחיצות יד של TLS כדי לעקוף חומות אש.</p>
+<p>תכונה זו נועדה לעקוף חומות אש פשוטות המבוססות על <strong>התאמת מנות בטקסט גלוי</strong>,
+ואין להשתמש בה כדי לעקוף צנזורה אמיתית.</p>
+<p>בשל ביצועים ירודים, יש לנסות תחילה את <code>record_fragment</code>, ולהחיל רק על שמות שרתים הידועים כחסומים.</p>
+<p>ב-Linux, בפלטפורמות Apple וב-Windows (נדרשות הרשאות מנהל),
+ניתן לזהות את זמן ההמתנה באופן אוטומטי. אחרת, תתבצע חזרה
+להמתנה למשך זמן קבוע המוגדר ב-<code>fragment_fallback_delay</code>.</p>
+<p>בנוסף, אם זמן ההמתנה בפועל קצר מ-20ms, תתבצע גם כן חזרה להמתנה למשך זמן קבוע,
+מפני שהיעד נחשב מקומי או מאחורי פרוקסי שקוף.</p>
+<h4 id="fragment_fallback_delay">fragment_fallback_delay</h4>
+<p><strong>לקוח בלבד</strong></p>
+<p>ערך ברירת המחדל החלופי שבו נעשה שימוש כאשר פיצול ה-TLS אינו מצליח לקבוע את זמן ההמתנה באופן אוטומטי.</p>
+<p>ברירת המחדל היא <code>500ms</code>.</p>
+<h4 id="record_fragment">record_fragment</h4>
+<p><strong>לקוח בלבד</strong></p>
+<p>פיצול לחיצת יד של TLS למספר רשומות TLS כדי לעקוף חומות אש.</p>
+<h4 id="spoof">spoof</h4>
+<aside data-type="info" data-title="החל מ-sing-box 1.14.0"></aside>
+<p><strong>לקוח בלבד</strong></p>
+<aside data-type="info" data-title="">
+<p>נתמך רק ב-Linux, ב-macOS וב-Windows, ודורש הרשאות מורחבות.</p>
+</aside>
+<p>הזרקת הודעת TLS ClientHello מזויפת הנושאת SNI מרשימה מותרת לפני ההודעה האמיתית,
+כדי להטעות רכיבי רשת המסננים לפי SNI ומאפשרים שמות מארח מסוימים.</p>
+<p>דורש <code>CAP_NET_RAW</code> ו-<code>CAP_NET_ADMIN</code> ב-Linux, הרשאות root ב-macOS ו-
+הרשאות Administrator ב-Windows.‏ Windows על ARM64 אינו נתמך.</p>
+<h4 id="spoof_method">spoof_method</h4>
+<aside data-type="info" data-title="החל מ-sing-box 1.14.0"></aside>
+<p><strong>לקוח בלבד</strong></p>
+<p>כיצד המקטע המזויף נדחה על ידי השרת האמיתי.</p>
+<table>
+<thead>
+<tr><th>ערך</th><th>התנהגות</th></tr>
+</thead>
+<tbody>
+<tr><td><code>wrong-sequence</code> (ברירת מחדל)</td><td>מספר הרצף (sequence) של ה-TCP במקטע המזויף ממוקם לפני חלון הקליטה של השרת.</td></tr>
+<tr><td><code>wrong-checksum</code></td><td>סכום הבקרה (checksum) של ה-TCP במקטע המזויף אינו תקין במכוון.</td></tr>
+<tr><td><code>wrong-ack</code></td><td>מספר האישור (acknowledgment) של ה-TCP במקטע המזויף ממוקם לפני חלון השידור של השרת.</td></tr>
+<tr><td><code>wrong-md5</code></td><td>המקטע המזויף נושא אפשרות חתימת TCP-MD5.</td></tr>
+<tr><td><code>wrong-timestamp</code></td><td>המקטע המזויף נושא חותמת זמן TCP מתוארכת לאחור. ב-Linux/Windows בלבד; לא נתמך ב-macOS.</td></tr>
+</tbody>
+</table>
+<h3 id="acme-fields">שדות ACME</h3>
+<aside data-type="error" data-title="הוצא משימוש ב-sing-box 1.14.0">
+<p>אפשרויות ACME מוטבעות הוצאו משימוש ב-sing-box 1.14.0 ויוסרו ב-sing-box 1.16.0; ראו <a href="/he/docs/migration/#migrate-inline-acme-to-certificate-provider">הגירה</a>.</p>
+</aside>
+<h4 id="domain">domain</h4>
+<p>רשימת דומיינים.</p>
+<p>אם ריק, ACME יושבת.</p>
+<h4 id="data_directory">data_directory</h4>
+<p>התיקייה לאחסון נתוני ACME.</p>
+<p>אם ריק, ייעשה שימוש ב-<code>$XDG_DATA_HOME/certmagic|$HOME/.local/share/certmagic</code>.</p>
+<h4 id="default_server_name">default_server_name</h4>
+<p>שם השרת לשימוש בעת בחירת תעודה אם השדה ServerName של ClientHello ריק.</p>
+<h4 id="email">email</h4>
+<p>כתובת הדוא״ל לשימוש בעת יצירה או בחירה של חשבון שרת ACME קיים.</p>
+<h4 id="provider">provider</h4>
+<p>ספק ה-ACME CA לשימוש.</p>
+<table>
+<thead>
+<tr><th>ערך</th><th>ספק</th></tr>
+</thead>
+<tbody>
+<tr><td><code>letsencrypt (ברירת מחדל)</code></td><td>Let's Encrypt</td></tr>
+<tr><td><code>zerossl</code></td><td>ZeroSSL</td></tr>
+<tr><td><code>https://...</code></td><td>מותאם אישית</td></tr>
+</tbody>
+</table>
+<h4 id="disable_http_challenge">disable_http_challenge</h4>
+<p>השבתת כל אתגרי HTTP.</p>
+<h4 id="disable_tls_alpn_challenge">disable_tls_alpn_challenge</h4>
+<p>השבתת כל אתגרי TLS-ALPN.</p>
+<h4 id="alternative_http_port">alternative_http_port</h4>
+<p>הפורט החלופי לשימוש עבור אתגר ACME HTTP; אם אינו ריק, ייעשה שימוש בפורט זה במקום 80 להפעלת
+מאזין עבור אתגר ה-HTTP.</p>
+<h4 id="alternative_tls_port">alternative_tls_port</h4>
+<p>הפורט החלופי לשימוש עבור אתגר ACME TLS-ALPN; המערכת חייבת להעביר את פורט 443 לפורט זה כדי שהאתגר
+יצליח.</p>
+<h4 id="external_account">external_account</h4>
+<p>‏EAB (‏External Account Binding) מכיל מידע הנדרש לקישור או מיפוי של חשבון ACME לחשבון אחר המוכר
+ל-CA.</p>
+<p>קישורי חשבון חיצוני משמשים לשיוך חשבון ACME לחשבון קיים במערכת שאינה ACME, כגון
+מסד נתוני לקוחות של CA.</p>
+<p>כדי להפעיל קישור חשבון ACME, ה-CA המפעיל את שרת ה-ACME צריך לספק ללקוח ה-ACME מפתח MAC ו-
+מזהה מפתח, באמצעות מנגנון כלשהו מחוץ ל-ACME. §7.3.4</p>
+<h4 id="external_accountkey_id">external_account.key_id</h4>
+<p>מזהה המפתח.</p>
+<h4 id="external_accountmac_key">external_account.mac_key</h4>
+<p>מפתח ה-MAC.</p>
+<h4 id="dns01_challenge">dns01_challenge</h4>
+<p>שדה אתגר ACME DNS01. אם מוגדר, שיטות אתגר אחרות יושבתו.</p>
+<p>ראו <a href="/he/docs/configuration/shared/dns01_challenge/">שדות אתגר DNS01</a> לפרטים.</p>
+<h3 id="reality-fields">שדות Reality</h3>
+<h4 id="handshake">handshake</h4>
+<p><strong>שרת בלבד</strong></p>
+<p><strong>חובה</strong></p>
+<p>כתובת שרת לחיצת היד ו<a href="/he/docs/configuration/shared/dial/">שדות חיוג</a>.</p>
+<h4 id="private_key">private_key</h4>
+<p><strong>שרת בלבד</strong></p>
+<p><strong>חובה</strong></p>
+<p>מפתח פרטי, הנוצר באמצעות <code>sing-box generate reality-keypair</code>.</p>
+<h4 id="public_key">public_key</h4>
+<p><strong>לקוח בלבד</strong></p>
+<p><strong>חובה</strong></p>
+<p>מפתח ציבורי, הנוצר באמצעות <code>sing-box generate reality-keypair</code>.</p>
+<h4 id="short_id">short_id</h4>
+<p><strong>חובה</strong></p>
+<p>מחרוזת הקסדצימלית באורך אפס עד שמונה ספרות.</p>
+<h4 id="max_time_difference">max_time_difference</h4>
+<p><strong>שרת בלבד</strong></p>
+<p>הפרש הזמן המקסימלי בין השרת ללקוח.</p>
+<p>אם ריק, הבדיקה מושבתת.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"he","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"TLS","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/tls","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"he","slug":["configuration","shared","tls"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"he","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"he","dir":"rtl","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"TLS · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/he/docs/configuration/shared/tls/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

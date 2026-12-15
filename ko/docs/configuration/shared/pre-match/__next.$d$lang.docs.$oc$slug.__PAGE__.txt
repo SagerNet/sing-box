@@ -1,0 +1,102 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:Tdef,<aside data-type="info" data-title="sing-box 1.14.0의 변경 사항">
+<ul>
+<li>⚠️ <a href="#route">route</a></li>
+<li>➕ <a href="#sniff">sniff</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0의 변경 사항">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+</ul>
+</aside>
+<p>사전 매칭은 연결이 수립되기 전에 실행되는 규칙 매칭입니다.</p>
+<h3 id="작동-방식">작동 방식</h3>
+<p>L3 인바운드(TUN, WireGuard 또는 Tailscale)가 연결 요청을 받은 시점에는 아직 연결이 수립되지 않은 상태입니다.
+TCP 연결의 경우 사용할 수 있는 연결 데이터가 없으며, UDP 연결의 경우 첫 번째 패킷만 사용할 수 있습니다.
+이 단계에서 sing-box는 사전 매칭 모드로 라우팅 규칙을 실행합니다.</p>
+<p>규칙이 사용 가능한 것보다 더 많은 연결 데이터가 필요한 동작과 매칭되면 사전 매칭은 해당 규칙에서 중지됩니다.</p>
+<h3 id="지원되는-동작">지원되는 동작</h3>
+<h4 id="reject">reject</h4>
+<p>TCP RST / ICMP unreachable로 거부합니다.</p>
+<p>자세한 내용은 <a href="/ko/docs/configuration/route/rule_action/#reject">reject</a>를 참조하세요.</p>
+<h4 id="route">route</h4>
+<aside data-type="info" data-title="sing-box 1.14.0의 변경 사항">
+<p>sing-box 1.14.0부터 TCP 및 UDP 연결도 L3에서 전달할 수 있습니다.
+이전에는 ICMP 연결만 지원되었습니다.</p>
+</aside>
+<p>L3에서 L4로의 변환을 거치지 않고,
+연결을 L3에서 지정된 아웃바운드로 직접 전달합니다.</p>
+<p>지원되는 대상:</p>
+<ul>
+<li>ICMP 연결: Direct 및 Bridge 아웃바운드, WireGuard / Tailscale 엔드포인트.</li>
+<li>TCP 및 UDP 연결: Bridge 아웃바운드, WireGuard / Tailscale 엔드포인트.</li>
+</ul>
+<p>L3 전달은 매칭되는 규칙이 없고 기본 아웃바운드가 지원되는 대상인 경우에도 적용됩니다.
+아웃바운드 그룹의 경우 현재 선택된 아웃바운드가 사용됩니다.</p>
+<p>FakeIP 대상에는 사전 매칭에서 수행되는 <code>resolve</code> 동작이 필요하며,
+그렇지 않으면 연결이 거부됩니다.</p>
+<p>자세한 내용은 <a href="/ko/docs/configuration/route/rule_action/#route">route</a>를 참조하세요.</p>
+<h4 id="sniff">sniff</h4>
+<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<p>UDP 연결의 경우 첫 번째 패킷에서 스니핑이 실행되고, 스니핑된 메타데이터로 규칙 매칭이 계속됩니다.</p>
+<p>스니퍼에 더 많은 데이터가 필요한 경우(예: 조각난 QUIC Client Hello) 사전 매칭은 해당 규칙에서 중지됩니다.</p>
+<p>TCP 연결의 경우 사전 매칭은 항상 해당 규칙에서 중지됩니다.</p>
+<p>자세한 내용은 <a href="/ko/docs/configuration/route/rule_action/#sniff">sniff</a>를 참조하세요.</p>
+<h4 id="bypass">bypass</h4>
+<aside data-type="info" data-title="">
+<p><code>auto_redirect</code>가 활성화된 Linux에서만 지원됩니다.</p>
+</aside>
+<p>sing-box를 우회하여 커널 수준에서 직접 연결합니다.</p>
+<p><code>outbound</code>가 지정되지 않으면 이 규칙은 auto redirect의 사전 매칭에서만 매칭되며,
+다른 컨텍스트에서는 건너뜁니다.</p>
+<p>그 외의 모든 컨텍스트에서 <code>outbound</code>가 지정된 bypass는 <code>route</code> 동작처럼 작동합니다.</p>
+<p>자세한 내용은 <a href="/ko/docs/configuration/route/rule_action/#bypass">bypass</a>를 참조하세요.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ko","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"사전 매칭","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/pre-match","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ko","slug":["configuration","shared","pre-match"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ko","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"사전 매칭 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ko/docs/configuration/shared/pre-match/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+23:"$undefined"
+16:"$undefined"

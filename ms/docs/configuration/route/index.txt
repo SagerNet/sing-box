@@ -1,0 +1,166 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/route","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ms","slug":["configuration","route"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ms","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ms","docs","configuration","route",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ms","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T19b0,<aside data-type="info" data-title="Perubahan dalam sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#default_http_client">default_http_client</a></li>
+<li>➕ <a href="#find_neighbor">find_neighbor</a></li>
+<li>➕ <a href="#dhcp_lease_files">dhcp_lease_files</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Perubahan dalam sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#default_domain_resolver">default_domain_resolver</a></li>
+<li>🗑️ <a href="/ms/docs/configuration/route/geoip/">geoip</a></li>
+<li>🗑️ <a href="/ms/docs/configuration/route/geosite/">geosite</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Perubahan dalam sing-box 1.11.0">
+<ul>
+<li>➕ <a href="#default_network_strategy">default_network_strategy</a></li>
+<li>➕ <a href="#default_network_type">default_network_type</a></li>
+<li>➕ <a href="#default_fallback_network_type">default_fallback_network_type</a></li>
+<li>➕ <a href="#default_fallback_delay">default_fallback_delay</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Perubahan dalam sing-box 1.8.0">
+<ul>
+<li>➕ <a href="#rule_set">rule_set</a></li>
+<li>⏳ <a href="/ms/docs/configuration/route/geoip/">geoip</a></li>
+<li>⏳ <a href="/ms/docs/configuration/route/geosite/">geosite</a></li>
+</ul>
+</aside>
+<h3 id="structure">Struktur</h3>
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [],
+    &quot;rule_set&quot;: [],
+    &quot;final&quot;: &quot;&quot;,
+    &quot;auto_detect_interface&quot;: false,
+    &quot;override_android_vpn&quot;: false,
+    &quot;default_interface&quot;: &quot;&quot;,
+    &quot;default_mark&quot;: 0,
+    &quot;find_process&quot;: false,
+    &quot;find_neighbor&quot;: false,
+    &quot;dhcp_lease_files&quot;: [],
+    &quot;default_http_client&quot;: &quot;&quot;,
+    &quot;default_domain_resolver&quot;: &quot;&quot;, // atau {}
+    &quot;default_network_strategy&quot;: &quot;&quot;,
+    &quot;default_network_type&quot;: [],
+    &quot;default_fallback_network_type&quot;: [],
+    &quot;default_fallback_delay&quot;: &quot;&quot;,
+    
+    // Dialih keluar
+
+    &quot;geoip&quot;: {},
+    &quot;geosite&quot;: {}
+  }
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Anda boleh mengabaikan tanda JSON Array <code>[]</code> apabila kandungannya hanya satu item.</p>
+</aside>
+<h3 id="fields">Medan</h3>
+<h4 id="rules">rules</h4>
+<p>Senarai <a href="/ms/docs/configuration/route/rule/">Peraturan Penghalaan</a>.</p>
+<h4 id="rule_set">rule_set</h4>
+<p>Senarai <a href="/ms/docs/configuration/rule-set/">set peraturan</a>.</p>
+<h4 id="final">final</h4>
+<p>Tag outbound lalai. Outbound pertama akan digunakan jika kosong.</p>
+<h4 id="auto_detect_interface">auto_detect_interface</h4>
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux, Windows dan macOS.</p>
+</aside>
+<p>Ikat sambungan outbound ke NIC lalai secara lalai untuk mengelakkan gelung penghalaan di bawah TUN.</p>
+<p>Tiada kesan jika <code>outbound.bind_interface</code> ditetapkan.</p>
+<h4 id="override_android_vpn">override_android_vpn</h4>
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Android.</p>
+</aside>
+<p>Terima VPN Android sebagai NIC huluan apabila <code>auto_detect_interface</code> didayakan.</p>
+<h4 id="default_interface">default_interface</h4>
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux, Windows dan macOS.</p>
+</aside>
+<p>Ikat sambungan outbound ke NIC yang ditentukan secara lalai untuk mengelakkan gelung penghalaan di bawah TUN.</p>
+<p>Tiada kesan jika <code>auto_detect_interface</code> ditetapkan.</p>
+<h4 id="default_mark">default_mark</h4>
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux.</p>
+</aside>
+<p>Tetapkan tanda penghalaan secara lalai.</p>
+<p>Tiada kesan jika <code>outbound.routing_mark</code> ditetapkan.</p>
+<h4 id="find_process">find_process</h4>
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux, Windows dan macOS.</p>
+</aside>
+<p>Dayakan carian laluan proses untuk pengelogan.</p>
+<p>Carian laluan proses didayakan secara automatik apabila peraturan <code>process_name</code>, <code>process_path</code> atau <code>process_path_regex</code> wujud.</p>
+<h4 id="find_neighbor">find_neighbor</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux dan macOS.</p>
+</aside>
+<p>Dayakan penyelesaian jiran untuk pengelogan apabila tiada peraturan <code>source_mac_address</code> atau <code>source_hostname</code> wujud.</p>
+<p>Lihat <a href="/ms/docs/configuration/shared/neighbor/">Penyelesaian Jiran</a> untuk persediaan.</p>
+<h4 id="dhcp_lease_files">dhcp_lease_files</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux dan macOS.</p>
+</aside>
+<p>Laluan fail pajakan DHCP tersuai untuk penyelesaian nama hos dan alamat MAC.</p>
+<p>Dikesan secara automatik daripada pelayan DHCP biasa (dnsmasq, odhcpd, ISC dhcpd, Kea) jika kosong.</p>
+<h4 id="default_http_client">default_http_client</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<p>Tag <a href="/ms/docs/configuration/shared/http-client/">Klien HTTP</a> lalai yang digunakan oleh set peraturan jauh.</p>
+<p>Jika kosong dan <code>http_clients</code> ditakrifkan, klien HTTP pertama digunakan.</p>
+<h4 id="default_domain_resolver">default_domain_resolver</h4>
+<p>Lihat <a href="/ms/docs/configuration/shared/dial/#domain_resolver">Medan Dail</a> untuk butiran.</p>
+<p>Boleh ditulis ganti oleh <code>outbound.domain_resolver</code>.</p>
+<h4 id="default_network_strategy">default_network_strategy</h4>
+<p>Lihat <a href="/ms/docs/configuration/shared/dial/#network_strategy">Medan Dail</a> untuk butiran.</p>
+<p>Tiada kesan jika <code>outbound.bind_interface</code>, <code>outbound.inet4_bind_address</code> atau <code>outbound.inet6_bind_address</code> ditetapkan.</p>
+<p>Boleh ditulis ganti oleh <code>outbound.network_strategy</code>.</p>
+<p>Bercanggah dengan <code>default_interface</code>.</p>
+<h4 id="default_network_type">default_network_type</h4>
+<p>Lihat <a href="/ms/docs/configuration/shared/dial/#network_type">Medan Dail</a> untuk butiran.</p>
+<h4 id="default_fallback_network_type">default_fallback_network_type</h4>
+<p>Lihat <a href="/ms/docs/configuration/shared/dial/#fallback_network_type">Medan Dail</a> untuk butiran.</p>
+<h4 id="default_fallback_delay">default_fallback_delay</h4>
+<p>Lihat <a href="/ms/docs/configuration/shared/dial/#fallback_delay">Medan Dail</a> untuk butiran.</p>
+14:["$","$L23",null,{"lang":"ms","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Penghalaan","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Penghalaan · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ms/docs/configuration/route/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

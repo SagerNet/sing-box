@@ -1,0 +1,1386 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:Ta2cd,<h2 id="1150">1.15.0</h2>
+<h3 id="tun-스택-마이그레이션">TUN 스택 마이그레이션</h3>
+<p>1.15.0부터 sing-tun은 자체 TCP/IP 스택을 사용하며, 최대 성능, 에너지 효율, 메모리 사용량 모두에서
+이전의 모든 구현보다 크게 향상되었습니다.
+사용하려면 <code>stack</code> 옵션을 제거하십시오.</p>
+<p><code>stack</code> 옵션은 sing-box 1.15.0에서 지원 중단되었으며 sing-box 1.17.0에서 제거될 예정입니다.</p>
+<p><code>with_gvisor</code> <a href="/ko/docs/installation/build-from-source/#%EB%B9%8C%EB%93%9C-%ED%83%9C%EA%B7%B8">빌드 태그</a>는 더 이상 기본적으로 포함되지 않습니다.
+이 태그 없이 <code>gvisor</code> 또는 <code>mixed</code>를 구성하면 지원 중단 경고가 표시되고 sing-tun 자체 TCP/IP 스택으로 대체됩니다.</p>
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.18.0.1/30&quot;],
+      &quot;stack&quot;: &quot;system&quot;
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="마이그레이션 후">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.18.0.1/30&quot;]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1140">1.14.0</h2>
+<h3 id="macos-독립-실행형-클라이언트-데이터-마이그레이션">macOS 독립 실행형 클라이언트 데이터 마이그레이션</h3>
+<p>Apple 플랫폼 클라이언트가 새 Apple 개발자 계정으로 이전되었기 때문에 macOS 독립 실행형 클라이언트는
+새로운 응용 프로그램이 되었으며, 프로필과 설정은 이전되지 않습니다.</p>
+<p>sing-box 1.14.0-rc.2 이상을 시작하기 전에 다음 명령을 사용하여 마이그레이션할 수 있습니다.</p>
+<pre><code class="language-bash">mv ~/Library/Group\ Containers/287TTNZF8L.io.nekohasekai.sfavt \
+  ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+xattr -c ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+rm ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt/.com.apple.containermanagerd.metadata.plist
+</code></pre>
+<p>이 명령의 이전 버전으로 이미 마이그레이션했으며 시작 시 권한 요청이 표시되는 경우,
+다음 명령을 실행하고 응용 프로그램을 다시 시작하십시오.</p>
+<pre><code class="language-bash">xattr -c ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+rm ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt/.com.apple.containermanagerd.metadata.plist
+tccutil reset All io.nekohasekai.sfamt.standalone
+</code></pre>
+<h3 id="인라인-acme를-인증서-공급자로-마이그레이션">인라인 ACME를 인증서 공급자로 마이그레이션</h3>
+<p>TLS의 인라인 ACME 옵션은 지원 중단되었으며 인증서 공급자로 대체할 수 있습니다.</p>
+<p>대부분의 <code>tls.acme</code> 필드는 변경 없이 ACME 인증서 공급자로 옮길 수 있습니다.
+sing-box 1.14.0에서 새로 추가된 필드는 <a href="/ko/docs/configuration/shared/certificate-provider/acme/">ACME</a>를 참조하십시오.</p>
+<aside data-type="info" data-title="참고">
+<p><a href="/ko/docs/configuration/shared/tls/#certificate_provider">TLS</a> /
+<a href="/ko/docs/configuration/shared/certificate-provider/">인증서 공급자</a></p>
+</aside>
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;acme&quot;: {
+          &quot;domain&quot;: [&quot;example.com&quot;],
+          &quot;email&quot;: &quot;admin@example.com&quot;
+        }
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="인라인">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;certificate_provider&quot;: {
+          &quot;type&quot;: &quot;acme&quot;,
+          &quot;domain&quot;: [&quot;example.com&quot;],
+          &quot;email&quot;: &quot;admin@example.com&quot;
+        }
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="공유">
+<pre><code class="language-json">{
+  &quot;certificate_providers&quot;: [
+    {
+      &quot;type&quot;: &quot;acme&quot;,
+      &quot;tag&quot;: &quot;my-cert&quot;,
+      &quot;domain&quot;: [&quot;example.com&quot;],
+      &quot;email&quot;: &quot;admin@example.com&quot;
+    }
+  ],
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;certificate_provider&quot;: &quot;my-cert&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h3 id="주소-필터-필드를-응답-매칭으로-마이그레이션">주소 필터 필드를 응답 매칭으로 마이그레이션</h3>
+<p>DNS 규칙의 레거시 주소 필터 필드(<code>match_response</code> 없이 사용하는 <code>ip_cidr</code>, <code>ip_is_private</code>)는
+레거시 <code>rule_set_ip_cidr_accept_empty</code> DNS 규칙 항목과 함께 지원 중단되었습니다. DNS 규칙이 <code>evaluate</code>, <code>match_response</code>,
+<code>ip_version</code> 등 sing-box 1.14.0에서 추가된 기능을 사용하는 경우, <code>ip_cidr</code> 항목만 포함하는 규칙 세트(예: GeoIP 규칙 세트)를
+<code>match_response</code> 없이 참조하는 DNS 규칙도 시작 시 거부됩니다.</p>
+<p>sing-box 1.14.0에서는 <a href="/ko/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> 액션을 사용하여
+DNS 응답을 가져온 다음 <code>match_response</code>로 명시적으로 매칭하십시오.</p>
+<aside data-type="info" data-title="참고">
+<p><a href="/ko/docs/configuration/dns/rule/">DNS 규칙</a> /
+<a href="/ko/docs/configuration/dns/rule_action/#evaluate">DNS 규칙 액션</a></p>
+</aside>
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      },
+      {
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;evaluate&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      },
+      {
+        &quot;match_response&quot;: true,
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      },
+      {
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="독립-dns-캐시-마이그레이션">독립 DNS 캐시 마이그레이션</h3>
+<p><code>independent_cache</code>는 지원 중단되었습니다. 이 필드를 제거하십시오.</p>
+<aside data-type="info" data-title="참고">
+<p><a href="/ko/docs/configuration/dns/">DNS</a></p>
+</aside>
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;independent_cache&quot;: true
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {}
+}
+</code></pre>
+</section>
+</section>
+<h3 id="store_rdrc-마이그레이션">store_rdrc 마이그레이션</h3>
+<p><code>store_rdrc</code>는 지원 중단되었으며 <code>store_dns</code>로 대체할 수 있습니다.
+<code>store_dns</code>는 전체 DNS 캐시를 캐시 파일에 유지합니다.</p>
+<aside data-type="info" data-title="참고">
+<p><a href="/ko/docs/configuration/experimental/cache-file/">캐시 파일</a></p>
+</aside>
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;store_rdrc&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;store_dns&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="dns-규칙의-ip_version-및-query_type-동작-변경">DNS 규칙의 ip_version 및 query_type 동작 변경</h3>
+<p>sing-box 1.14.0에서는 DNS 규칙의
+<a href="/ko/docs/configuration/dns/rule/#ip_version"><code>ip_version</code></a> 및
+<a href="/ko/docs/configuration/dns/rule/#query_type"><code>query_type</code></a>과 참조되는 규칙 세트의
+<a href="/ko/docs/configuration/rule-set/headless-rule/#query_type"><code>query_type</code></a> 동작이
+두 가지 측면에서 변경됩니다.</p>
+<p>첫째, <code>server</code>가 설정되지 않은 <a href="/ko/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a> 라우팅 규칙 액션처럼
+특정 DNS 서버를 대상으로 하지 않는 내부 도메인 확인에서 DNS 규칙이 매칭되는 경우에도
+이제 이러한 필드가 적용됩니다.</p>
+<p>둘째, DNS 규칙에서 <code>ip_version</code> 또는 <code>query_type</code>을 설정하거나 <code>query_type</code>을 포함하는
+규칙 세트를 참조하는 경우, 같은 DNS 구성에서 DNS 규칙의 레거시 주소 필터 필드,
+레거시 <code>strategy</code> DNS 규칙 액션 옵션 또는 레거시 <code>rule_set_ip_cidr_accept_empty</code>
+DNS 규칙 항목과 더 이상 함께 사용할 수 없습니다. 이러한 구성은 시작 시 거부됩니다. 이러한 필드를
+주소 기반 필터링과 결합하려면 <a href="/ko/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> 액션과
+<a href="/ko/docs/configuration/dns/rule/#match_response"><code>match_response</code></a>를 통한 응답 매칭으로 마이그레이션하십시오.
+<a href="#%EC%A3%BC%EC%86%8C-%ED%95%84%ED%84%B0-%ED%95%84%EB%93%9C%EB%A5%BC-%EC%9D%91%EB%8B%B5-%EB%A7%A4%EC%B9%AD%EC%9C%BC%EB%A1%9C-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98">주소 필터 필드를 응답 매칭으로 마이그레이션</a>을 참조하십시오.</p>
+<aside data-type="info" data-title="참고">
+<p><a href="/ko/docs/configuration/dns/rule/">DNS 규칙</a> /
+<a href="/ko/docs/configuration/rule-set/headless-rule/">헤드리스 규칙</a> /
+<a href="/ko/docs/configuration/route/rule_action/#resolve">라우팅 규칙 액션</a></p>
+</aside>
+<h2 id="1120">1.12.0</h2>
+<h3 id="새-dns-서버-형식으로-마이그레이션">새 DNS 서버 형식으로 마이그레이션</h3>
+<p>더 나은 성능과 확장성을 위해 DNS 서버가 리팩터링되었습니다.</p>
+<aside data-type="info" data-title="참고">
+<p><a href="/ko/docs/configuration/dns/server/">DNS 서버</a> /
+<a href="/ko/docs/configuration/dns/server/legacy/">레거시 DNS 서버</a></p>
+</aside>
+<section>
+<section data-tab="로컬">
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="TCP">
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;tcp://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;tcp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="UDP">
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="TLS">
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;tls://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;tls&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="HTTPS">
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;https://1.1.1.1/dns-query&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;https&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="QUIC">
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;quic://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;quic&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="HTTP3">
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;h3://1.1.1.1/dns-query&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;h3&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="DHCP">
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;dhcp://auto&quot;
+      },
+      {
+        &quot;address&quot;: &quot;dhcp://en0&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;dhcp&quot;,
+      },
+      {
+        &quot;type&quot;: &quot;dhcp&quot;,
+        &quot;interface&quot;: &quot;en0&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="FakeIP">
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;address&quot;: &quot;fakeip&quot;,
+        &quot;tag&quot;: &quot;fakeip&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;AAAA&quot;
+        ],
+        &quot;server&quot;: &quot;fakeip&quot;
+      }
+    ],
+    &quot;fakeip&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;inet4_range&quot;: &quot;198.18.0.0/15&quot;,
+      &quot;inet6_range&quot;: &quot;2001:2::/48&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;fakeip&quot;,
+        &quot;tag&quot;: &quot;fakeip&quot;,
+        &quot;inet4_range&quot;: &quot;198.18.0.0/15&quot;,
+        &quot;inet6_range&quot;: &quot;2001:2::/48&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;AAAA&quot;
+        ],
+        &quot;server&quot;: &quot;fakeip&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="RCode">
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;rcode://refused&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: [
+          &quot;example.com&quot;
+        ],
+        // 기타 규칙
+
+        &quot;action&quot;: &quot;predefined&quot;,
+        &quot;rcode&quot;: &quot;REFUSED&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="도메인 주소를 사용하는 서버">
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;https://dns.google/dns-query&quot;,
+        &quot;address_resolver&quot;: &quot;google&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;https&quot;,
+        &quot;server&quot;: &quot;dns.google&quot;,
+        &quot;domain_resolver&quot;: &quot;google&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="strategy를 사용하는 서버">
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;,
+        &quot;strategy&quot;: &quot;ipv4_only&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;8.8.8.8&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv6&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv6&quot;
+      }
+    ],
+    &quot;strategy&quot;: &quot;ipv4_only&quot;
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="클라이언트 서브넷을 사용하는 서버">
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;8.8.8.8&quot;,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+</section>
+<h3 id="outbound-dns-규칙-항목을-도메인-리졸버로-마이그레이션">outbound DNS 규칙 항목을 도메인 리졸버로 마이그레이션</h3>
+<p>레거시 outbound DNS 규칙은 지원 중단되었으며 새 도메인 리졸버 옵션으로 대체할 수 있습니다.</p>
+<aside data-type="info" data-title="참고">
+<p><a href="/ko/docs/configuration/dns/rule/#outbound">DNS 규칙</a> /
+<a href="/ko/docs/configuration/shared/dial/#domain_resolver">다이얼 필드</a> /
+<a href="/ko/docs/configuration/route/#default_domain_resolver">라우팅</a></p>
+</aside>
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;outbound&quot;: &quot;any&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_resolver&quot;: {
+        &quot;server&quot;: &quot;local&quot;,
+        &quot;rewrite_ttl&quot;: 60,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      },
+      // 또는 &quot;domain_resolver&quot;: &quot;local&quot;,
+    }
+  ],
+
+  // 또는
+
+  &quot;route&quot;: {
+    &quot;default_domain_resolver&quot;: {
+      &quot;server&quot;: &quot;local&quot;,
+      &quot;rewrite_ttl&quot;: 60,
+      &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="아웃바운드-도메인-전략-옵션을-도메인-리졸버로-마이그레이션">아웃바운드 도메인 전략 옵션을 도메인 리졸버로 마이그레이션</h3>
+<aside data-type="info" data-title="참고">
+<p><a href="/ko/docs/configuration/shared/dial/#domain_strategy">다이얼 필드</a></p>
+</aside>
+<p>다이얼 필드의 <code>domain_strategy</code> 옵션은 지원 중단되었으며 새 도메인 리졸버 옵션으로 대체할 수 있습니다.</p>
+<p>sing-box 1.12에서 도입된 일부 새 DNS 서버가 다이얼 필드를 사용하기 때문에
+일부 사용자는 <code>domain_strategy</code>를 레거시 DNS 서버의 기능과 같은 것으로 잘못 알고 있다는 점에 유의하십시오.</p>
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_strategy&quot;: &quot;prefer_ipv4&quot;,
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json"> {
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_resolver&quot;: {
+        &quot;server&quot;: &quot;local&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv4&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1110">1.11.0</h2>
+<h3 id="레거시-특수-아웃바운드를-규칙-액션으로-마이그레이션">레거시 특수 아웃바운드를 규칙 액션으로 마이그레이션</h3>
+<p>레거시 특수 아웃바운드는 지원 중단되었으며 규칙 액션으로 대체할 수 있습니다.</p>
+<aside data-type="info" data-title="참고">
+<p><a href="/ko/docs/configuration/route/rule_action/">규칙 액션</a> / 
+<a href="/ko/docs/configuration/outbound/block/">Block</a> / 
+<a href="/ko/docs/configuration/outbound/dns/">DNS</a></p>
+</aside>
+<section>
+<section data-tab="Block">
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;block&quot;,
+      &quot;tag&quot;: &quot;block&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        ...,
+
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        ...,
+
+        &quot;action&quot;: &quot;reject&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="DNS">
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;inbound&quot;: [
+    {
+      ...,
+
+      &quot;sniff&quot;: true
+    }
+  ],
+  &quot;outbounds&quot;: [
+    {
+      &quot;tag&quot;: &quot;dns&quot;,
+      &quot;type&quot;: &quot;dns&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;outbound&quot;: &quot;dns&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;sniff&quot;
+      },
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;action&quot;: &quot;hijack-dns&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+</section>
+<h3 id="레거시-인바운드-필드를-규칙-액션으로-마이그레이션">레거시 인바운드 필드를 규칙 액션으로 마이그레이션</h3>
+<p>인바운드 필드는 지원 중단되었으며 규칙 액션으로 대체할 수 있습니다.</p>
+<aside data-type="info" data-title="참고">
+<p><a href="/ko/docs/configuration/shared/listen/">리슨 필드</a> /
+<a href="/ko/docs/configuration/route/rule/">규칙</a> / 
+<a href="/ko/docs/configuration/route/rule_action/">규칙 액션</a> / 
+<a href="/ko/docs/configuration/dns/rule/">DNS 규칙</a> / 
+<a href="/ko/docs/configuration/dns/rule_action/">DNS 규칙 액션</a></p>
+</aside>
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;mixed&quot;,
+      &quot;sniff&quot;: true,
+      &quot;sniff_timeout&quot;: &quot;1s&quot;,
+      &quot;domain_strategy&quot;: &quot;prefer_ipv4&quot;
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;mixed&quot;,
+      &quot;tag&quot;: &quot;in&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;inbound&quot;: &quot;in&quot;,
+        &quot;action&quot;: &quot;resolve&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv4&quot;
+      },
+      {
+        &quot;inbound&quot;: &quot;in&quot;,
+        &quot;action&quot;: &quot;sniff&quot;,
+        &quot;timeout&quot;: &quot;1s&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="대상-재정의-필드를-라우트-옵션으로-마이그레이션">대상 재정의 필드를 라우트 옵션으로 마이그레이션</h3>
+<p>direct 아웃바운드의 대상 재정의 필드는 지원 중단되었으며 라우트 옵션으로 대체할 수 있습니다.</p>
+<aside data-type="info" data-title="참고">
+<p><a href="/ko/docs/configuration/route/rule_action/">규칙 액션</a> /
+<a href="/ko/docs/configuration/outbound/direct/">Direct</a></p>
+</aside>
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;direct&quot;,
+      &quot;override_address&quot;: &quot;1.1.1.1&quot;,
+      &quot;override_port&quot;: 443
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;route-options&quot;, // 또는 route
+        &quot;override_address&quot;: &quot;1.1.1.1&quot;,
+        &quot;override_port&quot;: 443
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="wireguard-아웃바운드를-엔드포인트로-마이그레이션">WireGuard 아웃바운드를 엔드포인트로 마이그레이션</h3>
+<p>WireGuard 아웃바운드는 지원 중단되었으며 엔드포인트로 대체할 수 있습니다.</p>
+<aside data-type="info" data-title="참고">
+<p><a href="/ko/docs/configuration/endpoint/">엔드포인트</a> /
+<a href="/ko/docs/configuration/endpoint/wireguard/">WireGuard 엔드포인트</a> /
+<a href="/ko/docs/configuration/outbound/wireguard/">WireGuard 아웃바운드</a></p>
+</aside>
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;wireguard&quot;,
+      &quot;tag&quot;: &quot;wg-out&quot;,
+
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 10001,
+      &quot;system_interface&quot;: true,
+      &quot;gso&quot;: true,
+      &quot;interface_name&quot;: &quot;wg0&quot;,
+      &quot;local_address&quot;: [
+        &quot;10.0.0.1/32&quot;
+      ],
+      &quot;private_key&quot;: &quot;&lt;private_key&gt;&quot;,
+      &quot;peer_public_key&quot;: &quot;&lt;peer_public_key&gt;&quot;,
+      &quot;pre_shared_key&quot;: &quot;&lt;pre_shared_key&gt;&quot;,
+      &quot;reserved&quot;: [0, 0, 0],
+      &quot;mtu&quot;: 1408
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;endpoints&quot;: [
+    {
+      &quot;type&quot;: &quot;wireguard&quot;,
+      &quot;tag&quot;: &quot;wg-ep&quot;,
+      &quot;system&quot;: true,
+      &quot;name&quot;: &quot;wg0&quot;,
+      &quot;mtu&quot;: 1408,
+      &quot;address&quot;: [
+        &quot;10.0.0.2/32&quot;
+      ],
+      &quot;private_key&quot;: &quot;&lt;private_key&gt;&quot;,
+      &quot;listen_port&quot;: 10000,
+      &quot;peers&quot;: [
+        {
+          &quot;address&quot;: &quot;127.0.0.1&quot;,
+          &quot;port&quot;: 10001,
+          &quot;public_key&quot;: &quot;&lt;peer_public_key&gt;&quot;,
+          &quot;pre_shared_key&quot;: &quot;&lt;pre_shared_key&gt;&quot;,
+          &quot;allowed_ips&quot;: [
+            &quot;0.0.0.0/0&quot;
+          ],
+          &quot;persistent_keepalive_interval&quot;: 30,
+          &quot;reserved&quot;: [0, 0, 0]
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1100">1.10.0</h2>
+<h3 id="tun-주소-필드-통합">TUN 주소 필드 통합</h3>
+<p><code>inet4_address</code>와 <code>inet6_address</code>는 <code>address</code>로,
+<code>inet4_route_address</code>와 <code>inet6_route_address</code>는 <code>route_address</code>로,
+<code>inet4_route_exclude_address</code>와 <code>inet6_route_exclude_address</code>는 <code>route_exclude_address</code>로 병합되었습니다.</p>
+<aside data-type="info" data-title="참고">
+<p><a href="/ko/docs/configuration/inbound/tun/">TUN</a></p>
+</aside>
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;inet4_address&quot;: &quot;172.19.0.1/30&quot;,
+      &quot;inet6_address&quot;: &quot;fdfe:dcba:9876::1/126&quot;,
+      &quot;inet4_route_address&quot;: [
+        &quot;0.0.0.0/1&quot;,
+        &quot;128.0.0.0/1&quot;
+      ],
+      &quot;inet6_route_address&quot;: [
+        &quot;::/1&quot;,
+        &quot;8000::/1&quot;
+      ],
+      &quot;inet4_route_exclude_address&quot;: [
+        &quot;192.168.0.0/16&quot;
+      ],
+      &quot;inet6_route_exclude_address&quot;: [
+        &quot;fc00::/7&quot;
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [
+        &quot;172.19.0.1/30&quot;,
+        &quot;fdfe:dcba:9876::1/126&quot;
+      ],
+      &quot;route_address&quot;: [
+        &quot;0.0.0.0/1&quot;,
+        &quot;128.0.0.0/1&quot;,
+        &quot;::/1&quot;,
+        &quot;8000::/1&quot;
+      ],
+      &quot;route_exclude_address&quot;: [
+        &quot;192.168.0.0/16&quot;,
+        &quot;fc00::/7&quot;
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="195">1.9.5</h2>
+<h3 id="apple-플랫폼-클라이언트의-bundle-identifier-업데이트">Apple 플랫폼 클라이언트의 Bundle Identifier 업데이트</h3>
+<p>이전 Apple 개발자 계정의 문제로 인해 sing-box 앱을 다시 출시하려면
+Bundle Identifier를 변경할 수밖에 없었으며,
+이로 인해 데이터가 자동으로 이전되지 않습니다.</p>
+<p>iOS의 경우 이전 데이터를 직접 백업해야 합니다(아직 접근할 수 있는 경우).<br />
+tvOS의 경우 iPhone 또는 iPad에서 프로필을 다시 가져오거나 직접 생성해야 합니다.<br />
+macOS의 경우 다음 명령을 사용하여 데이터 폴더를 마이그레이션할 수 있습니다.</p>
+<pre><code class="language-bash">cd ~/Library/Group\ Containers &amp;&amp; \ 
+  mv group.io.nekohasekai.sfa group.io.nekohasekai.sfavt
+</code></pre>
+<h2 id="190">1.9.0</h2>
+<h3 id="domain_suffix-동작-업데이트"><code>domain_suffix</code> 동작 업데이트</h3>
+<p>sing-box 1.9.0 이전에는 <code>domain_suffix</code>가 지정된 문자열을 그대로 접미사로 사용해 일치 여부를 확인했습니다.</p>
+<p>sing-box 1.9.0에서는 <code>domain_suffix</code>의 동작이 변경되었습니다. 규칙 값이 <code>.</code>으로 시작하면
+동작은 변경되지 않으며, 그렇지 않으면 대신 <code>(domain|.+\.domain)</code>과 매칭됩니다.</p>
+<h3 id="windows의-process_path-형식-업데이트">Windows의 <code>process_path</code> 형식 업데이트</h3>
+<p>sing-box의 <code>process_path</code> 규칙은 Clash에서 계승되었으며,
+원래 코드는 로컬 시스템의 경로 형식(예: <code>\Device\HarddiskVolume1\folder\program.exe</code>)을 사용하지만,
+기기에 디스크가 여러 개 있으면 HarddiskVolume 번호가 안정적이지 않습니다.</p>
+<p>sing-box 1.9.0은 QueryFullProcessImageNameW가 Win32 경로(예: <code>C:\folder\program.exe</code>)를 출력하도록 변경하여,
+Windows에서 기존 <code>process_path</code> 사용 사례가 영향을 받습니다.</p>
+<h2 id="180">1.8.0</h2>
+<h3 id="clash-api의-캐시-파일을-독립-옵션으로-마이그레이션">Clash API의 캐시 파일을 독립 옵션으로 마이그레이션</h3>
+<aside data-type="info" data-title="참고">
+<p><a href="/ko/docs/configuration/experimental/clash-api/">Clash API</a> / 
+<a href="/ko/docs/configuration/experimental/cache-file/">캐시 파일</a></p>
+</aside>
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;clash_api&quot;: {
+      &quot;cache_file&quot;: &quot;cache.db&quot;, // 기본값
+      &quot;cahce_id&quot;: &quot;my_profile2&quot;,
+      &quot;store_mode&quot;: true,
+      &quot;store_selected&quot;: true,
+      &quot;store_fakeip&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;experimental&quot;  : {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;path&quot;: &quot;cache.db&quot;, // 기본값
+      &quot;cache_id&quot;: &quot;my_profile2&quot;,
+      &quot;store_fakeip&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="geoip를-규칙-세트로-마이그레이션">GeoIP를 규칙 세트로 마이그레이션</h3>
+<aside data-type="info" data-title="참고">
+<p><a href="/ko/docs/configuration/route/geoip/">GeoIP</a> / 
+<a href="/ko/docs/configuration/route/">라우팅</a> / 
+<a href="/ko/docs/configuration/route/rule/">라우팅 규칙</a> / 
+<a href="/ko/docs/configuration/dns/rule/">DNS 규칙</a> / 
+<a href="/ko/docs/configuration/rule-set/">규칙 세트</a></p>
+</aside>
+<aside data-type="idea" data-title="">
+<p><code>sing-box geoip</code> 명령을 사용하여 사용자 지정 GeoIP를 규칙 세트로 변환할 수 있습니다.</p>
+</aside>
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;geoip&quot;: &quot;private&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;geoip&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;source_geoip&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ],
+    &quot;geoip&quot;: {
+      &quot;download_detour&quot;: &quot;proxy&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;ip_is_private&quot;: true,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;rule_set&quot;: &quot;geoip-us&quot;,
+        &quot;rule_set_ipcidr_match_source&quot;: true,
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ],
+    &quot;rule_set&quot;: [
+      {
+        &quot;tag&quot;: &quot;geoip-cn&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;geoip-us&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-us.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      }
+    ]
+  },
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true // 규칙 세트 캐시를 저장하는 데 필요
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="geosite를-규칙-세트로-마이그레이션">Geosite를 규칙 세트로 마이그레이션</h3>
+<aside data-type="info" data-title="참고">
+<p><a href="/ko/docs/configuration/route/geosite/">Geosite</a> / 
+<a href="/ko/docs/configuration/route/">라우팅</a> / 
+<a href="/ko/docs/configuration/route/rule/">라우팅 규칙</a> / 
+<a href="/ko/docs/configuration/dns/rule/">DNS 규칙</a> / 
+<a href="/ko/docs/configuration/rule-set/">규칙 세트</a></p>
+</aside>
+<aside data-type="idea" data-title="">
+<p><code>sing-box geosite</code> 명령을 사용하여 사용자 지정 Geosite를 규칙 세트로 변환할 수 있습니다.</p>
+</aside>
+<section>
+<section data-tab="지원 중단">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;geosite&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;geosite&quot;: {
+      &quot;download_detour&quot;: &quot;proxy&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="새 형식">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;rule_set&quot;: &quot;geosite-cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;rule_set&quot;: [
+      {
+        &quot;tag&quot;: &quot;geosite-cn&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      }
+    ]
+  },
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true // 규칙 세트 캐시를 저장하는 데 필요
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ko","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"마이그레이션","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"migration","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ko","slug":["migration"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ko","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"마이그레이션 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ko/docs/migration/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

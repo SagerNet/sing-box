@@ -1,0 +1,221 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/hysteria2","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ru","slug":["configuration","inbound","hysteria2"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ru","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ru","docs","configuration","inbound","hysteria2",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ru","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T2cc8,<aside data-type="info" data-title="Изменения в sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#bbr_profile">bbr_profile</a></li>
+<li>➕ <a href="#realm">realm</a></li>
+<li>⚠️ <a href="#obfstype">obfs</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Изменения в sing-box 1.11.0">
+<ul>
+<li>⚠️ <a href="#masquerade">masquerade</a></li>
+<li>⚠️ <a href="#ignore_client_bandwidth">ignore_client_bandwidth</a></li>
+</ul>
+</aside>
+<h3 id="structure">Структура</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;hysteria2&quot;,
+  &quot;tag&quot;: &quot;hy2-in&quot;,
+  
+  ... // Поля прослушивания
+
+  &quot;up_mbps&quot;: 100,
+  &quot;down_mbps&quot;: 100,
+  &quot;obfs&quot;: {
+    &quot;type&quot;: &quot;salamander&quot;,
+    &quot;password&quot;: &quot;cry_me_a_r1ver&quot;
+  },
+  &quot;users&quot;: [
+    {
+      &quot;name&quot;: &quot;tobyxdd&quot;,
+      &quot;password&quot;: &quot;goofy_ahh_password&quot;
+    }
+  ],
+  &quot;ignore_client_bandwidth&quot;: false,
+  &quot;tls&quot;: {},
+
+  ... // Поля QUIC
+
+  &quot;masquerade&quot;: &quot;&quot;, // или {}
+  &quot;bbr_profile&quot;: &quot;&quot;,
+  &quot;brutal_debug&quot;: false,
+  &quot;realm&quot;: {
+    &quot;server_url&quot;: &quot;https://realm.example.com&quot;,
+    &quot;token&quot;: &quot;&quot;,
+    &quot;realm_id&quot;: &quot;&quot;,
+    &quot;stun_servers&quot;: [],
+    &quot;stun_domain_resolver&quot;: &quot;&quot;, // или {}
+    &quot;ip_version&quot;: 0,
+    &quot;port_mapping&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;timeout&quot;: &quot;&quot;,
+      &quot;lifetime&quot;: &quot;&quot;
+    },
+    &quot;http_client&quot;: {}
+  }
+}
+</code></pre>
+<aside data-type="warn" data-title="Отличия от официального Hysteria2">
+<p>Официальная программа поддерживает метод аутентификации <strong>userpass</strong>,
+который по сути использует сочетание <code>&lt;username&gt;:&lt;password&gt;</code> в качестве фактического пароля,
+тогда как sing-box такого псевдонима не предоставляет.
+Чтобы использовать sing-box с официальной программой, укажите это сочетание в качестве фактического пароля.</p>
+</aside>
+<h3 id="listen-fields">Поля прослушивания</h3>
+<p>Подробнее см. в разделе <a href="/ru/docs/configuration/shared/listen/">Поля прослушивания</a>.</p>
+<h3 id="fields">Поля</h3>
+<h4 id="up_mbps-down_mbps">up_mbps, down_mbps</h4>
+<p>Максимальная пропускная способность в Мбит/с.</p>
+<p>Если не задано, не ограничено.</p>
+<p>Конфликтует с <code>ignore_client_bandwidth</code>.</p>
+<h4 id="obfstype">obfs.type</h4>
+<p>Тип обфускатора трафика QUIC: <code>salamander</code> или <code>gecko</code>.</p>
+<p>Если не задано, отключено.</p>
+<h4 id="obfspassword">obfs.password</h4>
+<p>Пароль обфускатора трафика QUIC.</p>
+<h4 id="obfsmin_packet_size">obfs.min_packet_size</h4>
+<aside data-type="info" data-title="Начиная с sing-box 1.14.0"></aside>
+<p>Минимальный размер пакета при передаче в байтах. Только для Gecko.</p>
+<p>По умолчанию используется <code>512</code>.</p>
+<h4 id="obfsmax_packet_size">obfs.max_packet_size</h4>
+<aside data-type="info" data-title="Начиная с sing-box 1.14.0"></aside>
+<p>Максимальный размер пакета при передаче в байтах. Только для Gecko.</p>
+<p>По умолчанию используется <code>1200</code>.</p>
+<h4 id="users">users</h4>
+<p>Пользователи Hysteria2</p>
+<h4 id="userspassword">users.password</h4>
+<p>Пароль аутентификации</p>
+<h4 id="ignore_client_bandwidth">ignore_client_bandwidth</h4>
+<p><em>Если <code>up_mbps</code> и <code>down_mbps</code> не заданы</em>:</p>
+<p>Предписывает клиентам использовать BBR CC вместо Hysteria CC.</p>
+<p><em>Если <code>up_mbps</code> и <code>down_mbps</code> заданы</em>:</p>
+<p>Запрещает клиентам использовать BBR CC.</p>
+<h4 id="tls">tls</h4>
+<p><strong>Обязательно</strong></p>
+<p>Конфигурация TLS, см. <a href="/ru/docs/configuration/shared/tls/#inbound">TLS</a>.</p>
+<h3 id="quic-fields">Поля QUIC</h3>
+<p>Подробнее см. в разделе <a href="/ru/docs/configuration/shared/quic/">Поля QUIC</a>.</p>
+<h4 id="masquerade">masquerade</h4>
+<p>Поведение сервера HTTP3 (конфигурация строкой URL) при неудачной аутентификации.</p>
+<table>
+<thead>
+<tr><th>Схема</th><th>Пример</th><th>Описание</th></tr>
+</thead>
+<tbody>
+<tr><td><code>file</code></td><td><code>file:///var/www</code></td><td>Как файловый сервер</td></tr>
+<tr><td><code>http/https</code></td><td><code>http://127.0.0.1:8080</code></td><td>Как обратный прокси</td></tr>
+</tbody>
+</table>
+<p>Конфликтует с <code>masquerade.type</code>.</p>
+<p>Если masquerade не настроен, возвращается страница 404.</p>
+<h4 id="masqueradetype">masquerade.type</h4>
+<p>Поведение сервера HTTP3 (конфигурация объектом) при неудачной аутентификации.</p>
+<table>
+<thead>
+<tr><th>Тип</th><th>Описание</th><th>Поля</th></tr>
+</thead>
+<tbody>
+<tr><td><code>file</code></td><td>Как файловый сервер</td><td><code>directory</code></td></tr>
+<tr><td><code>proxy</code></td><td>Как обратный прокси</td><td><code>url</code>, <code>rewrite_host</code></td></tr>
+<tr><td><code>string</code></td><td>Отвечать фиксированным ответом</td><td><code>status_code</code>, <code>headers</code>, <code>content</code></td></tr>
+</tbody>
+</table>
+<p>Конфликтует с <code>masquerade</code>.</p>
+<p>Если masquerade не настроен, возвращается страница 404.</p>
+<h4 id="masqueradedirectory">masquerade.directory</h4>
+<p>Корневой каталог файлового сервера.</p>
+<h4 id="masqueradeurl">masquerade.url</h4>
+<p>Целевой URL обратного прокси.</p>
+<h4 id="masqueraderewrite_host">masquerade.rewrite_host</h4>
+<p>Перезаписывать заголовок <code>Host</code> на целевой URL.</p>
+<h4 id="masqueradestatus_code">masquerade.status_code</h4>
+<p>Код состояния фиксированного ответа.</p>
+<h4 id="masqueradeheaders">masquerade.headers</h4>
+<p>Заголовки фиксированного ответа.</p>
+<h4 id="masqueradecontent">masquerade.content</h4>
+<p>Содержимое фиксированного ответа.</p>
+<h4 id="bbr_profile">bbr_profile</h4>
+<aside data-type="info" data-title="Начиная с sing-box 1.14.0"></aside>
+<p>Профиль алгоритма управления перегрузкой BBR: <code>conservative</code>, <code>standard</code> или <code>aggressive</code>.</p>
+<p>По умолчанию используется <code>standard</code>.</p>
+<h4 id="brutal_debug">brutal_debug</h4>
+<p>Включить запись отладочной информации для Hysteria Brutal CC.</p>
+<h4 id="realm">realm</h4>
+<aside data-type="info" data-title="Начиная с sing-box 1.14.0"></aside>
+<p>Зарегистрировать этот входящий в службе рандеву Hysteria Realm для обхода NAT.</p>
+<p>Сведения о службе рандеву см. в разделе <a href="/ru/docs/configuration/service/hysteria-realm/">Hysteria Realm</a>.</p>
+<h4 id="realmserver_url">realm.server_url</h4>
+<p><strong>Обязательно</strong></p>
+<p>URL службы рандеву Realm.</p>
+<h4 id="realmtoken">realm.token</h4>
+<p>Токен Bearer для realm. Должен совпадать с одним из <code>users[].token</code>, настроенных в realm.</p>
+<h4 id="realmrealm_id">realm.realm_id</h4>
+<p><strong>Обязательно</strong></p>
+<p>Идентификатор слота в realm.</p>
+<p>От 1 до 64 символов, должен соответствовать <code>^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$</code>.</p>
+<p>Чтобы найти этот сервер, исходящие должны использовать тот же <code>realm_id</code>.</p>
+<h4 id="realmstun_servers">realm.stun_servers</h4>
+<p><strong>Обязательно</strong></p>
+<p>Список STUN-серверов (<code>host</code> или <code>host:port</code>) для обнаружения публичных адресов.</p>
+<h4 id="realmstun_domain_resolver">realm.stun_domain_resolver</h4>
+<p>Задать резолвер доменов для разрешения доменных имен STUN-серверов.</p>
+<p>Этот параметр использует тот же формат, что и <a href="/ru/docs/configuration/dns/rule_action/#route">действие правила DNS route</a>, но без поля <code>action</code>.</p>
+<p>Если задать этому параметру строку, это эквивалентно заданию <code>server</code> в этом параметре.</p>
+<p>Если не задано, используется резолвер доменов по умолчанию.</p>
+<h4 id="realmip_version">realm.ip_version</h4>
+<p>Ограничить соединения realm (STUN, пробивание NAT и итоговый путь QUIC) одной версией IP.</p>
+<p><code>4</code> или <code>6</code>. Если не задано, используются обе.</p>
+<p>Адрес <code>listen</code> должен быть совместим с выбранной версией.</p>
+<h4 id="realmport_mapping">realm.port_mapping</h4>
+<p>Поддерживать проброс UDP-порта на локальном шлюзе через UPnP или NAT-PMP.</p>
+<p>Повышает надежность пробивания NAT за шлюзами, которые это поддерживают.</p>
+<p>Требуется IPv4: конфликтует с <code>&quot;ip_version&quot;: 6</code>.</p>
+<h4 id="realmport_mappingenabled">realm.port_mapping.enabled</h4>
+<p>Включить проброс портов.</p>
+<h4 id="realmport_mappingtimeout">realm.port_mapping.timeout</h4>
+<p>Тайм-аут обнаружения шлюза и операций проброса.</p>
+<p>По умолчанию используется <code>10s</code>.</p>
+<h4 id="realmport_mappinglifetime">realm.port_mapping.lifetime</h4>
+<p>Срок аренды проброса.</p>
+<p>По умолчанию используется <code>10m</code>.</p>
+<h4 id="realmhttp_client">realm.http_client</h4>
+<p>HTTP-клиент для взаимодействия с realm.</p>
+<p>Подробнее см. в разделе <a href="/ru/docs/configuration/shared/http-client/">HTTP-клиент</a>.</p>
+14:["$","$L23",null,{"lang":"ru","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Hysteria2","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Hysteria2 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ru/docs/configuration/inbound/hysteria2/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

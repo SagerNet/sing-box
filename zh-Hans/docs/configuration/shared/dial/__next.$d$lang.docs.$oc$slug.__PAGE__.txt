@@ -1,0 +1,236 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T24f2,<aside data-type="info" data-title="sing-box 1.14.0 中的更改">
+<ul>
+<li>⚠️ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⚠️ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0 中的更改">
+<ul>
+<li>➕ <a href="#disable_tcp_keep_alive">disable_tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive">tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive_interval">tcp_keep_alive_interval</a></li>
+<li>➕ <a href="#bind_address_no_port">bind_address_no_port</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 中的更改">
+<ul>
+<li>➕ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⏳ <a href="#domain_strategy">domain_strategy</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0 中的更改">
+<ul>
+<li>➕ <a href="#network_strategy">network_strategy</a></li>
+<li>⚠️ <a href="#fallback_delay">fallback_delay</a></li>
+<li>⚠️ <a href="#network_type">network_type</a></li>
+<li>⚠️ <a href="#fallback_network_type">fallback_network_type</a></li>
+</ul>
+</aside>
+<h3 id="结构">结构</h3>
+<pre><code class="language-json">{
+  &quot;detour&quot;: &quot;&quot;,
+  &quot;bind_interface&quot;: &quot;&quot;,
+  &quot;inet4_bind_address&quot;: &quot;&quot;,
+  &quot;inet6_bind_address&quot;: &quot;&quot;,
+  &quot;bind_address_no_port&quot;: false,
+  &quot;routing_mark&quot;: 0,
+  &quot;reuse_addr&quot;: false,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;connect_timeout&quot;: &quot;&quot;,
+  &quot;tcp_fast_open&quot;: false,
+  &quot;tcp_multi_path&quot;: false,
+  &quot;disable_tcp_keep_alive&quot;: false,
+  &quot;tcp_keep_alive&quot;: &quot;&quot;,
+  &quot;tcp_keep_alive_interval&quot;: &quot;&quot;,
+  &quot;udp_fragment&quot;: false,
+
+  &quot;domain_resolver&quot;: &quot;&quot;, // 或 {}
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;network_type&quot;: [],
+  &quot;fallback_network_type&quot;: [],
+  &quot;fallback_delay&quot;: &quot;&quot;,
+  
+  // 废弃的
+
+  &quot;domain_strategy&quot;: &quot;&quot;
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>当内容只有一项时，可以忽略 JSON 数组 [] 标签</p>
+</aside>
+<h3 id="字段">字段</h3>
+<h4 id="detour">detour</h4>
+<p>上游出站的标签。</p>
+<p>启用时，其他拨号字段将被忽略。</p>
+<h4 id="bind_interface">bind_interface</h4>
+<p>要绑定到的网络接口。</p>
+<h4 id="inet4_bind_address">inet4_bind_address</h4>
+<p>要绑定的 IPv4 地址。</p>
+<h4 id="inet6_bind_address">inet6_bind_address</h4>
+<p>要绑定的 IPv6 地址。</p>
+<h4 id="bind_address_no_port">bind_address_no_port</h4>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux。</p>
+</aside>
+<p>绑定到源地址时不保留端口。</p>
+<p>这允许在完整的四元组（源 IP、源端口、目标 IP、目标端口）保持唯一的情况下，为多个连接复用同一源端口。</p>
+<h4 id="routing_mark">routing_mark</h4>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux。</p>
+</aside>
+<p>设置 netfilter 路由标记。</p>
+<p>支持整数（如 <code>1234</code>）和十六进制字符串（如 <code>&quot;0x1234&quot;</code>）。</p>
+<h4 id="reuse_addr">reuse_addr</h4>
+<p>重用监听地址。</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="">
+<p>仅支持 Linux。</p>
+</aside>
+<p>设置网络命名空间，名称或路径。</p>
+<p>自 sing-box 1.14.0 起，也可以使用 <a href="/zh-Hans/docs/configuration/network-namespace/">网络命名空间</a> 的标签。
+应避免引用 <code>unshare</code> 类型的网络命名空间。</p>
+<h4 id="connect_timeout">connect_timeout</h4>
+<p>连接超时，采用 golang 的 Duration 格式。</p>
+<p>持续时间字符串是一个可能带有符号的十进制数序列，每个数可带有可选的小数部分和单位后缀，例如 &quot;300ms&quot;、&quot;-1.5h&quot; 或 &quot;2h45m&quot;。
+有效时间单位为 &quot;ns&quot;、&quot;us&quot;（或 &quot;µs&quot;）、&quot;ms&quot;、&quot;s&quot;、&quot;m&quot;、&quot;h&quot;。</p>
+<h4 id="tcp_fast_open">tcp_fast_open</h4>
+<p>启用 TCP Fast Open。</p>
+<h4 id="tcp_multi_path">tcp_multi_path</h4>
+<aside data-type="warn" data-title="">
+<p>需要 Go 1.21。</p>
+</aside>
+<p>启用 TCP Multi Path。</p>
+<h4 id="disable_tcp_keep_alive">disable_tcp_keep_alive</h4>
+<p>禁用 TCP 保活。</p>
+<h4 id="tcp_keep_alive">tcp_keep_alive</h4>
+<aside data-type="info" data-title="">
+<p>默认值从 <code>10m</code> 更改为 <code>5m</code>。</p>
+</aside>
+<p>TCP 保活初始周期。</p>
+<p>默认使用 <code>5m</code>。</p>
+<h4 id="tcp_keep_alive_interval">tcp_keep_alive_interval</h4>
+<p>TCP 保活间隔。</p>
+<p>默认使用 <code>75s</code>。</p>
+<h4 id="udp_fragment">udp_fragment</h4>
+<p>启用 UDP 分段。</p>
+<h4 id="domain_resolver">domain_resolver</h4>
+<aside data-type="warn" data-title="">
+<p><code>outbound</code> DNS 规则项已弃用，且将在 sing-box 1.14.0 中被移除。因此，从 sing-box 1.14.0 版本开始，所有在服务器地址中使用域名的出站/端点均需配置此项。</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>当只有一个 DNS 服务器已配置时，<code>domain_resolver</code> 或 <code>route.default_domain_resolver</code> 是可选的。</p>
+</aside>
+<p>用于设置解析域名的域名解析器。</p>
+<p>此选项的格式与 <a href="/zh-Hans/docs/configuration/dns/rule_action/#route">路由 DNS 规则动作</a> 相同，但不包含 <code>action</code> 字段。</p>
+<p>若直接将此选项设置为字符串，则等同于设置该选项的 <code>server</code> 字段。</p>
+<table>
+<thead>
+<tr><th>出站/端点</th><th>受影响的域名</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>请求中的域名</td></tr>
+<tr><td>其他类型</td><td>服务器地址中的域名、ECH 配置查询的域名</td></tr>
+</tbody>
+</table>
+<h4 id="network_strategy">network_strategy</h4>
+<aside data-type="info" data-title="">
+<p>仅在 Android 与 Apple 平台的图形客户端中支持，且需要启用 <code>auto_detect_interface</code>。</p>
+</aside>
+<p>用于选择网络接口的策略。</p>
+<p>可用值：</p>
+<ul>
+<li><code>default</code>（默认值）：按顺序连接默认网络或 <code>network_type</code> 中指定的网络。</li>
+<li><code>hybrid</code>：同时连接所有网络或 <code>network_type</code> 中指定的网络。</li>
+<li><code>fallback</code>：同时连接默认网络或 <code>network_type</code> 中指定的首选网络，当不可用或超时时尝试回退网络。</li>
+</ul>
+<p>对于回退模式，当首选接口失败或超时时，
+将进入 15 秒的快速回退状态（同时连接所有首选和回退网络），
+如果首选网络恢复，则立即退出。</p>
+<p>与 <code>bind_interface</code>、<code>inet4_bind_address</code> 和 <code>inet6_bind_address</code> 冲突。</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p>仅在 Android 与 Apple 平台的图形客户端中支持，且需要启用 <code>auto_detect_interface</code>。</p>
+</aside>
+<p>当使用 <code>default</code> 或 <code>hybrid</code> 网络策略时要使用的网络类型，或当使用 <code>fallback</code> 网络策略时要使用的首选网络类型。</p>
+<p>可用值：<code>wifi</code>、<code>cellular</code>、<code>ethernet</code>、<code>other</code>。</p>
+<p>默认使用设备默认网络。</p>
+<h4 id="fallback_network_type">fallback_network_type</h4>
+<aside data-type="info" data-title="">
+<p>仅在 Android 与 Apple 平台的图形客户端中支持，且需要启用 <code>auto_detect_interface</code>。</p>
+</aside>
+<p>当使用 <code>fallback</code> 网络策略时，在首选网络不可用或超时的情况下要使用的回退网络类型。</p>
+<p>默认使用除首选网络外的所有其他网络。</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<aside data-type="info" data-title="">
+<p>仅在 Android 与 Apple 平台的图形客户端中支持，且需要启用 <code>auto_detect_interface</code>。</p>
+</aside>
+<p>在生成 RFC 6555 快速回退连接之前等待的时间长度。</p>
+<p>对于 <code>domain_strategy</code>，是在假定 IPv4/IPv6 配置错误并回退到另一类型地址之前等待连接成功的时间。</p>
+<p>对于 <code>network_strategy</code>，是在回退到其他接口之前等待连接成功的时间。</p>
+<p>仅当 <code>domain_strategy</code> 或 <code>network_strategy</code> 已设置时生效。</p>
+<p>默认使用 <code>300ms</code>。</p>
+<h4 id="domain_strategy">domain_strategy</h4>
+<aside data-type="error" data-title="已在 sing-box 1.12.0 废弃">
+<p><code>domain_strategy</code> 已废弃且将在 sing-box 1.14.0 中被移除，参阅 <a href="/zh-Hans/docs/migration/#%E8%BF%81%E7%A7%BB%E5%87%BA%E7%AB%99%E5%9F%9F%E5%90%8D%E7%AD%96%E7%95%A5%E9%80%89%E9%A1%B9%E5%88%B0%E5%9F%9F%E5%90%8D%E8%A7%A3%E6%9E%90%E5%99%A8">迁移指南</a>。</p>
+</aside>
+<p>可选值：<code>prefer_ipv4</code> <code>prefer_ipv6</code> <code>ipv4_only</code> <code>ipv6_only</code>。</p>
+<p>如果设置，域名将在请求发出之前解析为 IP。</p>
+<table>
+<thead>
+<tr><th>出站</th><th>受影响的域名</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>请求中的域名</td></tr>
+<tr><td>其他</td><td>服务器地址中的域名</td></tr>
+</tbody>
+</table>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"zh-Hans","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"拨号字段","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/dial","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"zh-Hans","slug":["configuration","shared","dial"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"zh-Hans","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"zh-Hans","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"拨号字段 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-Hans/docs/configuration/shared/dial/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

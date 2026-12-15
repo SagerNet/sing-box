@@ -1,0 +1,174 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T27f9,<h2 id="1150">1.15.0</h2>
+<h4 id="pilihan-stack-tun">Pilihan <code>stack</code> TUN</h4>
+<p>Pilihan <code>stack</code> TUN telah ditamatkan dan akan dialih keluar dalam sing-box 1.17.0.</p>
+<p>Sejak 1.15.0, sing-tun menggunakan tindanan TCP/IP sendiri, dengan penambahbaikan ketara berbanding semua pelaksanaan
+sebelumnya dari segi prestasi puncak, kecekapan tenaga dan penggunaan memori.
+Alih keluar pilihan <code>stack</code> untuk menggunakannya, lihat <a href="/ms/docs/migration/#migrate-tun-stack">Migrasi</a>.</p>
+<p><a href="/ms/docs/installation/build-from-source/#build-tags">Tag binaan</a> <code>with_gvisor</code> tidak lagi disertakan secara lalai;
+mengkonfigurasi <code>gvisor</code> atau <code>mixed</code> tanpanya akan mencetuskan amaran penamatan dan beralih kepada tindanan TCP/IP sing-tun sendiri.</p>
+<h4 id="fallback_delay-berangka-dalam-tindakan-peraturan-penghalaan"><code>fallback_delay</code> berangka dalam tindakan peraturan penghalaan</h4>
+<p><code>fallback_delay</code> berangka dalam tindakan peraturan penghalaan telah ditamatkan,
+gunakan rentetan tempoh (seperti <code>&quot;300ms&quot;</code>) sebagai ganti.</p>
+<p>Format lama akan dialih keluar dalam sing-box 1.17.0.</p>
+<h2 id="11410">1.14.10</h2>
+<h4 id="perkhidmatan-ccm-dan-ocm">Perkhidmatan CCM dan OCM</h4>
+<p>Perkhidmatan CCM dan OCM telah dialih keluar dalam sing-box 1.14.10.</p>
+<p>Penggunaan ini tidak mempunyai nilai; gunakan ADE sebagai ganti. Kedua-dua perkhidmatan sudah lama tidak dapat berfungsi dengan baik dan membawa risiko.</p>
+<h2 id="1140">1.14.0</h2>
+<h4 id="pilihan-rule-set-jauh-download_detour-lama">Pilihan set peraturan jauh <code>download_detour</code> lama</h4>
+<p>Pilihan set peraturan jauh <code>download_detour</code> lama telah ditamatkan,
+gunakan <code>http_client</code> sebagai ganti.</p>
+<p>Medan lama akan dialih keluar dalam sing-box 1.16.0.</p>
+<h4 id="klien-http-lalai-tersirat">Klien HTTP lalai tersirat</h4>
+<p>Klien HTTP lalai tersirat yang menggunakan sambungan keluar lalai untuk set peraturan jauh telah ditamatkan.
+Konfigurasikan <code>http_clients</code> dan <code>route.default_http_client</code> secara eksplisit.</p>
+<p>Tingkah laku lama akan dialih keluar dalam sing-box 1.16.0.</p>
+<h4 id="pilihan-acme-sebaris-dalam-tls">Pilihan ACME sebaris dalam TLS</h4>
+<p>Pilihan ACME sebaris (<code>tls.acme</code>) telah ditamatkan
+dan boleh digantikan dengan penyedia sijil ACME,
+lihat <a href="/ms/docs/migration/#migrate-inline-acme-to-certificate-provider">Migrasi</a>.</p>
+<p>Medan lama akan dialih keluar dalam sing-box 1.16.0.</p>
+<h4 id="pilihan-tindakan-peraturan-dns-strategy-lama">Pilihan tindakan peraturan DNS <code>strategy</code> lama</h4>
+<p>Pilihan tindakan peraturan DNS <code>strategy</code> lama telah ditamatkan.</p>
+<p>Medan lama akan dialih keluar dalam sing-box 1.16.0.</p>
+<h4 id="item-peraturan-dns-rule_set_ip_cidr_accept_empty-lama">Item peraturan DNS <code>rule_set_ip_cidr_accept_empty</code> lama</h4>
+<p>Item peraturan DNS <code>rule_set_ip_cidr_accept_empty</code> lama telah ditamatkan,
+lihat <a href="/ms/docs/migration/#migrate-address-filter-fields-to-response-matching">Migrasi</a>.</p>
+<p>Medan lama akan dialih keluar dalam sing-box 1.16.0.</p>
+<h4 id="pilihan-dns-independent_cache">Pilihan DNS <code>independent_cache</code></h4>
+<p>Pilihan DNS <code>independent_cache</code> telah ditamatkan,
+lihat <a href="/ms/docs/migration/#migrate-independent-dns-cache">Migrasi</a>.</p>
+<p>Medan lama akan dialih keluar dalam sing-box 1.16.0.</p>
+<h4 id="pilihan-fail-cache-store_rdrc">Pilihan fail cache <code>store_rdrc</code></h4>
+<p>Pilihan fail cache <code>store_rdrc</code> telah ditamatkan,
+lihat <a href="/ms/docs/migration/#migrate-store_rdrc">Migrasi</a>.</p>
+<p>Medan lama akan dialih keluar dalam sing-box 1.16.0.</p>
+<h4 id="medan-penapis-alamat-lama-dalam-peraturan-dns">Medan Penapis Alamat lama dalam peraturan DNS</h4>
+<p>Medan Penapis Alamat lama (<code>ip_cidr</code>, <code>ip_is_private</code> tanpa <code>match_response</code>)
+dalam peraturan DNS telah ditamatkan,
+lihat <a href="/ms/docs/migration/#migrate-address-filter-fields-to-response-matching">Migrasi</a>.</p>
+<p>Tingkah laku lama akan dialih keluar dalam sing-box 1.16.0.</p>
+<h2 id="1120">1.12.0</h2>
+<h4 id="format-pelayan-dns-lama">Format pelayan DNS lama</h4>
+<p>Pelayan DNS telah difaktor semula,
+lihat <a href="/ms/docs/migration/#migrate-to-new-dns-server-formats">Migrasi</a>.</p>
+<p>Format lama telah dialih keluar dalam sing-box 1.14.0.</p>
+<h4 id="item-peraturan-dns-outbound">Item peraturan DNS <code>outbound</code></h4>
+<p>Peraturan DNS <code>outbound</code> lama telah ditamatkan
+dan boleh digantikan dengan medan dail,
+lihat <a href="/ms/docs/migration/#migrate-outbound-dns-rule-items-to-domain-resolver">Migrasi</a>.</p>
+<h4 id="medan-ech-lama">Medan ECH lama</h4>
+<p>Sokongan ECH telah dipindahkan untuk menggunakan stdlib dalam sing-box 1.12.0,
+yang tidak menyokong skema tandatangan PQ,
+jadi <code>pq_signature_schemes_enabled</code> telah ditamatkan dan tidak lagi berfungsi.</p>
+<p>Selain itu, <code>dynamic_record_sizing_disabled</code> tiada kaitan dengan ECH,
+ditambah secara tersilap, telah ditamatkan dan tidak lagi berfungsi.</p>
+<p>Medan-medan ini telah dialih keluar dalam sing-box 1.13.0.</p>
+<h2 id="1110">1.11.0</h2>
+<h4 id="outbound-khas-lama">Sambungan keluar khas lama</h4>
+<p>Sambungan keluar khas lama (<code>block</code> / <code>dns</code>) telah ditamatkan
+dan boleh digantikan dengan tindakan peraturan,
+lihat <a href="/ms/docs/migration/#migrate-legacy-special-outbounds-to-rule-actions">Migrasi</a>.</p>
+<p>Medan lama telah dialih keluar dalam sing-box 1.13.0.</p>
+<h4 id="medan-inbound-lama">Medan sambungan masuk lama</h4>
+<p>Medan sambungan masuk lama (<code>inbound.&lt;sniff/domain_strategy/...&gt;</code>) telah ditamatkan
+dan boleh digantikan dengan tindakan peraturan,
+lihat <a href="/ms/docs/migration/#migrate-legacy-inbound-fields-to-rule-actions">Migrasi</a>.</p>
+<p>Medan lama telah dialih keluar dalam sing-box 1.13.0.</p>
+<h4 id="medan-penggantian-destinasi-dalam-outbound-direct">Medan penggantian destinasi dalam sambungan keluar direct</h4>
+<p>Medan penggantian destinasi (<code>override_address</code> / <code>override_port</code>) dalam sambungan keluar direct telah ditamatkan
+dan boleh digantikan dengan tindakan peraturan,
+lihat <a href="/ms/docs/migration/#migrate-destination-override-fields-to-route-options">Migrasi</a>.</p>
+<p>Medan lama telah dialih keluar dalam sing-box 1.13.0.</p>
+<h4 id="outbound-wireguard">Sambungan keluar WireGuard</h4>
+<p>Sambungan keluar WireGuard telah ditamatkan dan boleh digantikan dengan titik akhir,
+lihat <a href="/ms/docs/migration/#migrate-wireguard-outbound-to-endpoint">Migrasi</a>.</p>
+<p>Sambungan keluar lama telah dialih keluar dalam sing-box 1.13.0.</p>
+<h4 id="pilihan-gso-dalam-tun">Pilihan GSO dalam TUN</h4>
+<p>GSO tidak memberi sebarang kelebihan untuk senario proksi telus, telah ditamatkan dan tidak lagi berfungsi dalam TUN.</p>
+<p>Medan lama telah dialih keluar dalam sing-box 1.13.0.</p>
+<h2 id="1100">1.10.0</h2>
+<h4 id="medan-alamat-tun-digabungkan">Medan alamat TUN digabungkan</h4>
+<p><code>inet4_address</code> dan <code>inet6_address</code> digabungkan ke dalam <code>address</code>,
+<code>inet4_route_address</code> dan <code>inet6_route_address</code> digabungkan ke dalam <code>route_address</code>,
+<code>inet4_route_exclude_address</code> dan <code>inet6_route_exclude_address</code> digabungkan ke dalam <code>route_exclude_address</code>.</p>
+<p>Medan lama telah dialih keluar dalam sing-box 1.12.0.</p>
+<h4 id="item-peraturan-padanan-sumber-dinamakan-semula">Item peraturan padanan sumber dinamakan semula</h4>
+<p>Item peraturan penghalaan dan DNS <code>rule_set_ipcidr_match_source</code> dinamakan semula kepada
+<code>rule_set_ip_cidr_match_source</code> dan telah dialih keluar dalam sing-box 1.11.0.</p>
+<h4 id="sokongan-untuk-go118-dan-go119-digugurkan">Sokongan untuk go1.18 dan go1.19 digugurkan</h4>
+<p>Disebabkan kesukaran penyelenggaraan, sing-box 1.10.0 memerlukan sekurang-kurangnya Go 1.20 untuk dikompil.</p>
+<h2 id="180">1.8.0</h2>
+<h4 id="fail-cache-dan-ciri-berkaitan-dalam-clash-api">Fail cache dan ciri berkaitan dalam Clash API</h4>
+<p><code>cache_file</code> dan ciri berkaitan dalam Clash API dipindahkan ke pilihan <code>cache_file</code> yang berasingan,
+lihat <a href="/ms/docs/migration/#migrate-cache-file-from-clash-api-to-independent-options">Migrasi</a>.</p>
+<h4 id="geoip">GeoIP</h4>
+<p>GeoIP telah ditamatkan dan dialih keluar dalam sing-box 1.12.0.</p>
+<p>Pangkalan data GeoIP National maxmind, sebagai pangkalan data klasifikasi IP,
+tidak sepenuhnya sesuai untuk pintasan trafik,
+dan semua pelaksanaan sedia ada mengalami penggunaan memori yang tinggi dan sukar diurus.</p>
+<p>sing-box 1.8.0 memperkenalkan <a href="/ms/docs/configuration/rule-set/">set peraturan</a>, yang boleh menggantikan GeoIP sepenuhnya,
+lihat <a href="/ms/docs/migration/#migrate-geoip-to-rule-sets">Migrasi</a>.</p>
+<h4 id="geosite">Geosite</h4>
+<p>Geosite telah ditamatkan dan dialih keluar dalam sing-box 1.12.0.</p>
+<p>Geosite, projek <code>domain-list-community</code> yang diselenggara oleh V2Ray sebagai penyelesaian pintasan trafik awal,
+mengalami beberapa masalah, termasuk kurang penyelenggaraan, peraturan yang tidak tepat dan sukar diurus.</p>
+<p>sing-box 1.8.0 memperkenalkan <a href="/ms/docs/configuration/rule-set/">set peraturan</a>, yang boleh menggantikan Geosite sepenuhnya,
+lihat <a href="/ms/docs/migration/#migrate-geosite-to-rule-sets">Migrasi</a>.</p>
+<h2 id="160">1.6.0</h2>
+<p>Ciri-ciri berikut akan ditanda sebagai ditamatkan dalam 1.5.0 dan dialih keluar sepenuhnya dalam 1.6.0.</p>
+<h4 id="shadowsocksr">ShadowsocksR</h4>
+<p>Sokongan ShadowsocksR tidak pernah didayakan secara lalai; memandangkan panel jualan proksi yang paling biasa digunakan dalam
+industri haram telah berhenti menggunakan protokol ini, tidak masuk akal untuk terus menyelenggaranya.</p>
+<h4 id="proxy-protocol">Proxy Protocol</h4>
+<p>Proxy Protocol ditambah melalui Pull Request, mempunyai masalah, hanya digunakan oleh bahagian belakang pemultipleks HTTP seperti nginx,
+bersifat mengganggu, dan tidak bermakna untuk tujuan proksi.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ms","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Senarai Ciri Ditamatkan","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"deprecated","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ms","slug":["deprecated"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ms","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ms","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Senarai Ciri Ditamatkan · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ms/docs/deprecated/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,432 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openconnect","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"sl","slug":["configuration","endpoint","openconnect"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"sl","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","sl","docs","configuration","endpoint","openconnect",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"sl","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T5d0b,<aside data-type="info" data-title="Od različice sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Spremembe v različici sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<p><strong>Samo odjemalec</strong></p>
+<h2 id="struktura">Struktura</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openconnect&quot;,
+  &quot;tag&quot;: &quot;oc-client&quot;,
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+
+  ... // Polja UDP NAT
+
+  &quot;server&quot;: &quot;vpn.example.com&quot;,
+  &quot;flavor&quot;: &quot;anyconnect&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_group&quot;: &quot;&quot;,
+  &quot;cookie&quot;: &quot;&quot;,
+  &quot;token&quot;: {
+    &quot;mode&quot;: &quot;&quot;,
+    &quot;secret&quot;: &quot;&quot;,
+    &quot;secret_path&quot;: &quot;&quot;,
+    &quot;pin&quot;: &quot;&quot;,
+    &quot;password&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;counter&quot;: 0
+  },
+  &quot;reported_os&quot;: &quot;&quot;,
+  &quot;user_agent&quot;: &quot;&quot;,
+  &quot;version&quot;: &quot;&quot;,
+  &quot;local_hostname&quot;: &quot;&quot;,
+  &quot;mobile&quot;: {
+    &quot;platform_version&quot;: &quot;&quot;,
+    &quot;device_type&quot;: &quot;&quot;,
+    &quot;device_unique_id&quot;: &quot;&quot;
+  },
+  &quot;csd&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;hip&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;tncc&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;user_agent&quot;: &quot;&quot;,
+    &quot;machine_identification_enabled&quot;: false,
+    &quot;certificates&quot;: [
+      {
+        &quot;certificate&quot;: [],
+        &quot;certificate_path&quot;: &quot;&quot;
+      }
+    ]
+  },
+  &quot;fortinet_host_check&quot;: {
+    &quot;hostcheck&quot;: &quot;&quot;,
+    &quot;check_virtual_desktop&quot;: &quot;&quot;
+  },
+  &quot;no_udp&quot;: false,
+  &quot;dtls_local_port&quot;: 0,
+  &quot;compression_disabled&quot;: false,
+  &quot;compression_mode&quot;: &quot;&quot;,
+  &quot;ipv6_disabled&quot;: false,
+  &quot;http_keepalive_disabled&quot;: false,
+  &quot;xml_post_disabled&quot;: false,
+  &quot;external_auth_disabled&quot;: false,
+  &quot;password_authentication_disabled&quot;: false,
+  &quot;tcp_keep_alive_enabled&quot;: false,
+  &quot;pfs&quot;: false,
+  &quot;mtu&quot;: 0,
+  &quot;base_mtu&quot;: 0,
+  &quot;dpd_interval&quot;: &quot;&quot;,
+  &quot;reconnect_timeout&quot;: &quot;&quot;,
+  &quot;trojan_interval&quot;: &quot;&quot;,
+  &quot;queue_length&quot;: 0,
+  &quot;allow_insecure_crypto&quot;: false,
+  &quot;tls&quot;: {
+    &quot;insecure&quot;: false,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;system_trust_disabled&quot;: false,
+    &quot;certificate_authority&quot;: [],
+    &quot;certificate_authority_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;client_key_password&quot;: &quot;&quot;,
+    &quot;mca_certificate&quot;: [],
+    &quot;mca_certificate_path&quot;: &quot;&quot;,
+    &quot;mca_key&quot;: [],
+    &quot;mca_key_path&quot;: &quot;&quot;,
+    &quot;mca_key_password&quot;: &quot;&quot;
+  },
+  &quot;form_entries&quot;: [
+    {
+      &quot;form_id&quot;: &quot;&quot;,
+      &quot;submission_key&quot;: &quot;&quot;,
+      &quot;name&quot;: &quot;&quot;,
+      &quot;value&quot;: &quot;&quot;,
+      &quot;promote&quot;: false
+    }
+  ],
+  &quot;on_demand&quot;: false,
+
+  ... // Polja za povezovanje
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Oznako polja JSON [] lahko izpustite, kadar vsebina vsebuje samo en element.</p>
+</aside>
+<h2 id="polja">Polja</h2>
+<h3 id="system">system</h3>
+<p>Uporabi sistemski vmesnik.</p>
+<p>Zahteva privilegije in ne sme biti v sporu z obstoječimi sistemskimi vmesniki.</p>
+<p>Če je onemogočeno, sing-box uporablja notranji omrežni sklad.</p>
+<h3 id="name">name</h3>
+<p>Ime sistemskega vmesnika po meri.</p>
+<p>Privzeto se uporabi samodejno ustvarjeno ime vmesnika <code>oc</code>.</p>
+<h3 id="server">server</h3>
+<p><strong>Obvezno</strong></p>
+<p>URL HTTPS strežnika VPN OpenConnect.</p>
+<p>Shema <code>https://</code> se doda, če je izpuščena. Uporabniški podatki, poizvedbe in fragmenti v URL-ju niso podprti.</p>
+<h3 id="flavor">flavor</h3>
+<p>Različica protokola OpenConnect, ena od <code>anyconnect</code>, <code>gp</code>, <code>fortinet</code>, <code>f5</code>, <code>pulse</code> ali <code>nc</code>.</p>
+<p>Privzeto se uporabi <code>anyconnect</code>.</p>
+<h3 id="username">username</h3>
+<p>Uporabniško ime za izpolnjevanje ustreznih polj obrazca za overjanje.</p>
+<h3 id="password">password</h3>
+<p>Geslo za izpolnjevanje ustreznih polj obrazca za overjanje.</p>
+<h3 id="auth_group">auth_group</h3>
+<p>Skupina za overjanje za vnaprejšnjo izbiro ustrezne skupine, področja, domene ali prehoda, kadar to izbrana različica podpira.</p>
+<h3 id="cookie">cookie</h3>
+<p>Obstoječa seja overjanja za povezavo brez predhodnega poziva za poverilnice.</p>
+<p>Sprejeta oblika je odvisna od <code>flavor</code>:</p>
+<ul>
+<li><code>anyconnect</code>: vrednost <code>webvpn</code> ali s podpičji ločen seznam piškotkov, ki vsebuje <code>webvpn</code>.</li>
+<li><code>gp</code>: celoten overjeni niz poizvedbe, ki ga vrne overjanje GlobalProtect.</li>
+<li><code>nc</code>: vrednost <code>DSID</code> ali s podpičji ločen seznam piškotkov, ki vsebuje <code>DSID</code>.</li>
+<li><code>pulse</code>: surova vrednost piškotka za overjanje Pulse.</li>
+<li><code>f5</code>: vrednost <code>MRHSession</code> ali s podpičji ločen seznam piškotkov, ki vsebuje <code>MRHSession</code> in po želji <code>F5_ST</code>.</li>
+<li><code>fortinet</code>: vrednost <code>SVPNCOOKIE</code> ali s podpičji ločen seznam piškotkov, ki vsebuje <code>SVPNCOOKIE</code>.</li>
+</ul>
+<p>Če strežnik zavrne podano sejo, se poskusi običajno overjanje.</p>
+<h3 id="token">token</h3>
+<p>Konfiguracija žetona za samodejno odgovarjanje na ustrezna polja žetona ali overjanje HTTP Bearer.</p>
+<p>Zahtevan je eden od <code>token.secret</code> ali <code>token.secret_path</code>.</p>
+<h3 id="tokenmode">token.mode</h3>
+<p><strong>Obvezno</strong></p>
+<p>Način žetona, eden od:</p>
+<ul>
+<li><code>totp</code>: časovno enkratno geslo.</li>
+<li><code>hotp</code>: enkratno geslo na podlagi HMAC.</li>
+<li><code>stoken</code>: programski žeton RSA SecurID.</li>
+<li><code>oidc</code>: dostopni žeton OIDC za overjanje HTTP Bearer.</li>
+</ul>
+<h3 id="tokensecret">token.secret</h3>
+<p>Skrivnost programskega žetona.</p>
+<p>Za <code>totp</code> in <code>hotp</code> je to lahko skrivnost Base32, skrivnost s predpono <code>base32:</code> ali URI <code>otpauth://</code> ustrezne vrste.</p>
+<p>Za <code>stoken</code> je to kodirana vsebina žetona RSA SecurID CTF.</p>
+<p>Za <code>oidc</code> je to vrednost dostopnega žetona.</p>
+<p>V sporu s <code>token.secret_path</code>.</p>
+<h3 id="tokensecret_path">token.secret_path</h3>
+<p>Pot do skrivnosti programskega žetona ali dostopnega žetona OIDC.</p>
+<p>V sporu s <code>token.secret</code>.</p>
+<h3 id="tokenpin">token.pin</h3>
+<p>PIN RSA SecurID za način <code>stoken</code>.</p>
+<h3 id="tokenpassword">token.password</h3>
+<p>Geslo za dešifriranje z geslom zaščitenega žetona RSA SecurID v načinu <code>stoken</code>.</p>
+<h3 id="tokendevice_id">token.device_id</h3>
+<p>ID naprave za dešifriranje na napravo vezanega žetona RSA SecurID v načinu <code>stoken</code>.</p>
+<h3 id="tokencounter">token.counter</h3>
+<p>Začetni števec za način <code>hotp</code>.</p>
+<p>Če je nič, se uporabi števec iz URI-ja <code>otpauth://</code>, če obstaja; sicer se števec začne pri nič.</p>
+<h3 id="reported_os">reported_os</h3>
+<p>Identiteta operacijskega sistema, sporočena strežniku VPN, kadar to izbrana različica podpira.</p>
+<p>Za <code>anyconnect</code>, <code>gp</code> in <code>pulse</code> so podprte vrednosti <code>linux</code>, <code>linux-64</code>, <code>win</code>, <code>mac-intel</code>, <code>android</code> in <code>apple-ios</code>.</p>
+<p>Privzeta vrednost se izbere glede na platformo sistema: <code>win</code> v sistemu Windows, <code>mac-intel</code> v sistemu macOS, <code>android</code> v Androidu, <code>apple-ios</code> v sistemu iOS ter <code>linux-64</code> ali <code>linux</code> v drugih 64-bitnih ali 32-bitnih sistemih.</p>
+<h3 id="user_agent">user_agent</h3>
+<p>Uporabniški agent, sporočen strežniku VPN, kadar to izbrana različica podpira.</p>
+<p>Privzeta vrednost je odvisna od različice. AnyConnect, Network Connect, Pulse in F5 uporabljajo <code>AnyConnect-compatible OpenConnect VPN Agent v9.21</code>; GlobalProtect uporablja <code>PAN GlobalProtect</code>; Fortinet uporablja <code>Mozilla/5.0 SV1</code>.</p>
+<h3 id="version">version</h3>
+<p>Različica odjemalca, sporočena ločeno od <code>user_agent</code>, kadar to izbrana različica podpira.</p>
+<p>Privzeto se uporabi <code>v9.21</code>.</p>
+<h3 id="local_hostname">local_hostname</h3>
+<p>Lokalno ime gostitelja, sporočeno strežniku VPN, kadar to izbrana različica podpira.</p>
+<p>Privzeto se uporabi ime gostitelja sistema ali <code>localhost</code>, če ni na voljo.</p>
+<h3 id="mobile">mobile</h3>
+<p>Identiteta mobilnega odjemalca AnyConnect. Če je nastavljena, so vsa tri polja obvezna.</p>
+<h3 id="mobileplatform_version">mobile.platform_version</h3>
+<p>Različica mobilnega operacijskega sistema, sporočena strežniku AnyConnect.</p>
+<h3 id="mobiledevice_type">mobile.device_type</h3>
+<p>Model ali vrsta mobilne naprave, sporočena strežniku AnyConnect.</p>
+<h3 id="mobiledevice_unique_id">mobile.device_unique_id</h3>
+<p>Identifikator mobilne naprave, sporočen strežniku AnyConnect.</p>
+<h3 id="csd">csd</h3>
+<p>Možnosti skladnosti AnyConnect CSD/host scan.</p>
+<p>Kadar strežnik to zahteva, se privzeto uporabi vgrajena obdelava CSD.</p>
+<h3 id="csdwrapper_path">csd.wrapper_path</h3>
+<p>Pot do zunanje izvršljive datoteke ovoja AnyConnect CSD.</p>
+<p>Če je prazno, se uporabi vgrajena obdelava CSD.</p>
+<h3 id="hip">hip</h3>
+<p>Možnosti preverjanja in poročanja GlobalProtect HIP.</p>
+<p>Kadar strežnik to zahteva, se privzeto uporabi vgrajeno poročanje HIP.</p>
+<h3 id="hipwrapper_path">hip.wrapper_path</h3>
+<p>Pot do zunanje izvršljive datoteke ovoja za poročilo GlobalProtect HIP.</p>
+<p>Če je prazno, se uporabi vgrajeno poročanje HIP.</p>
+<h3 id="tncc">tncc</h3>
+<p>Možnosti skladnosti Network Connect TNCC.</p>
+<p>Kadar strežnik to zahteva, se privzeto uporabi vgrajena obdelava TNCC.</p>
+<h3 id="tnccwrapper_path">tncc.wrapper_path</h3>
+<p>Pot do zunanje izvršljive datoteke ovoja Network Connect TNCC.</p>
+<p>Če je prazno, se uporabi vgrajena obdelava TNCC.</p>
+<p>V sporu s <code>tncc.device_id</code>, <code>tncc.user_agent</code>, <code>tncc.machine_identification_enabled</code> in <code>tncc.certificates</code>.</p>
+<h3 id="tnccdevice_id">tncc.device_id</h3>
+<p>ID naprave, ki ga sporoča vgrajena obdelava TNCC.</p>
+<p>V sporu s <code>tncc.wrapper_path</code>.</p>
+<h3 id="tnccuser_agent">tncc.user_agent</h3>
+<p>Uporabniški agent, ki ga uporablja vgrajena obdelava TNCC.</p>
+<p>Privzeto se uporabi <code>Neoteris HC Http</code>.</p>
+<p>V sporu s <code>tncc.wrapper_path</code>.</p>
+<h3 id="tnccmachine_identification_enabled">tncc.machine_identification_enabled</h3>
+<p>Omogoči vgrajeno identifikacijo računalnika TNCC, vključno s platformo, imenom gostitelja in zaznanimi naslovi MAC.</p>
+<p>V sporu s <code>tncc.wrapper_path</code>.</p>
+<h3 id="tncccertificates">tncc.certificates</h3>
+<p>Potrdila računalnika, ki jih vgrajena obdelava TNCC uporablja za odgovarjanje na zahteve za potrdila.</p>
+<p>Zahteva <code>tncc.machine_identification_enabled</code>.</p>
+<p>V sporu s <code>tncc.wrapper_path</code>.</p>
+<h3 id="tncccertificatescertificate">tncc.certificates.certificate</h3>
+<p>Vsebina potrdila računalnika TNCC v obliki PEM.</p>
+<p>V sporu s <code>tncc.certificates.certificate_path</code>.</p>
+<h3 id="tncccertificatescertificate_path">tncc.certificates.certificate_path</h3>
+<p>Pot do potrdila računalnika TNCC v obliki PEM.</p>
+<p>V sporu s <code>tncc.certificates.certificate</code>.</p>
+<h3 id="fortinet_host_check">fortinet_host_check</h3>
+<p>Preglasitev rezultata Fortinet hostcheck, poslana, ko jo strežnik zahteva.</p>
+<p>Onemogočeno, če je <code>fortinet_host_check.hostcheck</code> prazno.</p>
+<p>Nekateri strežniki Fortinet zahtevajo hostcheck samo od prepoznanih uporabniških agentov FortiClient. Nastavite <code>user_agent</code>, kadar to zahteva pravilnik strežnika.</p>
+<h3 id="fortinet_host_checkhostcheck">fortinet_host_check.hostcheck</h3>
+<p>Niz z rezultatom Fortinet hostcheck.</p>
+<p>Običajna oblika je <code>&lt;security-status&gt;,&lt;os-version&gt;</code>, na primer <code>0100,10.0.19042</code>. <code>security-status</code> vsebuje štiri znake <code>0</code> ali <code>1</code>, ki po vrsti predstavljajo požarni zid tretje osebe, protivirusni program tretje osebe, požarni zid FortiClient in protivirusni program FortiClient.</p>
+<h3 id="fortinet_host_checkcheck_virtual_desktop">fortinet_host_check.check_virtual_desktop</h3>
+<p>Niz z rezultatom preverjanja navideznega namizja Fortinet.</p>
+<p>FortiClient običajno pošlje z dvopičji ločene naslove MAC, združene z <code>|</code>, na primer <code>74:78:27:4d:81:93|84:1b:77:3a:95:84</code>.</p>
+<h3 id="no_udp">no_udp</h3>
+<p>Onemogoči sekundarni podatkovni kanal DTLS ali ESP in uporablja samo podatkovni kanal TLS.</p>
+<h3 id="dtls_local_port">dtls_local_port</h3>
+<p>Lokalna vrata UDP, ki jih uporablja neposredni sekundarni podatkovni kanal DTLS ali ESP.</p>
+<p>Privzeto se uporabijo samodejno izbrana začasna vrata.</p>
+<h3 id="compression_disabled">compression_disabled</h3>
+<p>Onemogoči pogajanje o stiskanju AnyConnect.</p>
+<p>Privzeto se za CSTP in DTLS dogovori stiskanje brez stanja <code>oc-lz4</code> in <code>lzs</code>, kadar ga strežnik podpira.</p>
+<p>V sporu s <code>compression_mode</code>, nastavljenim na <code>all</code>.</p>
+<h3 id="compression_mode">compression_mode</h3>
+<p>Način stiskanja AnyConnect, eden od:</p>
+<ul>
+<li><code>stateless</code>: oglašuje stiskanje brez stanja <code>oc-lz4</code> in <code>lzs</code>.</li>
+<li><code>all</code>: dodatno oglašuje stiskanje s stanjem <code>deflate</code> za CSTP.</li>
+</ul>
+<p>Privzeto se uporabi <code>stateless</code>.</p>
+<h3 id="ipv6_disabled">ipv6_disabled</h3>
+<p>Onemogoči zahtevanje in uporabo konfiguracije tunela IPv6.</p>
+<h3 id="http_keepalive_disabled">http_keepalive_disabled</h3>
+<p>Onemogoči ponovno uporabo povezave HTTP med zahtevami za overjanje in konfiguracijo.</p>
+<h3 id="xml_post_disabled">xml_post_disabled</h3>
+<p>Onemogoči overjanje AnyConnect XML POST in začne overjanje s starim potekom GET.</p>
+<h3 id="external_auth_disabled">external_auth_disabled</h3>
+<p>Onemogoči overjanje prek zunanjega brskalnika, kot sta SSO in SAML, za AnyConnect, GlobalProtect in Fortinet.</p>
+<h3 id="password_authentication_disabled">password_authentication_disabled</h3>
+<p>Prekine overjanje AnyConnect, če strežnik vrne neuspešen obrazec za overjanje, kar ustreza vedenju možnosti OpenConnect <code>--no-passwd</code>.</p>
+<h3 id="tcp_keep_alive_enabled">tcp_keep_alive_enabled</h3>
+<p>Omogoči TCP keep alive za neposredne povezave s strežnikom VPN.</p>
+<p>Tudi nastavitev <code>tcp_keep_alive</code> ali <code>tcp_keep_alive_interval</code> ga omogoči. Če je omogočeno brez katerega koli trajanja, se uporabijo privzete vrednosti operacijskega sistema.</p>
+<p>V sporu z <code>disable_tcp_keep_alive</code>.</p>
+<h3 id="pfs">pfs</h3>
+<p>Za TLS 1.2 in starejše zahteva nabore šifer TLS s popolno vnaprejšnjo tajnostjo.</p>
+<h3 id="mtu">mtu</h3>
+<p>Prednostni MTU tunela.</p>
+<p>Dogovorjeni MTU je omejen na to vrednost.</p>
+<p>Neničelne vrednosti pod <code>576</code> se obravnavajo kot <code>576</code>. Največja vrednost je <code>65535</code>.</p>
+<h3 id="base_mtu">base_mtu</h3>
+<p>Osnovni MTU poti za izračun MTU tunela za AnyConnect, GlobalProtect, F5 in Fortinet po odštetju dodatnih podatkov zunanjega IP, prenosa in protokola.</p>
+<p>Privzeto se uporabi <code>1406</code>.</p>
+<p>Te različice vrednosti pod <code>1280</code> obravnavajo kot <code>1280</code>. Največja vrednost je <code>65535</code>.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Preglasi interval zaznavanja nedosegljivega soležnika (Dead Peer Detection).</p>
+<p>Privzeto se uporabi interval, ki ga zagotovi strežnik, ali interval, specifičen za različico.</p>
+<p>Pozitivne vrednosti pod <code>2s</code> se obravnavajo kot <code>2s</code>. Vrednost ne sme biti negativna.</p>
+<h3 id="reconnect_timeout">reconnect_timeout</h3>
+<p>Največji skupni čas odmika po neuspelih poskusih ponovne povezave.</p>
+<p>Privzeto se uporabi <code>300s</code>.</p>
+<p>Vrednost ne sme biti negativna.</p>
+<h3 id="trojan_interval">trojan_interval</h3>
+<p>Preglasi interval med poročili GlobalProtect HIP ali preverjanji Network Connect TNCC.</p>
+<p>Privzeto se uporabi interval, ki ga zagotovi strežnik. GlobalProtect uporabi <code>1h</code>, če ga strežnik ne zagotovi.</p>
+<p>Vrednost ne sme biti negativna.</p>
+<h3 id="queue_length">queue_length</h3>
+<p>Dolžina vhodne in izhodne čakalne vrste paketov med prenosom VPN in vmesnikom tunela.</p>
+<p>Privzeto se uporabi <code>32</code>.</p>
+<h3 id="allow_insecure_crypto">allow_insecure_crypto</h3>
+<p>Omogoči šibke nabore šifer TLS in DTLS ter združljivost s TLS 1.0, ki jo zahtevajo stari strežniki VPN.</p>
+<p>Privzeto onemogočeno; sicer se različice TLS, starejše od 1.2, zavrnejo.</p>
+<h3 id="tls">tls</h3>
+<p>Konfiguracija TLS za OpenConnect.</p>
+<h3 id="tlsinsecure">tls.insecure</h3>
+<p>Onemogoči preverjanje potrdila in imena gostitelja strežnika VPN.</p>
+<p>Privzeto onemogočeno. Kadar je mogoče, raje uporabite <code>tls.certificate_authority</code> ali <code>tls.peer_fingerprint</code>.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>Ime strežnika za TLS SNI in preverjanje imena gostitelja v potrdilu.</p>
+<p>Privzeto se uporabi ime gostitelja iz <code>server</code>.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Dovoljeni prstni odtisi potrdila strežnika. Navedete lahko en niz ali seznam.</p>
+<p>Podprte oblike:</p>
+<ul>
+<li>Prstni odtis potrdila SHA-1 brez predpone, združljiv z možnostjo OpenConnect <code>--servercert</code>.</li>
+<li><code>sha1:&lt;hex&gt;</code>: prstni odtis SPKI SHA-1.</li>
+<li><code>sha256:&lt;hex&gt;</code>: prstni odtis SPKI SHA-256.</li>
+<li><code>pin-sha256:&lt;base64&gt;</code>: pin SPKI SHA-256, kodiran v Base64.</li>
+</ul>
+<p>Kodirani prstni odtis je v vsaki obliki mogoče skrajšati na predpono z vsaj štirimi znaki. Če je nastavljeno, se mora potrdilo soležnika ujemati z enim od teh prstnih odtisov; ujemanje lahko odobri potrdilo, ki sicer ni zaupanja vredno.</p>
+<h3 id="tlssystem_trust_disabled">tls.system_trust_disabled</h3>
+<p>Onemogoči sistemski nabor potrdil overiteljev.</p>
+<p>Če je omogočeno, za vzpostavitev zaupanja uporabite <code>tls.certificate_authority</code> ali <code>tls.peer_fingerprint</code>.</p>
+<h3 id="tlscertificate_authority">tls.certificate_authority</h3>
+<p>Vsebina dodatnih zaupanja vrednih potrdil overiteljev v obliki PEM.</p>
+<p>Potrdila se dodajo v sistemski nabor potrdil.</p>
+<p>V sporu s <code>tls.certificate_authority_path</code>.</p>
+<h3 id="tlscertificate_authority_path">tls.certificate_authority_path</h3>
+<p>Pot do dodatnih zaupanja vrednih potrdil overiteljev v obliki PEM.</p>
+<p>Potrdila se dodajo v sistemski nabor potrdil.</p>
+<p>V sporu s <code>tls.certificate_authority</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Vsebina verige odjemalskega potrdila v obliki PEM.</p>
+<p>V sporu s <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Pot do verige odjemalskega potrdila v obliki PEM.</p>
+<p>V sporu s <code>tls.client_certificate</code>.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>Vsebina zasebnega ključa odjemalca v obliki PEM.</p>
+<p>V sporu s <code>tls.client_key_path</code>.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>Pot do zasebnega ključa odjemalca v obliki PEM.</p>
+<p>V sporu s <code>tls.client_key</code>.</p>
+<p>Odjemalsko potrdilo in ključ morata biti oba nastavljena ali oba prazna.</p>
+<h3 id="tlsclient_key_password">tls.client_key_password</h3>
+<p>Geslo za šifrirani zasebni ključ odjemalca.</p>
+<h3 id="tlsmca_certificate">tls.mca_certificate</h3>
+<p>Vsebina verige potrdil za overjanje AnyConnect z več potrdili (MCA) v obliki PEM.</p>
+<p>V sporu s <code>tls.mca_certificate_path</code>.</p>
+<h3 id="tlsmca_certificate_path">tls.mca_certificate_path</h3>
+<p>Pot do verige potrdil za overjanje AnyConnect z več potrdili (MCA) v obliki PEM.</p>
+<p>V sporu s <code>tls.mca_certificate</code>.</p>
+<h3 id="tlsmca_key">tls.mca_key</h3>
+<p>Vsebina zasebnega ključa za overjanje AnyConnect z več potrdili (MCA) v obliki PEM.</p>
+<p>V sporu s <code>tls.mca_key_path</code>.</p>
+<h3 id="tlsmca_key_path">tls.mca_key_path</h3>
+<p>Pot do zasebnega ključa za overjanje AnyConnect z več potrdili (MCA) v obliki PEM.</p>
+<p>V sporu s <code>tls.mca_key</code>.</p>
+<p>Potrdilo in ključ MCA morata biti oba nastavljena ali oba prazna.</p>
+<h3 id="tlsmca_key_password">tls.mca_key_password</h3>
+<p>Geslo za šifrirani zasebni ključ MCA.</p>
+<h3 id="form_entries">form_entries</h3>
+<p>Preglasitve polj obrazca za overjanje.</p>
+<p>Vnos se ujema po <code>submission_key</code>, če je nastavljen, ali po kombinaciji <code>form_id</code> in <code>name</code>. Poznejši ujemajoči se vnosi imajo prednost.</p>
+<h3 id="form_entriesform_id">form_entries.form_id</h3>
+<p>Identifikator obrazca za overjanje, uporabljen z <code>form_entries.name</code>, kadar je <code>form_entries.submission_key</code> prazno.</p>
+<h3 id="form_entriessubmission_key">form_entries.submission_key</h3>
+<p>Ključ za oddajo polja za overjanje.</p>
+<p>Zahtevan je <code>form_entries.submission_key</code> ali oba <code>form_entries.form_id</code> in <code>form_entries.name</code>.</p>
+<h3 id="form_entriesname">form_entries.name</h3>
+<p>Ime polja za overjanje, uporabljeno s <code>form_entries.form_id</code>, kadar je <code>form_entries.submission_key</code> prazno.</p>
+<h3 id="form_entriesvalue">form_entries.value</h3>
+<p>Vrednost, ki se samodejno vnese za ustrezno polje za overjanje.</p>
+<p>V sporu s <code>form_entries.promote</code>.</p>
+<h3 id="form_entriespromote">form_entries.promote</h3>
+<p>Za ustrezno polje za overjanje vpraša interaktivno, namesto da bi samodejno vnesel vrednost.</p>
+<p>V sporu s <code>form_entries.value</code>.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="Od različice sing-box 1.15.0"></aside>
+<p>Dovoli, da se končna točka po potrebi odklopi.</p>
+<h2 id="polja-udp-nat">Polja UDP NAT</h2>
+<p>Podrobnosti so v <a href="/sl/docs/configuration/shared/udp-nat/">Polja UDP NAT</a>.</p>
+<h2 id="polja-za-povezovanje">Polja za povezovanje</h2>
+<p>Podrobnosti so v <a href="/sl/docs/configuration/shared/dial/">Polja za povezovanje</a>.</p>
+<h2 id="interaktivno-overjanje">Interaktivno overjanje</h2>
+<p>Za overjanje in upravljanje končne točke uporabite <code>Orodja</code> &gt; <code>Končne točke</code> na nadzorni plošči sing-box ali v katerem koli grafičnem odjemalcu sing-box.</p>
+<h2 id="dns">DNS</h2>
+<p>Nastavite <a href="/sl/docs/configuration/dns/server/openconnect/">strežnik DNS OpenConnect</a> za uporabo potisnjenih nastavitev DNS.</p>
+14:["$","$L23",null,{"lang":"sl","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Odjemalec OpenConnect","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Odjemalec OpenConnect · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/sl/docs/configuration/endpoint/openconnect/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

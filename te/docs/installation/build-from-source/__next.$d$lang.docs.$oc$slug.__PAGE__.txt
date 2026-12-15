@@ -1,0 +1,161 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T3259,<h2 id="requirements">అవసరాలు</h2>
+<h3 id="sing-box-115">sing-box 1.15</h3>
+<ul>
+<li>Go 1.26.11 - ~</li>
+</ul>
+<h3 id="sing-box-114">sing-box 1.14</h3>
+<ul>
+<li>Go 1.26.0 - ~</li>
+</ul>
+<h3 id="sing-box-111">sing-box 1.11</h3>
+<ul>
+<li>Go 1.23.1 - ~</li>
+</ul>
+<h3 id="sing-box-110">sing-box 1.10</h3>
+<ul>
+<li>Go 1.20.0 - ~</li>
+</ul>
+<h3 id="sing-box-19">sing-box 1.9</h3>
+<ul>
+<li>Go 1.18.5 - 1.22.x</li>
+<li><code>with_quic</code> లేదా <code>with_utls</code> ట్యాగ్ ప్రారంభించబడిన Go 1.20.0 - 1.22.x</li>
+</ul>
+<h2 id="simple-build">సాధారణ బిల్డ్</h2>
+<pre><code class="language-bash">make
+</code></pre>
+<p>లేదా బైనరీని బిల్డ్ చేసి <code>$GOBIN</code> లో ఇన్‌స్టాల్ చేయండి:</p>
+<pre><code class="language-bash">make install
+</code></pre>
+<h2 id="custom-build">కస్టమ్ బిల్డ్</h2>
+<pre><code class="language-bash">TAGS=&quot;tag_a tag_b&quot; make
+</code></pre>
+<p>లేదా</p>
+<pre><code class="language-bash">go build -tags &quot;tag_a tag_b&quot; ./cmd/sing-box
+</code></pre>
+<h2 id="build-tags">బిల్డ్ ట్యాగ్‌లు</h2>
+<table>
+<thead>
+<tr><th>బిల్డ్ ట్యాగ్</th><th>డిఫాల్ట్‌గా ప్రారంభించబడింది</th><th>వివరణ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>with_quic</code></td><td>✅</td><td>QUIC మద్దతుతో బిల్డ్ చేయండి, <a href="/te/docs/configuration/dns/server/">QUIC మరియు HTTP3 DNS ట్రాన్స్‌పోర్ట్‌లు</a>, <a href="/te/docs/configuration/inbound/naive/">Naive ఇన్‌బౌండ్</a>, <a href="/te/docs/configuration/inbound/hysteria/">Hysteria ఇన్‌బౌండ్</a>, <a href="/te/docs/configuration/outbound/hysteria/">Hysteria అవుట్‌బౌండ్</a> మరియు <a href="/te/docs/configuration/shared/v2ray-transport/#quic">V2Ray ట్రాన్స్‌పోర్ట్#QUIC</a> చూడండి.</td></tr>
+<tr><td><code>with_grpc</code></td><td>❌</td><td>ప్రామాణిక gRPC మద్దతుతో బిల్డ్ చేయండి, <a href="/te/docs/configuration/shared/v2ray-transport/#grpc">V2Ray ట్రాన్స్‌పోర్ట్#gRPC</a> చూడండి.</td></tr>
+<tr><td><code>with_dhcp</code></td><td>✅</td><td>DHCP మద్దతుతో బిల్డ్ చేయండి, <a href="/te/docs/configuration/dns/server/">DHCP DNS ట్రాన్స్‌పోర్ట్</a> చూడండి.</td></tr>
+<tr><td><code>with_wireguard</code></td><td>✅</td><td>WireGuard మద్దతుతో బిల్డ్ చేయండి, <a href="/te/docs/configuration/outbound/wireguard/">WireGuard అవుట్‌బౌండ్</a> చూడండి.</td></tr>
+<tr><td><code>with_ikev2</code></td><td>✅</td><td>IKEv2 మద్దతుతో బిల్డ్ చేయండి, <a href="/te/docs/configuration/endpoint/ikev2-client/">IKEv2 క్లయింట్ ఎండ్‌పాయింట్</a>, <a href="/te/docs/configuration/endpoint/ikev2-server/">IKEv2 సర్వర్ ఎండ్‌పాయింట్</a> మరియు <a href="/te/docs/configuration/dns/server/ikev2/">IKEv2 DNS సర్వర్</a> చూడండి.</td></tr>
+<tr><td><code>with_utls</code></td><td>✅</td><td>TLS అవుట్‌బౌండ్ కోసం <a href="https://github.com/refraction-networking/utls">uTLS</a> మద్దతుతో బిల్డ్ చేయండి, <a href="/te/docs/configuration/shared/tls/#utls">TLS</a> చూడండి.</td></tr>
+<tr><td><code>with_acme</code></td><td>✅</td><td>ACME TLS సర్టిఫికెట్ జారీదారు మద్దతుతో బిల్డ్ చేయండి, <a href="/te/docs/configuration/shared/tls/">TLS</a> చూడండి.</td></tr>
+<tr><td><code>with_clash_api</code></td><td>✅</td><td>Clash API మద్దతుతో బిల్డ్ చేయండి, <a href="/te/docs/configuration/experimental/clash-api/">Clash API</a> చూడండి.</td></tr>
+<tr><td><code>with_v2ray_api</code></td><td>❌</td><td>V2Ray API మద్దతుతో బిల్డ్ చేయండి, <a href="/te/docs/configuration/experimental/v2ray-api/">V2Ray API</a> చూడండి.</td></tr>
+<tr><td><code>with_gvisor</code></td><td>❌</td><td>gVisor మద్దతుతో బిల్డ్ చేయండి, నిలిపివేయబడిన <code>gvisor</code> / <code>mixed</code> <a href="/te/docs/configuration/inbound/tun/#stack">Tun స్టాక్‌లకు</a> అవసరం.</td></tr>
+<tr><td><code>with_embedded_tor</code> (CGO అవసరం)</td><td>❌</td><td>ఎంబెడెడ్ Tor మద్దతుతో బిల్డ్ చేయండి, <a href="/te/docs/configuration/outbound/tor/">Tor అవుట్‌బౌండ్</a> చూడండి.</td></tr>
+<tr><td><code>with_tailscale</code></td><td>✅</td><td>Tailscale మద్దతుతో బిల్డ్ చేయండి, <a href="/te/docs/configuration/endpoint/tailscale/">Tailscale ఎండ్‌పాయింట్</a> చూడండి.</td></tr>
+<tr><td><code>with_naive_outbound</code></td><td>✅</td><td>NaiveProxy అవుట్‌బౌండ్ మద్దతుతో బిల్డ్ చేయండి, <a href="/te/docs/configuration/outbound/naive/">NaiveProxy అవుట్‌బౌండ్</a> చూడండి.</td></tr>
+<tr><td><code>with_cloudflared</code></td><td>✅</td><td>Cloudflare Tunnel ఇన్‌బౌండ్ మద్దతుతో బిల్డ్ చేయండి, <a href="/te/docs/configuration/inbound/cloudflared/">Cloudflared ఇన్‌బౌండ్</a> చూడండి.</td></tr>
+<tr><td><code>badlinkname</code></td><td>✅</td><td>అంతర్గత స్టాండర్డ్ లైబ్రరీ ఫంక్షన్‌లకు <code>go:linkname</code> యాక్సెస్‌ను ప్రారంభించండి.</td></tr>
+<tr><td><code>tfogo_checklinkname0</code></td><td>✅</td><td>బిల్డ్ <code>-checklinkname=0</code> లింకర్ ఫ్లాగ్‌ను ఉపయోగిస్తుందని సూచిస్తుంది. <code>badlinkname</code> తో కలిపి అవసరం.</td></tr>
+</tbody>
+</table>
+<p>మీరు ఏమి జోడిస్తున్నారో మీకు నిజంగా తెలిస్తే తప్ప డిఫాల్ట్ బిల్డ్ ట్యాగ్ జాబితాను మార్చడం సిఫారసు చేయబడదు.</p>
+<h2 id="linker-flags">లింకర్ ఫ్లాగ్‌లు</h2>
+<p>అధికారిక బిల్డ్‌లకు అవసరమైన లింకర్ ఫ్లాగ్‌లు <code>release/LDFLAGS</code> లో నిర్వహించబడతాయి. డౌన్‌స్ట్రీమ్ బిల్డ్‌లు ఆ ఫైల్‌ను మార్చకుండా ఉపయోగించాలి.</p>
+<table>
+<thead>
+<tr><th>ఫ్లాగ్</th><th>వివరణ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>-checklinkname=0</code></td><td><code>badlinkname</code> బిల్డ్ ట్యాగ్‌తో కలిపి అవసరం.</td></tr>
+</tbody>
+</table>
+<h2 id="for-downstream-packagers">డౌన్‌స్ట్రీమ్ ప్యాకేజర్‌ల కోసం</h2>
+<p>డౌన్‌స్ట్రీమ్ ప్యాకేజర్‌లు నేరుగా సూచించడానికి డిఫాల్ట్ బిల్డ్ ట్యాగ్ జాబితాలు మరియు లింకర్ ఫ్లాగ్‌లు రిపోజిటరీలో ఫైల్‌లుగా అందుబాటులో ఉన్నాయి:</p>
+<table>
+<thead>
+<tr><th>ఫైల్</th><th>వివరణ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>release/DEFAULT_BUILD_TAGS</code></td><td>Linux (సాధారణ ఆర్కిటెక్చర్‌లు), Darwin మరియు Android కోసం డిఫాల్ట్.</td></tr>
+<tr><td><code>release/DEFAULT_BUILD_TAGS_WINDOWS</code></td><td>Windows కోసం డిఫాల్ట్ (<code>with_purego</code> ను కలిగి ఉంటుంది).</td></tr>
+<tr><td><code>release/DEFAULT_BUILD_TAGS_OTHERS</code></td><td>ఇతర ప్లాట్‌ఫారమ్‌ల కోసం డిఫాల్ట్ (<code>with_naive_outbound</code> లేదు).</td></tr>
+<tr><td><code>release/LDFLAGS</code></td><td>అవసరమైన లింకర్ ఫ్లాగ్‌లు (పైన చూడండి).</td></tr>
+</tbody>
+</table>
+<h2 id="with_naive_outbound">with_naive_outbound</h2>
+<p>NaiveProxy అవుట్‌బౌండ్‌కు మీ లక్ష్య ప్లాట్‌ఫారమ్ ఆధారంగా ప్రత్యేక బిల్డ్ కాన్ఫిగరేషన్‌లు అవసరం.</p>
+<h3 id="supported-platforms">మద్దతు ఉన్న ప్లాట్‌ఫారమ్‌లు</h3>
+<table>
+<thead>
+<tr><th>ప్లాట్‌ఫారమ్</th><th>ఆర్కిటెక్చర్‌లు</th><th>మోడ్</th><th>అవసరాలు</th></tr>
+</thead>
+<tbody>
+<tr><td>Linux</td><td>amd64, arm64</td><td>purego</td><td>ఏవీ లేవు (అధికారిక విడుదలలలో లైబ్రరీ చేర్చబడింది)</td></tr>
+<tr><td>Linux</td><td>386, amd64, arm, arm64, mipsle, mips64le, riscv64, loong64</td><td>CGO</td><td>Chromium టూల్‌చైన్, రన్‌టైమ్ వద్ద glibc &gt;= 2.31 (loong64: &gt;= 2.36)</td></tr>
+<tr><td>Linux (musl)</td><td>386, amd64, arm, arm64, mipsle, riscv64, loong64</td><td>CGO</td><td>Chromium టూల్‌చైన్</td></tr>
+<tr><td>Windows</td><td>amd64, arm64</td><td>purego</td><td>ఏవీ లేవు (అధికారిక విడుదలలలో లైబ్రరీ చేర్చబడింది)</td></tr>
+<tr><td>Apple ప్లాట్‌ఫారమ్‌లు</td><td>*</td><td>CGO</td><td>Xcode</td></tr>
+<tr><td>Android</td><td>*</td><td>CGO</td><td>Android NDK</td></tr>
+</tbody>
+</table>
+<h3 id="windows">Windows</h3>
+<p><code>with_purego</code> ట్యాగ్‌ను ఉపయోగించండి.</p>
+<p>అధికారిక విడుదలల కోసం, <code>libcronet.dll</code> ఆర్కైవ్‌లో చేర్చబడింది. స్వయంగా బిల్డ్ చేసిన బైనరీల కోసం, <a href="https://github.com/sagernet/cronet-go/releases">cronet-go విడుదలల పేజీ</a> నుండి డౌన్‌లోడ్ చేసి, <code>sing-box.exe</code> ఉన్న అదే డైరెక్టరీలో లేదా <code>PATH</code> లో జాబితా చేయబడిన డైరెక్టరీలో ఉంచండి.</p>
+<h3 id="linux-purego-amd64arm64-only">Linux (purego, amd64/arm64 మాత్రమే)</h3>
+<p><code>with_purego</code> ట్యాగ్‌ను ఉపయోగించండి.</p>
+<p>అధికారిక విడుదలల కోసం, <code>libcronet.so</code> ఆర్కైవ్‌లో చేర్చబడింది. స్వయంగా బిల్డ్ చేసిన బైనరీల కోసం, <a href="https://github.com/sagernet/cronet-go/releases">cronet-go విడుదలల పేజీ</a> నుండి డౌన్‌లోడ్ చేసి, sing-box బైనరీ ఉన్న అదే డైరెక్టరీలో లేదా సిస్టమ్ లైబ్రరీ మార్గంలో ఉంచండి.</p>
+<h3 id="linux-cgo">Linux (CGO)</h3>
+<p><a href="https://github.com/sagernet/cronet-go#linux-build-instructions">cronet-go</a> చూడండి.</p>
+<ul>
+<li><strong>glibc బిల్డ్</strong>: రన్‌టైమ్ వద్ద glibc &gt;= 2.31 అవసరం</li>
+<li><strong>musl బిల్డ్</strong>: <code>with_musl</code> ట్యాగ్ ఉపయోగించండి, స్టాటిక్‌గా లింక్ చేయబడింది, రన్‌టైమ్ అవసరాలు లేవు</li>
+</ul>
+<h3 id="apple-platforms--android">Apple ప్లాట్‌ఫారమ్‌లు / Android</h3>
+<p><a href="https://github.com/sagernet/cronet-go">cronet-go</a> చూడండి.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"te","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"సోర్స్ నుండి బిల్డ్ చేయండి","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"installation/build-from-source","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"te","slug":["installation","build-from-source"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"te","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"te","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"సోర్స్ నుండి బిల్డ్ చేయండి · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/te/docs/installation/build-from-source/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,270 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/route/rule_action","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"sk","slug":["configuration","route","rule_action"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"sk","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","sk","docs","configuration","route","rule_action",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"sk","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T2df8,<aside data-type="info" data-title="Zmeny v sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+<li>⚠️ <a href="#reject">reject</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Zmeny v sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#disable_optimistic_cache">resolve.disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">resolve.timeout</a></li>
+<li>➕ <a href="#tls_spoof">tls_spoof</a></li>
+<li>➕ <a href="#tls_spoof_method">tls_spoof_method</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Zmeny v sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#tls_fragment">tls_fragment</a></li>
+<li>➕ <a href="#tls_fragment_fallback_delay">tls_fragment_fallback_delay</a></li>
+<li>➕ <a href="#tls_record_fragment">tls_record_fragment</a></li>
+<li>➕ <a href="#disable_cache">resolve.disable_cache</a></li>
+<li>➕ <a href="#rewrite_ttl">resolve.rewrite_ttl</a></li>
+<li>➕ <a href="#client_subnet">resolve.client_subnet</a></li>
+</ul>
+</aside>
+<h2 id="final-actions">Koncové akcie</h2>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;, // predvolené
+  &quot;outbound&quot;: &quot;&quot;,
+ 
+  ... // Polia route-options
+}
+</code></pre>
+<p><code>route</code> dedí klasické správanie pravidla na smerovanie spojenia do zadaného odchádzajúceho spojenia.</p>
+<h4 id="outbound">outbound</h4>
+<p><strong>Povinné</strong></p>
+<p>Značka cieľového odchádzajúceho spojenia.</p>
+<h4 id="route-options-fields">Polia route-options</h4>
+<p>Pozrite polia <code>route-options</code> nižšie.</p>
+<h3 id="bypass">bypass</h3>
+<aside data-type="info" data-title="">
+<p>Podporované iba v Linuxe so zapnutou voľbou <code>auto_redirect</code>.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;bypass&quot;,
+  &quot;outbound&quot;: &quot;&quot;,
+
+  ... // Polia route-options
+}
+</code></pre>
+<p><code>bypass</code> obchádza sing-box na úrovni jadra pre spojenia s automatickým presmerovaním v predbežnej zhode.</p>
+<p>Pri spojeniach bez automatického presmerovania a už nadviazaných spojeniach platí, že
+ak je zadané <code>outbound</code>, správanie je rovnaké ako pri <code>route</code>;
+inak sa pravidlo preskočí.</p>
+<h4 id="outbound-1">outbound</h4>
+<p>Značka cieľového odchádzajúceho spojenia.</p>
+<p>Ak nie je zadaná, pravidlo vyhovuje iba v <a href="/sk/docs/configuration/shared/pre-match/">predbežnej zhode</a>
+z automatického presmerovania a v ostatných kontextoch sa preskočí.</p>
+<h4 id="route-options-fields-1">Polia route-options</h4>
+<p>Pozrite polia <code>route-options</code> nižšie.</p>
+<h3 id="reject">reject</h3>
+<aside data-type="info" data-title="Zmeny v sing-box 1.13.0">
+<p>Môžete pomocou akcie <code>reject</code> odmietať požiadavky ICMP echo (ping) alebo na ne priamo odpovedať.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;default&quot;, // predvolené
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code> odmieta spojenia.</p>
+<p>Zadaná metóda sa použije na odmietnutie spojení tun, ak ešte nebola vykonaná akcia <code>sniff</code>.</p>
+<p>Spojenia mimo tun a už nadviazané spojenia sa jednoducho uzavrú.</p>
+<h4 id="method">method</h4>
+<p>Pre spojenia TCP a UDP:</p>
+<ul>
+<li><code>default</code>: Odpovie paketom TCP RST pre spojenia TCP a správou ICMP port unreachable pre pakety UDP.</li>
+<li><code>drop</code>: Zahodí pakety.</li>
+</ul>
+<p>Pre požiadavky ICMP echo:</p>
+<ul>
+<li><code>default</code>: Odpovie správou ICMP host unreachable.</li>
+<li><code>drop</code>: Zahodí pakety.</li>
+<li><code>reply</code>: Odpovie paketom ICMP echo reply.</li>
+</ul>
+<h4 id="no_drop">no_drop</h4>
+<p>Ak nie je zapnuté, <code>method</code> sa po 50 spusteniach počas 30 s dočasne prepíše na <code>drop</code>.</p>
+<p>Nie je dostupné, keď je <code>method</code> nastavené na <code>drop</code>.</p>
+<h3 id="hijack-dns">hijack-dns</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;hijack-dns&quot;
+}
+</code></pre>
+<p><code>hijack-dns</code> zachytí DNS požiadavky a presmeruje ich do modulu DNS v sing-box.</p>
+<h2 id="non-final-actions">Nekoncové akcie</h2>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;override_address&quot;: &quot;&quot;,
+  &quot;override_port&quot;: 0,
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;fallback_delay&quot;: &quot;&quot;,
+  &quot;udp_disable_domain_unmapping&quot;: false,
+  &quot;udp_connect&quot;: false,
+  &quot;udp_timeout&quot;: &quot;&quot;,
+  &quot;tls_fragment&quot;: false,
+  &quot;tls_fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;tls_record_fragment&quot;: false,
+  &quot;tls_spoof&quot;: &quot;&quot;,
+  &quot;tls_spoof_method&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>route-options</code> nastavuje možnosti smerovania.</p>
+<h4 id="override_address">override_address</h4>
+<p>Prepíše cieľovú adresu spojenia.</p>
+<h4 id="override_port">override_port</h4>
+<p>Prepíše cieľový port spojenia.</p>
+<h4 id="network_strategy">network_strategy</h4>
+<p>Podrobnosti pozrite v <a href="/sk/docs/configuration/shared/dial/#network_strategy">Poliach vytáčania</a>.</p>
+<p>Uplatní sa iba vtedy, keď je odchádzajúce spojenie typu direct bez nastavených <code>outbound.bind_interface</code>,
+<code>outbound.inet4_bind_address</code> a <code>outbound.inet6_bind_address</code>.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<p>Podrobnosti pozrite v <a href="/sk/docs/configuration/shared/dial/#fallback_delay">Poliach vytáčania</a>.</p>
+<h4 id="udp_disable_domain_unmapping">udp_disable_domain_unmapping</h4>
+<p>Ak je zapnuté, pri požiadavkách UDP proxy adresovaných na doménu
+sa v odpovedi odošle pôvodná adresa paketu namiesto namapovanej domény.</p>
+<p>Táto voľba slúži na kompatibilitu s klientmi, ktoré
+nepodporujú príjem UDP paketov s doménovými adresami, napríklad Surge.</p>
+<h4 id="udp_connect">udp_connect</h4>
+<p>Ak je zapnuté, pokúsi sa nadviazať UDP spojenie s cieľom namiesto počúvania.</p>
+<h4 id="udp_timeout">udp_timeout</h4>
+<p>Časový limit pre UDP spojenia.</p>
+<p>Nastavenie vyššej hodnoty, než je časový limit UDP v prichádzajúcich spojeniach, nebude mať žiadny účinok.</p>
+<p>Predvolené hodnoty pre spojenia s detegovaným protokolom:</p>
+<table>
+<thead>
+<tr><th>Časový limit</th><th>Protokol</th></tr>
+</thead>
+<tbody>
+<tr><td><code>10s</code></td><td><code>dns</code>, <code>ntp</code>, <code>stun</code></td></tr>
+<tr><td><code>30s</code></td><td><code>quic</code>, <code>dtls</code></td></tr>
+</tbody>
+</table>
+<p>Ak nebol detegovaný žiadny protokol, ako príslušné protokoly sa predvolene rozpoznajú nasledujúce porty:</p>
+<table>
+<thead>
+<tr><th>Port</th><th>Protokol</th></tr>
+</thead>
+<tbody>
+<tr><td>53</td><td><code>dns</code></td></tr>
+<tr><td>123</td><td><code>ntp</code></td></tr>
+<tr><td>443</td><td><code>quic</code></td></tr>
+<tr><td>3478</td><td><code>stun</code></td></tr>
+</tbody>
+</table>
+<h4 id="tls_fragment">tls_fragment</h4>
+<p>Fragmentuje TLS handshake na obídenie firewallov.</p>
+<p>Táto funkcia je určená na obídenie jednoduchých firewallov založených na <strong>porovnávaní nešifrovaných paketov</strong>
+a nemala by sa používať na obchádzanie skutočnej cenzúry.</p>
+<p>Vzhľadom na nižší výkon vyskúšajte najprv <code>tls_record_fragment</code> a používajte ju iba pre názvy serverov, o ktorých je známe, že sú blokované.</p>
+<p>V Linuxe, na platformách Apple a vo Windows (vyžaduje oprávnenia správcu)
+možno čas čakania zistiť automaticky. V opačnom prípade sa použije záložné
+čakanie počas pevného času určeného parametrom <code>tls_fragment_fallback_delay</code>.</p>
+<p>Okrem toho, ak je skutočný čas čakania kratší než 20 ms, tiež sa použije čakanie počas pevného času,
+pretože cieľ sa považuje za lokálny alebo za transparentnou proxy.</p>
+<h4 id="tls_fragment_fallback_delay">tls_fragment_fallback_delay</h4>
+<p>Záložná hodnota použitá v prípade, že segmentácia TLS nedokáže automaticky určiť čas čakania.</p>
+<p>Predvolene sa používa <code>500ms</code>.</p>
+<h4 id="tls_record_fragment">tls_record_fragment</h4>
+<p>Fragmentuje TLS handshake do viacerých záznamov TLS na obídenie firewallov.</p>
+<h4 id="tls_spoof">tls_spoof</h4>
+<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Podporované iba v Linuxe, macOS a Windows a vyžaduje zvýšené oprávnenia.</p>
+</aside>
+<p>Vloží podvrhnutý TLS ClientHello s týmto SNI pred skutočný paket,
+aby zmiatol sprostredkovateľské prvky filtrujúce SNI, ktoré povoľujú určité názvy hostiteľov.</p>
+<p>Podrobnosti a požadované oprávnenia pozrite v odchádzajúcom TLS <a href="/sk/docs/configuration/shared/tls/#spoof"><code>spoof</code></a>.</p>
+<h4 id="tls_spoof_method">tls_spoof_method</h4>
+<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<p>Spôsob, akým skutočný server odmietne podvrhnutý segment. Úplnú tabuľku
+prijímaných hodnôt a poznámky k platformám pozrite v odchádzajúcom TLS
+<a href="/sk/docs/configuration/shared/tls/#spoof_method"><code>spoof_method</code></a>.</p>
+<h3 id="sniff">sniff</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;sniff&quot;,
+  &quot;sniffer&quot;: [],
+  &quot;timeout&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>sniff</code> vykonáva detekciu protokolu pri spojeniach.</p>
+<h4 id="sniffer">sniffer</h4>
+<p>Zapnuté detektory protokolu.</p>
+<p>Predvolene sú zapnuté všetky detektory.</p>
+<p>Dostupné hodnoty protokolov nájdete v <a href="/sk/docs/configuration/route/sniff/">Detekcii protokolu</a>.</p>
+<h4 id="timeout">timeout</h4>
+<p>Časový limit pre detekciu protokolu.</p>
+<p>Predvolene sa používa <code>300ms</code>.</p>
+<h3 id="resolve">resolve</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;resolve&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null
+}
+</code></pre>
+<p><code>resolve</code> preloží cieľ požiadavky z domény na IP adresy.</p>
+<h4 id="server">server</h4>
+<p>Určuje značku DNS servera, ktorý sa použije namiesto výberu prostredníctvom smerovania DNS.</p>
+<h4 id="strategy">strategy</h4>
+<p>Stratégia prekladu DNS, dostupné hodnoty sú: <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>.</p>
+<p>Predvolene sa použije <code>dns.strategy</code>.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>Vypne čítanie aj ukladanie do vyrovnávacej pamäte pre tento dopyt.</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<p>Vypne optimistické ukladanie DNS do vyrovnávacej pamäte pre tento dopyt.</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>Prepíše hodnotu TTL v odpovediach DNS.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<p>Prepíše časový limit DNS dopytu pre tento preklad.</p>
+<p>Prepíše <code>dns.timeout</code>.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>Predvolene pripojí ku každému dopytu doplnkový záznam OPT <code>edns0-subnet</code> so zadaným IP prefixom.</p>
+<p>Ak je hodnotou IP adresa namiesto prefixu, automaticky sa pripojí <code>/32</code> alebo <code>/128</code>.</p>
+<p>Prepíše <code>dns.client_subnet</code>.</p>
+14:["$","$L23",null,{"lang":"sk","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Akcia pravidla","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Akcia pravidla · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/sk/docs/configuration/route/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

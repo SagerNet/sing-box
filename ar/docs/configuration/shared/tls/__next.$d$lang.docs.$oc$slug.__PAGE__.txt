@@ -1,0 +1,629 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T7cb0,<aside data-type="info" data-title="التغييرات في sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#certificate_sha256">certificate_sha256</a></li>
+<li>➕ <a href="#client_certificate_sha256">client_certificate_sha256</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="التغييرات في sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#certificate_provider">certificate_provider</a></li>
+<li>➕ <a href="#handshake_timeout">handshake_timeout</a></li>
+<li>➕ <a href="#spoof">spoof</a></li>
+<li>➕ <a href="#spoof_method">spoof_method</a></li>
+<li>➕ <a href="#engine">engine</a></li>
+<li>⏳ <a href="#acme-fields">acme</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="التغييرات في sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#kernel_tx">kernel_tx</a></li>
+<li>➕ <a href="#kernel_rx">kernel_rx</a></li>
+<li>➕ <a href="#curve_preferences">curve_preferences</a></li>
+<li>➕ <a href="#certificate_public_key_sha256">certificate_public_key_sha256</a></li>
+<li>➕ <a href="#client_certificate">client_certificate</a></li>
+<li>➕ <a href="#client_certificate_path">client_certificate_path</a></li>
+<li>➕ <a href="#client_key">client_key</a></li>
+<li>➕ <a href="#client_key_path">client_key_path</a></li>
+<li>➕ <a href="#client_authentication">client_authentication</a></li>
+<li>➕ <a href="#client_certificate_public_key_sha256">client_certificate_public_key_sha256</a></li>
+<li>➕ <a href="#query_server_name">ech.query_server_name</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="التغييرات في sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#fragment">fragment</a></li>
+<li>➕ <a href="#fragment_fallback_delay">fragment_fallback_delay</a></li>
+<li>➕ <a href="#record_fragment">record_fragment</a></li>
+<li>⏳ <a href="#pq_signature_schemes_enabled">ech.pq_signature_schemes_enabled</a></li>
+<li>⏳ <a href="#dynamic_record_sizing_disabled">ech.dynamic_record_sizing_disabled</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="التغييرات في sing-box 1.10.0">
+<ul>
+<li>⚠️ <a href="#utls">utls</a></li>
+</ul>
+</aside>
+<h3 id="inbound">الوارد</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;client_authentication&quot;: &quot;&quot;,
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: [],
+  &quot;client_certificate_sha256&quot;: [],
+  &quot;client_certificate_public_key_sha256&quot;: [],
+  &quot;key&quot;: [],
+  &quot;key_path&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;certificate_provider&quot;: &quot;&quot;,
+
+  // مهمل
+
+  &quot;acme&quot;: {
+    &quot;domain&quot;: [],
+    &quot;data_directory&quot;: &quot;&quot;,
+    &quot;default_server_name&quot;: &quot;&quot;,
+    &quot;email&quot;: &quot;&quot;,
+    &quot;provider&quot;: &quot;&quot;,
+    &quot;disable_http_challenge&quot;: false,
+    &quot;disable_tls_alpn_challenge&quot;: false,
+    &quot;alternative_http_port&quot;: 0,
+    &quot;alternative_tls_port&quot;: 0,
+    &quot;external_account&quot;: {
+      &quot;key_id&quot;: &quot;&quot;,
+      &quot;mac_key&quot;: &quot;&quot;
+    },
+    &quot;dns01_challenge&quot;: {}
+  },
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;key&quot;: [],
+    &quot;key_path&quot;: &quot;&quot;,
+
+    // مهمل
+    
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;handshake&quot;: {
+      &quot;server&quot;: &quot;google.com&quot;,
+      &quot;server_port&quot;: 443,
+
+      ... // حقول الاتصال
+    },
+    &quot;private_key&quot;: &quot;UuMBgl7MXTPx9inmQp2UC7Jcnwc6XYbwDNebonM-FCc&quot;,
+    &quot;short_id&quot;: [
+      &quot;0123456789abcdef&quot;
+    ],
+    &quot;max_time_difference&quot;: &quot;1m&quot;
+  }
+}
+</code></pre>
+<h3 id="outbound">الصادر</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;engine&quot;: &quot;&quot;,
+  &quot;disable_sni&quot;: false,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;insecure&quot;: false,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: &quot;&quot;,
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;certificate_sha256&quot;: [],
+  &quot;certificate_public_key_sha256&quot;: [],
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;client_key&quot;: [],
+  &quot;client_key_path&quot;: &quot;&quot;,
+  &quot;fragment&quot;: false,
+  &quot;fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;record_fragment&quot;: false,
+  &quot;spoof&quot;: &quot;&quot;,
+  &quot;spoof_method&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;config&quot;: [],
+    &quot;config_path&quot;: &quot;&quot;,
+    &quot;query_server_name&quot;: &quot;&quot;,
+
+    // مهمل
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;utls&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;fingerprint&quot;: &quot;&quot;
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;public_key&quot;: &quot;jNXHt1yRo0vDuchQlIP6Z0ZvjT3KtzVI-T4E7RoLJS0&quot;,
+    &quot;short_id&quot;: &quot;0123456789abcdef&quot;
+  }
+}
+</code></pre>
+<p>قيم إصدار TLS:</p>
+<ul>
+<li><code>1.0</code></li>
+<li><code>1.1</code></li>
+<li><code>1.2</code></li>
+<li><code>1.3</code></li>
+</ul>
+<p>قيم مجموعات التشفير:</p>
+<ul>
+<li><code>TLS_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p>يمكنك حذف وسم مصفوفة JSON ‏[] عندما يحتوي المحتوى على عنصر واحد فقط</p>
+</aside>
+<h3 id="fields">الحقول</h3>
+<h4 id="enabled">enabled</h4>
+<p>تفعيل TLS.</p>
+<h4 id="engine">engine</h4>
+<aside data-type="info" data-title="منذ sing-box 1.14.0"></aside>
+<p><strong>عميل فقط</strong></p>
+<p>محرك TLS المراد استخدامه.</p>
+<p>القيم:</p>
+<ul>
+<li><code>go</code> (افتراضي)</li>
+<li><code>apple</code></li>
+<li><code>windows</code></li>
+</ul>
+<p>الحقول المدعومة:</p>
+<ul>
+<li><code>server_name</code></li>
+<li><code>insecure</code></li>
+<li><code>alpn</code></li>
+<li><code>min_version</code></li>
+<li><code>max_version</code></li>
+<li><code>certificate</code> / <code>certificate_path</code></li>
+<li><code>certificate_sha256</code></li>
+<li><code>certificate_public_key_sha256</code></li>
+<li><code>handshake_timeout</code></li>
+</ul>
+<p>الحقول غير المدعومة:</p>
+<ul>
+<li><code>disable_sni</code></li>
+<li><code>cipher_suites</code></li>
+<li><code>curve_preferences</code></li>
+<li><code>client_certificate</code> / <code>client_certificate_path</code> / <code>client_key</code> / <code>client_key_path</code></li>
+<li><code>fragment</code> / <code>record_fragment</code></li>
+<li><code>kernel_tx</code> / <code>kernel_rx</code></li>
+<li><code>ech</code></li>
+<li><code>utls</code></li>
+<li><code>reality</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p>يستخدم <code>windows</code> واجهة Schannel عبر SSPI. متاح فقط على Windows الإصدار 17763 أو الأحدث (Windows 10 الإصدار 1809 أو Windows Server 2019 أو أحدث).</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>يتم التفاوض على TLS 1.3 فقط على Windows 11 أو Windows Server 2022 والأحدث.</p>
+</aside>
+<p>نطاق الإصدارات الافتراضي هو من TLS 1.2 إلى TLS 1.3، بما يطابق محرك <code>go</code>.</p>
+<h4 id="disable_sni">disable_sni</h4>
+<p><strong>عميل فقط</strong></p>
+<p>عدم إرسال اسم الخادم في ClientHello.</p>
+<h4 id="server_name">server_name</h4>
+<p>يُستخدم للتحقق من اسم المضيف في الشهادات المُرجَعة ما لم يتم تفعيل <code>insecure</code>.</p>
+<p>كما يُضمَّن في مصافحة العميل لدعم الاستضافة الافتراضية ما لم يكن عنوان IP.</p>
+<h4 id="insecure">insecure</h4>
+<p><strong>عميل فقط</strong></p>
+<p>يقبل أي شهادة خادم.</p>
+<h4 id="alpn">alpn</h4>
+<p>قائمة بروتوكولات طبقة التطبيق المدعومة، مرتّبة حسب الأفضلية.</p>
+<p>إذا كان كلا الطرفين يدعمان ALPN، فسيكون البروتوكول المحدَّد واحدًا من هذه القائمة، وسيفشل الاتصال إذا لم يوجد
+بروتوكول مدعوم بشكل متبادل.</p>
+<p>راجع <a href="https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation">Application-Layer Protocol Negotiation</a>.</p>
+<h4 id="min_version">min_version</h4>
+<p>الحد الأدنى المقبول لإصدار TLS.</p>
+<p>يُستخدم TLS 1.2 افتراضيًا.</p>
+<h4 id="max_version">max_version</h4>
+<p>الحد الأقصى المقبول لإصدار TLS.</p>
+<p>افتراضيًا، الحد الأقصى للإصدار هو حاليًا TLS 1.3.</p>
+<h4 id="cipher_suites">cipher_suites</h4>
+<p>قائمة مجموعات التشفير المفعَّلة لإصدارات TLS 1.0–1.2. يتم تجاهل ترتيب القائمة.
+يُرجى ملاحظة أن مجموعات تشفير TLS 1.3 غير قابلة للتهيئة.</p>
+<p>إذا كانت فارغة، تُستخدم قائمة افتراضية آمنة. قد تتغير مجموعات التشفير الافتراضية بمرور الوقت.</p>
+<h4 id="curve_preferences">curve_preferences</h4>
+<p>مجموعة آليات تبادل المفاتيح المدعومة. يتم تجاهل ترتيب القائمة، وتُختار آليات تبادل المفاتيح
+من هذه القائمة وفق ترتيب تفضيل داخلي في Golang.</p>
+<p>القيم المتاحة، وهي أيضًا القائمة الافتراضية:</p>
+<ul>
+<li><code>P256</code></li>
+<li><code>P384</code></li>
+<li><code>P521</code></li>
+<li><code>X25519</code></li>
+<li><code>X25519MLKEM768</code></li>
+</ul>
+<h4 id="certificate">certificate</h4>
+<p>مصفوفة أسطر سلسلة شهادات الخادم بتنسيق PEM.</p>
+<h4 id="certificate_path">certificate_path</h4>
+<aside data-type="info" data-title="">
+<p>تُعاد القراءة تلقائيًا عند تعديل الملف.</p>
+</aside>
+<p>مسار سلسلة شهادات الخادم بتنسيق PEM.</p>
+<h4 id="certificate_sha256">certificate_sha256</h4>
+<aside data-type="info" data-title="منذ sing-box 1.15.0"></aside>
+<p><strong>عميل فقط</strong></p>
+<p>قائمة بصمات SHA-256 لشهادات الخادم بتنسيق base64.</p>
+<p>تُحسب البصمة على كامل الشهادة المرمَّزة بتنسيق DER. استخدم <code>certificate_public_key_sha256</code> لتثبيت المفتاح العام فقط.</p>
+<p>لتوليد بصمة SHA-256 لشهادة، استخدم الأوامر التالية:</p>
+<pre><code class="language-bash"># لملف شهادة
+openssl x509 -in certificate.pem -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# لشهادة من خادم بعيد
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="certificate_public_key_sha256">certificate_public_key_sha256</h4>
+<p><strong>عميل فقط</strong></p>
+<p>قائمة بصمات SHA-256 للمفاتيح العامة لشهادات الخادم بتنسيق base64.</p>
+<p>لتوليد بصمة SHA-256 للمفتاح العام لشهادة، استخدم الأوامر التالية:</p>
+<pre><code class="language-bash"># لملف شهادة
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# لشهادة من خادم بعيد
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="client_certificate">client_certificate</h4>
+<p><strong>عميل فقط</strong></p>
+<p>مصفوفة أسطر سلسلة شهادات العميل بتنسيق PEM.</p>
+<h4 id="client_certificate_path">client_certificate_path</h4>
+<p><strong>عميل فقط</strong></p>
+<p>مسار سلسلة شهادات العميل بتنسيق PEM.</p>
+<h4 id="client_key">client_key</h4>
+<p><strong>عميل فقط</strong></p>
+<p>مصفوفة أسطر المفتاح الخاص للعميل بتنسيق PEM.</p>
+<h4 id="client_key_path">client_key_path</h4>
+<p><strong>عميل فقط</strong></p>
+<p>مسار المفتاح الخاص للعميل بتنسيق PEM.</p>
+<h4 id="key">key</h4>
+<p><strong>خادم فقط</strong></p>
+<p>مصفوفة أسطر المفتاح الخاص للخادم بتنسيق PEM.</p>
+<h4 id="key_path">key_path</h4>
+<p><strong>خادم فقط</strong></p>
+<aside data-type="info" data-title="">
+<p>تُعاد القراءة تلقائيًا عند تعديل الملف.</p>
+</aside>
+<p>مسار المفتاح الخاص للخادم بتنسيق PEM.</p>
+<h4 id="client_authentication">client_authentication</h4>
+<p><strong>خادم فقط</strong></p>
+<p>نوع مصادقة العميل المراد استخدامه.</p>
+<p>القيم المتاحة:</p>
+<ul>
+<li><code>no</code> (افتراضي)</li>
+<li><code>request</code></li>
+<li><code>require-any</code></li>
+<li><code>verify-if-given</code></li>
+<li><code>require-and-verify</code></li>
+</ul>
+<p>يلزم تعيين واحد من <code>client_certificate</code> أو <code>client_certificate_path</code> أو <code>client_certificate_sha256</code> أو <code>client_certificate_public_key_sha256</code>
+إذا كان هذا الخيار مضبوطًا على <code>verify-if-given</code> أو <code>require-and-verify</code>.</p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p><strong>خادم فقط</strong></p>
+<p>مصفوفة أسطر سلسلة شهادات العميل بتنسيق PEM.</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p><strong>خادم فقط</strong></p>
+<aside data-type="info" data-title="">
+<p>تُعاد القراءة تلقائيًا عند تعديل الملف.</p>
+</aside>
+<p>قائمة مسارات سلسلة شهادات العميل بتنسيق PEM.</p>
+<h4 id="client_certificate_sha256">client_certificate_sha256</h4>
+<aside data-type="info" data-title="منذ sing-box 1.15.0"></aside>
+<p><strong>خادم فقط</strong></p>
+<p>قائمة بصمات SHA-256 لشهادات العميل بتنسيق base64.</p>
+<p>تُحسب البصمة على كامل الشهادة المرمَّزة بتنسيق DER، راجع <a href="#certificate_sha256">certificate_sha256</a>.</p>
+<h4 id="client_certificate_public_key_sha256">client_certificate_public_key_sha256</h4>
+<p><strong>خادم فقط</strong></p>
+<p>قائمة بصمات SHA-256 للمفاتيح العامة لشهادات العميل بتنسيق base64.</p>
+<p>لتوليد بصمة SHA-256 للمفتاح العام لشهادة، استخدم الأوامر التالية:</p>
+<pre><code class="language-bash"># لملف شهادة
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# لشهادة من خادم بعيد
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="kernel_tx">kernel_tx</h4>
+<aside data-type="info" data-title="">
+<p>مدعوم فقط على Linux 5.1+؛ يُفضَّل استخدام نواة أحدث إن أمكن.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>يدعم TLS 1.3 فقط.</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>قد يحسّن kTLS TX الأداء فقط عندما تكون <code>splice(2)</code> متاحة (يجب أن يكون كلا الطرفين TCP أو TLS دون بروتوكولات إضافية بعد المصافحة)؛ وإلا فسيؤدي حتمًا إلى تراجع الأداء.</p>
+</aside>
+<p>تفعيل دعم إرسال TLS في النواة (kernel TLS TX).</p>
+<h4 id="kernel_rx">kernel_rx</h4>
+<aside data-type="info" data-title="">
+<p>مدعوم فقط على Linux 5.1+؛ يُفضَّل استخدام نواة أحدث إن أمكن.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>يدعم TLS 1.3 فقط.</p>
+</aside>
+<aside data-type="error" data-title="">
+<p>سيؤدي kTLS RX حتمًا إلى تراجع الأداء حتى عند استخدام <code>splice(2)</code>، لذا لا يُوصى بتفعيله.</p>
+</aside>
+<p>تفعيل دعم استقبال TLS في النواة (kernel TLS RX).</p>
+<h4 id="handshake_timeout">handshake_timeout</h4>
+<aside data-type="info" data-title="منذ sing-box 1.14.0"></aside>
+<p>مهلة مصافحة TLS، بتنسيق Duration في golang.</p>
+<p>تُستخدم <code>15s</code> افتراضيًا.</p>
+<h4 id="certificate_provider">certificate_provider</h4>
+<aside data-type="info" data-title="منذ sing-box 1.14.0"></aside>
+<p><strong>خادم فقط</strong></p>
+<p>سلسلة نصية أو كائن.</p>
+<p>عندما تكون سلسلة نصية، تمثّل وسم <a href="/ar/docs/configuration/shared/certificate-provider/">موفّر شهادات</a> مشترك.</p>
+<p>عندما تكون كائنًا، تمثّل موفّر شهادات مضمَّنًا. راجع <a href="/ar/docs/configuration/shared/certificate-provider/">موفّر شهادات</a> للاطلاع على الأنواع والحقول المتاحة.</p>
+<h2 id="custom-tls-support">دعم TLS المخصص</h2>
+<aside data-type="info" data-title="دعم QUIC">
+<p>يدعم QUIC ميزة ECH فقط.</p>
+</aside>
+<h4 id="utls">utls</h4>
+<p><strong>عميل فقط</strong></p>
+<aside data-type="error" data-title="غير موصى به">
+<p>اكتشف الباحثون ثغرات متكررة في البصمة الرقمية (fingerprinting) في مكتبة uTLS.</p>
+<p>‏uTLS هي مكتبة Go تحاول محاكاة بصمات TLS للمتصفحات عبر نسخ
+بنية ClientHello. إلا أن المتصفحات تستخدم مكدسات TLS مختلفة تمامًا
+(يستخدم Chrome مكتبة BoringSSL ويستخدم Firefox مكتبة NSS) ذات سلوكيات تنفيذ مميزة
+لا يمكن تقليدها بمجرد نسخ تنسيق المصافحة، مما يجعل اكتشافها ممكنًا.
+علاوة على ذلك، تفتقر المكتبة إلى الصيانة النشطة وتعاني من ضعف جودة الشيفرة،
+مما يجعلها غير مناسبة لتجاوز الرقابة.</p>
+<p>لمقاومة بصمة TLS، استخدم <a href="/ar/docs/configuration/inbound/naive/">NaiveProxy</a> بدلًا من ذلك.</p>
+</aside>
+<p>‏uTLS هي تفريعة من &quot;crypto/tls&quot; توفر مقاومة ضد استخلاص بصمة ClientHello.</p>
+<p>قيم البصمات المتاحة:</p>
+<aside data-type="warn" data-title="أُزيل منذ sing-box 1.10.0">
+<p>أُزيلت بعض بصمات chrome القديمة وستعود تلقائيًا إلى chrome:</p>
+<ul>
+<li>❌ chrome_psk</li>
+<li>❌ chrome_psk_shuffle</li>
+<li>❌ chrome_padding_psk_shuffle</li>
+<li>❌ chrome_pq</li>
+<li>❌ chrome_pq_psk</li>
+</ul>
+</aside>
+<ul>
+<li>chrome</li>
+<li>firefox</li>
+<li>edge</li>
+<li>safari</li>
+<li>360</li>
+<li>qq</li>
+<li>ios</li>
+<li>android</li>
+<li>random</li>
+<li>randomized</li>
+</ul>
+<p>تُستخدم بصمة Chrome إذا كان فارغًا.</p>
+<h3 id="ech-fields">حقول ECH</h3>
+<p>‏ECH (تشفير Client Hello — Encrypted Client Hello) هي إضافة لبروتوكول TLS تتيح للعميل تشفير الجزء الأول من رسالة ClientHello
+الخاصة به.</p>
+<p>يمكن توليد مفتاح وإعدادات ECH باستخدام <code>sing-box generate ech-keypair</code>.</p>
+<h4 id="pq_signature_schemes_enabled">pq_signature_schemes_enabled</h4>
+<aside data-type="error" data-title="مُهمَل في sing-box 1.12.0">
+<p>أُهمِل <code>pq_signature_schemes_enabled</code> في sing-box 1.12.0 وأُزيل في sing-box 1.13.0.</p>
+</aside>
+<p>تفعيل دعم مخططات توقيع شهادات الأقران المقاومة للحوسبة الكمية (post-quantum).</p>
+<h4 id="dynamic_record_sizing_disabled">dynamic_record_sizing_disabled</h4>
+<aside data-type="error" data-title="مُهمَل في sing-box 1.12.0">
+<p>أُهمِل <code>dynamic_record_sizing_disabled</code> في sing-box 1.12.0 وأُزيل في sing-box 1.13.0.</p>
+</aside>
+<p>يعطّل التحجيم التكيّفي لسجلات TLS.</p>
+<p>عند القيمة true، يُستخدم دائمًا أكبر حجم ممكن لسجل TLS.<br />
+عند القيمة false، قد يُعدَّل حجم سجلات TLS في محاولة لتحسين زمن الاستجابة.</p>
+<h4 id="key-1">key</h4>
+<p><strong>خادم فقط</strong></p>
+<p>مصفوفة أسطر مفتاح ECH بتنسيق PEM.</p>
+<h4 id="key_path-1">key_path</h4>
+<p><strong>خادم فقط</strong></p>
+<aside data-type="info" data-title="">
+<p>تُعاد القراءة تلقائيًا عند تعديل الملف.</p>
+</aside>
+<p>مسار مفتاح ECH بتنسيق PEM.</p>
+<h4 id="config">config</h4>
+<p><strong>عميل فقط</strong></p>
+<p>مصفوفة أسطر إعدادات ECH بتنسيق PEM.</p>
+<p>إذا كان فارغًا، ستُجرى محاولة التحميل من DNS.</p>
+<h4 id="config_path">config_path</h4>
+<p><strong>عميل فقط</strong></p>
+<p>مسار إعدادات ECH بتنسيق PEM.</p>
+<p>إذا كان فارغًا، ستُجرى محاولة التحميل من DNS.</p>
+<h4 id="query_server_name">query_server_name</h4>
+<p><strong>عميل فقط</strong></p>
+<p>يستبدل اسم النطاق المستخدم لاستعلامات سجل HTTPS الخاصة بـ ECH.</p>
+<p>إذا كان فارغًا، يُستخدم <code>server_name</code> للاستعلامات.</p>
+<h4 id="fragment">fragment</h4>
+<p><strong>عميل فقط</strong></p>
+<p>تجزئة مصافحات TLS لتجاوز جدران الحماية.</p>
+<p>صُمِّمت هذه الميزة لتجاوز جدران الحماية البسيطة المعتمدة على <strong>مطابقة الحزم النصية الواضحة</strong>،
+ويجب عدم استخدامها لتجاوز الرقابة الحقيقية.</p>
+<p>نظرًا لانخفاض الأداء، يُرجى تجربة <code>record_fragment</code> أولًا، وتطبيقه فقط على أسماء الخوادم المعروف أنها محجوبة.</p>
+<p>على Linux ومنصات Apple وWindows (يتطلب صلاحيات المسؤول)،
+يمكن اكتشاف وقت الانتظار تلقائيًا. وخلاف ذلك، يعود النظام إلى
+الانتظار لمدة ثابتة يحددها <code>fragment_fallback_delay</code>.</p>
+<p>بالإضافة إلى ذلك، إذا كان وقت الانتظار الفعلي أقل من 20ms، فسيعود أيضًا إلى الانتظار لمدة ثابتة،
+لأن الوجهة تُعدّ محلية أو خلف وكيل شفاف.</p>
+<h4 id="fragment_fallback_delay">fragment_fallback_delay</h4>
+<p><strong>عميل فقط</strong></p>
+<p>القيمة الاحتياطية المستخدمة عندما لا تتمكن تجزئة TLS من تحديد وقت الانتظار تلقائيًا.</p>
+<p>تُستخدم <code>500ms</code> افتراضيًا.</p>
+<h4 id="record_fragment">record_fragment</h4>
+<p><strong>عميل فقط</strong></p>
+<p>تجزئة مصافحة TLS إلى عدة سجلات TLS لتجاوز جدران الحماية.</p>
+<h4 id="spoof">spoof</h4>
+<aside data-type="info" data-title="منذ sing-box 1.14.0"></aside>
+<p><strong>عميل فقط</strong></p>
+<aside data-type="info" data-title="">
+<p>مدعوم فقط على Linux وmacOS وWindows، ويتطلب صلاحيات مرتفعة.</p>
+</aside>
+<p>حقن حزمة TLS ClientHello مزوّرة تحمل SNI مدرجًا في القائمة البيضاء قبل الحزمة الحقيقية،
+لخداع الأجهزة الوسيطة التي تصفّي SNI وتسمح بأسماء مضيفين محددة.</p>
+<p>يتطلب <code>CAP_NET_RAW</code> و<code>CAP_NET_ADMIN</code> على Linux، وصلاحيات root على macOS،
+وصلاحيات Administrator على Windows. نظام Windows على ARM64 غير مدعوم.</p>
+<h4 id="spoof_method">spoof_method</h4>
+<aside data-type="info" data-title="منذ sing-box 1.14.0"></aside>
+<p><strong>عميل فقط</strong></p>
+<p>كيفية رفض المقطع المزوّر من قِبل الخادم الحقيقي.</p>
+<table>
+<thead>
+<tr><th>القيمة</th><th>السلوك</th></tr>
+</thead>
+<tbody>
+<tr><td><code>wrong-sequence</code> (افتراضي)</td><td>يُوضع رقم تسلسل TCP للمقطع المزوّر قبل نافذة الاستقبال لدى الخادم.</td></tr>
+<tr><td><code>wrong-checksum</code></td><td>يكون المجموع الاختباري (checksum) لبروتوكول TCP في المقطع المزوّر غير صالح عمدًا.</td></tr>
+<tr><td><code>wrong-ack</code></td><td>يُوضع رقم إقرار TCP للمقطع المزوّر قبل نافذة الإرسال لدى الخادم.</td></tr>
+<tr><td><code>wrong-md5</code></td><td>يحمل المقطع المزوّر خيار توقيع TCP-MD5.</td></tr>
+<tr><td><code>wrong-timestamp</code></td><td>يحمل المقطع المزوّر طابعًا زمنيًا قديمًا لـ TCP. على Linux/Windows فقط؛ غير مدعوم على macOS.</td></tr>
+</tbody>
+</table>
+<h3 id="acme-fields">حقول ACME</h3>
+<aside data-type="error" data-title="مُهمَل في sing-box 1.14.0">
+<p>خيارات ACME المضمَّنة مُهمَلة في sing-box 1.14.0 وستُزال في sing-box 1.16.0؛ راجع <a href="/ar/docs/migration/#migrate-inline-acme-to-certificate-provider">الترحيل</a>.</p>
+</aside>
+<h4 id="domain">domain</h4>
+<p>قائمة النطاقات.</p>
+<p>سيُعطَّل ACME إذا كانت فارغة.</p>
+<h4 id="data_directory">data_directory</h4>
+<p>الدليل لتخزين بيانات ACME.</p>
+<p>يُستخدم <code>$XDG_DATA_HOME/certmagic|$HOME/.local/share/certmagic</code> إذا كان فارغًا.</p>
+<h4 id="default_server_name">default_server_name</h4>
+<p>اسم الخادم المستخدم عند اختيار شهادة إذا كان حقل ServerName في ClientHello فارغًا.</p>
+<h4 id="email">email</h4>
+<p>عنوان البريد الإلكتروني المستخدم عند إنشاء حساب خادم ACME أو تحديد حساب قائم.</p>
+<h4 id="provider">provider</h4>
+<p>موفّر ACME CA المراد استخدامه.</p>
+<table>
+<thead>
+<tr><th>القيمة</th><th>الموفّر</th></tr>
+</thead>
+<tbody>
+<tr><td><code>letsencrypt (افتراضي)</code></td><td>Let's Encrypt</td></tr>
+<tr><td><code>zerossl</code></td><td>ZeroSSL</td></tr>
+<tr><td><code>https://...</code></td><td>مخصص</td></tr>
+</tbody>
+</table>
+<h4 id="disable_http_challenge">disable_http_challenge</h4>
+<p>تعطيل جميع تحديات HTTP.</p>
+<h4 id="disable_tls_alpn_challenge">disable_tls_alpn_challenge</h4>
+<p>تعطيل جميع تحديات TLS-ALPN.</p>
+<h4 id="alternative_http_port">alternative_http_port</h4>
+<p>المنفذ البديل المستخدم لتحدي ACME HTTP؛ إذا لم يكن فارغًا، فسيُستخدم هذا المنفذ بدلًا من 80 لتشغيل
+مستمع لتحدي HTTP.</p>
+<h4 id="alternative_tls_port">alternative_tls_port</h4>
+<p>المنفذ البديل المستخدم لتحدي ACME TLS-ALPN؛ يجب على النظام إعادة توجيه المنفذ 443 إلى هذا المنفذ لنجاح التحدي.</p>
+<h4 id="external_account">external_account</h4>
+<p>يحتوي EAB (ربط الحساب الخارجي — External Account Binding) على المعلومات اللازمة لربط أو تعيين حساب ACME بحساب آخر معروف
+لدى CA.</p>
+<p>تُستخدم عمليات ربط الحسابات الخارجية لربط حساب ACME بحساب قائم في نظام غير ACME، مثل
+قاعدة بيانات عملاء CA.</p>
+<p>لتمكين ربط حساب ACME، يحتاج CA المشغِّل لخادم ACME إلى تزويد عميل ACME بمفتاح MAC و
+معرّف مفتاح، باستخدام آلية خارج ACME. §7.3.4</p>
+<h4 id="external_accountkey_id">external_account.key_id</h4>
+<p>معرّف المفتاح.</p>
+<h4 id="external_accountmac_key">external_account.mac_key</h4>
+<p>مفتاح MAC.</p>
+<h4 id="dns01_challenge">dns01_challenge</h4>
+<p>حقل تحدي ACME DNS01. في حال تهيئته، ستُعطَّل طرق التحدي الأخرى.</p>
+<p>راجع <a href="/ar/docs/configuration/shared/dns01_challenge/">حقول تحدي DNS01</a> للتفاصيل.</p>
+<h3 id="reality-fields">حقول Reality</h3>
+<h4 id="handshake">handshake</h4>
+<p><strong>خادم فقط</strong></p>
+<p><strong>مطلوب</strong></p>
+<p>عنوان خادم المصافحة و<a href="/ar/docs/configuration/shared/dial/">حقول الاتصال</a>.</p>
+<h4 id="private_key">private_key</h4>
+<p><strong>خادم فقط</strong></p>
+<p><strong>مطلوب</strong></p>
+<p>المفتاح الخاص، يُولَّد عبر <code>sing-box generate reality-keypair</code>.</p>
+<h4 id="public_key">public_key</h4>
+<p><strong>عميل فقط</strong></p>
+<p><strong>مطلوب</strong></p>
+<p>المفتاح العام، يُولَّد عبر <code>sing-box generate reality-keypair</code>.</p>
+<h4 id="short_id">short_id</h4>
+<p><strong>مطلوب</strong></p>
+<p>سلسلة ست عشرية تتكون من صفر إلى ثمانية أرقام.</p>
+<h4 id="max_time_difference">max_time_difference</h4>
+<p><strong>خادم فقط</strong></p>
+<p>الحد الأقصى لفارق الوقت بين الخادم والعميل.</p>
+<p>يُعطَّل الفحص إذا كان فارغًا.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ar","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"TLS","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/tls","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ar","slug":["configuration","shared","tls"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ar","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ar","dir":"rtl","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"TLS · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ar/docs/configuration/shared/tls/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

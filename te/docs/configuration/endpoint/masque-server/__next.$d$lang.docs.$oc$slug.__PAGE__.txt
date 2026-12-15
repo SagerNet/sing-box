@@ -1,0 +1,126 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1b57,<aside data-type="info" data-title="sing-box 1.15.0 నుండి"></aside>
+<p><code>masque-server</code> ఎండ్‌పాయింట్ అనేది HTTP ద్వారా IP ప్రాక్సింగ్ చేసే (<a href="https://datatracker.ietf.org/doc/html/rfc9484">RFC 9484</a>, CONNECT-IP) సర్వర్.</p>
+<h2 id="structure">నిర్మాణం</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;masque-server&quot;,
+  &quot;tag&quot;: &quot;masque-server&quot;,
+
+  ... // లిజెన్ ఫీల్డ్‌లు
+
+  &quot;version&quot;: [],
+  &quot;users&quot;: [
+    {
+      &quot;username&quot;: &quot;&quot;,
+      &quot;password&quot;: &quot;&quot;,
+      &quot;address&quot;: []
+    }
+  ],
+  &quot;tls&quot;: {},
+  &quot;path&quot;: &quot;&quot;,
+  &quot;address&quot;: [],
+  &quot;advertise_routes&quot;: [],
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1280,
+
+  ... // HTTP2 ఫీల్డ్‌లు / QUIC ఫీల్డ్‌లు
+  ... // UDP NAT ఫీల్డ్‌లు
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>ఒకే అంశం ఉంటే, JSON అర్రేలోని చదరపు బ్రాకెట్లను <code>[]</code> వదిలివేయవచ్చు.</p>
+</aside>
+<h2 id="listen-fields">లిజెన్ ఫీల్డ్‌లు</h2>
+<p>వివరాల కోసం <a href="/te/docs/configuration/shared/listen/">లిజెన్ ఫీల్డ్‌లు</a> చూడండి. <code>udp_timeout</code> కింద ఉన్న <a href="#udp-nat-fields">UDP NAT ఫీల్డ్‌లు</a> లో భాగం.</p>
+<h2 id="fields">ఫీల్డ్‌లు</h2>
+<h3 id="version">version</h3>
+<p>అందించడానికి HTTP వెర్షన్‌ల జాబితా.</p>
+<p>అందుబాటులో ఉన్న విలువలు: <code>1</code>, <code>2</code>, <code>3</code>.</p>
+<p>డిఫాల్ట్‌గా అన్ని వెర్షన్‌లు ఉపయోగించబడతాయి.</p>
+<p><code>3</code> కోసం TLS అవసరం.</p>
+<h3 id="users">users</h3>
+<p><code>Authorization</code> హెడర్ ద్వారా ధృవీకరించబడే HTTP వినియోగదారులు.</p>
+<p>ఖాళీగా ఉంటే ప్రమాణీకరణ అవసరం లేదు.</p>
+<h3 id="usersaddress">users.address</h3>
+<p>వినియోగదారు కోసం రిజర్వ్ చేసిన, <a href="#address">address</a> పరిధిలోని IP ప్రిఫిక్స్‌ల జాబితా.</p>
+<h3 id="tls">tls</h3>
+<p>TLS కాన్ఫిగరేషన్, <a href="/te/docs/configuration/shared/tls/#inbound">TLS</a> చూడండి.</p>
+<p>IP ప్రాక్సింగ్ తప్పనిసరిగా TLS లేదా QUIC ద్వారా మాత్రమే నిర్వహించబడాలి. TLS ను ముగించే HTTP ఇంటర్మీడియరీ వెనుక సర్వర్ ఉంచినప్పుడు మాత్రమే దీనిని నిలిపివేయండి.</p>
+<h3 id="path">path</h3>
+<p>IP ప్రాక్సింగ్ రిసోర్స్ యొక్క URI టెంప్లేట్ పాత్; <code>target</code> మరియు <code>ipproto</code> వేరియబుల్‌లను కలిగి ఉండవచ్చు.</p>
+<p>డిఫాల్ట్‌గా <code>/.well-known/masque/ip/{target}/{ipproto}/</code> ఉపయోగించబడుతుంది.</p>
+<h3 id="address">address</h3>
+<p><strong>అవసరం</strong></p>
+<p>టన్నెల్ నెట్‌వర్క్ యొక్క IP ప్రిఫిక్స్‌ల జాబితా, ప్రతి IP వెర్షన్‌కు గరిష్ఠంగా ఒకటి.</p>
+<p>ప్రిఫిక్స్ అడ్రస్ సర్వర్ ద్వారా ఉపయోగించబడుతుంది, ప్రిఫిక్స్‌లోని ఇతర అడ్రస్‌లు క్లయెంట్‌లకు కేటాయించబడతాయి.</p>
+<h3 id="advertise_routes">advertise_routes</h3>
+<p>టన్నెల్ నెట్‌వర్క్‌తో పాటు క్లయెంట్‌లకు ప్రకటించడానికి IP ప్రిఫిక్స్‌ల జాబితా.</p>
+<p>ఇతర గమ్యస్థానాలకు క్లయెంట్‌ల నుండి వచ్చే ట్రాఫిక్ తిరస్కరించబడుతుంది.</p>
+<p>డిఫాల్ట్‌గా అన్ని అడ్రస్‌లు ప్రకటించబడతాయి.</p>
+<h3 id="system">system</h3>
+<p>సిస్టమ్ ఇంటర్‌ఫేస్ ఉపయోగించండి.</p>
+<p>ప్రత్యేక అనుమతులు అవసరం మరియు ఇప్పటికే ఉన్న సిస్టమ్ ఇంటర్‌ఫేస్‌లతో విభేదించకూడదు.</p>
+<p>నిలిపివేస్తే, sing-box అంతర్గత నెట్‌వర్క్ స్టాక్‌ను ఉపయోగిస్తుంది.</p>
+<h3 id="name">name</h3>
+<p>సిస్టమ్ ఇంటర్‌ఫేస్ కోసం కస్టమ్ ఇంటర్‌ఫేస్ పేరు.</p>
+<p>డిఫాల్ట్‌గా స్వయంచాలకంగా రూపొందించబడిన <code>masque</code> ఇంటర్‌ఫేస్ పేరు ఉపయోగించబడుతుంది.</p>
+<h3 id="mtu">mtu</h3>
+<p>టన్నెల్ MTU.</p>
+<p>డిఫాల్ట్‌గా <code>1280</code> ఉపయోగించబడుతుంది.</p>
+<h2 id="http2-fields">HTTP2 ఫీల్డ్‌లు</h2>
+<p><code>version</code> లో <code>2</code> ఉన్నప్పుడు.</p>
+<p>వివరాల కోసం <a href="/te/docs/configuration/shared/http2/">HTTP2 ఫీల్డ్‌లు</a> చూడండి.</p>
+<h2 id="quic-fields">QUIC ఫీల్డ్‌లు</h2>
+<p><code>version</code> లో <code>3</code> (డిఫాల్ట్) ఉన్నప్పుడు, <a href="#http2-fields">HTTP2 ఫీల్డ్‌లు</a> స్థానంలో QUIC ఫీల్డ్‌లు ఉపయోగించబడతాయి.</p>
+<p>వివరాల కోసం <a href="/te/docs/configuration/shared/quic/">QUIC ఫీల్డ్‌లు</a> చూడండి.</p>
+<h2 id="udp-nat-fields">UDP NAT ఫీల్డ్‌లు</h2>
+<p>వివరాల కోసం <a href="/te/docs/configuration/shared/udp-nat/">UDP NAT ఫీల్డ్‌లు</a> చూడండి.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"te","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"MASQUE సర్వర్","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/masque-server","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"te","slug":["configuration","endpoint","masque-server"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"te","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"te","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"MASQUE సర్వర్ · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/te/docs/configuration/endpoint/masque-server/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

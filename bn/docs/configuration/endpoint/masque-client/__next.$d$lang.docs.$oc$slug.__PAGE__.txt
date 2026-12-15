@@ -1,0 +1,153 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T233b,<aside data-type="info" data-title="sing-box 1.15.0 থেকে"></aside>
+<p><code>masque-client</code> এন্ডপয়েন্ট হলো HTTP-এর ওপর IP প্রক্সি (<a href="https://datatracker.ietf.org/doc/html/rfc9484">RFC 9484</a>, CONNECT-IP) ক্লায়েন্ট।</p>
+<h2 id="structure">গঠন</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;masque-client&quot;,
+  &quot;tag&quot;: &quot;masque-client&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 443,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;protocol&quot;: &quot;connect-ip&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;version&quot;: 0,
+  &quot;disable_version_fallback&quot;: false,
+  &quot;http2_connect_mode&quot;: &quot;extended&quot;,
+  &quot;capsule_include_context_id&quot;: true,
+  &quot;tls&quot;: {},
+  &quot;address&quot;: [],
+  &quot;advertise_routes&quot;: [],
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1280,
+  &quot;on_demand&quot;: false,
+
+  ... // HTTP2 ফিল্ড / QUIC ফিল্ড
+  ... // UDP NAT ফিল্ড
+  ... // ডায়াল ফিল্ড
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>বিষয়বস্তুতে শুধুমাত্র একটি আইটেম থাকলে আপনি JSON অ্যারে <code>[]</code> ট্যাগ উপেক্ষা করতে পারেন।</p>
+</aside>
+<h2 id="fields">ফিল্ড</h2>
+<h3 id="server">server</h3>
+<p><strong>আবশ্যক</strong></p>
+<p>সার্ভারের অ্যাড্রেস।</p>
+<h3 id="server_port">server_port</h3>
+<p><strong>আবশ্যক</strong></p>
+<p>সার্ভারের পোর্ট।</p>
+<h3 id="username">username</h3>
+<p>বেসিক অথরাইজেশন ইউজারনেম।</p>
+<h3 id="password">password</h3>
+<p>বেসিক অথরাইজেশন পাসওয়ার্ড।</p>
+<h3 id="protocol">protocol</h3>
+<p>HTTP/1.1 <code>Upgrade</code> হেডারে অথবা HTTP/2 ও HTTP/3 Extended CONNECT <code>:protocol</code> সিউডো-হেডারে পাঠানো প্রোটোকল টোকেন।</p>
+<p>ডিফল্ট মান <code>connect-ip</code>।</p>
+<h3 id="path">path</h3>
+<p>IP প্রক্সি রিসোর্সের URI টেমপ্লেট পাথ; এতে <code>target</code> ও <code>ipproto</code> ভেরিয়েবল থাকতে পারে।</p>
+<p>ডিফল্টভাবে <code>/.well-known/masque/ip/{target}/{ipproto}/</code> ব্যবহৃত হয়।</p>
+<h3 id="headers">headers</h3>
+<p>HTTP রিকোয়েস্টের অতিরিক্ত হেডার।</p>
+<h3 id="version">version</h3>
+<p>HTTP সংস্করণ।</p>
+<p>উপলব্ধ মান: <code>1</code>, <code>2</code>, <code>3</code>।</p>
+<p>ডিফল্টভাবে <code>3</code> ব্যবহৃত হয়।</p>
+<p><code>2</code> হলে <a href="#quic-fields">QUIC ফিল্ড</a>-এর পরিবর্তে <a href="#http2-fields">HTTP2 ফিল্ড</a> ব্যবহৃত হয়।</p>
+<h3 id="disable_version_fallback">disable_version_fallback</h3>
+<p>নিম্নতর HTTP সংস্করণে স্বয়ংক্রিয় ফলব্যাক বন্ধ করে।</p>
+<h3 id="http2_connect_mode">http2_connect_mode</h3>
+<p>HTTP/3 থেকে ফলব্যাকসহ HTTP/2-এর জন্য CONNECT রিকোয়েস্ট ফরম্যাট নির্বাচন করে।</p>
+<ul>
+<li><code>extended</code> (ডিফল্ট) <a href="#protocol">protocol</a> ও <a href="#path">path</a>-সহ Extended CONNECT ব্যবহার করে।</li>
+<li><code>plain</code> হোস্ট ও পোর্টে সাধারণ CONNECT রিকোয়েস্ট পাঠায়। এটি <code>:protocol</code>, <code>:scheme</code> ও <code>:path</code> বাদ দেয় এবং <code>Capsule-Protocol</code> হেডার যোগ করে না।
+সার্ভারের প্রয়োজনীয় যেকোনো হেডারের জন্য <a href="#headers">headers</a> ব্যবহার করুন।</li>
+</ul>
+<h3 id="capsule_include_context_id">capsule_include_context_id</h3>
+<p>DATAGRAM ক্যাপসুলে প্রতিটি IP প্যাকেটের আগে Context ID 0 অন্তর্ভুক্ত করে। ডিফল্টভাবে চালু থাকে।</p>
+<p>যেসব সার্ভার DATAGRAM ক্যাপসুলে র IP প্যাকেট পাঠায় ও গ্রহণ করে সেগুলির জন্য এই অপশনটি বন্ধ করুন।
+নেটিভ HTTP/3 ডেটাগ্রামে সর্বদা Context ID অন্তর্ভুক্ত থাকে।</p>
+<h3 id="tls">tls</h3>
+<p>TLS কনফিগারেশন, দেখুন <a href="/bn/docs/configuration/shared/tls/#outbound">TLS</a>।</p>
+<p>HTTP/3-এর জন্য আবশ্যক।</p>
+<h3 id="address">address</h3>
+<p>CIDR নোটেশনে স্ট্যাটিক লোকাল টানেল অ্যাড্রেস, যেমন <code>192.0.2.2/32</code> ও <code>2001:db8::2/128</code>।</p>
+<p>খালি থাকলে ক্লায়েন্ট সার্ভার থেকে অ্যাড্রেস অনুরোধ করে।
+কনফিগার করা থাকলে ক্লায়েন্ট প্রতিটি সংযোগে এই অ্যাড্রেসগুলি ব্যবহার করে এবং সার্ভারের বরাদ্দকৃত অ্যাড্রেস উপেক্ষা করে।
+<a href="#advertise_routes">advertise_routes</a> ছাড়াও ক্লায়েন্ট এই প্রিফিক্সগুলির উদ্দেশ্যে পাঠানো প্যাকেট গ্রহণ করে।</p>
+<h3 id="advertise_routes">advertise_routes</h3>
+<p>সার্ভারে বিজ্ঞাপিত করার জন্য IP প্রিফিক্সের তালিকা।</p>
+<p>সার্ভার এই প্রিফিক্সগুলির ট্র্যাফিক এই এন্ডপয়েন্টে রাউট করবে, যেখানে এটি ইনবাউন্ড ট্র্যাফিক হিসেবে পরিচালিত হবে।</p>
+<h3 id="system">system</h3>
+<p>সিস্টেম ইন্টারফেস ব্যবহার করে।</p>
+<p>প্রিভিলেজ আবশ্যক এবং বিদ্যমান সিস্টেম ইন্টারফেসের সাথে সাংঘর্ষিক হতে পারবে না।</p>
+<p>বন্ধ থাকলে sing-box অভ্যন্তরীণ নেটওয়ার্ক স্ট্যাক ব্যবহার করে।</p>
+<h3 id="name">name</h3>
+<p>সিস্টেম ইন্টারফেসের জন্য কাস্টম ইন্টারফেসের নাম।</p>
+<p>ডিফল্টভাবে স্বয়ংক্রিয়ভাবে তৈরি <code>masque</code> ইন্টারফেসের নাম ব্যবহৃত হয়।</p>
+<h3 id="mtu">mtu</h3>
+<p>টানেল MTU।</p>
+<p>ডিফল্টভাবে <code>1280</code> ব্যবহার করা হবে।</p>
+<h3 id="on_demand">on_demand</h3>
+<p>প্রয়োজনে এন্ডপয়েন্টটি সংযোগ বিচ্ছিন্ন করার অনুমতি দেয়।</p>
+<h2 id="http2-fields">HTTP2 ফিল্ড</h2>
+<p>যখন <code>version</code> হলো <code>2</code>।</p>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/shared/http2/">HTTP2 ফিল্ড</a> দেখুন।</p>
+<h2 id="quic-fields">QUIC ফিল্ড</h2>
+<p>যখন <code>version</code> হলো <code>3</code> (ডিফল্ট)।</p>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/shared/quic/">QUIC ফিল্ড</a> দেখুন।</p>
+<h2 id="udp-nat-fields">UDP NAT ফিল্ড</h2>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/shared/udp-nat/">UDP NAT ফিল্ড</a> দেখুন।</p>
+<h2 id="dial-fields">ডায়াল ফিল্ড</h2>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/shared/dial/">ডায়াল ফিল্ড</a> দেখুন।</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"bn","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"MASQUE ক্লায়েন্ট","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/masque-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"bn","slug":["configuration","endpoint","masque-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"bn","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"bn","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"MASQUE ক্লায়েন্ট · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/bn/docs/configuration/endpoint/masque-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

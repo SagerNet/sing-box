@@ -1,0 +1,152 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T14c7,<aside data-type="info" data-title="Változások a sing-box 1.14.0 verziójában">
+<ul>
+<li>➕ <a href="#http_client">http_client</a></li>
+<li>⏳ <a href="#download_detour">download_detour</a></li>
+<li>⚠️ <a href="#tag">tag</a></li>
+<li>➕ <a href="#initial_path">initial_path</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Változások a sing-box 1.10.0 verziójában">
+<p>➕ <code>type: inline</code></p>
+</aside>
+<h3 id="structure">Szerkezet</h3>
+<section>
+<section data-tab="Beágyazott">
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;inline&quot;, // nem kötelező
+  &quot;tag&quot;: &quot;&quot;,
+  &quot;rules&quot;: []
+}
+</code></pre>
+</section>
+<section data-tab="Helyi fájl">
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;local&quot;,
+  &quot;tag&quot;: &quot;&quot;, // vagy []
+  &quot;format&quot;: &quot;source&quot;, // vagy binary
+  &quot;path&quot;: &quot;&quot;
+}
+</code></pre>
+</section>
+<section data-tab="Távoli fájl">
+<aside data-type="info" data-title="">
+<p>A távoli szabálykészlet gyorsítótárazásra kerül, ha az <code>experimental.cache_file.enabled</code> aktív.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;remote&quot;,
+  &quot;tag&quot;: &quot;&quot;, // vagy []
+  &quot;format&quot;: &quot;source&quot;, // vagy binary
+  &quot;url&quot;: &quot;&quot;,
+  &quot;initial_path&quot;: &quot;&quot;,
+  &quot;http_client&quot;: &quot;&quot;, // vagy {}
+  &quot;update_interval&quot;: &quot;&quot;,
+
+  // Elavult
+
+  &quot;download_detour&quot;: &quot;&quot;
+}
+</code></pre>
+</section>
+</section>
+<h3 id="fields">Mezők</h3>
+<h4 id="type">type</h4>
+<p><strong>Kötelező</strong></p>
+<p>A szabálykészlet típusa: <code>local</code> vagy <code>remote</code>.</p>
+<h4 id="tag">tag</h4>
+<p><strong>Kötelező</strong></p>
+<p>A szabálykészlet címkéje.</p>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta">
+<p>A <code>tag</code> címkék listáját is elfogadja több, azonos beállításokon osztozó szabálykészlet egyidejű definiálásához.</p>
+<p>A <code>path</code>, <code>url</code> vagy <code>initial_path</code> mezőkben lévő <code>{tag}</code> helyőrző az egyes címkékre cserélődik,
+és több címke megadásakor kötelező.</p>
+<p>A több címke ütközik a <code>type: inline</code> típussal.</p>
+</aside>
+<h3 id="inline-fields">Beágyazott mezők</h3>
+<h4 id="rules">rules</h4>
+<p><strong>Kötelező</strong></p>
+<p><a href="/hu/docs/configuration/rule-set/headless-rule/">Fejléc nélküli szabályok</a> listája.</p>
+<h3 id="local-or-remote-fields">Helyi vagy távoli mezők</h3>
+<h4 id="format">format</h4>
+<p><strong>Kötelező</strong></p>
+<p>A szabálykészlet-fájl formátuma: <code>source</code> vagy <code>binary</code>.</p>
+<p>Opcionális, ha a <code>path</code> vagy az <code>url</code> kiterjesztése <code>json</code> vagy <code>srs</code>.</p>
+<h3 id="local-fields">Helyi mezők</h3>
+<h4 id="path">path</h4>
+<p><strong>Kötelező</strong></p>
+<aside data-type="info" data-title="">
+<p>A fájl módosítás után automatikusan újratöltődik.</p>
+</aside>
+<p>A szabálykészlet fájl elérési útja.</p>
+<h3 id="remote-fields">Távoli mezők</h3>
+<h4 id="url">url</h4>
+<p><strong>Kötelező</strong></p>
+<p>A szabálykészlet letöltési URL-címe.</p>
+<h4 id="initial_path">initial_path</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>A kezdeti szabálykészlet-tartalom fájl elérési útja.</p>
+<p>Indításkor használatos, amikor nem áll rendelkezésre gyorsítótárazott szabálykészlet.</p>
+<h4 id="http_client">http_client</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>A szabálykészlet letöltéséhez használt HTTP-kliens.</p>
+<p>Részletekért lásd: <a href="/hu/docs/configuration/shared/http-client/">HTTP-kliens mezők</a>.</p>
+<p>Üres érték esetén az alapértelmezett HTTP-kliens kerül felhasználásra: a <a href="/hu/docs/configuration/route/#default_http_client"><code>default_http_client</code></a> által megnevezett, vagy ha a <code>default_http_client</code> üres, a felső szintű <code>http_clients</code> első bejegyzése.</p>
+<aside data-type="error" data-title="Az implicit alapértelmezés elavulttá vált a sing-box 1.14.0 verziójában">
+<p>Ha sem a <code>http_clients</code>, sem a <code>default_http_client</code> nincs konfigurálva, egy implicit, az alapértelmezett outboundon keresztül csatlakozó HTTP-kliens kerül felhasználásra. Ez az implicit alapértelmezés elavulttá vált a sing-box 1.14.0 verziójában, és a sing-box 1.16.0 verziójában eltávolításra kerül; definiálja helyette a <code>http_clients</code> mezőt.</p>
+</aside>
+<h4 id="update_interval">update_interval</h4>
+<p>A szabálykészlet frissítési időköze.</p>
+<p>Üres érték esetén <code>1d</code>.</p>
+<h4 id="download_detour">download_detour</h4>
+<aside data-type="error" data-title="Elavulttá vált a sing-box 1.14.0 verziójában">
+<p>A <code>download_detour</code> elavulttá vált a sing-box 1.14.0 verziójában, és a sing-box 1.16.0 verziójában eltávolításra kerül; használja helyette a <code>http_client</code> mezőt.</p>
+</aside>
+<p>A szabálykészlet letöltéséhez használt outbound címkéje.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"hu","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Szabálykészlet","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/rule-set","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"hu","slug":["configuration","rule-set"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"hu","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"hu","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Szabálykészlet · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/hu/docs/configuration/rule-set/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

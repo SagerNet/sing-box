@@ -1,0 +1,79 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"manual/misc/anytls-client-metadata","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"mr","slug":["manual","misc","anytls-client-metadata"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"mr","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","mr","docs","manual","misc","anytls-client-metadata",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"mr","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T1c2f,<p>AnyTLS प्रोटोकॉलमध्ये एक डिझाइन त्रुटी आहे : त्याची सेटिंग्ज फ्रेम क्लायंटला
+आपले सॉफ्टवेअर नाव आणि आवृत्ती सर्व्हरला पाठवण्याची मागणी करते, आणि प्रोटोकॉल
+तपशील क्लायंटनी ही माहिती लपवू नये अशी अट घालतो.</p>
+<p>या फील्डचा कोणताही प्रोटोकॉल उद्देश नाही — सुसंगतता नेगोशिएशनसाठी AnyTLS मध्ये आधीच एक वेगळे आवृत्ती
+फील्ड आहे, आणि ओपन-सोर्स सर्व्हर अंमलबजावणी क्लायंट मेटाडेटा वापरत नाही. तथापि, हे फील्ड विक्रेत्यांना क्लायंट प्रकार गोळा आणि ट्रॅक करू देते, आणि
+प्लॅटफॉर्म-विशिष्ट क्लायंटसाठी ऑपरेटिंग सिस्टम प्रकार व आवृत्ती श्रेणीसारखी खाजगी माहितीचा अंदाज लावण्याची शक्यता देते —
+असे काही जे अँटी-सेन्सॉरशिप प्रोटोकॉलमध्ये नसावे आणि वापरकर्त्यांनाही त्याची अपेक्षा नसते. आम्हाला असे अहवाल मिळाले आहेत की
+व्यावसायिक प्रॉक्सी प्रदाते sing-box एकात्मतेसाठी AnyTLS ने दिलेल्या अधिकृत लायब्ररीमधील
+कनेक्शन ओळखण्यासाठी आणि ब्लॉक करण्यासाठी या माहितीचा वापर करतात, कारण कथितरीत्या गैरवापर करणारे वापरकर्ते
+sing-box किंवा त्याच अधिकृत लायब्ररीवरील क्लायंटने त्यांच्या सर्व्हरशी कनेक्ट होतात. यावरून दिसून येते की
+व्यवहारात क्लायंट मेटाडेटा गोळा करून भेदभावासाठी वापरला जात आहे.</p>
+<p>प्रोटोकॉल तपशील म्हणतो की &quot;ते लपवण्यात काही अर्थ नाही.&quot; आम्ही
+असहमत आहोत : ही परिस्थिती ब्राउझर TLS ECH GREASE कार्यान्वित करण्यासारखी आहे —
+त्याशिवाय, गोपनीयतेचे रक्षण करणारे क्लायंट फिंगरप्रिंट करून त्यांना वेगळी
+वागणूक दिली जाऊ शकते.</p>
+<h2 id="status">स्थिती</h2>
+<h3 id="2025-02-20">2025-02-20</h3>
+<p>आम्ही <a href="https://github.com/SagerNet/sing-box/pull/2615">हा प्रोटोकॉल जोडणारी पुल रिक्वेस्ट</a>
+मर्ज केली होती. आमच्या वापरासाठी दिलेल्या अंमलबजावणीत मेटाडेटा <code>sing-anytls/&lt;library version&gt;</code> वर निश्चित असल्यामुळे,
+आणि आम्ही प्रोटोकॉल तपशील व इतर अंमलबजावण्यांचे काळजीपूर्वक परीक्षण न केल्यामुळे,
+आम्ही चुकीने मानले की ही खाजगी माहिती नाही.</p>
+<h3 id="2025-04-05">2025-04-05</h3>
+<p>प्रोटोकॉल दस्तऐवजाने <a href="https://github.com/anytls/anytls-go/commit/8812aae7ab29dd88bb89067b9ca676e2e7e29171">ही अट जोडली</a>
+की थर्ड-पार्टी अंमलबजावण्यांनी खरे सॉफ्टवेअर नाव आणि आवृत्ती भरावी, &quot;ते लपवण्यात काही अर्थ नाही&quot; असा दावा करत.</p>
+<h3 id="2026-07-18">2026-07-18</h3>
+<p><a href="https://github.com/SagerNet/sing-box/pull/4311">sing-box कडे सादर केलेली एक पुल रिक्वेस्ट</a>
+अतिरिक्तपणे <code>sing-box</code> नाव आणि प्रत्यक्ष आवृत्ती अपलोड करत असल्याचे आढळले;
+नंतर हा बदल परत घेतला गेला आणि कधीही रिलीझ केला गेला नाही.</p>
+<h3 id="2026-08-03">2026-08-03</h3>
+<p>sing-box 1.13.16 आणि 1.14.0-beta.5 रिलीझ झाले आहेत; AnyTLS विनंत्यांमधील
+क्लायंट मेटाडेटा आता डिफॉल्टनुसार रिकामा असतो. सुसंगततेसाठी,
+<a href="/mr/docs/configuration/outbound/anytls/#client_metadata">client_metadata</a> आउटबाउंड
+पर्याय वापरकर्त्यांना कस्टम मूल्य सेट करण्याची परवानगी देतो.</p>
+<p>ओपन-सोर्स सर्व्हर अंमलबजावणी ही माहिती वापरत नसल्याने आणि
+तिचा कोणताही वैध उपयोग नसल्याने, हा ब्रेकिंग चेंज मानला जात नाही.</p>
+<h2 id="recommendations">शिफारसी</h2>
+<p>आम्ही शिफारस करतो की AnyTLS प्रोटोकॉलने क्लायंट मेटाडेटा काढून टाकावा, किंवा
+त्याच्या जागी असा पर्याय ठेवावा जो डिफॉल्टनुसार पाठवला जात नाही आणि वापरकर्ता सानुकूलित करू शकतो;
+तसेच इतर क्लायंट अंमलबजावण्यांनीही पावले उचलावीत, जेणेकरून क्लायंट मेटाडेटावर आधारित
+आकडेवारी संकलन आणि भेदभाव एकत्रितपणे थांबवता येईल.</p>
+14:["$","$L23",null,{"lang":"mr","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"AnyTLS क्लायंट मेटाडेटा","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"AnyTLS क्लायंट मेटाडेटा · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/mr/docs/manual/misc/anytls-client-metadata/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

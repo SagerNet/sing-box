@@ -1,0 +1,432 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openconnect","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"el","slug":["configuration","endpoint","openconnect"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"el","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","el","docs","configuration","endpoint","openconnect",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"el","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T8ed8,<aside data-type="info" data-title="Από το sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Αλλαγές στο sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<p><strong>Μόνο για πρόγραμμα-πελάτη</strong></p>
+<h2 id="structure">Δομή</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openconnect&quot;,
+  &quot;tag&quot;: &quot;oc-client&quot;,
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+
+  ... // Πεδία UDP NAT
+
+  &quot;server&quot;: &quot;vpn.example.com&quot;,
+  &quot;flavor&quot;: &quot;anyconnect&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_group&quot;: &quot;&quot;,
+  &quot;cookie&quot;: &quot;&quot;,
+  &quot;token&quot;: {
+    &quot;mode&quot;: &quot;&quot;,
+    &quot;secret&quot;: &quot;&quot;,
+    &quot;secret_path&quot;: &quot;&quot;,
+    &quot;pin&quot;: &quot;&quot;,
+    &quot;password&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;counter&quot;: 0
+  },
+  &quot;reported_os&quot;: &quot;&quot;,
+  &quot;user_agent&quot;: &quot;&quot;,
+  &quot;version&quot;: &quot;&quot;,
+  &quot;local_hostname&quot;: &quot;&quot;,
+  &quot;mobile&quot;: {
+    &quot;platform_version&quot;: &quot;&quot;,
+    &quot;device_type&quot;: &quot;&quot;,
+    &quot;device_unique_id&quot;: &quot;&quot;
+  },
+  &quot;csd&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;hip&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;tncc&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;user_agent&quot;: &quot;&quot;,
+    &quot;machine_identification_enabled&quot;: false,
+    &quot;certificates&quot;: [
+      {
+        &quot;certificate&quot;: [],
+        &quot;certificate_path&quot;: &quot;&quot;
+      }
+    ]
+  },
+  &quot;fortinet_host_check&quot;: {
+    &quot;hostcheck&quot;: &quot;&quot;,
+    &quot;check_virtual_desktop&quot;: &quot;&quot;
+  },
+  &quot;no_udp&quot;: false,
+  &quot;dtls_local_port&quot;: 0,
+  &quot;compression_disabled&quot;: false,
+  &quot;compression_mode&quot;: &quot;&quot;,
+  &quot;ipv6_disabled&quot;: false,
+  &quot;http_keepalive_disabled&quot;: false,
+  &quot;xml_post_disabled&quot;: false,
+  &quot;external_auth_disabled&quot;: false,
+  &quot;password_authentication_disabled&quot;: false,
+  &quot;tcp_keep_alive_enabled&quot;: false,
+  &quot;pfs&quot;: false,
+  &quot;mtu&quot;: 0,
+  &quot;base_mtu&quot;: 0,
+  &quot;dpd_interval&quot;: &quot;&quot;,
+  &quot;reconnect_timeout&quot;: &quot;&quot;,
+  &quot;trojan_interval&quot;: &quot;&quot;,
+  &quot;queue_length&quot;: 0,
+  &quot;allow_insecure_crypto&quot;: false,
+  &quot;tls&quot;: {
+    &quot;insecure&quot;: false,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;system_trust_disabled&quot;: false,
+    &quot;certificate_authority&quot;: [],
+    &quot;certificate_authority_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;client_key_password&quot;: &quot;&quot;,
+    &quot;mca_certificate&quot;: [],
+    &quot;mca_certificate_path&quot;: &quot;&quot;,
+    &quot;mca_key&quot;: [],
+    &quot;mca_key_path&quot;: &quot;&quot;,
+    &quot;mca_key_password&quot;: &quot;&quot;
+  },
+  &quot;form_entries&quot;: [
+    {
+      &quot;form_id&quot;: &quot;&quot;,
+      &quot;submission_key&quot;: &quot;&quot;,
+      &quot;name&quot;: &quot;&quot;,
+      &quot;value&quot;: &quot;&quot;,
+      &quot;promote&quot;: false
+    }
+  ],
+  &quot;on_demand&quot;: false,
+
+  ... // Πεδία Dial
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Μπορείτε να παραλείψετε τον πίνακα JSON [] όταν το περιεχόμενο είναι μόνο ένα στοιχείο.</p>
+</aside>
+<h2 id="fields">Πεδία</h2>
+<h3 id="system">system</h3>
+<p>Χρήση διεπαφής συστήματος.</p>
+<p>Απαιτεί αυξημένα δικαιώματα και δεν μπορεί να έρχεται σε διένεξη με υπάρχουσες διεπαφές συστήματος.</p>
+<p>Αν είναι απενεργοποιημένο, το sing-box χρησιμοποιεί την εσωτερική στοίβα δικτύου.</p>
+<h3 id="name">name</h3>
+<p>Προσαρμοσμένο όνομα διεπαφής για τη διεπαφή συστήματος.</p>
+<p>Από προεπιλογή χρησιμοποιείται ένα αυτόματα δημιουργημένο όνομα διεπαφής <code>oc</code>.</p>
+<h3 id="server">server</h3>
+<p><strong>Υποχρεωτικό</strong></p>
+<p>URL HTTPS του διακομιστή VPN OpenConnect.</p>
+<p>Το σχήμα <code>https://</code> προστίθεται αν παραλειφθεί. Δεν υποστηρίζονται στοιχεία χρήστη, ερωτήματα και τμήματα (fragments) στο URL.</p>
+<h3 id="flavor">flavor</h3>
+<p>Παραλλαγή πρωτοκόλλου OpenConnect, μία από τις <code>anyconnect</code>, <code>gp</code>, <code>fortinet</code>, <code>f5</code>, <code>pulse</code> ή <code>nc</code>.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>anyconnect</code>.</p>
+<h3 id="username">username</h3>
+<p>Όνομα χρήστη για τη συμπλήρωση αντίστοιχων πεδίων φόρμας ελέγχου ταυτότητας.</p>
+<h3 id="password">password</h3>
+<p>Κωδικός πρόσβασης για τη συμπλήρωση αντίστοιχων πεδίων φόρμας ελέγχου ταυτότητας.</p>
+<h3 id="auth_group">auth_group</h3>
+<p>Ομάδα ελέγχου ταυτότητας για την προεπιλογή αντίστοιχης ομάδας, περιοχής (realm), τομέα ή πύλης όταν υποστηρίζεται από την επιλεγμένη παραλλαγή.</p>
+<h3 id="cookie">cookie</h3>
+<p>Υπάρχουσα συνεδρία ελέγχου ταυτότητας για σύνδεση χωρίς αρχική απαίτηση διαπιστευτηρίων.</p>
+<p>Η αποδεκτή μορφή εξαρτάται από το <code>flavor</code>:</p>
+<ul>
+<li><code>anyconnect</code>: Μια τιμή <code>webvpn</code> ή μια λίστα cookie χωρισμένη με ελληνικό ερωτηματικό (<code>;</code>) που περιέχει το <code>webvpn</code>.</li>
+<li><code>gp</code>: Η πλήρης συμβολοσειρά ερωτήματος με έλεγχο ταυτότητας που επιστρέφεται από τον έλεγχο ταυτότητας GlobalProtect.</li>
+<li><code>nc</code>: Μια τιμή <code>DSID</code> ή μια λίστα cookie χωρισμένη με <code>;</code> που περιέχει το <code>DSID</code>.</li>
+<li><code>pulse</code>: Η ανεπεξέργαστη τιμή cookie ελέγχου ταυτότητας Pulse.</li>
+<li><code>f5</code>: Μια τιμή <code>MRHSession</code> ή μια λίστα cookie χωρισμένη με <code>;</code> που περιέχει το <code>MRHSession</code> και προαιρετικά το <code>F5_ST</code>.</li>
+<li><code>fortinet</code>: Μια τιμή <code>SVPNCOOKIE</code> ή μια λίστα cookie χωρισμένη με <code>;</code> που περιέχει το <code>SVPNCOOKIE</code>.</li>
+</ul>
+<p>Αν ο διακομιστής απορρίψει την παρεχόμενη συνεδρία, επιχειρείται κανονικός έλεγχος ταυτότητας.</p>
+<h3 id="token">token</h3>
+<p>Διαμόρφωση διακριτικού (token) για αυτόματη απάντηση σε αντίστοιχα πεδία διακριτικού ή έλεγχο ταυτότητας HTTP Bearer.</p>
+<p>Απαιτείται ένα από τα <code>token.secret</code> ή <code>token.secret_path</code>.</p>
+<h3 id="tokenmode">token.mode</h3>
+<p><strong>Υποχρεωτικό</strong></p>
+<p>Λειτουργία διακριτικού, μία από τις εξής:</p>
+<ul>
+<li><code>totp</code>: Κωδικός μίας χρήσης βάσει χρόνου (Time-based One-Time Password).</li>
+<li><code>hotp</code>: Κωδικός μίας χρήσης βάσει HMAC (HMAC-based One-Time Password).</li>
+<li><code>stoken</code>: Διακριτικό λογισμικού RSA SecurID.</li>
+<li><code>oidc</code>: Διακριτικό πρόσβασης OIDC που χρησιμοποιείται για έλεγχο ταυτότητας HTTP Bearer.</li>
+</ul>
+<h3 id="tokensecret">token.secret</h3>
+<p>Μυστικό διακριτικού λογισμικού.</p>
+<p>Για <code>totp</code> και <code>hotp</code>, μπορεί να είναι ένα μυστικό Base32, ένα μυστικό με πρόθεμα <code>base32:</code> ή ένα URI <code>otpauth://</code> του αντίστοιχου τύπου.</p>
+<p>Για <code>stoken</code>, είναι το κωδικοποιημένο περιεχόμενο διακριτικού CTF RSA SecurID.</p>
+<p>Για <code>oidc</code>, είναι η τιμή του διακριτικού πρόσβασης.</p>
+<p>Έρχεται σε διένεξη με το <code>token.secret_path</code>.</p>
+<h3 id="tokensecret_path">token.secret_path</h3>
+<p>Διαδρομή προς το μυστικό διακριτικού λογισμικού ή το διακριτικό πρόσβασης OIDC.</p>
+<p>Έρχεται σε διένεξη με το <code>token.secret</code>.</p>
+<h3 id="tokenpin">token.pin</h3>
+<p>PIN RSA SecurID για τη λειτουργία <code>stoken</code>.</p>
+<h3 id="tokenpassword">token.password</h3>
+<p>Κωδικός πρόσβασης για την αποκρυπτογράφηση ενός προστατευμένου με κωδικό διακριτικού RSA SecurID στη λειτουργία <code>stoken</code>.</p>
+<h3 id="tokendevice_id">token.device_id</h3>
+<p>Αναγνωριστικό συσκευής για την αποκρυπτογράφηση ενός διακριτικού RSA SecurID δεσμευμένου σε συσκευή στη λειτουργία <code>stoken</code>.</p>
+<h3 id="tokencounter">token.counter</h3>
+<p>Αρχικός μετρητής για τη λειτουργία <code>hotp</code>.</p>
+<p>Αν είναι μηδέν, χρησιμοποιείται ο μετρητής από ένα URI <code>otpauth://</code> όταν υπάρχει· διαφορετικά, ο μετρητής ξεκινά από το μηδέν.</p>
+<h3 id="reported_os">reported_os</h3>
+<p>Ταυτότητα λειτουργικού συστήματος που αναφέρεται στον διακομιστή VPN όταν υποστηρίζεται από την επιλεγμένη παραλλαγή.</p>
+<p>Για <code>anyconnect</code>, <code>gp</code> και <code>pulse</code>, οι υποστηριζόμενες τιμές είναι <code>linux</code>, <code>linux-64</code>, <code>win</code>, <code>mac-intel</code>, <code>android</code> και <code>apple-ios</code>.</p>
+<p>Η προεπιλογή επιλέγεται από την πλατφόρμα συστήματος: <code>win</code> στα Windows, <code>mac-intel</code> στο macOS, <code>android</code> στο Android, <code>apple-ios</code> στο iOS και <code>linux-64</code> ή <code>linux</code> σε άλλα συστήματα 64-bit ή 32-bit.</p>
+<h3 id="user_agent">user_agent</h3>
+<p>User agent που αναφέρεται στον διακομιστή VPN όταν υποστηρίζεται από την επιλεγμένη παραλλαγή.</p>
+<p>Η προεπιλογή εξαρτάται από την παραλλαγή. Τα AnyConnect, Network Connect, Pulse και F5 χρησιμοποιούν <code>AnyConnect-compatible OpenConnect VPN Agent v9.21</code>· το GlobalProtect χρησιμοποιεί <code>PAN GlobalProtect</code>· το Fortinet χρησιμοποιεί <code>Mozilla/5.0 SV1</code>.</p>
+<h3 id="version">version</h3>
+<p>Έκδοση προγράμματος-πελάτη που αναφέρεται ξεχωριστά από το <code>user_agent</code> όταν υποστηρίζεται από την επιλεγμένη παραλλαγή.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>v9.21</code>.</p>
+<h3 id="local_hostname">local_hostname</h3>
+<p>Τοπικό όνομα κεντρικού υπολογιστή που αναφέρεται στον διακομιστή VPN όταν υποστηρίζεται από την επιλεγμένη παραλλαγή.</p>
+<p>Από προεπιλογή χρησιμοποιείται το όνομα κεντρικού υπολογιστή του συστήματος ή <code>localhost</code> αν δεν είναι διαθέσιμο.</p>
+<h3 id="mobile">mobile</h3>
+<p>Ταυτότητα προγράμματος-πελάτη κινητών συσκευών AnyConnect. Όταν διαμορφώνεται, απαιτούνται και τα τρία πεδία.</p>
+<h3 id="mobileplatform_version">mobile.platform_version</h3>
+<p>Έκδοση λειτουργικού συστήματος κινητής συσκευής που αναφέρεται στον διακομιστή AnyConnect.</p>
+<h3 id="mobiledevice_type">mobile.device_type</h3>
+<p>Μοντέλο ή τύπος κινητής συσκευής που αναφέρεται στον διακομιστή AnyConnect.</p>
+<h3 id="mobiledevice_unique_id">mobile.device_unique_id</h3>
+<p>Αναγνωριστικό κινητής συσκευής που αναφέρεται στον διακομιστή AnyConnect.</p>
+<h3 id="csd">csd</h3>
+<p>Επιλογές συμμόρφωσης AnyConnect CSD/host scan.</p>
+<p>Όταν ζητηθεί από τον διακομιστή, χρησιμοποιείται από προεπιλογή ο ενσωματωμένος χειρισμός CSD.</p>
+<h3 id="csdwrapper_path">csd.wrapper_path</h3>
+<p>Διαδρομή προς εξωτερικό εκτελέσιμο wrapper CSD του AnyConnect.</p>
+<p>Αν είναι κενό, χρησιμοποιείται ο ενσωματωμένος χειρισμός CSD.</p>
+<h3 id="hip">hip</h3>
+<p>Επιλογές ελέγχου και αναφοράς GlobalProtect HIP.</p>
+<p>Όταν ζητηθεί από τον διακομιστή, χρησιμοποιείται από προεπιλογή η ενσωματωμένη αναφορά HIP.</p>
+<h3 id="hipwrapper_path">hip.wrapper_path</h3>
+<p>Διαδρομή προς εξωτερικό εκτελέσιμο wrapper αναφοράς GlobalProtect HIP.</p>
+<p>Αν είναι κενό, χρησιμοποιείται η ενσωματωμένη αναφορά HIP.</p>
+<h3 id="tncc">tncc</h3>
+<p>Επιλογές συμμόρφωσης Network Connect TNCC.</p>
+<p>Όταν ζητηθεί από τον διακομιστή, χρησιμοποιείται από προεπιλογή ο ενσωματωμένος χειρισμός TNCC.</p>
+<h3 id="tnccwrapper_path">tncc.wrapper_path</h3>
+<p>Διαδρομή προς εξωτερικό εκτελέσιμο wrapper Network Connect TNCC.</p>
+<p>Αν είναι κενό, χρησιμοποιείται ο ενσωματωμένος χειρισμός TNCC.</p>
+<p>Έρχεται σε διένεξη με τα <code>tncc.device_id</code>, <code>tncc.user_agent</code>, <code>tncc.machine_identification_enabled</code> και <code>tncc.certificates</code>.</p>
+<h3 id="tnccdevice_id">tncc.device_id</h3>
+<p>Αναγνωριστικό συσκευής που αναφέρεται από τον ενσωματωμένο χειριστή TNCC.</p>
+<p>Έρχεται σε διένεξη με το <code>tncc.wrapper_path</code>.</p>
+<h3 id="tnccuser_agent">tncc.user_agent</h3>
+<p>User agent που χρησιμοποιείται από τον ενσωματωμένο χειριστή TNCC.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>Neoteris HC Http</code>.</p>
+<p>Έρχεται σε διένεξη με το <code>tncc.wrapper_path</code>.</p>
+<h3 id="tnccmachine_identification_enabled">tncc.machine_identification_enabled</h3>
+<p>Ενεργοποίηση ενσωματωμένης αναγνώρισης μηχανήματος TNCC, συμπεριλαμβανομένης της πλατφόρμας, του ονόματος κεντρικού υπολογιστή και των παρατηρούμενων διευθύνσεων MAC.</p>
+<p>Έρχεται σε διένεξη με το <code>tncc.wrapper_path</code>.</p>
+<h3 id="tncccertificates">tncc.certificates</h3>
+<p>Πιστοποιητικά μηχανήματος που χρησιμοποιούνται από τον ενσωματωμένο χειριστή TNCC για απάντηση σε αιτήματα πιστοποιητικών.</p>
+<p>Απαιτεί <code>tncc.machine_identification_enabled</code>.</p>
+<p>Έρχεται σε διένεξη με το <code>tncc.wrapper_path</code>.</p>
+<h3 id="tncccertificatescertificate">tncc.certificates.certificate</h3>
+<p>Περιεχόμενο πιστοποιητικού μηχανήματος TNCC σε μορφή PEM.</p>
+<p>Έρχεται σε διένεξη με το <code>tncc.certificates.certificate_path</code>.</p>
+<h3 id="tncccertificatescertificate_path">tncc.certificates.certificate_path</h3>
+<p>Διαδρομή πιστοποιητικού μηχανήματος TNCC σε μορφή PEM.</p>
+<p>Έρχεται σε διένεξη με το <code>tncc.certificates.certificate</code>.</p>
+<h3 id="fortinet_host_check">fortinet_host_check</h3>
+<p>Παράκαμψη αποτελέσματος Fortinet hostcheck, που υποβάλλεται όταν ζητηθεί από τον διακομιστή.</p>
+<p>Απενεργοποιημένο αν το <code>fortinet_host_check.hostcheck</code> είναι κενό.</p>
+<p>Ορισμένοι διακομιστές Fortinet ζητούν hostcheck μόνο από αναγνωρισμένα user agent του FortiClient. Διαμορφώστε το <code>user_agent</code> όταν απαιτείται από την πολιτική του διακομιστή.</p>
+<h3 id="fortinet_host_checkhostcheck">fortinet_host_check.hostcheck</h3>
+<p>Συμβολοσειρά αποτελέσματος Fortinet hostcheck.</p>
+<p>Η συμβατική μορφή είναι <code>&lt;security-status&gt;,&lt;os-version&gt;</code>, για παράδειγμα <code>0100,10.0.19042</code>. Το <code>security-status</code> περιέχει τέσσερις χαρακτήρες <code>0</code> ή <code>1</code> που αντιπροσωπεύουν, με τη σειρά, τείχος προστασίας τρίτου κατασκευαστή, antivirus τρίτου κατασκευαστή, τείχος προστασίας FortiClient και antivirus FortiClient.</p>
+<h3 id="fortinet_host_checkcheck_virtual_desktop">fortinet_host_check.check_virtual_desktop</h3>
+<p>Συμβολοσειρά αποτελέσματος ελέγχου εικονικής επιφάνειας εργασίας Fortinet.</p>
+<p>Το FortiClient αποστέλλει συμβατικά διευθύνσεις MAC διαχωρισμένες με άνω και κάτω τελεία και ενωμένες με <code>|</code>, για παράδειγμα <code>74:78:27:4d:81:93|84:1b:77:3a:95:84</code>.</p>
+<h3 id="no_udp">no_udp</h3>
+<p>Απενεργοποίηση του δευτερεύοντος καναλιού δεδομένων DTLS ή ESP και χρήση μόνο του καναλιού δεδομένων TLS.</p>
+<h3 id="dtls_local_port">dtls_local_port</h3>
+<p>Τοπική θύρα UDP που χρησιμοποιείται από το άμεσο δευτερεύον κανάλι δεδομένων DTLS ή ESP.</p>
+<p>Από προεπιλογή επιλέγεται αυτόματα μια εφήμερη θύρα.</p>
+<h3 id="compression_disabled">compression_disabled</h3>
+<p>Απενεργοποίηση διαπραγμάτευσης συμπίεσης AnyConnect.</p>
+<p>Από προεπιλογή γίνεται διαπραγμάτευση συμπίεσης χωρίς κατάσταση <code>oc-lz4</code> και <code>lzs</code> για CSTP και DTLS όταν υποστηρίζεται από τον διακομιστή.</p>
+<p>Έρχεται σε διένεξη με τη ρύθμιση του <code>compression_mode</code> σε <code>all</code>.</p>
+<h3 id="compression_mode">compression_mode</h3>
+<p>Λειτουργία συμπίεσης AnyConnect, μία από τις εξής:</p>
+<ul>
+<li><code>stateless</code>: Διαφήμιση συμπίεσης χωρίς κατάσταση <code>oc-lz4</code> και <code>lzs</code>.</li>
+<li><code>all</code>: Επιπλέον διαφήμιση συμπίεσης με κατάσταση <code>deflate</code> για CSTP.</li>
+</ul>
+<p>Από προεπιλογή χρησιμοποιείται <code>stateless</code>.</p>
+<h3 id="ipv6_disabled">ipv6_disabled</h3>
+<p>Απενεργοποίηση αιτήματος και χρήσης διαμόρφωσης σήραγγας IPv6.</p>
+<h3 id="http_keepalive_disabled">http_keepalive_disabled</h3>
+<p>Απενεργοποίηση επαναχρησιμοποίησης συνδέσεων HTTP κατά τα αιτήματα ελέγχου ταυτότητας και διαμόρφωσης.</p>
+<h3 id="xml_post_disabled">xml_post_disabled</h3>
+<p>Απενεργοποίηση ελέγχου ταυτότητας AnyConnect XML POST και έναρξη ελέγχου ταυτότητας με την παλιά ροή GET.</p>
+<h3 id="external_auth_disabled">external_auth_disabled</h3>
+<p>Απενεργοποίηση εξωτερικού ελέγχου ταυτότητας μέσω προγράμματος περιήγησης, όπως SSO και SAML, για AnyConnect, GlobalProtect και Fortinet.</p>
+<h3 id="password_authentication_disabled">password_authentication_disabled</h3>
+<p>Διακοπή του ελέγχου ταυτότητας AnyConnect αν ο διακομιστής επιστρέψει φόρμα ελέγχου ταυτότητας χωρίς επιτυχία, αντίστοιχα με τη συμπεριφορά <code>--no-passwd</code> του OpenConnect.</p>
+<h3 id="tcp_keep_alive_enabled">tcp_keep_alive_enabled</h3>
+<p>Ενεργοποίηση TCP keep-alive για άμεσες συνδέσεις με τον διακομιστή VPN.</p>
+<p>Ο ορισμός του <code>tcp_keep_alive</code> ή του <code>tcp_keep_alive_interval</code> το ενεργοποιεί επίσης. Όταν ενεργοποιείται χωρίς καμία από τις δύο διάρκειες, χρησιμοποιούνται οι προεπιλογές του λειτουργικού συστήματος.</p>
+<p>Έρχεται σε διένεξη με το <code>disable_tcp_keep_alive</code>.</p>
+<h3 id="pfs">pfs</h3>
+<p>Απαίτηση σουιτών κρυπτογράφησης TLS με forward secrecy για TLS 1.2 και παλαιότερες εκδόσεις.</p>
+<h3 id="mtu">mtu</h3>
+<p>Προτιμώμενο MTU σήραγγας.</p>
+<p>Το διαπραγματευμένο MTU περιορίζεται σε αυτήν την τιμή.</p>
+<p>Μη μηδενικές τιμές κάτω από <code>576</code> αντιμετωπίζονται ως <code>576</code>. Η μέγιστη τιμή είναι <code>65535</code>.</p>
+<h3 id="base_mtu">base_mtu</h3>
+<p>Βασικό path MTU που χρησιμοποιείται για τον υπολογισμό του MTU σήραγγας AnyConnect, GlobalProtect, F5 και Fortinet μετά την επιβάρυνση εξωτερικού IP, μεταφοράς και πρωτοκόλλου.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>1406</code>.</p>
+<p>Αυτές οι παραλλαγές αντιμετωπίζουν τιμές κάτω από <code>1280</code> ως <code>1280</code>. Η μέγιστη τιμή είναι <code>65535</code>.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Παράκαμψη του διαστήματος Dead Peer Detection.</p>
+<p>Από προεπιλογή χρησιμοποιείται το διάστημα που παρέχεται από τον διακομιστή ή το ειδικό για την παραλλαγή διάστημα.</p>
+<p>Θετικές τιμές κάτω από <code>2s</code> αντιμετωπίζονται ως <code>2s</code>. Η τιμή δεν πρέπει να είναι αρνητική.</p>
+<h3 id="reconnect_timeout">reconnect_timeout</h3>
+<p>Μέγιστος συσσωρευμένος χρόνος αναμονής (backoff) μετά από αποτυχημένες προσπάθειες επανασύνδεσης.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>300s</code>.</p>
+<p>Η τιμή δεν πρέπει να είναι αρνητική.</p>
+<h3 id="trojan_interval">trojan_interval</h3>
+<p>Παράκαμψη του διαστήματος μεταξύ αναφορών GlobalProtect HIP ή ελέγχων Network Connect TNCC.</p>
+<p>Από προεπιλογή χρησιμοποιείται το διάστημα που παρέχεται από τον διακομιστή. Το GlobalProtect χρησιμοποιεί <code>1h</code> όταν ο διακομιστής δεν παρέχει κάποιο.</p>
+<p>Η τιμή δεν πρέπει να είναι αρνητική.</p>
+<h3 id="queue_length">queue_length</h3>
+<p>Μήκος ουράς εισερχόμενων και εξερχόμενων πακέτων μεταξύ της μεταφοράς VPN και της διεπαφής σήραγγας.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>32</code>.</p>
+<h3 id="allow_insecure_crypto">allow_insecure_crypto</h3>
+<p>Ενεργοποίηση αδύναμων σουιτών κρυπτογράφησης TLS και DTLS και συμβατότητας TLS 1.0 που απαιτούνται από παλαιούς διακομιστές VPN.</p>
+<p>Απενεργοποιημένο από προεπιλογή· διαφορετικά, εκδόσεις TLS κάτω από 1.2 απορρίπτονται.</p>
+<h3 id="tls">tls</h3>
+<p>Διαμόρφωση TLS του OpenConnect.</p>
+<h3 id="tlsinsecure">tls.insecure</h3>
+<p>Απενεργοποίηση επαλήθευσης του πιστοποιητικού και του ονόματος κεντρικού υπολογιστή του διακομιστή VPN.</p>
+<p>Απενεργοποιημένο από προεπιλογή. Προτιμήστε το <code>tls.certificate_authority</code> ή το <code>tls.peer_fingerprint</code> όταν είναι δυνατό.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>Όνομα διακομιστή που χρησιμοποιείται για TLS SNI και επαλήθευση ονόματος κεντρικού υπολογιστή πιστοποιητικού.</p>
+<p>Από προεπιλογή χρησιμοποιείται το όνομα κεντρικού υπολογιστή από το <code>server</code>.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Επιτρεπόμενα αποτυπώματα πιστοποιητικού διακομιστή. Μπορεί να καθοριστεί μία συμβολοσειρά ή μια λίστα.</p>
+<p>Υποστηριζόμενες μορφές:</p>
+<ul>
+<li>Αποτύπωμα πιστοποιητικού SHA-1 χωρίς πρόθεμα, συμβατό με το <code>--servercert</code> του OpenConnect.</li>
+<li><code>sha1:&lt;hex&gt;</code>: Αποτύπωμα SPKI SHA-1.</li>
+<li><code>sha256:&lt;hex&gt;</code>: Αποτύπωμα SPKI SHA-256.</li>
+<li><code>pin-sha256:&lt;base64&gt;</code>: Pin SPKI SHA-256 κωδικοποιημένο σε Base64.</li>
+</ul>
+<p>Το κωδικοποιημένο αποτύπωμα σε κάθε μορφή μπορεί να συντμηθεί σε πρόθεμα τουλάχιστον τεσσάρων χαρακτήρων. Όταν διαμορφώνεται, το πιστοποιητικό του απομακρυσμένου κόμβου πρέπει να αντιστοιχεί σε ένα από αυτά τα αποτυπώματα· μια αντιστοίχιση μπορεί να εξουσιοδοτήσει ένα πιστοποιητικό που διαφορετικά δεν είναι αξιόπιστο.</p>
+<h3 id="tlssystem_trust_disabled">tls.system_trust_disabled</h3>
+<p>Απενεργοποίηση της δεξαμενής πιστοποιητικών CA του συστήματος.</p>
+<p>Όταν ενεργοποιείται, χρησιμοποιήστε το <code>tls.certificate_authority</code> ή το <code>tls.peer_fingerprint</code> για τη θεμελίωση εμπιστοσύνης.</p>
+<h3 id="tlscertificate_authority">tls.certificate_authority</h3>
+<p>Πρόσθετο περιεχόμενο αξιόπιστου πιστοποιητικού CA σε μορφή PEM.</p>
+<p>Τα πιστοποιητικά προστίθενται στη δεξαμενή πιστοποιητικών του συστήματος.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.certificate_authority_path</code>.</p>
+<h3 id="tlscertificate_authority_path">tls.certificate_authority_path</h3>
+<p>Διαδρομή προς πρόσθετα αξιόπιστα πιστοποιητικά CA σε μορφή PEM.</p>
+<p>Τα πιστοποιητικά προστίθενται στη δεξαμενή πιστοποιητικών του συστήματος.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.certificate_authority</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Περιεχόμενο αλυσίδας πιστοποιητικού πελάτη σε μορφή PEM.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Διαδρομή αλυσίδας πιστοποιητικού πελάτη σε μορφή PEM.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.client_certificate</code>.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>Περιεχόμενο ιδιωτικού κλειδιού πελάτη σε μορφή PEM.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.client_key_path</code>.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>Διαδρομή ιδιωτικού κλειδιού πελάτη σε μορφή PEM.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.client_key</code>.</p>
+<p>Το πιστοποιητικό πελάτη και το κλειδί πρέπει είτε να έχουν οριστεί και τα δύο είτε να είναι και τα δύο κενά.</p>
+<h3 id="tlsclient_key_password">tls.client_key_password</h3>
+<p>Κωδικός πρόσβασης για το κρυπτογραφημένο ιδιωτικό κλειδί πελάτη.</p>
+<h3 id="tlsmca_certificate">tls.mca_certificate</h3>
+<p>Περιεχόμενο αλυσίδας πιστοποιητικού πολλαπλού ελέγχου ταυτότητας πιστοποιητικών (MCA) του AnyConnect σε μορφή PEM.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.mca_certificate_path</code>.</p>
+<h3 id="tlsmca_certificate_path">tls.mca_certificate_path</h3>
+<p>Διαδρομή αλυσίδας πιστοποιητικού πολλαπλού ελέγχου ταυτότητας πιστοποιητικών (MCA) του AnyConnect σε μορφή PEM.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.mca_certificate</code>.</p>
+<h3 id="tlsmca_key">tls.mca_key</h3>
+<p>Περιεχόμενο ιδιωτικού κλειδιού πολλαπλού ελέγχου ταυτότητας πιστοποιητικών (MCA) του AnyConnect σε μορφή PEM.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.mca_key_path</code>.</p>
+<h3 id="tlsmca_key_path">tls.mca_key_path</h3>
+<p>Διαδρομή ιδιωτικού κλειδιού πολλαπλού ελέγχου ταυτότητας πιστοποιητικών (MCA) του AnyConnect σε μορφή PEM.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.mca_key</code>.</p>
+<p>Το πιστοποιητικό MCA και το κλειδί πρέπει είτε να έχουν οριστεί και τα δύο είτε να είναι και τα δύο κενά.</p>
+<h3 id="tlsmca_key_password">tls.mca_key_password</h3>
+<p>Κωδικός πρόσβασης για το κρυπτογραφημένο ιδιωτικό κλειδί MCA.</p>
+<h3 id="form_entries">form_entries</h3>
+<p>Παρακάμψεις πεδίων φόρμας ελέγχου ταυτότητας.</p>
+<p>Μια καταχώριση αντιστοιχίζεται με βάση το <code>submission_key</code> όταν έχει οριστεί, ή με βάση τον συνδυασμό <code>form_id</code> και <code>name</code>. Οι μεταγενέστερες καταχωρίσεις που αντιστοιχούν υπερισχύουν.</p>
+<h3 id="form_entriesform_id">form_entries.form_id</h3>
+<p>Αναγνωριστικό φόρμας ελέγχου ταυτότητας που χρησιμοποιείται με το <code>form_entries.name</code> όταν το <code>form_entries.submission_key</code> είναι κενό.</p>
+<h3 id="form_entriessubmission_key">form_entries.submission_key</h3>
+<p>Κλειδί υποβολής πεδίου ελέγχου ταυτότητας.</p>
+<p>Απαιτείται είτε το <code>form_entries.submission_key</code> είτε και τα δύο <code>form_entries.form_id</code> και <code>form_entries.name</code>.</p>
+<h3 id="form_entriesname">form_entries.name</h3>
+<p>Όνομα πεδίου ελέγχου ταυτότητας που χρησιμοποιείται με το <code>form_entries.form_id</code> όταν το <code>form_entries.submission_key</code> είναι κενό.</p>
+<h3 id="form_entriesvalue">form_entries.value</h3>
+<p>Τιμή που παρέχεται αυτόματα για το αντίστοιχο πεδίο ελέγχου ταυτότητας.</p>
+<p>Έρχεται σε διένεξη με το <code>form_entries.promote</code>.</p>
+<h3 id="form_entriespromote">form_entries.promote</h3>
+<p>Διαδραστική ερώτηση για το αντίστοιχο πεδίο ελέγχου ταυτότητας αντί της παροχής αυτόματης τιμής.</p>
+<p>Έρχεται σε διένεξη με το <code>form_entries.value</code>.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="Από το sing-box 1.15.0"></aside>
+<p>Επιτρέπει την αποσύνδεση του τελικού σημείου όταν χρειάζεται.</p>
+<h2 id="udp-nat-fields">Πεδία UDP NAT</h2>
+<p>Για λεπτομέρειες, ανατρέξτε στα <a href="/el/docs/configuration/shared/udp-nat/">Πεδία UDP NAT</a>.</p>
+<h2 id="dial-fields">Πεδία Dial</h2>
+<p>Για λεπτομέρειες, ανατρέξτε στα <a href="/el/docs/configuration/shared/dial/">Πεδία Dial</a>.</p>
+<h2 id="interactive-authentication">Διαδραστικός έλεγχος ταυτότητας</h2>
+<p>Χρησιμοποιήστε <code>Εργαλεία</code> &gt; <code>Τελικά σημεία</code> στον πίνακα ελέγχου του sing-box ή σε οποιοδήποτε γραφικό πρόγραμμα-πελάτη του sing-box για έλεγχο ταυτότητας και διαχείριση του τελικού σημείου.</p>
+<h2 id="dns">DNS</h2>
+<p>Διαμορφώστε έναν <a href="/el/docs/configuration/dns/server/openconnect/">διακομιστή DNS OpenConnect</a> για να χρησιμοποιήσετε τις προωθημένες ρυθμίσεις DNS.</p>
+14:["$","$L23",null,{"lang":"el","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Πρόγραμμα-πελάτης OpenConnect","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Πρόγραμμα-πελάτης OpenConnect · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/el/docs/configuration/endpoint/openconnect/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

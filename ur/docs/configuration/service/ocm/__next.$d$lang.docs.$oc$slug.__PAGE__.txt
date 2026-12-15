@@ -1,0 +1,181 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1932,<aside data-type="error" data-title="sing-box 1.14.10 میں ہٹا دیا گیا">
+<p>OCM سروس کو sing-box 1.14.10 میں ہٹا دیا گیا تھا۔ اس استعمال کی کوئی قدر نہیں ہے؛ اس کے بجائے ADE استعمال کریں۔ یہ سروس طویل عرصے سے درست طریقے سے کام کرنے سے قاصر ہے اور اس میں خطرات لاحق ہیں۔</p>
+</aside>
+<p>OCM (OpenAI Codex Multiplexer) سروس ایک ملٹی پلیکسنگ سروس ہے جو آپ کو کسٹم ٹوکنز کے ذریعے دور سے اپنی مقامی OpenAI Codex سبسکرپشن تک رسائی کی اجازت دیتی ہے۔</p>
+<p>یہ آپ کی مقامی مشین پر OpenAI کے API کے ساتھ OAuth توثیق سنبھالتی ہے جبکہ ریموٹ کلائنٹس کو کسٹم ٹوکنز استعمال کر کے توثیق کی اجازت دیتی ہے۔</p>
+<h3 id="structure">ساخت</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ocm&quot;,
+
+  ... // لسن فیلڈز
+
+  &quot;credential_path&quot;: &quot;&quot;,
+  &quot;usages_path&quot;: &quot;&quot;,
+  &quot;users&quot;: [],
+  &quot;headers&quot;: {},
+  &quot;detour&quot;: &quot;&quot;,
+  &quot;tls&quot;: {}
+}
+</code></pre>
+<h3 id="listen-fields">لسن فیلڈز</h3>
+<p>تفصیلات کے لیے <a href="/ur/docs/configuration/shared/listen/">لسن فیلڈز</a> دیکھیں۔</p>
+<h3 id="fields">فیلڈز</h3>
+<h4 id="credential_path">credential_path</h4>
+<p>OpenAI OAuth اسناد فائل کا پاتھ۔</p>
+<p>متعین نہ ہونے پر ڈیفالٹ یہ ہے:</p>
+<ul>
+<li>اگر <code>CODEX_HOME</code> ماحولیاتی متغیر سیٹ ہو تو <code>$CODEX_HOME/auth.json</code></li>
+<li>بصورت دیگر <code>~/.codex/auth.json</code></li>
+</ul>
+<p>ریفریش شدہ ٹوکنز خودکار طور پر اسی مقام پر واپس لکھ دیے جاتے ہیں۔</p>
+<h4 id="usages_path">usages_path</h4>
+<p>مجموعی API استعمال کے اعداد و شمار محفوظ کرنے والی فائل کا پاتھ۔</p>
+<p>متعین نہ ہونے پر استعمال کی ٹریکنگ غیر فعال ہوتی ہے۔</p>
+<p>فعال ہونے پر، سروس جامع اعداد و شمار ٹریک اور محفوظ کرتی ہے، بشمول:</p>
+<ul>
+<li>درخواستوں کی تعداد</li>
+<li>ٹوکن استعمال (ان پٹ، آؤٹ پٹ، کیش شدہ)</li>
+<li>OpenAI API قیمتوں کی بنیاد پر USD میں شمار کردہ لاگت</li>
+</ul>
+<p>اعداد و شمار ماڈل اور توثیق فعال ہونے پر اختیاری طور پر صارف کے لحاظ سے منظم کیے جاتے ہیں۔</p>
+<p>اعداد و شمار کی فائل ہر منٹ اور سروس بند ہونے پر خودکار طور پر محفوظ کی جاتی ہے۔</p>
+<h4 id="users">users</h4>
+<p>ٹوکن توثیق کے لیے مجاز صارفین کی فہرست۔</p>
+<p>خالی ہونے پر کسی توثیق کی ضرورت نہیں۔</p>
+<p>آبجیکٹ فارمیٹ:</p>
+<pre><code class="language-json">{
+  &quot;name&quot;: &quot;&quot;,
+  &quot;token&quot;: &quot;&quot;
+}
+</code></pre>
+<p>آبجیکٹ فیلڈز:</p>
+<ul>
+<li><code>name</code>: ٹریکنگ مقاصد کے لیے صارف نام شناخت کنندہ۔</li>
+<li><code>token</code>: توثیق کے لیے Bearer ٹوکن۔ کلائنٹس <code>Authorization: Bearer &lt;token&gt;</code> ہیڈر سیٹ کر کے توثیق کرتے ہیں۔</li>
+</ul>
+<h4 id="headers">headers</h4>
+<p>OpenAI API کو بھیجنے کے لیے کسٹم HTTP ہیڈرز۔</p>
+<p>یہ ہیڈرز اسی نام والے کسی بھی موجودہ ہیڈر کو اوور رائیڈ کر دیں گے۔</p>
+<h4 id="detour">detour</h4>
+<p>OpenAI API سے منسلک ہونے کے لیے آؤٹ باؤنڈ ٹیگ۔</p>
+<h4 id="tls">tls</h4>
+<p>TLS کنفیگریشن، <a href="/ur/docs/configuration/shared/tls/#inbound">TLS</a> دیکھیں۔</p>
+<h3 id="example">مثال</h3>
+<h4 id="server">سرور</h4>
+<pre><code class="language-json">{
+  &quot;services&quot;: [
+    {
+      &quot;type&quot;: &quot;ocm&quot;,
+      &quot;listen&quot;: &quot;127.0.0.1&quot;,
+      &quot;listen_port&quot;: 8080
+    }
+  ]
+}
+</code></pre>
+<h4 id="client">کلائنٹ</h4>
+<p><code>~/.codex/config.toml</code> میں شامل کریں:</p>
+<pre><code class="language-toml"># profile = &quot;ocm&quot;                # بطور ڈیفالٹ پروفائل سیٹ کریں
+
+[model_providers.ocm]
+name = &quot;OCM Proxy&quot;
+base_url = &quot;http://127.0.0.1:8080/v1&quot;
+supports_websockets = true
+
+[profiles.ocm]
+model_provider = &quot;ocm&quot;
+# model = &quot;gpt-5.4&quot;              # اگر تازہ ترین ماڈل ابھی تک عوام کے لیے جاری نہیں کیا گیا
+# model_reasoning_effort = &quot;xhigh&quot;
+</code></pre>
+<p>پھر چلائیں:</p>
+<pre><code class="language-bash">codex --profile ocm
+</code></pre>
+<h3 id="example-with-authentication">توثیق کے ساتھ مثال</h3>
+<h4 id="server-1">سرور</h4>
+<pre><code class="language-json">{
+  &quot;services&quot;: [
+    {
+      &quot;type&quot;: &quot;ocm&quot;,
+      &quot;listen&quot;: &quot;0.0.0.0&quot;,
+      &quot;listen_port&quot;: 8080,
+      &quot;usages_path&quot;: &quot;./codex-usages.json&quot;,
+      &quot;users&quot;: [
+        {
+          &quot;name&quot;: &quot;alice&quot;,
+          &quot;token&quot;: &quot;sk-ocm-hello-world&quot;
+        },
+        {
+          &quot;name&quot;: &quot;bob&quot;,
+          &quot;token&quot;: &quot;sk-ocm-hello-bob&quot;
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+<h4 id="client-1">کلائنٹ</h4>
+<p><code>~/.codex/config.toml</code> میں شامل کریں:</p>
+<pre><code class="language-toml"># profile = &quot;ocm&quot;                # بطور ڈیفالٹ پروفائل سیٹ کریں
+
+[model_providers.ocm]
+name = &quot;OCM Proxy&quot;
+base_url = &quot;http://127.0.0.1:8080/v1&quot;
+supports_websockets = true
+experimental_bearer_token = &quot;sk-ocm-hello-world&quot;
+
+[profiles.ocm]
+model_provider = &quot;ocm&quot;
+# model = &quot;gpt-5.4&quot;              # اگر تازہ ترین ماڈل ابھی تک عوام کے لیے جاری نہیں کیا گیا
+# model_reasoning_effort = &quot;xhigh&quot;
+</code></pre>
+<p>پھر چلائیں:</p>
+<pre><code class="language-bash">codex --profile ocm
+</code></pre>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ur","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OCM","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/service/ocm","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ur","slug":["configuration","service","ocm"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ur","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ur","dir":"rtl","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OCM · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ur/docs/configuration/service/ocm/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

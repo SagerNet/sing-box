@@ -1,0 +1,142 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/masque-client","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"fr","slug":["configuration","endpoint","masque-client"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"fr","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","fr","docs","configuration","endpoint","masque-client",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"fr","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T1736,<aside data-type="info" data-title="Depuis sing-box 1.15.0"></aside>
+<p>Le point de terminaison <code>masque-client</code> est un client de proxy IP sur HTTP (<a href="https://datatracker.ietf.org/doc/html/rfc9484">RFC 9484</a>, CONNECT-IP).</p>
+<h2 id="structure">Structure</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;masque-client&quot;,
+  &quot;tag&quot;: &quot;masque-client&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 443,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;protocol&quot;: &quot;connect-ip&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;version&quot;: 0,
+  &quot;disable_version_fallback&quot;: false,
+  &quot;http2_connect_mode&quot;: &quot;extended&quot;,
+  &quot;capsule_include_context_id&quot;: true,
+  &quot;tls&quot;: {},
+  &quot;address&quot;: [],
+  &quot;advertise_routes&quot;: [],
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1280,
+  &quot;on_demand&quot;: false,
+
+  ... // Champs HTTP2 / Champs QUIC
+  ... // Champs UDP NAT
+  ... // Champs de connexion
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Vous pouvez omettre les crochets de tableau JSON [] lorsque le contenu ne comporte qu’un seul élément</p>
+</aside>
+<h2 id="fields">Champs</h2>
+<h3 id="server">server</h3>
+<p><strong>Obligatoire</strong></p>
+<p>L’adresse du serveur.</p>
+<h3 id="server_port">server_port</h3>
+<p><strong>Obligatoire</strong></p>
+<p>Le port du serveur.</p>
+<h3 id="username">username</h3>
+<p>Nom d’utilisateur de l’autorisation Basic.</p>
+<h3 id="password">password</h3>
+<p>Mot de passe de l’autorisation Basic.</p>
+<h3 id="protocol">protocol</h3>
+<p>Jeton de protocole envoyé dans l’en-tête HTTP/1.1 <code>Upgrade</code> ou dans le pseudo-en-tête <code>:protocol</code> de l’Extended CONNECT HTTP/2 et HTTP/3.</p>
+<p><code>connect-ip</code> par défaut.</p>
+<h3 id="path">path</h3>
+<p>Chemin du modèle d’URI de la ressource de proxy IP ; peut contenir les variables <code>target</code> et <code>ipproto</code>.</p>
+<p><code>/.well-known/masque/ip/{target}/{ipproto}/</code> est utilisé par défaut.</p>
+<h3 id="headers">headers</h3>
+<p>En-têtes supplémentaires de la requête HTTP.</p>
+<h3 id="version">version</h3>
+<p>Version HTTP.</p>
+<p>Valeurs disponibles : <code>1</code>, <code>2</code>, <code>3</code>.</p>
+<p><code>3</code> est utilisé par défaut.</p>
+<p>Avec <code>2</code>, les <a href="#quic-fields">champs QUIC</a> sont remplacés par les <a href="#http2-fields">champs HTTP2</a>.</p>
+<h3 id="disable_version_fallback">disable_version_fallback</h3>
+<p>Désactive le repli automatique vers une version HTTP inférieure.</p>
+<h3 id="http2_connect_mode">http2_connect_mode</h3>
+<p>Sélectionne le format de requête CONNECT pour HTTP/2, y compris lors du repli depuis HTTP/3.</p>
+<ul>
+<li><code>extended</code> (par défaut) utilise l’Extended CONNECT avec <a href="#protocol">protocol</a> et <a href="#path">path</a>.</li>
+<li><code>plain</code> envoie une requête CONNECT classique vers l’hôte et le port. Elle omet <code>:protocol</code>, <code>:scheme</code> et <code>:path</code> et n’ajoute pas l’en-tête <code>Capsule-Protocol</code>. Utilisez <a href="#headers">headers</a> pour tout en-tête exigé par le serveur.</li>
+</ul>
+<h3 id="capsule_include_context_id">capsule_include_context_id</h3>
+<p>Inclut le Context ID 0 avant chaque paquet IP dans les capsules DATAGRAM. Activé par défaut.</p>
+<p>Désactivez cette option pour les serveurs qui envoient et reçoivent des paquets IP bruts dans les capsules DATAGRAM.
+Les datagrammes HTTP/3 natifs incluent toujours le Context ID.</p>
+<h3 id="tls">tls</h3>
+<p>Configuration TLS ; voir <a href="/fr/docs/configuration/shared/tls/#outbound">TLS</a>.</p>
+<p>Requis pour HTTP/3.</p>
+<h3 id="address">address</h3>
+<p>Adresses de tunnel locales statiques en notation CIDR, par exemple <code>192.0.2.2/32</code> et <code>2001:db8::2/128</code>.</p>
+<p>Si ce champ est vide, le client demande des adresses au serveur.
+S’il est configuré, le client utilise ces adresses pour chaque connexion et ignore les attributions d’adresses du serveur.
+Le client accepte les paquets destinés à ces préfixes en plus de <a href="#advertise_routes">advertise_routes</a>.</p>
+<h3 id="advertise_routes">advertise_routes</h3>
+<p>Liste de préfixes IP à annoncer au serveur.</p>
+<p>Le serveur achemine le trafic de ces préfixes vers ce point de terminaison, où il est traité comme trafic entrant.</p>
+<h3 id="system">system</h3>
+<p>Utilise une interface système.</p>
+<p>Nécessite des privilèges et ne doit pas entrer en conflit avec des interfaces système existantes.</p>
+<p>Si cette option est désactivée, sing-box utilise la pile réseau interne.</p>
+<h3 id="name">name</h3>
+<p>Nom d’interface personnalisé pour l’interface système.</p>
+<p>Un nom d’interface <code>masque</code> généré automatiquement est utilisé par défaut.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU du tunnel.</p>
+<p><code>1280</code> est utilisé par défaut.</p>
+<h3 id="on_demand">on_demand</h3>
+<p>Autorise la déconnexion du point de terminaison lorsque c’est nécessaire.</p>
+<h2 id="http2-fields">Champs HTTP2</h2>
+<p>Lorsque <code>version</code> vaut <code>2</code>.</p>
+<p>Voir <a href="/fr/docs/configuration/shared/http2/">Champs HTTP2</a> pour plus de détails.</p>
+<h2 id="quic-fields">Champs QUIC</h2>
+<p>Lorsque <code>version</code> vaut <code>3</code> (par défaut).</p>
+<p>Voir <a href="/fr/docs/configuration/shared/quic/">Champs QUIC</a> pour plus de détails.</p>
+<h2 id="udp-nat-fields">Champs UDP NAT</h2>
+<p>Voir <a href="/fr/docs/configuration/shared/udp-nat/">Champs UDP NAT</a> pour plus de détails.</p>
+<h2 id="dial-fields">Champs de connexion</h2>
+<p>Voir <a href="/fr/docs/configuration/shared/dial/">Champs de connexion</a> pour plus de détails.</p>
+14:["$","$L23",null,{"lang":"fr","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Client MASQUE","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Client MASQUE · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/fr/docs/configuration/endpoint/masque-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

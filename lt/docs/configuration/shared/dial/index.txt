@@ -1,0 +1,230 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/dial","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"lt","slug":["configuration","shared","dial"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"lt","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","lt","docs","configuration","shared","dial",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"lt","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T27e0,<aside data-type="info" data-title="Pakeitimai sing-box 1.14.0 versijoje">
+<ul>
+<li>⚠️ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⚠️ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Pakeitimai sing-box 1.13.0 versijoje">
+<ul>
+<li>➕ <a href="#disable_tcp_keep_alive">disable_tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive">tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive_interval">tcp_keep_alive_interval</a></li>
+<li>➕ <a href="#bind_address_no_port">bind_address_no_port</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Pakeitimai sing-box 1.12.0 versijoje">
+<ul>
+<li>➕ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⏳ <a href="#domain_strategy">domain_strategy</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Pakeitimai sing-box 1.11.0 versijoje">
+<ul>
+<li>➕ <a href="#network_strategy">network_strategy</a></li>
+<li>⚠️ <a href="#fallback_delay">fallback_delay</a></li>
+<li>⚠️ <a href="#network_type">network_type</a></li>
+<li>⚠️ <a href="#fallback_network_type">fallback_network_type</a></li>
+</ul>
+</aside>
+<h3 id="structure">Struktūra</h3>
+<pre><code class="language-json">{
+  &quot;detour&quot;: &quot;&quot;,
+  &quot;bind_interface&quot;: &quot;&quot;,
+  &quot;inet4_bind_address&quot;: &quot;&quot;,
+  &quot;inet6_bind_address&quot;: &quot;&quot;,
+  &quot;bind_address_no_port&quot;: false,
+  &quot;routing_mark&quot;: 0,
+  &quot;reuse_addr&quot;: false,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;connect_timeout&quot;: &quot;&quot;,
+  &quot;tcp_fast_open&quot;: false,
+  &quot;tcp_multi_path&quot;: false,
+  &quot;disable_tcp_keep_alive&quot;: false,
+  &quot;tcp_keep_alive&quot;: &quot;&quot;,
+  &quot;tcp_keep_alive_interval&quot;: &quot;&quot;,
+  &quot;udp_fragment&quot;: false,
+
+  &quot;domain_resolver&quot;: &quot;&quot;, // arba {}
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;network_type&quot;: [],
+  &quot;fallback_network_type&quot;: [],
+  &quot;fallback_delay&quot;: &quot;&quot;,
+
+  // Pasenę
+  
+  &quot;domain_strategy&quot;: &quot;&quot;
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Kai turinys yra tik vienas elementas, JSON masyvo [] žymės galima nenurodyti</p>
+</aside>
+<h3 id="fields">Laukai</h3>
+<h4 id="detour">detour</h4>
+<p>Aukštesnio lygio (upstream) išeinančiojo ryšio žymė.</p>
+<p>Įjungus, visi kiti laukai bus ignoruojami.</p>
+<h4 id="bind_interface">bind_interface</h4>
+<p>Tinklo sąsaja, su kuria susieti ryšį.</p>
+<h4 id="inet4_bind_address">inet4_bind_address</h4>
+<p>IPv4 adresas, su kuriuo susieti ryšį.</p>
+<h4 id="inet6_bind_address">inet6_bind_address</h4>
+<p>IPv6 adresas, su kuriuo susieti ryšį.</p>
+<h4 id="bind_address_no_port">bind_address_no_port</h4>
+<aside data-type="info" data-title="">
+<p>Palaikoma tik Linux sistemoje.</p>
+</aside>
+<p>Nerezervuoti prievado susiejant su šaltinio adresu.</p>
+<p>Tai leidžia pakartotinai naudoti tą patį šaltinio prievadą keliems ryšiams, jei visas ketvertas (šaltinio IP, šaltinio prievadas, paskirties IP, paskirties prievadas) išlieka unikalus.</p>
+<h4 id="routing_mark">routing_mark</h4>
+<aside data-type="info" data-title="">
+<p>Palaikoma tik Linux sistemoje.</p>
+</aside>
+<p>Nustatyti netfilter maršrutizavimo žymę (routing mark).</p>
+<p>Palaikomi sveikieji skaičiai (pvz., <code>1234</code>) ir šešioliktainės eilutės (pvz., <code>&quot;0x1234&quot;</code>).</p>
+<h4 id="reuse_addr">reuse_addr</h4>
+<p>Pakartotinai naudoti klausyklės adresą.</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="">
+<p>Palaikoma tik Linux sistemoje.</p>
+</aside>
+<p>Nustatyti tinklo vardų srities pavadinimą arba kelią.</p>
+<p>Nuo sing-box 1.14.0 taip pat galima naudoti <a href="/lt/docs/configuration/network-namespace/">tinklo vardų srities</a> žymę.
+Reikėtų vengti nurodyti <code>unshare</code> tinklo vardų sritį.</p>
+<h4 id="connect_timeout">connect_timeout</h4>
+<p>Prisijungimo laukimo laikas golang Duration formatu.</p>
+<p>Trukmės eilutė yra pasirinktinai su ženklu pateikiama dešimtainių skaičių seka, kurių kiekvienas turi neprivalomą trupmeninę dalį ir vieneto galūnę,
+pvz., „300ms”, „-1.5h” arba „2h45m”.
+Galiojantys laiko vienetai: „ns”, „us” (arba „µs”), „ms”, „s”, „m”, „h”.</p>
+<h4 id="tcp_fast_open">tcp_fast_open</h4>
+<p>Įjungti TCP Fast Open.</p>
+<h4 id="tcp_multi_path">tcp_multi_path</h4>
+<aside data-type="warn" data-title="">
+<p>Reikia Go 1.21.</p>
+</aside>
+<p>Įjungti TCP Multi Path.</p>
+<h4 id="disable_tcp_keep_alive">disable_tcp_keep_alive</h4>
+<p>Išjungti TCP keep-alive.</p>
+<h4 id="tcp_keep_alive">tcp_keep_alive</h4>
+<aside data-type="info" data-title="">
+<p>Numatytoji reikšmė pakeista iš <code>10m</code> į <code>5m</code>.</p>
+</aside>
+<p>Pradinis TCP keep-alive laikotarpis.</p>
+<p>Numatytoji reikšmė – <code>5m</code>.</p>
+<h4 id="tcp_keep_alive_interval">tcp_keep_alive_interval</h4>
+<p>TCP keep-alive intervalas.</p>
+<p>Numatytoji reikšmė – <code>75s</code>.</p>
+<h4 id="udp_fragment">udp_fragment</h4>
+<p>Įjungti UDP fragmentavimą.</p>
+<h4 id="domain_resolver">domain_resolver</h4>
+<aside data-type="warn" data-title="">
+<p><code>outbound</code> DNS taisyklių elementai nebenaudotini ir bus pašalinti sing-box 1.14.0 versijoje, todėl nuo sing-box 1.14.0 šis elementas bus privalomas išeinantiesiems ryšiams / galiniams taškams, serverio adrese naudojantiems domeno vardą.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p><code>domain_resolver</code> arba <code>route.default_domain_resolver</code> yra neprivalomi, kai sukonfigūruotas tik vienas DNS serveris.</p>
+</aside>
+<p>Nustatyti domenų skyriklį domenų vardams spręsti.</p>
+<p>Ši parinktis naudoja tą patį formatą kaip <a href="/lt/docs/configuration/dns/rule_action/#route">route DNS taisyklės veiksmas</a> be <code>action</code> lauko.</p>
+<p>Nustačius šią parinktį tiesiogiai į eilutę, tai atitinka šios parinkties <code>server</code> lauko nustatymą.</p>
+<table>
+<thead>
+<tr><th>Išeinantysis ryšys / galinis taškas</th><th>Paveikti domenai</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>Domenas užklausoje</td></tr>
+<tr><td>kiti</td><td>Domenas serverio adrese, ECH konfigūracijos užklausos domenas</td></tr>
+</tbody>
+</table>
+<h4 id="network_strategy">network_strategy</h4>
+<aside data-type="info" data-title="">
+<p>Palaikoma tik Android ir „Apple” platformų grafinėse programose su įjungta <code>auto_detect_interface</code>.</p>
+</aside>
+<p>Tinklo sąsajų parinkimo strategija.</p>
+<p>Galimos reikšmės:</p>
+<ul>
+<li><code>default</code> (numatytoji): Jungtis prie numatytojo tinklo arba <code>network_type</code> nurodytų tinklų nuosekliai.</li>
+<li><code>hybrid</code>: Jungtis prie visų tinklų arba <code>network_type</code> nurodytų tinklų vienu metu.</li>
+<li><code>fallback</code>: Jungtis prie numatytojo tinklo arba <code>network_type</code> nurodytų pageidaujamų tinklų vienu metu ir bandyti atsarginius tinklus, kai šie nepasiekiami arba pasibaigia laukimo laikas.</li>
+</ul>
+<p><code>fallback</code> atveju, kai pageidaujamos sąsajos nepavyksta arba pasibaigia laukimo laikas,
+pereina į 15 s greito atsarginio perjungimo būseną (jungiasi prie visų pageidaujamų ir atsarginių tinklų vienu metu),
+ir nedelsiant iš jos išeina, jei pageidaujami tinklai atsigauna.</p>
+<p>Nesuderinama su <code>bind_interface</code>, <code>inet4_bind_address</code> ir <code>inet6_bind_address</code>.</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p>Palaikoma tik Android ir „Apple” platformų grafinėse programose su įjungta <code>auto_detect_interface</code>.</p>
+</aside>
+<p>Tinklų tipai, naudojami su <code>default</code> arba <code>hybrid</code> tinklo strategija, arba
+pageidaujami tinklų tipai, naudojami su <code>fallback</code> tinklo strategija.</p>
+<p>Galimos reikšmės: <code>wifi</code>, <code>cellular</code>, <code>ethernet</code>, <code>other</code>.</p>
+<p>Pagal numatytuosius nustatymus naudojamas numatytasis įrenginio tinklas.</p>
+<h4 id="fallback_network_type">fallback_network_type</h4>
+<aside data-type="info" data-title="">
+<p>Palaikoma tik Android ir „Apple” platformų grafinėse programose su įjungta <code>auto_detect_interface</code>.</p>
+</aside>
+<p>Atsarginių tinklų tipai, kai naudojant <code>fallback</code> tinklo strategiją pageidaujami tinklai nepasiekiami arba pasibaigia laukimo laikas.</p>
+<p>Pagal numatytuosius nustatymus naudojami visi kiti tinklai, išskyrus pageidaujamus.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<aside data-type="info" data-title="">
+<p>Palaikoma tik Android ir „Apple” platformų grafinėse programose su įjungta <code>auto_detect_interface</code>.</p>
+</aside>
+<p>Laikas, kurį laukiama prieš pradedant RFC 6555 Fast Fallback ryšį.</p>
+<p><code>domain_strategy</code> atveju tai laikas, kurį laukiama ryšio sėkmės, prieš darant prielaidą,
+kad IPv4/IPv6 sukonfigūruotas neteisingai, ir pereinant prie kito tipo adresų.</p>
+<p><code>network_strategy</code> atveju tai laikas, kurį laukiama ryšio sėkmės, prieš pereinant
+prie kitų sąsajų.</p>
+<p>Veikia tik tada, kai nustatyta <code>domain_strategy</code> arba <code>network_strategy</code>.</p>
+<p>Numatytoji reikšmė – <code>300ms</code>.</p>
+<h4 id="domain_strategy">domain_strategy</h4>
+<aside data-type="error" data-title="Nenaudotina nuo sing-box 1.12.0">
+<p><code>domain_strategy</code> nebenaudotinas ir bus pašalintas sing-box 1.14.0 versijoje; žr. <a href="/lt/docs/migration/#migrate-outbound-domain-strategy-option-to-domain-resolver">Perkėlimas</a>.</p>
+</aside>
+<p>Galimos reikšmės: <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>.</p>
+<p>Nustačius, užklausiamas domeno vardas prieš jungiantis bus išspręstas į IP.</p>
+<table>
+<thead>
+<tr><th>Išeinantysis ryšys</th><th>Paveikti domenai</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>Domenas užklausoje</td></tr>
+<tr><td>kiti</td><td>Domenas serverio adrese</td></tr>
+</tbody>
+</table>
+14:["$","$L23",null,{"lang":"lt","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Dial laukai","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Dial laukai · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/lt/docs/configuration/shared/dial/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

@@ -1,0 +1,281 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2d7e,<aside data-type="info" data-title="Ändringar i sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+<li>⚠️ <a href="#reject">reject</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Ändringar i sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#disable_optimistic_cache">resolve.disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">resolve.timeout</a></li>
+<li>➕ <a href="#tls_spoof">tls_spoof</a></li>
+<li>➕ <a href="#tls_spoof_method">tls_spoof_method</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Ändringar i sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#tls_fragment">tls_fragment</a></li>
+<li>➕ <a href="#tls_fragment_fallback_delay">tls_fragment_fallback_delay</a></li>
+<li>➕ <a href="#tls_record_fragment">tls_record_fragment</a></li>
+<li>➕ <a href="#disable_cache">resolve.disable_cache</a></li>
+<li>➕ <a href="#rewrite_ttl">resolve.rewrite_ttl</a></li>
+<li>➕ <a href="#client_subnet">resolve.client_subnet</a></li>
+</ul>
+</aside>
+<h2 id="final-actions">Slutliga åtgärder</h2>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;, // standard
+  &quot;outbound&quot;: &quot;&quot;,
+ 
+  ... // Fält för route-options
+}
+</code></pre>
+<p><code>route</code> ärver det klassiska regelbeteendet att routa anslutningen till angiven outbound.</p>
+<h4 id="outbound">outbound</h4>
+<p><strong>Obligatoriskt</strong></p>
+<p>Tagg för mål-outbound.</p>
+<h4 id="route-options-fields">Fält för route-options</h4>
+<p>Se fälten för <code>route-options</code> nedan.</p>
+<h3 id="bypass">bypass</h3>
+<aside data-type="info" data-title="">
+<p>Stöds endast på Linux när <code>auto_redirect</code> är aktiverat.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;bypass&quot;,
+  &quot;outbound&quot;: &quot;&quot;,
+
+  ... // Fält för route-options
+}
+</code></pre>
+<p><code>bypass</code> kringgår sing-box på kärnnivå för <code>auto_redirect</code>-anslutningar vid förhandsmatchning.</p>
+<p>För anslutningar som inte använder <code>auto_redirect</code> och för redan etablerade anslutningar
+är beteendet detsamma som för <code>route</code> om <code>outbound</code> anges;
+annars hoppas regeln över.</p>
+<h4 id="outbound-1">outbound</h4>
+<p>Tagg för mål-outbound.</p>
+<p>Om detta inte anges matchar regeln endast vid <a href="/sv/docs/configuration/shared/pre-match/">förhandsmatchning</a>
+från <code>auto_redirect</code> och hoppas över i andra sammanhang.</p>
+<h4 id="route-options-fields-1">Fält för route-options</h4>
+<p>Se fälten för <code>route-options</code> nedan.</p>
+<h3 id="reject">reject</h3>
+<aside data-type="info" data-title="Ändringar i sing-box 1.13.0">
+<p>Du kan avvisa (eller svara direkt på) ICMP-ekobegäranden (ping) med åtgärden <code>reject</code>.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;default&quot;, // standard
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code> avvisar anslutningar</p>
+<p>Den angivna metoden används för att avvisa tun-anslutningar om åtgärden <code>sniff</code> ännu inte har utförts.</p>
+<p>För icke-tun-anslutningar och redan etablerade anslutningar stängs anslutningen helt enkelt.</p>
+<h4 id="method">method</h4>
+<p>För TCP- och UDP-anslutningar:</p>
+<ul>
+<li><code>default</code>: Svara med TCP RST för TCP-anslutningar och ICMP port unreachable för UDP-paket.</li>
+<li><code>drop</code>: Kasta paket.</li>
+</ul>
+<p>För ICMP-ekobegäranden:</p>
+<ul>
+<li><code>default</code>: Svara med ICMP host unreachable.</li>
+<li><code>drop</code>: Kasta paket.</li>
+<li><code>reply</code>: Svara med ICMP echo reply.</li>
+</ul>
+<h4 id="no_drop">no_drop</h4>
+<p>Om detta inte är aktiverat skrivs <code>method</code> tillfälligt över till <code>drop</code> efter 50 träffar inom 30s.</p>
+<p>Inte tillgängligt när <code>method</code> är inställt på <code>drop</code>.</p>
+<h3 id="hijack-dns">hijack-dns</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;hijack-dns&quot;
+}
+</code></pre>
+<p><code>hijack-dns</code> fångar upp DNS-förfrågningar till sing-box DNS-modul.</p>
+<h2 id="non-final-actions">Icke-slutliga åtgärder</h2>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;override_address&quot;: &quot;&quot;,
+  &quot;override_port&quot;: 0,
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;fallback_delay&quot;: &quot;&quot;,
+  &quot;udp_disable_domain_unmapping&quot;: false,
+  &quot;udp_connect&quot;: false,
+  &quot;udp_timeout&quot;: &quot;&quot;,
+  &quot;tls_fragment&quot;: false,
+  &quot;tls_fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;tls_record_fragment&quot;: false,
+  &quot;tls_spoof&quot;: &quot;&quot;,
+  &quot;tls_spoof_method&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>route-options</code> anger alternativ för routning.</p>
+<h4 id="override_address">override_address</h4>
+<p>Åsidosätt anslutningens måladress.</p>
+<h4 id="override_port">override_port</h4>
+<p>Åsidosätt anslutningens målport.</p>
+<h4 id="network_strategy">network_strategy</h4>
+<p>Se <a href="/sv/docs/configuration/shared/dial/#network_strategy">Dial-fält</a> för mer information.</p>
+<p>Har endast effekt om outbound är <code>direct</code> utan att <code>outbound.bind_interface</code>,
+<code>outbound.inet4_bind_address</code> och <code>outbound.inet6_bind_address</code> har angetts.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<p>Se <a href="/sv/docs/configuration/shared/dial/#fallback_delay">Dial-fält</a> för mer information.</p>
+<h4 id="udp_disable_domain_unmapping">udp_disable_domain_unmapping</h4>
+<p>Om detta är aktiverat skickas, för UDP-proxyförfrågningar adresserade till en domän,
+den ursprungliga paketadressen tillbaka i svaret istället för den mappade domänen.</p>
+<p>Det här alternativet används för kompatibilitet med klienter som
+inte har stöd för att ta emot UDP-paket med domänadresser, t.ex. Surge.</p>
+<h4 id="udp_connect">udp_connect</h4>
+<p>Om detta är aktiverat görs ett försök att ansluta UDP-anslutningen till målet istället för att lyssna.</p>
+<h4 id="udp_timeout">udp_timeout</h4>
+<p>Tidsgräns för UDP-anslutningar.</p>
+<p>Att ange ett större värde än UDP-tidsgränsen i inbounds har ingen effekt.</p>
+<p>Standardvärde för protokollavlyssnade anslutningar:</p>
+<table>
+<thead>
+<tr><th>Tidsgräns</th><th>Protokoll</th></tr>
+</thead>
+<tbody>
+<tr><td><code>10s</code></td><td><code>dns</code>, <code>ntp</code>, <code>stun</code></td></tr>
+<tr><td><code>30s</code></td><td><code>quic</code>, <code>dtls</code></td></tr>
+</tbody>
+</table>
+<p>Om inget protokoll har avlyssnats identifieras följande portar som protokoll som standard:</p>
+<table>
+<thead>
+<tr><th>Port</th><th>Protokoll</th></tr>
+</thead>
+<tbody>
+<tr><td>53</td><td><code>dns</code></td></tr>
+<tr><td>123</td><td><code>ntp</code></td></tr>
+<tr><td>443</td><td><code>quic</code></td></tr>
+<tr><td>3478</td><td><code>stun</code></td></tr>
+</tbody>
+</table>
+<h4 id="tls_fragment">tls_fragment</h4>
+<p>Fragmentera TLS-handskakningar för att kringgå brandväggar.</p>
+<p>Den här funktionen är avsedd att kringgå enkla brandväggar baserade på <strong>paketmatchning i klartext</strong>
+och bör inte användas för att kringgå faktisk censur.</p>
+<p>På grund av låg prestanda bör du prova <code>tls_record_fragment</code> först och bara tillämpa detta på servernamn som du vet är blockerade.</p>
+<p>På Linux, Apple-plattformar och Windows (administratörsbehörighet krävs)
+kan väntetiden identifieras automatiskt. Annars sker en återgång till
+att vänta under en fast tid som anges av <code>tls_fragment_fallback_delay</code>.</p>
+<p>Om den faktiska väntetiden dessutom understiger 20 ms sker också en återgång till den fasta väntetiden,
+eftersom målet då antas vara lokalt eller bakom en transparent proxy.</p>
+<h4 id="tls_fragment_fallback_delay">tls_fragment_fallback_delay</h4>
+<p>Reservvärde som används när TLS-segmentering inte kan avgöra väntetiden automatiskt.</p>
+<p><code>500ms</code> används som standard.</p>
+<h4 id="tls_record_fragment">tls_record_fragment</h4>
+<p>Fragmentera TLS-handskakningen i flera TLS-poster för att kringgå brandväggar.</p>
+<h4 id="tls_spoof">tls_spoof</h4>
+<aside data-type="info" data-title="Sedan sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Stöds endast på Linux, macOS och Windows och kräver utökade behörigheter.</p>
+</aside>
+<p>Injicera en förfalskad TLS ClientHello med denna SNI före den riktiga,
+för att lura SNI-filtrerande mellanenheter som tillåter vissa värdnamn.</p>
+<p>Se utgående TLS <a href="/sv/docs/configuration/shared/tls/#spoof"><code>spoof</code></a> för mer information
+och nödvändiga behörigheter.</p>
+<h4 id="tls_spoof_method">tls_spoof_method</h4>
+<aside data-type="info" data-title="Sedan sing-box 1.14.0"></aside>
+<p>Hur det förfalskade segmentet avvisas av den riktiga servern. Se utgående TLS
+<a href="/sv/docs/configuration/shared/tls/#spoof_method"><code>spoof_method</code></a> för den fullständiga tabellen
+med giltiga värden och plattformskommentarer.</p>
+<h3 id="sniff">sniff</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;sniff&quot;,
+  &quot;sniffer&quot;: [],
+  &quot;timeout&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>sniff</code> utför protokollavlyssning på anslutningar.</p>
+<h4 id="sniffer">sniffer</h4>
+<p>Aktiverade avlyssnare.</p>
+<p>Alla avlyssnare är aktiverade som standard.</p>
+<p>Tillgängliga protokollvärden finns under <a href="/sv/docs/configuration/route/sniff/">Protokollavlyssning</a></p>
+<h4 id="timeout">timeout</h4>
+<p>Tidsgräns för avlyssning.</p>
+<p><code>300ms</code> används som standard.</p>
+<h3 id="resolve">resolve</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;resolve&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null
+}
+</code></pre>
+<p><code>resolve</code> slår upp begärans destination från domän till IP-adresser.</p>
+<h4 id="server">server</h4>
+<p>Anger DNS-servertagg som ska användas istället för att välja via DNS-routning.</p>
+<h4 id="strategy">strategy</h4>
+<p>DNS-uppslagningsstrategi; tillgängliga värden är <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code> och <code>ipv6_only</code>.</p>
+<p><code>dns.strategy</code> används som standard.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>Inaktivera cache och spara inte i cache för denna förfrågan.</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="Sedan sing-box 1.14.0"></aside>
+<p>Inaktivera optimistisk DNS-cachelagring för denna förfrågan.</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>Skriv om TTL i DNS-svar.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="Sedan sing-box 1.14.0"></aside>
+<p>Åsidosätt tidsgränsen för DNS-förfrågan vid detta uppslag.</p>
+<p>Åsidosätter <code>dns.timeout</code>.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>Lägg till en extra <code>edns0-subnet</code> OPT-post med angivet IP-prefix i varje förfrågan som standard.</p>
+<p>Om värdet är en IP-adress istället för ett prefix läggs <code>/32</code> eller <code>/128</code> till automatiskt.</p>
+<p>Åsidosätter <code>dns.client_subnet</code>.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"sv","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Regelåtgärd","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/route/rule_action","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"sv","slug":["configuration","route","rule_action"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"sv","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"sv","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Regelåtgärd · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/sv/docs/configuration/route/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

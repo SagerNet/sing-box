@@ -1,0 +1,122 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1dab,<h4 id="ui-ఎంపికలు">UI ఎంపికలు</h4>
+<ul>
+<li>నోటిఫికేషన్‌లో రియల్‌టైమ్ నెట్‌వర్క్ వేగాన్ని ప్రదర్శించడం</li>
+</ul>
+<h4 id="సేవ">సేవ</h4>
+<p>ForegroundService లేదా VpnService (TUN అవసరమైనప్పుడు) ద్వారా sing-box ను అమలు చేయడానికి SFA మిమ్మల్ని అనుమతిస్తుంది.</p>
+<h4 id="tun">TUN</h4>
+<p>SFA, Android VpnService ద్వారా ప్రత్యేక అధికారాలు అవసరం లేని TUN అమలును అందిస్తుంది.</p>
+<table>
+<thead>
+<tr><th>TUN ఇన్‌బౌండ్ ఎంపిక</th><th>అందుబాటులో ఉంది</th><th>గమనిక</th></tr>
+</thead>
+<tbody>
+<tr><td><code>interface_name</code></td><td>❌</td><td>Android ద్వారా నిర్వహించబడుతుంది</td></tr>
+<tr><td><code>address</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>mtu</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>auto_route</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>strict_route</code></td><td>❌</td><td>అమలు చేయబడలేదు</td></tr>
+<tr><td><code>route_address</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>route_exclude_address</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>stack</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>include_interface</code></td><td>❌</td><td>అనుమతి లేదు</td></tr>
+<tr><td><code>exclude_interface</code></td><td>❌</td><td>అనుమతి లేదు</td></tr>
+<tr><td><code>include_uid</code></td><td>❌</td><td>అనుమతి లేదు</td></tr>
+<tr><td><code>exclude_uid</code></td><td>❌</td><td>అనుమతి లేదు</td></tr>
+<tr><td><code>include_android_user</code></td><td>❌</td><td>అనుమతి లేదు</td></tr>
+<tr><td><code>include_package</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>exclude_package</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>platform</code></td><td>✅</td><td>/</td></tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr><th>రూటింగ్/DNS నియమ ఎంపిక</th><th>అందుబాటులో ఉంది</th><th>గమనిక</th></tr>
+</thead>
+<tbody>
+<tr><td><code>process_name</code></td><td>❌</td><td>అనుమతి లేదు</td></tr>
+<tr><td><code>process_path</code></td><td>❌</td><td>అనుమతి లేదు</td></tr>
+<tr><td><code>process_path_regex</code></td><td>❌</td><td>అనుమతి లేదు</td></tr>
+<tr><td><code>package_name</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>package_name_regex</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>user</code></td><td>❌</td><td>బదులుగా <code>package_name</code> ఉపయోగించండి</td></tr>
+<tr><td><code>user_id</code></td><td>❌</td><td>బదులుగా <code>package_name</code> ఉపయోగించండి</td></tr>
+<tr><td><code>wifi_ssid</code></td><td>✅</td><td>ఖచ్చితమైన స్థాన అనుమతి అవసరం</td></tr>
+<tr><td><code>wifi_bssid</code></td><td>✅</td><td>ఖచ్చితమైన స్థాన అనుమతి అవసరం</td></tr>
+</tbody>
+</table>
+<aside data-type="info" data-title="Google Play వెర్షన్">
+<p>Google Play, SFA ను <code>QUERY_ALL_PACKAGES</code> అనుమతిని ఉపయోగించడానికి అనుమతించదు,
+కాబట్టి ప్రతి-యాప్ ప్రాక్సీ మరియు <code>package_name</code> నియమాలను ఉపయోగించడానికి Google Play వెర్షన్‌కు Shizuku, Root లేదా Xposed అవసరం.</p>
+</aside>
+<aside data-type="info" data-title="సిస్టమ్ DNS">
+<p>Android ప్రామాణిక సిస్టమ్ DNS ప్రశ్నలు యాప్‌ల తరపున <code>netd</code> ద్వారా పంపబడతాయి,
+కాబట్టి మూల యాప్ DNS నియమాలకు కనిపించదు; బదులుగా <code>route.rules</code> లో <code>package_name</code> ను కాన్ఫిగర్ చేయండి.</p>
+</aside>
+<h3 id="ఓవర్రైడ్">ఓవర్‌రైడ్</h3>
+<p>ప్రొఫైల్ కాన్ఫిగరేషన్ అంశాలను ప్లాట్‌ఫారమ్-నిర్దిష్ట విలువలతో ఓవర్‌రైడ్ చేస్తుంది.</p>
+<h4 id="ప్రతి-యాప్-ప్రాక్సీ">ప్రతి-యాప్ ప్రాక్సీ</h4>
+<p><code>include_package</code> మరియు <code>exclude_package</code> కాన్ఫిగరేషన్ అంశాలను ఓవర్‌రైడ్ చేయడానికి, ప్రాక్సీ లేదా బైపాస్ అవసరమైన
+Android యాప్‌ల జాబితాను గ్రాఫికల్ ఇంటర్‌ఫేస్‌లో ఎంచుకోవడానికి SFA మిమ్మల్ని అనుమతిస్తుంది.</p>
+<p>ముఖ్యంగా, సెలెక్టర్ &quot;చైనా యాప్‌లు&quot; స్కానింగ్ ఫీచర్‌ను కూడా అందిస్తుంది, ఇది ప్రాక్సీ అవసరం లేని యాప్‌లను బైపాస్ చేయడానికి
+చైనీస్ వినియోగదారులకు అద్భుతమైన అనుభవాన్ని అందిస్తుంది. ప్రత్యేకంగా, dex క్లాస్ పాత్ మరియు ఇతర మార్గాల ద్వారా చైనా అప్లికేషన్ లేదా SDK
+లక్షణాలను స్కాన్ చేయడం వల్ల, దాదాపు ఏదీ తప్పిపోదు.</p>
+<aside data-type="warn" data-title="లాక్‌డౌన్">
+<p>ప్రతి-యాప్ ప్రాక్సీని సిస్టమ్ <em>ఎల్లప్పుడూ ఆన్‌లో ఉండే VPN</em> మరియు <em>VPN లేని కనెక్షన్‌లను బ్లాక్ చేయండి</em> (Lockdown) తో కలిపి ఉపయోగించలేము,
+ఎందుకంటే VPN నుండి మినహాయించబడిన యాప్‌ల నెట్‌వర్క్ యాక్సెస్‌ను Android నిరోధిస్తుంది.
+బదులుగా, <code>route.rules</code> లో <code>package_name</code> తో యాప్‌లను బైపాస్ చేసి, వాటిని <code>direct</code> అవుట్‌బౌండ్‌కు రూట్ చేయండి.</p>
+</aside>
+<h3 id="ఇతరాలు">ఇతరాలు</h3>
+<ul>
+<li>వర్కింగ్ డైరెక్టరీ <code>/sdcard/Android/data/io.nekohasekai.sfa/files</code> (బాహ్య ఫైళ్ల డైరెక్టరీ) వద్ద ఉంది</li>
+<li>క్రాష్ లాగ్‌లు <code>$working_directory/crash_reports</code> కింద ఆర్కైవ్ చేయబడతాయి</li>
+</ul>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"te","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"ఫీచర్‌లు","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"clients/android/features","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"te","slug":["clients","android","features"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"te","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"te","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ఫీచర్‌లు · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/te/docs/clients/android/features/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

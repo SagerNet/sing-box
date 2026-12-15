@@ -1,0 +1,257 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/route/rule_action","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"tr","slug":["configuration","route","rule_action"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"tr","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","tr","docs","configuration","route","rule_action",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"tr","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T2fd1,<aside data-type="info" data-title="sing-box 1.13.0 sürümündeki değişiklikler">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+<li>⚠️ <a href="#reject">reject</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0 sürümündeki değişiklikler">
+<ul>
+<li>➕ <a href="#disable_optimistic_cache">resolve.disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">resolve.timeout</a></li>
+<li>➕ <a href="#tls_spoof">tls_spoof</a></li>
+<li>➕ <a href="#tls_spoof_method">tls_spoof_method</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 sürümündeki değişiklikler">
+<ul>
+<li>➕ <a href="#tls_fragment">tls_fragment</a></li>
+<li>➕ <a href="#tls_fragment_fallback_delay">tls_fragment_fallback_delay</a></li>
+<li>➕ <a href="#tls_record_fragment">tls_record_fragment</a></li>
+<li>➕ <a href="#disable_cache">resolve.disable_cache</a></li>
+<li>➕ <a href="#rewrite_ttl">resolve.rewrite_ttl</a></li>
+<li>➕ <a href="#client_subnet">resolve.client_subnet</a></li>
+</ul>
+</aside>
+<h2 id="final-actions">Nihai eylemler</h2>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;, // varsayılan
+  &quot;outbound&quot;: &quot;&quot;,
+ 
+  ... // route-options alanları
+}
+</code></pre>
+<p><code>route</code>, bağlantıyı belirtilen giden bağlantıya yönlendiren klasik kural davranışını devralır.</p>
+<h4 id="outbound">outbound</h4>
+<p><strong>Zorunlu</strong></p>
+<p>Hedef giden bağlantının etiketi.</p>
+<h4 id="route-options-fields">route-options alanları</h4>
+<p>Aşağıdaki <code>route-options</code> alanlarına bakın.</p>
+<h3 id="bypass">bypass</h3>
+<aside data-type="info" data-title="">
+<p>Yalnızca <code>auto_redirect</code> etkinleştirilmiş Linux sistemlerde desteklenir.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;bypass&quot;,
+  &quot;outbound&quot;: &quot;&quot;,
+
+  ... // route-options alanları
+}
+</code></pre>
+<p><code>bypass</code>, ön eşlemede otomatik yönlendirme bağlantıları için sing-box’ı çekirdek düzeyinde atlar.</p>
+<p>Otomatik yönlendirme dışındaki bağlantılar ve hâlihazırda kurulmuş bağlantılar için <code>outbound</code> belirtilmişse davranış <code>route</code> ile aynıdır; aksi hâlde kural atlanır.</p>
+<h4 id="outbound-1">outbound</h4>
+<p>Hedef giden bağlantının etiketi.</p>
+<p>Belirtilmezse kural yalnızca otomatik yönlendirmeden gelen <a href="/tr/docs/configuration/shared/pre-match/">ön eşleme</a> sırasında eşleşir ve diğer bağlamlarda atlanır.</p>
+<h4 id="route-options-fields-1">route-options alanları</h4>
+<p>Aşağıdaki <code>route-options</code> alanlarına bakın.</p>
+<h3 id="reject">reject</h3>
+<aside data-type="info" data-title="sing-box 1.13.0 sürümündeki değişiklikler">
+<p><code>reject</code> eylemini kullanarak ICMP yankı (ping) isteklerini reddedebilir (veya doğrudan yanıtlayabilirsiniz).</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;default&quot;, // varsayılan
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code> bağlantıları reddeder.</p>
+<p>Belirtilen yöntem, henüz <code>sniff</code> eylemi gerçekleştirilmemişse tun bağlantılarını reddetmek için kullanılır.</p>
+<p>tun dışındaki bağlantılar ve hâlihazırda kurulmuş bağlantılar yalnızca kapatılır.</p>
+<h4 id="method">method</h4>
+<p>TCP ve UDP bağlantıları için:</p>
+<ul>
+<li><code>default</code>: TCP bağlantıları için TCP RST, UDP paketleri için ICMP bağlantı noktası erişilemez yanıtı verir.</li>
+<li><code>drop</code>: Paketleri düşürür.</li>
+</ul>
+<p>ICMP yankı istekleri için:</p>
+<ul>
+<li><code>default</code>: ICMP ana bilgisayar erişilemez yanıtı verir.</li>
+<li><code>drop</code>: Paketleri düşürür.</li>
+<li><code>reply</code>: ICMP yankı yanıtı verir.</li>
+</ul>
+<h4 id="no_drop">no_drop</h4>
+<p>Etkinleştirilmezse 30 saniyede 50 tetiklemeden sonra <code>method</code> geçici olarak <code>drop</code> değeriyle değiştirilir.</p>
+<p><code>method</code> değeri <code>drop</code> olarak ayarlandığında kullanılamaz.</p>
+<h3 id="hijack-dns">hijack-dns</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;hijack-dns&quot;
+}
+</code></pre>
+<p><code>hijack-dns</code>, DNS isteklerini sing-box DNS modülüne yönlendirir.</p>
+<h2 id="non-final-actions">Nihai olmayan eylemler</h2>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;override_address&quot;: &quot;&quot;,
+  &quot;override_port&quot;: 0,
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;fallback_delay&quot;: &quot;&quot;,
+  &quot;udp_disable_domain_unmapping&quot;: false,
+  &quot;udp_connect&quot;: false,
+  &quot;udp_timeout&quot;: &quot;&quot;,
+  &quot;tls_fragment&quot;: false,
+  &quot;tls_fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;tls_record_fragment&quot;: false,
+  &quot;tls_spoof&quot;: &quot;&quot;,
+  &quot;tls_spoof_method&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>route-options</code> yönlendirme için seçenekler ayarlar.</p>
+<h4 id="override_address">override_address</h4>
+<p>Bağlantı hedef adresini geçersiz kılar.</p>
+<h4 id="override_port">override_port</h4>
+<p>Bağlantı hedef bağlantı noktasını geçersiz kılar.</p>
+<h4 id="network_strategy">network_strategy</h4>
+<p>Ayrıntılar için <a href="/tr/docs/configuration/shared/dial/#network_strategy">Dial alanları</a> bölümüne bakın.</p>
+<p>Yalnızca giden bağlantı <code>outbound.bind_interface</code>, <code>outbound.inet4_bind_address</code> ve <code>outbound.inet6_bind_address</code> ayarlanmamış <code>direct</code> ise etkili olur.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<p>Ayrıntılar için <a href="/tr/docs/configuration/shared/dial/#fallback_delay">Dial alanları</a> bölümüne bakın.</p>
+<h4 id="udp_disable_domain_unmapping">udp_disable_domain_unmapping</h4>
+<p>Etkinleştirilirse bir alan adına yöneltilen UDP proxy istekleri için yanıtta eşlenen alan adı yerine özgün paket adresi gönderilir.</p>
+<p>Bu seçenek, Surge gibi alan adı adresli UDP paketlerini almayı desteklemeyen istemcilerle uyumluluk için kullanılır.</p>
+<h4 id="udp_connect">udp_connect</h4>
+<p>Etkinleştirilirse UDP bağlantısını dinlemek yerine hedefe bağlamaya çalışır.</p>
+<h4 id="udp_timeout">udp_timeout</h4>
+<p>UDP bağlantıları için zaman aşımı süresi.</p>
+<p>Gelen bağlantılardaki UDP zaman aşımından daha büyük bir değer ayarlamak etkili olmaz.</p>
+<p>Protokolü algılanmış bağlantılar için varsayılan değer:</p>
+<table>
+<thead>
+<tr><th>Zaman Aşımı</th><th>Protokol</th></tr>
+</thead>
+<tbody>
+<tr><td><code>10s</code></td><td><code>dns</code>, <code>ntp</code>, <code>stun</code></td></tr>
+<tr><td><code>30s</code></td><td><code>quic</code>, <code>dtls</code></td></tr>
+</tbody>
+</table>
+<p>Hiçbir protokol algılanmazsa aşağıdaki bağlantı noktaları varsayılan olarak protokol şeklinde tanınır:</p>
+<table>
+<thead>
+<tr><th>Bağlantı Noktası</th><th>Protokol</th></tr>
+</thead>
+<tbody>
+<tr><td>53</td><td><code>dns</code></td></tr>
+<tr><td>123</td><td><code>ntp</code></td></tr>
+<tr><td>443</td><td><code>quic</code></td></tr>
+<tr><td>3478</td><td><code>stun</code></td></tr>
+</tbody>
+</table>
+<h4 id="tls_fragment">tls_fragment</h4>
+<p>Güvenlik duvarlarını atlamak için TLS el sıkışmalarını parçalar.</p>
+<p>Bu özellik <strong>düz metin paket eşleştirmesine</strong> dayalı basit güvenlik duvarlarını aşmak için tasarlanmıştır ve gerçek sansürü aşmak için kullanılmamalıdır.</p>
+<p>Düşük performans nedeniyle önce <code>tls_record_fragment</code> deneyin ve yalnızca engellendiği bilinen sunucu adlarına uygulayın.</p>
+<p>Linux, Apple platformları ve (yönetici ayrıcalığı gerektiren) Windows’ta bekleme süresi otomatik olarak algılanabilir. Aksi hâlde <code>tls_fragment_fallback_delay</code> ile belirtilen sabit süreyi beklemeye geri döner.</p>
+<p>Ayrıca gerçek bekleme süresi 20ms’den azsa hedefin yerel veya saydam bir proxy arkasında olduğu varsayıldığından sabit süreyi beklemeye geri döner.</p>
+<h4 id="tls_fragment_fallback_delay">tls_fragment_fallback_delay</h4>
+<p>TLS bölümlemesi bekleme süresini otomatik olarak belirleyemediğinde kullanılan yedek değer.</p>
+<p>Varsayılan olarak <code>500ms</code> kullanılır.</p>
+<h4 id="tls_record_fragment">tls_record_fragment</h4>
+<p>Güvenlik duvarlarını atlamak için TLS el sıkışmasını birden fazla TLS kaydına parçalar.</p>
+<h4 id="tls_spoof">tls_spoof</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 sürümünden itibaren"></aside>
+<aside data-type="info" data-title="">
+<p>Yalnızca Linux, macOS ve Windows’ta desteklenir ve yükseltilmiş ayrıcalıklar gerektirir.</p>
+</aside>
+<p>Belirli ana bilgisayar adlarına izin veren SNI filtreleyici ara kutuları yanıltmak için gerçek TLS ClientHello’dan önce bu SNI’yi taşıyan sahte bir TLS ClientHello enjekte eder.</p>
+<p>Ayrıntılar ve gerekli ayrıcalıklar için giden TLS <a href="/tr/docs/configuration/shared/tls/#spoof"><code>spoof</code></a> bölümüne bakın.</p>
+<h4 id="tls_spoof_method">tls_spoof_method</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 sürümünden itibaren"></aside>
+<p>Sahte bölümün gerçek sunucu tarafından nasıl reddedileceği. Kabul edilen değerlerin tam tablosu ve platform notları için giden TLS <a href="/tr/docs/configuration/shared/tls/#spoof_method"><code>spoof_method</code></a> bölümüne bakın.</p>
+<h3 id="sniff">sniff</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;sniff&quot;,
+  &quot;sniffer&quot;: [],
+  &quot;timeout&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>sniff</code> bağlantılarda protokol algılama gerçekleştirir.</p>
+<h4 id="sniffer">sniffer</h4>
+<p>Etkin algılayıcılar.</p>
+<p>Varsayılan olarak tüm algılayıcılar etkindir.</p>
+<p>Kullanılabilir protokol değerleri <a href="/tr/docs/configuration/route/sniff/">Protokol Algılama</a> bölümünde bulunabilir.</p>
+<h4 id="timeout">timeout</h4>
+<p>Algılama için zaman aşımı süresi.</p>
+<p>Varsayılan olarak <code>300ms</code> kullanılır.</p>
+<h3 id="resolve">resolve</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;resolve&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null
+}
+</code></pre>
+<p><code>resolve</code>, istek hedefini alan adından IP adreslerine çözümler.</p>
+<h4 id="server">server</h4>
+<p>DNS yönlendirmesi aracılığıyla seçmek yerine kullanılacak DNS sunucusu etiketini belirtir.</p>
+<h4 id="strategy">strategy</h4>
+<p>DNS çözümleme stratejisi; kullanılabilir değerler: <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>.</p>
+<p>Varsayılan olarak <code>dns.strategy</code> kullanılır.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>Bu sorguda önbelleği ve önbelleğe kaydetmeyi devre dışı bırakır.</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 sürümünden itibaren"></aside>
+<p>Bu sorguda iyimser DNS önbelleğe almayı devre dışı bırakır.</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>DNS yanıtlarındaki TTL değerini yeniden yazar.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 sürümünden itibaren"></aside>
+<p>Bu arama için DNS sorgusu zaman aşımını geçersiz kılar.</p>
+<p><code>dns.timeout</code> değerini geçersiz kılar.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>Varsayılan olarak her sorguya belirtilen IP önekiyle bir <code>edns0-subnet</code> OPT ek kaydı ekler.</p>
+<p>Değer önek yerine bir IP adresiyse otomatik olarak <code>/32</code> veya <code>/128</code> eklenir.</p>
+<p><code>dns.client_subnet</code> değerini geçersiz kılar.</p>
+14:["$","$L23",null,{"lang":"tr","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Kural Eylemi","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Kural Eylemi · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/tr/docs/configuration/route/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

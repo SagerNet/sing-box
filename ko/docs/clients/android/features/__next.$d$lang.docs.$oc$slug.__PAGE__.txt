@@ -1,0 +1,121 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T121d,<h4 id="ui-옵션">UI 옵션</h4>
+<ul>
+<li>알림에 실시간 네트워크 속도 표시</li>
+</ul>
+<h4 id="서비스">서비스</h4>
+<p>SFA를 사용하면 ForegroundService 또는 VpnService(TUN이 필요한 경우)를 통해 sing-box를 실행할 수 있습니다.</p>
+<h4 id="tun">TUN</h4>
+<p>SFA는 Android VpnService를 통해 비특권 TUN 구현을 제공합니다.</p>
+<table>
+<thead>
+<tr><th>TUN 인바운드 옵션</th><th>사용 가능</th><th>비고</th></tr>
+</thead>
+<tbody>
+<tr><td><code>interface_name</code></td><td>❌</td><td>Android에서 관리</td></tr>
+<tr><td><code>address</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>mtu</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>auto_route</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>strict_route</code></td><td>❌</td><td>구현되지 않음</td></tr>
+<tr><td><code>route_address</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>route_exclude_address</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>stack</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>include_interface</code></td><td>❌</td><td>권한 없음</td></tr>
+<tr><td><code>exclude_interface</code></td><td>❌</td><td>권한 없음</td></tr>
+<tr><td><code>include_uid</code></td><td>❌</td><td>권한 없음</td></tr>
+<tr><td><code>exclude_uid</code></td><td>❌</td><td>권한 없음</td></tr>
+<tr><td><code>include_android_user</code></td><td>❌</td><td>권한 없음</td></tr>
+<tr><td><code>include_package</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>exclude_package</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>platform</code></td><td>✅</td><td>/</td></tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr><th>라우팅/DNS 규칙 옵션</th><th>사용 가능</th><th>비고</th></tr>
+</thead>
+<tbody>
+<tr><td><code>process_name</code></td><td>❌</td><td>권한 없음</td></tr>
+<tr><td><code>process_path</code></td><td>❌</td><td>권한 없음</td></tr>
+<tr><td><code>process_path_regex</code></td><td>❌</td><td>권한 없음</td></tr>
+<tr><td><code>package_name</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>package_name_regex</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>user</code></td><td>❌</td><td>대신 <code>package_name</code> 사용</td></tr>
+<tr><td><code>user_id</code></td><td>❌</td><td>대신 <code>package_name</code> 사용</td></tr>
+<tr><td><code>wifi_ssid</code></td><td>✅</td><td>정밀한 위치 권한 필요</td></tr>
+<tr><td><code>wifi_bssid</code></td><td>✅</td><td>정밀한 위치 권한 필요</td></tr>
+</tbody>
+</table>
+<aside data-type="info" data-title="Google Play 버전">
+<p>Google Play는 SFA의 <code>QUERY_ALL_PACKAGES</code> 권한 사용을 허용하지 않으므로,
+Google Play 버전에서 앱별 프록시와 <code>package_name</code> 규칙을 사용하려면 Shizuku, Root 또는 Xposed가 필요합니다.</p>
+</aside>
+<aside data-type="info" data-title="시스템 DNS">
+<p>Android 표준 시스템 DNS 쿼리는 앱을 대신하여 <code>netd</code>가 전송하므로
+DNS 규칙에서는 요청을 보낸 앱을 확인할 수 없습니다. 대신 <code>route.rules</code>에서 <code>package_name</code>을 구성하세요.</p>
+</aside>
+<h3 id="재정의">재정의</h3>
+<p>프로필 구성 항목을 플랫폼별 값으로 재정의합니다.</p>
+<h4 id="앱별-프록시">앱별 프록시</h4>
+<p>SFA를 사용하면 GUI에서 프록시 또는 우회가 필요한 Android 앱 목록을 선택하여
+<code>include_package</code> 및 <code>exclude_package</code> 구성 항목을 재정의할 수 있습니다.</p>
+<p>특히 선택기는 ‘중국 앱’ 스캔 기능도 제공하여, 프록시가 필요 없는 앱을 우회하는 뛰어난 사용 경험을 중국 사용자에게 제공합니다.
+구체적으로 dex 클래스 경로 등의 방법으로 중국 앱 또는 SDK의 특징을 스캔하므로 누락되는 경우가 거의 없습니다.</p>
+<aside data-type="warn" data-title="잠금 모드">
+<p>Android는 VPN에서 제외된 앱의 네트워크 접근을 차단하므로,
+앱별 프록시는 시스템의 <em>상시 접속 VPN</em> 및 <em>VPN 없는 연결 차단</em>(잠금 모드)과 함께 사용할 수 없습니다.
+대신 <code>route.rules</code>에서 <code>package_name</code>으로 앱을 우회하고 <code>direct</code> 아웃바운드로 라우팅하세요.</p>
+</aside>
+<h3 id="기타">기타</h3>
+<ul>
+<li>작업 디렉터리는 <code>/sdcard/Android/data/io.nekohasekai.sfa/files</code>(외부 파일 디렉터리)에 있습니다</li>
+<li>크래시 로그는 <code>$working_directory/crash_reports</code> 아래에 보관됩니다</li>
+</ul>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ko","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"기능","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"clients/android/features","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ko","slug":["clients","android","features"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ko","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"기능 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ko/docs/clients/android/features/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

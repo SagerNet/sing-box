@@ -1,0 +1,449 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T6647,<aside data-type="info" data-title="Nuo sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Pakeitimai sing-box 1.15.0 versijoje">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<h2 id="structure">Struktūra</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-client&quot;,
+  &quot;tag&quot;: &quot;ovpn-client&quot;,
+
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1194,
+  &quot;servers&quot;: [
+    {
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 1194,
+      &quot;network&quot;: &quot;udp&quot;
+    }
+  ],
+  &quot;remote_random&quot;: false,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_retry&quot;: &quot;none&quot;,
+  &quot;static_challenge&quot;: &quot;&quot;,
+  &quot;static_challenge_echo&quot;: false,
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;server_name_type&quot;: &quot;name&quot;,
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;fragment&quot;: 0,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;compression&quot;: &quot;&quot;,
+  &quot;compression_lzo&quot;: &quot;&quot;,
+  &quot;allow_compression&quot;: &quot;no&quot;,
+  &quot;route_no_pull&quot;: false,
+  &quot;pull_filters&quot;: [
+    {
+      &quot;action&quot;: &quot;ignore&quot;,
+      &quot;text&quot;: &quot;route &quot;
+    }
+  ],
+  &quot;routes&quot;: [],
+  &quot;route_gateway&quot;: &quot;&quot;,
+  &quot;route_metric&quot;: 0,
+  &quot;redirect_gateway&quot;: false,
+  &quot;redirect_gateway_flags&quot;: [],
+  &quot;redirect_private&quot;: false,
+  &quot;block_ipv6&quot;: false,
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;ping_restart_disabled&quot;: false,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;tls_timeout&quot;: &quot;&quot;,
+  &quot;handshake_window&quot;: &quot;&quot;,
+  &quot;explicit_exit_notify&quot;: 0,
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;on_demand&quot;: false,
+
+  ... // UDP NAT laukai
+
+  ... // Dial laukai
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Kai turinys yra tik vienas elementas, JSON masyvo [] žymės galima nenurodyti.</p>
+</aside>
+<h2 id="fields">Laukai</h2>
+<h3 id="mode">mode</h3>
+<p>OpenVPN seanso režimas: <code>tls</code> arba <code>static_key</code>.</p>
+<p>Numatytoji reikšmė – <code>tls</code>.</p>
+<p><code>static_key</code> yra pasenęs OpenVPN režimas be TLS valdymo kanalo ir be priekinio slaptumo (forward secrecy).</p>
+<h3 id="server">server</h3>
+<p>OpenVPN serverio adresas.</p>
+<p>Privaloma nurodyti <code>server</code> arba <code>servers</code>.</p>
+<p>Nesuderinama su <code>servers</code>.</p>
+<h3 id="server_port">server_port</h3>
+<p>OpenVPN serverio prievadas.</p>
+<p>Privaloma, kai nustatytas <code>server</code>.</p>
+<h3 id="servers">servers</h3>
+<p>OpenVPN serverių sąrašas.</p>
+<p>Klientas bando serverius iš eilės ir, nepavykus prisijungti, pereina prie kito serverio.</p>
+<p>Privaloma nurodyti <code>server</code> arba <code>servers</code>.</p>
+<p>Nesuderinama su <code>server</code>.</p>
+<h3 id="serversserver">servers.server</h3>
+<p><strong>Privaloma</strong></p>
+<p>OpenVPN serverio adresas.</p>
+<h3 id="serversserver_port">servers.server_port</h3>
+<p><strong>Privaloma</strong></p>
+<p>OpenVPN serverio prievadas.</p>
+<h3 id="serversnetwork">servers.network</h3>
+<p>Šio serverio OpenVPN transporto tinklas: <code>udp</code> arba <code>tcp</code>.</p>
+<p>Pagal numatytuosius nustatymus naudojama aukščiausio lygio <code>network</code> reikšmė.</p>
+<h3 id="remote_random">remote_random</h3>
+<p>Prieš jungiantis atsitiktine tvarka sumaišyti <code>servers</code> sąrašą.</p>
+<p>Pagal numatytuosius nustatymus išjungta.</p>
+<h3 id="network">network</h3>
+<p>Numatytasis OpenVPN transporto tinklas: <code>udp</code> arba <code>tcp</code>.</p>
+<p>Numatytoji reikšmė – <code>udp</code>.</p>
+<p>Ši reikšmė taikoma <code>server</code> ir tiems <code>servers</code> įrašams, kurie neturi savo <code>network</code>.</p>
+<h3 id="address">address</h3>
+<p>Vietiniai IPv4 ir IPv6 tunelio prefiksai.</p>
+<p><code>static_key</code> režime privalomas bent vienas adresas. TLS režime šie adresai yra neprivalomi ir gali būti pakeisti iš serverio gautais adresais.</p>
+<h3 id="peer_address">peer_address</h3>
+<p>IPv4 tunelio partnerio adresas ir VPN tinklų sietuvas.</p>
+<p>Privaloma, kai <code>static_key</code> režime sukonfigūruotas IPv4 <code>address</code>.</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>IPv6 tunelio partnerio adresas ir VPN tinklų sietuvas.</p>
+<p>Privaloma, kai <code>static_key</code> režime sukonfigūruotas IPv6 <code>address</code>.</p>
+<h3 id="topology">topology</h3>
+<p>Tunelio topologija: <code>net30</code>, <code>p2p</code> arba <code>subnet</code>.</p>
+<p>TLS režime, jei tuščia, naudojama iš serverio gauta topologija.</p>
+<h3 id="username">username</h3>
+<p>Naudotojo vardas OpenVPN autentifikavimui naudotojo vardu ir slaptažodžiu.</p>
+<p>Galima tik TLS režime.</p>
+<h3 id="password">password</h3>
+<p>Slaptažodis OpenVPN autentifikavimui naudotojo vardu ir slaptažodžiu.</p>
+<h3 id="auth_retry">auth_retry</h3>
+<p>Veikimas nepavykus autentifikavimui naudotojo vardu ir slaptažodžiu: <code>none</code>, <code>nointeract</code> arba <code>interact</code>.</p>
+<p>Pagal numatytuosius nustatymus naudojama <code>none</code>, kuri nuolatinę autentifikavimo klaidą laiko galutine.</p>
+<p><code>nointeract</code> ir <code>interact</code> leidžia kartoti autentifikavimo bandymus.</p>
+<h3 id="static_challenge">static_challenge</h3>
+<p>Statinio iššūkio tekstas, rodomas prašant autentifikavimo atsakymo.</p>
+<h3 id="static_challenge_echo">static_challenge_echo</h3>
+<p>Rodyti statinio iššūkio atsakymą paprastu tekstu.</p>
+<h3 id="static_key">static_key</h3>
+<p>OpenVPN statinio rakto turinys.</p>
+<p>Privaloma <code>static_key</code> režime.</p>
+<p>Nesuderinama su <code>static_key_path</code>.</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>Kelias iki OpenVPN statinio rakto.</p>
+<p>Privaloma <code>static_key</code> režime, kai <code>static_key</code> nenustatytas.</p>
+<p>Nesuderinama su <code>static_key</code>.</p>
+<h3 id="key_direction">key_direction</h3>
+<p>Statinio rakto kryptis: <code>server</code> arba <code>client</code>.</p>
+<p>Jei tuščia, raktas naudojamas abiem kryptimis. Galima tik <code>static_key</code> režime.</p>
+<h3 id="tls">tls</h3>
+<p>Privaloma TLS režime.</p>
+<p>OpenVPN valdymo kanalo TLS konfigūracija.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>Tikėtinas serverio sertifikato vardas.</p>
+<p>Jei tuščias, sertifikato vardo tikrinimas išjungtas.</p>
+<h3 id="tlsserver_name_type">tls.server_name_type</h3>
+<p>Sertifikato laukas, kurį atitinka <code>tls.server_name</code>: <code>subject</code>, <code>name</code> arba <code>name-prefix</code>.</p>
+<p>Nustačius <code>tls.server_name</code>, pagal numatytuosius nustatymus naudojama <code>name</code>.</p>
+<p><code>subject</code> atitinka visą sertifikato subjektą, <code>name</code> tiksliai atitinka bendrąjį vardą (Common Name), o <code>name-prefix</code> – bendrojo vardo prefiksą.</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>Patikimo CA sertifikato turinys.</p>
+<p>Privaloma nurodyti vieną iš: <code>tls.certificate</code>, <code>tls.certificate_path</code> arba <code>tls.peer_fingerprint</code>.</p>
+<p>Nesuderinama su <code>tls.certificate_path</code>.</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>Kelias iki patikimo CA sertifikato.</p>
+<p>Privaloma nurodyti vieną iš: <code>tls.certificate</code>, <code>tls.certificate_path</code> arba <code>tls.peer_fingerprint</code>.</p>
+<p>Nesuderinama su <code>tls.certificate</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Kliento sertifikato turinys.</p>
+<p>Nesuderinama su <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Kelias iki kliento sertifikato.</p>
+<p>Nesuderinama su <code>tls.client_certificate</code>.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>Kliento privačiojo rakto turinys.</p>
+<p>Nesuderinama su <code>tls.client_key_path</code>.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>Kelias iki kliento privačiojo rakto.</p>
+<p>Nesuderinama su <code>tls.client_key</code>.</p>
+<p>Kliento sertifikatas ir raktas turi būti abu nustatyti arba abu tušti.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Leidžiami serverio galinio (leaf) sertifikato SHA-256 kontroliniai kodai.</p>
+<p>Kiekvienas kontrolinis kodas turi būti 64 mažųjų raidžių šešioliktainiai simboliai be skirtukų.</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>Kelias iki PEM arba DER sertifikatų atšaukimo sąrašo (CRL), skirto atšauktiems serverio sertifikatams atmesti.</p>
+<p>Pagal numatytuosius nustatymus išjungta.</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>Privalomos serverio sertifikato rakto naudojimo (key usage) kaukės, užrašytos šešioliktainėmis reikšmėmis OpenVPN <code>remote-cert-ku</code> formatu.</p>
+<p>Sertifikate turi būti visi bent vienos sukonfigūruotos kaukės bitai.</p>
+<p>Pagal numatytuosius nustatymus išjungta.</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>Privalomas serverio sertifikato išplėstinis rakto naudojimas (extended key usage).</p>
+<p>Priimami OpenSSL pavadinimai, objektų identifikatoriai (OID) ir pseudonimai <code>server</code> bei <code>client</code>.</p>
+<p>Nustačius, šis laukas pakeičia numatytąją <code>tls.remote_certificate_tls</code> patikrą.</p>
+<p>Nesuderinama su aiškiai sukonfigūruotu <code>tls.remote_certificate_tls</code>.</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>Partnerio sertifikato paskirties patikra: <code>server</code>, <code>client</code> arba <code>none</code>.</p>
+<p>Numatytoji reikšmė – <code>server</code>.</p>
+<p><code>none</code> išjungia sertifikato paskirties patikrą.</p>
+<p>Nesuderinama su <code>tls.remote_certificate_eku</code>.</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>Sertifikato profilis: <code>insecure</code>, <code>legacy</code>, <code>preferred</code> arba <code>suiteb</code>.</p>
+<p>Numatytoji reikšmė – <code>legacy</code>.</p>
+<p><code>insecure</code> priima MD5 ir SHA-1 pasirašytas sertifikatų grandines bei mažesnius senus raktus suderinamumui su neatnaujinamais partneriais. Naudokite tik tada, kai partnerio negalima atnaujinti. <code>legacy</code> priima SHA-1, bet atmeta MD5 parašus; <code>preferred</code> reikalauja stipresnių parašų ir raktų.</p>
+<p>Pasirinkus <code>suiteb</code>, TLS 1.2 šifrų sąrašas, kai <code>tls.cipher</code> tuščias, pagal numatytuosius nustatymus naudoja Suite B ECDHE-ECDSA AES-GCM rinkinius, o TLS grupės, kai <code>tls.groups</code> tuščias, – <code>secp256r1</code> ir <code>secp384r1</code>.</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>Pasenusi Netscape sertifikato tipo patikra: <code>server</code> arba <code>client</code>.</p>
+<p>Pagal numatytuosius nustatymus išjungta. Geriau naudokite <code>tls.remote_certificate_tls</code>.</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>Minimali TLS versija: <code>1.0</code>, <code>1.1</code>, <code>1.2</code> arba <code>1.3</code>.</p>
+<p>Numatytoji reikšmė – <code>1.2</code>.</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>Maksimali TLS versija: <code>1.0</code>, <code>1.1</code>, <code>1.2</code> arba <code>1.3</code>.</p>
+<p>Pagal numatytuosius nustatymus naudojama didžiausia palaikoma versija.</p>
+<p>Reikšmė negali būti mažesnė nei <code>tls.version_min</code>.</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>Dvitaškiais atskirti OpenSSL arba IANA šifrų rinkinių pavadinimai, leidžiami TLS 1.2 ir ankstesnėms versijoms, pvz., <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> arba <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>. Sąrašo tvarka ignoruojama.</p>
+<p>Jei tuščia, naudojami numatytieji TLS šifrų rinkiniai.</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>Dvitaškiais atskirtos TLS raktų mainų grupės. Sąrašo tvarka ignoruojama.</p>
+<p>Palaikomos grupės: <code>X25519</code>, <code>X25519MLKEM768</code>, <code>secp256r1</code>, <code>secp384r1</code> ir <code>secp521r1</code>, įskaitant jų įprastus OpenSSL ir NIST pseudonimus. Pavadinimai nejautrūs raidžių registrui.</p>
+<p>Jei tuščia, naudojamos numatytosios TLS grupės.</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>OpenVPN valdymo kanalo apgaubimas.</p>
+<p>Atitinka OpenVPN <code>tls-auth</code>, <code>tls-crypt</code> ir <code>tls-crypt-v2</code>.</p>
+<p>Jei tuščia, išjungta.</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p>Valdymo kanalo apgaubimo tipas: <code>tls_auth</code>, <code>tls_crypt</code> arba <code>tls_crypt_v2</code>.</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>Valdymo kanalo apgaubimo rakto turinys.</p>
+<p>Nesuderinama su <code>tls.control_wrap.key_path</code>.</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>Kelias iki valdymo kanalo apgaubimo rakto.</p>
+<p>Nesuderinama su <code>tls.control_wrap.key</code>.</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p><code>tls-auth</code> rakto kryptis: <code>server</code> arba <code>client</code>.</p>
+<p>Galima tik kai <code>tls.control_wrap.type</code> yra <code>tls_auth</code>. Jei tuščia, raktas naudojamas abiem kryptimis.</p>
+<h3 id="cipher">cipher</h3>
+<p>Duomenų kanalo šifras, naudojamas <code>static_key</code> režime.</p>
+<p>Jei tuščias, naudojamas numatytasis statinio rakto šifras <code>BF-CBC</code>. Statinio rakto šifrai apima <code>BF-CBC</code>, <code>CAST5-CBC</code>, <code>DES-CBC</code>, <code>DES-EDE-CBC</code>, <code>DES-EDE3-CBC</code>, AES-CBC, ARIA-CBC ir Camellia-CBC šeimas, <code>SEED-CBC</code>, <code>SM4-CBC</code> ir <code>NONE</code>.</p>
+<p>Galima tik <code>static_key</code> režime.</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>Leidžiami OpenVPN duomenų kanalo šifrai.</p>
+<p>Galima tik TLS režime.</p>
+<p>Pagal numatytuosius nustatymus naudojami <code>AES-256-GCM</code>, <code>AES-128-GCM</code> ir <code>CHACHA20-POLY1305</code>.</p>
+<p>AES-GCM šeima apima ir <code>AES-192-GCM</code>. Išlaikyti šifrai apima AES, ARIA, Camellia, DES, Blowfish ir CAST5 CBC, CFB bei OFB formas, SEED ir SM4 CBC, CFB bei OFB formas ir <code>NONE</code>. CFB ir OFB galimi tik TLS režime.</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>Duomenų kanalo šifras partneriams, nepalaikantiems šifro derinimo.</p>
+<p>Pagal numatytuosius nustatymus išjungta.</p>
+<p>Galima tik TLS režime.</p>
+<h3 id="auth">auth</h3>
+<p>OpenVPN duomenų kanalo autentifikavimo maišos funkcija (digest).</p>
+<p>Numatytoji reikšmė – <code>SHA1</code>. Taikoma tik ne AEAD duomenų šiframs ir <code>tls_auth</code>.</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>Didžiausias OpenVPN UDP paketo dydis, naudojamas tuneliu siunčiamų TCP ryšių MSS ribojimui (clamping).</p>
+<p>Jei tuščia, naudojama OpenVPN numatytoji reikšmė: <code>fragment</code>, jei sukonfigūruotas,
+kitu atveju <code>1492</code> numatytajam tunelio MTU arba sukonfigūruotas tunelio MTU.</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>Išjungti MSS ribojimą, įskaitant numatytąjį ribojimą.</p>
+<p>Nesuderinama su <code>mss_fix</code> ir <code>mss_fix_mode</code>.</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>OpenVPN MSS skaičiavimo režimas aiškiai nustatytam <code>mss_fix</code>: <code>mtu</code> arba <code>fixed</code>.</p>
+<p>Tuščia reikšmė naudoja įprastą OpenVPN inkapsuliavimą įvertinantį skaičiavimą. <code>mtu</code> taip pat įvertina išorines IP ir UDP/TCP transporto antraštes. <code>fixed</code> laiko <code>mss_fix</code> vidinio IPv4 paketo dydžiu.</p>
+<p>Reikia <code>mss_fix</code>.</p>
+<h3 id="fragment">fragment</h3>
+<p>Didžiausias OpenVPN UDP paketo dydis, naudojamas OpenVPN duomenų kanalo fragmentavimui.</p>
+<p>Išjungta, kai <code>0</code>. Nenulinė reikšmė turi būti bent <code>68</code>.</p>
+<p>Nesuderinama su TCP transportu.</p>
+<h3 id="replay_window">replay_window</h3>
+<p>UDP duomenų kanalo pakartojimo apsaugos (replay) lango dydis. Numatytoji reikšmė – <code>64</code>. Didžiausia – <code>65536</code>.</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>UDP duomenų kanalo pakartojimo apsaugos lango trukmė. Numatytoji reikšmė – <code>15s</code>, didžiausia – <code>10m</code>.</p>
+<p>Reikšmė turi būti nurodyta sveikomis sekundėmis.</p>
+<h3 id="compression">compression</h3>
+<p>OpenVPN <code>compress</code> kadravimo režimas: <code>none</code>, <code>no</code>, <code>lz4</code>, <code>lz4-v2</code>, <code>stub</code>, <code>stub-v2</code>, <code>disabled</code> arba <code>off</code>.</p>
+<p>Pagal numatytuosius nustatymus išjungta.</p>
+<h3 id="compression_lzo">compression_lzo</h3>
+<p>OpenVPN <code>comp-lzo</code> režimas: <code>none</code>, <code>no</code>, <code>yes</code>, <code>adaptive</code>, <code>asym</code>, <code>disabled</code> arba <code>off</code>.</p>
+<p>Pagal numatytuosius nustatymus išjungta.</p>
+<h3 id="allow_compression">allow_compression</h3>
+<p>Serverio siunčiamo glaudinimo politika: <code>no</code>, <code>asym</code> arba <code>yes</code>.</p>
+<p>Pagal numatytuosius nustatymus naudojama <code>no</code>, leidžianti tik glaudinimo stub kadravimą. <code>asym</code> priima suglaudintus paketus iš serverio, bet neglaudina siunčiamų paketų. <code>yes</code> yra senasis <code>asym</code> pseudonimas.</p>
+<p>Nustačius <code>no</code>, nesuderinama su ne stub glaudinimu, įjungtu per <code>compression</code> arba <code>compression_lzo</code>.</p>
+<h3 id="route_no_pull">route_no_pull</h3>
+<p>Ignoruoti serverio siunčiamus maršrutus, DNS ir DHCP nustatymus, maršrutų metrikas, <code>redirect-gateway</code>, <code>redirect-private</code>, <code>block-ipv6</code> ir <code>block-outside-dns</code>.</p>
+<p>Pagal numatytuosius nustatymus išjungta.</p>
+<h3 id="pull_filters">pull_filters</h3>
+<p>Sutvarkyti filtrai serverio siunčiamoms parinktims.</p>
+<p>Taikomas pirmasis filtras, kurio <code>text</code> yra raidžių registrui jautrus visos atsiųstos parinkties prefiksas. Jokio filtro neatitinkančios parinktys priimamos.</p>
+<h3 id="pull_filtersaction">pull_filters.action</h3>
+<p><strong>Privaloma</strong></p>
+<p>Filtro veiksmas: <code>accept</code>, <code>ignore</code> arba <code>reject</code>.</p>
+<p><code>accept</code> pritaiko parinktį, <code>ignore</code> ją atmeta, o <code>reject</code> nutraukia ryšį.</p>
+<h3 id="pull_filterstext">pull_filters.text</h3>
+<p><strong>Privaloma</strong></p>
+<p>Raidžių registrui jautrus prefiksas, tikrinamas su atsiųstos parinkties pavadinimu ir reikšme.</p>
+<p>Pavyzdžiui, <code>route </code> atitinka atsiųstas IPv4 maršruto parinktis, bet neatitinka <code>route-gateway</code>.</p>
+<h3 id="routes">routes</h3>
+<p>IPv4 ir IPv6 prefiksai, kuriems sing-box maršrutizavime teikiama pirmenybė per šį OpenVPN galinį tašką.</p>
+<p>Šie maršrutai naudojami papildomai prie maršrutų, priimtų iš serverio.</p>
+<h3 id="route_gateway">route_gateway</h3>
+<p>IPv4 tinklų sietuvas maršrutams per OpenVPN galinį tašką.</p>
+<p>Jei tuščias, naudojamas iš serverio gautas VPN tinklų sietuvas.</p>
+<h3 id="route_metric">route_metric</h3>
+<p>Numatytoji metrika maršrutams per OpenVPN galinį tašką.</p>
+<p>Kai <code>0</code>, naudojama platformos numatytoji reikšmė.</p>
+<h3 id="redirect_gateway">redirect_gateway</h3>
+<p>Teikti pirmenybę OpenVPN galiniam taškui visoms IPv4 paskirties vietoms sing-box maršrutizavime.</p>
+<p>Pagal numatytuosius nustatymus išjungta.</p>
+<h3 id="redirect_gateway_flags">redirect_gateway_flags</h3>
+<p>OpenVPN <code>redirect-gateway</code> vėliavėlės.</p>
+<p><code>!ipv4</code> išjungia IPv4 pirmenybę, <code>def1</code> ją išreiškia dviem <code>/1</code> prefiksais, o <code>ipv6</code> taip pat teikia pirmenybę atitinkamiems IPv6 prefiksams. <code>local</code>, <code>autolocal</code>, <code>bypass-dhcp</code> ir <code>bypass-dns</code> neturi poveikio. <code>block-local</code> nepalaikoma.</p>
+<p>Pagal numatytuosius nustatymus tuščia.</p>
+<h3 id="redirect_private">redirect_private</h3>
+<p>Priimti <code>redirect_gateway_flags</code> nepridedant numatytojo maršruto pirmenybės.</p>
+<p>Pagal numatytuosius nustatymus išjungta.</p>
+<h3 id="block_ipv6">block_ipv6</h3>
+<p>Vietiškai atmesti IPv6 srautą, užuot siuntus jį per VPN.</p>
+<p>Pagal numatytuosius nustatymus išjungta.</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>Intervalas, po kurio klientas siunčia duomenų kanalo ping, jei serveriui nebuvo išsiųstas joks paketas.</p>
+<p>Serverio atsiųsta OpenVPN <code>ping</code> reikšmė perrašo šią reikšmę.</p>
+<p>Reikšmė turi būti nurodyta sveikomis sekundėmis.</p>
+<p>Pagal numatytuosius nustatymus išjungta.</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>Laikas be gauto paketo, po kurio klientas iš naujo jungiasi prie serverio.</p>
+<p>Serverio atsiųsta OpenVPN <code>ping-restart</code> reikšmė perrašo šią reikšmę.</p>
+<p>Reikšmė turi būti nurodyta sveikomis sekundėmis.</p>
+<p>Jei tuščia, UDP ryšiams su įjungtu pull naudojama <code>120s</code>, kol serveris neatsiunčia kitos reikšmės. TCP ryšiams numatytasis gavimo laukimo laikas nenaudojamas.</p>
+<h3 id="ping_restart_disabled">ping_restart_disabled</h3>
+<p>Išjungti pradinį <code>120s</code> UDP pull laukimo laiką ir bet kokį vietiškai sukonfigūruotą ping-restart laukimo laiką.</p>
+<p>Nesuderinama su <code>ping_restart</code>.</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>OpenVPN TLS raktų atnaujinimo (renegotiation) intervalas.</p>
+<p>Jei tuščia, naudojama numatytoji OpenVPN reikšmė <code>1h</code>.</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>Išjungti laiku pagrįstą TLS raktų atnaujinimą, įskaitant numatytąjį intervalą.</p>
+<p>Nesuderinama su <code>renegotiate_interval</code>.</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>Atnaujinti duomenų kanalo raktus po šio baitų skaičiaus. <code>0</code> naudoja nuo šifro priklausomą OpenVPN numatytąją reikšmę.</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>Atnaujinti duomenų kanalo raktus po šio paketų skaičiaus. <code>0</code> naudoja nuo šifro priklausomą OpenVPN numatytąją reikšmę.</p>
+<h3 id="tls_timeout">tls_timeout</h3>
+<p>Pradinis TLS valdymo paketų pakartotinio siuntimo laukimo laikas. Jei tuščia, naudojama numatytoji OpenVPN reikšmė <code>2s</code>.</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>Didžiausias leidžiamas laikas pradiniam TLS rankos paspaudimui ir kiekvienam raktų atnaujinimui. Jei tuščia, naudojama numatytoji OpenVPN reikšmė <code>1m</code>.</p>
+<h3 id="explicit_exit_notify">explicit_exit_notify</h3>
+<p>OpenVPN išėjimo pranešimų, siunčiamų uždarant UDP ryšį, skaičius.</p>
+<p>Pranešimai siunčiami vienos sekundės intervalais. Išjungta, kai <code>0</code>.</p>
+<h3 id="system">system</h3>
+<p>Naudoti sistemos sąsają.</p>
+<p>Reikia privilegijų, be to, ji negali konfliktuoti su esamomis sistemos sąsajomis.</p>
+<p>Jei išjungta, sing-box naudoja vidinį tinklo steką.</p>
+<h3 id="name">name</h3>
+<p>Pasirinktinis sistemos sąsajos pavadinimas.</p>
+<p>Pagal numatytuosius nustatymus naudojamas automatiškai sugeneruotas <code>ovpn</code> sąsajos pavadinimas.</p>
+<h3 id="mtu">mtu</h3>
+<p>OpenVPN sąsajos MTU.</p>
+<p>Jei tuščia, naudojama <code>1500</code>, kol gaunamas serverio atsiųstas MTU.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="Nuo sing-box 1.15.0"></aside>
+<p>Leisti prireikus atjungti galinį tašką.</p>
+<h2 id="udp-nat-fields">UDP NAT laukai</h2>
+<p>Išsamiau žr. <a href="/lt/docs/configuration/shared/udp-nat/">UDP NAT laukai</a>.</p>
+<h2 id="dial-fields">Dial laukai</h2>
+<p>Išsamiau žr. <a href="/lt/docs/configuration/shared/dial/">Dial laukai</a>.</p>
+<h2 id="interactive-authentication">Interaktyvus autentifikavimas</h2>
+<p>Norėdami autentifikuoti ir valdyti galinį tašką, naudokite <code>Įrankiai</code> &gt; <code>Galiniai taškai</code> sing-box valdymo skydelyje arba bet kurioje sing-box grafinėje programoje.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"lt","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenVPN klientas","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"lt","slug":["configuration","endpoint","openvpn-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"lt","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"lt","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OpenVPN klientas · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/lt/docs/configuration/endpoint/openvpn-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

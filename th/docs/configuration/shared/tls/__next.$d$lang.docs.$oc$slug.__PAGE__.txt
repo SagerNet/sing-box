@@ -1,0 +1,628 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:Ta3e2,<aside data-type="info" data-title="การเปลี่ยนแปลงใน sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#certificate_sha256">certificate_sha256</a></li>
+<li>➕ <a href="#client_certificate_sha256">client_certificate_sha256</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="การเปลี่ยนแปลงใน sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#certificate_provider">certificate_provider</a></li>
+<li>➕ <a href="#handshake_timeout">handshake_timeout</a></li>
+<li>➕ <a href="#spoof">spoof</a></li>
+<li>➕ <a href="#spoof_method">spoof_method</a></li>
+<li>➕ <a href="#engine">engine</a></li>
+<li>⏳ <a href="#acme-fields">acme</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="การเปลี่ยนแปลงใน sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#kernel_tx">kernel_tx</a></li>
+<li>➕ <a href="#kernel_rx">kernel_rx</a></li>
+<li>➕ <a href="#curve_preferences">curve_preferences</a></li>
+<li>➕ <a href="#certificate_public_key_sha256">certificate_public_key_sha256</a></li>
+<li>➕ <a href="#client_certificate">client_certificate</a></li>
+<li>➕ <a href="#client_certificate_path">client_certificate_path</a></li>
+<li>➕ <a href="#client_key">client_key</a></li>
+<li>➕ <a href="#client_key_path">client_key_path</a></li>
+<li>➕ <a href="#client_authentication">client_authentication</a></li>
+<li>➕ <a href="#client_certificate_public_key_sha256">client_certificate_public_key_sha256</a></li>
+<li>➕ <a href="#query_server_name">ech.query_server_name</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="การเปลี่ยนแปลงใน sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#fragment">fragment</a></li>
+<li>➕ <a href="#fragment_fallback_delay">fragment_fallback_delay</a></li>
+<li>➕ <a href="#record_fragment">record_fragment</a></li>
+<li>⏳ <a href="#pq_signature_schemes_enabled">ech.pq_signature_schemes_enabled</a></li>
+<li>⏳ <a href="#dynamic_record_sizing_disabled">ech.dynamic_record_sizing_disabled</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="การเปลี่ยนแปลงใน sing-box 1.10.0">
+<ul>
+<li>⚠️ <a href="#utls">utls</a></li>
+</ul>
+</aside>
+<h3 id="inbound">ขาเข้า</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;client_authentication&quot;: &quot;&quot;,
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: [],
+  &quot;client_certificate_sha256&quot;: [],
+  &quot;client_certificate_public_key_sha256&quot;: [],
+  &quot;key&quot;: [],
+  &quot;key_path&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;certificate_provider&quot;: &quot;&quot;,
+
+  // เลิกใช้แล้ว
+
+  &quot;acme&quot;: {
+    &quot;domain&quot;: [],
+    &quot;data_directory&quot;: &quot;&quot;,
+    &quot;default_server_name&quot;: &quot;&quot;,
+    &quot;email&quot;: &quot;&quot;,
+    &quot;provider&quot;: &quot;&quot;,
+    &quot;disable_http_challenge&quot;: false,
+    &quot;disable_tls_alpn_challenge&quot;: false,
+    &quot;alternative_http_port&quot;: 0,
+    &quot;alternative_tls_port&quot;: 0,
+    &quot;external_account&quot;: {
+      &quot;key_id&quot;: &quot;&quot;,
+      &quot;mac_key&quot;: &quot;&quot;
+    },
+    &quot;dns01_challenge&quot;: {}
+  },
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;key&quot;: [],
+    &quot;key_path&quot;: &quot;&quot;,
+
+    // เลิกใช้แล้ว
+    
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;handshake&quot;: {
+      &quot;server&quot;: &quot;google.com&quot;,
+      &quot;server_port&quot;: 443,
+
+      ... // ฟิลด์ Dial
+    },
+    &quot;private_key&quot;: &quot;UuMBgl7MXTPx9inmQp2UC7Jcnwc6XYbwDNebonM-FCc&quot;,
+    &quot;short_id&quot;: [
+      &quot;0123456789abcdef&quot;
+    ],
+    &quot;max_time_difference&quot;: &quot;1m&quot;
+  }
+}
+</code></pre>
+<h3 id="outbound">ขาออก</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;engine&quot;: &quot;&quot;,
+  &quot;disable_sni&quot;: false,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;insecure&quot;: false,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: &quot;&quot;,
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;certificate_sha256&quot;: [],
+  &quot;certificate_public_key_sha256&quot;: [],
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;client_key&quot;: [],
+  &quot;client_key_path&quot;: &quot;&quot;,
+  &quot;fragment&quot;: false,
+  &quot;fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;record_fragment&quot;: false,
+  &quot;spoof&quot;: &quot;&quot;,
+  &quot;spoof_method&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;config&quot;: [],
+    &quot;config_path&quot;: &quot;&quot;,
+    &quot;query_server_name&quot;: &quot;&quot;,
+
+    // เลิกใช้แล้ว
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;utls&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;fingerprint&quot;: &quot;&quot;
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;public_key&quot;: &quot;jNXHt1yRo0vDuchQlIP6Z0ZvjT3KtzVI-T4E7RoLJS0&quot;,
+    &quot;short_id&quot;: &quot;0123456789abcdef&quot;
+  }
+}
+</code></pre>
+<p>ค่าเวอร์ชัน TLS:</p>
+<ul>
+<li><code>1.0</code></li>
+<li><code>1.1</code></li>
+<li><code>1.2</code></li>
+<li><code>1.3</code></li>
+</ul>
+<p>ค่าชุดการเข้ารหัส:</p>
+<ul>
+<li><code>TLS_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p>คุณสามารถละเครื่องหมาย JSON Array <code>[]</code> ได้เมื่อมีข้อมูลเพียงรายการเดียว</p>
+</aside>
+<h3 id="fields">ฟิลด์</h3>
+<h4 id="enabled">enabled</h4>
+<p>เปิดใช้งาน TLS</p>
+<h4 id="engine">engine</h4>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.14.0"></aside>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<p>เอนจิน TLS ที่จะใช้</p>
+<p>ค่า:</p>
+<ul>
+<li><code>go</code> (ค่าเริ่มต้น)</li>
+<li><code>apple</code></li>
+<li><code>windows</code></li>
+</ul>
+<p>ฟิลด์ที่รองรับ:</p>
+<ul>
+<li><code>server_name</code></li>
+<li><code>insecure</code></li>
+<li><code>alpn</code></li>
+<li><code>min_version</code></li>
+<li><code>max_version</code></li>
+<li><code>certificate</code> / <code>certificate_path</code></li>
+<li><code>certificate_sha256</code></li>
+<li><code>certificate_public_key_sha256</code></li>
+<li><code>handshake_timeout</code></li>
+</ul>
+<p>ฟิลด์ที่ไม่รองรับ:</p>
+<ul>
+<li><code>disable_sni</code></li>
+<li><code>cipher_suites</code></li>
+<li><code>curve_preferences</code></li>
+<li><code>client_certificate</code> / <code>client_certificate_path</code> / <code>client_key</code> / <code>client_key_path</code></li>
+<li><code>fragment</code> / <code>record_fragment</code></li>
+<li><code>kernel_tx</code> / <code>kernel_rx</code></li>
+<li><code>ech</code></li>
+<li><code>utls</code></li>
+<li><code>reality</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p><code>windows</code> ใช้ Schannel ผ่าน SSPI ใช้ได้เฉพาะบน Windows build 17763 ขึ้นไป (Windows 10 เวอร์ชัน 1809, Windows Server 2019 หรือใหม่กว่า)</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>TLS 1.3 จะถูกเจรจาเฉพาะบน Windows 11 หรือ Windows Server 2022 ขึ้นไปเท่านั้น</p>
+</aside>
+<p>ช่วงเวอร์ชันเริ่มต้นคือ TLS 1.2 ถึง TLS 1.3 ซึ่งตรงกับเอนจิน <code>go</code></p>
+<h4 id="disable_sni">disable_sni</h4>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<p>ไม่ส่งชื่อเซิร์ฟเวอร์ใน ClientHello</p>
+<h4 id="server_name">server_name</h4>
+<p>ใช้เพื่อตรวจสอบชื่อโฮสต์บนใบรับรองที่ส่งกลับมาเว้นแต่จะตั้งค่า insecure</p>
+<p>นอกจากนี้ยังถูกรวมไว้ในการจับมือของไคลเอนต์เพื่อรองรับ virtual hosting เว้นแต่จะเป็นที่อยู่ IP</p>
+<h4 id="insecure">insecure</h4>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<p>ยอมรับใบรับรองเซิร์ฟเวอร์ใดๆ ทั้งหมด</p>
+<h4 id="alpn">alpn</h4>
+<p>รายการโปรโตคอลระดับแอปพลิเคชันที่รองรับตามลำดับความสำคัญ</p>
+<p>หากทั้งสองฝ่ายรองรับ ALPN โปรโตคอลที่เลือกจะเป็นหนึ่งในรายการนี้ และการเชื่อมต่อจะล้มเหลวหากไม่มีโปรโตคอลที่รองรับร่วมกัน</p>
+<p>ดู <a href="https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation">Application-Layer Protocol Negotiation</a></p>
+<h4 id="min_version">min_version</h4>
+<p>เวอร์ชัน TLS ต่ำสุดที่ยอมรับได้</p>
+<p>ใช้ TLS 1.2 โดยค่าเริ่มต้น</p>
+<h4 id="max_version">max_version</h4>
+<p>เวอร์ชัน TLS สูงสุดที่ยอมรับได้</p>
+<p>โดยค่าเริ่มต้น เวอร์ชันสูงสุดในปัจจุบันคือ TLS 1.3</p>
+<h4 id="cipher_suites">cipher_suites</h4>
+<p>รายการชุดการเข้ารหัส TLS 1.0–1.2 ที่เปิดใช้งาน ลำดับในรายการจะถูกละเว้น
+โปรดทราบว่าไม่สามารถกำหนดค่าชุดการเข้ารหัสของ TLS 1.3 ได้</p>
+<p>หากว่างเปล่า จะใช้รายการเริ่มต้นที่ปลอดภัย รายการชุดการเข้ารหัสเริ่มต้นอาจเปลี่ยนแปลงได้ตามเวลา</p>
+<h4 id="curve_preferences">curve_preferences</h4>
+<p>ชุดกลไกการแลกเปลี่ยนคีย์ที่รองรับ ลำดับในรายการจะถูกละเว้น และจะเลือกกลไกการแลกเปลี่ยนคีย์
+จากรายการนี้ตามลำดับความสำคัญภายในของ Golang</p>
+<p>ค่าที่ใช้ได้ซึ่งเป็นรายการเริ่มต้นด้วย:</p>
+<ul>
+<li><code>P256</code></li>
+<li><code>P384</code></li>
+<li><code>P521</code></li>
+<li><code>X25519</code></li>
+<li><code>X25519MLKEM768</code></li>
+</ul>
+<h4 id="certificate">certificate</h4>
+<p>อาร์เรย์บรรทัดของห่วงโซ่ใบรับรองเซิร์ฟเวอร์ในรูปแบบ PEM</p>
+<h4 id="certificate_path">certificate_path</h4>
+<aside data-type="info" data-title="">
+<p>จะโหลดซ้ำโดยอัตโนมัติหากไฟล์มีการเปลี่ยนแปลง</p>
+</aside>
+<p>พาธไปยังห่วงโซ่ใบรับรองเซิร์ฟเวอร์ในรูปแบบ PEM</p>
+<h4 id="certificate_sha256">certificate_sha256</h4>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.15.0"></aside>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<p>รายการแฮช SHA-256 ของใบรับรองเซิร์ฟเวอร์ในรูปแบบ base64</p>
+<p>แฮชคำนวณจากใบรับรองรูปแบบ DER ทั้งฉบับ ใช้ <code>certificate_public_key_sha256</code> หากต้องการปักหมุดเฉพาะคีย์สาธารณะ</p>
+<p>ในการสร้างแฮช SHA-256 สำหรับใบรับรอง ให้ใช้คำสั่งต่อไปนี้:</p>
+<pre><code class="language-bash"># สำหรับไฟล์ใบรับรอง
+openssl x509 -in certificate.pem -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# สำหรับใบรับรองจากเซิร์ฟเวอร์ระยะไกล
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="certificate_public_key_sha256">certificate_public_key_sha256</h4>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<p>รายการแฮช SHA-256 ของคีย์สาธารณะของใบรับรองเซิร์ฟเวอร์ในรูปแบบ base64</p>
+<p>ในการสร้างแฮช SHA-256 สำหรับคีย์สาธารณะของใบรับรอง ให้ใช้คำสั่งต่อไปนี้:</p>
+<pre><code class="language-bash"># สำหรับไฟล์ใบรับรอง
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# สำหรับใบรับรองจากเซิร์ฟเวอร์ระยะไกล
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="client_certificate">client_certificate</h4>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<p>อาร์เรย์บรรทัดของห่วงโซ่ใบรับรองไคลเอนต์ในรูปแบบ PEM</p>
+<h4 id="client_certificate_path">client_certificate_path</h4>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<p>พาธไปยังห่วงโซ่ใบรับรองไคลเอนต์ในรูปแบบ PEM</p>
+<h4 id="client_key">client_key</h4>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<p>อาร์เรย์บรรทัดของคีย์ส่วนตัวไคลเอนต์ในรูปแบบ PEM</p>
+<h4 id="client_key_path">client_key_path</h4>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<p>พาธไปยังคีย์ส่วนตัวไคลเอนต์ในรูปแบบ PEM</p>
+<h4 id="key">key</h4>
+<p><strong>สำหรับเซิร์ฟเวอร์เท่านั้น</strong></p>
+<p>อาร์เรย์บรรทัดของคีย์ส่วนตัวเซิร์ฟเวอร์ในรูปแบบ PEM</p>
+<h4 id="key_path">key_path</h4>
+<p><strong>สำหรับเซิร์ฟเวอร์เท่านั้น</strong></p>
+<aside data-type="info" data-title="">
+<p>จะโหลดซ้ำโดยอัตโนมัติหากไฟล์มีการเปลี่ยนแปลง</p>
+</aside>
+<p>พาธไปยังคีย์ส่วนตัวเซิร์ฟเวอร์ในรูปแบบ PEM</p>
+<h4 id="client_authentication">client_authentication</h4>
+<p><strong>สำหรับเซิร์ฟเวอร์เท่านั้น</strong></p>
+<p>ประเภทการยืนยันตัวตนไคลเอนต์ที่จะใช้</p>
+<p>ค่าที่ใช้ได้:</p>
+<ul>
+<li><code>no</code> (ค่าเริ่มต้น)</li>
+<li><code>request</code></li>
+<li><code>require-any</code></li>
+<li><code>verify-if-given</code></li>
+<li><code>require-and-verify</code></li>
+</ul>
+<p>ต้องระบุอย่างน้อยหนึ่งรายการจาก <code>client_certificate</code>, <code>client_certificate_path</code>, <code>client_certificate_sha256</code> หรือ <code>client_certificate_public_key_sha256</code>
+หากตั้งค่าตัวเลือกนี้เป็น <code>verify-if-given</code> หรือ <code>require-and-verify</code></p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p><strong>สำหรับเซิร์ฟเวอร์เท่านั้น</strong></p>
+<p>อาร์เรย์บรรทัดของห่วงโซ่ใบรับรองไคลเอนต์ในรูปแบบ PEM</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p><strong>สำหรับเซิร์ฟเวอร์เท่านั้น</strong></p>
+<aside data-type="info" data-title="">
+<p>จะโหลดซ้ำโดยอัตโนมัติหากไฟล์มีการเปลี่ยนแปลง</p>
+</aside>
+<p>รายการพาธไปยังห่วงโซ่ใบรับรองไคลเอนต์ในรูปแบบ PEM</p>
+<h4 id="client_certificate_sha256">client_certificate_sha256</h4>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.15.0"></aside>
+<p><strong>สำหรับเซิร์ฟเวอร์เท่านั้น</strong></p>
+<p>รายการแฮช SHA-256 ของใบรับรองไคลเอนต์ในรูปแบบ base64</p>
+<p>แฮชคำนวณจากใบรับรองรูปแบบ DER ทั้งฉบับ ดู <a href="#certificate_sha256">certificate_sha256</a></p>
+<h4 id="client_certificate_public_key_sha256">client_certificate_public_key_sha256</h4>
+<p><strong>สำหรับเซิร์ฟเวอร์เท่านั้น</strong></p>
+<p>รายการแฮช SHA-256 ของคีย์สาธารณะของใบรับรองไคลเอนต์ในรูปแบบ base64</p>
+<p>ในการสร้างแฮช SHA-256 สำหรับคีย์สาธารณะของใบรับรอง ให้ใช้คำสั่งต่อไปนี้:</p>
+<pre><code class="language-bash"># สำหรับไฟล์ใบรับรอง
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# สำหรับใบรับรองจากเซิร์ฟเวอร์ระยะไกล
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="kernel_tx">kernel_tx</h4>
+<aside data-type="info" data-title="">
+<p>รองรับบน Linux 5.1+ เท่านั้น ควรใช้เคอร์เนลรุ่นใหม่กว่าหากเป็นไปได้</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>รองรับเฉพาะ TLS 1.3</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>kTLS TX อาจช่วยเพิ่มประสิทธิภาพได้เฉพาะเมื่อมี <code>splice(2)</code> (ปลายทั้งสองด้านต้องเป็น TCP หรือ TLS โดยไม่มีโปรโตคอลเพิ่มเติมหลังการจับมือ) มิฉะนั้นจะทำให้ประสิทธิภาพลดลงอย่างแน่นอน</p>
+</aside>
+<p>เปิดใช้งานการรองรับการส่ง TLS ในระดับเคอร์เนล</p>
+<h4 id="kernel_rx">kernel_rx</h4>
+<aside data-type="info" data-title="">
+<p>รองรับบน Linux 5.1+ เท่านั้น ควรใช้เคอร์เนลรุ่นใหม่กว่าหากเป็นไปได้</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>รองรับเฉพาะ TLS 1.3</p>
+</aside>
+<aside data-type="error" data-title="">
+<p>kTLS RX จะทำให้ประสิทธิภาพลดลงอย่างแน่นอนแม้ว่าจะใช้ <code>splice(2)</code> อยู่ จึงไม่แนะนำให้เปิดใช้งาน</p>
+</aside>
+<p>เปิดใช้งานการรองรับการรับ TLS ในระดับเคอร์เนล</p>
+<h4 id="handshake_timeout">handshake_timeout</h4>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.14.0"></aside>
+<p>ระยะเวลาหมดเวลาการจับมือ TLS ในรูปแบบ Duration ของ golang</p>
+<p>ใช้ <code>15s</code> โดยค่าเริ่มต้น</p>
+<h4 id="certificate_provider">certificate_provider</h4>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.14.0"></aside>
+<p><strong>สำหรับเซิร์ฟเวอร์เท่านั้น</strong></p>
+<p>สตริงหรือออบเจ็กต์</p>
+<p>เมื่อเป็นสตริง คือ tag ของ<a href="/th/docs/configuration/shared/certificate-provider/">ผู้ให้บริการใบรับรอง</a> ที่ใช้ร่วมกัน</p>
+<p>เมื่อเป็นออบเจ็กต์ คือผู้ให้บริการใบรับรองแบบอินไลน์ ดู<a href="/th/docs/configuration/shared/certificate-provider/">ผู้ให้บริการใบรับรอง</a>สำหรับประเภทและฟิลด์ที่ใช้ได้</p>
+<h2 id="custom-tls-support">การรองรับ TLS แบบกำหนดเอง</h2>
+<aside data-type="info" data-title="การรองรับ QUIC">
+<p>ใน QUIC รองรับเฉพาะ ECH เท่านั้น</p>
+</aside>
+<h4 id="utls">utls</h4>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<aside data-type="error" data-title="ไม่แนะนำ">
+<p>นักวิจัยได้ค้นพบช่องโหว่ด้านการตรวจจับลายนิ้วมือใน uTLS ซ้ำหลายครั้ง</p>
+<p>uTLS เป็นไลบรารี Go ที่พยายามเลียนแบบลายนิ้วมือ TLS ของเบราว์เซอร์ด้วยการคัดลอก
+โครงสร้าง ClientHello อย่างไรก็ตาม เบราว์เซอร์ใช้สแตก TLS ที่แตกต่างกันโดยสิ้นเชิง
+(Chrome ใช้ BoringSSL ส่วน Firefox ใช้ NSS) โดยมีพฤติกรรมการทำงานเฉพาะตัว
+ที่ไม่สามารถเลียนแบบได้เพียงแค่คัดลอกรูปแบบการจับมือ ทำให้สามารถตรวจจับได้
+นอกจากนี้ ไลบรารียังขาดการดูแลรักษาอย่างต่อเนื่องและมีคุณภาพโค้ดต่ำ
+จึงไม่เหมาะสำหรับการหลีกเลี่ยงการเซ็นเซอร์</p>
+<p>หากต้องการต้านทานการตรวจจับลายนิ้วมือ TLS ให้ใช้ <a href="/th/docs/configuration/inbound/naive/">NaiveProxy</a> แทน</p>
+</aside>
+<p>uTLS เป็น fork ของ &quot;crypto/tls&quot; ที่ช่วยต้านทานการตรวจจับลายนิ้วมือ ClientHello</p>
+<p>ค่าลายนิ้วมือที่ใช้ได้:</p>
+<aside data-type="warn" data-title="ลบออกตั้งแต่ sing-box 1.10.0">
+<p>ลายนิ้วมือ chrome แบบเก่าบางรายการถูกลบออกแล้วและจะสลับไปใช้ chrome แทน:</p>
+<ul>
+<li>❌ chrome_psk</li>
+<li>❌ chrome_psk_shuffle</li>
+<li>❌ chrome_padding_psk_shuffle</li>
+<li>❌ chrome_pq</li>
+<li>❌ chrome_pq_psk</li>
+</ul>
+</aside>
+<ul>
+<li>chrome</li>
+<li>firefox</li>
+<li>edge</li>
+<li>safari</li>
+<li>360</li>
+<li>qq</li>
+<li>ios</li>
+<li>android</li>
+<li>random</li>
+<li>randomized</li>
+</ul>
+<p>จะใช้ลายนิ้วมือ Chrome หากว่างเปล่า</p>
+<h3 id="ech-fields">ฟิลด์ ECH</h3>
+<p>ECH (Encrypted Client Hello) เป็นส่วนขยาย TLS ที่ช่วยให้ไคลเอนต์เข้ารหัสส่วนแรกของข้อความ ClientHello ได้</p>
+<p>สามารถสร้างคีย์และการกำหนดค่า ECH ได้ด้วย <code>sing-box generate ech-keypair</code></p>
+<h4 id="pq_signature_schemes_enabled">pq_signature_schemes_enabled</h4>
+<aside data-type="error" data-title="เลิกใช้ใน sing-box 1.12.0">
+<p><code>pq_signature_schemes_enabled</code> เลิกใช้ใน sing-box 1.12.0 และถูกลบออกใน sing-box 1.13.0</p>
+</aside>
+<p>เปิดใช้งานการรองรับรูปแบบลายเซ็นใบรับรองแบบโพสต์ควอนตัมของเพียร์</p>
+<h4 id="dynamic_record_sizing_disabled">dynamic_record_sizing_disabled</h4>
+<aside data-type="error" data-title="เลิกใช้ใน sing-box 1.12.0">
+<p><code>dynamic_record_sizing_disabled</code> เลิกใช้ใน sing-box 1.12.0 และถูกลบออกใน sing-box 1.13.0</p>
+</aside>
+<p>ปิดใช้งานการปรับขนาดเรคคอร์ด TLS แบบปรับตัวได้</p>
+<p>เมื่อเป็น true จะใช้ขนาดเรคคอร์ด TLS ที่ใหญ่ที่สุดเท่าที่เป็นไปได้เสมอ<br />
+เมื่อเป็น false ขนาดของเรคคอร์ด TLS อาจถูกปรับเพื่อช่วยลดความหน่วง</p>
+<h4 id="key-1">key</h4>
+<p><strong>สำหรับเซิร์ฟเวอร์เท่านั้น</strong></p>
+<p>อาร์เรย์บรรทัดของคีย์ ECH ในรูปแบบ PEM</p>
+<h4 id="key_path-1">key_path</h4>
+<p><strong>สำหรับเซิร์ฟเวอร์เท่านั้น</strong></p>
+<aside data-type="info" data-title="">
+<p>จะโหลดซ้ำโดยอัตโนมัติหากไฟล์มีการเปลี่ยนแปลง</p>
+</aside>
+<p>พาธไปยังคีย์ ECH ในรูปแบบ PEM</p>
+<h4 id="config">config</h4>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<p>อาร์เรย์บรรทัดของการกำหนดค่า ECH ในรูปแบบ PEM</p>
+<p>หากว่างเปล่า จะพยายามโหลดจาก DNS</p>
+<h4 id="config_path">config_path</h4>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<p>พาธไปยังการกำหนดค่า ECH ในรูปแบบ PEM</p>
+<p>หากว่างเปล่า จะพยายามโหลดจาก DNS</p>
+<h4 id="query_server_name">query_server_name</h4>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<p>แทนที่ชื่อโดเมนที่ใช้สำหรับคำขอเรคคอร์ด HTTPS ของ ECH</p>
+<p>หากว่างเปล่า จะใช้ <code>server_name</code> สำหรับคำขอ</p>
+<h4 id="fragment">fragment</h4>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<p>แบ่งส่วนการจับมือ TLS เพื่อหลีกเลี่ยงไฟร์วอลล์</p>
+<p>ฟีเจอร์นี้มีไว้เพื่อหลีกเลี่ยงไฟร์วอลล์อย่างง่ายที่อาศัย<strong>การจับคู่แพ็กเก็ตข้อความธรรมดา</strong>
+และไม่ควรใช้เพื่อหลีกเลี่ยงการเซ็นเซอร์จริง</p>
+<p>เนื่องจากประสิทธิภาพต่ำ ควรลองใช้ <code>record_fragment</code> ก่อน และใช้เฉพาะกับชื่อเซิร์ฟเวอร์ที่ทราบว่าถูกบล็อกเท่านั้น</p>
+<p>บน Linux แพลตฟอร์ม Apple และ Windows (ต้องใช้สิทธิ์ผู้ดูแลระบบ)
+สามารถตรวจหาเวลารอได้โดยอัตโนมัติ มิฉะนั้นจะสลับไป
+รอตามเวลาคงที่ที่ระบุใน <code>fragment_fallback_delay</code></p>
+<p>นอกจากนี้ หากเวลารอจริงน้อยกว่า 20ms ก็จะสลับไปรอตามเวลาคงที่เช่นกัน
+เนื่องจากถือว่าเป้าหมายอยู่ภายในเครื่องหรืออยู่หลังพร็อกซีแบบโปร่งใส</p>
+<h4 id="fragment_fallback_delay">fragment_fallback_delay</h4>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<p>ค่าสำรองที่ใช้เมื่อการแบ่งส่วน TLS ไม่สามารถกำหนดเวลารอโดยอัตโนมัติได้</p>
+<p>ใช้ <code>500ms</code> โดยค่าเริ่มต้น</p>
+<h4 id="record_fragment">record_fragment</h4>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<p>แบ่งส่วนการจับมือ TLS ออกเป็นหลายเรคคอร์ด TLS เพื่อหลีกเลี่ยงไฟร์วอลล์</p>
+<h4 id="spoof">spoof</h4>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.14.0"></aside>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<aside data-type="info" data-title="">
+<p>รองรับบน Linux, macOS และ Windows เท่านั้น และต้องใช้สิทธิ์ระดับสูง</p>
+</aside>
+<p>แทรก TLS ClientHello ปลอมที่มี SNI ที่อยู่ในรายการอนุญาตก่อนแพ็กเก็ตจริง
+เพื่อหลอกอุปกรณ์กลางที่กรอง SNI ซึ่งอนุญาตเฉพาะชื่อโฮสต์บางรายการ</p>
+<p>ต้องใช้ <code>CAP_NET_RAW</code> และ <code>CAP_NET_ADMIN</code> บน Linux สิทธิ์ root บน macOS และ
+สิทธิ์ Administrator บน Windows ไม่รองรับ Windows บน ARM64</p>
+<h4 id="spoof_method">spoof_method</h4>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.14.0"></aside>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<p>วิธีที่เซิร์ฟเวอร์จริงปฏิเสธเซกเมนต์ปลอม</p>
+<table>
+<thead>
+<tr><th>ค่า</th><th>พฤติกรรม</th></tr>
+</thead>
+<tbody>
+<tr><td><code>wrong-sequence</code> (ค่าเริ่มต้น)</td><td>หมายเลขลำดับ TCP ของเซกเมนต์ปลอมถูกตั้งไว้ก่อนหน้าต่างรับของเซิร์ฟเวอร์</td></tr>
+<tr><td><code>wrong-checksum</code></td><td>ค่า checksum ของ TCP ในเซกเมนต์ปลอมถูกทำให้ไม่ถูกต้องโดยเจตนา</td></tr>
+<tr><td><code>wrong-ack</code></td><td>หมายเลขยืนยันการรับ TCP ของเซกเมนต์ปลอมถูกตั้งไว้ก่อนหน้าต่างส่งของเซิร์ฟเวอร์</td></tr>
+<tr><td><code>wrong-md5</code></td><td>เซกเมนต์ปลอมมีตัวเลือกลายเซ็น TCP-MD5</td></tr>
+<tr><td><code>wrong-timestamp</code></td><td>เซกเมนต์ปลอมมีเวลาประทับ TCP ย้อนหลัง รองรับเฉพาะ Linux/Windows ไม่รองรับบน macOS</td></tr>
+</tbody>
+</table>
+<h3 id="acme-fields">ฟิลด์ ACME</h3>
+<aside data-type="error" data-title="เลิกใช้ใน sing-box 1.14.0">
+<p>ตัวเลือก ACME แบบอินไลน์เลิกใช้ใน sing-box 1.14.0 และจะถูกลบออกใน sing-box 1.16.0 ดู<a href="/th/docs/migration/#migrate-inline-acme-to-certificate-provider">การย้ายระบบ</a></p>
+</aside>
+<h4 id="domain">domain</h4>
+<p>รายการโดเมน</p>
+<p>จะปิดใช้งาน ACME หากว่างเปล่า</p>
+<h4 id="data_directory">data_directory</h4>
+<p>ไดเรกทอรีสำหรับจัดเก็บข้อมูล ACME</p>
+<p>จะใช้ <code>$XDG_DATA_HOME/certmagic|$HOME/.local/share/certmagic</code> หากว่างเปล่า</p>
+<h4 id="default_server_name">default_server_name</h4>
+<p>ชื่อเซิร์ฟเวอร์ที่ใช้เมื่อเลือกใบรับรองหากฟิลด์ ServerName ของ ClientHello ว่างเปล่า</p>
+<h4 id="email">email</h4>
+<p>ที่อยู่อีเมลที่ใช้เมื่อสร้างหรือเลือกบัญชีเซิร์ฟเวอร์ ACME ที่มีอยู่แล้ว</p>
+<h4 id="provider">provider</h4>
+<p>ผู้ให้บริการ ACME CA ที่จะใช้</p>
+<table>
+<thead>
+<tr><th>ค่า</th><th>ผู้ให้บริการ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>letsencrypt (ค่าเริ่มต้น)</code></td><td>Let's Encrypt</td></tr>
+<tr><td><code>zerossl</code></td><td>ZeroSSL</td></tr>
+<tr><td><code>https://...</code></td><td>กำหนดเอง</td></tr>
+</tbody>
+</table>
+<h4 id="disable_http_challenge">disable_http_challenge</h4>
+<p>ปิดใช้งาน HTTP challenge ทั้งหมด</p>
+<h4 id="disable_tls_alpn_challenge">disable_tls_alpn_challenge</h4>
+<p>ปิดใช้งาน TLS-ALPN challenge ทั้งหมด</p>
+<h4 id="alternative_http_port">alternative_http_port</h4>
+<p>พอร์ตสำรองที่ใช้สำหรับ ACME HTTP challenge หากไม่ว่างเปล่า จะใช้พอร์ตนี้แทนพอร์ต 80 เพื่อเปิด
+listener สำหรับ HTTP challenge</p>
+<h4 id="alternative_tls_port">alternative_tls_port</h4>
+<p>พอร์ตสำรองที่ใช้สำหรับ ACME TLS-ALPN challenge ระบบต้องส่งต่อพอร์ต 443 มายังพอร์ตนี้เพื่อให้ challenge
+สำเร็จ</p>
+<h4 id="external_account">external_account</h4>
+<p>EAB (External Account Binding) มีข้อมูลที่จำเป็นในการผูกหรือแมปบัญชี ACME เข้ากับบัญชีอื่นที่
+CA รู้จัก</p>
+<p>การผูกบัญชีภายนอก ใช้เพื่อเชื่อมโยงบัญชี ACME กับบัญชีที่มีอยู่ในระบบที่ไม่ใช่ ACME เช่น
+ฐานข้อมูลลูกค้าของ CA</p>
+<p>หากต้องการเปิดใช้งานการผูกบัญชี ACME CA ที่ให้บริการเซิร์ฟเวอร์ ACME ต้องส่งคีย์ MAC และ
+ตัวระบุคีย์ให้ไคลเอนต์ ACME ผ่านกลไกอื่นนอกเหนือจาก ACME §7.3.4</p>
+<h4 id="external_accountkey_id">external_account.key_id</h4>
+<p>ตัวระบุคีย์</p>
+<h4 id="external_accountmac_key">external_account.mac_key</h4>
+<p>คีย์ MAC</p>
+<h4 id="dns01_challenge">dns01_challenge</h4>
+<p>ฟิลด์ ACME DNS01 challenge หากกำหนดค่าไว้ วิธี challenge อื่นๆ จะถูกปิดใช้งาน</p>
+<p>ดูรายละเอียดที่<a href="/th/docs/configuration/shared/dns01_challenge/">ฟิลด์ DNS01 Challenge</a></p>
+<h3 id="reality-fields">ฟิลด์ Reality</h3>
+<h4 id="handshake">handshake</h4>
+<p><strong>สำหรับเซิร์ฟเวอร์เท่านั้น</strong></p>
+<p><strong>จำเป็น</strong></p>
+<p>ที่อยู่เซิร์ฟเวอร์จับมือและ<a href="/th/docs/configuration/shared/dial/">ฟิลด์ Dial</a></p>
+<h4 id="private_key">private_key</h4>
+<p><strong>สำหรับเซิร์ฟเวอร์เท่านั้น</strong></p>
+<p><strong>จำเป็น</strong></p>
+<p>คีย์ส่วนตัว สร้างด้วย <code>sing-box generate reality-keypair</code></p>
+<h4 id="public_key">public_key</h4>
+<p><strong>สำหรับไคลเอนต์เท่านั้น</strong></p>
+<p><strong>จำเป็น</strong></p>
+<p>คีย์สาธารณะ สร้างด้วย <code>sing-box generate reality-keypair</code></p>
+<h4 id="short_id">short_id</h4>
+<p><strong>จำเป็น</strong></p>
+<p>สตริงเลขฐานสิบหกความยาว 0 ถึง 8 หลัก</p>
+<h4 id="max_time_difference">max_time_difference</h4>
+<p><strong>สำหรับเซิร์ฟเวอร์เท่านั้น</strong></p>
+<p>ความต่างของเวลาสูงสุดระหว่างเซิร์ฟเวอร์และไคลเอนต์</p>
+<p>ปิดการตรวจสอบหากว่างเปล่า</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"th","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"TLS","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/tls","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"th","slug":["configuration","shared","tls"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"th","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"th","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"TLS · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/th/docs/configuration/shared/tls/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

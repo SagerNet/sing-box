@@ -1,0 +1,625 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:Ta801,<aside data-type="info" data-title="sing-box 1.15.0-এ পরিবর্তন">
+<ul>
+<li>➕ <a href="#certificate_sha256">certificate_sha256</a></li>
+<li>➕ <a href="#client_certificate_sha256">client_certificate_sha256</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0-এ পরিবর্তন">
+<ul>
+<li>➕ <a href="#certificate_provider">certificate_provider</a></li>
+<li>➕ <a href="#handshake_timeout">handshake_timeout</a></li>
+<li>➕ <a href="#spoof">spoof</a></li>
+<li>➕ <a href="#spoof_method">spoof_method</a></li>
+<li>➕ <a href="#engine">engine</a></li>
+<li>⏳ <a href="#acme-fields">acme</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0-এ পরিবর্তন">
+<ul>
+<li>➕ <a href="#kernel_tx">kernel_tx</a></li>
+<li>➕ <a href="#kernel_rx">kernel_rx</a></li>
+<li>➕ <a href="#curve_preferences">curve_preferences</a></li>
+<li>➕ <a href="#certificate_public_key_sha256">certificate_public_key_sha256</a></li>
+<li>➕ <a href="#client_certificate">client_certificate</a></li>
+<li>➕ <a href="#client_certificate_path">client_certificate_path</a></li>
+<li>➕ <a href="#client_key">client_key</a></li>
+<li>➕ <a href="#client_key_path">client_key_path</a></li>
+<li>➕ <a href="#client_authentication">client_authentication</a></li>
+<li>➕ <a href="#client_certificate_public_key_sha256">client_certificate_public_key_sha256</a></li>
+<li>➕ <a href="#query_server_name">ech.query_server_name</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0-এ পরিবর্তন">
+<ul>
+<li>➕ <a href="#fragment">fragment</a></li>
+<li>➕ <a href="#fragment_fallback_delay">fragment_fallback_delay</a></li>
+<li>➕ <a href="#record_fragment">record_fragment</a></li>
+<li>⏳ <a href="#pq_signature_schemes_enabled">ech.pq_signature_schemes_enabled</a></li>
+<li>⏳ <a href="#dynamic_record_sizing_disabled">ech.dynamic_record_sizing_disabled</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.10.0-এ পরিবর্তন">
+<ul>
+<li>⚠️ <a href="#utls">utls</a></li>
+</ul>
+</aside>
+<h3 id="inbound">ইনবাউন্ড</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;client_authentication&quot;: &quot;&quot;,
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: [],
+  &quot;client_certificate_sha256&quot;: [],
+  &quot;client_certificate_public_key_sha256&quot;: [],
+  &quot;key&quot;: [],
+  &quot;key_path&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;certificate_provider&quot;: &quot;&quot;,
+
+  // অপ্রচলিত
+
+  &quot;acme&quot;: {
+    &quot;domain&quot;: [],
+    &quot;data_directory&quot;: &quot;&quot;,
+    &quot;default_server_name&quot;: &quot;&quot;,
+    &quot;email&quot;: &quot;&quot;,
+    &quot;provider&quot;: &quot;&quot;,
+    &quot;disable_http_challenge&quot;: false,
+    &quot;disable_tls_alpn_challenge&quot;: false,
+    &quot;alternative_http_port&quot;: 0,
+    &quot;alternative_tls_port&quot;: 0,
+    &quot;external_account&quot;: {
+      &quot;key_id&quot;: &quot;&quot;,
+      &quot;mac_key&quot;: &quot;&quot;
+    },
+    &quot;dns01_challenge&quot;: {}
+  },
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;key&quot;: [],
+    &quot;key_path&quot;: &quot;&quot;,
+
+    // অপ্রচলিত
+    
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;handshake&quot;: {
+      &quot;server&quot;: &quot;google.com&quot;,
+      &quot;server_port&quot;: 443,
+
+      ... // ডায়াল ফিল্ড
+    },
+    &quot;private_key&quot;: &quot;UuMBgl7MXTPx9inmQp2UC7Jcnwc6XYbwDNebonM-FCc&quot;,
+    &quot;short_id&quot;: [
+      &quot;0123456789abcdef&quot;
+    ],
+    &quot;max_time_difference&quot;: &quot;1m&quot;
+  }
+}
+</code></pre>
+<h3 id="outbound">আউটবাউন্ড</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;engine&quot;: &quot;&quot;,
+  &quot;disable_sni&quot;: false,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;insecure&quot;: false,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: &quot;&quot;,
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;certificate_sha256&quot;: [],
+  &quot;certificate_public_key_sha256&quot;: [],
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;client_key&quot;: [],
+  &quot;client_key_path&quot;: &quot;&quot;,
+  &quot;fragment&quot;: false,
+  &quot;fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;record_fragment&quot;: false,
+  &quot;spoof&quot;: &quot;&quot;,
+  &quot;spoof_method&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;config&quot;: [],
+    &quot;config_path&quot;: &quot;&quot;,
+    &quot;query_server_name&quot;: &quot;&quot;,
+
+    // অপ্রচলিত
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;utls&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;fingerprint&quot;: &quot;&quot;
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;public_key&quot;: &quot;jNXHt1yRo0vDuchQlIP6Z0ZvjT3KtzVI-T4E7RoLJS0&quot;,
+    &quot;short_id&quot;: &quot;0123456789abcdef&quot;
+  }
+}
+</code></pre>
+<p>TLS সংস্করণের মান:</p>
+<ul>
+<li><code>1.0</code></li>
+<li><code>1.1</code></li>
+<li><code>1.2</code></li>
+<li><code>1.3</code></li>
+</ul>
+<p>সাইফার স্যুটের মান:</p>
+<ul>
+<li><code>TLS_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p>বিষয়বস্তুতে শুধুমাত্র একটি আইটেম থাকলে আপনি JSON অ্যারে <code>[]</code> ট্যাগ উপেক্ষা করতে পারেন।</p>
+</aside>
+<h3 id="fields">ফিল্ড</h3>
+<h4 id="enabled">enabled</h4>
+<p>TLS চালু করে।</p>
+<h4 id="engine">engine</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<p>ব্যবহারের জন্য TLS ইঞ্জিন।</p>
+<p>মান:</p>
+<ul>
+<li><code>go</code> (ডিফল্ট)</li>
+<li><code>apple</code></li>
+<li><code>windows</code></li>
+</ul>
+<p>সমর্থিত ফিল্ড:</p>
+<ul>
+<li><code>server_name</code></li>
+<li><code>insecure</code></li>
+<li><code>alpn</code></li>
+<li><code>min_version</code></li>
+<li><code>max_version</code></li>
+<li><code>certificate</code> / <code>certificate_path</code></li>
+<li><code>certificate_sha256</code></li>
+<li><code>certificate_public_key_sha256</code></li>
+<li><code>handshake_timeout</code></li>
+</ul>
+<p>অসমর্থিত ফিল্ড:</p>
+<ul>
+<li><code>disable_sni</code></li>
+<li><code>cipher_suites</code></li>
+<li><code>curve_preferences</code></li>
+<li><code>client_certificate</code> / <code>client_certificate_path</code> / <code>client_key</code> / <code>client_key_path</code></li>
+<li><code>fragment</code> / <code>record_fragment</code></li>
+<li><code>kernel_tx</code> / <code>kernel_rx</code></li>
+<li><code>ech</code></li>
+<li><code>utls</code></li>
+<li><code>reality</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p><code>windows</code> SSPI-এর মাধ্যমে Schannel ব্যবহার করে। শুধুমাত্র Windows বিল্ড 17763 বা পরবর্তী সংস্করণে উপলব্ধ (Windows 10 সংস্করণ 1809, Windows Server 2019 বা নতুনতর)।</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>TLS 1.3 শুধুমাত্র Windows 11 অথবা Windows Server 2022 ও নতুনতর সংস্করণে নেগোশিয়েট হয়।</p>
+</aside>
+<p>ডিফল্ট সংস্করণের পরিসর হলো TLS 1.2 থেকে TLS 1.3, যা <code>go</code> ইঞ্জিনের সাথে সামঞ্জস্যপূর্ণ।</p>
+<h4 id="disable_sni">disable_sni</h4>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<p>ClientHello-তে সার্ভার নেম পাঠায় না।</p>
+<h4 id="server_name">server_name</h4>
+<p><code>insecure</code> দেওয়া না থাকলে ফেরত আসা সার্টিফিকেটগুলিতে হোস্টনেম যাচাই করতে ব্যবহৃত হয়।</p>
+<p>এটি IP অ্যাড্রেস না হলে ভার্চুয়াল হোস্টিং সমর্থনের জন্য ক্লায়েন্টের হ্যান্ডশেকেও অন্তর্ভুক্ত থাকে।</p>
+<h4 id="insecure">insecure</h4>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<p>যেকোনো সার্ভার সার্টিফিকেট গ্রহণ করে।</p>
+<h4 id="alpn">alpn</h4>
+<p>পছন্দের ক্রমানুসারে সমর্থিত অ্যাপ্লিকেশন-লেভেল প্রোটোকলের তালিকা।</p>
+<p>উভয় পিয়ার ALPN সমর্থন করলে নির্বাচিত প্রোটোকলটি এই তালিকা থেকে নেওয়া হবে, এবং পারস্পরিকভাবে সমর্থিত কোনো
+প্রোটোকল না থাকলে সংযোগ ব্যর্থ হবে।</p>
+<p>দেখুন <a href="https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation">Application-Layer Protocol Negotiation</a>।</p>
+<h4 id="min_version">min_version</h4>
+<p>গ্রহণযোগ্য সর্বনিম্ন TLS সংস্করণ।</p>
+<p>ডিফল্টভাবে TLS 1.2 ব্যবহৃত হয়।</p>
+<h4 id="max_version">max_version</h4>
+<p>গ্রহণযোগ্য সর্বোচ্চ TLS সংস্করণ।</p>
+<p>ডিফল্টভাবে সর্বোচ্চ সংস্করণ বর্তমানে TLS 1.3।</p>
+<h4 id="cipher_suites">cipher_suites</h4>
+<p>চালু থাকা TLS 1.0–1.2 সাইফার স্যুটের তালিকা। তালিকার ক্রম উপেক্ষা করা হয়।
+লক্ষ্য করুন যে TLS 1.3 সাইফার স্যুট কনফিগারযোগ্য নয়।</p>
+<p>খালি থাকলে একটি নিরাপদ ডিফল্ট তালিকা ব্যবহৃত হয়। ডিফল্ট সাইফার স্যুট সময়ের সাথে পরিবর্তিত হতে পারে।</p>
+<h4 id="curve_preferences">curve_preferences</h4>
+<p>সমর্থিত কী এক্সচেঞ্জ পদ্ধতির সেট। তালিকার ক্রম উপেক্ষা করা হয় এবং Golang-এর অভ্যন্তরীণ পছন্দের ক্রম অনুযায়ী
+এই তালিকা থেকে কী এক্সচেঞ্জ পদ্ধতি নির্বাচিত হয়।</p>
+<p>উপলব্ধ মান, যা ডিফল্ট তালিকাও বটে:</p>
+<ul>
+<li><code>P256</code></li>
+<li><code>P384</code></li>
+<li><code>P521</code></li>
+<li><code>X25519</code></li>
+<li><code>X25519MLKEM768</code></li>
+</ul>
+<h4 id="certificate">certificate</h4>
+<p>PEM ফরম্যাটে সার্ভার সার্টিফিকেট চেইন লাইন অ্যারে।</p>
+<h4 id="certificate_path">certificate_path</h4>
+<aside data-type="info" data-title="">
+<p>ফাইল পরিবর্তিত হলে স্বয়ংক্রিয়ভাবে রিলোড হবে।</p>
+</aside>
+<p>PEM ফরম্যাটে সার্ভার সার্টিফিকেট চেইনের পাথ।</p>
+<h4 id="certificate_sha256">certificate_sha256</h4>
+<aside data-type="info" data-title="sing-box 1.15.0 থেকে"></aside>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<p>base64 ফরম্যাটে সার্ভার সার্টিফিকেটের SHA-256 হ্যাশের তালিকা।</p>
+<p>সম্পূর্ণ DER-এনকোডেড সার্টিফিকেটের ওপর হ্যাশ গণনা করা হয়। শুধুমাত্র পাবলিক কী পিন করতে <code>certificate_public_key_sha256</code> ব্যবহার করুন।</p>
+<p>একটি সার্টিফিকেটের SHA-256 হ্যাশ তৈরি করতে নিম্নলিখিত কমান্ডগুলি ব্যবহার করুন:</p>
+<pre><code class="language-bash"># সার্টিফিকেট ফাইলের জন্য
+openssl x509 -in certificate.pem -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# দূরবর্তী সার্ভার থেকে পাওয়া সার্টিফিকেটের জন্য
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="certificate_public_key_sha256">certificate_public_key_sha256</h4>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<p>base64 ফরম্যাটে সার্ভার সার্টিফিকেটের পাবলিক কী-এর SHA-256 হ্যাশের তালিকা।</p>
+<p>একটি সার্টিফিকেটের পাবলিক কী-এর SHA-256 হ্যাশ তৈরি করতে নিম্নলিখিত কমান্ডগুলি ব্যবহার করুন:</p>
+<pre><code class="language-bash"># সার্টিফিকেট ফাইলের জন্য
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# দূরবর্তী সার্ভার থেকে পাওয়া সার্টিফিকেটের জন্য
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="client_certificate">client_certificate</h4>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<p>PEM ফরম্যাটে ক্লায়েন্ট সার্টিফিকেট চেইন লাইন অ্যারে।</p>
+<h4 id="client_certificate_path">client_certificate_path</h4>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<p>PEM ফরম্যাটে ক্লায়েন্ট সার্টিফিকেট চেইনের পাথ।</p>
+<h4 id="client_key">client_key</h4>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<p>PEM ফরম্যাটে ক্লায়েন্ট প্রাইভেট কী লাইন অ্যারে।</p>
+<h4 id="client_key_path">client_key_path</h4>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<p>PEM ফরম্যাটে ক্লায়েন্ট প্রাইভেট কী-এর পাথ।</p>
+<h4 id="key">key</h4>
+<p><strong>শুধুমাত্র সার্ভার</strong></p>
+<p>PEM ফরম্যাটে সার্ভার প্রাইভেট কী লাইন অ্যারে।</p>
+<h4 id="key_path">key_path</h4>
+<p><strong>শুধুমাত্র সার্ভার</strong></p>
+<aside data-type="info" data-title="">
+<p>ফাইল পরিবর্তিত হলে স্বয়ংক্রিয়ভাবে রিলোড হবে।</p>
+</aside>
+<p>PEM ফরম্যাটে সার্ভার প্রাইভেট কী-এর পাথ।</p>
+<h4 id="client_authentication">client_authentication</h4>
+<p><strong>শুধুমাত্র সার্ভার</strong></p>
+<p>ব্যবহারের জন্য ক্লায়েন্ট অথেনটিকেশনের ধরন।</p>
+<p>উপলব্ধ মান:</p>
+<ul>
+<li><code>no</code> (ডিফল্ট)</li>
+<li><code>request</code></li>
+<li><code>require-any</code></li>
+<li><code>verify-if-given</code></li>
+<li><code>require-and-verify</code></li>
+</ul>
+<p>এই অপশনটি <code>verify-if-given</code> বা <code>require-and-verify</code>-এ সেট থাকলে <code>client_certificate</code>, <code>client_certificate_path</code>, <code>client_certificate_sha256</code> অথবা <code>client_certificate_public_key_sha256</code>-এর মধ্যে একটি আবশ্যক।</p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p><strong>শুধুমাত্র সার্ভার</strong></p>
+<p>PEM ফরম্যাটে ক্লায়েন্ট সার্টিফিকেট চেইন লাইন অ্যারে।</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p><strong>শুধুমাত্র সার্ভার</strong></p>
+<aside data-type="info" data-title="">
+<p>ফাইল পরিবর্তিত হলে স্বয়ংক্রিয়ভাবে রিলোড হবে।</p>
+</aside>
+<p>PEM ফরম্যাটে ক্লায়েন্ট সার্টিফিকেট চেইনের পাথের তালিকা।</p>
+<h4 id="client_certificate_sha256">client_certificate_sha256</h4>
+<aside data-type="info" data-title="sing-box 1.15.0 থেকে"></aside>
+<p><strong>শুধুমাত্র সার্ভার</strong></p>
+<p>base64 ফরম্যাটে ক্লায়েন্ট সার্টিফিকেটের SHA-256 হ্যাশের তালিকা।</p>
+<p>সম্পূর্ণ DER-এনকোডেড সার্টিফিকেটের ওপর হ্যাশ গণনা করা হয়, দেখুন <a href="#certificate_sha256">certificate_sha256</a>।</p>
+<h4 id="client_certificate_public_key_sha256">client_certificate_public_key_sha256</h4>
+<p><strong>শুধুমাত্র সার্ভার</strong></p>
+<p>base64 ফরম্যাটে ক্লায়েন্ট সার্টিফিকেটের পাবলিক কী-এর SHA-256 হ্যাশের তালিকা।</p>
+<p>একটি সার্টিফিকেটের পাবলিক কী-এর SHA-256 হ্যাশ তৈরি করতে নিম্নলিখিত কমান্ডগুলি ব্যবহার করুন:</p>
+<pre><code class="language-bash"># সার্টিফিকেট ফাইলের জন্য
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# দূরবর্তী সার্ভার থেকে পাওয়া সার্টিফিকেটের জন্য
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="kernel_tx">kernel_tx</h4>
+<aside data-type="info" data-title="">
+<p>শুধুমাত্র Linux 5.1+-এ সমর্থিত; সম্ভব হলে নতুন কার্নেল ব্যবহার করুন।</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>শুধুমাত্র TLS 1.3 সমর্থিত।</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>kTLS TX শুধুমাত্র তখনই পারফরম্যান্স উন্নত করতে পারে যখন <code>splice(2)</code> উপলব্ধ থাকে (হ্যান্ডশেকের পর অতিরিক্ত প্রোটোকল ছাড়াই উভয় প্রান্ত TCP বা TLS হতে হবে); অন্যথায় এটি নিশ্চিতভাবে পারফরম্যান্স কমিয়ে দেবে।</p>
+</aside>
+<p>কার্নেল TLS ট্রান্সমিট সমর্থন চালু করে।</p>
+<h4 id="kernel_rx">kernel_rx</h4>
+<aside data-type="info" data-title="">
+<p>শুধুমাত্র Linux 5.1+-এ সমর্থিত; সম্ভব হলে নতুন কার্নেল ব্যবহার করুন।</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>শুধুমাত্র TLS 1.3 সমর্থিত।</p>
+</aside>
+<aside data-type="error" data-title="">
+<p><code>splice(2)</code> ব্যবহৃত হলেও kTLS RX নিশ্চিতভাবে পারফরম্যান্স কমিয়ে দেবে, তাই এটি চালু করার পরামর্শ দেওয়া হয় না।</p>
+</aside>
+<p>কার্নেল TLS রিসিভ সমর্থন চালু করে।</p>
+<h4 id="handshake_timeout">handshake_timeout</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p>TLS হ্যান্ডশেক টাইমআউট, golang-এর Duration ফরম্যাটে।</p>
+<p>ডিফল্টভাবে <code>15s</code> ব্যবহৃত হয়।</p>
+<h4 id="certificate_provider">certificate_provider</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p><strong>শুধুমাত্র সার্ভার</strong></p>
+<p>একটি স্ট্রিং বা একটি অবজেক্ট।</p>
+<p>স্ট্রিং হলে এটি একটি শেয়ার্ড <a href="/bn/docs/configuration/shared/certificate-provider/">সার্টিফিকেট প্রোভাইডার</a>-এর ট্যাগ।</p>
+<p>অবজেক্ট হলে এটি একটি ইনলাইন সার্টিফিকেট প্রোভাইডার। উপলব্ধ ধরন ও ফিল্ডের জন্য <a href="/bn/docs/configuration/shared/certificate-provider/">সার্টিফিকেট প্রোভাইডার</a> দেখুন।</p>
+<h2 id="custom-tls-support">কাস্টম TLS সমর্থন</h2>
+<aside data-type="info" data-title="QUIC সমর্থন">
+<p>QUIC-এ শুধুমাত্র ECH সমর্থিত।</p>
+</aside>
+<h4 id="utls">utls</h4>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<aside data-type="error" data-title="সুপারিশকৃত নয়">
+<p>গবেষকদের দ্বারা uTLS-এ বারবার ফিঙ্গারপ্রিন্টিং দুর্বলতা আবিষ্কৃত হয়েছে।</p>
+<p>uTLS হলো একটি Go লাইব্রেরি যা ClientHello গঠন কপি করে ব্রাউজারের TLS ফিঙ্গারপ্রিন্ট অনুকরণ করার চেষ্টা করে।
+তবে ব্রাউজারগুলি সম্পূর্ণ ভিন্ন TLS স্ট্যাক ব্যবহার করে (Chrome BoringSSL ব্যবহার করে, Firefox NSS ব্যবহার করে)
+যাদের স্বতন্ত্র ইমপ্লিমেন্টেশন আচরণ রয়েছে এবং শুধুমাত্র হ্যান্ডশেক ফরম্যাট কপি করে তা অনুকরণ করা সম্ভব নয়, ফলে শনাক্তকরণ সম্ভব হয়।
+অতিরিক্তভাবে, লাইব্রেরিটিতে সক্রিয় রক্ষণাবেক্ষণের অভাব রয়েছে এবং কোডের মান দুর্বল,
+ফলে এটি সেন্সরশিপ এড়ানোর জন্য অনুপযুক্ত।</p>
+<p>TLS ফিঙ্গারপ্রিন্ট প্রতিরোধের জন্য এর পরিবর্তে <a href="/bn/docs/configuration/inbound/naive/">NaiveProxy</a> ব্যবহার করুন।</p>
+</aside>
+<p>uTLS হলো &quot;crypto/tls&quot;-এর একটি ফর্ক, যা ClientHello ফিঙ্গারপ্রিন্টিং প্রতিরোধ ক্ষমতা প্রদান করে।</p>
+<p>উপলব্ধ ফিঙ্গারপ্রিন্ট মান:</p>
+<aside data-type="warn" data-title="sing-box 1.10.0 থেকে সরানো হয়েছে">
+<p>কিছু লিগ্যাসি chrome ফিঙ্গারপ্রিন্ট সরানো হয়েছে এবং সেগুলি chrome-এ ফলব্যাক করবে:</p>
+<ul>
+<li>❌ chrome_psk</li>
+<li>❌ chrome_psk_shuffle</li>
+<li>❌ chrome_padding_psk_shuffle</li>
+<li>❌ chrome_pq</li>
+<li>❌ chrome_pq_psk</li>
+</ul>
+</aside>
+<ul>
+<li>chrome</li>
+<li>firefox</li>
+<li>edge</li>
+<li>safari</li>
+<li>360</li>
+<li>qq</li>
+<li>ios</li>
+<li>android</li>
+<li>random</li>
+<li>randomized</li>
+</ul>
+<p>খালি থাকলে Chrome ফিঙ্গারপ্রিন্ট ব্যবহার করা হবে।</p>
+<h3 id="ech-fields">ECH ফিল্ড</h3>
+<p>ECH (Encrypted Client Hello) হলো একটি TLS এক্সটেনশন যা ক্লায়েন্টকে তার ClientHello মেসেজের প্রথম অংশ
+এনক্রিপ্ট করার সুযোগ দেয়।</p>
+<p><code>sing-box generate ech-keypair</code> দিয়ে ECH কী ও কনফিগারেশন তৈরি করা যায়।</p>
+<h4 id="pq_signature_schemes_enabled">pq_signature_schemes_enabled</h4>
+<aside data-type="error" data-title="sing-box 1.12.0-এ অপ্রচলিত">
+<p><code>pq_signature_schemes_enabled</code> sing-box 1.12.0-এ অপ্রচলিত এবং sing-box 1.13.0-এ সরানো হয়েছে।</p>
+</aside>
+<p>পোস্ট-কোয়ান্টাম পিয়ার সার্টিফিকেট সিগনেচার স্কিমের সমর্থন চালু করে।</p>
+<h4 id="dynamic_record_sizing_disabled">dynamic_record_sizing_disabled</h4>
+<aside data-type="error" data-title="sing-box 1.12.0-এ অপ্রচলিত">
+<p><code>dynamic_record_sizing_disabled</code> sing-box 1.12.0-এ অপ্রচলিত এবং sing-box 1.13.0-এ সরানো হয়েছে।</p>
+</aside>
+<p>TLS রেকর্ডের অ্যাডাপ্টিভ সাইজিং বন্ধ করে।</p>
+<p>true হলে সর্বদা সম্ভাব্য বৃহত্তম TLS রেকর্ড আকার ব্যবহৃত হয়।<br />
+false হলে ল্যাটেন্সি উন্নত করার চেষ্টায় TLS রেকর্ডের আকার সমন্বয় করা হতে পারে।</p>
+<h4 id="key-1">key</h4>
+<p><strong>শুধুমাত্র সার্ভার</strong></p>
+<p>PEM ফরম্যাটে ECH কী লাইন অ্যারে।</p>
+<h4 id="key_path-1">key_path</h4>
+<p><strong>শুধুমাত্র সার্ভার</strong></p>
+<aside data-type="info" data-title="">
+<p>ফাইল পরিবর্তিত হলে স্বয়ংক্রিয়ভাবে রিলোড হবে।</p>
+</aside>
+<p>PEM ফরম্যাটে ECH কী-এর পাথ।</p>
+<h4 id="config">config</h4>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<p>PEM ফরম্যাটে ECH কনফিগারেশন লাইন অ্যারে।</p>
+<p>খালি থাকলে DNS থেকে লোড করার চেষ্টা করা হবে।</p>
+<h4 id="config_path">config_path</h4>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<p>PEM ফরম্যাটে ECH কনফিগারেশনের পাথ।</p>
+<p>খালি থাকলে DNS থেকে লোড করার চেষ্টা করা হবে।</p>
+<h4 id="query_server_name">query_server_name</h4>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<p>ECH HTTPS রেকর্ড কোয়েরির জন্য ব্যবহৃত ডোমেইন নেম ওভাররাইড করে।</p>
+<p>খালি থাকলে কোয়েরির জন্য <code>server_name</code> ব্যবহৃত হয়।</p>
+<h4 id="fragment">fragment</h4>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<p>ফায়ারওয়াল বাইপাস করতে TLS হ্যান্ডশেক খণ্ডিত করে।</p>
+<p>এই ফিচারটি <strong>প্লেইনটেক্সট প্যাকেট ম্যাচিং</strong>-এর ওপর ভিত্তি করে তৈরি সাধারণ ফায়ারওয়াল এড়ানোর জন্য,
+এবং প্রকৃত সেন্সরশিপ এড়ানোর জন্য এটি ব্যবহার করা উচিত নয়।</p>
+<p>দুর্বল পারফরম্যান্সের কারণে প্রথমে <code>record_fragment</code> চেষ্টা করুন এবং শুধুমাত্র ব্লক করা হিসেবে পরিচিত সার্ভার নামগুলিতে প্রয়োগ করুন।</p>
+<p>Linux, Apple প্ল্যাটফর্ম ও (অ্যাডমিনিস্ট্রেটর প্রিভিলেজ আবশ্যক) Windows-এ
+অপেক্ষার সময় স্বয়ংক্রিয়ভাবে শনাক্ত করা যায়। অন্যথায় এটি <code>fragment_fallback_delay</code>
+দ্বারা নির্দিষ্ট স্থির সময় অপেক্ষা করার পদ্ধতিতে ফিরে যাবে।</p>
+<p>এছাড়াও প্রকৃত অপেক্ষার সময় 20ms-এর কম হলে, এটিও স্থির সময় অপেক্ষা করার পদ্ধতিতে ফিরে যাবে,
+কারণ টার্গেটটি লোকাল বা কোনো ট্রান্সপারেন্ট প্রক্সির পেছনে রয়েছে বলে গণ্য করা হয়।</p>
+<h4 id="fragment_fallback_delay">fragment_fallback_delay</h4>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<p>TLS সেগমেন্টেশন স্বয়ংক্রিয়ভাবে অপেক্ষার সময় নির্ধারণ করতে না পারলে ব্যবহৃত ফলব্যাক মান।</p>
+<p>ডিফল্টভাবে <code>500ms</code> ব্যবহৃত হয়।</p>
+<h4 id="record_fragment">record_fragment</h4>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<p>ফায়ারওয়াল বাইপাস করতে TLS হ্যান্ডশেককে একাধিক TLS রেকর্ডে খণ্ডিত করে।</p>
+<h4 id="spoof">spoof</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<aside data-type="info" data-title="">
+<p>শুধুমাত্র Linux, macOS ও Windows-এ সমর্থিত এবং এর জন্য উচ্চতর প্রিভিলেজ আবশ্যক।</p>
+</aside>
+<p>নির্দিষ্ট হোস্টনেম অনুমোদনকারী SNI-ফিল্টারিং মিডলবক্সগুলিকে বিভ্রান্ত করতে
+আসলটির আগে একটি হোয়াইটলিস্টেড SNI বহনকারী নকল TLS ClientHello ইনজেক্ট করে।</p>
+<p>Linux-এ <code>CAP_NET_RAW</code> ও <code>CAP_NET_ADMIN</code>, macOS-এ রুট এবং Windows-এ Administrator আবশ্যক।
+ARM64-এ Windows সমর্থিত নয়।</p>
+<h4 id="spoof_method">spoof_method</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<p>আসল সার্ভার কীভাবে নকল সেগমেন্টটি প্রত্যাখ্যান করে।</p>
+<table>
+<thead>
+<tr><th>মান</th><th>আচরণ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>wrong-sequence</code> (ডিফল্ট)</td><td>নকল সেগমেন্টের TCP সিকোয়েন্স নম্বর সার্ভারের রিসিভ উইন্ডোর আগে স্থাপন করা হয়।</td></tr>
+<tr><td><code>wrong-checksum</code></td><td>নকল সেগমেন্টের TCP চেকসাম ইচ্ছাকৃতভাবে অবৈধ করা হয়।</td></tr>
+<tr><td><code>wrong-ack</code></td><td>নকল সেগমেন্টের TCP অ্যাকনলেজমেন্ট নম্বর সার্ভারের সেন্ড উইন্ডোর আগে স্থাপন করা হয়।</td></tr>
+<tr><td><code>wrong-md5</code></td><td>নকল সেগমেন্টে একটি TCP-MD5 সিগনেচার অপশন থাকে।</td></tr>
+<tr><td><code>wrong-timestamp</code></td><td>নকল সেগমেন্টে একটি পুরানো তারিখের TCP টাইমস্ট্যাম্প থাকে। শুধুমাত্র Linux/Windows; macOS-এ সমর্থিত নয়।</td></tr>
+</tbody>
+</table>
+<h3 id="acme-fields">ACME ফিল্ড</h3>
+<aside data-type="error" data-title="sing-box 1.14.0-এ অপ্রচলিত">
+<p>ইনলাইন ACME অপশনগুলি sing-box 1.14.0-এ অপ্রচলিত এবং sing-box 1.16.0-এ সরানো হবে, <a href="/bn/docs/migration/#migrate-inline-acme-to-certificate-provider">মাইগ্রেশন</a> দেখুন।</p>
+</aside>
+<h4 id="domain">domain</h4>
+<p>ডোমেইনের তালিকা।</p>
+<p>খালি থাকলে ACME বন্ধ থাকবে।</p>
+<h4 id="data_directory">data_directory</h4>
+<p>ACME ডেটা সংরক্ষণের ডিরেক্টরি।</p>
+<p>খালি থাকলে <code>$XDG_DATA_HOME/certmagic|$HOME/.local/share/certmagic</code> ব্যবহার করা হবে।</p>
+<h4 id="default_server_name">default_server_name</h4>
+<p>ClientHello-এর ServerName ফিল্ড খালি থাকলে সার্টিফিকেট নির্বাচনের জন্য ব্যবহৃত সার্ভার নেম।</p>
+<h4 id="email">email</h4>
+<p>নতুন ACME সার্ভার অ্যাকাউন্ট তৈরি বা বিদ্যমান অ্যাকাউন্ট নির্বাচন করার সময় ব্যবহৃত ইমেল অ্যাড্রেস।</p>
+<h4 id="provider">provider</h4>
+<p>ব্যবহারের জন্য ACME CA প্রোভাইডার।</p>
+<table>
+<thead>
+<tr><th>মান</th><th>প্রোভাইডার</th></tr>
+</thead>
+<tbody>
+<tr><td><code>letsencrypt (ডিফল্ট)</code></td><td>Let's Encrypt</td></tr>
+<tr><td><code>zerossl</code></td><td>ZeroSSL</td></tr>
+<tr><td><code>https://...</code></td><td>কাস্টম</td></tr>
+</tbody>
+</table>
+<h4 id="disable_http_challenge">disable_http_challenge</h4>
+<p>সকল HTTP চ্যালেঞ্জ বন্ধ করে।</p>
+<h4 id="disable_tls_alpn_challenge">disable_tls_alpn_challenge</h4>
+<p>সকল TLS-ALPN চ্যালেঞ্জ বন্ধ করে।</p>
+<h4 id="alternative_http_port">alternative_http_port</h4>
+<p>ACME HTTP চ্যালেঞ্জের জন্য বিকল্প পোর্ট; খালি না থাকলে HTTP চ্যালেঞ্জের লিসেনার চালু করতে 80-এর পরিবর্তে এই পোর্টটি ব্যবহৃত হবে।</p>
+<h4 id="alternative_tls_port">alternative_tls_port</h4>
+<p>ACME TLS-ALPN চ্যালেঞ্জের জন্য বিকল্প পোর্ট; চ্যালেঞ্জ সফল হওয়ার জন্য সিস্টেমকে অবশ্যই 443 থেকে এই পোর্টে ফরোয়ার্ড করতে হবে।</p>
+<h4 id="external_account">external_account</h4>
+<p>EAB (External Account Binding)-এ একটি ACME অ্যাকাউন্টকে CA-এর পরিচিত অন্য কোনো অ্যাকাউন্টের সাথে বাইন্ড বা ম্যাপ করার প্রয়োজনীয় তথ্য থাকে।</p>
+<p>একটি ACME অ্যাকাউন্টকে নন-ACME সিস্টেমের বিদ্যমান অ্যাকাউন্টের (যেমন CA-এর গ্রাহক ডেটাবেস) সাথে যুক্ত করতে
+এক্সটারনাল অ্যাকাউন্ট বাইন্ডিং ব্যবহৃত হয়।</p>
+<p>ACME অ্যাকাউন্ট বাইন্ডিং চালু করতে, ACME সার্ভার পরিচালনাকারী CA-কে ACME-এর বাইরের কোনো পদ্ধতির মাধ্যমে
+ACME ক্লায়েন্টকে একটি MAC কী ও একটি কী আইডেন্টিফায়ার সরবরাহ করতে হয়। §7.3.4</p>
+<h4 id="external_accountkey_id">external_account.key_id</h4>
+<p>কী আইডেন্টিফায়ার।</p>
+<h4 id="external_accountmac_key">external_account.mac_key</h4>
+<p>MAC কী।</p>
+<h4 id="dns01_challenge">dns01_challenge</h4>
+<p>ACME DNS01 চ্যালেঞ্জ ফিল্ড। কনফিগার করা থাকলে অন্যান্য চ্যালেঞ্জ পদ্ধতি বন্ধ থাকবে।</p>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/shared/dns01_challenge/">DNS01 চ্যালেঞ্জ ফিল্ড</a> দেখুন।</p>
+<h3 id="reality-fields">Reality ফিল্ড</h3>
+<h4 id="handshake">handshake</h4>
+<p><strong>শুধুমাত্র সার্ভার</strong></p>
+<p><strong>আবশ্যক</strong></p>
+<p>হ্যান্ডশেক সার্ভার অ্যাড্রেস ও <a href="/bn/docs/configuration/shared/dial/">ডায়াল ফিল্ড</a>।</p>
+<h4 id="private_key">private_key</h4>
+<p><strong>শুধুমাত্র সার্ভার</strong></p>
+<p><strong>আবশ্যক</strong></p>
+<p>প্রাইভেট কী, <code>sing-box generate reality-keypair</code> দিয়ে তৈরি।</p>
+<h4 id="public_key">public_key</h4>
+<p><strong>শুধুমাত্র ক্লায়েন্ট</strong></p>
+<p><strong>আবশ্যক</strong></p>
+<p>পাবলিক কী, <code>sing-box generate reality-keypair</code> দিয়ে তৈরি।</p>
+<h4 id="short_id">short_id</h4>
+<p><strong>আবশ্যক</strong></p>
+<p>শূন্য থেকে আট অঙ্কের একটি হেক্সাডেসিমেল স্ট্রিং।</p>
+<h4 id="max_time_difference">max_time_difference</h4>
+<p><strong>শুধুমাত্র সার্ভার</strong></p>
+<p>সার্ভার ও ক্লায়েন্টের মধ্যে সর্বোচ্চ সময়ের পার্থক্য।</p>
+<p>খালি থাকলে যাচাইকরণ বন্ধ থাকে।</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"bn","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"TLS","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/tls","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"bn","slug":["configuration","shared","tls"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"bn","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"bn","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"TLS · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/bn/docs/configuration/shared/tls/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

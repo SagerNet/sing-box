@@ -1,0 +1,24 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>sing-box</title>
+<link rel="canonical" href="https://sing-box.sagernet.org/zh-Hans/docs/manual/proxy/client/">
+<script>
+let target = "/zh-Hans/docs/manual/proxy/client/";
+let hash = location.hash;
+const aliases = {"client":"客户端","introduction":"简介","system-proxy":"系统代理","firewall-redirection":"防火墙重定向","virtual-interface":"虚拟接口","examples":"示例","basic-tun-usage-for-chinese-users":"中国用户的基础-tun-用法","traffic-bypass-usage-for-chinese-users":"中国用户的流量分流用法"};
+try {
+  const key = decodeURIComponent(hash.slice(1));
+  if (Object.hasOwn(aliases, key)) {
+    const alias = aliases[key];
+    if (alias.startsWith("/")) {
+      target = alias;
+      hash = "";
+    } else {
+      hash = "#" + alias;
+    }
+  }
+} catch {}
+location.replace(target + location.search + hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=/zh-Hans/docs/manual/proxy/client/"></noscript>
+<a href="/zh-Hans/docs/manual/proxy/client/">sing-box</a>

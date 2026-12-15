@@ -1,0 +1,580 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T6a4e,<aside data-type="info" data-title="Perubahan dalam sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#multi_queue">multi_queue</a></li>
+<li>⏳ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Perubahan dalam sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#include_mac_address">include_mac_address</a></li>
+<li>➕ <a href="#exclude_mac_address">exclude_mac_address</a></li>
+<li>➕ <a href="#dns_mode">dns_mode</a></li>
+<li>➕ <a href="#dns_address">dns_address</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+<li>➕ <a href="/ms/docs/configuration/shared/udp-nat/#udp_mapping">udp_mapping</a></li>
+<li>➕ <a href="/ms/docs/configuration/shared/udp-nat/#udp_filtering">udp_filtering</a></li>
+<li>➕ <a href="/ms/docs/configuration/shared/udp-nat/#udp_nat_max">udp_nat_max</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Perubahan dalam sing-box 1.13.3">
+<ul>
+<li>⚠️ <a href="#strict_route">strict_route</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Perubahan dalam sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#auto_redirect_reset_mark">auto_redirect_reset_mark</a></li>
+<li>➕ <a href="#auto_redirect_nfqueue">auto_redirect_nfqueue</a></li>
+<li>➕ <a href="#exclude_mptcp">exclude_mptcp</a></li>
+<li>➕ <a href="#auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Perubahan dalam sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#loopback_address">loopback_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Perubahan dalam sing-box 1.11.0">
+<ul>
+<li>🗑️ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#route_address_set">route_address_set</a></li>
+<li>⚠️ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Perubahan dalam sing-box 1.10.0">
+<ul>
+<li>➕ <a href="#address">address</a></li>
+<li>⏳ <a href="#inet4_address">inet4_address</a></li>
+<li>⏳ <a href="#inet6_address">inet6_address</a></li>
+<li>➕ <a href="#route_address">route_address</a></li>
+<li>⏳ <a href="#inet4_route_address">inet4_route_address</a></li>
+<li>⏳ <a href="#inet6_route_address">inet6_route_address</a></li>
+<li>➕ <a href="#route_exclude_address">route_exclude_address</a></li>
+<li>⏳ <a href="#inet4_route_exclude_address">inet4_route_exclude_address</a></li>
+<li>⏳ <a href="#inet6_route_exclude_address">inet6_route_exclude_address</a></li>
+<li>➕ <a href="#iproute2_table_index">iproute2_table_index</a></li>
+<li>➕ <a href="#iproute2_rule_index">iproute2_rule_index</a></li>
+<li>➕ <a href="#auto_redirect">auto_redirect</a></li>
+<li>➕ <a href="#auto_redirect_input_mark">auto_redirect_input_mark</a></li>
+<li>➕ <a href="#auto_redirect_output_mark">auto_redirect_output_mark</a></li>
+<li>➕ <a href="#route_address_set">route_address_set</a></li>
+<li>➕ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Perubahan dalam sing-box 1.9.0">
+<ul>
+<li>➕ <a href="#platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</a></li>
+<li>➕ <a href="#platformhttp_proxymatch_domain">platform.http_proxy.match_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Perubahan dalam sing-box 1.8.0">
+<ul>
+<li>➕ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux, Windows dan macOS.</p>
+</aside>
+<h3 id="structure">Struktur</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;tun&quot;,
+  &quot;tag&quot;: &quot;tun-in&quot;,
+  &quot;interface_name&quot;: &quot;tun0&quot;,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;address&quot;: [
+    &quot;172.18.0.1/30&quot;,
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;mtu&quot;: 9000,
+  &quot;dns_mode&quot;: &quot;hijack&quot;,
+  &quot;dns_address&quot;: [
+    &quot;172.18.0.2&quot;,
+    &quot;fdfe:dcba:9876::2&quot;
+  ],
+  &quot;auto_route&quot;: true,
+  &quot;iproute2_table_index&quot;: 2022,
+  &quot;iproute2_rule_index&quot;: 9000,
+  &quot;auto_redirect&quot;: true,
+  &quot;auto_redirect_input_mark&quot;: &quot;0x2023&quot;,
+  &quot;auto_redirect_output_mark&quot;: &quot;0x2024&quot;,
+  &quot;auto_redirect_reset_mark&quot;: &quot;0x2025&quot;,
+  &quot;auto_redirect_nfqueue&quot;: 100,
+  &quot;auto_redirect_iproute2_fallback_rule_index&quot;: 32768,
+  &quot;exclude_mptcp&quot;: false,
+  &quot;loopback_address&quot;: [
+    &quot;10.7.0.1&quot;
+  ],
+  &quot;strict_route&quot;: true,
+  &quot;route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;,
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;,
+    &quot;fc00::/7&quot;
+  ],
+  &quot;route_address_set&quot;: [
+    &quot;geoip-cloudflare&quot;
+  ],
+  &quot;route_exclude_address_set&quot;: [
+    &quot;geoip-cn&quot;
+  ],
+  &quot;endpoint_independent_nat&quot;: false,
+
+  ... // Medan UDP NAT
+
+  &quot;multi_queue&quot;: false,
+  &quot;include_interface&quot;: [
+    &quot;lan0&quot;
+  ],
+  &quot;exclude_interface&quot;: [
+    &quot;lan1&quot;
+  ],
+  &quot;include_uid&quot;: [
+    0
+  ],
+  &quot;include_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;exclude_uid&quot;: [
+    1000
+  ],
+  &quot;exclude_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;include_android_user&quot;: [
+    0,
+    10
+  ],
+  &quot;include_package&quot;: [
+    &quot;com.android.chrome&quot;
+  ],
+  &quot;exclude_package&quot;: [
+    &quot;com.android.captiveportallogin&quot;
+  ],
+  &quot;include_mac_address&quot;: [
+    &quot;00:11:22:33:44:55&quot;
+  ],
+  &quot;exclude_mac_address&quot;: [
+    &quot;66:77:88:99:aa:bb&quot;
+  ],
+  &quot;platform&quot;: {
+    &quot;http_proxy&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 8080,
+      &quot;bypass_domain&quot;: [],
+      &quot;match_domain&quot;: []
+    }
+  },
+  // Tidak lagi disarankan
+  &quot;stack&quot;: &quot;system&quot;,
+  &quot;gso&quot;: false,
+  &quot;inet4_address&quot;: [
+    &quot;172.19.0.1/30&quot;
+  ],
+  &quot;inet6_address&quot;: [
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;inet4_route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;
+  ],
+  &quot;inet6_route_address&quot;: [
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;inet4_route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;
+  ],
+  &quot;inet6_route_exclude_address&quot;: [
+    &quot;fc00::/7&quot;
+  ]
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Anda boleh mengabaikan tanda JSON Array <code>[]</code> apabila kandungannya hanya satu item.</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>Jika tun berjalan dalam mod bukan keistimewaan, alamat dan MTU tidak akan dikonfigurasi secara automatik; sila pastikan tetapan adalah tepat.</p>
+</aside>
+<h3 id="fields">Medan</h3>
+<h4 id="interface_name">interface_name</h4>
+<p>Nama peranti maya, dipilih secara automatik jika kosong.</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux.</p>
+</aside>
+<p>Cipta antara muka tun dalam ruang nama rangkaian yang ditentukan, nama, laluan atau tag
+<a href="/ms/docs/configuration/network-namespace/">ruang nama rangkaian</a>.</p>
+<p>Apabila ditetapkan, <code>auto_route</code> dan <code>auto_redirect</code> beroperasi di dalam ruang nama tersebut, dan tiada keistimewaan root
+diperlukan jika ruang nama dimiliki oleh pengguna semasa.</p>
+<p>Bercanggah dengan <code>platform</code>.</p>
+<h4 id="address">address</h4>
+<p>Awalan IPv4 dan IPv6 untuk antara muka tun.</p>
+<h4 id="inet4_address">inet4_address</h4>
+<aside data-type="error" data-title="Ditamatkan dalam sing-box 1.10.0">
+<p><code>inet4_address</code> digabungkan ke dalam <code>address</code> dan akan dialih keluar dalam sing-box 1.12.0.</p>
+</aside>
+<p>Awalan IPv4 untuk antara muka tun.</p>
+<h4 id="inet6_address">inet6_address</h4>
+<aside data-type="error" data-title="Ditamatkan dalam sing-box 1.10.0">
+<p><code>inet6_address</code> digabungkan ke dalam <code>address</code> dan akan dialih keluar dalam sing-box 1.12.0.</p>
+</aside>
+<p>Awalan IPv6 untuk antara muka tun.</p>
+<h4 id="mtu">mtu</h4>
+<p>Unit penghantaran maksimum.</p>
+<h4 id="dns_mode">dns_mode</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<p>Cara DNS dikendalikan pada antara muka TUN.</p>
+<table>
+<thead>
+<tr><th>Mod</th><th>Perihalan</th></tr>
+</thead>
+<tbody>
+<tr><td><code>disabled</code></td><td>Jangan konfigurasikan DNS natif dan jangan rampas trafik DNS.</td></tr>
+<tr><td><code>native</code></td><td>Tetapkan DNS antara muka natif platform jika boleh: DNS per-antara muka pada Windows dan platform Apple, serta DNS antara muka <code>systemd-resolved</code> pada Linux.</td></tr>
+<tr><td><code>hijack</code></td><td>Sama seperti <code>native</code>, dengan rampasan port 53 tambahan seperti yang diperihalkan di bawah.</td></tr>
+</tbody>
+</table>
+<p><code>hijack</code> digunakan secara lalai apabila <a href="#auto_route"><code>auto_route</code></a> didayakan, jika tidak <code>disabled</code> digunakan secara lalai.</p>
+<p><code>hijack</code> menambah perkara berikut di atas <code>native</code>:</p>
+<p><em>Pada Linux</em>: DNS yang dihantar oleh hos itu sendiri ke alamat pada antara mukanya sendiri
+(seperti <code>127.0.0.53</code> atau IP sebelah LAN hos) tidak dirampas.</p>
+<ul>
+<li>Tanpa <code>auto_redirect</code>, trafik port 53 ke subnet yang disambungkan secara langsung turut
+dihalakan melalui TUN. DNS yang dihantar oleh peranti lain ke alamat pada
+antara muka hos (seperti klien LAN yang menggunakan IP sebelah LAN gerbang sebagai
+pelayan DNS mereka) tidak dirampas.</li>
+<li>Dengan <code>auto_redirect</code>, trafik port 53 dialihkan ke
+<a href="#dns_address"><code>dns_address</code></a>, termasuk DNS yang dihantar oleh peranti lain ke
+alamat pada antara muka hos.</li>
+</ul>
+<p><em>Pada Windows dengan <a href="#strict_route"><code>strict_route</code></a></em>: trafik port 53 yang melalui
+antara muka selain TUN akan disekat.</p>
+<h4 id="dns_address">dns_address</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<p>Senarai alamat pelayan DNS yang digunakan oleh <a href="#dns_mode"><code>dns_mode</code></a>.</p>
+<p>Apabila tidak ditetapkan, alamat seterusnya selepas entri IPv4 dan IPv6 pertama dalam
+<a href="#address"><code>address</code></a> digunakan, dan sambungan kepadanya dikendalikan sebagai tindakan laluan
+<a href="/ms/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a>.</p>
+<p>Apabila ditetapkan, konfigurasikan peraturan laluan <a href="/ms/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a>
+untuk mengendalikan trafik DNS ke alamat ini.</p>
+<h4 id="gso">gso</h4>
+<aside data-type="error" data-title="Ditamatkan dalam sing-box 1.11.0">
+<p>GSO tidak memberi kelebihan bagi senario proksi telus, telah ditamatkan dan tidak lagi berfungsi, serta akan dialih keluar dalam sing-box 1.12.0.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux dengan <code>auto_route</code> didayakan.</p>
+</aside>
+<p>Dayakan generic segmentation offload.</p>
+<h4 id="auto_route">auto_route</h4>
+<p>Tetapkan laluan lalai ke Tun.</p>
+<aside data-type="info" data-title="">
+<p>Untuk mengelakkan gelung balik trafik, tetapkan <code>route.auto_detect_interface</code> atau <code>route.default_interface</code> atau <code>outbound.bind_interface</code>.</p>
+</aside>
+<aside data-type="info" data-title="Penggunaan bersama VPN Android">
+<p>Secara lalai, VPN mengambil keutamaan berbanding tun. Untuk menjadikan tun melalui VPN, dayakan <code>route.override_android_vpn</code>.</p>
+</aside>
+<aside data-type="info" data-title="Dayakan juga auto_redirect">
+<p><code>auto_redirect</code> sentiasa disyorkan pada Linux kerana ia menyediakan penghalaan yang lebih baik, prestasi lebih tinggi (lebih baik daripada tproxy) dan mengelakkan percanggahan antara TUN dan rangkaian jambatan Docker.</p>
+</aside>
+<h4 id="iproute2_table_index">iproute2_table_index</h4>
+<p>Indeks jadual iproute2 Linux yang dijana oleh <code>auto_route</code>.</p>
+<p><code>2022</code> digunakan secara lalai.</p>
+<h4 id="iproute2_rule_index">iproute2_rule_index</h4>
+<p>Indeks mula peraturan iproute2 Linux yang dijana oleh <code>auto_route</code>.</p>
+<p><code>9000</code> digunakan secara lalai.</p>
+<h4 id="auto_redirect">auto_redirect</h4>
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux dengan <code>auto_route</code> didayakan.</p>
+</aside>
+<p>Tingkatkan penghalaan dan prestasi TUN menggunakan nftables.</p>
+<p><code>auto_redirect</code> sentiasa disyorkan pada Linux kerana ia menyediakan penghalaan yang lebih baik,
+prestasi lebih tinggi (lebih baik daripada tproxy)
+dan mengelakkan percanggahan antara TUN dan rangkaian jambatan Docker.</p>
+<p>Pra-padanan memerlukan sokongan nfqueue dalam kernel (<code>nfnetlink_queue</code>).</p>
+<p><code>auto_redirect</code> disokong sepenuhnya pada Android melalui perkhidmatan root klien grafik
+atau shell root, termasuk trafik yang dimajukan (hotspot, pengulang).</p>
+<p><code>auto_redirect</code> juga memasukkan peraturan keserasian secara automatik
+ke dalam jadual fw4 OpenWrt, iaitu
+ia akan berfungsi pada penghala tanpa sebarang konfigurasi tambahan.</p>
+<p>Bercanggah dengan <code>route.default_mark</code> dan <code>[dialOptions].routing_mark</code>.</p>
+<h4 id="auto_redirect_input_mark">auto_redirect_input_mark</h4>
+<p>Tanda input sambungan yang digunakan oleh <code>auto_redirect</code>.</p>
+<p><code>0x2023</code> digunakan secara lalai (<code>0x400000</code> pada Android).</p>
+<h4 id="auto_redirect_output_mark">auto_redirect_output_mark</h4>
+<p>Tanda output sambungan yang digunakan oleh <code>auto_redirect</code>.</p>
+<p><code>0x2024</code> digunakan secara lalai (<code>0x200000</code> pada Android).</p>
+<h4 id="auto_redirect_reset_mark">auto_redirect_reset_mark</h4>
+<p>Tanda tetapan semula sambungan yang digunakan oleh pra-padanan <code>auto_redirect</code>.</p>
+<p><code>0x2025</code> digunakan secara lalai (<code>0x600000</code> pada Android).</p>
+<h4 id="auto_redirect_nfqueue">auto_redirect_nfqueue</h4>
+<p>Nombor NFQueue yang digunakan oleh pra-padanan <code>auto_redirect</code>.</p>
+<p><code>100</code> digunakan secara lalai.</p>
+<h4 id="auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</h4>
+<p>Indeks peraturan sandaran iproute2 Linux yang dijana oleh <code>auto_redirect</code>.</p>
+<p>Peraturan ini disemak selepas peraturan lalai sistem (32766: main, 32767: default),
+dan menghalakan trafik ke jadual sing-box hanya apabila tiada laluan ditemui dalam jadual sistem.</p>
+<p><code>32768</code> digunakan secara lalai.</p>
+<h4 id="exclude_mptcp">exclude_mptcp</h4>
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux dengan nftables dan memerlukan <code>auto_route</code> dan <code>auto_redirect</code> didayakan.</p>
+</aside>
+<p>MPTCP tidak boleh diproksikan secara telus disebabkan oleh had protokol.</p>
+<p>Trafik sedemikian biasanya dicipta oleh sistem Apple.</p>
+<p>Apabila didayakan, sambungan MPTCP akan memintas sing-box dan menyambung secara terus; jika tidak, ia akan ditolak secara lalai untuk mengelakkan ralat.</p>
+<h4 id="loopback_address">loopback_address</h4>
+<p>Alamat gelung balik menjadikan sambungan TCP ke alamat yang ditentukan menyambung ke alamat sumber.</p>
+<p>Menetapkan nilai pilihan kepada <code>10.7.0.1</code> mencapai tingkah laku yang sama seperti SideStore/StosVPN.</p>
+<p>Apabila <code>auto_redirect</code> didayakan, tingkah laku yang sama boleh dicapai untuk peranti LAN (bukan setempat sahaja) sebagai gerbang.</p>
+<h4 id="strict_route">strict_route</h4>
+<p>Kuatkuasakan peraturan penghalaan ketat apabila <code>auto_route</code> didayakan:</p>
+<p><em>Dalam Linux</em>:</p>
+<ul>
+<li>Jadikan rangkaian yang tidak disokong tidak dapat dicapai</li>
+<li>Atas sebab legasi, apabila kedua-dua <code>strict_route</code> dan <code>auto_redirect</code> tidak didayakan, semua trafik ICMP tidak akan melalui TUN.</li>
+<li>Apabila <code>auto_redirect</code> didayakan, <code>strict_route</code> turut mempengaruhi trafik <code>SO_BINDTODEVICE</code>:
+<ul>
+<li>Didayakan: trafik <code>SO_BINDTODEVICE</code> dialihkan melalui sing-box.</li>
+<li>Dinyahaktifkan: trafik <code>SO_BINDTODEVICE</code> memintas sing-box.</li>
+</ul>
+</li>
+</ul>
+<p><em>Dalam Windows</em>:</p>
+<ul>
+<li>Jadikan rangkaian yang tidak disokong tidak dapat dicapai</li>
+<li>Cegah kebocoran DNS yang disebabkan oleh
+<a href="https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd197552%28v%3Dws.10%29">tingkah laku penyelesaian DNS berbilang rumah biasa Windows</a></li>
+</ul>
+<p>Ia mungkin menghalang sesetengah aplikasi Windows (seperti VirtualBox) daripada berfungsi dengan betul dalam keadaan tertentu.</p>
+<h4 id="route_address">route_address</h4>
+<p>Gunakan laluan tersuai sebagai ganti lalai apabila <code>auto_route</code> didayakan.</p>
+<h4 id="inet4_route_address">inet4_route_address</h4>
+<aside data-type="error" data-title="Ditamatkan dalam sing-box 1.10.0">
+<p><code>inet4_route_address</code> telah ditamatkan dan akan dialih keluar dalam sing-box 1.12.0; sila gunakan <a href="#route_address">route_address</a>
+sebaliknya.</p>
+</aside>
+<p>Gunakan laluan tersuai sebagai ganti lalai apabila <code>auto_route</code> didayakan.</p>
+<h4 id="inet6_route_address">inet6_route_address</h4>
+<aside data-type="error" data-title="Ditamatkan dalam sing-box 1.10.0">
+<p><code>inet6_route_address</code> telah ditamatkan dan akan dialih keluar dalam sing-box 1.12.0; sila gunakan <a href="#route_address">route_address</a>
+sebaliknya.</p>
+</aside>
+<p>Gunakan laluan tersuai sebagai ganti lalai apabila <code>auto_route</code> didayakan.</p>
+<h4 id="route_exclude_address">route_exclude_address</h4>
+<p>Kecualikan laluan tersuai apabila <code>auto_route</code> didayakan.</p>
+<h4 id="inet4_route_exclude_address">inet4_route_exclude_address</h4>
+<aside data-type="error" data-title="Ditamatkan dalam sing-box 1.10.0">
+<p><code>inet4_route_exclude_address</code> telah ditamatkan dan akan dialih keluar dalam sing-box 1.12.0; sila
+gunakan <a href="#route_exclude_address">route_exclude_address</a> sebaliknya.</p>
+</aside>
+<p>Kecualikan laluan tersuai apabila <code>auto_route</code> didayakan.</p>
+<h4 id="inet6_route_exclude_address">inet6_route_exclude_address</h4>
+<aside data-type="error" data-title="Ditamatkan dalam sing-box 1.10.0">
+<p><code>inet6_route_exclude_address</code> telah ditamatkan dan akan dialih keluar dalam sing-box 1.12.0; sila
+gunakan <a href="#route_exclude_address">route_exclude_address</a> sebaliknya.</p>
+</aside>
+<p>Kecualikan laluan tersuai apabila <code>auto_route</code> didayakan.</p>
+<h4 id="route_address_set">route_address_set</h4>
+<section>
+<section data-tab="Dengan auto_redirect didayakan">
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux dan memerlukan <code>auto_route</code> dan <code>auto_redirect</code> didayakan.</p>
+</aside>
+<p>Padankan peraturan CIDR IP destinasi dalam set peraturan yang ditentukan semasa pra-padanan.
+Trafik yang tidak sepadan akan memintas laluan sing-box.</p>
+<p>Bercanggah dengan <code>route.default_mark</code> dan <code>[dialOptions].routing_mark</code>.</p>
+</section>
+<section data-tab="Tanpa auto_redirect didayakan">
+<p>Tambahkan peraturan CIDR IP destinasi dalam set peraturan yang ditentukan ke laluan, bersamaan dengan menambah kepada <code>route_address</code>.
+Trafik yang tidak sepadan akan memintas laluan sing-box.</p>
+<p>Perhatikan bahawa ia <strong>tidak berfungsi pada klien grafik Android dan Apple</strong>
+kerana ia tidak dapat mengendalikan bilangan laluan yang besar,
+tetapi berfungsi dengan baik pada semua klien baris perintah serta klien grafik Linux dan Windows.</p>
+</section>
+</section>
+<h4 id="route_exclude_address_set">route_exclude_address_set</h4>
+<section>
+<section data-tab="Dengan auto_redirect didayakan">
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux dan memerlukan <code>auto_route</code> dan <code>auto_redirect</code> didayakan.</p>
+</aside>
+<p>Padankan peraturan CIDR IP destinasi dalam set peraturan yang ditentukan semasa pra-padanan.
+Trafik yang sepadan akan memintas laluan sing-box.</p>
+</section>
+<section data-tab="Tanpa auto_redirect didayakan">
+<p>Tambahkan peraturan CIDR IP destinasi dalam set peraturan yang ditentukan ke laluan, bersamaan dengan menambah kepada <code>route_exclude_address</code>.
+Trafik yang sepadan akan memintas laluan sing-box.</p>
+<p>Perhatikan bahawa ia <strong>tidak berfungsi pada klien grafik Android dan Apple</strong>
+kerana ia tidak dapat mengendalikan bilangan laluan yang besar,
+tetapi berfungsi dengan baik pada semua klien baris perintah serta klien grafik Linux dan Windows.</p>
+</section>
+</section>
+<h4 id="endpoint_independent_nat">endpoint_independent_nat</h4>
+<p>Pilihan ini tidak mempunyai sebarang kesan dan boleh dialih keluar daripada konfigurasi.</p>
+<p>Sejak sing-box 1.14.0, gunakan <a href="/ms/docs/configuration/shared/udp-nat/">Medan UDP NAT</a>
+untuk menyesuaikan tingkah laku pemetaan dan penapisan.</p>
+<h4 id="stack">stack</h4>
+<aside data-type="error" data-title="Ditamatkan dalam sing-box 1.15.0">
+<p><code>stack</code> telah ditamatkan dan akan dialih keluar dalam sing-box 1.17.0.
+Alih keluar pilihan <code>stack</code> untuk menggunakan tindanan TCP/IP milik sing-tun sendiri.
+Lihat <a href="/ms/docs/migration/#migrate-tun-stack">Migrasi</a>.</p>
+</aside>
+<aside data-type="info" data-title="Perubahan dalam sing-box 1.15.0">
+<p>Sejak 1.15.0, sing-tun menggunakan tindanan TCP/IP miliknya sendiri, dengan penambahbaikan ketara berbanding semua pelaksanaan
+terdahulu dari segi prestasi puncak, kecekapan tenaga dan penggunaan memori.</p>
+<p>⚠️ <a href="/ms/docs/installation/build-from-source/#build-tags">Build tag</a> <code>with_gvisor</code> tidak lagi disertakan secara lalai;
+mengkonfigurasi <code>gvisor</code> atau <code>mixed</code> tanpanya akan mencetuskan amaran penamatan dan beralih kepada tindanan TCP/IP milik sing-tun sendiri.</p>
+</aside>
+<aside data-type="info" data-title="Perubahan dalam sing-box 1.8.0">
+<p>🗑️ Tindanan LWIP legasi telah ditamatkan dan dialih keluar.</p>
+</aside>
+<p>Tindanan TCP/IP.</p>
+<table>
+<thead>
+<tr><th>Tindanan</th><th>Perihalan</th></tr>
+</thead>
+<tbody>
+<tr><td><code>system</code></td><td>Lakukan terjemahan L3 ke L4 menggunakan tindanan rangkaian sistem</td></tr>
+<tr><td><code>gvisor</code></td><td>Lakukan terjemahan L3 ke L4 menggunakan tindanan rangkaian maya <a href="https://github.com/google/gvisor">gVisor</a></td></tr>
+<tr><td><code>mixed</code></td><td>Campuran tindanan TCP <code>system</code> dan tindanan UDP <code>gvisor</code></td></tr>
+</tbody>
+</table>
+<h4 id="multi_queue">multi_queue</h4>
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux dan memerlukan tindanan TCP/IP milik sing-tun sendiri.</p>
+</aside>
+<p>Dayakan sokongan berbilang baris gilir berdasarkan <code>IFF_MULTI_QUEUE</code>, membolehkan daya pemprosesan diskalakan mengikut bilangan teras CPU.</p>
+<h4 id="include_interface">include_interface</h4>
+<aside data-type="info" data-title="">
+<p>Peraturan antara muka hanya disokong pada Linux dan memerlukan auto_route.</p>
+</aside>
+<p>Hadkan antara muka dalam laluan. Tidak terhad secara lalai.</p>
+<p>Bercanggah dengan <code>exclude_interface</code>.</p>
+<h4 id="exclude_interface">exclude_interface</h4>
+<aside data-type="warn" data-title="">
+<p>Apabila <code>strict_route</code> didayakan, trafik pulangan ke antara muka yang dikecualikan tidak akan dikecualikan secara automatik, jadi tambahkan ia juga (contoh: <code>br-lan</code> dan <code>pppoe-wan</code>).</p>
+</aside>
+<p>Kecualikan antara muka dalam laluan.</p>
+<p>Bercanggah dengan <code>include_interface</code>.</p>
+<h4 id="include_uid">include_uid</h4>
+<aside data-type="info" data-title="">
+<p>Peraturan UID hanya disokong pada Linux dan memerlukan auto_route.</p>
+</aside>
+<p>Hadkan pengguna dalam laluan. Tidak terhad secara lalai.</p>
+<h4 id="include_uid_range">include_uid_range</h4>
+<p>Hadkan pengguna dalam laluan, tetapi dalam julat.</p>
+<h4 id="exclude_uid">exclude_uid</h4>
+<p>Kecualikan pengguna dalam laluan.</p>
+<h4 id="exclude_uid_range">exclude_uid_range</h4>
+<p>Kecualikan pengguna dalam laluan, tetapi dalam julat.</p>
+<h4 id="include_android_user">include_android_user</h4>
+<aside data-type="info" data-title="">
+<p>Peraturan pengguna dan pakej Android hanya disokong pada Android dan memerlukan auto_route.</p>
+</aside>
+<p>Hadkan pengguna Android dalam laluan.</p>
+<table>
+<thead>
+<tr><th>Pengguna biasa</th><th>ID</th></tr>
+</thead>
+<tbody>
+<tr><td>Utama</td><td>0</td></tr>
+<tr><td>Profil Kerja</td><td>10</td></tr>
+</tbody>
+</table>
+<h4 id="include_package">include_package</h4>
+<p>Hadkan pakej Android dalam laluan.</p>
+<h4 id="exclude_package">exclude_package</h4>
+<p>Kecualikan pakej Android dalam laluan.</p>
+<h4 id="include_mac_address">include_mac_address</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux dengan <code>auto_route</code> dan <code>auto_redirect</code> didayakan.</p>
+</aside>
+<p>Hadkan alamat MAC dalam laluan. Tidak terhad secara lalai.</p>
+<p>Bercanggah dengan <code>exclude_mac_address</code>.</p>
+<h4 id="exclude_mac_address">exclude_mac_address</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Hanya disokong pada Linux dengan <code>auto_route</code> dan <code>auto_redirect</code> didayakan.</p>
+</aside>
+<p>Kecualikan alamat MAC dalam laluan.</p>
+<p>Bercanggah dengan <code>include_mac_address</code>.</p>
+<h4 id="platform">platform</h4>
+<p>Tetapan khusus platform, disediakan oleh aplikasi klien.</p>
+<h4 id="platformhttp_proxy">platform.http_proxy</h4>
+<p>Tetapan proksi HTTP sistem.</p>
+<h4 id="platformhttp_proxyenabled">platform.http_proxy.enabled</h4>
+<p>Dayakan proksi HTTP sistem.</p>
+<h4 id="platformhttp_proxyserver">platform.http_proxy.server</h4>
+<p><strong>Wajib</strong></p>
+<p>Alamat pelayan proksi HTTP.</p>
+<h4 id="platformhttp_proxyserver_port">platform.http_proxy.server_port</h4>
+<p><strong>Wajib</strong></p>
+<p>Port pelayan proksi HTTP.</p>
+<h4 id="platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</h4>
+<aside data-type="info" data-title="">
+<p>Pada platform Apple, item <code>bypass_domain</code> memadankan <strong>akhiran</strong> nama hos.</p>
+</aside>
+<p>Nama hos yang memintas proksi HTTP.</p>
+<h4 id="platformhttp_proxymatch_domain">platform.http_proxy.match_domain</h4>
+<aside data-type="info" data-title="">
+<p>Hanya disokong dalam klien grafik pada platform Apple.</p>
+</aside>
+<p>Nama hos yang menggunakan proksi HTTP.</p>
+<h3 id="udp-nat-fields">Medan UDP NAT</h3>
+<p>Lihat <a href="/ms/docs/configuration/shared/udp-nat/">Medan UDP NAT</a> untuk butiran.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ms","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Tun","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/tun","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ms","slug":["configuration","inbound","tun"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ms","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ms","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tun · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ms/docs/configuration/inbound/tun/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

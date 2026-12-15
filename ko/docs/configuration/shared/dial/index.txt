@@ -1,0 +1,229 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/dial","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ko","slug":["configuration","shared","dial"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ko","docs","configuration","shared","dial",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ko","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T2adf,<aside data-type="info" data-title="sing-box 1.14.0의 변경 사항">
+<ul>
+<li>⚠️ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⚠️ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0의 변경 사항">
+<ul>
+<li>➕ <a href="#disable_tcp_keep_alive">disable_tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive">tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive_interval">tcp_keep_alive_interval</a></li>
+<li>➕ <a href="#bind_address_no_port">bind_address_no_port</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0의 변경 사항">
+<ul>
+<li>➕ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⏳ <a href="#domain_strategy">domain_strategy</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0의 변경 사항">
+<ul>
+<li>➕ <a href="#network_strategy">network_strategy</a></li>
+<li>⚠️ <a href="#fallback_delay">fallback_delay</a></li>
+<li>⚠️ <a href="#network_type">network_type</a></li>
+<li>⚠️ <a href="#fallback_network_type">fallback_network_type</a></li>
+</ul>
+</aside>
+<h3 id="구조">구조</h3>
+<pre><code class="language-json">{
+  &quot;detour&quot;: &quot;&quot;,
+  &quot;bind_interface&quot;: &quot;&quot;,
+  &quot;inet4_bind_address&quot;: &quot;&quot;,
+  &quot;inet6_bind_address&quot;: &quot;&quot;,
+  &quot;bind_address_no_port&quot;: false,
+  &quot;routing_mark&quot;: 0,
+  &quot;reuse_addr&quot;: false,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;connect_timeout&quot;: &quot;&quot;,
+  &quot;tcp_fast_open&quot;: false,
+  &quot;tcp_multi_path&quot;: false,
+  &quot;disable_tcp_keep_alive&quot;: false,
+  &quot;tcp_keep_alive&quot;: &quot;&quot;,
+  &quot;tcp_keep_alive_interval&quot;: &quot;&quot;,
+  &quot;udp_fragment&quot;: false,
+
+  &quot;domain_resolver&quot;: &quot;&quot;, // 또는 {}
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;network_type&quot;: [],
+  &quot;fallback_network_type&quot;: [],
+  &quot;fallback_delay&quot;: &quot;&quot;,
+
+  // 사용 중단 예정
+  
+  &quot;domain_strategy&quot;: &quot;&quot;
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>내용이 하나의 항목뿐인 경우 JSON 배열 [] 표기를 생략할 수 있습니다.</p>
+</aside>
+<h3 id="필드">필드</h3>
+<h4 id="detour">detour</h4>
+<p>업스트림 아웃바운드의 태그입니다.</p>
+<p>활성화하면 다른 모든 필드는 무시됩니다.</p>
+<h4 id="bind_interface">bind_interface</h4>
+<p>바인딩할 네트워크 인터페이스입니다.</p>
+<h4 id="inet4_bind_address">inet4_bind_address</h4>
+<p>바인딩할 IPv4 주소입니다.</p>
+<h4 id="inet6_bind_address">inet6_bind_address</h4>
+<p>바인딩할 IPv6 주소입니다.</p>
+<h4 id="bind_address_no_port">bind_address_no_port</h4>
+<aside data-type="info" data-title="">
+<p>Linux에서만 지원됩니다.</p>
+</aside>
+<p>소스 주소에 바인딩할 때 포트를 예약하지 않습니다.</p>
+<p>전체 4-튜플(소스 IP, 소스 포트, 대상 IP, 대상 포트)이 고유하게 유지되면 여러 연결에서 동일한 소스 포트를 재사용할 수 있습니다.</p>
+<h4 id="routing_mark">routing_mark</h4>
+<aside data-type="info" data-title="">
+<p>Linux에서만 지원됩니다.</p>
+</aside>
+<p>netfilter 라우팅 마크를 설정합니다.</p>
+<p>정수(예: <code>1234</code>)와 16진수 문자열(예: <code>&quot;0x1234&quot;</code>)이 지원됩니다.</p>
+<h4 id="reuse_addr">reuse_addr</h4>
+<p>리스너 주소를 재사용합니다.</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="">
+<p>Linux에서만 지원됩니다.</p>
+</aside>
+<p>네트워크 네임스페이스를 이름 또는 경로로 설정합니다.</p>
+<p>sing-box 1.14.0부터 <a href="/ko/docs/configuration/network-namespace/">네트워크 네임스페이스</a>의 태그도 사용할 수 있습니다.
+<code>unshare</code> 네트워크 네임스페이스는 참조하지 않는 것이 좋습니다.</p>
+<h4 id="connect_timeout">connect_timeout</h4>
+<p>연결 시간 제한으로, golang의 Duration 형식입니다.</p>
+<p>Duration 문자열은 부호가 있을 수 있는 10진수의 시퀀스로,
+각 숫자에는 선택적인 소수부와 단위 접미사가 붙습니다(예: &quot;300ms&quot;, &quot;-1.5h&quot;, &quot;2h45m&quot;).
+유효한 시간 단위는 &quot;ns&quot;, &quot;us&quot;(또는 &quot;µs&quot;), &quot;ms&quot;, &quot;s&quot;, &quot;m&quot;, &quot;h&quot;입니다.</p>
+<h4 id="tcp_fast_open">tcp_fast_open</h4>
+<p>TCP Fast Open을 활성화합니다.</p>
+<h4 id="tcp_multi_path">tcp_multi_path</h4>
+<aside data-type="warn" data-title="">
+<p>Go 1.21이 필요합니다.</p>
+</aside>
+<p>TCP Multi Path를 활성화합니다.</p>
+<h4 id="disable_tcp_keep_alive">disable_tcp_keep_alive</h4>
+<p>TCP keep alive를 비활성화합니다.</p>
+<h4 id="tcp_keep_alive">tcp_keep_alive</h4>
+<aside data-type="info" data-title="">
+<p>기본값이 <code>10m</code>에서 <code>5m</code>로 변경되었습니다.</p>
+</aside>
+<p>TCP keep alive 초기 주기입니다.</p>
+<p>기본값은 <code>5m</code>입니다.</p>
+<h4 id="tcp_keep_alive_interval">tcp_keep_alive_interval</h4>
+<p>TCP keep alive 간격입니다.</p>
+<p>기본값은 <code>75s</code>입니다.</p>
+<h4 id="udp_fragment">udp_fragment</h4>
+<p>UDP 조각화를 활성화합니다.</p>
+<h4 id="domain_resolver">domain_resolver</h4>
+<aside data-type="warn" data-title="">
+<p><code>outbound</code> DNS 규칙 항목은 사용 중단되었으며 sing-box 1.14.0에서 제거될 예정이므로, sing-box 1.14.0부터 서버 주소에 도메인 이름을 사용하는 아웃바운드/엔드포인트에는 이 항목이 필요합니다.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>DNS 서버가 하나만 구성된 경우 <code>domain_resolver</code> 또는 <code>route.default_domain_resolver</code>는 선택 사항입니다.</p>
+</aside>
+<p>도메인 이름을 확인하는 데 사용할 도메인 리졸버를 설정합니다.</p>
+<p>이 옵션은 <code>action</code> 필드를 제외하면 <a href="/ko/docs/configuration/dns/rule_action/#route">라우트 DNS 규칙 동작</a>과 동일한 형식을 사용합니다.</p>
+<p>이 옵션을 문자열로 직접 설정하는 것은 이 옵션의 <code>server</code>를 설정하는 것과 같습니다.</p>
+<table>
+<thead>
+<tr><th>아웃바운드/엔드포인트</th><th>영향받는 도메인</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>요청의 도메인</td></tr>
+<tr><td>기타</td><td>서버 주소의 도메인, ECH 구성 쿼리의 도메인</td></tr>
+</tbody>
+</table>
+<h4 id="network_strategy">network_strategy</h4>
+<aside data-type="info" data-title="">
+<p><code>auto_detect_interface</code>가 활성화된 Android 및 Apple 플랫폼의 그래픽 클라이언트에서만 지원됩니다.</p>
+</aside>
+<p>네트워크 인터페이스 선택 전략입니다.</p>
+<p>사용 가능한 값:</p>
+<ul>
+<li><code>default</code>(기본값): 기본 네트워크 또는 <code>network_type</code>에 지정된 네트워크에 순차적으로 연결합니다.</li>
+<li><code>hybrid</code>: 모든 네트워크 또는 <code>network_type</code>에 지정된 네트워크에 동시에 연결합니다.</li>
+<li><code>fallback</code>: 기본 네트워크 또는 <code>network_type</code>에 지정된 기본 설정 네트워크에 동시에 연결하고, 사용할 수 없거나 시간이 초과되면 폴백 네트워크를 시도합니다.</li>
+</ul>
+<p>폴백의 경우 기본 설정 인터페이스가 실패하거나 시간이 초과되면
+15초 동안 빠른 폴백 상태(모든 기본 설정 네트워크와 폴백 네트워크에 동시에 연결)에 들어가며,
+기본 설정 네트워크가 복구되면 즉시 종료합니다.</p>
+<p><code>bind_interface</code>, <code>inet4_bind_address</code>, <code>inet6_bind_address</code>와 함께 사용할 수 없습니다.</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p><code>auto_detect_interface</code>가 활성화된 Android 및 Apple 플랫폼의 그래픽 클라이언트에서만 지원됩니다.</p>
+</aside>
+<p><code>default</code> 또는 <code>hybrid</code> 네트워크 전략을 사용할 때 사용할 네트워크 유형,
+또는 <code>fallback</code> 네트워크 전략을 사용할 때 사용할 기본 설정 네트워크 유형입니다.</p>
+<p>사용 가능한 값: <code>wifi</code>, <code>cellular</code>, <code>ethernet</code>, <code>other</code>.</p>
+<p>기본적으로 기기의 기본 네트워크가 사용됩니다.</p>
+<h4 id="fallback_network_type">fallback_network_type</h4>
+<aside data-type="info" data-title="">
+<p><code>auto_detect_interface</code>가 활성화된 Android 및 Apple 플랫폼의 그래픽 클라이언트에서만 지원됩니다.</p>
+</aside>
+<p><code>fallback</code> 네트워크 전략을 사용할 때 기본 설정 네트워크를 사용할 수 없거나 시간이 초과된 경우의 폴백 네트워크 유형입니다.</p>
+<p>기본적으로 기본 설정 네트워크를 제외한 다른 모든 네트워크가 사용됩니다.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<aside data-type="info" data-title="">
+<p><code>auto_detect_interface</code>가 활성화된 Android 및 Apple 플랫폼의 그래픽 클라이언트에서만 지원됩니다.</p>
+</aside>
+<p>RFC 6555 Fast Fallback 연결을 생성하기 전에 대기할 시간입니다.</p>
+<p><code>domain_strategy</code>의 경우, IPv4/IPv6가 잘못 구성되었다고 간주하고 다른 유형의 주소로 폴백하기 전에
+연결 성공을 기다리는 시간입니다.</p>
+<p><code>network_strategy</code>의 경우, 다른 인터페이스로 폴백하기 전에 연결 성공을 기다리는 시간입니다.</p>
+<p><code>domain_strategy</code> 또는 <code>network_strategy</code>가 설정된 경우에만 적용됩니다.</p>
+<p>기본값은 <code>300ms</code>입니다.</p>
+<h4 id="domain_strategy">domain_strategy</h4>
+<aside data-type="error" data-title="sing-box 1.12.0에서 사용 중단됨">
+<p><code>domain_strategy</code>는 사용 중단되었으며 sing-box 1.14.0에서 제거될 예정입니다. <a href="/ko/docs/migration/#%EC%95%84%EC%9B%83%EB%B0%94%EC%9A%B4%EB%93%9C-%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A0%84%EB%9E%B5-%EC%98%B5%EC%85%98%EC%9D%84-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%A6%AC%EC%A1%B8%EB%B2%84%EB%A1%9C-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98">마이그레이션</a>을 확인하세요.</p>
+</aside>
+<p>사용 가능한 값: <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>.</p>
+<p>설정하면 요청된 도메인 이름을 연결 전에 IP로 확인합니다.</p>
+<table>
+<thead>
+<tr><th>아웃바운드</th><th>영향받는 도메인</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>요청의 도메인</td></tr>
+<tr><td>기타</td><td>서버 주소의 도메인</td></tr>
+</tbody>
+</table>
+14:["$","$L23",null,{"lang":"ko","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"다이얼 필드","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"다이얼 필드 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ko/docs/configuration/shared/dial/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

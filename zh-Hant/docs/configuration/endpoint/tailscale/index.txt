@@ -1,0 +1,190 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/tailscale","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"zh-Hant","slug":["configuration","endpoint","tailscale"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"zh-Hant","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","zh-Hant","docs","configuration","endpoint","tailscale",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"zh-Hant","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T207e,<aside data-type="info" data-title="sing-box 1.15.0 中的變更">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0 中的變更">
+<ul>
+<li>➕ <a href="#listen_port">listen_port</a></li>
+<li>➕ <a href="#ssh_server">ssh_server</a></li>
+<li>➕ <a href="#taildrop_directory">taildrop_directory</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0 中的變更">
+<ul>
+<li>➕ <a href="#relay_server_port">relay_server_port</a></li>
+<li>➕ <a href="#relay_server_static_endpoints">relay_server_static_endpoints</a></li>
+<li>➕ <a href="#system_interface">system_interface</a></li>
+<li>➕ <a href="#system_interface_name">system_interface_name</a></li>
+<li>➕ <a href="#system_interface_mtu">system_interface_mtu</a></li>
+<li>➕ <a href="#advertise_tags">advertise_tags</a></li>
+</ul>
+</aside>
+<h3 id="結構">結構</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;tailscale&quot;,
+  &quot;tag&quot;: &quot;ts-ep&quot;,
+  &quot;state_directory&quot;: &quot;&quot;,
+  &quot;auth_key&quot;: &quot;&quot;,
+  &quot;control_url&quot;: &quot;&quot;,
+  &quot;ephemeral&quot;: false,
+  &quot;hostname&quot;: &quot;&quot;,
+  &quot;accept_routes&quot;: false,
+  &quot;exit_node&quot;: &quot;&quot;,
+  &quot;exit_node_allow_lan_access&quot;: false,
+  &quot;advertise_routes&quot;: [],
+  &quot;advertise_exit_node&quot;: false,
+  &quot;advertise_tags&quot;: [],
+  &quot;listen_port&quot;: 0,
+  &quot;relay_server_port&quot;: 0,
+  &quot;relay_server_static_endpoints&quot;: [],
+  &quot;system_interface&quot;: false,
+  &quot;system_interface_name&quot;: &quot;&quot;,
+  &quot;system_interface_mtu&quot;: 0,
+  &quot;udp_timeout&quot;: &quot;5m&quot;,
+  &quot;ssh_server&quot;: false, // 或 {}
+  &quot;taildrop_directory&quot;: &quot;&quot;,
+  &quot;on_demand&quot;: false,
+
+  ... // 撥號欄位
+}
+</code></pre>
+<h3 id="欄位">欄位</h3>
+<h4 id="state_directory">state_directory</h4>
+<p>儲存 Tailscale 狀態的目錄。</p>
+<p>預設使用 <code>tailscale</code>。</p>
+<p>範例：<code>$HOME/.tailscale</code></p>
+<h4 id="auth_key">auth_key</h4>
+<aside data-type="info" data-title="">
+<p>驗證金鑰並非必填。預設情況下，sing-box 會在日誌中記錄登入 URL。</p>
+</aside>
+<p>用於建立節點的驗證金鑰。若節點已建立（來自先前儲存的狀態），則不會使用此欄位。</p>
+<h4 id="control_url">control_url</h4>
+<p>協調伺服器 URL。</p>
+<p>預設使用 <code>https://controlplane.tailscale.com</code>。</p>
+<h4 id="ephemeral">ephemeral</h4>
+<p>是否將此實例註冊為<a href="https://tailscale.com/s/ephemeral-nodes">暫時節點</a>。</p>
+<h4 id="hostname">hostname</h4>
+<p>節點的主機名稱。</p>
+<p>預設使用系統主機名稱。</p>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起">
+<p>在 iOS、tvOS 和 Android 上，預設使用裝置名稱。</p>
+</aside>
+<p>範例：<code>localhost</code></p>
+<h4 id="accept_routes">accept_routes</h4>
+<p>節點是否接受其他節點通告的路由。</p>
+<h4 id="exit_node">exit_node</h4>
+<p>要使用的出口節點名稱或 IP 位址。</p>
+<h4 id="exit_node_allow_lan_access">exit_node_allow_lan_access</h4>
+<aside data-type="info" data-title="">
+<p>若出口節點沒有對應的通告路由，即使設定了 <code>exit_node_allow_lan_access</code>，私人流量也無法路由至出口節點。</p>
+</aside>
+<p>本機可存取的子網路應直接路由，還是經由出口節點路由。</p>
+<h4 id="advertise_routes">advertise_routes</h4>
+<p>要通告至 Tailscale 網路、表示可經由目前節點連線的 CIDR 前綴。</p>
+<p>範例：<code>[&quot;192.168.1.1/24&quot;]</code></p>
+<h4 id="advertise_exit_node">advertise_exit_node</h4>
+<p>節點是否將自身通告為出口節點。</p>
+<h4 id="advertise_tags">advertise_tags</h4>
+<p>要為此節點通告的標籤，用於執行 ACL。</p>
+<p>範例：<code>[&quot;tag:server&quot;]</code></p>
+<h4 id="listen_port">listen_port</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>用於 WireGuard 和點對點流量的 UDP 監聽連接埠。</p>
+<p>預設會自動選擇連接埠。</p>
+<h4 id="relay_server_port">relay_server_port</h4>
+<p>監聽其他 Tailscale 節點傳入中繼連線的連接埠。</p>
+<h4 id="relay_server_static_endpoints">relay_server_static_endpoints</h4>
+<p>要為中繼伺服器通告的靜態端點。</p>
+<h4 id="system_interface">system_interface</h4>
+<p>為 Tailscale 建立系統 TUN 介面。</p>
+<h4 id="system_interface_name">system_interface_name</h4>
+<p>自訂 TUN 介面名稱。預設使用 <code>tailscale</code>（macOS 上為 <code>utun</code>）。</p>
+<h4 id="system_interface_mtu">system_interface_mtu</h4>
+<p>覆寫 TUN MTU。預設使用 Tailscale 本身的 MTU。</p>
+<h4 id="udp_timeout">udp_timeout</h4>
+<p>UDP NAT 過期時間。</p>
+<p>預設使用 <code>5m</code>。</p>
+<h4 id="ssh_server">ssh_server</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>在 tailnet 的 22 連接埠上執行 Tailscale SSH 伺服器。</p>
+<p>存取權由 Tailscale 管理主控台中的 SSH ACL 控制，ACL 會將每個連線對應至一個本機使用者。該使用者的解析方式，以及允許哪些使用者，取決於平台：</p>
+<ul>
+<li><strong>Linux</strong> 和 <strong>macOS</strong>：若要切換至 sing-box 執行身分以外的使用者，需要以 root 身分執行。</li>
+<li><strong>Windows</strong>：在命令列用戶端中，對應至 sing-box 執行身分以外之本機帳號的工作階段會被拒絕。圖形化用戶端則沒有此限制。</li>
+<li><strong>Android</strong>：<code>root</code> 為超級使用者（UID 0），<code>shell</code> 為 ADB shell 使用者（UID 2000）；其他名稱一律解析為已安裝 App 的套件名稱，並以該 App 的 UID 執行，使用其資料目錄作為主目錄。<code>termux</code> 是 <code>com.termux</code> 的捷徑，<code>sing-box</code> 則是 App 本身套件名稱的捷徑；已安裝 Termux 時，<code>root</code> 和 <code>termux</code> 使用者會載入 Termux 環境。以 sing-box App 本身的身分執行不需要 root，其他使用者則需要已授予的 root 權限。</li>
+<li><strong>macOS</strong>：SSH 伺服器僅適用於獨立版本，且需要輔助服務；不支援 App Store 版本。</li>
+<li><strong>iOS</strong>：SSH 伺服器僅適用於越獄版本；不支援 App Store 和 TestFlight 版本。</li>
+<li><strong>tvOS</strong>：尚不支援。</li>
+</ul>
+<p>物件格式：</p>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;disable_pty&quot;: false,
+  &quot;disable_sftp&quot;: false,
+  &quot;disable_forwarding&quot;: false
+}
+</code></pre>
+<p>將 <code>ssh_server</code> 的值設為 <code>true</code> 等同於 <code>{ &quot;enabled&quot;: true }</code>。</p>
+<h4 id="ssh_serverenabled">ssh_server.enabled</h4>
+<p>啟用 SSH 伺服器。</p>
+<h4 id="ssh_serverdisable_pty">ssh_server.disable_pty</h4>
+<p>拒絕 PTY 配置請求。</p>
+<h4 id="ssh_serverdisable_sftp">ssh_server.disable_sftp</h4>
+<p>拒絕 SFTP 子系統。</p>
+<h4 id="ssh_serverdisable_forwarding">ssh_server.disable_forwarding</h4>
+<p>拒絕本機與遠端的 TCP 及 Unix 通訊端轉送，包括 SSH agent 轉送。</p>
+<h4 id="taildrop_directory">taildrop_directory</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>儲存從 tailnet 對等端接收之檔案的目錄。</p>
+<p>相對路徑會以工作目錄為基準解析，與 <a href="#state_directory">state_directory</a> 相同。</p>
+<p>預設使用 <code>Taildrop</code>。</p>
+<h4 id="on_demand">on_demand</h4>
+<aside data-type="info" data-title="自 sing-box 1.15.0 起"></aside>
+<p>允許端點在必要時中斷連線。</p>
+<h3 id="撥號欄位">撥號欄位</h3>
+<aside data-type="info" data-title="">
+<p>Tailscale 端點中的撥號欄位只控制其如何連線至控制平面，與實際連線無關。</p>
+</aside>
+<p>詳情請參閱<a href="/zh-Hant/docs/configuration/shared/dial/">撥號欄位</a>。</p>
+<h3 id="互動式驗證">互動式驗證</h3>
+<p>在 sing-box 儀表板或任何 sing-box 圖形化用戶端中，使用 <code>工具</code> &gt; <code>端點</code> 來驗證並管理端點。</p>
+14:["$","$L23",null,{"lang":"zh-Hant","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Tailscale","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Tailscale · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-Hant/docs/configuration/endpoint/tailscale/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

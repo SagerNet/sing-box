@@ -1,0 +1,174 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2cf9,<h2 id="1150">1.15.0</h2>
+<h4 id="tun-stack-option">האפשרות <code>stack</code> של TUN</h4>
+<p>האפשרות <code>stack</code> של TUN הוצאה משימוש ותוסר ב-sing-box 1.17.0.</p>
+<p>החל מ-1.15.0, ‏sing-tun משתמש במחסנית TCP/IP משלו, עם שיפורים משמעותיים לעומת כל המימושים הקודמים
+בביצועי שיא, ביעילות אנרגטית ובצריכת זיכרון.
+כדי להשתמש בה, יש להסיר את האפשרות <code>stack</code>; ראו <a href="/he/docs/migration/#migrate-tun-stack">הגירה</a>.</p>
+<p><a href="/he/docs/installation/build-from-source/#build-tags">תג ה-build</a> ‏<code>with_gvisor</code> כבר אינו כלול כברירת מחדל;
+הגדרת <code>gvisor</code> או <code>mixed</code> בלעדיו מפיקה אזהרת הוצאה משימוש וחוזרת למחסנית ה-TCP/IP של sing-tun עצמו.</p>
+<h4 id="numeric-fallback_delay-in-route-rule-actions">ערך מספרי של <code>fallback_delay</code> בפעולות של כללי ניתוב</h4>
+<p>ערך מספרי של <code>fallback_delay</code> בפעולות של כללי ניתוב הוצא משימוש;
+יש להשתמש במחרוזת משך זמן (כגון <code>&quot;300ms&quot;</code>) במקום זאת.</p>
+<p>הפורמט הישן יוסר ב-sing-box 1.17.0.</p>
+<h2 id="11410">1.14.10</h2>
+<h4 id="שירותי-ccm-ו-ocm">שירותי CCM ו-OCM</h4>
+<p>שירותי CCM ו-OCM הוסרו ב-sing-box 1.14.10.</p>
+<p>לשימוש זה אין ערך; יש להשתמש ב-ADE במקום זאת. שני השירותים אינם מסוגלים לפעול כראוי מזה זמן רב וטומנים בחובם סיכונים.</p>
+<h2 id="1140">1.14.0</h2>
+<h4 id="legacy-download_detour-remote-rule-set-option">האפשרות הישנה <code>download_detour</code> בערכת כללים מרוחקת</h4>
+<p>האפשרות הישנה <code>download_detour</code> בערכת כללים מרוחקת הוצאה משימוש;
+יש להשתמש ב-<code>http_client</code> במקום זאת.</p>
+<p>השדה הישן יוסר ב-sing-box 1.16.0.</p>
+<h4 id="implicit-default-http-client">לקוח HTTP מובלע כברירת מחדל</h4>
+<p>לקוח ה-HTTP המובלע כברירת מחדל, שמשתמש בחיבור היוצא המוגדר כברירת מחדל עבור ערכות כללים מרוחקות, הוצא משימוש.
+יש להגדיר במפורש את <code>http_clients</code> ואת <code>route.default_http_client</code>.</p>
+<p>ההתנהגות הישנה תוסר ב-sing-box 1.16.0.</p>
+<h4 id="inline-acme-options-in-tls">אפשרויות ACME מוטבעות ב-TLS</h4>
+<p>אפשרויות ACME מוטבעות (<code>tls.acme</code>) הוצאו משימוש
+וניתן להחליף אותן בספק התעודות של ACME;
+ראו <a href="/he/docs/migration/#migrate-inline-acme-to-certificate-provider">הגירה</a>.</p>
+<p>השדות הישנים יוסרו ב-sing-box 1.16.0.</p>
+<h4 id="legacy-strategy-dns-rule-action-option">האפשרות הישנה <code>strategy</code> בפעולת כלל DNS</h4>
+<p>האפשרות הישנה <code>strategy</code> בפעולת כלל DNS הוצאה משימוש.</p>
+<p>השדות הישנים יוסרו ב-sing-box 1.16.0.</p>
+<h4 id="legacy-rule_set_ip_cidr_accept_empty-dns-rule-item">פריט כלל ה-DNS הישן <code>rule_set_ip_cidr_accept_empty</code></h4>
+<p>פריט כלל ה-DNS הישן <code>rule_set_ip_cidr_accept_empty</code> הוצא משימוש;
+ראו <a href="/he/docs/migration/#migrate-address-filter-fields-to-response-matching">הגירה</a>.</p>
+<p>השדות הישנים יוסרו ב-sing-box 1.16.0.</p>
+<h4 id="independent_cache-dns-option">אפשרות ה-DNS ‏<code>independent_cache</code></h4>
+<p>אפשרות ה-DNS ‏<code>independent_cache</code> הוצאה משימוש;
+ראו <a href="/he/docs/migration/#migrate-independent-dns-cache">הגירה</a>.</p>
+<p>השדות הישנים יוסרו ב-sing-box 1.16.0.</p>
+<h4 id="store_rdrc-cache-file-option">אפשרות קובץ המטמון <code>store_rdrc</code></h4>
+<p>אפשרות קובץ המטמון <code>store_rdrc</code> הוצאה משימוש;
+ראו <a href="/he/docs/migration/#migrate-store_rdrc">הגירה</a>.</p>
+<p>השדות הישנים יוסרו ב-sing-box 1.16.0.</p>
+<h4 id="legacy-address-filter-fields-in-dns-rules">שדות סינון כתובות ישנים בכללי DNS</h4>
+<p>שדות סינון כתובות ישנים (<code>ip_cidr</code>, ‏<code>ip_is_private</code> ללא <code>match_response</code>)
+בכללי DNS הוצאו משימוש;
+ראו <a href="/he/docs/migration/#migrate-address-filter-fields-to-response-matching">הגירה</a>.</p>
+<p>ההתנהגות הישנה תוסר ב-sing-box 1.16.0.</p>
+<h2 id="1120">1.12.0</h2>
+<h4 id="legacy-dns-server-formats">פורמטים ישנים של שרתי DNS</h4>
+<p>שרתי ה-DNS עברו ארגון מחדש;
+ראו <a href="/he/docs/migration/#migrate-to-new-dns-server-formats">הגירה</a>.</p>
+<p>הפורמטים הישנים הוסרו ב-sing-box 1.14.0.</p>
+<h4 id="outbound-dns-rule-item">פריט כלל ה-DNS ‏<code>outbound</code></h4>
+<p>כללי DNS ישנים מסוג <code>outbound</code> הוצאו משימוש
+וניתן להחליף אותם בשדות חיוג (dial);
+ראו <a href="/he/docs/migration/#migrate-outbound-dns-rule-items-to-domain-resolver">הגירה</a>.</p>
+<h4 id="legacy-ech-fields">שדות ECH ישנים</h4>
+<p>התמיכה ב-ECH הועברה לשימוש בספרייה הסטנדרטית ב-sing-box 1.12.0,
+שאינה תומכת בסכמות חתימה מסוג PQ,
+ולכן <code>pq_signature_schemes_enabled</code> הוצא משימוש ואינו פועל עוד.</p>
+<p>כמו כן, ל-<code>dynamic_record_sizing_disabled</code> אין שום קשר ל-ECH;
+הוא נוסף בטעות, הוצא משימוש ואינו פועל עוד.</p>
+<p>שדות אלה הוסרו ב-sing-box 1.13.0.</p>
+<h2 id="1110">1.11.0</h2>
+<h4 id="legacy-special-outbounds">חיבורים יוצאים מיוחדים ישנים</h4>
+<p>החיבורים היוצאים המיוחדים הישנים (<code>block</code> / <code>dns</code>) הוצאו משימוש
+וניתן להחליף אותם בפעולות כלל;
+ראו <a href="/he/docs/migration/#migrate-legacy-special-outbounds-to-rule-actions">הגירה</a>.</p>
+<p>השדות הישנים הוסרו ב-sing-box 1.13.0.</p>
+<h4 id="legacy-inbound-fields">שדות חיבור נכנס ישנים</h4>
+<p>שדות החיבור הנכנס הישנים (<code>inbound.&lt;sniff/domain_strategy/...&gt;</code>) הוצאו משימוש
+וניתן להחליף אותם בפעולות כלל;
+ראו <a href="/he/docs/migration/#migrate-legacy-inbound-fields-to-rule-actions">הגירה</a>.</p>
+<p>השדות הישנים הוסרו ב-sing-box 1.13.0.</p>
+<h4 id="destination-override-fields-in-direct-outbound">שדות דריסת יעד בחיבור היוצא מסוג direct</h4>
+<p>שדות דריסת היעד (<code>override_address</code> / <code>override_port</code>) בחיבור היוצא מסוג direct הוצאו משימוש
+וניתן להחליף אותם בפעולות כלל;
+ראו <a href="/he/docs/migration/#migrate-destination-override-fields-to-route-options">הגירה</a>.</p>
+<p>השדות הישנים הוסרו ב-sing-box 1.13.0.</p>
+<h4 id="wireguard-outbound">חיבור יוצא מסוג WireGuard</h4>
+<p>‏חיבור יוצא מסוג WireGuard הוצא משימוש וניתן להחליפו בנקודת קצה;
+ראו <a href="/he/docs/migration/#migrate-wireguard-outbound-to-endpoint">הגירה</a>.</p>
+<p>החיבור היוצא הישן הוסר ב-sing-box 1.13.0.</p>
+<h4 id="gso-option-in-tun">האפשרות GSO ב-TUN</h4>
+<p>ל-GSO אין יתרונות בתרחישי Proxy שקוף; הוא הוצא משימוש ואינו פועל עוד ב-TUN.</p>
+<p>השדות הישנים הוסרו ב-sing-box 1.13.0.</p>
+<h2 id="1100">1.10.0</h2>
+<h4 id="tun-address-fields-are-merged">שדות הכתובות של TUN אוחדו</h4>
+<p>‏<code>inet4_address</code> ו-<code>inet6_address</code> אוחדו לתוך <code>address</code>,
+‏<code>inet4_route_address</code> ו-<code>inet6_route_address</code> אוחדו לתוך <code>route_address</code>,
+‏<code>inet4_route_exclude_address</code> ו-<code>inet6_route_exclude_address</code> אוחדו לתוך <code>route_exclude_address</code>.</p>
+<p>השדות הישנים הוסרו ב-sing-box 1.12.0.</p>
+<h4 id="match-source-rule-items-are-renamed">פריטי כללים להתאמת מקור שונו שמם</h4>
+<p>שמם של פריטי כללי הניתוב וה-DNS ‏<code>rule_set_ipcidr_match_source</code> שונה
+ל-<code>rule_set_ip_cidr_match_source</code>, והם הוסרו ב-sing-box 1.11.0.</p>
+<h4 id="drop-support-for-go118-and-go119">הפסקת התמיכה ב-go1.18 וב-go1.19</h4>
+<p>בשל קשיי תחזוקה, sing-box 1.10.0 דורש לפחות Go 1.20 להידור.</p>
+<h2 id="180">1.8.0</h2>
+<h4 id="cache-file-and-related-features-in-clash-api">קובץ המטמון ותכונות קשורות ב-Clash API</h4>
+<p>‏<code>cache_file</code> והתכונות הקשורות ב-Clash API הועברו לאפשרויות <code>cache_file</code> עצמאיות;
+ראו <a href="/he/docs/migration/#migrate-cache-file-from-clash-api-to-independent-options">הגירה</a>.</p>
+<h4 id="geoip">GeoIP</h4>
+<p>‏GeoIP הוצא משימוש והוסר ב-sing-box 1.12.0.</p>
+<p>מסד הנתונים הלאומי GeoIP של maxmind, כמסד נתונים לסיווג כתובות IP,
+אינו מתאים לחלוטין לעקיפת תעבורה,
+וכל המימושים הקיימים סובלים מצריכת זיכרון גבוהה ומקושי בניהול.</p>
+<p>‏sing-box 1.8.0 מציג את <a href="/he/docs/configuration/rule-set/">ערכת כללים</a>, שיכולה להחליף את GeoIP לחלוטין;
+ראו <a href="/he/docs/migration/#migrate-geoip-to-rule-sets">הגירה</a>.</p>
+<h4 id="geosite">Geosite</h4>
+<p>‏Geosite הוצא משימוש והוסר ב-sing-box 1.12.0.</p>
+<p>‏Geosite, פרויקט <code>domain-list-community</code> שמתוחזק על ידי V2Ray כפתרון מוקדם לעקיפת תעבורה,
+סובל ממספר בעיות, בהן היעדר תחזוקה, כללים לא מדויקים וקושי בניהול.</p>
+<p>‏sing-box 1.8.0 מציג את <a href="/he/docs/configuration/rule-set/">ערכת כללים</a>, שיכולה להחליף את Geosite לחלוטין;
+ראו <a href="/he/docs/migration/#migrate-geosite-to-rule-sets">הגירה</a>.</p>
+<h2 id="160">1.6.0</h2>
+<p>התכונות הבאות יסומנו כמוצאות משימוש ב-1.5.0 ויוסרו לחלוטין ב-1.6.0.</p>
+<h4 id="shadowsocksr">ShadowsocksR</h4>
+<p>התמיכה ב-ShadowsocksR מעולם לא הופעלה כברירת מחדל, ומאחר שפאנל מכירת ה-Proxy הנפוץ ביותר
+בתעשייה הבלתי חוקית הפסיק להשתמש בפרוטוקול זה, אין טעם להמשיך לתחזק אותו.</p>
+<h4 id="proxy-protocol">Proxy Protocol</h4>
+<p>‏Proxy Protocol נוסף באמצעות Pull Request, יש בו בעיות, משתמשים בו רק צדי השרת של מרבבי HTTP כגון nginx,
+הוא פולשני וחסר משמעות למטרות Proxy.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"he","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"רשימת תכונות שהוצאו משימוש","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"deprecated","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"he","slug":["deprecated"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"he","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"he","dir":"rtl","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"רשימת תכונות שהוצאו משימוש · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/he/docs/deprecated/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

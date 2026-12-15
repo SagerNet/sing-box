@@ -1,0 +1,215 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2462,<aside data-type="info" data-title="自 sing-box 1.15.0 起"></aside>
+<p><code>ikev2-server</code> 端点是一个 IKEv2/IPsec（<a href="https://datatracker.ietf.org/doc/html/rfc7296">RFC 7296</a>）服务器。</p>
+<h2 id="结构">结构</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ikev2-server&quot;,
+  &quot;tag&quot;: &quot;ikev2-server&quot;,
+
+  ... // 监听字段
+
+  &quot;nat_traversal_port&quot;: 4500,
+  &quot;tcp_encapsulation&quot;: false,
+  &quot;tcp_port&quot;: 4500,
+  &quot;local_id&quot;: &quot;&quot;,
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;key&quot;: [],
+  &quot;key_path&quot;: &quot;&quot;,
+  &quot;certificate_provider&quot;: &quot;&quot;,
+  &quot;pre_shared_key&quot;: &quot;&quot;,
+  &quot;users&quot;: [
+    {
+      &quot;username&quot;: &quot;&quot;,
+      &quot;password&quot;: &quot;&quot;,
+      &quot;address&quot;: []
+    }
+  ],
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;eap_tls&quot;: {
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;
+  },
+  &quot;ike_proposals&quot;: [],
+  &quot;esp_proposals&quot;: [],
+  &quot;post_quantum&quot;: &quot;&quot;,
+  &quot;dpd_interval&quot;: &quot;2m&quot;,
+  &quot;ike_lifetime&quot;: &quot;4h&quot;,
+  &quot;child_lifetime&quot;: &quot;2h&quot;,
+  &quot;address&quot;: [],
+  &quot;advertise_routes&quot;: [],
+  &quot;dns&quot;: [],
+  &quot;split_dns_domains&quot;: [],
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 0,
+
+  ... // UDP NAT 字段
+}
+</code></pre>
+<h2 id="监听字段">监听字段</h2>
+<p>参阅 <a href="/zh-Hans/docs/configuration/shared/listen/">监听字段</a>。<code>udp_timeout</code> 属于下方的 <a href="#udp-nat-%E5%AD%97%E6%AE%B5">UDP NAT 字段</a>。</p>
+<p><code>listen_port</code> 是 IKE 使用的 UDP 端口，默认为 <code>500</code>。</p>
+<p>iOS、macOS 和 Windows 等系统自带的 IKEv2 客户端只会连接默认端口。</p>
+<aside data-type="info" data-title="Windows">
+<p>如果 Windows 只提议 1024 位 MODP 组，则无法与使用默认提案的服务器建立连接。
+以下命令将 Windows 配置为使用更强的组。</p>
+<pre><code class="language-powershell">Set-VpnConnectionIPsecConfiguration -ConnectionName &lt;name&gt; -AuthenticationTransformConstants GCMAES256 -CipherTransformConstants GCMAES256 -EncryptionMethod AES256 -IntegrityCheckMethod SHA256 -DHGroup Group14 -PfsGroup None -Force
+</code></pre>
+</aside>
+<h2 id="字段">字段</h2>
+<h3 id="nat_traversal_port">nat_traversal_port</h3>
+<p>NAT 穿越使用的 UDP 端口（<a href="https://datatracker.ietf.org/doc/html/rfc3948">RFC 3948</a>）。</p>
+<p>默认使用 <code>4500</code>。</p>
+<p>如果与 <code>listen_port</code> 相同，则只使用该端口，客户端必须从第一条消息开始使用 NAT 穿越封装。</p>
+<h3 id="tcp_encapsulation">tcp_encapsulation</h3>
+<p>同时接受 TCP 连接（<a href="https://datatracker.ietf.org/doc/html/rfc9329">RFC 9329</a>）。</p>
+<h3 id="tcp_port">tcp_port</h3>
+<p><code>tcp_encapsulation</code> 使用的 TCP 端口。</p>
+<p>默认使用 <code>4500</code>。</p>
+<h3 id="local_id">local_id</h3>
+<p>服务器的 IKE 身份，格式参阅 IKEv2 客户端的 <a href="/zh-Hans/docs/configuration/endpoint/ikev2-client/#local_id">local_id</a>。</p>
+<p>默认使用证书中的身份。</p>
+<p>没有证书时，默认使用客户端所连接的本地地址。</p>
+<p>有证书时，必须与证书匹配。</p>
+<p>指定了远端身份的客户端必须使用此值。</p>
+<h3 id="certificate">certificate</h3>
+<p>服务器证书链行数组，PEM 格式。</p>
+<h3 id="certificate_path">certificate_path</h3>
+<p>服务器证书链路径，PEM 格式。</p>
+<h3 id="key">key</h3>
+<p>服务器私钥行数组，PEM 格式。</p>
+<h3 id="key_path">key_path</h3>
+<p>服务器私钥路径，PEM 格式。</p>
+<h3 id="certificate_provider">certificate_provider</h3>
+<p>字符串或对象。</p>
+<p>为字符串时，共享<a href="/zh-Hans/docs/configuration/shared/certificate-provider/">证书提供者</a>的标签。</p>
+<p>为对象时，内联的证书提供者。可用类型和字段参阅<a href="/zh-Hans/docs/configuration/shared/certificate-provider/">证书提供者</a>。</p>
+<p>与 <code>certificate</code>、<code>certificate_path</code>、<code>key</code> 和 <code>key_path</code> 冲突。</p>
+<p>证书按客户端请求的域名身份（客户端的 <code>remote_id</code>）作为服务器名称获取。
+客户端未请求身份或请求的不是域名身份时，服务器名称为空，
+此时证书提供者必须能在没有服务器名称时提供证书，例如 ACME 提供者的 <a href="/zh-Hans/docs/configuration/shared/certificate-provider/acme/#default_server_name">default_server_name</a>。</p>
+<h3 id="pre_shared_key">pre_shared_key</h3>
+<p>接受使用此预共享密钥认证的客户端。</p>
+<p><code>pre_shared_key</code>、<code>users</code>、<code>client_certificate</code> 或 <code>client_certificate_path</code>、<code>eap_tls</code> 至少需要设置其一。</p>
+<h3 id="users">users</h3>
+<p>接受 EAP-MSCHAPv2 用户。</p>
+<p>需要服务器证书。</p>
+<h3 id="usersaddress">users.address</h3>
+<p>为该用户预留的 <a href="#address">address</a> 范围内 IP 前缀列表。</p>
+<h3 id="client_certificate">client_certificate</h3>
+<p>用于验证客户端证书的受信任 CA 证书行数组，PEM 格式。</p>
+<p>接受使用 IKEv2 证书认证的客户端。</p>
+<p>需要服务器证书。</p>
+<h3 id="client_certificate_path">client_certificate_path</h3>
+<p>用于验证客户端证书的受信任 CA 证书路径，PEM 格式。</p>
+<h3 id="eap_tls">eap_tls</h3>
+<p>接受使用 EAP-TLS 认证的客户端。</p>
+<p>服务器证书同时用作内层 TLS 服务器证书。</p>
+<p>必须设置 <code>eap_tls.client_certificate</code> 或 <code>eap_tls.client_certificate_path</code> 其中之一，用于验证 EAP-TLS 客户端证书。</p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p>用于验证客户端证书的受信任 CA 证书行数组，PEM 格式。</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p>用于验证客户端证书的受信任 CA 证书路径，PEM 格式。</p>
+<h3 id="ike_proposals">ike_proposals</h3>
+<p>strongSwan 格式的 IKE SA 提案列表。</p>
+<p>为兼容旧设备，IKE 和 ESP 提案支持 <code>sha1</code> 和 <code>modp1024</code>，IKE 提案还支持 <code>prfsha1</code>。这些算法默认禁用。</p>
+<p>与 <code>post_quantum</code> 互斥。</p>
+<h3 id="esp_proposals">esp_proposals</h3>
+<p>strongSwan 格式的 ESP（子 SA）提案列表。提案中的密钥交换方式在子 SA 更新密钥时生效。</p>
+<h3 id="post_quantum">post_quantum</h3>
+<p>在 IKE SA 协商中使用 ML-KEM 进行额外密钥交换（<a href="https://datatracker.ietf.org/doc/html/rfc9370">RFC 9370</a>）。</p>
+<table>
+<thead>
+<tr><th>值</th><th>行为</th></tr>
+</thead>
+<tbody>
+<tr><td><code>preferred</code></td><td>优先使用混合密钥交换，允许回退到经典密钥交换。</td></tr>
+<tr><td><code>required</code></td><td>要求使用混合密钥交换。</td></tr>
+</tbody>
+</table>
+<p>默认禁用。此设置不影响 ESP 提案。</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>探测对端存活状态前的空闲时间，默认为 <code>2m</code>。</p>
+<h3 id="ike_lifetime">ike_lifetime</h3>
+<p>IKE SA 的最长寿命，默认为 <code>4h</code>。</p>
+<h3 id="child_lifetime">child_lifetime</h3>
+<p>子 SA 的最长寿命，默认为 <code>2h</code>。</p>
+<h3 id="address">address</h3>
+<p><strong>必填</strong></p>
+<p>隧道网络的 IP 前缀列表。</p>
+<p>前缀中的地址由服务器自己使用，前缀内的其他地址分配给客户端。</p>
+<h3 id="advertise_routes">advertise_routes</h3>
+<p>除隧道网络外，向客户端声明的 IP 前缀列表。</p>
+<p>客户端发往其他目的地址的流量会被拒绝。</p>
+<p>默认声明全部地址。</p>
+<h3 id="dns">dns</h3>
+<p>推送给客户端的 DNS 服务器地址。</p>
+<h3 id="split_dns_domains">split_dns_domains</h3>
+<p>推送给客户端的分流 DNS 域名列表（<a href="https://datatracker.ietf.org/doc/html/rfc8598">RFC 8598</a>）。</p>
+<p>这些域名下的名称使用推送的 DNS 服务器解析。</p>
+<p>需要 <code>dns</code>。</p>
+<h3 id="system">system</h3>
+<p>使用系统接口。</p>
+<p>需要特权且不能与已有系统接口冲突。</p>
+<p>端点会配置接口地址和 MTU，但不会安装操作系统路由或 DNS 设置。</p>
+<p>如果禁用，sing-box 将使用内部网络栈。</p>
+<h3 id="name">name</h3>
+<p>系统接口的自定义接口名称。</p>
+<p>默认使用自动生成的 <code>ikev2</code> 接口名称。</p>
+<h3 id="mtu">mtu</h3>
+<p>隧道 MTU。</p>
+<p>设置后即使超出 1500 字节路径能承载的大小也会采用（例如巨帧链路）。</p>
+<p>默认使用 1500 字节路径能承载的最大 MTU。</p>
+<p>无论是否设置，检测到某个客户端的路径 MTU 更小时，只对该客户端下调。</p>
+<h2 id="udp-nat-字段">UDP NAT 字段</h2>
+<p>参阅 <a href="/zh-Hans/docs/configuration/shared/udp-nat/">UDP NAT 字段</a>。</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"zh-Hans","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"IKEv2 服务器","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/ikev2-server","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"zh-Hans","slug":["configuration","endpoint","ikev2-server"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"zh-Hans","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"zh-Hans","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"IKEv2 服务器 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-Hans/docs/configuration/endpoint/ikev2-server/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

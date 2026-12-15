@@ -1,0 +1,241 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T271c,<aside data-type="info" data-title="Ændringer i sing-box 1.14.0">
+<ul>
+<li>⚠️ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⚠️ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Ændringer i sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#disable_tcp_keep_alive">disable_tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive">tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive_interval">tcp_keep_alive_interval</a></li>
+<li>➕ <a href="#bind_address_no_port">bind_address_no_port</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Ændringer i sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⏳ <a href="#domain_strategy">domain_strategy</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Ændringer i sing-box 1.11.0">
+<ul>
+<li>➕ <a href="#network_strategy">network_strategy</a></li>
+<li>⚠️ <a href="#fallback_delay">fallback_delay</a></li>
+<li>⚠️ <a href="#network_type">network_type</a></li>
+<li>⚠️ <a href="#fallback_network_type">fallback_network_type</a></li>
+</ul>
+</aside>
+<h3 id="structure">Struktur</h3>
+<pre><code class="language-json">{
+  &quot;detour&quot;: &quot;&quot;,
+  &quot;bind_interface&quot;: &quot;&quot;,
+  &quot;inet4_bind_address&quot;: &quot;&quot;,
+  &quot;inet6_bind_address&quot;: &quot;&quot;,
+  &quot;bind_address_no_port&quot;: false,
+  &quot;routing_mark&quot;: 0,
+  &quot;reuse_addr&quot;: false,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;connect_timeout&quot;: &quot;&quot;,
+  &quot;tcp_fast_open&quot;: false,
+  &quot;tcp_multi_path&quot;: false,
+  &quot;disable_tcp_keep_alive&quot;: false,
+  &quot;tcp_keep_alive&quot;: &quot;&quot;,
+  &quot;tcp_keep_alive_interval&quot;: &quot;&quot;,
+  &quot;udp_fragment&quot;: false,
+
+  &quot;domain_resolver&quot;: &quot;&quot;, // eller {}
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;network_type&quot;: [],
+  &quot;fallback_network_type&quot;: [],
+  &quot;fallback_delay&quot;: &quot;&quot;,
+
+  // Forældet
+  
+  &quot;domain_strategy&quot;: &quot;&quot;
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Du kan udelade JSON-arrayens [] når indholdet kun består af ét element</p>
+</aside>
+<h3 id="fields">Felter</h3>
+<h4 id="detour">detour</h4>
+<p>Tagget for upstream-outbound.</p>
+<p>Hvis det er aktiveret, ignoreres alle andre felter.</p>
+<h4 id="bind_interface">bind_interface</h4>
+<p>Den netværksgrænseflade, der skal bindes til.</p>
+<h4 id="inet4_bind_address">inet4_bind_address</h4>
+<p>Den IPv4-adresse, der skal bindes til.</p>
+<h4 id="inet6_bind_address">inet6_bind_address</h4>
+<p>Den IPv6-adresse, der skal bindes til.</p>
+<h4 id="bind_address_no_port">bind_address_no_port</h4>
+<aside data-type="info" data-title="">
+<p>Understøttes kun på Linux.</p>
+</aside>
+<p>Reserver ikke en port ved binding til en kildeadresse.</p>
+<p>Det gør det muligt at genbruge den samme kildeport til flere forbindelser, så længe hele 4-tuplen (kilde-IP, kildeport, destinations-IP, destinationsport) forbliver unik.</p>
+<h4 id="routing_mark">routing_mark</h4>
+<aside data-type="info" data-title="">
+<p>Understøttes kun på Linux.</p>
+</aside>
+<p>Angiv routingmærke for netfilter.</p>
+<p>Heltal (f.eks. <code>1234</code>) og hexadecimale strenge (f.eks. <code>&quot;0x1234&quot;</code>) understøttes.</p>
+<h4 id="reuse_addr">reuse_addr</h4>
+<p>Genbrug lytteradressen.</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="">
+<p>Understøttes kun på Linux.</p>
+</aside>
+<p>Angiv netværksnavnerum, navn eller sti.</p>
+<p>Siden sing-box 1.14.0 kan tagget for et <a href="/da/docs/configuration/network-namespace/">netværksnavnerum</a> også bruges.
+Undgå at henvise til et netværksnavnerum af typen <code>unshare</code>.</p>
+<h4 id="connect_timeout">connect_timeout</h4>
+<p>Tidsgrænse for forbindelse i Go-formatet Duration.</p>
+<p>En varighedsstreng er en sekvens af decimaltal, eventuelt med fortegn,
+hver med valgfri brøkdel og et enhedssuffiks,
+f.eks. &quot;300ms&quot;, &quot;-1.5h&quot; eller &quot;2h45m&quot;.
+Gyldige tidsenheder er &quot;ns&quot;, &quot;us&quot; (eller &quot;µs&quot;), &quot;ms&quot;, &quot;s&quot;, &quot;m&quot;, &quot;h&quot;.</p>
+<h4 id="tcp_fast_open">tcp_fast_open</h4>
+<p>Aktivér TCP Fast Open.</p>
+<h4 id="tcp_multi_path">tcp_multi_path</h4>
+<aside data-type="warn" data-title="">
+<p>Kræver Go 1.21.</p>
+</aside>
+<p>Aktivér TCP Multi Path.</p>
+<h4 id="disable_tcp_keep_alive">disable_tcp_keep_alive</h4>
+<p>Deaktiver TCP keep alive.</p>
+<h4 id="tcp_keep_alive">tcp_keep_alive</h4>
+<aside data-type="info" data-title="">
+<p>Standardværdien er ændret fra <code>10m</code> til <code>5m</code>.</p>
+</aside>
+<p>Indledende periode for TCP keep alive.</p>
+<p><code>5m</code> bruges som standard.</p>
+<h4 id="tcp_keep_alive_interval">tcp_keep_alive_interval</h4>
+<p>Interval for TCP keep alive.</p>
+<p><code>75s</code> bruges som standard.</p>
+<h4 id="udp_fragment">udp_fragment</h4>
+<p>Aktivér UDP-fragmentering.</p>
+<h4 id="domain_resolver">domain_resolver</h4>
+<aside data-type="warn" data-title="">
+<p>DNS-regelelementerne <code>outbound</code> er forældede og fjernes i sing-box 1.14.0, så fra og med sing-box 1.14.0 kræves dette felt for outbounds/endpoints, der bruger et domænenavn i serveradressen.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p><code>domain_resolver</code> eller <code>route.default_domain_resolver</code> er valgfrit, når der kun er konfigureret én DNS-server.</p>
+</aside>
+<p>Angiv den domæneresolver, der bruges til at slå domænenavne op.</p>
+<p>Indstillingen bruger samme format som <a href="/da/docs/configuration/dns/rule_action/#route">DNS-regelhandlingen route</a> uden feltet <code>action</code>.</p>
+<p>At angive indstillingen direkte som en streng svarer til at angive dens <code>server</code>.</p>
+<table>
+<thead>
+<tr><th>Udgående forbindelser/slutpunkter</th><th>Berørte domæner</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>Domæne i anmodningen</td></tr>
+<tr><td>øvrige</td><td>Domæne i serveradressen, domæne for ECH-konfigurationsforespørgslen</td></tr>
+</tbody>
+</table>
+<h4 id="network_strategy">network_strategy</h4>
+<aside data-type="info" data-title="">
+<p>Understøttes kun i grafiske klienter på Android- og Apple-platforme, når <code>auto_detect_interface</code> er aktiveret.</p>
+</aside>
+<p>Strategi for valg af netværksgrænseflader.</p>
+<p>Tilgængelige værdier:</p>
+<ul>
+<li><code>default</code> (standard): Opret forbindelse til standardnetværket eller netværk angivet i <code>network_type</code> i rækkefølge.</li>
+<li><code>hybrid</code>: Opret samtidig forbindelse til alle netværk eller netværk angivet i <code>network_type</code>.</li>
+<li><code>fallback</code>: Opret samtidig forbindelse til standardnetværket eller de foretrukne netværk angivet i <code>network_type</code>, og prøv reservenetværk ved utilgængelighed eller timeout.</li>
+</ul>
+<p>For fallback gælder, at når foretrukne grænseflader fejler eller får timeout,
+går den i en hurtig reservetilstand i 15 s (opretter samtidig forbindelse til alle foretrukne netværk og reservenetværk)
+og forlader den med det samme, hvis de foretrukne netværk kommer sig.</p>
+<p>Er i konflikt med <code>bind_interface</code>, <code>inet4_bind_address</code> og <code>inet6_bind_address</code>.</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p>Understøttes kun i grafiske klienter på Android- og Apple-platforme, når <code>auto_detect_interface</code> er aktiveret.</p>
+</aside>
+<p>Netværkstyper, der bruges med netværksstrategien <code>default</code> eller <code>hybrid</code>, eller
+foretrukne netværkstyper, der bruges med netværksstrategien <code>fallback</code>.</p>
+<p>Tilgængelige værdier: <code>wifi</code>, <code>cellular</code>, <code>ethernet</code>, <code>other</code>.</p>
+<p>Enhedens standardnetværk bruges som standard.</p>
+<h4 id="fallback_network_type">fallback_network_type</h4>
+<aside data-type="info" data-title="">
+<p>Understøttes kun i grafiske klienter på Android- og Apple-platforme, når <code>auto_detect_interface</code> er aktiveret.</p>
+</aside>
+<p>Reservenetværkstyper, når foretrukne netværk er utilgængelige eller får timeout med netværksstrategien <code>fallback</code>.</p>
+<p>Som standard bruges alle andre netværk end de foretrukne.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<aside data-type="info" data-title="">
+<p>Understøttes kun i grafiske klienter på Android- og Apple-platforme, når <code>auto_detect_interface</code> er aktiveret.</p>
+</aside>
+<p>Den tid, der skal ventes, før en RFC 6555 Fast Fallback-forbindelse startes.</p>
+<p>For <code>domain_strategy</code> er det den tid, der ventes på, at forbindelsen lykkes, før det antages,
+at IPv4/IPv6 er fejlkonfigureret, og den anden adressetype bruges som reserve.</p>
+<p>For <code>network_strategy</code> er det den tid, der ventes på, at forbindelsen lykkes, før andre
+grænseflader bruges som reserve.</p>
+<p>Har kun effekt, når <code>domain_strategy</code> eller <code>network_strategy</code> er angivet.</p>
+<p><code>300ms</code> bruges som standard.</p>
+<h4 id="domain_strategy">domain_strategy</h4>
+<aside data-type="error" data-title="Forældet i sing-box 1.12.0">
+<p><code>domain_strategy</code> er forældet og fjernes i sing-box 1.14.0, se <a href="/da/docs/migration/#migrate-outbound-domain-strategy-option-to-domain-resolver">Migrering</a>.</p>
+</aside>
+<p>Tilgængelige værdier: <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>.</p>
+<p>Hvis det er angivet, slås det ønskede domænenavn op til en IP-adresse, før der oprettes forbindelse.</p>
+<table>
+<thead>
+<tr><th>Udgående forbindelse</th><th>Berørte domæner</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>Domæne i anmodningen</td></tr>
+<tr><td>øvrige</td><td>Domæne i serveradressen</td></tr>
+</tbody>
+</table>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"da","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Dial-felter","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/dial","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"da","slug":["configuration","shared","dial"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"da","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"da","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Dial-felter · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/da/docs/configuration/shared/dial/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

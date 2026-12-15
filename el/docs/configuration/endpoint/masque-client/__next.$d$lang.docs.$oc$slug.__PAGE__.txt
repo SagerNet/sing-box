@@ -1,0 +1,153 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1f77,<aside data-type="info" data-title="Από το sing-box 1.15.0"></aside>
+<p>Το τελικό σημείο <code>masque-client</code> είναι πρόγραμμα-πελάτης διοχέτευσης IP μέσω HTTP (<a href="https://datatracker.ietf.org/doc/html/rfc9484">RFC 9484</a>, CONNECT-IP).</p>
+<h2 id="structure">Δομή</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;masque-client&quot;,
+  &quot;tag&quot;: &quot;masque-client&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 443,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;protocol&quot;: &quot;connect-ip&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;version&quot;: 0,
+  &quot;disable_version_fallback&quot;: false,
+  &quot;http2_connect_mode&quot;: &quot;extended&quot;,
+  &quot;capsule_include_context_id&quot;: true,
+  &quot;tls&quot;: {},
+  &quot;address&quot;: [],
+  &quot;advertise_routes&quot;: [],
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1280,
+  &quot;on_demand&quot;: false,
+
+  ... // Πεδία HTTP2 / Πεδία QUIC
+  ... // Πεδία UDP NAT
+  ... // Πεδία Dial
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Μπορείτε να παραλείψετε τον πίνακα JSON [] όταν το περιεχόμενο είναι μόνο ένα στοιχείο</p>
+</aside>
+<h2 id="fields">Πεδία</h2>
+<h3 id="server">server</h3>
+<p><strong>Υποχρεωτικό</strong></p>
+<p>Η διεύθυνση του διακομιστή.</p>
+<h3 id="server_port">server_port</h3>
+<p><strong>Υποχρεωτικό</strong></p>
+<p>Η θύρα του διακομιστή.</p>
+<h3 id="username">username</h3>
+<p>Όνομα χρήστη για εξουσιοδότηση Basic.</p>
+<h3 id="password">password</h3>
+<p>Κωδικός πρόσβασης για εξουσιοδότηση Basic.</p>
+<h3 id="protocol">protocol</h3>
+<p>Token πρωτοκόλλου που αποστέλλεται στην κεφαλίδα <code>Upgrade</code> του HTTP/1.1 ή στην ψευδοκεφαλίδα <code>:protocol</code> του Extended CONNECT σε HTTP/2 και HTTP/3.</p>
+<p>Προεπιλογή: <code>connect-ip</code>.</p>
+<h3 id="path">path</h3>
+<p>Διαδρομή URI template του πόρου διοχέτευσης IP· μπορεί να περιέχει τις μεταβλητές <code>target</code> και <code>ipproto</code>.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>/.well-known/masque/ip/{target}/{ipproto}/</code>.</p>
+<h3 id="headers">headers</h3>
+<p>Πρόσθετες κεφαλίδες του αιτήματος HTTP.</p>
+<h3 id="version">version</h3>
+<p>Έκδοση HTTP.</p>
+<p>Διαθέσιμες τιμές: <code>1</code>, <code>2</code>, <code>3</code>.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>3</code>.</p>
+<p>Όταν είναι <code>2</code>, τα <a href="#quic-fields">Πεδία QUIC</a> αντικαθίστανται από τα <a href="#http2-fields">Πεδία HTTP2</a>.</p>
+<h3 id="disable_version_fallback">disable_version_fallback</h3>
+<p>Απενεργοποίηση της αυτόματης υποχώρησης σε χαμηλότερη έκδοση HTTP.</p>
+<h3 id="http2_connect_mode">http2_connect_mode</h3>
+<p>Επιλέγει τη μορφή του αιτήματος CONNECT για HTTP/2, συμπεριλαμβανομένης της υποχώρησης από HTTP/3.</p>
+<ul>
+<li>Το <code>extended</code> (προεπιλογή) χρησιμοποιεί Extended CONNECT με <a href="#protocol">protocol</a> και <a href="#path">path</a>.</li>
+<li>Το <code>plain</code> στέλνει ένα κανονικό αίτημα CONNECT προς τον host και τη θύρα. Παραλείπει τα <code>:protocol</code>, <code>:scheme</code> και <code>:path</code> και δεν προσθέτει την κεφαλίδα <code>Capsule-Protocol</code>.
+Χρησιμοποιήστε τα <a href="#headers">headers</a> για όποιες κεφαλίδες απαιτεί ο διακομιστής.</li>
+</ul>
+<h3 id="capsule_include_context_id">capsule_include_context_id</h3>
+<p>Συμπερίληψη του Context ID 0 πριν από κάθε πακέτο IP στις κάψουλες DATAGRAM. Ενεργοποιημένο από προεπιλογή.</p>
+<p>Απενεργοποιήστε αυτήν την επιλογή για διακομιστές που στέλνουν και λαμβάνουν ακατέργαστα πακέτα IP σε κάψουλες DATAGRAM.
+Τα εγγενή datagrams του HTTP/3 περιλαμβάνουν πάντα το Context ID.</p>
+<h3 id="tls">tls</h3>
+<p>Ρυθμίσεις TLS, δείτε το <a href="/el/docs/configuration/shared/tls/#outbound">TLS</a>.</p>
+<p>Απαιτείται για HTTP/3.</p>
+<h3 id="address">address</h3>
+<p>Στατικές τοπικές διευθύνσεις σήραγγας σε σημειογραφία CIDR, για παράδειγμα <code>192.0.2.2/32</code> και <code>2001:db8::2/128</code>.</p>
+<p>Αν είναι κενό, το πρόγραμμα-πελάτης ζητά διευθύνσεις από τον διακομιστή.
+Όταν έχει ρυθμιστεί, το πρόγραμμα-πελάτης χρησιμοποιεί αυτές τις διευθύνσεις σε κάθε σύνδεση και αγνοεί τις αναθέσεις διευθύνσεων από τον διακομιστή.
+Το πρόγραμμα-πελάτης δέχεται πακέτα με προορισμό αυτά τα προθέματα, επιπλέον των <a href="#advertise_routes">advertise_routes</a>.</p>
+<h3 id="advertise_routes">advertise_routes</h3>
+<p>Λίστα προθεμάτων IP που ανακοινώνονται στον διακομιστή.</p>
+<p>Ο διακομιστής δρομολογεί την κίνηση για αυτά τα προθέματα σε αυτό το τελικό σημείο, όπου αντιμετωπίζεται ως εισερχόμενη κίνηση.</p>
+<h3 id="system">system</h3>
+<p>Χρήση διεπαφής συστήματος.</p>
+<p>Απαιτεί δικαιώματα και δεν πρέπει να συγκρούεται με υπάρχουσες διεπαφές συστήματος.</p>
+<p>Αν είναι απενεργοποιημένο, το sing-box χρησιμοποιεί την εσωτερική στοίβα δικτύου.</p>
+<h3 id="name">name</h3>
+<p>Προσαρμοσμένο όνομα για τη διεπαφή συστήματος.</p>
+<p>Από προεπιλογή χρησιμοποιείται ένα αυτόματα παραγόμενο όνομα διεπαφής <code>masque</code>.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU της σήραγγας.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>1280</code>.</p>
+<h3 id="on_demand">on_demand</h3>
+<p>Επιτρέπει την αποσύνδεση του τελικού σημείου όταν χρειάζεται.</p>
+<h2 id="http2-fields">Πεδία HTTP2</h2>
+<p>Όταν το <code>version</code> είναι <code>2</code>.</p>
+<p>Για λεπτομέρειες, ανατρέξτε στα <a href="/el/docs/configuration/shared/http2/">Πεδία HTTP2</a>.</p>
+<h2 id="quic-fields">Πεδία QUIC</h2>
+<p>Όταν το <code>version</code> είναι <code>3</code> (προεπιλογή).</p>
+<p>Για λεπτομέρειες, ανατρέξτε στα <a href="/el/docs/configuration/shared/quic/">Πεδία QUIC</a>.</p>
+<h2 id="udp-nat-fields">Πεδία UDP NAT</h2>
+<p>Για λεπτομέρειες, ανατρέξτε στα <a href="/el/docs/configuration/shared/udp-nat/">Πεδία UDP NAT</a>.</p>
+<h2 id="dial-fields">Πεδία Dial</h2>
+<p>Για λεπτομέρειες, ανατρέξτε στα <a href="/el/docs/configuration/shared/dial/">Πεδία Dial</a>.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"el","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Πρόγραμμα-πελάτης MASQUE","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/masque-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"el","slug":["configuration","endpoint","masque-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"el","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"el","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Πρόγραμμα-πελάτης MASQUE · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/el/docs/configuration/endpoint/masque-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

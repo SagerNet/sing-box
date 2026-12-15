@@ -1,0 +1,213 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"manual/proxy-protocol/trojan","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"te","slug":["manual","proxy-protocol","trojan"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"te","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","te","docs","manual","proxy-protocol","trojan",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"te","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T191d,<p>Trojan చైనాలో తయారు చేయబడిన అత్యంత సాధారణంగా ఉపయోగించే TLS ప్రాక్సీ. దీనిని వివిధ కలయికలలో ఉపయోగించవచ్చు.</p>
+<table>
+<thead>
+<tr><th>ప్రోటోకాల్ మరియు అమలు కలయిక</th><th>స్పెసిఫికేషన్</th><th>పాసివ్ డిటెక్షన్‌ను నిరోధిస్తుంది</th><th>యాక్టివ్ ప్రోబ్‌లను నిరోధిస్తుంది</th></tr>
+</thead>
+<tbody>
+<tr><td>అసలు వెర్షన్ / trojan-gfw</td><td><a href="https://trojan-gfw.github.io/trojan/protocol">trojan-gfw.github.io</a></td><td>✅</td><td>✅</td></tr>
+<tr><td>ప్రాథమిక Go అమలు</td><td>/</td><td>⚠️</td><td>✅</td></tr>
+<tr><td>V2Ray ప్రైవేట్ ట్రాన్స్‌పోర్ట్‌తో</td><td>అధికారిక నిర్వచనం లేదు</td><td>⚠️</td><td>⚠️</td></tr>
+<tr><td>uTLS ప్రారంభించబడినప్పుడు</td><td>అధికారిక నిర్వచనం లేదు</td><td>❓</td><td>✅</td></tr>
+</tbody>
+</table>
+<h2 id="password-generator">పాస్‌వర్డ్ జనరేటర్</h2>
+<div data-password="false"></div>
+<h2 id="server-example">సర్వర్ ఉదాహరణ</h2>
+<section>
+<section data-tab="స్థానిక సర్టిఫికెట్‌తో">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;listen&quot;: &quot;::&quot;,
+      &quot;listen_port&quot;: 8080,
+      &quot;users&quot;: [
+        {
+          &quot;name&quot;: &quot;example&quot;,
+          &quot;password&quot;: &quot;password&quot;
+        }
+      ],
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;server_name&quot;: &quot;example.org&quot;,
+        &quot;key_path&quot;: &quot;/path/to/key.pem&quot;,
+        &quot;certificate_path&quot;: &quot;/path/to/certificate.pem&quot;
+      },
+      &quot;multiplex&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="ACME తో">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;listen&quot;: &quot;::&quot;,
+      &quot;listen_port&quot;: 8080,
+      &quot;users&quot;: [
+        {
+          &quot;name&quot;: &quot;example&quot;,
+          &quot;password&quot;: &quot;password&quot;
+        }
+      ],
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;server_name&quot;: &quot;example.org&quot;,
+        &quot;acme&quot;: {
+          &quot;domain&quot;: &quot;example.org&quot;,
+          &quot;email&quot;: &quot;admin@example.org&quot;
+        }
+      },
+      &quot;multiplex&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="ACME మరియు Cloudflare API తో">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;listen&quot;: &quot;::&quot;,
+      &quot;listen_port&quot;: 8080,
+      &quot;users&quot;: [
+        {
+          &quot;name&quot;: &quot;example&quot;,
+          &quot;password&quot;: &quot;password&quot;
+        }
+      ],
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;server_name&quot;: &quot;example.org&quot;,
+        &quot;acme&quot;: {
+          &quot;domain&quot;: &quot;example.org&quot;,
+          &quot;email&quot;: &quot;admin@example.org&quot;,
+          &quot;dns01_challenge&quot;: {
+            &quot;provider&quot;: &quot;cloudflare&quot;,
+            &quot;api_token&quot;: &quot;my_token&quot;
+          }
+        }
+      },
+      &quot;multiplex&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="client-example">క్లయింట్ ఉదాహరణ</h2>
+<section>
+<section data-tab="చెల్లుబాటు అయ్యే సర్టిఫికెట్‌తో">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 8080,
+      &quot;password&quot;: &quot;password&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;server_name&quot;: &quot;example.org&quot;
+      },
+      &quot;multiplex&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="స్వీయ-సంతకం చేసిన సర్టిఫికెట్‌తో">
+<aside data-type="info" data-title="చిట్కా">
+<p>కాన్ఫిగరేషన్ మరియు సర్టిఫికెట్‌ను ఒకే ఫైల్‌లో విలీనం చేయడానికి <code>sing-box merge</code> ఆదేశాన్ని ఉపయోగించండి.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 8080,
+      &quot;password&quot;: &quot;password&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;server_name&quot;: &quot;example.org&quot;,
+        &quot;certificate_path&quot;: &quot;/path/to/certificate.pem&quot;
+      },
+      &quot;multiplex&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="సర్టిఫికెట్ ధృవీకరణను విస్మరించండి">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 8080,
+      &quot;password&quot;: &quot;password&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;server_name&quot;: &quot;example.org&quot;,
+        &quot;insecure&quot;: true
+      },
+      &quot;multiplex&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+14:["$","$L23",null,{"lang":"te","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Trojan","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Trojan · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/te/docs/manual/proxy-protocol/trojan/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

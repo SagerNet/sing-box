@@ -1,0 +1,158 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1f82,<aside data-type="info" data-title="sing-box 1.14.0-এ পরিবর্তন">
+<ul>
+<li>➕ <a href="#account_key">account_key</a></li>
+<li>➕ <a href="#key_type">key_type</a></li>
+<li>➕ <a href="#profile">profile</a></li>
+<li>➕ <a href="#http_client">http_client</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="">
+<p><code>with_acme</code> বিল্ড ট্যাগ আবশ্যক।</p>
+</aside>
+<h3 id="structure">গঠন</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;acme&quot;,
+  &quot;tag&quot;: &quot;&quot;,
+
+  &quot;domain&quot;: [],
+  &quot;data_directory&quot;: &quot;&quot;,
+  &quot;default_server_name&quot;: &quot;&quot;,
+  &quot;email&quot;: &quot;&quot;,
+  &quot;provider&quot;: &quot;&quot;,
+  &quot;account_key&quot;: &quot;&quot;,
+  &quot;disable_http_challenge&quot;: false,
+  &quot;disable_tls_alpn_challenge&quot;: false,
+  &quot;alternative_http_port&quot;: 0,
+  &quot;alternative_tls_port&quot;: 0,
+  &quot;external_account&quot;: {
+    &quot;key_id&quot;: &quot;&quot;,
+    &quot;mac_key&quot;: &quot;&quot;
+  },
+  &quot;dns01_challenge&quot;: {},
+  &quot;key_type&quot;: &quot;&quot;,
+  &quot;profile&quot;: &quot;&quot;,
+  &quot;http_client&quot;: &quot;&quot; // অথবা {}
+}
+</code></pre>
+<h3 id="fields">ফিল্ড</h3>
+<h4 id="domain">domain</h4>
+<p><strong>আবশ্যক</strong></p>
+<p>ডোমেইনের তালিকা।</p>
+<h4 id="data_directory">data_directory</h4>
+<p>ACME ডেটা সংরক্ষণের ডিরেক্টরি।</p>
+<p>খালি থাকলে <code>$XDG_DATA_HOME/certmagic|$HOME/.local/share/certmagic</code> ব্যবহার করা হবে।</p>
+<h4 id="default_server_name">default_server_name</h4>
+<p>ClientHello-এর ServerName ফিল্ড খালি থাকলে সার্টিফিকেট নির্বাচনের জন্য ব্যবহৃত সার্ভার নেম।</p>
+<h4 id="email">email</h4>
+<p>নতুন ACME সার্ভার অ্যাকাউন্ট তৈরি বা বিদ্যমান অ্যাকাউন্ট নির্বাচন করার সময় ব্যবহৃত ইমেল অ্যাড্রেস।</p>
+<h4 id="provider">provider</h4>
+<p>ব্যবহারের জন্য ACME CA প্রোভাইডার।</p>
+<table>
+<thead>
+<tr><th>মান</th><th>প্রোভাইডার</th></tr>
+</thead>
+<tbody>
+<tr><td><code>letsencrypt (ডিফল্ট)</code></td><td>Let's Encrypt</td></tr>
+<tr><td><code>zerossl</code></td><td>ZeroSSL</td></tr>
+<tr><td><code>https://...</code></td><td>কাস্টম</td></tr>
+</tbody>
+</table>
+<p><code>provider</code> যখন <code>zerossl</code> হয়, তখন <code>email</code> সেট করা থাকলে এবং <code>external_account</code> খালি থাকলে
+sing-box স্বয়ংক্রিয়ভাবে ZeroSSL EAB ক্রেডেনশিয়াল অনুরোধ করবে।</p>
+<p><code>provider</code> যখন <code>zerossl</code> হয়, তখন <code>external_account</code>, <code>email</code> অথবা <code>account_key</code>-এর মধ্যে কমপক্ষে একটি আবশ্যক।</p>
+<h4 id="account_key">account_key</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p>একটি বিদ্যমান ACME অ্যাকাউন্টের PEM-এনকোডেড প্রাইভেট কী।</p>
+<h4 id="disable_http_challenge">disable_http_challenge</h4>
+<p>সকল HTTP চ্যালেঞ্জ বন্ধ করে।</p>
+<h4 id="disable_tls_alpn_challenge">disable_tls_alpn_challenge</h4>
+<p>সকল TLS-ALPN চ্যালেঞ্জ বন্ধ করে।</p>
+<h4 id="alternative_http_port">alternative_http_port</h4>
+<p>ACME HTTP চ্যালেঞ্জের জন্য বিকল্প পোর্ট; খালি না থাকলে HTTP চ্যালেঞ্জের লিসেনার চালু করতে 80-এর পরিবর্তে এই পোর্টটি ব্যবহৃত হবে।</p>
+<h4 id="alternative_tls_port">alternative_tls_port</h4>
+<p>ACME TLS-ALPN চ্যালেঞ্জের জন্য বিকল্প পোর্ট; চ্যালেঞ্জ সফল হওয়ার জন্য সিস্টেমকে অবশ্যই 443 থেকে এই পোর্টে ফরোয়ার্ড করতে হবে।</p>
+<h4 id="external_account">external_account</h4>
+<p>EAB (External Account Binding)-এ একটি ACME অ্যাকাউন্টকে CA-এর পরিচিত অন্য কোনো অ্যাকাউন্টের সাথে বাইন্ড বা ম্যাপ করার প্রয়োজনীয় তথ্য থাকে।</p>
+<p>একটি ACME অ্যাকাউন্টকে নন-ACME সিস্টেমের বিদ্যমান অ্যাকাউন্টের (যেমন CA-এর গ্রাহক ডেটাবেস) সাথে যুক্ত করতে
+এক্সটারনাল অ্যাকাউন্ট বাইন্ডিং ব্যবহৃত হয়।</p>
+<p>ACME অ্যাকাউন্ট বাইন্ডিং চালু করতে, ACME সার্ভার পরিচালনাকারী CA-কে ACME-এর বাইরের কোনো পদ্ধতির মাধ্যমে
+ACME ক্লায়েন্টকে একটি MAC কী ও একটি কী আইডেন্টিফায়ার সরবরাহ করতে হয়। §7.3.4</p>
+<h4 id="external_accountkey_id">external_account.key_id</h4>
+<p>কী আইডেন্টিফায়ার।</p>
+<h4 id="external_accountmac_key">external_account.mac_key</h4>
+<p>MAC কী।</p>
+<h4 id="dns01_challenge">dns01_challenge</h4>
+<p>ACME DNS01 চ্যালেঞ্জ ফিল্ড। কনফিগার করা থাকলে অন্যান্য চ্যালেঞ্জ পদ্ধতি বন্ধ থাকবে।</p>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/shared/dns01_challenge/">DNS01 চ্যালেঞ্জ ফিল্ড</a> দেখুন।</p>
+<h4 id="key_type">key_type</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p>নতুন সার্টিফিকেটের জন্য তৈরি করার প্রাইভেট কী-এর ধরন।</p>
+<table>
+<thead>
+<tr><th>মান</th><th>ধরন</th></tr>
+</thead>
+<tbody>
+<tr><td><code>ed25519</code></td><td>Ed25519</td></tr>
+<tr><td><code>p256</code></td><td>P-256</td></tr>
+<tr><td><code>p384</code></td><td>P-384</td></tr>
+<tr><td><code>rsa2048</code></td><td>RSA</td></tr>
+<tr><td><code>rsa4096</code></td><td>RSA</td></tr>
+</tbody>
+</table>
+<h4 id="profile">profile</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p>সার্টিফিকেট ইস্যু করার জন্য ব্যবহৃত ACME প্রোফাইল।</p>
+<p>খালি থাকলে এবং <code>provider</code> Let's Encrypt হলে, যেকোনো ডোমেইন IP অ্যাড্রেস হলে স্বয়ংক্রিয়ভাবে <code>shortlived</code> ব্যবহৃত হবে।</p>
+<h4 id="http_client">http_client</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p>প্রোভাইডারের সমস্ত HTTP রিকোয়েস্টের জন্য HTTP ক্লায়েন্ট।</p>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/shared/http-client/">HTTP ক্লায়েন্ট ফিল্ড</a> দেখুন।</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"bn","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"ACME","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/certificate-provider/acme","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"bn","slug":["configuration","shared","certificate-provider","acme"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"bn","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"bn","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ACME · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/bn/docs/configuration/shared/certificate-provider/acme/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

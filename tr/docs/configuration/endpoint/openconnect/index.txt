@@ -1,0 +1,432 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openconnect","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"tr","slug":["configuration","endpoint","openconnect"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"tr","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","tr","docs","configuration","endpoint","openconnect",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"tr","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T6439,<aside data-type="info" data-title="sing-box 1.14.0 sürümünden itibaren"></aside>
+<aside data-type="info" data-title="sing-box 1.15.0 sürümündeki değişiklikler">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<p><strong>Yalnızca istemci</strong></p>
+<h2 id="structure">Yapı</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openconnect&quot;,
+  &quot;tag&quot;: &quot;oc-client&quot;,
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+
+  ... // UDP NAT alanları
+
+  &quot;server&quot;: &quot;vpn.example.com&quot;,
+  &quot;flavor&quot;: &quot;anyconnect&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_group&quot;: &quot;&quot;,
+  &quot;cookie&quot;: &quot;&quot;,
+  &quot;token&quot;: {
+    &quot;mode&quot;: &quot;&quot;,
+    &quot;secret&quot;: &quot;&quot;,
+    &quot;secret_path&quot;: &quot;&quot;,
+    &quot;pin&quot;: &quot;&quot;,
+    &quot;password&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;counter&quot;: 0
+  },
+  &quot;reported_os&quot;: &quot;&quot;,
+  &quot;user_agent&quot;: &quot;&quot;,
+  &quot;version&quot;: &quot;&quot;,
+  &quot;local_hostname&quot;: &quot;&quot;,
+  &quot;mobile&quot;: {
+    &quot;platform_version&quot;: &quot;&quot;,
+    &quot;device_type&quot;: &quot;&quot;,
+    &quot;device_unique_id&quot;: &quot;&quot;
+  },
+  &quot;csd&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;hip&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;tncc&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;user_agent&quot;: &quot;&quot;,
+    &quot;machine_identification_enabled&quot;: false,
+    &quot;certificates&quot;: [
+      {
+        &quot;certificate&quot;: [],
+        &quot;certificate_path&quot;: &quot;&quot;
+      }
+    ]
+  },
+  &quot;fortinet_host_check&quot;: {
+    &quot;hostcheck&quot;: &quot;&quot;,
+    &quot;check_virtual_desktop&quot;: &quot;&quot;
+  },
+  &quot;no_udp&quot;: false,
+  &quot;dtls_local_port&quot;: 0,
+  &quot;compression_disabled&quot;: false,
+  &quot;compression_mode&quot;: &quot;&quot;,
+  &quot;ipv6_disabled&quot;: false,
+  &quot;http_keepalive_disabled&quot;: false,
+  &quot;xml_post_disabled&quot;: false,
+  &quot;external_auth_disabled&quot;: false,
+  &quot;password_authentication_disabled&quot;: false,
+  &quot;tcp_keep_alive_enabled&quot;: false,
+  &quot;pfs&quot;: false,
+  &quot;mtu&quot;: 0,
+  &quot;base_mtu&quot;: 0,
+  &quot;dpd_interval&quot;: &quot;&quot;,
+  &quot;reconnect_timeout&quot;: &quot;&quot;,
+  &quot;trojan_interval&quot;: &quot;&quot;,
+  &quot;queue_length&quot;: 0,
+  &quot;allow_insecure_crypto&quot;: false,
+  &quot;tls&quot;: {
+    &quot;insecure&quot;: false,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;system_trust_disabled&quot;: false,
+    &quot;certificate_authority&quot;: [],
+    &quot;certificate_authority_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;client_key_password&quot;: &quot;&quot;,
+    &quot;mca_certificate&quot;: [],
+    &quot;mca_certificate_path&quot;: &quot;&quot;,
+    &quot;mca_key&quot;: [],
+    &quot;mca_key_path&quot;: &quot;&quot;,
+    &quot;mca_key_password&quot;: &quot;&quot;
+  },
+  &quot;form_entries&quot;: [
+    {
+      &quot;form_id&quot;: &quot;&quot;,
+      &quot;submission_key&quot;: &quot;&quot;,
+      &quot;name&quot;: &quot;&quot;,
+      &quot;value&quot;: &quot;&quot;,
+      &quot;promote&quot;: false
+    }
+  ],
+  &quot;on_demand&quot;: false,
+
+  ... // Dial alanları
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>İçerik yalnızca tek bir öğeden oluşuyorsa JSON dizisi [] işaretini kullanmayabilirsiniz.</p>
+</aside>
+<h2 id="fields">Alanlar</h2>
+<h3 id="system">system</h3>
+<p>Sistem arayüzünü kullanır.</p>
+<p>Ayrıcalık gerektirir ve mevcut sistem arayüzleriyle çakışmamalıdır.</p>
+<p>Devre dışı bırakılırsa sing-box dahili ağ yığınını kullanır.</p>
+<h3 id="name">name</h3>
+<p>Sistem arayüzü için özel arayüz adı.</p>
+<p>Varsayılan olarak otomatik oluşturulan bir <code>oc</code> arayüz adı kullanılır.</p>
+<h3 id="server">server</h3>
+<p><strong>Zorunlu</strong></p>
+<p>OpenConnect VPN sunucusunun HTTPS URL’si.</p>
+<p>Belirtilmezse <code>https://</code> şeması eklenir. URL kullanıcı bilgileri, sorguları ve parçaları desteklenmez.</p>
+<h3 id="flavor">flavor</h3>
+<p>OpenConnect protokol türü: <code>anyconnect</code>, <code>gp</code>, <code>fortinet</code>, <code>f5</code>, <code>pulse</code> veya <code>nc</code> değerlerinden biri.</p>
+<p>Varsayılan olarak <code>anyconnect</code> kullanılır.</p>
+<h3 id="username">username</h3>
+<p>Eşleşen kimlik doğrulama form alanlarını doldurmak için kullanılan kullanıcı adı.</p>
+<h3 id="password">password</h3>
+<p>Eşleşen kimlik doğrulama form alanlarını doldurmak için kullanılan parola.</p>
+<h3 id="auth_group">auth_group</h3>
+<p>Seçilen tür tarafından desteklendiğinde eşleşen bir grup, bölge (realm), etki alanı veya ağ geçidi seçimini önceden seçmek için kullanılan kimlik doğrulama grubu.</p>
+<h3 id="cookie">cookie</h3>
+<p>Önce kimlik bilgisi istemeden bağlanmak için kullanılan mevcut kimlik doğrulama oturumu.</p>
+<p>Kabul edilen biçim <code>flavor</code> değerine bağlıdır:</p>
+<ul>
+<li><code>anyconnect</code>: Bir <code>webvpn</code> değeri veya <code>webvpn</code> içeren noktalı virgülle ayrılmış çerez listesi.</li>
+<li><code>gp</code>: GlobalProtect kimlik doğrulaması tarafından döndürülen tam kimliği doğrulanmış sorgu dizesi.</li>
+<li><code>nc</code>: Bir <code>DSID</code> değeri veya <code>DSID</code> içeren noktalı virgülle ayrılmış çerez listesi.</li>
+<li><code>pulse</code>: Ham Pulse kimlik doğrulama çerezi değeri.</li>
+<li><code>f5</code>: Bir <code>MRHSession</code> değeri veya <code>MRHSession</code> ve isteğe bağlı olarak <code>F5_ST</code> içeren noktalı virgülle ayrılmış çerez listesi.</li>
+<li><code>fortinet</code>: Bir <code>SVPNCOOKIE</code> değeri veya <code>SVPNCOOKIE</code> içeren noktalı virgülle ayrılmış çerez listesi.</li>
+</ul>
+<p>Sunucu sağlanan oturumu reddederse normal kimlik doğrulama denenir.</p>
+<h3 id="token">token</h3>
+<p>Eşleşen belirteç (token) alanlarını veya HTTP Bearer kimlik doğrulamasını otomatik yanıtlamak için belirteç yapılandırması.</p>
+<p><code>token.secret</code> veya <code>token.secret_path</code> alanlarından biri zorunludur.</p>
+<h3 id="tokenmode">token.mode</h3>
+<p><strong>Zorunlu</strong></p>
+<p>Belirteç modu, aşağıdakilerden biri:</p>
+<ul>
+<li><code>totp</code>: Zaman tabanlı tek kullanımlık parola (Time-based One-Time Password).</li>
+<li><code>hotp</code>: HMAC tabanlı tek kullanımlık parola (HMAC-based One-Time Password).</li>
+<li><code>stoken</code>: RSA SecurID yazılım belirteci.</li>
+<li><code>oidc</code>: HTTP Bearer kimlik doğrulaması için kullanılan OIDC erişim belirteci.</li>
+</ul>
+<h3 id="tokensecret">token.secret</h3>
+<p>Yazılım belirteci gizli anahtarı.</p>
+<p><code>totp</code> ve <code>hotp</code> için Base32 gizli anahtar, <code>base32:</code> önekli bir gizli anahtar veya eşleşen türde bir <code>otpauth://</code> URI olabilir.</p>
+<p><code>stoken</code> için kodlanmış RSA SecurID CTF belirteç içeriğidir.</p>
+<p><code>oidc</code> için erişim belirteci değeridir.</p>
+<p><code>token.secret_path</code> ile çakışır.</p>
+<h3 id="tokensecret_path">token.secret_path</h3>
+<p>Yazılım belirteci gizli anahtarının veya OIDC erişim belirtecinin dosya yolu.</p>
+<p><code>token.secret</code> ile çakışır.</p>
+<h3 id="tokenpin">token.pin</h3>
+<p><code>stoken</code> modu için RSA SecurID PIN kodu.</p>
+<h3 id="tokenpassword">token.password</h3>
+<p><code>stoken</code> modunda parola korumalı RSA SecurID belirtecinin şifresini çözmek için parola.</p>
+<h3 id="tokendevice_id">token.device_id</h3>
+<p><code>stoken</code> modunda aygıta bağlı RSA SecurID belirtecinin şifresini çözmek için aygıt kimliği.</p>
+<h3 id="tokencounter">token.counter</h3>
+<p><code>hotp</code> modu için başlangıç sayacı.</p>
+<p>Sıfırsa varsa <code>otpauth://</code> URI’sindeki sayaç kullanılır; aksi hâlde sayaç sıfırdan başlar.</p>
+<h3 id="reported_os">reported_os</h3>
+<p>Seçilen tür tarafından desteklendiğinde VPN sunucusuna bildirilen işletim sistemi kimliği.</p>
+<p><code>anyconnect</code>, <code>gp</code> ve <code>pulse</code> için desteklenen değerler <code>linux</code>, <code>linux-64</code>, <code>win</code>, <code>mac-intel</code>, <code>android</code> ve <code>apple-ios</code> şeklindedir.</p>
+<p>Varsayılan değer sistem platformuna göre seçilir: Windows’ta <code>win</code>, macOS’te <code>mac-intel</code>, Android’de <code>android</code>, iOS’te <code>apple-ios</code> ve diğer 64 bit veya 32 bit sistemlerde <code>linux-64</code> veya <code>linux</code>.</p>
+<h3 id="user_agent">user_agent</h3>
+<p>Seçilen tür tarafından desteklendiğinde VPN sunucusuna bildirilen kullanıcı aracısı (User-Agent).</p>
+<p>Varsayılan değer türe özgüdür. AnyConnect, Network Connect, Pulse ve F5 <code>AnyConnect-compatible OpenConnect VPN Agent v9.21</code>; GlobalProtect <code>PAN GlobalProtect</code>; Fortinet <code>Mozilla/5.0 SV1</code> kullanır.</p>
+<h3 id="version">version</h3>
+<p>Seçilen tür tarafından desteklendiğinde <code>user_agent</code> alanından ayrı olarak bildirilen istemci sürümü.</p>
+<p>Varsayılan olarak <code>v9.21</code> kullanılır.</p>
+<h3 id="local_hostname">local_hostname</h3>
+<p>Seçilen tür tarafından desteklendiğinde VPN sunucusuna bildirilen yerel ana makine adı.</p>
+<p>Varsayılan olarak sistem ana makine adı veya kullanılamıyorsa <code>localhost</code> kullanılır.</p>
+<h3 id="mobile">mobile</h3>
+<p>AnyConnect mobil istemci kimliği. Yapılandırıldığında her üç alan da zorunludur.</p>
+<h3 id="mobileplatform_version">mobile.platform_version</h3>
+<p>AnyConnect sunucusuna bildirilen mobil işletim sistemi sürümü.</p>
+<h3 id="mobiledevice_type">mobile.device_type</h3>
+<p>AnyConnect sunucusuna bildirilen mobil aygıt modeli veya türü.</p>
+<h3 id="mobiledevice_unique_id">mobile.device_unique_id</h3>
+<p>AnyConnect sunucusuna bildirilen mobil aygıt tanımlayıcısı.</p>
+<h3 id="csd">csd</h3>
+<p>AnyConnect CSD/ana makine taraması uyumluluk seçenekleri.</p>
+<p>Sunucu tarafından istendiğinde varsayılan olarak yerleşik CSD işleme kullanılır.</p>
+<h3 id="csdwrapper_path">csd.wrapper_path</h3>
+<p>Harici bir AnyConnect CSD sarmalayıcı (wrapper) çalıştırılabilir dosyasının yolu.</p>
+<p>Boş bırakılırsa yerleşik CSD işleme kullanılır.</p>
+<h3 id="hip">hip</h3>
+<p>GlobalProtect HIP denetim ve rapor seçenekleri.</p>
+<p>Sunucu tarafından istendiğinde varsayılan olarak yerleşik HIP raporlaması kullanılır.</p>
+<h3 id="hipwrapper_path">hip.wrapper_path</h3>
+<p>Harici bir GlobalProtect HIP rapor sarmalayıcı çalıştırılabilir dosyasının yolu.</p>
+<p>Boş bırakılırsa yerleşik HIP raporlaması kullanılır.</p>
+<h3 id="tncc">tncc</h3>
+<p>Network Connect TNCC uyumluluk seçenekleri.</p>
+<p>Sunucu tarafından istendiğinde varsayılan olarak yerleşik TNCC işleme kullanılır.</p>
+<h3 id="tnccwrapper_path">tncc.wrapper_path</h3>
+<p>Harici bir Network Connect TNCC sarmalayıcı çalıştırılabilir dosyasının yolu.</p>
+<p>Boş bırakılırsa yerleşik TNCC işleme kullanılır.</p>
+<p><code>tncc.device_id</code>, <code>tncc.user_agent</code>, <code>tncc.machine_identification_enabled</code> ve <code>tncc.certificates</code> ile çakışır.</p>
+<h3 id="tnccdevice_id">tncc.device_id</h3>
+<p>Yerleşik TNCC işleyicisi tarafından bildirilen aygıt kimliği.</p>
+<p><code>tncc.wrapper_path</code> ile çakışır.</p>
+<h3 id="tnccuser_agent">tncc.user_agent</h3>
+<p>Yerleşik TNCC işleyicisi tarafından kullanılan kullanıcı aracısı.</p>
+<p>Varsayılan olarak <code>Neoteris HC Http</code> kullanılır.</p>
+<p><code>tncc.wrapper_path</code> ile çakışır.</p>
+<h3 id="tnccmachine_identification_enabled">tncc.machine_identification_enabled</h3>
+<p>Platform, ana makine adı ve gözlemlenen MAC adresleri dâhil yerleşik TNCC makine tanımlamasını etkinleştirir.</p>
+<p><code>tncc.wrapper_path</code> ile çakışır.</p>
+<h3 id="tncccertificates">tncc.certificates</h3>
+<p>Sertifika isteklerini yanıtlamak için yerleşik TNCC işleyicisi tarafından kullanılan makine sertifikaları.</p>
+<p><code>tncc.machine_identification_enabled</code> gerektirir.</p>
+<p><code>tncc.wrapper_path</code> ile çakışır.</p>
+<h3 id="tncccertificatescertificate">tncc.certificates.certificate</h3>
+<p>PEM biçiminde TNCC makine sertifikası içeriği.</p>
+<p><code>tncc.certificates.certificate_path</code> ile çakışır.</p>
+<h3 id="tncccertificatescertificate_path">tncc.certificates.certificate_path</h3>
+<p>PEM biçiminde TNCC makine sertifikası yolu.</p>
+<p><code>tncc.certificates.certificate</code> ile çakışır.</p>
+<h3 id="fortinet_host_check">fortinet_host_check</h3>
+<p>Sunucu tarafından istendiğinde gönderilen Fortinet hostcheck sonucu geçersiz kılması.</p>
+<p><code>fortinet_host_check.hostcheck</code> boşsa devre dışıdır.</p>
+<p>Bazı Fortinet sunucuları yalnızca tanınan FortiClient kullanıcı aracılarından hostcheck ister. Sunucu politikası gerektiriyorsa <code>user_agent</code> alanını yapılandırın.</p>
+<h3 id="fortinet_host_checkhostcheck">fortinet_host_check.hostcheck</h3>
+<p>Fortinet hostcheck sonuç dizesi.</p>
+<p>Alışılagelmiş biçim <code>&lt;security-status&gt;,&lt;os-version&gt;</code> şeklindedir, örneğin <code>0100,10.0.19042</code>. <code>security-status</code> sırasıyla üçüncü taraf güvenlik duvarı, üçüncü taraf antivirüs, FortiClient güvenlik duvarı ve FortiClient antivirüsü temsil eden dört <code>0</code> veya <code>1</code> karakteri içerir.</p>
+<h3 id="fortinet_host_checkcheck_virtual_desktop">fortinet_host_check.check_virtual_desktop</h3>
+<p>Fortinet sanal masaüstü denetim sonuç dizesi.</p>
+<p>FortiClient alışılagelmiş olarak iki nokta üst üste ile ayrılmış MAC adreslerini <code>|</code> ile birleştirerek gönderir, örneğin <code>74:78:27:4d:81:93|84:1b:77:3a:95:84</code>.</p>
+<h3 id="no_udp">no_udp</h3>
+<p>İkincil DTLS veya ESP veri kanalını devre dışı bırakır ve yalnızca TLS veri kanalını kullanır.</p>
+<h3 id="dtls_local_port">dtls_local_port</h3>
+<p>Doğrudan DTLS veya ESP ikincil veri kanalı tarafından kullanılan yerel UDP bağlantı noktası.</p>
+<p>Varsayılan olarak otomatik seçilen geçici bir bağlantı noktası kullanılır.</p>
+<h3 id="compression_disabled">compression_disabled</h3>
+<p>AnyConnect sıkıştırma anlaşmasını devre dışı bırakır.</p>
+<p>Varsayılan olarak sunucu desteklediğinde CSTP ve DTLS için durumsuz <code>oc-lz4</code> ve <code>lzs</code> sıkıştırması üzerinde anlaşılır.</p>
+<p><code>all</code> olarak ayarlanan <code>compression_mode</code> ile çakışır.</p>
+<h3 id="compression_mode">compression_mode</h3>
+<p>AnyConnect sıkıştırma modu, aşağıdakilerden biri:</p>
+<ul>
+<li><code>stateless</code>: Durumsuz <code>oc-lz4</code> ve <code>lzs</code> sıkıştırmasını duyurur.</li>
+<li><code>all</code>: Ek olarak CSTP için durumlu <code>deflate</code> sıkıştırmasını duyurur.</li>
+</ul>
+<p>Varsayılan olarak <code>stateless</code> kullanılır.</p>
+<h3 id="ipv6_disabled">ipv6_disabled</h3>
+<p>IPv6 tünel yapılandırması istemeyi ve kullanmayı devre dışı bırakır.</p>
+<h3 id="http_keepalive_disabled">http_keepalive_disabled</h3>
+<p>Kimlik doğrulama ve yapılandırma istekleri sırasında HTTP bağlantısının yeniden kullanımını devre dışı bırakır.</p>
+<h3 id="xml_post_disabled">xml_post_disabled</h3>
+<p>AnyConnect XML POST kimlik doğrulamasını devre dışı bırakır ve kimlik doğrulamayı eski GET akışıyla başlatır.</p>
+<h3 id="external_auth_disabled">external_auth_disabled</h3>
+<p>AnyConnect, GlobalProtect ve Fortinet için SSO ve SAML gibi harici tarayıcı kimlik doğrulamasını devre dışı bırakır.</p>
+<h3 id="password_authentication_disabled">password_authentication_disabled</h3>
+<p>Sunucu başarısız bir kimlik doğrulama formu döndürürse OpenConnect <code>--no-passwd</code> davranışına uygun olarak AnyConnect kimlik doğrulamasını sonlandırır.</p>
+<h3 id="tcp_keep_alive_enabled">tcp_keep_alive_enabled</h3>
+<p>Doğrudan VPN sunucu bağlantıları için TCP keep-alive özelliğini etkinleştirir.</p>
+<p><code>tcp_keep_alive</code> veya <code>tcp_keep_alive_interval</code> ayarlanması da bunu etkinleştirir. İki süre de belirtilmeden etkinleştirildiğinde işletim sistemi varsayılanları kullanılır.</p>
+<p><code>disable_tcp_keep_alive</code> ile çakışır.</p>
+<h3 id="pfs">pfs</h3>
+<p>TLS 1.2 ve daha önceki sürümler için ileri gizlilik (forward secrecy) sağlayan TLS şifre paketlerini zorunlu kılar.</p>
+<h3 id="mtu">mtu</h3>
+<p>Tercih edilen tünel MTU değeri.</p>
+<p>Üzerinde anlaşılan MTU bu değerle sınırlanır.</p>
+<p><code>576</code> altındaki sıfır olmayan değerler <code>576</code> olarak kabul edilir. En büyük değer <code>65535</code>’tir.</p>
+<h3 id="base_mtu">base_mtu</h3>
+<p>Dış IP, aktarım ve protokol ek yükünden sonra AnyConnect, GlobalProtect, F5 ve Fortinet tünel MTU’sunu hesaplamak için kullanılan temel yol MTU’su.</p>
+<p>Varsayılan olarak <code>1406</code> kullanılır.</p>
+<p>Bu türler <code>1280</code> altındaki değerleri <code>1280</code> olarak kabul eder. En büyük değer <code>65535</code>’tir.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Dead Peer Detection aralığını geçersiz kılar.</p>
+<p>Varsayılan olarak sunucu tarafından sağlanan veya türe özgü aralık kullanılır.</p>
+<p><code>2s</code> altındaki pozitif değerler <code>2s</code> olarak kabul edilir. Değer negatif olamaz.</p>
+<h3 id="reconnect_timeout">reconnect_timeout</h3>
+<p>Başarısız yeniden bağlanma denemelerinden sonra biriken en fazla geri çekilme (backoff) süresi.</p>
+<p>Varsayılan olarak <code>300s</code> kullanılır.</p>
+<p>Değer negatif olamaz.</p>
+<h3 id="trojan_interval">trojan_interval</h3>
+<p>GlobalProtect HIP raporları veya Network Connect TNCC denetimleri arasındaki aralığı geçersiz kılar.</p>
+<p>Varsayılan olarak sunucu tarafından sağlanan aralık kullanılır. Sunucu sağlamazsa GlobalProtect <code>1h</code> kullanır.</p>
+<p>Değer negatif olamaz.</p>
+<h3 id="queue_length">queue_length</h3>
+<p>VPN aktarımı ile tünel arayüzü arasındaki gelen ve giden paket kuyruğu uzunluğu.</p>
+<p>Varsayılan olarak <code>32</code> kullanılır.</p>
+<h3 id="allow_insecure_crypto">allow_insecure_crypto</h3>
+<p>Eski VPN sunucularının gerektirdiği zayıf TLS ve DTLS şifre paketlerini ve TLS 1.0 uyumluluğunu etkinleştirir.</p>
+<p>Varsayılan olarak devre dışıdır; aksi hâlde 1.2 altındaki TLS sürümleri reddedilir.</p>
+<h3 id="tls">tls</h3>
+<p>OpenConnect TLS yapılandırması.</p>
+<h3 id="tlsinsecure">tls.insecure</h3>
+<p>VPN sunucu sertifikası ve ana makine adı doğrulamasını devre dışı bırakır.</p>
+<p>Varsayılan olarak devre dışıdır. Mümkünse <code>tls.certificate_authority</code> veya <code>tls.peer_fingerprint</code> kullanın.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>TLS SNI ve sertifika ana makine adı doğrulaması için kullanılan sunucu adı.</p>
+<p>Varsayılan olarak <code>server</code> içindeki ana makine adı kullanılır.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>İzin verilen sunucu sertifikası parmak izleri. Tek bir dize veya liste belirtilebilir.</p>
+<p>Desteklenen biçimler:</p>
+<ul>
+<li>OpenConnect <code>--servercert</code> ile uyumlu öneksiz SHA-1 sertifika parmak izi.</li>
+<li><code>sha1:&lt;hex&gt;</code>: SHA-1 SPKI parmak izi.</li>
+<li><code>sha256:&lt;hex&gt;</code>: SHA-256 SPKI parmak izi.</li>
+<li><code>pin-sha256:&lt;base64&gt;</code>: Base64 kodlu SHA-256 SPKI pini.</li>
+</ul>
+<p>Her biçimdeki kodlanmış parmak izi en az dört karakterlik bir öneke kısaltılabilir. Yapılandırıldığında eş sertifikasının bu parmak izlerinden biriyle eşleşmesi gerekir; bir eşleşme aksi hâlde güvenilmeyen bir sertifikaya yetki verebilir.</p>
+<h3 id="tlssystem_trust_disabled">tls.system_trust_disabled</h3>
+<p>Sistem CA sertifika havuzunu devre dışı bırakır.</p>
+<p>Etkinleştirildiğinde güven oluşturmak için <code>tls.certificate_authority</code> veya <code>tls.peer_fingerprint</code> kullanın.</p>
+<h3 id="tlscertificate_authority">tls.certificate_authority</h3>
+<p>PEM biçiminde ek güvenilen CA sertifikası içeriği.</p>
+<p>Sertifikalar sistem sertifika havuzuna eklenir.</p>
+<p><code>tls.certificate_authority_path</code> ile çakışır.</p>
+<h3 id="tlscertificate_authority_path">tls.certificate_authority_path</h3>
+<p>PEM biçiminde ek güvenilen CA sertifikalarının yolu.</p>
+<p>Sertifikalar sistem sertifika havuzuna eklenir.</p>
+<p><code>tls.certificate_authority</code> ile çakışır.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>PEM biçiminde istemci sertifika zinciri içeriği.</p>
+<p><code>tls.client_certificate_path</code> ile çakışır.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>PEM biçiminde istemci sertifika zinciri yolu.</p>
+<p><code>tls.client_certificate</code> ile çakışır.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>PEM biçiminde istemci özel anahtarı içeriği.</p>
+<p><code>tls.client_key_path</code> ile çakışır.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>PEM biçiminde istemci özel anahtarı yolu.</p>
+<p><code>tls.client_key</code> ile çakışır.</p>
+<p>İstemci sertifikası ve anahtarının her ikisi de ayarlı veya her ikisi de boş olmalıdır.</p>
+<h3 id="tlsclient_key_password">tls.client_key_password</h3>
+<p>Şifrelenmiş istemci özel anahtarı için parola.</p>
+<h3 id="tlsmca_certificate">tls.mca_certificate</h3>
+<p>PEM biçiminde AnyConnect çoklu sertifika kimlik doğrulaması (MCA) sertifika zinciri içeriği.</p>
+<p><code>tls.mca_certificate_path</code> ile çakışır.</p>
+<h3 id="tlsmca_certificate_path">tls.mca_certificate_path</h3>
+<p>PEM biçiminde AnyConnect çoklu sertifika kimlik doğrulaması (MCA) sertifika zinciri yolu.</p>
+<p><code>tls.mca_certificate</code> ile çakışır.</p>
+<h3 id="tlsmca_key">tls.mca_key</h3>
+<p>PEM biçiminde AnyConnect çoklu sertifika kimlik doğrulaması (MCA) özel anahtarı içeriği.</p>
+<p><code>tls.mca_key_path</code> ile çakışır.</p>
+<h3 id="tlsmca_key_path">tls.mca_key_path</h3>
+<p>PEM biçiminde AnyConnect çoklu sertifika kimlik doğrulaması (MCA) özel anahtarı yolu.</p>
+<p><code>tls.mca_key</code> ile çakışır.</p>
+<p>MCA sertifikası ve anahtarının her ikisi de ayarlı veya her ikisi de boş olmalıdır.</p>
+<h3 id="tlsmca_key_password">tls.mca_key_password</h3>
+<p>Şifrelenmiş MCA özel anahtarı için parola.</p>
+<h3 id="form_entries">form_entries</h3>
+<p>Kimlik doğrulama form alanı geçersiz kılmaları.</p>
+<p>Bir girdi ayarlıysa <code>submission_key</code> ile, değilse <code>form_id</code> ve <code>name</code> bileşimiyle eşleşir. Daha sonraki eşleşen girdiler önceliklidir.</p>
+<h3 id="form_entriesform_id">form_entries.form_id</h3>
+<p><code>form_entries.submission_key</code> boş olduğunda <code>form_entries.name</code> ile birlikte kullanılan kimlik doğrulama form tanımlayıcısı.</p>
+<h3 id="form_entriessubmission_key">form_entries.submission_key</h3>
+<p>Kimlik doğrulama alanı gönderim anahtarı.</p>
+<p><code>form_entries.submission_key</code> veya hem <code>form_entries.form_id</code> hem de <code>form_entries.name</code> zorunludur.</p>
+<h3 id="form_entriesname">form_entries.name</h3>
+<p><code>form_entries.submission_key</code> boş olduğunda <code>form_entries.form_id</code> ile birlikte kullanılan kimlik doğrulama alan adı.</p>
+<h3 id="form_entriesvalue">form_entries.value</h3>
+<p>Eşleşen kimlik doğrulama alanı için otomatik olarak sağlanan değer.</p>
+<p><code>form_entries.promote</code> ile çakışır.</p>
+<h3 id="form_entriespromote">form_entries.promote</h3>
+<p>Otomatik değer sağlamak yerine eşleşen kimlik doğrulama alanını etkileşimli olarak ister.</p>
+<p><code>form_entries.value</code> ile çakışır.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="sing-box 1.15.0 sürümünden itibaren"></aside>
+<p>Gerektiğinde uç nokta bağlantısının kesilmesine izin verir.</p>
+<h2 id="udp-nat-fields">UDP NAT alanları</h2>
+<p>Ayrıntılar için <a href="/tr/docs/configuration/shared/udp-nat/">UDP NAT alanları</a> bölümüne bakın.</p>
+<h2 id="dial-fields">Dial alanları</h2>
+<p>Ayrıntılar için <a href="/tr/docs/configuration/shared/dial/">Dial alanları</a> bölümüne bakın.</p>
+<h2 id="interactive-authentication">Etkileşimli kimlik doğrulama</h2>
+<p>Uç noktada kimlik doğrulaması yapmak ve uç noktayı yönetmek için sing-box kontrol panelinde veya herhangi bir sing-box grafik istemcisinde <code>Araçlar</code> &gt; <code>Uç noktalar</code> menüsünü kullanın.</p>
+<h2 id="dns">DNS</h2>
+<p>Gönderilen DNS ayarlarını kullanmak için bir <a href="/tr/docs/configuration/dns/server/openconnect/">OpenConnect DNS sunucusu</a> yapılandırın.</p>
+14:["$","$L23",null,{"lang":"tr","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenConnect İstemcisi","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"OpenConnect İstemcisi · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/tr/docs/configuration/endpoint/openconnect/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

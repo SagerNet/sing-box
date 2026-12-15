@@ -1,0 +1,405 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T7ad9,<aside data-type="info" data-title="sing-box 1.14.0 нұсқасынан бастап"></aside>
+<aside data-type="info" data-title="sing-box 1.15.0 нұсқасындағы өзгерістер">
+<ul>
+<li>➕ <a href="#usersaddress">users.address</a></li>
+</ul>
+</aside>
+<h2 id="structure">Құрылым</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-server&quot;,
+  &quot;tag&quot;: &quot;ovpn-server&quot;,
+
+  ... // Listen өрістері
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;remote&quot;: &quot;&quot;,
+  &quot;remote_port&quot;: 0,
+  &quot;max_clients&quot;: 1024,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;subnet&quot;,
+  &quot;duplicate_cn&quot;: false,
+  &quot;users&quot;: [
+    {
+      &quot;username&quot;: &quot;&quot;,
+      &quot;password&quot;: &quot;&quot;,
+      &quot;address&quot;: []
+    }
+  ],
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;key&quot;: [],
+    &quot;key_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;verify_client_certificate&quot;: &quot;require&quot;,
+    &quot;client_name&quot;: &quot;&quot;,
+    &quot;client_name_type&quot;: &quot;name&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;tls_crypt&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;,
+      &quot;force_cookie&quot;: false
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;push&quot;: {
+    &quot;routes&quot;: [],
+    &quot;dns&quot;: [],
+    &quot;dns_servers&quot;: [],
+    &quot;search_domains&quot;: [],
+    &quot;dhcp_options&quot;: [],
+    &quot;redirect_gateway&quot;: false,
+    &quot;redirect_gateway_flags&quot;: [],
+    &quot;block_outside_dns&quot;: false,
+    &quot;ping_interval&quot;: &quot;&quot;,
+    &quot;ping_restart&quot;: &quot;&quot;
+  },
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;handshake_window&quot;: &quot;1m&quot;,
+
+  ... // UDP NAT өрістері
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Мазмұн бір ғана элементтен тұрса, JSON массивінің [] белгісін жазбауға болады</p>
+</aside>
+<h2 id="listen-fields">Listen өрістері</h2>
+<p>Толығырақ: <a href="/kk/docs/configuration/shared/listen/">Listen өрістері</a>. <code>udp_timeout</code> төмендегі <a href="#udp-nat-fields">UDP NAT өрістерінің</a> бөлігі болып табылады.</p>
+<h2 id="fields">Өрістер</h2>
+<h3 id="system">system</h3>
+<p>Жүйелік интерфейсті пайдалану.</p>
+<p>Артықшылықтарды қажет етеді және бар жүйелік интерфейстермен қайшы келмеуі керек.</p>
+<p>Өшірулі болса, sing-box ішкі желілік стекті пайдаланады.</p>
+<h3 id="name">name</h3>
+<p>Жүйелік интерфейстің теңшелетін атауы.</p>
+<p>Әдепкі бойынша автоматты түрде жасалған <code>ovpn</code> интерфейс атауы қолданылады.</p>
+<h3 id="mtu">mtu</h3>
+<p>OpenVPN интерфейсінің MTU мәні.</p>
+<p>Әдепкі бойынша <code>1500</code> қолданылады.</p>
+<h3 id="mode">mode</h3>
+<p>OpenVPN сеанс режимі: <code>tls</code> немесе <code>static_key</code>.</p>
+<p>Әдепкі бойынша <code>tls</code> қолданылады.</p>
+<p><code>static_key</code> TLS басқару арнасынсыз және алға құпиялылығынсыз бір пирге қызмет көрсетеді.</p>
+<h3 id="network">network</h3>
+<p>OpenVPN тасымалдау желісі: <code>udp</code> немесе <code>tcp</code>.</p>
+<p>Әдепкі бойынша <code>udp</code> қолданылады.</p>
+<p>Бір соңғы нүктеде тек бір тасымалдау желісіне қызмет көрсетіледі; TCP және UDP екеуіне де қызмет көрсету үшін бөлек <code>address</code> ішкі желілері бар екі соңғы нүктені баптаңыз.</p>
+<h3 id="remote">remote</h3>
+<p>UDP <code>static_key</code> серверіне арналған бекітілген қашықтағы пир мекенжайы.</p>
+<p>UDP <code>static_key</code> режимінде <code>remote_port</code> өрісімен бірге міндетті.</p>
+<h3 id="remote_port">remote_port</h3>
+<p>UDP <code>static_key</code> серверіне арналған бекітілген қашықтағы пир порты.</p>
+<p>UDP <code>static_key</code> режимінде <code>remote</code> өрісімен бірге міндетті.</p>
+<h3 id="max_clients">max_clients</h3>
+<p>Орнатылған және күтудегі TLS клиент сеанстарының ең үлкен саны.</p>
+<p>Әдепкі бойынша <code>1024</code> қолданылады. Ең үлкен мән – <code>16777215</code>.</p>
+<p><code>static_key</code> режимінде <code>0</code> немесе <code>1</code> болуы керек.</p>
+<h3 id="address">address</h3>
+<p><strong>Міндетті</strong></p>
+<p>OpenVPN серверінің мекенжай префикстерінің тізімі.</p>
+<p>Ең көбі бір IPv4 префиксі және бір IPv6 префиксі қолдалады.</p>
+<p>Префикс мекенжайы сервер интерфейсіне тағайындалады. Маскаланған префикс клиент мекенжайларының пулы және маршруты ретінде пайдаланылады.</p>
+<p>Бірінші IPv4 және IPv6 префикс мекенжайлары соңғы нүктенің жергілікті мекенжайлары ретінде қолданылады.</p>
+<p><code>static_key</code> режимінде бұлар мекенжай пулы емес, жергілікті туннель префикстері болып табылады.</p>
+<h3 id="peer_address">peer_address</h3>
+<p>IPv4 туннель пирінің мекенжайы.</p>
+<p><code>static_key</code> режимінде IPv4 <code>address</code> бапталған кезде міндетті.</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>IPv6 туннель пирінің мекенжайы.</p>
+<p><code>static_key</code> режимінде IPv6 <code>address</code> бапталған кезде міндетті.</p>
+<h3 id="topology">topology</h3>
+<p>Клиенттерге берілетін OpenVPN топологиясы: <code>subnet</code>, <code>p2p</code> немесе <code>net30</code>.</p>
+<p>TLS режимінде әдепкі бойынша <code>subnet</code>, <code>static_key</code> режимінде әдепкі бойынша <code>p2p</code> қолданылады.</p>
+<h3 id="duplicate_cn">duplicate_cn</h3>
+<p>Бірдей аутентификацияланған сертификат жалпы атауы (CN) немесе пайдаланушы аты бар бірнеше белсенді клиентке рұқсат беру.</p>
+<p>Өшірулі болса, жаңадан аутентификацияланған сеанс сол идентификаторлы бар сеансты алмастырады және мүмкін болса оның туннель мекенжайын қайта пайдаланады.</p>
+<p>Әдепкі бойынша өшірулі.</p>
+<p>Тек TLS режимінде қолжетімді.</p>
+<h3 id="users">users</h3>
+<p>OpenVPN пайдаланушы аты/құпиясөз пайдаланушыларының тізімі.</p>
+<p>Орнатылса, клиенттер <code>tls.verify_client_certificate</code> арқылы бапталған кез келген сертификат саясатына қосымша пайдаланушы аты/құпиясөз аутентификациясынан өтуі керек.</p>
+<p>Тек TLS режимінде қолжетімді.</p>
+<h3 id="usersusername">users.username</h3>
+<p>Пайдаланушы аты.</p>
+<h3 id="userspassword">users.password</h3>
+<p>Құпиясөз.</p>
+<h3 id="usersaddress">users.address</h3>
+<aside data-type="info" data-title="sing-box 1.15.0 нұсқасынан бастап"></aside>
+<p>Пайдаланушыға сақталған, <a href="#address">address</a> ішіндегі IP префикстерінің тізімі.</p>
+<h3 id="static_key">static_key</h3>
+<p>OpenVPN статикалық кілтінің мазмұны.</p>
+<p><code>static_key</code> режимінде міндетті.</p>
+<p><code>static_key_path</code> өрісімен үйлеспейді.</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>OpenVPN статикалық кілтінің жолы.</p>
+<p><code>static_key</code> режимінде <code>static_key</code> орнатылмаған кезде міндетті.</p>
+<p><code>static_key</code> өрісімен үйлеспейді.</p>
+<h3 id="key_direction">key_direction</h3>
+<p>Статикалық кілт бағыты: <code>server</code> немесе <code>client</code>.</p>
+<p>Бос болса, кілт екі бағытта да қолданылады. Әдетте сервер <code>server</code>, ал пир <code>client</code> пайдаланады.</p>
+<p>Тек <code>static_key</code> режимінде қолжетімді.</p>
+<h3 id="tls">tls</h3>
+<p>TLS режимінде міндетті.</p>
+<p>OpenVPN басқару арнасының TLS конфигурациясы.</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>TLS сервер сертификатының мазмұны.</p>
+<p><code>tls.certificate</code> немесе <code>tls.certificate_path</code> біреуі міндетті.</p>
+<p><code>tls.certificate_path</code> өрісімен үйлеспейді.</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>TLS сервер сертификатының жолы.</p>
+<p><code>tls.certificate</code> немесе <code>tls.certificate_path</code> біреуі міндетті.</p>
+<p><code>tls.certificate</code> өрісімен үйлеспейді.</p>
+<h3 id="tlskey">tls.key</h3>
+<p>TLS серверінің жеке кілтінің мазмұны.</p>
+<p><code>tls.key</code> немесе <code>tls.key_path</code> біреуі міндетті.</p>
+<p><code>tls.key_path</code> өрісімен үйлеспейді.</p>
+<h3 id="tlskey_path">tls.key_path</h3>
+<p>TLS серверінің жеке кілтінің жолы.</p>
+<p><code>tls.key</code> немесе <code>tls.key_path</code> біреуі міндетті.</p>
+<p><code>tls.key</code> өрісімен үйлеспейді.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Клиент сертификаттарын тексеруге пайдаланылатын TLS CA сертификатының мазмұны.</p>
+<p><code>tls.verify_client_certificate</code> мәні <code>require</code> немесе <code>optional</code> болғанда <code>tls.client_certificate</code>, <code>tls.client_certificate_path</code> немесе <code>tls.peer_fingerprint</code> ішінен біреуі міндетті.</p>
+<p><code>tls.client_certificate_path</code> өрісімен үйлеспейді.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Клиент сертификаттарын тексеруге пайдаланылатын TLS CA сертификатының жолы.</p>
+<p><code>tls.verify_client_certificate</code> мәні <code>require</code> немесе <code>optional</code> болғанда <code>tls.client_certificate</code>, <code>tls.client_certificate_path</code> немесе <code>tls.peer_fingerprint</code> ішінен біреуі міндетті.</p>
+<p><code>tls.client_certificate</code> өрісімен үйлеспейді.</p>
+<h3 id="tlsverify_client_certificate">tls.verify_client_certificate</h3>
+<p>OpenVPN клиент сертификатының саясаты: <code>require</code>, <code>optional</code> немесе <code>none</code>.</p>
+<p>Әдепкі бойынша <code>require</code> қолданылады.</p>
+<p><code>optional</code> орнатылса, клиент сертификаты ұсынылғанда тексеріледі, бірақ сертификатсыз клиенттерге де рұқсат етіледі.</p>
+<p><code>none</code> орнатылса, клиент сертификаттары сұралмайды.</p>
+<h3 id="tlsclient_name">tls.client_name</h3>
+<p>Күтілетін клиент сертификатының атауы. Бос болса өшіріледі.</p>
+<h3 id="tlsclient_name_type">tls.client_name_type</h3>
+<p><code>tls.client_name</code> сәйкестендірілетін сертификат өрісі: <code>subject</code>, <code>name</code> немесе <code>name-prefix</code>.</p>
+<p><code>tls.client_name</code> бапталғанда әдепкі бойынша <code>name</code> қолданылады.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Клиенттің түпкі (leaf) сертификаттарының рұқсат етілген SHA-256 саусақ іздері. Тек саусақ ізі бойынша тексеруді клиент CA сертификатынсыз пайдалануға болады.</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>Кері қайтарылған клиент сертификаттарын қабылдамау үшін пайдаланылатын сертификаттарды кері қайтару тізімінің (CRL) жолы.</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>OpenVPN <code>remote-cert-ku</code> пішіміндегі клиент сертификаты кілтін пайдалану маскалары.</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>Клиент сертификаты кілтін кеңейтілген пайдалану талабы. Анық бапталған <code>tls.remote_certificate_tls</code> өрісімен үйлеспейді.</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>Клиент сертификатының мақсатын тексеру: <code>server</code>, <code>client</code> немесе <code>none</code>. Әдепкі бойынша <code>client</code> қолданылады.</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>Сертификат профилі: <code>insecure</code>, <code>legacy</code>, <code>preferred</code> немесе <code>suiteb</code>.</p>
+<p>Әдепкі бойынша <code>legacy</code> қолданылады.</p>
+<p><code>insecure</code> өзгертілмейтін пирлермен үйлесімділік үшін MD5 және SHA-1 қол қойылған сертификат тізбектерін және кішірек ескі кілттерді қабылдайды. Оны тек пирді жаңарту мүмкін болмағанда ғана пайдаланыңыз. <code>legacy</code> SHA-1 қабылдайды, бірақ MD5 қолтаңбаларын қабылдамайды; <code>preferred</code> күштірек қолтаңбалар мен кілттерді талап етеді.</p>
+<p><code>suiteb</code> таңдалғанда, <code>tls.cipher</code> бос болса, TLS 1.2 шифрлар тізімі әдепкі бойынша Suite B ECDHE-ECDSA AES-GCM жиынтықтарына, ал <code>tls.groups</code> бос болса, TLS топтары әдепкі бойынша <code>secp256r1</code> және <code>secp384r1</code> топтарына орнатылады.</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>Ескірген Netscape сертификат түрін тексеру: <code>server</code> немесе <code>client</code>.</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>Ең төменгі TLS нұсқасы. Әдепкі бойынша <code>1.2</code> қолданылады.</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>Ең жоғарғы TLS нұсқасы. Әдепкі бойынша қолдау көрсетілетін ең жоғарғы нұсқа қолданылады.</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>TLS 1.2 және одан ерте нұсқалар үшін рұқсат етілген қос нүктемен бөлінген OpenSSL немесе IANA шифр жиынтығы атаулары, мысалы <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> немесе <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>. Тізім реті еленбейді.</p>
+<p>Бос болса, әдепкі TLS шифр жиынтықтары қолданылады.</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>Қос нүктемен бөлінген TLS кілт алмасу топтары. Тізім реті еленбейді.</p>
+<p>Қолдау көрсетілетін топтар: <code>X25519</code>, <code>X25519MLKEM768</code>, <code>secp256r1</code>, <code>secp384r1</code> және <code>secp521r1</code>, олардың кең таралған OpenSSL және NIST бүркеншік аттарын қоса алғанда. Атаулар регистрге тәуелсіз.</p>
+<p>Бос болса, әдепкі TLS топтары қолданылады.</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>OpenVPN басқару арнасын орау (wrapping).</p>
+<p>OpenVPN <code>tls-auth</code>, <code>tls-crypt</code> және <code>tls-crypt-v2</code> баламасы.</p>
+<p>Әдепкі бойынша өшірулі.</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p><strong>Міндетті</strong></p>
+<p>Басқару арнасын орау түрі: <code>tls_auth</code>, <code>tls_crypt</code> немесе <code>tls_crypt_v2</code>.</p>
+<p><code>tls_crypt_v2</code> үшін кілт – сервер кілті.</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>Басқару арнасын орау кілтінің мазмұны.</p>
+<p><code>tls.control_wrap.key</code> немесе <code>tls.control_wrap.key_path</code> біреуі міндетті.</p>
+<p><code>tls.control_wrap.key_path</code> өрісімен үйлеспейді.</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>Басқару арнасын орау кілтінің жолы.</p>
+<p><code>tls.control_wrap.key</code> немесе <code>tls.control_wrap.key_path</code> біреуі міндетті.</p>
+<p><code>tls.control_wrap.key</code> өрісімен үйлеспейді.</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p>OpenVPN <code>tls-auth</code> кілт бағыты: <code>server</code> немесе <code>client</code>.</p>
+<p>Тек <code>tls.control_wrap.type</code> мәні <code>tls_auth</code> болғанда қолжетімді.</p>
+<p><code>server</code> OpenVPN <code>0</code> кілт бағытына, ал <code>client</code> <code>1</code> бағытына сәйкес келеді; әдетте серверлер <code>0</code>, ал клиенттер <code>1</code> пайдаланады.</p>
+<p>Бос болса, екі пирде де <code>key-direction</code> көрсетілмегендей кілт екі бағытта да қолданылады.</p>
+<h3 id="tlscontrol_wrapforce_cookie">tls.control_wrap.force_cookie</h3>
+<p>UDP арқылы <code>tls-crypt-v2</code> клиенттерінен күйсіз сеанс cookie-лерін қолдауды талап ету.</p>
+<p>Тек <code>tls.control_wrap.type</code> мәні <code>tls_crypt_v2</code> болғанда қолжетімді. Өшірулі болса, cookie қолдауы жоқ клиенттер upstream <code>allow-noncookie</code> мінез-құлқы бойынша қабылданады.</p>
+<p>Әдепкі бойынша өшірулі.</p>
+<h3 id="cipher">cipher</h3>
+<p><code>static_key</code> режимінде пайдаланылатын деректер арнасының шифры.</p>
+<p>Бос болса, upstream статикалық кілт әдепкі мәні <code>BF-CBC</code> қолданылады. Қолдау көрсетілетін статикалық кілт шифрлары: AES-CBC, ARIA-CBC, Camellia-CBC, DES-CBC, Blowfish-CBC, CAST5-CBC тұқымдастары, <code>SEED-CBC</code>, <code>SM4-CBC</code> және <code>NONE</code>.</p>
+<p>Тек <code>static_key</code> режимінде қолжетімді.</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>Рұқсат етілген OpenVPN деректер арнасының шифрлары.</p>
+<p>Әдепкі бойынша <code>AES-256-GCM</code>, <code>AES-128-GCM</code> және <code>CHACHA20-POLY1305</code> қолданылады.</p>
+<p>AES-GCM тұқымдасына <code>AES-192-GCM</code> кіреді. Сақталған шифрларға AES, ARIA, Camellia, DES, Blowfish және CAST5 шифрларының CBC, CFB және OFB түрлері, SEED және SM4 шифрларының CBC, CFB және OFB түрлері және <code>NONE</code> кіреді. CFB және OFB тек TLS режимінде қолжетімді.</p>
+<p>Тек TLS режимінде қолжетімді.</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>Шифр келісуін қолдамайтын ескі клиенттерге арналған OpenVPN деректер арнасының шифры.</p>
+<p>OpenVPN <code>data-ciphers-fallback</code> баламасы.</p>
+<p>Әдепкі бойынша өшірулі.</p>
+<p>Тек TLS режимінде қолжетімді.</p>
+<h3 id="auth">auth</h3>
+<p>OpenVPN деректер арнасының аутентификация дайджесті.</p>
+<p>Әдепкі бойынша <code>SHA1</code> қолданылады. Тек AEAD емес деректер шифрларына және <code>tls_auth</code> режиміне қолданылады.</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>TCP MSS мәнін шектеуге пайдаланылатын ең үлкен инкапсуляцияланған пакет өлшемі. Upstream әдепкі есептеуі әдепкі MTU кезінде <code>1492</code> пайдаланады.</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>Әдепкі шектеуді қоса алғанда, MSS шектеуін өшіру.</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>Анық <code>mss_fix</code> үшін есептеу режимі: <code>mtu</code> немесе <code>fixed</code>. <code>mss_fix</code> өрісін қажет етеді.</p>
+<h3 id="replay_window">replay_window</h3>
+<p>UDP деректер арнасының қайта ойнату терезесінің өлшемі. Әдепкі бойынша <code>64</code> қолданылады.</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>UDP қайта ойнату терезесінің ұзақтығы. Әдепкі бойынша <code>15s</code> қолданылады. Мән бүтін секундтармен берілуі керек.</p>
+<h3 id="push">push</h3>
+<p>Клиенттерге берілетін параметрлер.</p>
+<h3 id="pushroutes">push.routes</h3>
+<p>Клиенттерге берілетін маршруттар.</p>
+<p>IPv4 және IPv6 префикстерін араластыруға болады.</p>
+<h3 id="pushdns">push.dns</h3>
+<p>Клиенттерге берілетін DNS сервер мекенжайлары.</p>
+<p>Ескі <code>dhcp-option DNS</code>/<code>DNS6</code> пайдаланады. Жіберілген заманауи DNS серверлер тобы үйлесімді клиенттерде бұл мекенжайларды қайта анықтайды.</p>
+<h3 id="pushdns_servers">push.dns_servers</h3>
+<p>Берілетін заманауи OpenVPN DNS серверлер топтары. Әр жазбада <code>priority</code>, <code>addresses</code>, міндетті емес <code>resolve_domains</code>, <code>dnssec</code>, <code>transport</code> және <code>sni</code> бар.</p>
+<p>Мекенжайлар IP мекенжайын немесе <code>IP:port</code> пішімін қабылдайды (IPv6 порттары <code>[IPv6]:port</code> пайдаланады). <code>transport</code> мәні <code>plain</code>, <code>dot</code> немесе <code>doh</code>; <code>dnssec</code> мәні <code>yes</code>, <code>optional</code> немесе <code>no</code> болады. OpenVPN клиенттері тек ең төменгі басымдық нөмірі бар топты қолданады.</p>
+<h3 id="pushsearch_domains">push.search_domains</h3>
+<p>Берілетін заманауи OpenVPN іздеу домендері.</p>
+<h3 id="pushdhcp_options">push.dhcp_options</h3>
+<p><code>dhcp-option</code> префиксінсіз берілетін қосымша ескі <code>dhcp-option</code> мәндері.</p>
+<h3 id="pushredirect_gateway">push.redirect_gateway</h3>
+<p><code>push.redirect_gateway_flags</code> сәйкес клиент трафигін VPN арқылы бағыттайтын <code>redirect-gateway</code> параметрін клиенттерге жіберу.</p>
+<p><code>push.redirect_gateway_flags</code> бос болса, әдепкі бойынша <code>def1</code> қолданылады.</p>
+<h3 id="pushredirect_gateway_flags">push.redirect_gateway_flags</h3>
+<p>Клиенттерге берілетін OpenVPN <code>redirect-gateway</code> жалаушалары.</p>
+<p>Тек <code>push.redirect_gateway</code> қосулы кезде қолжетімді.</p>
+<p>Әдепкі бойынша <code>def1</code> қолданылады.</p>
+<h3 id="pushblock_outside_dns">push.block_outside_dns</h3>
+<p>Windows клиенттерінде VPN-нен тыс DNS сұрауларын бұғаттайтын <code>block-outside-dns</code> параметрін клиенттерге жіберу.</p>
+<h3 id="pushping_interval">push.ping_interval</h3>
+<p>Клиенттерге берілетін OpenVPN <code>ping</code> аралығы.</p>
+<p>Пакет жібермей осы аралық өткеннен кейін клиент серверге деректер арнасы арқылы ping жібереді.</p>
+<p>Мән бүтін секундтармен берілуі керек.</p>
+<p>Әдепкі бойынша өшірулі.</p>
+<h3 id="pushping_restart">push.ping_restart</h3>
+<p>Клиенттерге берілетін OpenVPN <code>ping-restart</code> күту уақыты.</p>
+<p>Пакет алмай осы күту уақыты өткеннен кейін клиент серверге қайта қосылады.</p>
+<p>Мән бүтін секундтармен берілуі керек.</p>
+<p>Әдепкі бойынша өшірулі.</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>Клиентке пакет жіберілмеген кезде сервер деректер арнасына ping жіберетін аралық.</p>
+<p>Бұл мән серверге қолданылады. Клиенттерді баптау үшін <code>push.ping_interval</code> пайдаланыңыз.</p>
+<p>Мән бүтін секундтармен берілуі керек.</p>
+<p>Әдепкі бойынша өшірулі.</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>Пакет алмағаннан кейін сервер клиент сеансын жабатын уақыт.</p>
+<p>Бұл мән серверге қолданылады. Клиенттерді баптау үшін <code>push.ping_restart</code> пайдаланыңыз.</p>
+<p>Мән бүтін секундтармен берілуі керек.</p>
+<p>Әдепкі бойынша өшірулі.</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>OpenVPN TLS қайта келісу аралығы.</p>
+<p>Бос болса, OpenVPN әдепкі <code>1h</code> мәні қолданылады.</p>
+<p>Тек TLS режимінде қолжетімді.</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>Әдепкі аралықты қоса алғанда, уақытқа негізделген TLS қайта келісуін өшіру.</p>
+<p>Тек TLS режимінде қолжетімді.</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>Осынша байттан кейін деректер арнасының кілттерін қайта келісу. <code>0</code> шифрға байланысты OpenVPN әдепкі мәнін пайдаланады.</p>
+<p>Тек TLS режимінде қолжетімді.</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>Осынша пакеттен кейін деректер арнасының кілттерін қайта келісу. <code>0</code> шифрға байланысты OpenVPN әдепкі мәнін пайдаланады.</p>
+<p>Тек TLS режимінде қолжетімді.</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>Бастапқы TLS қол алысу және әр TLS қайта келісуі үшін рұқсат етілген ең ұзақ уақыт.</p>
+<p>Әдепкі бойынша <code>1m</code> қолданылады.</p>
+<p>Тек TLS режимінде қолжетімді.</p>
+<h2 id="udp-nat-fields">UDP NAT өрістері</h2>
+<p>Бұл өрістер OpenVPN интерфейсі арқылы өтетін трафиктің UDP сеанстарын баптайды.</p>
+<p>Толығырақ: <a href="/kk/docs/configuration/shared/udp-nat/">UDP NAT өрістері</a>.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"kk","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenVPN сервері","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-server","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"kk","slug":["configuration","endpoint","openvpn-server"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"kk","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"kk","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OpenVPN сервері · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/kk/docs/configuration/endpoint/openvpn-server/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

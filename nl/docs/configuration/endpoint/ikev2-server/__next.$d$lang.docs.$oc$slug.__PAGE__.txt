@@ -1,0 +1,216 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2872,<aside data-type="info" data-title="Sinds sing-box 1.15.0"></aside>
+<p>Het <code>ikev2-server</code>-eindpunt is een IKEv2/IPsec-server (<a href="https://datatracker.ietf.org/doc/html/rfc7296">RFC 7296</a>).</p>
+<h2 id="structure">Structuur</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ikev2-server&quot;,
+  &quot;tag&quot;: &quot;ikev2-server&quot;,
+
+  ... // Luistervelden
+
+  &quot;nat_traversal_port&quot;: 4500,
+  &quot;tcp_encapsulation&quot;: false,
+  &quot;tcp_port&quot;: 4500,
+  &quot;local_id&quot;: &quot;&quot;,
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;key&quot;: [],
+  &quot;key_path&quot;: &quot;&quot;,
+  &quot;certificate_provider&quot;: &quot;&quot;,
+  &quot;pre_shared_key&quot;: &quot;&quot;,
+  &quot;users&quot;: [
+    {
+      &quot;username&quot;: &quot;&quot;,
+      &quot;password&quot;: &quot;&quot;,
+      &quot;address&quot;: []
+    }
+  ],
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;eap_tls&quot;: {
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;
+  },
+  &quot;ike_proposals&quot;: [],
+  &quot;esp_proposals&quot;: [],
+  &quot;post_quantum&quot;: &quot;&quot;,
+  &quot;dpd_interval&quot;: &quot;2m&quot;,
+  &quot;ike_lifetime&quot;: &quot;4h&quot;,
+  &quot;child_lifetime&quot;: &quot;2h&quot;,
+  &quot;address&quot;: [],
+  &quot;advertise_routes&quot;: [],
+  &quot;dns&quot;: [],
+  &quot;split_dns_domains&quot;: [],
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 0,
+
+  ... // UDP-NAT-velden
+}
+</code></pre>
+<h2 id="listen-fields">Luistervelden</h2>
+<p>Zie <a href="/nl/docs/configuration/shared/listen/">Luistervelden</a> voor meer informatie. <code>udp_timeout</code> maakt deel uit van de <a href="#udp-nat-fields">UDP-NAT-velden</a> hieronder.</p>
+<p><code>listen_port</code> is de UDP-poort voor IKE, standaard <code>500</code>.</p>
+<p>Native IKEv2-clients, zoals die van iOS, macOS en Windows, maken alleen verbinding met de standaardpoorten.</p>
+<aside data-type="info" data-title="Windows">
+<p>Als Windows alleen de 1024-bits MODP-groep voorstelt, kan het geen verbinding maken met de standaardvoorstellen van de server.
+Met de volgende opdracht configureer je Windows om een sterkere groep te gebruiken.</p>
+<pre><code class="language-powershell">Set-VpnConnectionIPsecConfiguration -ConnectionName &lt;name&gt; -AuthenticationTransformConstants GCMAES256 -CipherTransformConstants GCMAES256 -EncryptionMethod AES256 -IntegrityCheckMethod SHA256 -DHGroup Group14 -PfsGroup None -Force
+</code></pre>
+</aside>
+<h2 id="fields">Velden</h2>
+<h3 id="nat_traversal_port">nat_traversal_port</h3>
+<p>UDP-poort voor NAT-traversal (<a href="https://datatracker.ietf.org/doc/html/rfc3948">RFC 3948</a>).</p>
+<p>Standaard wordt <code>4500</code> gebruikt.</p>
+<p>Als dit gelijk is aan <code>listen_port</code>, wordt alleen die poort gebruikt en moeten clients vanaf het eerste bericht NAT-traversal-framing gebruiken.</p>
+<h3 id="tcp_encapsulation">tcp_encapsulation</h3>
+<p>Accepteer ook verbindingen via TCP (<a href="https://datatracker.ietf.org/doc/html/rfc9329">RFC 9329</a>).</p>
+<h3 id="tcp_port">tcp_port</h3>
+<p>TCP-poort voor <code>tcp_encapsulation</code>.</p>
+<p>Standaard wordt <code>4500</code> gebruikt.</p>
+<h3 id="local_id">local_id</h3>
+<p>IKE-identiteit van de server; zie <a href="/nl/docs/configuration/endpoint/ikev2-client/#local_id">local_id</a> van de IKEv2-client voor de indeling.</p>
+<p>Standaard wordt de certificaatidentiteit gebruikt.</p>
+<p>Zonder certificaat wordt standaard het lokale adres gebruikt waarmee de client verbinding maakt.</p>
+<p>Met een certificaat moet deze overeenkomen met het certificaat.</p>
+<p>Clients die een externe identiteit opgeven, moeten deze waarde gebruiken.</p>
+<h3 id="certificate">certificate</h3>
+<p>Array met regels van de servercertificaatketen, in PEM-indeling.</p>
+<h3 id="certificate_path">certificate_path</h3>
+<p>Het pad naar de certificaatketen van de server, in PEM-indeling.</p>
+<h3 id="key">key</h3>
+<p>Array met regels van de privésleutel van de server, in PEM-indeling.</p>
+<h3 id="key_path">key_path</h3>
+<p>Pad naar de privésleutel van de server, in PEM-indeling.</p>
+<h3 id="certificate_provider">certificate_provider</h3>
+<p>Een tekenreeks of een object.</p>
+<p>Als het een tekenreeks is: de tag van een gedeelde <a href="/nl/docs/configuration/shared/certificate-provider/">certificaatprovider</a>.</p>
+<p>Als het een object is: een inline certificaatprovider. Zie <a href="/nl/docs/configuration/shared/certificate-provider/">Certificaatprovider</a> voor de beschikbare typen en velden.</p>
+<p>Conflicteert met <code>certificate</code>, <code>certificate_path</code>, <code>key</code> en <code>key_path</code>.</p>
+<p>Het certificaat wordt aangevraagd met de door de client gevraagde domeinnaamidentiteit (diens <code>remote_id</code>) als servernaam.
+Als de client geen identiteit of een identiteit zonder domein vraagt, is de servernaam leeg,
+dus de provider moet een certificaat zonder servernaam leveren, bijvoorbeeld via <a href="/nl/docs/configuration/shared/certificate-provider/acme/#default_server_name">default_server_name</a> van de ACME-provider.</p>
+<h3 id="pre_shared_key">pre_shared_key</h3>
+<p>Accepteer clients die met deze vooraf gedeelde sleutel zijn geverifieerd.</p>
+<p>Ten minste één van <code>pre_shared_key</code>, <code>users</code>, <code>client_certificate</code> of <code>client_certificate_path</code>, en <code>eap_tls</code> moet zijn ingesteld.</p>
+<h3 id="users">users</h3>
+<p>Accepteer EAP-MSCHAPv2-gebruikers.</p>
+<p>Vereist een servercertificaat.</p>
+<h3 id="usersaddress">users.address</h3>
+<p>Lijst met IP-prefixen binnen <a href="#address">address</a> die voor de gebruiker zijn gereserveerd.</p>
+<h3 id="client_certificate">client_certificate</h3>
+<p>Array met regels van vertrouwde CA-certificaten om clientcertificaten te controleren, in PEM-indeling.</p>
+<p>Accepteer clients die via IKEv2-certificaatverificatie zijn geverifieerd.</p>
+<p>Vereist een servercertificaat.</p>
+<h3 id="client_certificate_path">client_certificate_path</h3>
+<p>Pad naar vertrouwde CA-certificaten om clientcertificaten te controleren, in PEM-indeling.</p>
+<h3 id="eap_tls">eap_tls</h3>
+<p>Accepteer clients die met EAP-TLS zijn geverifieerd.</p>
+<p>Het servercertificaat wordt gebruikt als het interne TLS-servercertificaat.</p>
+<p>Stel <code>eap_tls.client_certificate</code> of <code>eap_tls.client_certificate_path</code> in om EAP-TLS-clientcertificaten te controleren.</p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p>Array met regels van vertrouwde CA-certificaten om clientcertificaten te controleren, in PEM-indeling.</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p>Pad naar vertrouwde CA-certificaten om clientcertificaten te controleren, in PEM-indeling.</p>
+<h3 id="ike_proposals">ike_proposals</h3>
+<p>IKE SA-voorstellen in strongSwan-indeling.</p>
+<p>Voor oudere peers ondersteunen IKE- en ESP-voorstellen <code>sha1</code> en <code>modp1024</code>. IKE-voorstellen ondersteunen ook <code>prfsha1</code>. Deze algoritmen zijn standaard uitgeschakeld.</p>
+<p>Sluit <code>post_quantum</code> uit.</p>
+<h3 id="esp_proposals">esp_proposals</h3>
+<p>ESP-voorstellen (Child SA) in strongSwan-indeling. Methoden voor sleuteluitwisseling in deze voorstellen gelden bij het vernieuwen van de sleutels van een Child SA.</p>
+<h3 id="post_quantum">post_quantum</h3>
+<p>Gebruik ML-KEM als extra sleuteluitwisseling voor de IKE SA (<a href="https://datatracker.ietf.org/doc/html/rfc9370">RFC 9370</a>).</p>
+<table>
+<thead>
+<tr><th>Waarde</th><th>Gedrag</th></tr>
+</thead>
+<tbody>
+<tr><td><code>preferred</code></td><td>Verkies hybride sleuteluitwisseling en sta klassieke sleuteluitwisseling toe.</td></tr>
+<tr><td><code>required</code></td><td>Vereis hybride sleuteluitwisseling.</td></tr>
+</tbody>
+</table>
+<p>Standaard uitgeschakeld. Deze instelling wijzigt de ESP-voorstellen niet.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Inactiviteitsinterval voordat de peer wordt gepeild. Standaard <code>2m</code>.</p>
+<h3 id="ike_lifetime">ike_lifetime</h3>
+<p>Maximale levensduur van een IKE SA. Standaard <code>4h</code>.</p>
+<h3 id="child_lifetime">child_lifetime</h3>
+<p>Maximale levensduur van een Child SA. Standaard <code>2h</code>.</p>
+<h3 id="address">address</h3>
+<p><strong>Vereist</strong></p>
+<p>Lijst met IP-prefixen van het tunnelnetwerk.</p>
+<p>Het adres van het prefix wordt door de server zelf gebruikt; de andere adressen in het prefix worden aan clients toegewezen.</p>
+<h3 id="advertise_routes">advertise_routes</h3>
+<p>Lijst met IP-prefixen om naast het tunnelnetwerk aan clients te adverteren.</p>
+<p>Verkeer van clients naar andere bestemmingen wordt geweigerd.</p>
+<p>Standaard worden alle adressen geadverteerd.</p>
+<h3 id="dns">dns</h3>
+<p>DNS-serveradressen om naar clients te pushen.</p>
+<h3 id="split_dns_domains">split_dns_domains</h3>
+<p>Lijst met split-DNS-domeinen om naar clients te pushen (<a href="https://datatracker.ietf.org/doc/html/rfc8598">RFC 8598</a>).</p>
+<p>Namen onder deze domeinen worden omgezet met de gepushte DNS-servers.</p>
+<p>Vereist <code>dns</code>.</p>
+<h3 id="system">system</h3>
+<p>Gebruik een systeeminterface.</p>
+<p>Vereist rechten en mag niet conflicteren met bestaande systeeminterfaces.</p>
+<p>Het eindpunt configureert de interfaceadressen en MTU, maar installeert geen
+routes of DNS-instellingen in het besturingssysteem.</p>
+<p>Als dit is uitgeschakeld, gebruikt sing-box de interne netwerkstack.</p>
+<h3 id="name">name</h3>
+<p>Aangepaste naam voor de systeeminterface.</p>
+<p>Standaard wordt een automatisch gegenereerde <code>ikev2</code>-interfacenaam gebruikt.</p>
+<h3 id="mtu">mtu</h3>
+<p>Tunnel-MTU.</p>
+<p>Als dit is ingesteld, wordt deze gebruikt, ook als een pad van 1500 bytes die niet kan dragen (bijvoorbeeld op jumboframe-verbindingen).</p>
+<p>Standaard wordt de grootste MTU gebruikt die in een pad van 1500 bytes past.</p>
+<p>In beide gevallen wordt de MTU, als voor een client een kleinere pad-MTU wordt gedetecteerd, alleen voor die client verlaagd.</p>
+<h2 id="udp-nat-fields">UDP-NAT-velden</h2>
+<p>Zie <a href="/nl/docs/configuration/shared/udp-nat/">UDP-NAT-velden</a> voor meer informatie.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"nl","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"IKEv2-server","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/ikev2-server","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"nl","slug":["configuration","endpoint","ikev2-server"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"nl","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"nl","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"IKEv2-server · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/nl/docs/configuration/endpoint/ikev2-server/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,594 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/rule","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ml","slug":["configuration","dns","rule"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ml","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ml","docs","configuration","dns","rule",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ml","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:Tb300,<aside data-type="info" data-title="sing-box 1.15.0-ലെ മാറ്റങ്ങൾ">
+<ul>
+<li>➕ <a href="#dns_server_address">dns_server_address</a></li>
+<li>➕ <a href="#dns_search_domain">dns_search_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0-ലെ മാറ്റങ്ങൾ">
+<ul>
+<li>➕ <a href="#source_mac_address">source_mac_address</a></li>
+<li>➕ <a href="#source_hostname">source_hostname</a></li>
+<li>➕ <a href="#preferred_by">preferred_by</a></li>
+<li>➕ <a href="#match_response">match_response</a></li>
+<li>⏳ <a href="#rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</a></li>
+<li>➕ <a href="#response_rcode">response_rcode</a></li>
+<li>➕ <a href="#response_answer">response_answer</a></li>
+<li>➕ <a href="#response_ns">response_ns</a></li>
+<li>➕ <a href="#response_extra">response_extra</a></li>
+<li>➕ <a href="#package_name_regex">package_name_regex</a></li>
+<li>➕ <a href="#query_client_subnet">query_client_subnet</a></li>
+<li>➕ <a href="#query_dnssec">query_dnssec</a></li>
+<li>⚠️ <a href="#ip_version">ip_version</a></li>
+<li>⚠️ <a href="#query_type">query_type</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0-ലെ മാറ്റങ്ങൾ">
+<ul>
+<li>➕ <a href="#interface_address">interface_address</a></li>
+<li>➕ <a href="#network_interface_address">network_interface_address</a></li>
+<li>➕ <a href="#default_interface_address">default_interface_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0-ലെ മാറ്റങ്ങൾ">
+<ul>
+<li>➕ <a href="#ip_accept_any">ip_accept_any</a></li>
+<li>⏳ <a href="#outbound">outbound</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0-ലെ മാറ്റങ്ങൾ">
+<ul>
+<li>➕ <a href="#action">action</a></li>
+<li>⚠️ <a href="#server">server</a></li>
+<li>⚠️ <a href="#disable_cache">disable_cache</a></li>
+<li>⚠️ <a href="#rewrite_ttl">rewrite_ttl</a></li>
+<li>⚠️ <a href="#client_subnet">client_subnet</a></li>
+<li>➕ <a href="#network_type">network_type</a></li>
+<li>➕ <a href="#network_is_expensive">network_is_expensive</a></li>
+<li>➕ <a href="#network_is_constrained">network_is_constrained</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.10.0-ലെ മാറ്റങ്ങൾ">
+<ul>
+<li>⏳ <a href="#rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</a></li>
+<li>➕ <a href="#rule_set_ip_cidr_match_source">rule_set_ip_cidr_match_source</a></li>
+<li>➕ <a href="#rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</a></li>
+<li>➕ <a href="#process_path_regex">process_path_regex</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.9.0-ലെ മാറ്റങ്ങൾ">
+<ul>
+<li>➕ <a href="#geoip">geoip</a></li>
+<li>➕ <a href="#ip_cidr">ip_cidr</a></li>
+<li>➕ <a href="#ip_is_private">ip_is_private</a></li>
+<li>➕ <a href="#client_subnet">client_subnet</a></li>
+<li>➕ <a href="#rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0-ലെ മാറ്റങ്ങൾ">
+<ul>
+<li>➕ <a href="#rule_set">rule_set</a></li>
+<li>➕ <a href="#source_ip_is_private">source_ip_is_private</a></li>
+<li>⏳ <a href="#geoip">geoip</a></li>
+<li>⏳ <a href="#geosite">geosite</a></li>
+</ul>
+</aside>
+<h3 id="structure">ഘടന</h3>
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;inbound&quot;: [
+          &quot;mixed-in&quot;
+        ],
+        &quot;ip_version&quot;: 6,
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;HTTPS&quot;,
+          32768
+        ],
+        &quot;query_client_subnet&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;query_dnssec&quot;: false,
+        &quot;network&quot;: &quot;tcp&quot;,
+        &quot;auth_user&quot;: [
+          &quot;usera&quot;,
+          &quot;userb&quot;
+        ],
+        &quot;protocol&quot;: [
+          &quot;tls&quot;,
+          &quot;http&quot;,
+          &quot;quic&quot;
+        ],
+        &quot;domain&quot;: [
+          &quot;test.com&quot;
+        ],
+        &quot;domain_suffix&quot;: [
+          &quot;.cn&quot;
+        ],
+        &quot;domain_keyword&quot;: [
+          &quot;test&quot;
+        ],
+        &quot;domain_regex&quot;: [
+          &quot;^stun\\..+&quot;
+        ],
+        &quot;source_ip_cidr&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;source_ip_is_private&quot;: false,
+        &quot;source_port&quot;: [
+          12345
+        ],
+        &quot;source_port_range&quot;: [
+          &quot;1000:2000&quot;,
+          &quot;:3000&quot;,
+          &quot;4000:&quot;
+        ],
+        &quot;port&quot;: [
+          80,
+          443
+        ],
+        &quot;port_range&quot;: [
+          &quot;1000:2000&quot;,
+          &quot;:3000&quot;,
+          &quot;4000:&quot;
+        ],
+        &quot;process_name&quot;: [
+          &quot;curl&quot;
+        ],
+        &quot;process_path&quot;: [
+          &quot;/usr/bin/curl&quot;
+        ],
+        &quot;process_path_regex&quot;: [
+          &quot;^/usr/bin/.+&quot;
+        ],
+        &quot;package_name&quot;: [
+          &quot;com.termux&quot;
+        ],
+        &quot;package_name_regex&quot;: [
+          &quot;^com\\.termux.*&quot;
+        ],
+        &quot;user&quot;: [
+          &quot;sekai&quot;
+        ],
+        &quot;user_id&quot;: [
+          1000
+        ],
+        &quot;clash_mode&quot;: &quot;direct&quot;,
+        &quot;network_type&quot;: [
+          &quot;wifi&quot;
+        ],
+        &quot;network_is_expensive&quot;: false,
+        &quot;network_is_constrained&quot;: false,
+        &quot;interface_address&quot;: {
+          &quot;en0&quot;: [
+            &quot;2000::/3&quot;
+          ]
+        },
+        &quot;network_interface_address&quot;: {
+          &quot;wifi&quot;: [
+            &quot;2000::/3&quot;
+          ]
+        },
+        &quot;default_interface_address&quot;: [
+          &quot;2000::/3&quot;
+        ],
+        &quot;source_mac_address&quot;: [
+          &quot;00:11:22:33:44:55&quot;
+        ],
+        &quot;source_hostname&quot;: [
+          &quot;my-device&quot;
+        ],
+        &quot;preferred_by&quot;: [
+          &quot;local&quot;,
+          &quot;ts-dns&quot;
+        ],
+        &quot;dns_server_address&quot;: {
+          &quot;local&quot;: [
+            &quot;192.168.1.1/32&quot;
+          ]
+        },
+        &quot;dns_search_domain&quot;: {
+          &quot;ts-dns&quot;: [
+            &quot;example.ts.net&quot;
+          ]
+        },
+        &quot;wifi_ssid&quot;: [
+          &quot;My WIFI&quot;
+        ],
+        &quot;wifi_bssid&quot;: [
+          &quot;00:00:00:00:00:00&quot;
+        ],
+        &quot;rule_set&quot;: [
+          &quot;geoip-cn&quot;,
+          &quot;geosite-cn&quot;
+        ],
+        &quot;rule_set_ip_cidr_match_source&quot;: false,
+        &quot;match_response&quot;: false,
+        &quot;ip_cidr&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;ip_is_private&quot;: false,
+        &quot;ip_accept_any&quot;: false,
+        &quot;response_rcode&quot;: &quot;&quot;,
+        &quot;response_answer&quot;: [],
+        &quot;response_ns&quot;: [],
+        &quot;response_extra&quot;: [],
+        &quot;invert&quot;: false,
+        &quot;outbound&quot;: [
+          &quot;direct&quot;
+        ],
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;,
+
+        // കാലഹരണപ്പെട്ടത്
+
+        &quot;rule_set_ip_cidr_accept_empty&quot;: false,
+        &quot;rule_set_ipcidr_match_source&quot;: false,
+        &quot;geosite&quot;: [
+          &quot;cn&quot;
+        ],
+        &quot;source_geoip&quot;: [
+          &quot;private&quot;
+        ],
+        &quot;geoip&quot;: [
+          &quot;cn&quot;
+        ]
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;and&quot;,
+        &quot;rules&quot;: [],
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+
+</code></pre>
+<aside data-type="info" data-title="">
+<p>ഉള്ളടക്കം ഒരു ഇനം മാത്രമാകുമ്പോൾ നിങ്ങൾക്ക് JSON Array [] ടാഗ് ഒഴിവാക്കാം</p>
+</aside>
+<h3 id="default-fields">ഡിഫോൾട്ട് ഫീൽഡുകൾ</h3>
+<aside data-type="info" data-title="">
+<p>ഡിഫോൾട്ട് നിയമം താഴെ പറയുന്ന പൊരുത്തപ്പെടുത്തൽ യുക്തി ഉപയോഗിക്കുന്നു:<br />
+(<code>domain</code> || <code>domain_suffix</code> || <code>domain_keyword</code> || <code>domain_regex</code> || <code>geosite</code> || <code>ip_cidr</code> || <code>ip_is_private</code> || <code>ip_accept_any</code>) &amp;&amp;<br />
+(<code>port</code> || <code>port_range</code>) &amp;&amp;<br />
+(<code>source_geoip</code> || <code>source_ip_cidr</code> || <code>source_ip_is_private</code>) &amp;&amp;<br />
+(<code>source_port</code> || <code>source_port_range</code>) &amp;&amp;<br />
+<code>മറ്റ് ഫീൽഡുകൾ</code></p>
+<p>ഒരു റൂൾ സെറ്റിൽ <code>invert</code> ഇല്ലാത്ത ഒരൊറ്റ ഡിഫോൾട്ട് നിയമം മാത്രമേ ഉള്ളൂവെങ്കിൽ, മുകളിലെ യുക്തി അനുസരിച്ച് അതിന്റെ ഫീൽഡുകൾ പുറം നിയമത്തിൽ ലയിപ്പിച്ചതായി കണക്കാക്കുന്നു; അല്ലാത്തപക്ഷം അത് ഒരു <code>മറ്റ് ഫീൽഡ്</code> ആയി പൊരുത്തപ്പെടുത്തുന്നു; വ്യത്യസ്ത റൂൾ സെറ്റുകൾ എല്ലായ്പ്പോഴും OR അർത്ഥം നിലനിർത്തുന്നു.</p>
+</aside>
+<h4 id="inbound">inbound</h4>
+<p><a href="/ml/docs/configuration/inbound/">ഇൻബൗണ്ടിന്റെ</a> ടാഗുകൾ.</p>
+<h4 id="ip_version">ip_version</h4>
+<aside data-type="info" data-title="sing-box 1.14.0-ലെ മാറ്റങ്ങൾ">
+<p><code>server</code> സജ്ജീകരിച്ചിട്ടില്ലാത്ത <a href="/ml/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a> റൂട്ട് നിയമ പ്രവർത്തനം പോലെ, ഒരു പ്രത്യേക DNS സെർവറിനെ ലക്ഷ്യമിടാത്ത ആന്തരിക ഡൊമെയ്ൻ റെസല്യൂഷനിൽ നിന്ന് ഒരു DNS നിയമം പൊരുത്തപ്പെടുമ്പോഴും ഈ ഫീൽഡ് ഇപ്പോൾ ബാധകമാണ്. <a href="/ml/docs/migration/#ip_version-and-query_type-behavior-changes-in-dns-rules">മൈഗ്രേഷൻ</a> കാണുക.</p>
+<p>ഈ ഫീൽഡ് സജ്ജീകരിക്കുന്നത് അതേ DNS കോൺഫിഗറേഷനിൽ DNS നിയമങ്ങളിലെ ലെഗസി അഡ്രസ് ഫിൽട്ടർ ഫീൽഡുകൾ, ലെഗസി <code>strategy</code> DNS നിയമ പ്രവർത്തന ഓപ്ഷൻ, ലെഗസി <code>rule_set_ip_cidr_accept_empty</code> DNS നിയമ ഇനം എന്നിവയുമായി DNS നിയമത്തെ പൊരുത്തക്കേടുള്ളതാക്കുന്നു. വിലാസാധിഷ്ഠിത ഫിൽട്ടറിംഗുമായി സംയോജിപ്പിക്കാൻ, <a href="/ml/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> പ്രവർത്തനവും <a href="#match_response"><code>match_response</code></a> ഉം ഉപയോഗിക്കുക.</p>
+</aside>
+<p>4 (A DNS അന്വേഷണം) അല്ലെങ്കിൽ 6 (AAAA DNS അന്വേഷണം).</p>
+<p>ശൂന്യമാണെങ്കിൽ പരിമിതപ്പെടുത്തിയിട്ടില്ല.</p>
+<h4 id="query_type">query_type</h4>
+<aside data-type="info" data-title="sing-box 1.14.0-ലെ മാറ്റങ്ങൾ">
+<p><code>server</code> സജ്ജീകരിച്ചിട്ടില്ലാത്ത <a href="/ml/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a> റൂട്ട് നിയമ പ്രവർത്തനം പോലെ, ഒരു പ്രത്യേക DNS സെർവറിനെ ലക്ഷ്യമിടാത്ത ആന്തരിക ഡൊമെയ്ൻ റെസല്യൂഷനിൽ നിന്ന് ഒരു DNS നിയമം പൊരുത്തപ്പെടുമ്പോഴും ഈ ഫീൽഡ് ഇപ്പോൾ ബാധകമാണ്. <a href="/ml/docs/migration/#ip_version-and-query_type-behavior-changes-in-dns-rules">മൈഗ്രേഷൻ</a> കാണുക.</p>
+<p>ഈ ഫീൽഡ് സജ്ജീകരിക്കുന്നത് അതേ DNS കോൺഫിഗറേഷനിൽ DNS നിയമങ്ങളിലെ ലെഗസി അഡ്രസ് ഫിൽട്ടർ ഫീൽഡുകൾ, ലെഗസി <code>strategy</code> DNS നിയമ പ്രവർത്തന ഓപ്ഷൻ, ലെഗസി <code>rule_set_ip_cidr_accept_empty</code> DNS നിയമ ഇനം എന്നിവയുമായി DNS നിയമത്തെ പൊരുത്തക്കേടുള്ളതാക്കുന്നു. വിലാസാധിഷ്ഠിത ഫിൽട്ടറിംഗുമായി സംയോജിപ്പിക്കാൻ, <a href="/ml/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> പ്രവർത്തനവും <a href="#match_response"><code>match_response</code></a> ഉം ഉപയോഗിക്കുക.</p>
+</aside>
+<p>DNS അന്വേഷണ തരം. മൂല്യങ്ങൾ പൂർണ്ണസംഖ്യകളോ തരത്തിന്റെ പേര് സ്ട്രിംഗുകളോ ആകാം.</p>
+<h4 id="query_client_subnet">query_client_subnet</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 മുതൽ"></aside>
+<p>അന്വേഷണത്തിലെ <code>edns0-subnet</code> OPT എക്സ്ട്രാ റെക്കോർഡ് (EDNS Client Subnet) പൊരുത്തപ്പെടുത്തുക.</p>
+<p>ലിസ്റ്റുചെയ്ത പ്രിഫിക്സ് ലഭിച്ച ക്ലയന്റ് സബ്നെറ്റിനേക്കാൾ കൂടുതൽ നിർദ്ദിഷ്ടമല്ലാതെയും അതിന്റെ വിലാസം ഉൾക്കൊള്ളുകയും ചെയ്യുമ്പോൾ പൊരുത്തപ്പെടുന്നു.</p>
+<p>മൂല്യം പ്രിഫിക്സിന് പകരം ഒരു IP വിലാസമാണെങ്കിൽ, <code>/32</code> അല്ലെങ്കിൽ <code>/128</code> സ്വയമേവ ചേർക്കപ്പെടും.</p>
+<h4 id="query_dnssec">query_dnssec</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 മുതൽ"></aside>
+<p>DNSSEC OK (<code>DO</code>) ബിറ്റ് സജ്ജീകരിച്ചിട്ടുള്ള അന്വേഷണങ്ങൾ പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="network">network</h4>
+<p><code>tcp</code> അല്ലെങ്കിൽ <code>udp</code>.</p>
+<h4 id="auth_user">auth_user</h4>
+<p>ഉപയോക്തൃനാമം, വിശദാംശങ്ങൾക്ക് ഓരോ ഇൻബൗണ്ടും കാണുക.</p>
+<h4 id="protocol">protocol</h4>
+<p>സ്നിഫ് ചെയ്ത പ്രോട്ടോക്കോൾ, വിശദാംശങ്ങൾക്ക് <a href="/ml/docs/configuration/route/sniff/">സ്നിഫ്</a> കാണുക.</p>
+<h4 id="domain">domain</h4>
+<p>പൂർണ്ണ ഡൊമെയ്ൻ പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="domain_suffix">domain_suffix</h4>
+<p>ഡൊമെയ്ൻ സഫിക്സ് പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="domain_keyword">domain_keyword</h4>
+<p>കീവേഡ് ഉപയോഗിച്ച് ഡൊമെയ്ൻ പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="domain_regex">domain_regex</h4>
+<p>റെഗുലർ എക്സ്പ്രഷൻ ഉപയോഗിച്ച് ഡൊമെയ്ൻ പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="geosite">geosite</h4>
+<aside data-type="error" data-title="sing-box 1.8.0-ൽ ഒഴിവാക്കി">
+<p>Geosite ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, sing-box 1.12.0-ൽ നീക്കം ചെയ്യപ്പെടും, <a href="/ml/docs/migration/#migrate-geosite-to-rule-sets">മൈഗ്രേഷൻ</a> കാണുക.</p>
+</aside>
+<p>geosite പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="source_geoip">source_geoip</h4>
+<aside data-type="error" data-title="sing-box 1.8.0-ൽ ഒഴിവാക്കി">
+<p>GeoIP ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, sing-box 1.12.0-ൽ നീക്കം ചെയ്യപ്പെടും, <a href="/ml/docs/migration/#migrate-geoip-to-rule-sets">മൈഗ്രേഷൻ</a> കാണുക.</p>
+</aside>
+<p>സോഴ്സ് geoip പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="source_ip_cidr">source_ip_cidr</h4>
+<p>സോഴ്സ് IP CIDR പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="source_ip_is_private">source_ip_is_private</h4>
+<p>പൊതുവല്ലാത്ത സോഴ്സ് IP പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="source_port">source_port</h4>
+<p>സോഴ്സ് പോർട്ട് പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="source_port_range">source_port_range</h4>
+<p>സോഴ്സ് പോർട്ട് പരിധി പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="port">port</h4>
+<p>പോർട്ട് പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="port_range">port_range</h4>
+<p>പോർട്ട് പരിധി പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="process_name">process_name</h4>
+<aside data-type="info" data-title="">
+<p>Linux, Windows, macOS എന്നിവയിൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>പ്രോസസ്സിന്റെ പേര് പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="process_path">process_path</h4>
+<aside data-type="info" data-title="">
+<p>Linux, Windows, macOS എന്നിവയിൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>പ്രോസസ്സ് പാത പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="process_path_regex">process_path_regex</h4>
+<aside data-type="info" data-title="">
+<p>Linux, Windows, macOS എന്നിവയിൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>റെഗുലർ എക്സ്പ്രഷൻ ഉപയോഗിച്ച് പ്രോസസ്സ് പാത പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="package_name">package_name</h4>
+<p>Android പാക്കേജ് നാമം പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="package_name_regex">package_name_regex</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 മുതൽ"></aside>
+<p>റെഗുലർ എക്സ്പ്രഷൻ ഉപയോഗിച്ച് Android പാക്കേജ് നാമം പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="user">user</h4>
+<aside data-type="info" data-title="">
+<p>Linux-ൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>ഉപയോക്തൃനാമം പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="user_id">user_id</h4>
+<aside data-type="info" data-title="">
+<p>Linux-ൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>ഉപയോക്തൃ ID പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="clash_mode">clash_mode</h4>
+<p>Clash മോഡ് പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p>Android, Apple പ്ലാറ്റ്‌ഫോമുകളിലെ ഗ്രാഫിക്കൽ ക്ലയന്റുകളിൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>നെറ്റ്‌വർക്ക് തരം പൊരുത്തപ്പെടുത്തുക.</p>
+<p>ലഭ്യമായ മൂല്യങ്ങൾ: <code>wifi</code>, <code>cellular</code>, <code>ethernet</code>, <code>other</code>.</p>
+<h4 id="network_is_expensive">network_is_expensive</h4>
+<aside data-type="info" data-title="">
+<p>Android, Apple പ്ലാറ്റ്‌ഫോമുകളിലെ ഗ്രാഫിക്കൽ ക്ലയന്റുകളിൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>നെറ്റ്‌വർക്ക് മീറ്റർ ചെയ്തതായി (Android-ൽ) അല്ലെങ്കിൽ ചെലവേറിയതായി (Apple പ്ലാറ്റ്‌ഫോമുകളിൽ Cellular അല്ലെങ്കിൽ Personal Hotspot പോലുള്ളവ) കണക്കാക്കുന്നുവെങ്കിൽ പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="network_is_constrained">network_is_constrained</h4>
+<aside data-type="info" data-title="">
+<p>Apple പ്ലാറ്റ്‌ഫോമുകളിലെ ഗ്രാഫിക്കൽ ക്ലയന്റുകളിൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>നെറ്റ്‌വർക്ക് Low Data Mode-ൽ ആണെങ്കിൽ പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="interface_address">interface_address</h4>
+<aside data-type="info" data-title="">
+<p>Linux, Windows, macOS എന്നിവയിൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>ഇന്റർഫേസ് വിലാസം പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="network_interface_address">network_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>Android, Apple പ്ലാറ്റ്‌ഫോമുകളിലെ ഗ്രാഫിക്കൽ ക്ലയന്റുകളിൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>നെറ്റ്‌വർക്ക് ഇന്റർഫേസ് (<code>network_type</code>-ന്റെ അതേ മൂല്യങ്ങൾ) വിലാസം പൊരുത്തപ്പെടുത്തുന്നു.</p>
+<h4 id="default_interface_address">default_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>Linux, Windows, macOS എന്നിവയിൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>ഡിഫോൾട്ട് ഇന്റർഫേസ് വിലാസം പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="source_mac_address">source_mac_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 മുതൽ"></aside>
+<aside data-type="info" data-title="">
+<p>Linux, macOS അല്ലെങ്കിൽ Android, macOS എന്നിവയിലെ ഗ്രാഫിക്കൽ ക്ലയന്റുകളിൽ മാത്രം പിന്തുണയ്ക്കുന്നു. സജ്ജീകരണത്തിനായി <a href="/ml/docs/configuration/shared/neighbor/">നെയ്ബർ റെസല്യൂഷൻ</a> കാണുക.</p>
+</aside>
+<p>സോഴ്സ് ഉപകരണത്തിന്റെ MAC വിലാസം പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="source_hostname">source_hostname</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 മുതൽ"></aside>
+<aside data-type="info" data-title="">
+<p>Linux, macOS അല്ലെങ്കിൽ Android, macOS എന്നിവയിലെ ഗ്രാഫിക്കൽ ക്ലയന്റുകളിൽ മാത്രം പിന്തുണയ്ക്കുന്നു. സജ്ജീകരണത്തിനായി <a href="/ml/docs/configuration/shared/neighbor/">നെയ്ബർ റെസല്യൂഷൻ</a> കാണുക.</p>
+</aside>
+<p>DHCP ലീസുകളിൽ നിന്ന് സോഴ്സ് ഉപകരണത്തിന്റെ ഹോസ്റ്റ്നെയിം പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="preferred_by">preferred_by</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 മുതൽ"></aside>
+<p>നിർദ്ദിഷ്ട DNS സെർവറുകളുടെ മുൻഗണനാ ഡൊമെയ്നുകൾ പൊരുത്തപ്പെടുത്തുക.</p>
+<table>
+<thead>
+<tr><th>തരം</th><th>പൊരുത്തപ്പെടുത്തൽ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>hosts</code></td><td>മുൻകൂട്ടി നിശ്ചയിച്ച എൻട്രികളും hosts ഫയലുകളിലെ എൻട്രികളും പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>local</code></td><td>hosts എൻട്രികൾ, നെയ്ബർ-റിസോൾവ് ചെയ്ത ഹോസ്റ്റുകൾ, mDNS ലോക്കൽ ഡൊമെയ്നുകൾ എന്നിവ പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>mdns</code></td><td>mDNS ലോക്കൽ ഡൊമെയ്നുകൾ (<code>*.local.</code>, IPv4/IPv6 ലിങ്ക്-ലോക്കൽ റിവേഴ്സ് സോണുകൾ) പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>tailscale</code></td><td>MagicDNS ഹോസ്റ്റുകളും DNS റൂട്ട് സഫിക്സുകളും പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>openvpn</code></td><td>VPN സെർവർ നൽകിയ സ്പ്ലിറ്റ് DNS, തിരയൽ ഡൊമെയ്നുകൾ എന്നിവ പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>openconnect</code></td><td>VPN സെർവർ നൽകിയ സ്പ്ലിറ്റ് DNS, തിരയൽ ഡൊമെയ്നുകൾ എന്നിവ പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>ikev2</code></td><td>VPN സെർവർ നൽകിയ സ്പ്ലിറ്റ് DNS ഡൊമെയ്നുകൾ പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>resolved</code></td><td>systemd-resolved ലിങ്കുകളിൽ നിന്നുള്ള സ്പ്ലിറ്റ് DNS, തിരയൽ ഡൊമെയ്നുകൾ എന്നിവ പൊരുത്തപ്പെടുത്തുക</td></tr>
+</tbody>
+</table>
+<h4 id="dns_server_address">dns_server_address</h4>
+<aside data-type="info" data-title="sing-box 1.15.0 മുതൽ"></aside>
+<p>നിർദ്ദിഷ്ട DNS സെർവറുകളുടെ സെർവർ വിലാസങ്ങൾ പൊരുത്തപ്പെടുത്തുക.</p>
+<table>
+<thead>
+<tr><th>തരം</th><th>പൊരുത്തപ്പെടുത്തൽ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>local</code></td><td>സിസ്റ്റം DNS സെർവറുകൾ പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>dhcp</code></td><td>DHCP-ൽ നിന്നുള്ള DNS സെർവറുകൾ പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>resolved</code></td><td>systemd-resolved ലിങ്കുകളിൽ നിന്നുള്ള DNS സെർവറുകൾ പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>tailscale</code></td><td>tailnet-ന്റെ DNS റിസോൾവറുകൾ പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>openvpn</code></td><td>VPN സെർവർ നൽകിയ DNS സെർവറുകൾ പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>openconnect</code></td><td>VPN സെർവർ നൽകിയ DNS സെർവറുകൾ പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>ikev2</code></td><td>VPN സെർവർ നൽകിയ DNS സെർവറുകൾ പൊരുത്തപ്പെടുത്തുക</td></tr>
+</tbody>
+</table>
+<h4 id="dns_search_domain">dns_search_domain</h4>
+<aside data-type="info" data-title="sing-box 1.15.0 മുതൽ"></aside>
+<p>നിർദ്ദിഷ്ട DNS സെർവറുകളുടെ തിരയൽ ഡൊമെയ്നുകൾ പൊരുത്തപ്പെടുത്തുക.</p>
+<table>
+<thead>
+<tr><th>തരം</th><th>പൊരുത്തപ്പെടുത്തൽ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>local</code></td><td>സിസ്റ്റം തിരയൽ ഡൊമെയ്നുകൾ പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>dhcp</code></td><td>DHCP-ൽ നിന്നുള്ള തിരയൽ ഡൊമെയ്നുകൾ പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>resolved</code></td><td>systemd-resolved ലിങ്കുകളിൽ നിന്നുള്ള തിരയൽ ഡൊമെയ്നുകൾ പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>tailscale</code></td><td>tailnet-ന്റെ തിരയൽ ഡൊമെയ്നുകൾ പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>openvpn</code></td><td>VPN സെർവർ നൽകിയ തിരയൽ ഡൊമെയ്നുകൾ പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>openconnect</code></td><td>VPN സെർവർ നൽകിയ തിരയൽ ഡൊമെയ്നുകൾ പൊരുത്തപ്പെടുത്തുക</td></tr>
+<tr><td><code>ikev2</code></td><td>VPN സെർവർ നൽകിയ സ്പ്ലിറ്റ് DNS ഡൊമെയ്നുകൾ പൊരുത്തപ്പെടുത്തുക</td></tr>
+</tbody>
+</table>
+<h4 id="wifi_ssid">wifi_ssid</h4>
+<aside data-type="info" data-title="">
+<p>Android, Apple പ്ലാറ്റ്‌ഫോമുകളിലെ ഗ്രാഫിക്കൽ ക്ലയന്റുകളിൽ അല്ലെങ്കിൽ Linux-ൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>WiFi SSID പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="wifi_bssid">wifi_bssid</h4>
+<aside data-type="info" data-title="">
+<p>Android, Apple പ്ലാറ്റ്‌ഫോമുകളിലെ ഗ്രാഫിക്കൽ ക്ലയന്റുകളിൽ അല്ലെങ്കിൽ Linux-ൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>WiFi BSSID പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="rule_set">rule_set</h4>
+<p><a href="/ml/docs/configuration/route/#rule_set">റൂൾ സെറ്റ്</a> പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</h4>
+<aside data-type="error" data-title="sing-box 1.10.0-ൽ ഒഴിവാക്കി">
+<p><code>rule_set_ipcidr_match_source</code> എന്നത് <code>rule_set_ip_cidr_match_source</code> എന്ന് പുനർനാമകരണം ചെയ്തു, ഇത് sing-box 1.11.0-ൽ നീക്കം ചെയ്യപ്പെടും.</p>
+</aside>
+<p>റൂൾ സെറ്റുകളിലെ <code>ip_cidr</code> നിയമ ഇനങ്ങൾ സോഴ്സ് IP-യുമായി പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="rule_set_ip_cidr_match_source">rule_set_ip_cidr_match_source</h4>
+<p>റൂൾ സെറ്റുകളിലെ <code>ip_cidr</code> നിയമ ഇനങ്ങൾ സോഴ്സ് IP-യുമായി പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="match_response">match_response</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 മുതൽ"></aside>
+<p>പ്രതികരണാധിഷ്ഠിത പൊരുത്തപ്പെടുത്തൽ പ്രവർത്തനക്ഷമമാക്കുക. പ്രവർത്തനക്ഷമമാക്കുമ്പോൾ, ഈ നിയമം യഥാർത്ഥ അന്വേഷണവുമായി മാത്രം പൊരുത്തപ്പെടുത്തുന്നതിന് പകരം (മുൻപുള്ള ഒരു <a href="/ml/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> പ്രവർത്തനം സജ്ജീകരിച്ച) വിലയിരുത്തിയ പ്രതികരണവുമായി പൊരുത്തപ്പെടുത്തുന്നു.</p>
+<p><code>true</code> അല്ലെങ്കിൽ ഒരു <code>evaluate</code> പ്രവർത്തനത്തിന്റെ <code>tag</code>: <code>true</code> എന്നത് <code>tag</code> ഇല്ലാത്ത ഏറ്റവും പുതിയ <code>evaluate</code> പ്രവർത്തനത്തിന്റെ പ്രതികരണവുമായി പൊരുത്തപ്പെടുന്നു; ഒരു ടാഗ് ആ ടാഗുള്ള <code>evaluate</code> പ്രവർത്തനത്തിന്റെ പ്രതികരണവുമായി പൊരുത്തപ്പെടുന്നു.</p>
+<p>വിലയിരുത്തിയ പ്രതികരണം പിന്നീടുള്ള ഒരു <a href="/ml/docs/configuration/dns/rule_action/#respond"><code>respond</code></a> പ്രവർത്തനത്തിലൂടെ നേരിട്ടും നൽകാവുന്നതാണ്; <code>match_response</code> ടാഗുള്ള ഒരു നിയമത്തിൽ, <code>respond</code> ടാഗ് ചെയ്ത പ്രതികരണം നൽകുന്നു.</p>
+<p>പ്രതികരണ പൊരുത്തപ്പെടുത്തൽ ഫീൽഡുകൾക്ക് (<code>response_rcode</code>, <code>response_answer</code>, <code>response_ns</code>, <code>response_extra</code>) ആവശ്യമാണ്. <code>evaluate</code> അല്ലെങ്കിൽ പ്രതികരണ പൊരുത്തപ്പെടുത്തൽ ഫീൽഡുകൾക്കൊപ്പം ഉപയോഗിക്കുമ്പോൾ <code>ip_cidr</code>, <code>ip_is_private</code>, <code>ip_accept_any</code> എന്നിവയ്ക്കും ആവശ്യമാണ്.</p>
+<h4 id="ip_accept_any">ip_accept_any</h4>
+<p>DNS അന്വേഷണ പ്രതികരണത്തിൽ കുറഞ്ഞത് ഒരു വിലാസമെങ്കിലും ഉണ്ടാകുമ്പോൾ പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="invert">invert</h4>
+<p>പൊരുത്തപ്പെടുത്തൽ ഫലം വിപരീതമാക്കുക.</p>
+<h4 id="outbound">outbound</h4>
+<aside data-type="error" data-title="sing-box 1.12.0-ൽ ഒഴിവാക്കി">
+<p><code>outbound</code> നിയമ ഇനങ്ങൾ ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, sing-box 1.14.0-ൽ നീക്കം ചെയ്യപ്പെടും, <a href="/ml/docs/migration/#migrate-outbound-dns-rule-items-to-domain-resolver">മൈഗ്രേഷൻ</a> കാണുക.</p>
+</aside>
+<p>ഔട്ട്‌ബൗണ്ട് പൊരുത്തപ്പെടുത്തുക.</p>
+<p>ഏത് ഔട്ട്‌ബൗണ്ടുമായും പൊരുത്തപ്പെടുത്താൻ <code>any</code> ഒരു മൂല്യമായി ഉപയോഗിക്കാം.</p>
+<h4 id="action">action</h4>
+<p><strong>ആവശ്യമാണ്</strong></p>
+<p>വിശദാംശങ്ങൾക്ക് <a href="/ml/docs/configuration/dns/rule_action/">DNS നിയമ പ്രവർത്തനങ്ങൾ</a> കാണുക.</p>
+<h4 id="server">server</h4>
+<aside data-type="error" data-title="sing-box 1.11.0-ൽ ഒഴിവാക്കി">
+<p><a href="/ml/docs/configuration/dns/rule_action/#route">DNS നിയമ പ്രവർത്തനത്തിലേക്ക്</a> മാറ്റി.</p>
+</aside>
+<h4 id="disable_cache">disable_cache</h4>
+<aside data-type="error" data-title="sing-box 1.11.0-ൽ ഒഴിവാക്കി">
+<p><a href="/ml/docs/configuration/dns/rule_action/#route">DNS നിയമ പ്രവർത്തനത്തിലേക്ക്</a> മാറ്റി.</p>
+</aside>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<aside data-type="error" data-title="sing-box 1.11.0-ൽ ഒഴിവാക്കി">
+<p><a href="/ml/docs/configuration/dns/rule_action/#route">DNS നിയമ പ്രവർത്തനത്തിലേക്ക്</a> മാറ്റി.</p>
+</aside>
+<h4 id="client_subnet">client_subnet</h4>
+<aside data-type="error" data-title="sing-box 1.11.0-ൽ ഒഴിവാക്കി">
+<p><a href="/ml/docs/configuration/dns/rule_action/#route">DNS നിയമ പ്രവർത്തനത്തിലേക്ക്</a> മാറ്റി.</p>
+</aside>
+<h3 id="legacy-address-filter-fields">ലെഗസി അഡ്രസ് ഫിൽട്ടർ ഫീൽഡുകൾ</h3>
+<aside data-type="error" data-title="sing-box 1.14.0-ൽ ഒഴിവാക്കി">
+<p>ലെഗസി അഡ്രസ് ഫിൽട്ടർ ഫീൽഡുകൾ ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, sing-box 1.16.0-ൽ നീക്കം ചെയ്യപ്പെടും, <a href="/ml/docs/migration/#migrate-address-filter-fields-to-response-matching">മൈഗ്രേഷൻ</a> കാണുക.</p>
+</aside>
+<p>വിലാസ അഭ്യർത്ഥനകൾക്ക് (A/AAAA/HTTPS) മാത്രം ബാധകമാണ്. അന്വേഷണ ഫലങ്ങൾ വിലാസ ഫിൽട്ടറിംഗ് നിയമ ഇനങ്ങളുമായി പൊരുത്തപ്പെടാത്തപ്പോൾ, നിലവിലെ നിയമം ഒഴിവാക്കപ്പെടും.</p>
+<aside data-type="info" data-title="">
+<p>ഉൾപ്പെടുത്തിയിട്ടുള്ള റൂൾ സെറ്റുകളിലെ <code>ip_cidr</code> ഇനങ്ങളും ഒരു വിലാസ ഫിൽട്ടറിംഗ് ഫീൽഡായി പ്രവർത്തിക്കുന്നു.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>ഫലങ്ങൾ കാഷെ ചെയ്യാൻ <code>experimental.cache_file.store_rdrc</code> പ്രവർത്തനക്ഷമമാക്കുക.</p>
+</aside>
+<h4 id="geoip">geoip</h4>
+<aside data-type="error" data-title="sing-box 1.12.0-ൽ നീക്കം ചെയ്തു">
+<p>GeoIP sing-box 1.8.0-ൽ ഒഴിവാക്കപ്പെടുകയും sing-box 1.12.0-ൽ നീക്കം ചെയ്യപ്പെടുകയും ചെയ്തു, <a href="/ml/docs/migration/#migrate-geoip-to-rule-sets">മൈഗ്രേഷൻ</a> കാണുക.</p>
+</aside>
+<p>അന്വേഷണ പ്രതികരണവുമായി GeoIP പൊരുത്തപ്പെടുത്തുക.</p>
+<h4 id="ip_cidr">ip_cidr</h4>
+<p>അന്വേഷണ പ്രതികരണവുമായി IP CIDR പൊരുത്തപ്പെടുത്തുക.</p>
+<p>ഒരു ലെഗസി അഡ്രസ് ഫിൽട്ടർ ഫീൽഡ് എന്ന നിലയിൽ ഒഴിവാക്കി. പകരം <code>match_response</code> ഉപയോഗിക്കുക, <a href="/ml/docs/migration/#migrate-address-filter-fields-to-response-matching">മൈഗ്രേഷൻ</a> കാണുക.</p>
+<h4 id="ip_is_private">ip_is_private</h4>
+<p>അന്വേഷണ പ്രതികരണവുമായി സ്വകാര്യ IP പൊരുത്തപ്പെടുത്തുക.</p>
+<p>ഒരു ലെഗസി അഡ്രസ് ഫിൽട്ടർ ഫീൽഡ് എന്ന നിലയിൽ ഒഴിവാക്കി. പകരം <code>match_response</code> ഉപയോഗിക്കുക, <a href="/ml/docs/migration/#migrate-address-filter-fields-to-response-matching">മൈഗ്രേഷൻ</a> കാണുക.</p>
+<h4 id="rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</h4>
+<aside data-type="error" data-title="sing-box 1.14.0-ൽ ഒഴിവാക്കി">
+<p><code>rule_set_ip_cidr_accept_empty</code> ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, sing-box 1.16.0-ൽ നീക്കം ചെയ്യപ്പെടും, <a href="/ml/docs/migration/#migrate-address-filter-fields-to-response-matching">മൈഗ്രേഷൻ</a> കാണുക.</p>
+</aside>
+<p>റൂൾ സെറ്റുകളിലെ <code>ip_cidr</code> നിയമങ്ങൾ ശൂന്യമായ അന്വേഷണ പ്രതികരണം സ്വീകരിക്കാൻ സജ്ജീകരിക്കുക.</p>
+<h3 id="response-match-fields">പ്രതികരണ പൊരുത്തപ്പെടുത്തൽ ഫീൽഡുകൾ</h3>
+<aside data-type="info" data-title="sing-box 1.14.0 മുതൽ"></aside>
+<p>വിലയിരുത്തിയ പ്രതികരണത്തിനായുള്ള പൊരുത്തപ്പെടുത്തൽ ഫീൽഡുകൾ. <code>match_response</code> എന്നത് <code>true</code> ആയി സജ്ജീകരിക്കേണ്ടതും പ്രതികരണം നിറയ്ക്കാൻ <a href="/ml/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> പ്രവർത്തനമുള്ള മുൻ നിയമം ഉണ്ടായിരിക്കേണ്ടതുമാണ്.</p>
+<p>ആ വിലയിരുത്തിയ പ്രതികരണം പിന്നീടുള്ള ഒരു <a href="/ml/docs/configuration/dns/rule_action/#respond"><code>respond</code></a> പ്രവർത്തനത്തിലൂടെ നേരിട്ടും നൽകാവുന്നതാണ്.</p>
+<h4 id="response_rcode">response_rcode</h4>
+<p>DNS പ്രതികരണ കോഡ് പൊരുത്തപ്പെടുത്തുക.</p>
+<p>സ്വീകാര്യമായ മൂല്യങ്ങൾ <a href="/ml/docs/configuration/dns/rule_action/#rcode">മുൻകൂട്ടി നിശ്ചയിച്ച പ്രവർത്തനം rcode</a>-ലേതിന് സമാനമാണ്.</p>
+<h4 id="response_answer">response_answer</h4>
+<p>DNS ആൻസർ റെക്കോർഡുകൾ പൊരുത്തപ്പെടുത്തുക.</p>
+<p>റെക്കോർഡ് ഫോർമാറ്റ് <a href="/ml/docs/configuration/dns/rule_action/#answer">മുൻകൂട്ടി നിശ്ചയിച്ച പ്രവർത്തനം answer</a>-ലേതിന് സമാനമാണ്.</p>
+<h4 id="response_ns">response_ns</h4>
+<p>DNS നെയിം സെർവർ റെക്കോർഡുകൾ പൊരുത്തപ്പെടുത്തുക.</p>
+<p>റെക്കോർഡ് ഫോർമാറ്റ് <a href="/ml/docs/configuration/dns/rule_action/#ns">മുൻകൂട്ടി നിശ്ചയിച്ച പ്രവർത്തനം ns</a>-ലേതിന് സമാനമാണ്.</p>
+<h4 id="response_extra">response_extra</h4>
+<p>DNS എക്സ്ട്രാ റെക്കോർഡുകൾ പൊരുത്തപ്പെടുത്തുക.</p>
+<p>റെക്കോർഡ് ഫോർമാറ്റ് <a href="/ml/docs/configuration/dns/rule_action/#extra">മുൻകൂട്ടി നിശ്ചയിച്ച പ്രവർത്തനം extra</a>-ലേതിന് സമാനമാണ്.</p>
+<h3 id="logical-fields">ലോജിക്കൽ ഫീൽഡുകൾ</h3>
+<h4 id="type">type</h4>
+<p><code>logical</code></p>
+<h4 id="mode">mode</h4>
+<p><code>and</code> അല്ലെങ്കിൽ <code>or</code></p>
+<h4 id="rules">rules</h4>
+<p>ഉൾപ്പെടുത്തിയ നിയമങ്ങൾ.</p>
+14:["$","$L23",null,{"lang":"ml","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"DNS നിയമം","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"DNS നിയമം · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ml/docs/configuration/dns/rule/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

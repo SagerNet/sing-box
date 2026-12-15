@@ -1,0 +1,616 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/rule","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ur","slug":["configuration","dns","rule"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ur","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ur","docs","configuration","dns","rule",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ur","dir":"rtl","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T8180,<aside data-type="info" data-title="sing-box 1.15.0 میں تبدیلیاں">
+<ul>
+<li>➕ <a href="#dns_server_address">dns_server_address</a></li>
+<li>➕ <a href="#dns_search_domain">dns_search_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0 میں تبدیلیاں">
+<ul>
+<li>➕ <a href="#source_mac_address">source_mac_address</a></li>
+<li>➕ <a href="#source_hostname">source_hostname</a></li>
+<li>➕ <a href="#preferred_by">preferred_by</a></li>
+<li>➕ <a href="#match_response">match_response</a></li>
+<li>⏳ <a href="#rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</a></li>
+<li>➕ <a href="#response_rcode">response_rcode</a></li>
+<li>➕ <a href="#response_answer">response_answer</a></li>
+<li>➕ <a href="#response_ns">response_ns</a></li>
+<li>➕ <a href="#response_extra">response_extra</a></li>
+<li>➕ <a href="#package_name_regex">package_name_regex</a></li>
+<li>➕ <a href="#query_client_subnet">query_client_subnet</a></li>
+<li>➕ <a href="#query_dnssec">query_dnssec</a></li>
+<li>⚠️ <a href="#ip_version">ip_version</a></li>
+<li>⚠️ <a href="#query_type">query_type</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0 میں تبدیلیاں">
+<ul>
+<li>➕ <a href="#interface_address">interface_address</a></li>
+<li>➕ <a href="#network_interface_address">network_interface_address</a></li>
+<li>➕ <a href="#default_interface_address">default_interface_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 میں تبدیلیاں">
+<ul>
+<li>➕ <a href="#ip_accept_any">ip_accept_any</a></li>
+<li>⏳ <a href="#outbound">outbound</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0 میں تبدیلیاں">
+<ul>
+<li>➕ <a href="#action">action</a></li>
+<li>⚠️ <a href="#server">server</a></li>
+<li>⚠️ <a href="#disable_cache">disable_cache</a></li>
+<li>⚠️ <a href="#rewrite_ttl">rewrite_ttl</a></li>
+<li>⚠️ <a href="#client_subnet">client_subnet</a></li>
+<li>➕ <a href="#network_type">network_type</a></li>
+<li>➕ <a href="#network_is_expensive">network_is_expensive</a></li>
+<li>➕ <a href="#network_is_constrained">network_is_constrained</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.10.0 میں تبدیلیاں">
+<ul>
+<li>⏳ <a href="#rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</a></li>
+<li>➕ <a href="#rule_set_ip_cidr_match_source">rule_set_ip_cidr_match_source</a></li>
+<li>➕ <a href="#rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</a></li>
+<li>➕ <a href="#process_path_regex">process_path_regex</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.9.0 میں تبدیلیاں">
+<ul>
+<li>➕ <a href="#geoip">geoip</a></li>
+<li>➕ <a href="#ip_cidr">ip_cidr</a></li>
+<li>➕ <a href="#ip_is_private">ip_is_private</a></li>
+<li>➕ <a href="#client_subnet">client_subnet</a></li>
+<li>➕ <a href="#rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0 میں تبدیلیاں">
+<ul>
+<li>➕ <a href="#rule_set">rule_set</a></li>
+<li>➕ <a href="#source_ip_is_private">source_ip_is_private</a></li>
+<li>⏳ <a href="#geoip">geoip</a></li>
+<li>⏳ <a href="#geosite">geosite</a></li>
+</ul>
+</aside>
+<h3 id="structure">ساخت</h3>
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;inbound&quot;: [
+          &quot;mixed-in&quot;
+        ],
+        &quot;ip_version&quot;: 6,
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;HTTPS&quot;,
+          32768
+        ],
+        &quot;query_client_subnet&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;query_dnssec&quot;: false,
+        &quot;network&quot;: &quot;tcp&quot;,
+        &quot;auth_user&quot;: [
+          &quot;usera&quot;,
+          &quot;userb&quot;
+        ],
+        &quot;protocol&quot;: [
+          &quot;tls&quot;,
+          &quot;http&quot;,
+          &quot;quic&quot;
+        ],
+        &quot;domain&quot;: [
+          &quot;test.com&quot;
+        ],
+        &quot;domain_suffix&quot;: [
+          &quot;.cn&quot;
+        ],
+        &quot;domain_keyword&quot;: [
+          &quot;test&quot;
+        ],
+        &quot;domain_regex&quot;: [
+          &quot;^stun\\..+&quot;
+        ],
+        &quot;source_ip_cidr&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;source_ip_is_private&quot;: false,
+        &quot;source_port&quot;: [
+          12345
+        ],
+        &quot;source_port_range&quot;: [
+          &quot;1000:2000&quot;,
+          &quot;:3000&quot;,
+          &quot;4000:&quot;
+        ],
+        &quot;port&quot;: [
+          80,
+          443
+        ],
+        &quot;port_range&quot;: [
+          &quot;1000:2000&quot;,
+          &quot;:3000&quot;,
+          &quot;4000:&quot;
+        ],
+        &quot;process_name&quot;: [
+          &quot;curl&quot;
+        ],
+        &quot;process_path&quot;: [
+          &quot;/usr/bin/curl&quot;
+        ],
+        &quot;process_path_regex&quot;: [
+          &quot;^/usr/bin/.+&quot;
+        ],
+        &quot;package_name&quot;: [
+          &quot;com.termux&quot;
+        ],
+        &quot;package_name_regex&quot;: [
+          &quot;^com\\.termux.*&quot;
+        ],
+        &quot;user&quot;: [
+          &quot;sekai&quot;
+        ],
+        &quot;user_id&quot;: [
+          1000
+        ],
+        &quot;clash_mode&quot;: &quot;direct&quot;,
+        &quot;network_type&quot;: [
+          &quot;wifi&quot;
+        ],
+        &quot;network_is_expensive&quot;: false,
+        &quot;network_is_constrained&quot;: false,
+        &quot;interface_address&quot;: {
+          &quot;en0&quot;: [
+            &quot;2000::/3&quot;
+          ]
+        },
+        &quot;network_interface_address&quot;: {
+          &quot;wifi&quot;: [
+            &quot;2000::/3&quot;
+          ]
+        },
+        &quot;default_interface_address&quot;: [
+          &quot;2000::/3&quot;
+        ],
+        &quot;source_mac_address&quot;: [
+          &quot;00:11:22:33:44:55&quot;
+        ],
+        &quot;source_hostname&quot;: [
+          &quot;my-device&quot;
+        ],
+        &quot;preferred_by&quot;: [
+          &quot;local&quot;,
+          &quot;ts-dns&quot;
+        ],
+        &quot;dns_server_address&quot;: {
+          &quot;local&quot;: [
+            &quot;192.168.1.1/32&quot;
+          ]
+        },
+        &quot;dns_search_domain&quot;: {
+          &quot;ts-dns&quot;: [
+            &quot;example.ts.net&quot;
+          ]
+        },
+        &quot;wifi_ssid&quot;: [
+          &quot;My WIFI&quot;
+        ],
+        &quot;wifi_bssid&quot;: [
+          &quot;00:00:00:00:00:00&quot;
+        ],
+        &quot;rule_set&quot;: [
+          &quot;geoip-cn&quot;,
+          &quot;geosite-cn&quot;
+        ],
+        &quot;rule_set_ip_cidr_match_source&quot;: false,
+        &quot;match_response&quot;: false,
+        &quot;ip_cidr&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;ip_is_private&quot;: false,
+        &quot;ip_accept_any&quot;: false,
+        &quot;response_rcode&quot;: &quot;&quot;,
+        &quot;response_answer&quot;: [],
+        &quot;response_ns&quot;: [],
+        &quot;response_extra&quot;: [],
+        &quot;invert&quot;: false,
+        &quot;outbound&quot;: [
+          &quot;direct&quot;
+        ],
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;,
+
+        // متروک
+
+        &quot;rule_set_ip_cidr_accept_empty&quot;: false,
+        &quot;rule_set_ipcidr_match_source&quot;: false,
+        &quot;geosite&quot;: [
+          &quot;cn&quot;
+        ],
+        &quot;source_geoip&quot;: [
+          &quot;private&quot;
+        ],
+        &quot;geoip&quot;: [
+          &quot;cn&quot;
+        ]
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;and&quot;,
+        &quot;rules&quot;: [],
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+
+</code></pre>
+<aside data-type="info" data-title="">
+<p>جب مواد میں صرف ایک آئٹم ہو تو آپ JSON Array [] ٹیگ کو نظر انداز کر سکتے ہیں</p>
+</aside>
+<h3 id="default-fields">ڈیفالٹ فیلڈز</h3>
+<aside data-type="info" data-title="">
+<p>ڈیفالٹ اصول درج ذیل میچنگ منطق استعمال کرتا ہے:<br />
+(<code>domain</code> || <code>domain_suffix</code> || <code>domain_keyword</code> || <code>domain_regex</code> || <code>geosite</code> || <code>ip_cidr</code> || <code>ip_is_private</code> || <code>ip_accept_any</code>) &amp;&amp;<br />
+(<code>port</code> || <code>port_range</code>) &amp;&amp;<br />
+(<code>source_geoip</code> || <code>source_ip_cidr</code> || <code>source_ip_is_private</code>) &amp;&amp;<br />
+(<code>source_port</code> || <code>source_port_range</code>) &amp;&amp;<br />
+<code>دیگر فیلڈز</code></p>
+<p>جب کسی رول سیٹ میں <code>invert</code> کے بغیر صرف ایک ڈیفالٹ اصول ہو، تو اوپر دی گئی منطق کے مطابق اس کی فیلڈز بیرونی اصول میں ضم سمجھی جاتی ہیں؛ بصورت دیگر، اسے <code>other field</code> کے طور پر میچ کیا جاتا ہے؛ مختلف رول سیٹس ہمیشہ OR معنی برقرار رکھتے ہیں۔</p>
+</aside>
+<h4 id="inbound">inbound</h4>
+<p><a href="/ur/docs/configuration/inbound/">ان باؤنڈ</a> کے ٹیگز۔</p>
+<h4 id="ip_version">ip_version</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 میں تبدیلیاں">
+<p>یہ فیلڈ اب اس وقت بھی لاگو ہوتی ہے جب DNS اصول کسی ایسے اندرونی ڈومین ریزولوشن سے میچ ہو
+جو کسی مخصوص DNS سرور کو ہدف نہیں بناتا، جیسے <code>server</code> سیٹ کیے بغیر
+<a href="/ur/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a> روٹ اصول ایکشن۔
+<a href="/ur/docs/migration/#ip_version-and-query_type-behavior-changes-in-dns-rules">مائیگریشن</a> دیکھیں۔</p>
+<p>یہ فیلڈ سیٹ کرنے سے اسی DNS کنفیگریشن میں یہ DNS اصول DNS اصولوں کی پرانی ایڈریس فلٹر فیلڈز،
+پرانے <code>strategy</code> DNS اصول ایکشن آپشن اور پرانے <code>rule_set_ip_cidr_accept_empty</code> DNS اصول آئٹم کے ساتھ
+غیر مطابقت پذیر ہو جاتا ہے۔ ایڈریس پر مبنی فلٹرنگ کے ساتھ ملانے کے لیے،
+<a href="/ur/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> ایکشن اور <a href="#match_response"><code>match_response</code></a> استعمال کریں۔</p>
+</aside>
+<p>4 (A DNS کوئری) یا 6 (AAAA DNS کوئری)۔</p>
+<p>خالی ہونے پر کوئی پابندی نہیں۔</p>
+<h4 id="query_type">query_type</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 میں تبدیلیاں">
+<p>یہ فیلڈ اب اس وقت بھی لاگو ہوتی ہے جب DNS اصول کسی ایسے اندرونی ڈومین ریزولوشن سے میچ ہو
+جو کسی مخصوص DNS سرور کو ہدف نہیں بناتا، جیسے <code>server</code> سیٹ کیے بغیر
+<a href="/ur/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a> روٹ اصول ایکشن۔
+<a href="/ur/docs/migration/#ip_version-and-query_type-behavior-changes-in-dns-rules">مائیگریشن</a> دیکھیں۔</p>
+<p>یہ فیلڈ سیٹ کرنے سے اسی DNS کنفیگریشن میں یہ DNS اصول DNS اصولوں کی پرانی ایڈریس فلٹر فیلڈز،
+پرانے <code>strategy</code> DNS اصول ایکشن آپشن اور پرانے <code>rule_set_ip_cidr_accept_empty</code> DNS اصول آئٹم کے ساتھ
+غیر مطابقت پذیر ہو جاتا ہے۔ ایڈریس پر مبنی فلٹرنگ کے ساتھ ملانے کے لیے،
+<a href="/ur/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> ایکشن اور <a href="#match_response"><code>match_response</code></a> استعمال کریں۔</p>
+</aside>
+<p>DNS کوئری کی قسم۔ ویلیوز عدد صحیح یا قسم کے نام کی اسٹرنگز ہو سکتی ہیں۔</p>
+<h4 id="query_client_subnet">query_client_subnet</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 سے"></aside>
+<p>کوئری میں <code>edns0-subnet</code> OPT اضافی ریکارڈ (EDNS Client Subnet) سے میچ کریں۔</p>
+<p>فہرست میں موجود پریفکس اس وقت میچ ہوتا ہے جب وہ موصول شدہ کلائنٹ سب نیٹ سے زیادہ مخصوص نہ ہو اور اس کا ایڈریس اپنے اندر رکھتا ہو۔</p>
+<p>اگر ویلیو پریفکس کے بجائے IP ایڈریس ہو، تو <code>/32</code> یا <code>/128</code> خودکار طور پر شامل کر دیا جائے گا۔</p>
+<h4 id="query_dnssec">query_dnssec</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 سے"></aside>
+<p>DNSSEC OK (<code>DO</code>) بٹ سیٹ والی کوئریز سے میچ کریں۔</p>
+<h4 id="network">network</h4>
+<p><code>tcp</code> یا <code>udp</code>۔</p>
+<h4 id="auth_user">auth_user</h4>
+<p>یوزرنیم، تفصیلات کے لیے ہر ان باؤنڈ دیکھیں۔</p>
+<h4 id="protocol">protocol</h4>
+<p>سنف کیا گیا پروٹوکول، تفصیلات کے لیے <a href="/ur/docs/configuration/route/sniff/">سنف</a> دیکھیں۔</p>
+<h4 id="domain">domain</h4>
+<p>مکمل ڈومین سے میچ کریں۔</p>
+<h4 id="domain_suffix">domain_suffix</h4>
+<p>ڈومین سفکس سے میچ کریں۔</p>
+<h4 id="domain_keyword">domain_keyword</h4>
+<p>کلیدی لفظ کے ذریعے ڈومین میچ کریں۔</p>
+<h4 id="domain_regex">domain_regex</h4>
+<p>ریگولر ایکسپریشن کے ذریعے ڈومین میچ کریں۔</p>
+<h4 id="geosite">geosite</h4>
+<aside data-type="error" data-title="sing-box 1.8.0 میں فرسودہ">
+<p>Geosite فرسودہ ہے اور sing-box 1.12.0 میں ہٹا دیا جائے گا، <a href="/ur/docs/migration/#migrate-geosite-to-rule-sets">مائیگریشن</a> دیکھیں۔</p>
+</aside>
+<p>geosite سے میچ کریں۔</p>
+<h4 id="source_geoip">source_geoip</h4>
+<aside data-type="error" data-title="sing-box 1.8.0 میں فرسودہ">
+<p>GeoIP فرسودہ ہے اور sing-box 1.12.0 میں ہٹا دیا جائے گا، <a href="/ur/docs/migration/#migrate-geoip-to-rule-sets">مائیگریشن</a> دیکھیں۔</p>
+</aside>
+<p>سورس geoip سے میچ کریں۔</p>
+<h4 id="source_ip_cidr">source_ip_cidr</h4>
+<p>سورس IP CIDR سے میچ کریں۔</p>
+<h4 id="source_ip_is_private">source_ip_is_private</h4>
+<p>غیر عوامی سورس IP سے میچ کریں۔</p>
+<h4 id="source_port">source_port</h4>
+<p>سورس پورٹ سے میچ کریں۔</p>
+<h4 id="source_port_range">source_port_range</h4>
+<p>سورس پورٹ رینج سے میچ کریں۔</p>
+<h4 id="port">port</h4>
+<p>پورٹ سے میچ کریں۔</p>
+<h4 id="port_range">port_range</h4>
+<p>پورٹ رینج سے میچ کریں۔</p>
+<h4 id="process_name">process_name</h4>
+<aside data-type="info" data-title="">
+<p>صرف Linux، Windows اور macOS پر معاونت یافتہ۔</p>
+</aside>
+<p>پراسیس کے نام سے میچ کریں۔</p>
+<h4 id="process_path">process_path</h4>
+<aside data-type="info" data-title="">
+<p>صرف Linux، Windows اور macOS پر معاونت یافتہ۔</p>
+</aside>
+<p>پراسیس پاتھ سے میچ کریں۔</p>
+<h4 id="process_path_regex">process_path_regex</h4>
+<aside data-type="info" data-title="">
+<p>صرف Linux، Windows اور macOS پر معاونت یافتہ۔</p>
+</aside>
+<p>ریگولر ایکسپریشن کے ذریعے پراسیس پاتھ میچ کریں۔</p>
+<h4 id="package_name">package_name</h4>
+<p>Android پیکیج نام سے میچ کریں۔</p>
+<h4 id="package_name_regex">package_name_regex</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 سے"></aside>
+<p>ریگولر ایکسپریشن کے ذریعے Android پیکیج نام میچ کریں۔</p>
+<h4 id="user">user</h4>
+<aside data-type="info" data-title="">
+<p>صرف Linux پر معاونت یافتہ۔</p>
+</aside>
+<p>یوزر نیم سے میچ کریں۔</p>
+<h4 id="user_id">user_id</h4>
+<aside data-type="info" data-title="">
+<p>صرف Linux پر معاونت یافتہ۔</p>
+</aside>
+<p>یوزر ID سے میچ کریں۔</p>
+<h4 id="clash_mode">clash_mode</h4>
+<p>Clash موڈ سے میچ کریں۔</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p>صرف Android اور Apple پلیٹ فارمز کے گرافیکل کلائنٹس میں معاونت یافتہ۔</p>
+</aside>
+<p>نیٹ ورک کی قسم سے میچ کریں۔</p>
+<p>دستیاب ویلیوز: <code>wifi</code>، <code>cellular</code>، <code>ethernet</code> اور <code>other</code>۔</p>
+<h4 id="network_is_expensive">network_is_expensive</h4>
+<aside data-type="info" data-title="">
+<p>صرف Android اور Apple پلیٹ فارمز کے گرافیکل کلائنٹس میں معاونت یافتہ۔</p>
+</aside>
+<p>میچ کریں اگر نیٹ ورک میٹرڈ (Android پر) یا مہنگا سمجھا جاتا ہو،
+جیسے سیلولر یا پرسنل ہاٹ اسپاٹ (Apple پلیٹ فارمز پر)۔</p>
+<h4 id="network_is_constrained">network_is_constrained</h4>
+<aside data-type="info" data-title="">
+<p>صرف Apple پلیٹ فارمز کے گرافیکل کلائنٹس میں معاونت یافتہ۔</p>
+</aside>
+<p>میچ کریں اگر نیٹ ورک لو ڈیٹا موڈ میں ہو۔</p>
+<h4 id="interface_address">interface_address</h4>
+<aside data-type="info" data-title="">
+<p>صرف Linux، Windows اور macOS پر معاونت یافتہ۔</p>
+</aside>
+<p>انٹرفیس ایڈریس سے میچ کریں۔</p>
+<h4 id="network_interface_address">network_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>صرف Android اور Apple پلیٹ فارمز کے گرافیکل کلائنٹس میں معاونت یافتہ۔</p>
+</aside>
+<p>نیٹ ورک انٹرفیس (ویلیوز <code>network_type</code> جیسی) کے ایڈریس سے میچ کرتا ہے۔</p>
+<h4 id="default_interface_address">default_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>صرف Linux، Windows اور macOS پر معاونت یافتہ۔</p>
+</aside>
+<p>ڈیفالٹ انٹرفیس ایڈریس سے میچ کریں۔</p>
+<h4 id="source_mac_address">source_mac_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 سے"></aside>
+<aside data-type="info" data-title="">
+<p>صرف Linux، macOS پر، یا Android اور macOS کے گرافیکل کلائنٹس میں معاونت یافتہ۔ سیٹ اپ کے لیے <a href="/ur/docs/configuration/shared/neighbor/">نیبر ریزولوشن</a> دیکھیں۔</p>
+</aside>
+<p>سورس ڈیوائس کے MAC ایڈریس سے میچ کریں۔</p>
+<h4 id="source_hostname">source_hostname</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 سے"></aside>
+<aside data-type="info" data-title="">
+<p>صرف Linux، macOS پر، یا Android اور macOS کے گرافیکل کلائنٹس میں معاونت یافتہ۔ سیٹ اپ کے لیے <a href="/ur/docs/configuration/shared/neighbor/">نیبر ریزولوشن</a> دیکھیں۔</p>
+</aside>
+<p>DHCP لیزز سے سورس ڈیوائس کے ہوسٹ نیم سے میچ کریں۔</p>
+<h4 id="preferred_by">preferred_by</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 سے"></aside>
+<p>مخصوص DNS سرورز کے ترجیحی ڈومینز سے میچ کریں۔</p>
+<table>
+<thead>
+<tr><th>قسم</th><th>میچ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>hosts</code></td><td>پہلے سے طے شدہ اندراجات اور hosts فائلوں کے اندراجات سے میچ کریں</td></tr>
+<tr><td><code>local</code></td><td>hosts اندراجات، نیبر ریزالوڈ ہوسٹس اور mDNS لوکل ڈومینز سے میچ کریں</td></tr>
+<tr><td><code>mdns</code></td><td>mDNS لوکل ڈومینز (<code>*.local.</code> اور IPv4/IPv6 link-local ریورس زونز) سے میچ کریں</td></tr>
+<tr><td><code>tailscale</code></td><td>MagicDNS ہوسٹس اور DNS روٹ سفکسز سے میچ کریں</td></tr>
+<tr><td><code>openvpn</code></td><td>VPN سرور کی جانب سے پش کیے گئے split DNS اور سرچ ڈومینز سے میچ کریں</td></tr>
+<tr><td><code>openconnect</code></td><td>VPN سرور کی جانب سے پش کیے گئے split DNS اور سرچ ڈومینز سے میچ کریں</td></tr>
+<tr><td><code>ikev2</code></td><td>VPN سرور کی جانب سے پش کیے گئے split DNS ڈومینز سے میچ کریں</td></tr>
+<tr><td><code>resolved</code></td><td>systemd-resolved لنکس کے split DNS اور سرچ ڈومینز سے میچ کریں</td></tr>
+</tbody>
+</table>
+<h4 id="dns_server_address">dns_server_address</h4>
+<aside data-type="info" data-title="sing-box 1.15.0 سے"></aside>
+<p>مخصوص DNS سرورز کے سرور ایڈریسز سے میچ کریں۔</p>
+<table>
+<thead>
+<tr><th>قسم</th><th>میچ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>local</code></td><td>سسٹم DNS سرورز سے میچ کریں</td></tr>
+<tr><td><code>dhcp</code></td><td>DHCP سے حاصل شدہ DNS سرورز سے میچ کریں</td></tr>
+<tr><td><code>resolved</code></td><td>systemd-resolved لنکس کے DNS سرورز سے میچ کریں</td></tr>
+<tr><td><code>tailscale</code></td><td>tailnet کے DNS ریزالورز سے میچ کریں</td></tr>
+<tr><td><code>openvpn</code></td><td>VPN سرور کی جانب سے پش کیے گئے DNS سرورز سے میچ کریں</td></tr>
+<tr><td><code>openconnect</code></td><td>VPN سرور کی جانب سے پش کیے گئے DNS سرورز سے میچ کریں</td></tr>
+<tr><td><code>ikev2</code></td><td>VPN سرور کی جانب سے پش کیے گئے DNS سرورز سے میچ کریں</td></tr>
+</tbody>
+</table>
+<h4 id="dns_search_domain">dns_search_domain</h4>
+<aside data-type="info" data-title="sing-box 1.15.0 سے"></aside>
+<p>مخصوص DNS سرورز کے سرچ ڈومینز سے میچ کریں۔</p>
+<table>
+<thead>
+<tr><th>قسم</th><th>میچ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>local</code></td><td>سسٹم سرچ ڈومینز سے میچ کریں</td></tr>
+<tr><td><code>dhcp</code></td><td>DHCP سے حاصل شدہ سرچ ڈومینز سے میچ کریں</td></tr>
+<tr><td><code>resolved</code></td><td>systemd-resolved لنکس کے سرچ ڈومینز سے میچ کریں</td></tr>
+<tr><td><code>tailscale</code></td><td>tailnet کے سرچ ڈومینز سے میچ کریں</td></tr>
+<tr><td><code>openvpn</code></td><td>VPN سرور کی جانب سے پش کیے گئے سرچ ڈومینز سے میچ کریں</td></tr>
+<tr><td><code>openconnect</code></td><td>VPN سرور کی جانب سے پش کیے گئے سرچ ڈومینز سے میچ کریں</td></tr>
+<tr><td><code>ikev2</code></td><td>VPN سرور کی جانب سے پش کیے گئے split DNS ڈومینز سے میچ کریں</td></tr>
+</tbody>
+</table>
+<h4 id="wifi_ssid">wifi_ssid</h4>
+<aside data-type="info" data-title="">
+<p>صرف Android اور Apple پلیٹ فارمز کے گرافیکل کلائنٹس میں، یا Linux پر معاونت یافتہ۔</p>
+</aside>
+<p>WiFi SSID سے میچ کریں۔</p>
+<h4 id="wifi_bssid">wifi_bssid</h4>
+<aside data-type="info" data-title="">
+<p>صرف Android اور Apple پلیٹ فارمز کے گرافیکل کلائنٹس میں، یا Linux پر معاونت یافتہ۔</p>
+</aside>
+<p>WiFi BSSID سے میچ کریں۔</p>
+<h4 id="rule_set">rule_set</h4>
+<p><a href="/ur/docs/configuration/route/#rule_set">رول سیٹ</a> سے میچ کریں۔</p>
+<h4 id="rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 میں فرسودہ">
+<p><code>rule_set_ipcidr_match_source</code> کا نام بدل کر <code>rule_set_ip_cidr_match_source</code> کر دیا گیا ہے اور اسے sing-box 1.11.0 میں ہٹا دیا جائے گا۔</p>
+</aside>
+<p>رول سیٹس میں <code>ip_cidr</code> اصول آئٹمز کو سورس IP سے میچ کروائیں۔</p>
+<h4 id="rule_set_ip_cidr_match_source">rule_set_ip_cidr_match_source</h4>
+<p>رول سیٹس میں <code>ip_cidr</code> اصول آئٹمز کو سورس IP سے میچ کروائیں۔</p>
+<h4 id="match_response">match_response</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 سے"></aside>
+<p>جواب پر مبنی میچنگ فعال کریں۔ فعال ہونے پر، یہ اصول صرف اصل کوئری سے میچ کرنے کے بجائے
+جانچے گئے جواب سے میچ کرتا ہے (جو پچھلے <a href="/ur/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> ایکشن سے سیٹ ہوتا ہے)۔</p>
+<p><code>true</code> یا کسی <code>evaluate</code> ایکشن کا <code>tag</code>: <code>true</code> بغیر <code>tag</code> والے تازہ ترین <code>evaluate</code> ایکشن کے
+جواب سے میچ کرتا ہے؛ ٹیگ دینے پر اس ٹیگ والے <code>evaluate</code> ایکشن کے جواب سے میچ ہوتا ہے۔</p>
+<p>جانچا گیا جواب بعد کے <a href="/ur/docs/configuration/dns/rule_action/#respond"><code>respond</code></a> ایکشن کے ذریعے براہ راست واپس بھی کیا جا سکتا ہے؛
+<code>match_response</code> ٹیگ والے اصول میں، <code>respond</code> ٹیگ شدہ جواب واپس کرتا ہے۔</p>
+<p>جواب میچ فیلڈز (<code>response_rcode</code>، <code>response_answer</code>، <code>response_ns</code>، <code>response_extra</code>) کے لیے لازمی۔
+<code>evaluate</code> یا جواب میچ فیلڈز کے ساتھ استعمال ہونے پر <code>ip_cidr</code>، <code>ip_is_private</code> اور <code>ip_accept_any</code> کے لیے بھی لازمی۔</p>
+<h4 id="ip_accept_any">ip_accept_any</h4>
+<p>میچ کریں جب DNS کوئری کے جواب میں کم از کم ایک ایڈریس ہو۔</p>
+<h4 id="invert">invert</h4>
+<p>میچ کا نتیجہ الٹ دیں۔</p>
+<h4 id="outbound">outbound</h4>
+<aside data-type="error" data-title="sing-box 1.12.0 میں فرسودہ">
+<p><code>outbound</code> اصول آئٹمز فرسودہ ہیں اور sing-box 1.14.0 میں ہٹا دیے جائیں گے، <a href="/ur/docs/migration/#migrate-outbound-dns-rule-items-to-domain-resolver">مائیگریشن</a> دیکھیں۔</p>
+</aside>
+<p>آؤٹ باؤنڈ سے میچ کریں۔</p>
+<p>کسی بھی آؤٹ باؤنڈ سے میچ کرنے کے لیے ویلیو کے طور پر <code>any</code> استعمال کیا جا سکتا ہے۔</p>
+<h4 id="action">action</h4>
+<p><strong>لازمی</strong></p>
+<p>تفصیلات کے لیے <a href="/ur/docs/configuration/dns/rule_action/">DNS اصول ایکشنز</a> دیکھیں۔</p>
+<h4 id="server">server</h4>
+<aside data-type="error" data-title="sing-box 1.11.0 میں فرسودہ">
+<p><a href="/ur/docs/configuration/dns/rule_action/#route">DNS اصول ایکشن</a> میں منتقل کر دیا گیا۔</p>
+</aside>
+<h4 id="disable_cache">disable_cache</h4>
+<aside data-type="error" data-title="sing-box 1.11.0 میں فرسودہ">
+<p><a href="/ur/docs/configuration/dns/rule_action/#route">DNS اصول ایکشن</a> میں منتقل کر دیا گیا۔</p>
+</aside>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<aside data-type="error" data-title="sing-box 1.11.0 میں فرسودہ">
+<p><a href="/ur/docs/configuration/dns/rule_action/#route">DNS اصول ایکشن</a> میں منتقل کر دیا گیا۔</p>
+</aside>
+<h4 id="client_subnet">client_subnet</h4>
+<aside data-type="error" data-title="sing-box 1.11.0 میں فرسودہ">
+<p><a href="/ur/docs/configuration/dns/rule_action/#route">DNS اصول ایکشن</a> میں منتقل کر دیا گیا۔</p>
+</aside>
+<h3 id="legacy-address-filter-fields">پرانی ایڈریس فلٹر فیلڈز</h3>
+<aside data-type="error" data-title="sing-box 1.14.0 میں فرسودہ">
+<p>پرانی ایڈریس فلٹر فیلڈز فرسودہ ہیں اور sing-box 1.16.0 میں ہٹا دی جائیں گی،
+<a href="/ur/docs/migration/#migrate-address-filter-fields-to-response-matching">مائیگریشن</a> دیکھیں۔</p>
+</aside>
+<p>صرف ایڈریس درخواستوں (A/AAAA/HTTPS) پر لاگو ہوتی ہیں۔ جب کوئری کے نتائج ایڈریس فلٹرنگ اصول آئٹمز سے میچ نہ ہوں، تو موجودہ اصول کو چھوڑ دیا جائے گا۔</p>
+<aside data-type="info" data-title="">
+<p>شامل رول سیٹس کے <code>ip_cidr</code> آئٹمز بھی ایڈریس فلٹرنگ فیلڈ کے طور پر لاگو ہوتے ہیں۔</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>نتائج کیش کرنے کے لیے <code>experimental.cache_file.store_rdrc</code> فعال کریں۔</p>
+</aside>
+<h4 id="geoip">geoip</h4>
+<aside data-type="error" data-title="sing-box 1.12.0 میں ہٹا دیا گیا">
+<p>GeoIP sing-box 1.8.0 میں فرسودہ ہوا اور sing-box 1.12.0 میں ہٹا دیا گیا، <a href="/ur/docs/migration/#migrate-geoip-to-rule-sets">مائیگریشن</a> دیکھیں۔</p>
+</aside>
+<p>کوئری کے جواب کے ساتھ GeoIP میچ کریں۔</p>
+<h4 id="ip_cidr">ip_cidr</h4>
+<p>کوئری کے جواب کے ساتھ IP CIDR میچ کریں۔</p>
+<p>پرانی ایڈریس فلٹر فیلڈ کے طور پر فرسودہ۔ اس کے بجائے <code>match_response</code> کے ساتھ استعمال کریں،
+<a href="/ur/docs/migration/#migrate-address-filter-fields-to-response-matching">مائیگریشن</a> دیکھیں۔</p>
+<h4 id="ip_is_private">ip_is_private</h4>
+<p>کوئری کے جواب کے ساتھ پرائیویٹ IP میچ کریں۔</p>
+<p>پرانی ایڈریس فلٹر فیلڈ کے طور پر فرسودہ۔ اس کے بجائے <code>match_response</code> کے ساتھ استعمال کریں،
+<a href="/ur/docs/migration/#migrate-address-filter-fields-to-response-matching">مائیگریشن</a> دیکھیں۔</p>
+<h4 id="rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</h4>
+<aside data-type="error" data-title="sing-box 1.14.0 میں فرسودہ">
+<p><code>rule_set_ip_cidr_accept_empty</code> فرسودہ ہے اور sing-box 1.16.0 میں ہٹا دیا جائے گا،
+<a href="/ur/docs/migration/#migrate-address-filter-fields-to-response-matching">مائیگریشن</a> دیکھیں۔</p>
+</aside>
+<p>رول سیٹس کے <code>ip_cidr</code> اصولوں کو خالی کوئری جواب قبول کروائیں۔</p>
+<h3 id="response-match-fields">جواب میچ فیلڈز</h3>
+<aside data-type="info" data-title="sing-box 1.14.0 سے"></aside>
+<p>جانچے گئے جواب کے لیے میچ فیلڈز۔ ان کے لیے <code>match_response</code> کو <code>true</code> پر سیٹ کرنا
+اور جواب بھرنے کے لیے <a href="/ur/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> ایکشن والا پچھلا اصول درکار ہے۔</p>
+<p>وہ جانچا گیا جواب بعد کے <a href="/ur/docs/configuration/dns/rule_action/#respond"><code>respond</code></a> ایکشن کے ذریعے براہ راست واپس بھی کیا جا سکتا ہے۔</p>
+<h4 id="response_rcode">response_rcode</h4>
+<p>DNS جواب کوڈ سے میچ کریں۔</p>
+<p>قابل قبول ویلیوز <a href="/ur/docs/configuration/dns/rule_action/#rcode">پہلے سے طے شدہ ایکشن rcode</a> جیسی ہی ہیں۔</p>
+<h4 id="response_answer">response_answer</h4>
+<p>DNS answer ریکارڈز سے میچ کریں۔</p>
+<p>ریکارڈ کا فارمیٹ <a href="/ur/docs/configuration/dns/rule_action/#answer">پہلے سے طے شدہ ایکشن answer</a> جیسا ہی ہے۔</p>
+<h4 id="response_ns">response_ns</h4>
+<p>DNS نیم سرور ریکارڈز سے میچ کریں۔</p>
+<p>ریکارڈ کا فارمیٹ <a href="/ur/docs/configuration/dns/rule_action/#ns">پہلے سے طے شدہ ایکشن ns</a> جیسا ہی ہے۔</p>
+<h4 id="response_extra">response_extra</h4>
+<p>DNS extra ریکارڈز سے میچ کریں۔</p>
+<p>ریکارڈ کا فارمیٹ <a href="/ur/docs/configuration/dns/rule_action/#extra">پہلے سے طے شدہ ایکشن extra</a> جیسا ہی ہے۔</p>
+<h3 id="logical-fields">منطقی فیلڈز</h3>
+<h4 id="type">type</h4>
+<p><code>logical</code></p>
+<h4 id="mode">mode</h4>
+<p><code>and</code> یا <code>or</code></p>
+<h4 id="rules">rules</h4>
+<p>شامل اصول۔</p>
+14:["$","$L23",null,{"lang":"ur","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"DNS اصول","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"DNS اصول · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ur/docs/configuration/dns/rule/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

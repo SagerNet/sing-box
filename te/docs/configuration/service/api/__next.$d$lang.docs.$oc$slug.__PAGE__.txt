@@ -1,0 +1,105 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1563,<aside data-type="info" data-title="sing-box 1.14.0 నుండి"></aside>
+<p>sing-box API సేవ అనేది నడుస్తున్న sing-box ఇన్‌స్టాన్స్‌ను పరిశీలించడానికి మరియు నియంత్రించడానికి ఒక gRPC సర్వర్.</p>
+<p>దీనిని iOS, macOS మరియు Android కోసం <a href="/te/docs/clients/">sing-box గ్రాఫికల్ క్లయింట్‌లు</a> (రిమోట్ కంట్రోల్ ఫీచర్ ద్వారా) లేదా <a href="https://github.com/SagerNet/sing-box-dashboard">sing-box డ్యాష్‌బోర్డ్</a> ద్వారా యాక్సెస్ చేయవచ్చు.</p>
+<p>సర్వర్ <a href="https://github.com/grpc/grpc/blob/master/doc/PROTOCOL-WEB.md">gRPC-Web</a> అభ్యర్థనలను కూడా అంగీకరిస్తుంది.</p>
+<h3 id="structure">నిర్మాణం</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;api&quot;,
+  
+  ... // లిజెన్ ఫీల్డ్‌లు
+  
+  &quot;secret&quot;: &quot;&quot;,
+  &quot;access_control_allow_origin&quot;: [],
+  &quot;access_control_allow_private_network&quot;: false,
+  &quot;dashboard&quot;: {
+    &quot;enabled&quot;: true,
+    &quot;path&quot;: &quot;&quot;,
+    &quot;download_url&quot;: &quot;&quot;,
+    &quot;http_client&quot;: &quot;&quot;, // లేదా {}
+    &quot;update_interval&quot;: &quot;&quot;
+  },
+  &quot;tls&quot;: {}
+}
+</code></pre>
+<h3 id="listen-fields">లిజెన్ ఫీల్డ్‌లు</h3>
+<p>వివరాల కోసం <a href="/te/docs/configuration/shared/listen/">లిజెన్ ఫీల్డ్‌లు</a> చూడండి.</p>
+<h3 id="fields">ఫీల్డ్‌లు</h3>
+<h4 id="secret">secret</h4>
+<p>API కోసం సీక్రెట్.</p>
+<p>క్లయింట్‌లు ప్రామాణిక <code>authorization: Bearer &lt;secret&gt;</code> gRPC మెటాడేటా హెడర్‌తో ప్రామాణీకరిస్తాయి.</p>
+<p>ఖాళీగా ఉంటే, ప్రామాణీకరణ నిలిపివేయబడుతుంది.</p>
+<h4 id="access_control_allow_origin">access_control_allow_origin</h4>
+<p>CORS అనుమతించబడిన ఆరిజిన్‌లు; ఖాళీగా ఉంటే <code>*</code> ఉపయోగించబడుతుంది.</p>
+<h4 id="access_control_allow_private_network">access_control_allow_private_network</h4>
+<p>ప్రైవేట్ నెట్‌వర్క్ నుండి యాక్సెస్ అనుమతించండి.</p>
+<h4 id="dashboard">dashboard</h4>
+<p>API లిజనర్‌లో <code>/dashboard/</code> వద్ద డౌన్‌లోడ్ చేయబడి మరియు అందించబడిన వెబ్ డ్యాష్‌బోర్డ్; ఇతర బ్రౌజర్ అభ్యర్థనలు దీనికి రీడైరెక్ట్ చేయబడతాయి.</p>
+<aside data-type="info" data-title="">
+<p>ఈ ఆబ్జెక్ట్‌ను బూలియన్ విలువతో (<code>{ &quot;enabled&quot;: &lt;bool&gt; }</code> కు సమానం) లేదా స్ట్రింగ్ మార్గంతో (<code>{ &quot;enabled&quot;: true, &quot;path&quot;: &quot;&lt;string&gt;&quot; }</code> కు సమానం) భర్తీ చేయవచ్చు.</p>
+</aside>
+<h5 id="enabled">enabled</h5>
+<p>డ్యాష్‌బోర్డ్‌ను ప్రారంభించండి.</p>
+<h5 id="path">path</h5>
+<p>డ్యాష్‌బోర్డ్ ఫైల్‌లు నిల్వ చేయబడే డైరెక్టరీ.</p>
+<p>డిఫాల్ట్‌గా వర్కింగ్ డైరెక్టరీలోని <code>dashboard</code> ఉపయోగించబడుతుంది.</p>
+<p>డైరెక్టరీలో sing-box డౌన్‌లోడ్ చేయని ఫైల్‌లు ఉంటే, అవి ఉన్నవి ఉన్నట్లుగా అందించబడతాయి.</p>
+<h5 id="download_url">download_url</h5>
+<p>డ్యాష్‌బోర్డ్ ఆర్కైవ్ (zip) యొక్క డౌన్‌లోడ్ URL.</p>
+<p>డిఫాల్ట్‌గా <code>https://github.com/SagerNet/sing-box-dashboard/archive/refs/heads/gh-pages.zip</code> ఉపయోగించబడుతుంది.</p>
+<h5 id="http_client">http_client</h5>
+<p>డ్యాష్‌బోర్డ్‌ను డౌన్‌లోడ్ చేయడానికి ఉపయోగించే HTTP క్లయింట్.</p>
+<p>వివరాల కోసం <a href="/te/docs/configuration/shared/http-client/">HTTP క్లయింట్ ఫీల్డ్‌లు</a> చూడండి.</p>
+<h5 id="update_interval">update_interval</h5>
+<p>డ్యాష్‌బోర్డ్ యొక్క నవీకరణ వ్యవధి.</p>
+<p>డిఫాల్ట్‌గా <code>1d</code> ఉపయోగించబడుతుంది.</p>
+<h4 id="tls">tls</h4>
+<p>TLS కాన్ఫిగరేషన్, <a href="/te/docs/configuration/shared/tls/#inbound">TLS</a> చూడండి.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"te","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"sing-box API","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/service/api","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"te","slug":["configuration","service","api"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"te","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"te","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"sing-box API · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/te/docs/configuration/service/api/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

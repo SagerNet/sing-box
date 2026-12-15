@@ -1,0 +1,440 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-client","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"th","slug":["configuration","endpoint","openvpn-client"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"th","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","th","docs","configuration","endpoint","openvpn-client",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"th","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:Ta4e1,<aside data-type="info" data-title="ตั้งแต่ sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="การเปลี่ยนแปลงใน sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<h2 id="structure">โครงสร้าง</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-client&quot;,
+  &quot;tag&quot;: &quot;ovpn-client&quot;,
+
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1194,
+  &quot;servers&quot;: [
+    {
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 1194,
+      &quot;network&quot;: &quot;udp&quot;
+    }
+  ],
+  &quot;remote_random&quot;: false,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_retry&quot;: &quot;none&quot;,
+  &quot;static_challenge&quot;: &quot;&quot;,
+  &quot;static_challenge_echo&quot;: false,
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;server_name_type&quot;: &quot;name&quot;,
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;fragment&quot;: 0,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;compression&quot;: &quot;&quot;,
+  &quot;compression_lzo&quot;: &quot;&quot;,
+  &quot;allow_compression&quot;: &quot;no&quot;,
+  &quot;route_no_pull&quot;: false,
+  &quot;pull_filters&quot;: [
+    {
+      &quot;action&quot;: &quot;ignore&quot;,
+      &quot;text&quot;: &quot;route &quot;
+    }
+  ],
+  &quot;routes&quot;: [],
+  &quot;route_gateway&quot;: &quot;&quot;,
+  &quot;route_metric&quot;: 0,
+  &quot;redirect_gateway&quot;: false,
+  &quot;redirect_gateway_flags&quot;: [],
+  &quot;redirect_private&quot;: false,
+  &quot;block_ipv6&quot;: false,
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;ping_restart_disabled&quot;: false,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;tls_timeout&quot;: &quot;&quot;,
+  &quot;handshake_window&quot;: &quot;&quot;,
+  &quot;explicit_exit_notify&quot;: 0,
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;on_demand&quot;: false,
+
+  ... // ฟิลด์ UDP NAT
+
+  ... // ฟิลด์ Dial
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>หากมีเพียงรายการเดียว สามารถละวงเล็บเหลี่ยม <code>[]</code> ของอาร์เรย์ JSON ได้</p>
+</aside>
+<h2 id="fields">ฟิลด์</h2>
+<h3 id="mode">mode</h3>
+<p>โหมดเซสชันของ OpenVPN เลือกได้หนึ่งค่าจาก <code>tls</code> หรือ <code>static_key</code></p>
+<p>ค่าเริ่มต้นคือ <code>tls</code></p>
+<p><code>static_key</code> เป็นโหมด OpenVPN ที่เลิกใช้แล้วซึ่งไม่มีช่องทางควบคุม TLS หรือ forward secrecy</p>
+<h3 id="server">server</h3>
+<p>ที่อยู่เซิร์ฟเวอร์ OpenVPN</p>
+<p>จำเป็นต้องระบุอย่างใดอย่างหนึ่งระหว่าง <code>server</code> หรือ <code>servers</code></p>
+<p>ขัดแย้งกับ <code>servers</code></p>
+<h3 id="server_port">server_port</h3>
+<p>พอร์ตเซิร์ฟเวอร์ OpenVPN</p>
+<p>จำเป็นเมื่อตั้งค่า <code>server</code></p>
+<h3 id="servers">servers</h3>
+<p>รายการเซิร์ฟเวอร์ OpenVPN</p>
+<p>ไคลเอนต์จะลองเชื่อมต่อเซิร์ฟเวอร์ตามลำดับและเปลี่ยนไปยังเซิร์ฟเวอร์ถัดไปเมื่อการเชื่อมต่อล้มเหลว</p>
+<p>จำเป็นต้องระบุอย่างใดอย่างหนึ่งระหว่าง <code>server</code> หรือ <code>servers</code></p>
+<p>ขัดแย้งกับ <code>server</code></p>
+<h3 id="serversserver">servers.server</h3>
+<p><strong>จำเป็น</strong></p>
+<p>ที่อยู่เซิร์ฟเวอร์ OpenVPN</p>
+<h3 id="serversserver_port">servers.server_port</h3>
+<p><strong>จำเป็น</strong></p>
+<p>พอร์ตเซิร์ฟเวอร์ OpenVPN</p>
+<h3 id="serversnetwork">servers.network</h3>
+<p>เครือข่ายการขนส่ง OpenVPN สำหรับเซิร์ฟเวอร์นี้ เลือกได้หนึ่งค่าจาก <code>udp</code> หรือ <code>tcp</code></p>
+<p>ค่าเริ่มต้นจะใช้ <code>network</code> ระดับบนสุด</p>
+<h3 id="remote_random">remote_random</h3>
+<p>สุ่มลำดับของ <code>servers</code> ก่อนเชื่อมต่อ</p>
+<p>ปิดใช้งานเป็นค่าเริ่มต้น</p>
+<h3 id="network">network</h3>
+<p>เครือข่ายการขนส่ง OpenVPN เริ่มต้น เลือกได้หนึ่งค่าจาก <code>udp</code> หรือ <code>tcp</code></p>
+<p>ค่าเริ่มต้นคือ <code>udp</code></p>
+<p>ค่านี้ใช้กับ <code>server</code> และรายการใน <code>servers</code> ที่ไม่ได้กำหนด <code>network</code> ของตัวเอง</p>
+<h3 id="address">address</h3>
+<p>คำนำหน้าอุโมงค์ IPv4 และ IPv6 ท้องถิ่น</p>
+<p>จำเป็นต้องมีอย่างน้อยหนึ่งที่อยู่ในโหมด <code>static_key</code> ในโหมด TLS ที่อยู่เหล่านี้เป็นทางเลือกและสามารถถูกแทนที่ด้วยที่อยู่ที่ดึงมาจากเซิร์ฟเวอร์ได้</p>
+<h3 id="peer_address">peer_address</h3>
+<p>ที่อยู่เพียร์ของอุโมงค์ IPv4 และเกตเวย์ VPN</p>
+<p>จำเป็นเมื่อกำหนดค่า <code>address</code> แบบ IPv4 ในโหมด <code>static_key</code></p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>ที่อยู่เพียร์ของอุโมงค์ IPv6 และเกตเวย์ VPN</p>
+<p>จำเป็นเมื่อกำหนดค่า <code>address</code> แบบ IPv6 ในโหมด <code>static_key</code></p>
+<h3 id="topology">topology</h3>
+<p>โทโพโลยีของอุโมงค์ เลือกได้หนึ่งค่าจาก <code>net30</code>, <code>p2p</code> หรือ <code>subnet</code></p>
+<p>ในโหมด TLS หากเว้นว่างจะใช้โทโพโลยีที่ดึงมาจากเซิร์ฟเวอร์</p>
+<h3 id="username">username</h3>
+<p>ชื่อผู้ใช้สำหรับการยืนยันตัวตนด้วยชื่อผู้ใช้/รหัสผ่านของ OpenVPN</p>
+<p>ใช้ได้เฉพาะในโหมด TLS</p>
+<h3 id="password">password</h3>
+<p>รหัสผ่านสำหรับการยืนยันตัวตนด้วยชื่อผู้ใช้/รหัสผ่านของ OpenVPN</p>
+<h3 id="auth_retry">auth_retry</h3>
+<p>พฤติกรรมหลังจากการยืนยันตัวตนด้วยชื่อผู้ใช้/รหัสผ่านล้มเหลว เลือกได้หนึ่งค่าจาก <code>none</code>, <code>nointeract</code> หรือ <code>interact</code></p>
+<p>ค่าเริ่มต้นคือ <code>none</code> ซึ่งถือว่าความล้มเหลวในการยืนยันตัวตนแบบถาวรเป็นจุดสิ้นสุด</p>
+<p><code>nointeract</code> และ <code>interact</code> อนุญาตให้ลองยืนยันตัวตนซ้ำได้</p>
+<h3 id="static_challenge">static_challenge</h3>
+<p>ข้อความคำถามคงที่ที่แสดงเมื่อขอการตอบกลับการยืนยันตัวตน</p>
+<h3 id="static_challenge_echo">static_challenge_echo</h3>
+<p>แสดงการตอบกลับคำถามคงที่เป็นข้อความธรรมดา</p>
+<h3 id="static_key">static_key</h3>
+<p>เนื้อหาคีย์คงที่ของ OpenVPN</p>
+<p>จำเป็นในโหมด <code>static_key</code></p>
+<p>ขัดแย้งกับ <code>static_key_path</code></p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>เส้นทางคีย์คงที่ของ OpenVPN</p>
+<p>จำเป็นในโหมด <code>static_key</code> เมื่อไม่ได้ตั้งค่า <code>static_key</code></p>
+<p>ขัดแย้งกับ <code>static_key</code></p>
+<h3 id="key_direction">key_direction</h3>
+<p>ทิศทางของคีย์คงที่ เลือกได้หนึ่งค่าจาก <code>server</code> หรือ <code>client</code></p>
+<p>หากเว้นว่างจะใช้คีย์แบบสองทิศทาง ใช้ได้เฉพาะในโหมด <code>static_key</code></p>
+<h3 id="tls">tls</h3>
+<p>จำเป็นในโหมด TLS</p>
+<p>การกำหนดค่า TLS ของช่องทางควบคุม OpenVPN</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>ชื่อใบรับรองเซิร์ฟเวอร์ที่คาดหวัง</p>
+<p>หากเว้นว่างจะปิดใช้งานการตรวจสอบชื่อใบรับรอง</p>
+<h3 id="tlsserver_name_type">tls.server_name_type</h3>
+<p>ฟิลด์ของใบรับรองที่จับคู่กับ <code>tls.server_name</code> เลือกได้หนึ่งค่าจาก <code>subject</code>, <code>name</code> หรือ <code>name-prefix</code></p>
+<p>ค่าเริ่มต้นคือ <code>name</code> เมื่อตั้งค่า <code>tls.server_name</code></p>
+<p><code>subject</code> จับคู่ subject ของใบรับรองทั้งหมด <code>name</code> จับคู่ common name แบบตรงทุกอักขระ และ <code>name-prefix</code> จับคู่คำนำหน้าของ common name</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>เนื้อหาใบรับรอง CA ที่เชื่อถือได้</p>
+<p>จำเป็นต้องระบุอย่างใดอย่างหนึ่งจาก <code>tls.certificate</code>, <code>tls.certificate_path</code> หรือ <code>tls.peer_fingerprint</code></p>
+<p>ขัดแย้งกับ <code>tls.certificate_path</code></p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>เส้นทางใบรับรอง CA ที่เชื่อถือได้</p>
+<p>จำเป็นต้องระบุอย่างใดอย่างหนึ่งจาก <code>tls.certificate</code>, <code>tls.certificate_path</code> หรือ <code>tls.peer_fingerprint</code></p>
+<p>ขัดแย้งกับ <code>tls.certificate</code></p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>เนื้อหาใบรับรองไคลเอนต์</p>
+<p>ขัดแย้งกับ <code>tls.client_certificate_path</code></p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>เส้นทางใบรับรองไคลเอนต์</p>
+<p>ขัดแย้งกับ <code>tls.client_certificate</code></p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>เนื้อหาคีย์ส่วนตัวของไคลเอนต์</p>
+<p>ขัดแย้งกับ <code>tls.client_key_path</code></p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>เส้นทางคีย์ส่วนตัวของไคลเอนต์</p>
+<p>ขัดแย้งกับ <code>tls.client_key</code></p>
+<p>ใบรับรองไคลเอนต์และคีย์ต้องตั้งค่าทั้งคู่หรือเว้นว่างทั้งคู่</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>ลายนิ้วมือ SHA-256 ที่อนุญาตของใบรับรองระดับใบ (leaf certificate) ของเซิร์ฟเวอร์</p>
+<p>ลายนิ้วมือแต่ละรายการต้องเป็นอักขระเลขฐานสิบหกตัวพิมพ์เล็ก 64 ตัวโดยไม่มีตัวคั่น</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>เส้นทางไปยังรายการเพิกถอนใบรับรอง (CRL) แบบ PEM หรือ DER ที่ใช้ปฏิเสธใบรับรองเซิร์ฟเวอร์ที่ถูกเพิกถอน</p>
+<p>ปิดใช้งานเป็นค่าเริ่มต้น</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>มาสก์การใช้งานคีย์ (key usage) ของใบรับรองเซิร์ฟเวอร์ที่จำเป็น โดยเขียนเป็นค่าเลขฐานสิบหกในรูปแบบ <code>remote-cert-ku</code> ของ OpenVPN</p>
+<p>ใบรับรองต้องมีบิตครบทั้งหมดจากอย่างน้อยหนึ่งมาสก์ที่กำหนดค่าไว้</p>
+<p>ปิดใช้งานเป็นค่าเริ่มต้น</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>การใช้งานคีย์แบบขยาย (extended key usage) ของใบรับรองเซิร์ฟเวอร์ที่จำเป็น</p>
+<p>รองรับชื่อของ OpenSSL ตัวระบุอ็อบเจกต์ (OID) และชื่อแฝง <code>server</code> และ <code>client</code></p>
+<p>เมื่อตั้งค่าไว้ ฟิลด์นี้จะแทนที่การตรวจสอบ <code>tls.remote_certificate_tls</code> เริ่มต้น</p>
+<p>ขัดแย้งกับ <code>tls.remote_certificate_tls</code> ที่กำหนดค่าไว้โดยตรง</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>การตรวจสอบวัตถุประสงค์ของใบรับรองเพียร์ เลือกได้หนึ่งค่าจาก <code>server</code>, <code>client</code> หรือ <code>none</code></p>
+<p>ค่าเริ่มต้นคือ <code>server</code></p>
+<p><code>none</code> จะปิดใช้งานการตรวจสอบวัตถุประสงค์ของใบรับรอง</p>
+<p>ขัดแย้งกับ <code>tls.remote_certificate_eku</code></p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>โปรไฟล์ใบรับรอง เลือกได้หนึ่งค่าจาก <code>insecure</code>, <code>legacy</code>, <code>preferred</code> หรือ <code>suiteb</code></p>
+<p>ค่าเริ่มต้นคือ <code>legacy</code></p>
+<p><code>insecure</code> ยอมรับห่วงโซ่ใบรับรองที่ลงนามด้วย MD5 และ SHA-1 รวมถึงคีย์รุ่นเก่าขนาดเล็กกว่าเพื่อความเข้ากันได้กับเพียร์ที่ไม่สามารถเปลี่ยนแปลงได้ ให้ใช้เฉพาะเมื่อไม่สามารถอัปเกรดเพียร์ได้ <code>legacy</code> ยอมรับ SHA-1 แต่ปฏิเสธลายเซ็น MD5 ส่วน <code>preferred</code> ต้องการลายเซ็นและคีย์ที่แข็งแกร่งกว่า</p>
+<p>เมื่อเลือก <code>suiteb</code> รายการชุดรหัสลับ TLS 1.2 จะใช้ชุด Suite B ECDHE-ECDSA AES-GCM เป็นค่าเริ่มต้นเมื่อ <code>tls.cipher</code> ว่างเปล่า และกลุ่ม TLS จะใช้ <code>secp256r1</code> และ <code>secp384r1</code> เป็นค่าเริ่มต้นเมื่อ <code>tls.groups</code> ว่างเปล่า</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>การตรวจสอบประเภทใบรับรอง Netscape ที่เลิกใช้แล้ว เลือกได้หนึ่งค่าจาก <code>server</code> หรือ <code>client</code></p>
+<p>ปิดใช้งานเป็นค่าเริ่มต้น ควรใช้ <code>tls.remote_certificate_tls</code> แทน</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>เวอร์ชัน TLS ขั้นต่ำ เลือกได้หนึ่งค่าจาก <code>1.0</code>, <code>1.1</code>, <code>1.2</code> หรือ <code>1.3</code></p>
+<p>ค่าเริ่มต้นคือ <code>1.2</code></p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>เวอร์ชัน TLS สูงสุด เลือกได้หนึ่งค่าจาก <code>1.0</code>, <code>1.1</code>, <code>1.2</code> หรือ <code>1.3</code></p>
+<p>ค่าเริ่มต้นจะใช้เวอร์ชันสูงสุดที่รองรับ</p>
+<p>ค่านี้ต้องไม่ต่ำกว่า <code>tls.version_min</code></p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>ชื่อชุดรหัสลับแบบ OpenSSL หรือ IANA ที่คั่นด้วยโคลอนซึ่งอนุญาตสำหรับ TLS 1.2 และเวอร์ชันก่อนหน้า เช่น <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> หรือ <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code> ลำดับในรายการจะถูกเพิกเฉย</p>
+<p>หากเว้นว่างจะใช้ชุดรหัสลับ TLS เริ่มต้น</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>กลุ่มการแลกเปลี่ยนคีย์ TLS ที่คั่นด้วยโคลอน ลำดับในรายการจะถูกเพิกเฉย</p>
+<p>กลุ่มที่รองรับได้แก่ <code>X25519</code>, <code>X25519MLKEM768</code>, <code>secp256r1</code>, <code>secp384r1</code> และ <code>secp521r1</code> รวมถึงชื่อแฝงทั่วไปของ OpenSSL และ NIST ชื่อไม่คำนึงถึงตัวพิมพ์เล็ก-ใหญ่</p>
+<p>หากเว้นว่างจะใช้กลุ่ม TLS เริ่มต้น</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>การห่อหุ้มช่องทางควบคุม OpenVPN</p>
+<p>เทียบเท่ากับ <code>tls-auth</code>, <code>tls-crypt</code> และ <code>tls-crypt-v2</code> ของ OpenVPN</p>
+<p>ปิดใช้งานหากเว้นว่าง</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p>ประเภทการห่อหุ้มช่องทางควบคุม เลือกได้หนึ่งค่าจาก <code>tls_auth</code>, <code>tls_crypt</code> หรือ <code>tls_crypt_v2</code></p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>เนื้อหาคีย์สำหรับการห่อหุ้มช่องทางควบคุม</p>
+<p>ขัดแย้งกับ <code>tls.control_wrap.key_path</code></p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>เส้นทางคีย์สำหรับการห่อหุ้มช่องทางควบคุม</p>
+<p>ขัดแย้งกับ <code>tls.control_wrap.key</code></p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p>ทิศทางคีย์ของ <code>tls-auth</code> เลือกได้หนึ่งค่าจาก <code>server</code> หรือ <code>client</code></p>
+<p>ใช้ได้เฉพาะเมื่อ <code>tls.control_wrap.type</code> เป็น <code>tls_auth</code> หากเว้นว่างจะใช้คีย์แบบสองทิศทาง</p>
+<h3 id="cipher">cipher</h3>
+<p>ชุดรหัสลับของช่องทางข้อมูลที่ใช้ในโหมด <code>static_key</code></p>
+<p>หากเว้นว่างจะใช้ค่าเริ่มต้นของ static-key จากต้นน้ำคือ <code>BF-CBC</code> ชุดรหัสลับของ static-key ได้แก่ <code>BF-CBC</code>, <code>CAST5-CBC</code>, <code>DES-CBC</code>, <code>DES-EDE-CBC</code>, <code>DES-EDE3-CBC</code> ตระกูล AES-CBC, ARIA-CBC และ Camellia-CBC รวมถึง <code>SEED-CBC</code>, <code>SM4-CBC</code> และ <code>NONE</code></p>
+<p>ใช้ได้เฉพาะในโหมด <code>static_key</code></p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>ชุดรหัสลับของช่องทางข้อมูล OpenVPN ที่อนุญาต</p>
+<p>ใช้ได้เฉพาะในโหมด TLS</p>
+<p>ค่าเริ่มต้นคือ <code>AES-256-GCM</code>, <code>AES-128-GCM</code> และ <code>CHACHA20-POLY1305</code></p>
+<p>ตระกูล AES-GCM รวมถึง <code>AES-192-GCM</code> ชุดรหัสลับที่ยังคงไว้รวมถึงรูปแบบ CBC, CFB และ OFB ของ AES, ARIA, Camellia, DES, Blowfish และ CAST5 รูปแบบ CBC, CFB และ OFB ของ SEED และ SM4 รวมถึง <code>NONE</code> โดย CFB และ OFB ใช้ได้เฉพาะในโหมด TLS</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>ชุดรหัสลับของช่องทางข้อมูลสำหรับเพียร์ที่ไม่รองรับการเจรจาชุดรหัสลับ</p>
+<p>ปิดใช้งานเป็นค่าเริ่มต้น</p>
+<p>ใช้ได้เฉพาะในโหมด TLS</p>
+<h3 id="auth">auth</h3>
+<p>อัลกอริทึมย่อยตรวจสอบความถูกต้องของช่องทางข้อมูล OpenVPN</p>
+<p>ค่าเริ่มต้นคือ <code>SHA1</code> ใช้ได้เฉพาะกับชุดรหัสลับข้อมูลที่ไม่ใช่ AEAD และ <code>tls_auth</code></p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>ขนาดแพ็กเก็ต UDP สูงสุดของ OpenVPN ที่ใช้จำกัดค่า MSS ของการเชื่อมต่อ TCP ที่ส่งผ่านอุโมงค์</p>
+<p>หากเว้นว่างจะใช้ค่าเริ่มต้นของ OpenVPN ต้นน้ำ: ใช้ค่า <code>fragment</code> เมื่อกำหนดค่าไว้ มิฉะนั้นใช้ <code>1492</code> สำหรับ MTU อุโมงค์เริ่มต้นหรือค่า MTU อุโมงค์ที่กำหนดไว้</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>ปิดใช้งานการจำกัด MSS รวมถึงค่าจำกัดเริ่มต้น</p>
+<p>ขัดแย้งกับ <code>mss_fix</code> และ <code>mss_fix_mode</code></p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>โหมดการคำนวณ MSS ของ OpenVPN สำหรับ <code>mss_fix</code> ที่ระบุไว้โดยตรง เลือกได้หนึ่งค่าจาก <code>mtu</code> หรือ <code>fixed</code></p>
+<p>ค่าว่างจะใช้การคำนวณแบบคำนึงถึงการห่อหุ้มตามปกติของ OpenVPN <code>mtu</code> จะคำนึงถึงส่วนหัว IP ชั้นนอกและส่วนหัวการขนส่ง UDP/TCP ด้วย ส่วน <code>fixed</code> จะถือว่า <code>mss_fix</code> เป็นขนาดแพ็กเก็ต IPv4 ชั้นใน</p>
+<p>จำเป็นต้องตั้งค่า <code>mss_fix</code></p>
+<h3 id="fragment">fragment</h3>
+<p>ขนาดแพ็กเก็ต UDP สูงสุดของ OpenVPN ที่ใช้สำหรับการแบ่งส่วนข้อมูลในช่องทางข้อมูล OpenVPN</p>
+<p>ปิดใช้งานเมื่อเป็น <code>0</code> ค่าที่ไม่ใช่ศูนย์ต้องมีค่าอย่างน้อย <code>68</code></p>
+<p>ขัดแย้งกับการขนส่งแบบ TCP</p>
+<h3 id="replay_window">replay_window</h3>
+<p>ขนาดหน้าต่างป้องกันการเล่นซ้ำของช่องทางข้อมูล UDP ค่าเริ่มต้นคือ <code>64</code> ค่าสูงสุดคือ <code>65536</code></p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>ระยะเวลาของหน้าต่างป้องกันการเล่นซ้ำของช่องทางข้อมูล UDP ค่าเริ่มต้นคือ <code>15s</code> และค่าสูงสุดคือ <code>10m</code></p>
+<p>ค่าต้องเป็นจำนวนเต็มวินาที</p>
+<h3 id="compression">compression</h3>
+<p>โหมดการวางกรอบ <code>compress</code> ของ OpenVPN เลือกได้หนึ่งค่าจาก <code>none</code>, <code>no</code>, <code>lz4</code>, <code>lz4-v2</code>, <code>stub</code>, <code>stub-v2</code>, <code>disabled</code> หรือ <code>off</code></p>
+<p>ปิดใช้งานเป็นค่าเริ่มต้น</p>
+<h3 id="compression_lzo">compression_lzo</h3>
+<p>โหมด <code>comp-lzo</code> ของ OpenVPN เลือกได้หนึ่งค่าจาก <code>none</code>, <code>no</code>, <code>yes</code>, <code>adaptive</code>, <code>asym</code>, <code>disabled</code> หรือ <code>off</code></p>
+<p>ปิดใช้งานเป็นค่าเริ่มต้น</p>
+<h3 id="allow_compression">allow_compression</h3>
+<p>นโยบายสำหรับการบีบอัดที่เซิร์ฟเวอร์ส่งมา เลือกได้หนึ่งค่าจาก <code>no</code>, <code>asym</code> หรือ <code>yes</code></p>
+<p>ค่าเริ่มต้นคือ <code>no</code> ซึ่งอนุญาตเฉพาะการวางกรอบแบบ compression stub เท่านั้น <code>asym</code> ยอมรับแพ็กเก็ตที่บีบอัดจากเซิร์ฟเวอร์แต่ไม่บีบอัดแพ็กเก็ตขาออก ส่วน <code>yes</code> เป็นชื่อแฝงแบบเดิมของ <code>asym</code></p>
+<p>ขัดแย้งกับการบีบอัดที่ไม่ใช่ stub ซึ่งเปิดใช้งานโดย <code>compression</code> หรือ <code>compression_lzo</code> เมื่อตั้งค่าเป็น <code>no</code></p>
+<h3 id="route_no_pull">route_no_pull</h3>
+<p>เพิกเฉยต่อเส้นทาง การตั้งค่า DNS และ DHCP ค่าเมตริกของเส้นทาง รวมถึง <code>redirect-gateway</code>, <code>redirect-private</code>, <code>block-ipv6</code> และ <code>block-outside-dns</code> ที่เซิร์ฟเวอร์ส่งมา</p>
+<p>ปิดใช้งานเป็นค่าเริ่มต้น</p>
+<h3 id="pull_filters">pull_filters</h3>
+<p>ตัวกรองตามลำดับสำหรับตัวเลือกที่เซิร์ฟเวอร์ส่งมา</p>
+<p>ระบบจะใช้ตัวกรองแรกที่มี <code>text</code> เป็นคำนำหน้าแบบคำนึงถึงตัวพิมพ์เล็ก-ใหญ่ของตัวเลือกที่ส่งมาทั้งหมด ตัวเลือกที่ไม่ตรงกับตัวกรองใดเลยจะได้รับการยอมรับ</p>
+<h3 id="pull_filtersaction">pull_filters.action</h3>
+<p><strong>จำเป็น</strong></p>
+<p>การดำเนินการของตัวกรอง เลือกได้หนึ่งค่าจาก <code>accept</code>, <code>ignore</code> หรือ <code>reject</code></p>
+<p><code>accept</code> จะนำตัวเลือกไปใช้ <code>ignore</code> จะทิ้งตัวเลือกนั้น และ <code>reject</code> จะยุติการเชื่อมต่อ</p>
+<h3 id="pull_filterstext">pull_filters.text</h3>
+<p><strong>จำเป็น</strong></p>
+<p>คำนำหน้าแบบคำนึงถึงตัวพิมพ์เล็ก-ใหญ่สำหรับจับคู่กับชื่อและค่าของตัวเลือกที่ส่งมา</p>
+<p>ตัวอย่างเช่น <code>route </code> จะจับคู่ตัวเลือกเส้นทาง IPv4 ที่ส่งมาโดยไม่จับคู่ <code>route-gateway</code></p>
+<h3 id="routes">routes</h3>
+<p>คำนำหน้า IPv4 และ IPv6 ที่การกำหนดเส้นทางของ sing-box เลือกใช้สำหรับปลายทาง OpenVPN นี้</p>
+<p>เส้นทางเหล่านี้จะถูกใช้นอกเหนือจากเส้นทางที่ยอมรับจากเซิร์ฟเวอร์</p>
+<h3 id="route_gateway">route_gateway</h3>
+<p>เกตเวย์ IPv4 สำหรับเส้นทางผ่านปลายทาง OpenVPN</p>
+<p>หากเว้นว่างจะใช้เกตเวย์ VPN ที่ได้รับจากเซิร์ฟเวอร์</p>
+<h3 id="route_metric">route_metric</h3>
+<p>ค่าเมตริกเริ่มต้นสำหรับเส้นทางผ่านปลายทาง OpenVPN</p>
+<p>หากเป็น <code>0</code> จะใช้ค่าเริ่มต้นของแพลตฟอร์ม</p>
+<h3 id="redirect_gateway">redirect_gateway</h3>
+<p>เลือกใช้ปลายทาง OpenVPN สำหรับปลายทาง IPv4 ทั้งหมดในการกำหนดเส้นทางของ sing-box</p>
+<p>ปิดใช้งานเป็นค่าเริ่มต้น</p>
+<h3 id="redirect_gateway_flags">redirect_gateway_flags</h3>
+<p>แฟล็ก <code>redirect-gateway</code> ของ OpenVPN</p>
+<p><code>!ipv4</code> ปิดใช้งานการเลือกใช้สำหรับ IPv4, <code>def1</code> แทนด้วยคำนำหน้า <code>/1</code> สองรายการ และ <code>ipv6</code> ยังเลือกใช้คำนำหน้า IPv6 เฉพาะของต้นน้ำด้วย
+<code>local</code>, <code>autolocal</code>, <code>bypass-dhcp</code> และ <code>bypass-dns</code> ไม่มีผลใดๆ
+ไม่รองรับ <code>block-local</code></p>
+<p>เว้นว่างเป็นค่าเริ่มต้น</p>
+<h3 id="redirect_private">redirect_private</h3>
+<p>ยอมรับ <code>redirect_gateway_flags</code> โดยไม่เพิ่มการเลือกใช้เส้นทางเริ่มต้น</p>
+<p>ปิดใช้งานเป็นค่าเริ่มต้น</p>
+<h3 id="block_ipv6">block_ipv6</h3>
+<p>ปฏิเสธการรับส่งข้อมูล IPv6 ภายในเครื่องแทนที่จะส่งผ่าน VPN</p>
+<p>ปิดใช้งานเป็นค่าเริ่มต้น</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>ช่วงเวลาที่ไคลเอนต์จะส่ง ping ในช่องทางข้อมูลเมื่อไม่มีแพ็กเก็ตใดถูกส่งไปยังเซิร์ฟเวอร์</p>
+<p>ค่า <code>ping</code> ของ OpenVPN ที่เซิร์ฟเวอร์ส่งมาจะเขียนทับค่านี้</p>
+<p>ค่าต้องเป็นจำนวนเต็มวินาที</p>
+<p>ปิดใช้งานเป็นค่าเริ่มต้น</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>ระยะเวลาที่ไม่ได้รับแพ็กเก็ตใดๆ ก่อนที่ไคลเอนต์จะเชื่อมต่อกับเซิร์ฟเวอร์ใหม่</p>
+<p>ค่า <code>ping-restart</code> ของ OpenVPN ที่เซิร์ฟเวอร์ส่งมาจะเขียนทับค่านี้</p>
+<p>ค่าต้องเป็นจำนวนเต็มวินาที</p>
+<p>หากเว้นว่าง จะใช้ <code>120s</code> สำหรับการเชื่อมต่อ UDP ที่เปิดใช้งาน pull จนกว่าเซิร์ฟเวอร์จะส่งค่าอื่นมา ไม่มีการใช้เวลาหมดเวลาการรับข้อมูลเริ่มต้นสำหรับ TCP</p>
+<h3 id="ping_restart_disabled">ping_restart_disabled</h3>
+<p>ปิดใช้งานเวลาหมดเวลา pull ของ UDP เริ่มต้น <code>120s</code> และเวลาหมดเวลา ping restart ที่กำหนดไว้ในเครื่องทั้งหมด</p>
+<p>ขัดแย้งกับ <code>ping_restart</code></p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>ช่วงเวลาการเจรจา TLS ใหม่ของ OpenVPN</p>
+<p>หากเว้นว่างจะใช้ค่าเริ่มต้นของ OpenVPN คือ <code>1h</code></p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>ปิดใช้งานการเจรจา TLS ใหม่ตามเวลา รวมถึงช่วงเวลาเริ่มต้น</p>
+<p>ขัดแย้งกับ <code>renegotiate_interval</code></p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>เจรจาคีย์ช่องทางข้อมูลใหม่หลังจากส่งข้อมูลครบตามจำนวนไบต์นี้ ค่า <code>0</code> จะใช้ค่าเริ่มต้นของ OpenVPN ที่ขึ้นอยู่กับชุดรหัสลับ</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>เจรจาคีย์ช่องทางข้อมูลใหม่หลังจากส่งครบตามจำนวนแพ็กเก็ตนี้ ค่า <code>0</code> จะใช้ค่าเริ่มต้นของ OpenVPN ที่ขึ้นอยู่กับชุดรหัสลับ</p>
+<h3 id="tls_timeout">tls_timeout</h3>
+<p>เวลาหมดเวลาการส่งซ้ำเริ่มต้นสำหรับแพ็กเก็ตควบคุม TLS หากเว้นว่างจะใช้ค่าเริ่มต้นของ OpenVPN คือ <code>2s</code></p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>เวลาสูงสุดที่อนุญาตสำหรับการแฮนด์เชค TLS ครั้งแรกและการเจรจาใหม่แต่ละครั้ง หากเว้นว่างจะใช้ค่าเริ่มต้นของ OpenVPN คือ <code>1m</code></p>
+<h3 id="explicit_exit_notify">explicit_exit_notify</h3>
+<p>จำนวนการแจ้งเตือนการออกของ OpenVPN ที่ส่งเมื่อปิดการเชื่อมต่อ UDP</p>
+<p>การแจ้งเตือนจะถูกส่งห่างกันหนึ่งวินาที ปิดใช้งานเมื่อเป็น <code>0</code></p>
+<h3 id="system">system</h3>
+<p>ใช้อินเทอร์เฟซระบบ</p>
+<p>ต้องมีสิทธิ์ผู้ดูแลระบบและต้องไม่ซ้ำกับอินเทอร์เฟซระบบที่มีอยู่แล้ว</p>
+<p>หากปิดใช้งาน sing-box จะใช้สแต็กเครือข่ายภายใน</p>
+<h3 id="name">name</h3>
+<p>ชื่ออินเทอร์เฟซแบบกำหนดเองสำหรับอินเทอร์เฟซระบบ</p>
+<p>ค่าเริ่มต้นจะใช้ชื่ออินเทอร์เฟซ <code>ovpn</code> ที่สร้างขึ้นโดยอัตโนมัติ</p>
+<h3 id="mtu">mtu</h3>
+<p>ค่า MTU ของอินเทอร์เฟซ OpenVPN</p>
+<p>หากเว้นว่างจะใช้ <code>1500</code> จนกว่าจะได้รับค่า MTU ที่เซิร์ฟเวอร์ส่งมา</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="ตั้งแต่ sing-box 1.15.0"></aside>
+<p>อนุญาตให้ตัดการเชื่อมต่อปลายทางเมื่อจำเป็น</p>
+<h2 id="udp-nat-fields">ฟิลด์ UDP NAT</h2>
+<p>ดูรายละเอียดที่<a href="/th/docs/configuration/shared/udp-nat/">ฟิลด์ UDP NAT</a></p>
+<h2 id="dial-fields">ฟิลด์ Dial</h2>
+<p>ดูรายละเอียดที่<a href="/th/docs/configuration/shared/dial/">ฟิลด์ Dial</a></p>
+<h2 id="interactive-authentication">การยืนยันตัวตนแบบโต้ตอบ</h2>
+<p>ใช้ <code>เครื่องมือ</code> &gt; <code>เอนด์พอยท์</code> ในแดชบอร์ด sing-box หรือไคลเอนต์แบบกราฟิกใดก็ได้ของ sing-box เพื่อยืนยันตัวตนและจัดการปลายทาง</p>
+14:["$","$L23",null,{"lang":"th","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"ไคลเอนต์ OpenVPN","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"ไคลเอนต์ OpenVPN · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/th/docs/configuration/endpoint/openvpn-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

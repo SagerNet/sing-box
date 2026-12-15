@@ -1,0 +1,147 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/rule-set","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"sk","slug":["configuration","rule-set"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"sk","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","sk","docs","configuration","rule-set",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"sk","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T13ac,<aside data-type="info" data-title="Zmeny v sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#http_client">http_client</a></li>
+<li>⏳ <a href="#download_detour">download_detour</a></li>
+<li>⚠️ <a href="#tag">tag</a></li>
+<li>➕ <a href="#initial_path">initial_path</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Zmeny v sing-box 1.10.0">
+<p>➕ <code>type: inline</code></p>
+</aside>
+<h3 id="structure">Štruktúra</h3>
+<section>
+<section data-tab="Vložená">
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;inline&quot;, // voliteľné
+  &quot;tag&quot;: &quot;&quot;,
+  &quot;rules&quot;: []
+}
+</code></pre>
+</section>
+<section data-tab="Lokálny súbor">
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;local&quot;,
+  &quot;tag&quot;: &quot;&quot;, // alebo []
+  &quot;format&quot;: &quot;source&quot;, // alebo binary
+  &quot;path&quot;: &quot;&quot;
+}
+</code></pre>
+</section>
+<section data-tab="Vzdialený súbor">
+<aside data-type="info" data-title="">
+<p>Vzdialená sada pravidiel sa bude ukladať do vyrovnávacej pamäte, ak je zapnuté <code>experimental.cache_file.enabled</code>.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;remote&quot;,
+  &quot;tag&quot;: &quot;&quot;, // alebo []
+  &quot;format&quot;: &quot;source&quot;, // alebo binary
+  &quot;url&quot;: &quot;&quot;,
+  &quot;initial_path&quot;: &quot;&quot;,
+  &quot;http_client&quot;: &quot;&quot;, // alebo {}
+  &quot;update_interval&quot;: &quot;&quot;,
+
+  // Zastarané
+
+  &quot;download_detour&quot;: &quot;&quot;
+}
+</code></pre>
+</section>
+</section>
+<h3 id="fields">Polia</h3>
+<h4 id="type">type</h4>
+<p><strong>Povinné</strong></p>
+<p>Typ sady pravidiel: <code>local</code> alebo <code>remote</code>.</p>
+<h4 id="tag">tag</h4>
+<p><strong>Povinné</strong></p>
+<p>Značka sady pravidiel.</p>
+<aside data-type="info" data-title="Od sing-box 1.14.0">
+<p><code>tag</code> prijíma aj zoznam značiek na definovanie viacerých sád pravidiel zdieľajúcich ostatné voľby naraz.</p>
+<p>Zástupný symbol <code>{tag}</code> v <code>path</code>, <code>url</code> alebo <code>initial_path</code> sa nahradí každou značkou
+a je vyžadovaný pri nastavení viacerých značiek.</p>
+<p>Viacero značiek je v konflikte s <code>type: inline</code>.</p>
+</aside>
+<h3 id="inline-fields">Vložené polia</h3>
+<h4 id="rules">rules</h4>
+<p><strong>Povinné</strong></p>
+<p>Zoznam <a href="/sk/docs/configuration/rule-set/headless-rule/">pravidiel bez hlavičky</a>.</p>
+<h3 id="local-or-remote-fields">Lokálne alebo vzdialené polia</h3>
+<h4 id="format">format</h4>
+<p><strong>Povinné</strong></p>
+<p>Formát súboru sady pravidiel: <code>source</code> alebo <code>binary</code>.</p>
+<p>Voliteľné, keď <code>path</code> alebo <code>url</code> používa príponu <code>json</code> alebo <code>srs</code>.</p>
+<h3 id="local-fields">Lokálne polia</h3>
+<h4 id="path">path</h4>
+<p><strong>Povinné</strong></p>
+<aside data-type="info" data-title="">
+<p>Súbor sa po zmene automaticky znova načíta.</p>
+</aside>
+<p>Cesta k súboru sady pravidiel.</p>
+<h3 id="remote-fields">Vzdialené polia</h3>
+<h4 id="url">url</h4>
+<p><strong>Povinné</strong></p>
+<p>URL na stiahnutie sady pravidiel.</p>
+<h4 id="initial_path">initial_path</h4>
+<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<p>Cesta k súboru s počiatočným obsahom sady pravidiel.</p>
+<p>Použije sa pri spustení, keď nie je dostupná žiadna sada pravidiel vo vyrovnávacej pamäti.</p>
+<h4 id="http_client">http_client</h4>
+<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<p>Klient HTTP na stiahnutie sady pravidiel.</p>
+<p>Podrobnosti pozrite v <a href="/sk/docs/configuration/shared/http-client/">Poliach klienta HTTP</a>.</p>
+<p>Keď je prázdne, použije sa predvolený klient HTTP: ten, ktorý je uvedený v
+<a href="/sk/docs/configuration/route/#default_http_client"><code>default_http_client</code></a>, alebo prvá položka najvyššej úrovne
+<code>http_clients</code>, ak je <code>default_http_client</code> prázdne.</p>
+<aside data-type="error" data-title="Implicitná predvolená hodnota je zastaraná v sing-box 1.14.0">
+<p>Keď nie je nakonfigurované ani <code>http_clients</code>, ani <code>default_http_client</code>, použije sa implicitný klient HTTP
+pripájajúci sa cez predvolené odchádzajúce spojenie. Táto implicitná predvolená hodnota je
+zastaraná v sing-box 1.14.0 a bude odstránená v sing-box 1.16.0; namiesto toho definujte
+<code>http_clients</code>.</p>
+</aside>
+<h4 id="update_interval">update_interval</h4>
+<p>Interval aktualizácie sady pravidiel.</p>
+<p>Ak je prázdny, použije sa <code>1d</code>.</p>
+<h4 id="download_detour">download_detour</h4>
+<aside data-type="error" data-title="Zastarané v sing-box 1.14.0">
+<p>Voľba <code>download_detour</code> je zastaraná v sing-box 1.14.0 a bude odstránená v sing-box 1.16.0; namiesto toho použite <code>http_client</code>.</p>
+</aside>
+<p>Značka odchádzajúceho spojenia na stiahnutie sady pravidiel.</p>
+14:["$","$L23",null,{"lang":"sk","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Sada pravidiel","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Sada pravidiel · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/sk/docs/configuration/rule-set/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

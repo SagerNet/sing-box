@@ -1,0 +1,544 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:Tb3a1,<aside data-type="info" data-title="sing-box 1.15.0 இல் மாற்றங்கள்">
+<ul>
+<li>➕ <a href="#multi_queue">multi_queue</a></li>
+<li>⏳ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0 இல் மாற்றங்கள்">
+<ul>
+<li>➕ <a href="#include_mac_address">include_mac_address</a></li>
+<li>➕ <a href="#exclude_mac_address">exclude_mac_address</a></li>
+<li>➕ <a href="#dns_mode">dns_mode</a></li>
+<li>➕ <a href="#dns_address">dns_address</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+<li>➕ <a href="/ta/docs/configuration/shared/udp-nat/#udp_mapping">udp_mapping</a></li>
+<li>➕ <a href="/ta/docs/configuration/shared/udp-nat/#udp_filtering">udp_filtering</a></li>
+<li>➕ <a href="/ta/docs/configuration/shared/udp-nat/#udp_nat_max">udp_nat_max</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.3 இல் மாற்றங்கள்">
+<ul>
+<li>⚠️ <a href="#strict_route">strict_route</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0 இல் மாற்றங்கள்">
+<ul>
+<li>➕ <a href="#auto_redirect_reset_mark">auto_redirect_reset_mark</a></li>
+<li>➕ <a href="#auto_redirect_nfqueue">auto_redirect_nfqueue</a></li>
+<li>➕ <a href="#exclude_mptcp">exclude_mptcp</a></li>
+<li>➕ <a href="#auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 இல் மாற்றங்கள்">
+<ul>
+<li>➕ <a href="#loopback_address">loopback_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0 இல் மாற்றங்கள்">
+<ul>
+<li>🗑️ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#route_address_set">route_address_set</a></li>
+<li>⚠️ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.10.0 இல் மாற்றங்கள்">
+<ul>
+<li>➕ <a href="#address">address</a></li>
+<li>⏳ <a href="#inet4_address">inet4_address</a></li>
+<li>⏳ <a href="#inet6_address">inet6_address</a></li>
+<li>➕ <a href="#route_address">route_address</a></li>
+<li>⏳ <a href="#inet4_route_address">inet4_route_address</a></li>
+<li>⏳ <a href="#inet6_route_address">inet6_route_address</a></li>
+<li>➕ <a href="#route_exclude_address">route_exclude_address</a></li>
+<li>⏳ <a href="#inet4_route_exclude_address">inet4_route_exclude_address</a></li>
+<li>⏳ <a href="#inet6_route_exclude_address">inet6_route_exclude_address</a></li>
+<li>➕ <a href="#iproute2_table_index">iproute2_table_index</a></li>
+<li>➕ <a href="#iproute2_rule_index">iproute2_rule_index</a></li>
+<li>➕ <a href="#auto_redirect">auto_redirect</a></li>
+<li>➕ <a href="#auto_redirect_input_mark">auto_redirect_input_mark</a></li>
+<li>➕ <a href="#auto_redirect_output_mark">auto_redirect_output_mark</a></li>
+<li>➕ <a href="#route_address_set">route_address_set</a></li>
+<li>➕ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.9.0 இல் மாற்றங்கள்">
+<ul>
+<li>➕ <a href="#platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</a></li>
+<li>➕ <a href="#platformhttp_proxymatch_domain">platform.http_proxy.match_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0 இல் மாற்றங்கள்">
+<ul>
+<li>➕ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="">
+<p>Linux, Windows மற்றும் macOS இல் மட்டுமே ஆதரிக்கப்படுகிறது.</p>
+</aside>
+<h3 id="structure">கட்டமைப்பு</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;tun&quot;,
+  &quot;tag&quot;: &quot;tun-in&quot;,
+  &quot;interface_name&quot;: &quot;tun0&quot;,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;address&quot;: [
+    &quot;172.18.0.1/30&quot;,
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;mtu&quot;: 9000,
+  &quot;dns_mode&quot;: &quot;hijack&quot;,
+  &quot;dns_address&quot;: [
+    &quot;172.18.0.2&quot;,
+    &quot;fdfe:dcba:9876::2&quot;
+  ],
+  &quot;auto_route&quot;: true,
+  &quot;iproute2_table_index&quot;: 2022,
+  &quot;iproute2_rule_index&quot;: 9000,
+  &quot;auto_redirect&quot;: true,
+  &quot;auto_redirect_input_mark&quot;: &quot;0x2023&quot;,
+  &quot;auto_redirect_output_mark&quot;: &quot;0x2024&quot;,
+  &quot;auto_redirect_reset_mark&quot;: &quot;0x2025&quot;,
+  &quot;auto_redirect_nfqueue&quot;: 100,
+  &quot;auto_redirect_iproute2_fallback_rule_index&quot;: 32768,
+  &quot;exclude_mptcp&quot;: false,
+  &quot;loopback_address&quot;: [
+    &quot;10.7.0.1&quot;
+  ],
+  &quot;strict_route&quot;: true,
+  &quot;route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;,
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;,
+    &quot;fc00::/7&quot;
+  ],
+  &quot;route_address_set&quot;: [
+    &quot;geoip-cloudflare&quot;
+  ],
+  &quot;route_exclude_address_set&quot;: [
+    &quot;geoip-cn&quot;
+  ],
+  &quot;endpoint_independent_nat&quot;: false,
+
+  ... // UDP NAT புலங்கள்
+
+  &quot;multi_queue&quot;: false,
+  &quot;include_interface&quot;: [
+    &quot;lan0&quot;
+  ],
+  &quot;exclude_interface&quot;: [
+    &quot;lan1&quot;
+  ],
+  &quot;include_uid&quot;: [
+    0
+  ],
+  &quot;include_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;exclude_uid&quot;: [
+    1000
+  ],
+  &quot;exclude_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;include_android_user&quot;: [
+    0,
+    10
+  ],
+  &quot;include_package&quot;: [
+    &quot;com.android.chrome&quot;
+  ],
+  &quot;exclude_package&quot;: [
+    &quot;com.android.captiveportallogin&quot;
+  ],
+  &quot;include_mac_address&quot;: [
+    &quot;00:11:22:33:44:55&quot;
+  ],
+  &quot;exclude_mac_address&quot;: [
+    &quot;66:77:88:99:aa:bb&quot;
+  ],
+  &quot;platform&quot;: {
+    &quot;http_proxy&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 8080,
+      &quot;bypass_domain&quot;: [],
+      &quot;match_domain&quot;: []
+    }
+  },
+  // வழக்கொழிந்தது
+  &quot;stack&quot;: &quot;system&quot;,
+  &quot;gso&quot;: false,
+  &quot;inet4_address&quot;: [
+    &quot;172.19.0.1/30&quot;
+  ],
+  &quot;inet6_address&quot;: [
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;inet4_route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;
+  ],
+  &quot;inet6_route_address&quot;: [
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;inet4_route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;
+  ],
+  &quot;inet6_route_exclude_address&quot;: [
+    &quot;fc00::/7&quot;
+  ]
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>உள்ளடக்கம் ஒரே ஒரு உருப்படியாக இருக்கும்போது JSON அணி [] குறிச்சொல்லைத் தவிர்க்கலாம்</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>tun சிறப்புரிமையற்ற பயன்முறையில் இயங்கினால், முகவரிகளும் MTU உம் தானாக உள்ளமைக்கப்படாது; அமைப்புகள் துல்லியமாக இருப்பதை உறுதிசெய்யவும்.</p>
+</aside>
+<h3 id="fields">புலங்கள்</h3>
+<h4 id="interface_name">interface_name</h4>
+<p>மெய்நிகர் சாதனப் பெயர்; காலியாக இருந்தால் தானாகத் தேர்ந்தெடுக்கப்படும்.</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<aside data-type="info" data-title="">
+<p>Linux இல் மட்டுமே ஆதரிக்கப்படுகிறது.</p>
+</aside>
+<p>குறிப்பிட்ட நெட்வொர்க் நேம்ஸ்பேஸ் பெயர், பாதை அல்லது <a href="/ta/docs/configuration/network-namespace/">நெட்வொர்க் நேம்ஸ்பேஸ்</a> குறிச்சொல்லில் tun இடைமுகத்தை உருவாக்கு.</p>
+<p>அமைக்கப்பட்டால், <code>auto_route</code> மற்றும் <code>auto_redirect</code> ஆகியவை அந்த நேம்ஸ்பேஸுக்குள் செயல்படும், மேலும் அந்த நேம்ஸ்பேஸ் தற்போதைய பயனருக்குச் சொந்தமானதாக இருந்தால் root சிறப்புரிமை தேவையில்லை.</p>
+<p><code>platform</code> உடன் முரண்படுகிறது.</p>
+<h4 id="address">address</h4>
+<p>tun இடைமுகத்திற்கான IPv4 மற்றும் IPv6 முன்னொட்டு.</p>
+<h4 id="inet4_address">inet4_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 இல் வழக்கொழிந்தது">
+<p><code>inet4_address</code> என்பது <code>address</code> உடன் இணைக்கப்பட்டது, sing-box 1.12.0 இல் அகற்றப்படும்.</p>
+</aside>
+<p>tun இடைமுகத்திற்கான IPv4 முன்னொட்டு.</p>
+<h4 id="inet6_address">inet6_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 இல் வழக்கொழிந்தது">
+<p><code>inet6_address</code> என்பது <code>address</code> உடன் இணைக்கப்பட்டது, sing-box 1.12.0 இல் அகற்றப்படும்.</p>
+</aside>
+<p>tun இடைமுகத்திற்கான IPv6 முன்னொட்டு.</p>
+<h4 id="mtu">mtu</h4>
+<p>அதிகபட்ச பரிமாற்ற அலகு (MTU).</p>
+<h4 id="dns_mode">dns_mode</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<p>TUN இடைமுகத்தில் DNS எவ்வாறு கையாளப்படுகிறது.</p>
+<table>
+<thead>
+<tr><th>பயன்முறை</th><th>விளக்கம்</th></tr>
+</thead>
+<tbody>
+<tr><td><code>disabled</code></td><td>இயல்பு DNS ஐ உள்ளமைக்க வேண்டாம், DNS போக்குவரத்தைக் கைப்பற்ற வேண்டாம்.</td></tr>
+<tr><td><code>native</code></td><td>இயலும் இடங்களில் இயங்குதளத்தின் இயல்பு இடைமுக DNS ஐ அமை: Windows மற்றும் Apple இயங்குதளங்களில் இடைமுக வாரியான DNS, மற்றும் Linux இல் <code>systemd-resolved</code> இடைமுக DNS.</td></tr>
+<tr><td><code>hijack</code></td><td><code>native</code> போன்றதே, கீழே விவரிக்கப்பட்டுள்ள கூடுதல் போர்ட் 53 கைப்பற்றுதலுடன்.</td></tr>
+</tbody>
+</table>
+<p><a href="#auto_route"><code>auto_route</code></a> இயக்கப்பட்டிருக்கும்போது இயல்புநிலையாக <code>hijack</code> பயன்படுத்தப்படும்; இல்லையெனில் <code>disabled</code> பயன்படுத்தப்படும்.</p>
+<p><code>hijack</code> என்பது <code>native</code> க்கு மேல் பின்வருவனவற்றைச் சேர்க்கிறது:</p>
+<p><em>Linux இல்</em>: ஹோஸ்ட் தானே அதன் சொந்த இடைமுகங்களில் உள்ள முகவரிகளுக்கு (எடுத்துக்காட்டாக <code>127.0.0.53</code> அல்லது ஹோஸ்டின் LAN-பக்க IP) அனுப்பும் DNS கைப்பற்றப்படாது.</p>
+<ul>
+<li><code>auto_redirect</code> இல்லாமல், நேரடியாக இணைக்கப்பட்ட சப்நெட்களுக்கான போர்ட் 53 போக்குவரத்தும் TUN வழியாக வழிநடத்தப்படும். பிற சாதனங்கள் ஹோஸ்டின் இடைமுகங்களில் உள்ள முகவரிகளுக்கு (எடுத்துக்காட்டாக கேட்வேயின் LAN-பக்க IP ஐ தங்கள் DNS சர்வராகப் பயன்படுத்தும் LAN கிளையன்ட்கள்) அனுப்பும் DNS கைப்பற்றப்படாது.</li>
+<li><code>auto_redirect</code> உடன், பிற சாதனங்கள் ஹோஸ்டின் இடைமுகங்களில் உள்ள முகவரிகளுக்கு அனுப்பும் DNS உட்பட போர்ட் 53 போக்குவரத்து <a href="#dns_address"><code>dns_address</code></a> க்குத் திருப்பிவிடப்படும்.</li>
+</ul>
+<p><em><a href="#strict_route"><code>strict_route</code></a> உடன் Windows இல்</em>: TUN அல்லாத பிற இடைமுகங்கள் வழியாகச் செல்லும் போர்ட் 53 போக்குவரத்து தடுக்கப்படும்.</p>
+<h4 id="dns_address">dns_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<p><a href="#dns_mode"><code>dns_mode</code></a> பயன்படுத்தும் DNS சர்வர் முகவரிகளின் பட்டியல்.</p>
+<p>அமைக்கப்படாதபோது, <a href="#address"><code>address</code></a> இல் உள்ள முதல் IPv4 மற்றும் IPv6 உள்ளீட்டிற்கு அடுத்த முகவரி பயன்படுத்தப்படும், மேலும் அதற்கான இணைப்புகள் <a href="/ta/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a> ரூட்டிங் செயலாகக் கையாளப்படும்.</p>
+<p>அமைக்கப்படும்போது, இந்த முகவரிகளுக்கான DNS போக்குவரத்தைக் கையாள ஒரு <a href="/ta/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a> ரூட்டிங் விதியை உள்ளமைக்கவும்.</p>
+<h4 id="gso">gso</h4>
+<aside data-type="error" data-title="sing-box 1.11.0 இல் வழக்கொழிந்தது">
+<p>வெளிப்படையான ப்ராக்ஸி சூழல்களுக்கு GSO எந்த நன்மையையும் அளிக்காது; இது வழக்கொழிந்துவிட்டது, இனி செயல்படாது மற்றும் sing-box 1.12.0 இல் அகற்றப்படும்.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p><code>auto_route</code> இயக்கப்பட்ட Linux இல் மட்டுமே ஆதரிக்கப்படுகிறது.</p>
+</aside>
+<p>பொதுப் பிரிவு சுமை குறைப்பை (generic segmentation offload) இயக்கு.</p>
+<h4 id="auto_route">auto_route</h4>
+<p>Tun க்கு இயல்புநிலை வழித்தடத்தை அமை.</p>
+<aside data-type="info" data-title="">
+<p>போக்குவரத்து சுழற்சியைத் தவிர்க்க, <code>route.auto_detect_interface</code> அல்லது <code>route.default_interface</code> அல்லது <code>outbound.bind_interface</code> ஐ அமைக்கவும்.</p>
+</aside>
+<aside data-type="info" data-title="Android VPN உடன் பயன்படுத்துதல்">
+<p>இயல்புநிலையாக, tun ஐ விட VPN முன்னுரிமை பெறும். tun ஐ VPN வழியாகச் செல்லச் செய்ய, <code>route.override_android_vpn</code> ஐ இயக்கவும்.</p>
+</aside>
+<aside data-type="info" data-title="auto_redirect ஐயும் இயக்கவும்">
+<p>Linux இல் <code>auto_redirect</code> எப்போதும் பரிந்துரைக்கப்படுகிறது; இது சிறந்த ரூட்டிங், உயர்ந்த செயல்திறன் (tproxy ஐ விடச் சிறந்தது) ஆகியவற்றை வழங்கி, TUN மற்றும் Docker bridge பிணையங்களுக்கு இடையிலான முரண்பாடுகளைத் தவிர்க்கிறது.</p>
+</aside>
+<h4 id="iproute2_table_index">iproute2_table_index</h4>
+<p><code>auto_route</code> உருவாக்கும் Linux iproute2 அட்டவணை எண்.</p>
+<p>இயல்புநிலையாக <code>2022</code> பயன்படுத்தப்படும்.</p>
+<h4 id="iproute2_rule_index">iproute2_rule_index</h4>
+<p><code>auto_route</code> உருவாக்கும் Linux iproute2 விதி தொடக்க எண்.</p>
+<p>இயல்புநிலையாக <code>9000</code> பயன்படுத்தப்படும்.</p>
+<h4 id="auto_redirect">auto_redirect</h4>
+<aside data-type="info" data-title="">
+<p><code>auto_route</code> இயக்கப்பட்ட Linux இல் மட்டுமே ஆதரிக்கப்படுகிறது.</p>
+</aside>
+<p>nftables ஐப் பயன்படுத்தி TUN ரூட்டிங் மற்றும் செயல்திறனை மேம்படுத்து.</p>
+<p>Linux இல் <code>auto_redirect</code> எப்போதும் பரிந்துரைக்கப்படுகிறது; இது சிறந்த ரூட்டிங், உயர்ந்த செயல்திறன் (tproxy ஐ விடச் சிறந்தது) ஆகியவற்றை வழங்கி, TUN மற்றும் Docker bridge பிணையங்களுக்கு இடையிலான முரண்பாடுகளைத் தவிர்க்கிறது.</p>
+<p>முன்-பொருத்தத்திற்கு (pre-matching) கர்னலில் nfqueue ஆதரவு (<code>nfnetlink_queue</code>) தேவை.</p>
+<p>வரைகலை கிளையன்ட்டின் root சேவை அல்லது root ஷெல் மூலம் Android இல் <code>auto_redirect</code> முழுமையாக ஆதரிக்கப்படுகிறது; முன்னனுப்பப்பட்ட போக்குவரத்தும் (ஹாட்ஸ்பாட், ரிப்பீட்டர்) இதில் அடங்கும்.</p>
+<p><code>auto_redirect</code> தானாகவே OpenWrt fw4 அட்டவணையில் இணக்கத்தன்மை விதிகளைச் சேர்க்கும்; அதாவது கூடுதல் உள்ளமைவு இன்றி ரவுட்டர்களில் இது செயல்படும்.</p>
+<p><code>route.default_mark</code> மற்றும் <code>[dialOptions].routing_mark</code> உடன் முரண்படுகிறது.</p>
+<h4 id="auto_redirect_input_mark">auto_redirect_input_mark</h4>
+<p><code>auto_redirect</code> பயன்படுத்தும் இணைப்பு உள்ளீட்டுக் குறி (input mark).</p>
+<p>இயல்புநிலையாக <code>0x2023</code> பயன்படுத்தப்படும் (Android இல் <code>0x400000</code>).</p>
+<h4 id="auto_redirect_output_mark">auto_redirect_output_mark</h4>
+<p><code>auto_redirect</code> பயன்படுத்தும் இணைப்பு வெளியீட்டுக் குறி (output mark).</p>
+<p>இயல்புநிலையாக <code>0x2024</code> பயன்படுத்தப்படும் (Android இல் <code>0x200000</code>).</p>
+<h4 id="auto_redirect_reset_mark">auto_redirect_reset_mark</h4>
+<p><code>auto_redirect</code> முன்-பொருத்தத்தில் பயன்படுத்தப்படும் இணைப்பு மீட்டமைப்புக் குறி (reset mark).</p>
+<p>இயல்புநிலையாக <code>0x2025</code> பயன்படுத்தப்படும் (Android இல் <code>0x600000</code>).</p>
+<h4 id="auto_redirect_nfqueue">auto_redirect_nfqueue</h4>
+<p><code>auto_redirect</code> முன்-பொருத்தத்தில் பயன்படுத்தப்படும் NFQueue எண்.</p>
+<p>இயல்புநிலையாக <code>100</code> பயன்படுத்தப்படும்.</p>
+<h4 id="auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</h4>
+<p><code>auto_redirect</code> உருவாக்கும் Linux iproute2 மாற்று விதி எண்.</p>
+<p>இந்த விதி கணினி இயல்புநிலை விதிகளுக்கு (32766: main, 32767: default) பிறகு சரிபார்க்கப்பட்டு, கணினி அட்டவணைகளில் வழித்தடம் கிடைக்காதபோது மட்டுமே போக்குவரத்தை sing-box அட்டவணைக்கு வழிநடத்தும்.</p>
+<p>இயல்புநிலையாக <code>32768</code> பயன்படுத்தப்படும்.</p>
+<h4 id="exclude_mptcp">exclude_mptcp</h4>
+<aside data-type="info" data-title="">
+<p>nftables கொண்ட Linux இல் மட்டுமே ஆதரிக்கப்படுகிறது, மேலும் <code>auto_route</code> மற்றும் <code>auto_redirect</code> இயக்கப்பட வேண்டும்.</p>
+</aside>
+<p>நெறிமுறை வரம்புகள் காரணமாக MPTCP ஐ வெளிப்படையாக ப்ராக்ஸி செய்ய முடியாது.</p>
+<p>இத்தகைய போக்குவரத்து பொதுவாக Apple அமைப்புகளால் உருவாக்கப்படுகிறது.</p>
+<p>இயக்கப்படும்போது, MPTCP இணைப்புகள் sing-box ஐத் தவிர்த்து நேரடியாக இணையும்; இல்லையெனில் பிழைகளைத் தவிர்க்க இயல்புநிலையாக நிராகரிக்கப்படும்.</p>
+<h4 id="loopback_address">loopback_address</h4>
+<p>லூப்பேக் முகவரிகள் குறிப்பிடப்பட்ட முகவரிக்கான TCP இணைப்புகளை மூல முகவரியுடன் இணைக்கச் செய்யும்.</p>
+<p>விருப்ப மதிப்பை <code>10.7.0.1</code> என அமைப்பது SideStore/StosVPN போன்றே செயல்படும்.</p>
+<p><code>auto_redirect</code> இயக்கப்பட்டிருக்கும்போது, ஒரு கேட்வேயாக LAN சாதனங்களுக்கும் (உள்ளூர் மட்டும் அல்ல) இதே நடத்தையைப் பெறலாம்.</p>
+<h4 id="strict_route">strict_route</h4>
+<p><code>auto_route</code> இயக்கப்பட்டிருக்கும்போது கண்டிப்பான ரூட்டிங் விதிகளைச் செயல்படுத்து:</p>
+<p><em>Linux இல்</em>:</p>
+<ul>
+<li>ஆதரிக்கப்படாத பிணையத்தை அணுக முடியாததாக்கு</li>
+<li>பழைய காரணங்களுக்காக, <code>strict_route</code> மற்றும் <code>auto_redirect</code> இரண்டும் இயக்கப்படாதபோது அனைத்து ICMP போக்குவரத்தும் TUN வழியாகச் செல்லாது.</li>
+<li><code>auto_redirect</code> இயக்கப்பட்டிருக்கும்போது, <code>strict_route</code> என்பது <code>SO_BINDTODEVICE</code> போக்குவரத்தையும் பாதிக்கும்:
+<ul>
+<li>இயக்கப்பட்டது: <code>SO_BINDTODEVICE</code> போக்குவரத்து sing-box வழியாகத் திருப்பிவிடப்படும்.</li>
+<li>முடக்கப்பட்டது: <code>SO_BINDTODEVICE</code> போக்குவரத்து sing-box ஐத் தவிர்த்துச் செல்லும்.</li>
+</ul>
+</li>
+</ul>
+<p><em>Windows இல்</em>:</p>
+<ul>
+<li>ஆதரிக்கப்படாத பிணையத்தை அணுக முடியாததாக்கு</li>
+<li>Windows இன் <a href="https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd197552%28v%3Dws.10%29">வழக்கமான பல-இணைப்பு DNS தீர்வு நடத்தையால்</a> ஏற்படும் DNS கசிவைத் தடு</li>
+</ul>
+<p>சில சூழ்நிலைகளில் சில Windows பயன்பாடுகள் (எடுத்துக்காட்டாக VirtualBox) சரியாக இயங்குவதை இது தடுக்கலாம்.</p>
+<h4 id="route_address">route_address</h4>
+<p><code>auto_route</code> இயக்கப்பட்டிருக்கும்போது இயல்புநிலைக்குப் பதிலாக தனிப்பயன் வழித்தடங்களைப் பயன்படுத்து.</p>
+<h4 id="inet4_route_address">inet4_route_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 இல் வழக்கொழிந்தது">
+<p><code>inet4_route_address</code> வழக்கொழிந்தது, sing-box 1.12.0 இல் அகற்றப்படும்; இதற்குப் பதிலாக <a href="#route_address">route_address</a> ஐப் பயன்படுத்தவும்.</p>
+</aside>
+<p><code>auto_route</code> இயக்கப்பட்டிருக்கும்போது இயல்புநிலைக்குப் பதிலாக தனிப்பயன் வழித்தடங்களைப் பயன்படுத்து.</p>
+<h4 id="inet6_route_address">inet6_route_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 இல் வழக்கொழிந்தது">
+<p><code>inet6_route_address</code> வழக்கொழிந்தது, sing-box 1.12.0 இல் அகற்றப்படும்; இதற்குப் பதிலாக <a href="#route_address">route_address</a> ஐப் பயன்படுத்தவும்.</p>
+</aside>
+<p><code>auto_route</code> இயக்கப்பட்டிருக்கும்போது இயல்புநிலைக்குப் பதிலாக தனிப்பயன் வழித்தடங்களைப் பயன்படுத்து.</p>
+<h4 id="route_exclude_address">route_exclude_address</h4>
+<p><code>auto_route</code> இயக்கப்பட்டிருக்கும்போது தனிப்பயன் வழித்தடங்களை விலக்கு.</p>
+<h4 id="inet4_route_exclude_address">inet4_route_exclude_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 இல் வழக்கொழிந்தது">
+<p><code>inet4_route_exclude_address</code> வழக்கொழிந்தது, sing-box 1.12.0 இல் அகற்றப்படும்; இதற்குப் பதிலாக <a href="#route_exclude_address">route_exclude_address</a> ஐப் பயன்படுத்தவும்.</p>
+</aside>
+<p><code>auto_route</code> இயக்கப்பட்டிருக்கும்போது தனிப்பயன் வழித்தடங்களை விலக்கு.</p>
+<h4 id="inet6_route_exclude_address">inet6_route_exclude_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 இல் வழக்கொழிந்தது">
+<p><code>inet6_route_exclude_address</code> வழக்கொழிந்தது, sing-box 1.12.0 இல் அகற்றப்படும்; இதற்குப் பதிலாக <a href="#route_exclude_address">route_exclude_address</a> ஐப் பயன்படுத்தவும்.</p>
+</aside>
+<p><code>auto_route</code> இயக்கப்பட்டிருக்கும்போது தனிப்பயன் வழித்தடங்களை விலக்கு.</p>
+<h4 id="route_address_set">route_address_set</h4>
+<section>
+<section data-tab="auto_redirect இயக்கப்பட்டதுடன்">
+<aside data-type="info" data-title="">
+<p>Linux இல் மட்டுமே ஆதரிக்கப்படுகிறது, மேலும் <code>auto_route</code> மற்றும் <code>auto_redirect</code> இயக்கப்பட வேண்டும்.</p>
+</aside>
+<p>முன்-பொருத்தத்தின்போது குறிப்பிடப்பட்ட விதித் தொகுப்புகளில் உள்ள இலக்கு IP CIDR விதிகளைப் பொருத்து. பொருந்தாத போக்குவரத்து sing-box வழித்தடங்களைத் தவிர்த்துச் செல்லும்.</p>
+<p><code>route.default_mark</code> மற்றும் <code>[dialOptions].routing_mark</code> உடன் முரண்படுகிறது.</p>
+</section>
+<section data-tab="auto_redirect இயக்கப்படாமல்">
+<p>குறிப்பிடப்பட்ட விதித் தொகுப்புகளில் உள்ள இலக்கு IP CIDR விதிகளை வழித்தடங்களில் சேர்; இது <code>route_address</code> இல் சேர்ப்பதற்குச் சமம். பொருந்தாத போக்குவரத்து sing-box வழித்தடங்களைத் தவிர்த்துச் செல்லும்.</p>
+<p>அதிக எண்ணிக்கையிலான வழித்தடங்களைக் கையாள முடியாததால் இது <strong>Android மற்றும் Apple வரைகலை கிளையன்ட்களில் வேலை செய்யாது</strong> என்பதைக் கவனத்தில் கொள்ளவும்; ஆனால் மற்றபடி அனைத்து கட்டளை வரி கிளையன்ட்களிலும் Linux மற்றும் Windows வரைகலை கிளையன்ட்களிலும் நன்றாக வேலை செய்யும்.</p>
+</section>
+</section>
+<h4 id="route_exclude_address_set">route_exclude_address_set</h4>
+<section>
+<section data-tab="auto_redirect இயக்கப்பட்டதுடன்">
+<aside data-type="info" data-title="">
+<p>Linux இல் மட்டுமே ஆதரிக்கப்படுகிறது, மேலும் <code>auto_route</code> மற்றும் <code>auto_redirect</code> இயக்கப்பட வேண்டும்.</p>
+</aside>
+<p>முன்-பொருத்தத்தின்போது குறிப்பிடப்பட்ட விதித் தொகுப்புகளில் உள்ள இலக்கு IP CIDR விதிகளைப் பொருத்து. பொருந்திய போக்குவரத்து sing-box வழித்தடங்களைத் தவிர்த்துச் செல்லும்.</p>
+</section>
+<section data-tab="auto_redirect இயக்கப்படாமல்">
+<p>குறிப்பிடப்பட்ட விதித் தொகுப்புகளில் உள்ள இலக்கு IP CIDR விதிகளை வழித்தடங்களில் சேர்; இது <code>route_exclude_address</code> இல் சேர்ப்பதற்குச் சமம். பொருந்திய போக்குவரத்து sing-box வழித்தடங்களைத் தவிர்த்துச் செல்லும்.</p>
+<p>அதிக எண்ணிக்கையிலான வழித்தடங்களைக் கையாள முடியாததால் இது <strong>Android மற்றும் Apple வரைகலை கிளையன்ட்களில் வேலை செய்யாது</strong> என்பதைக் கவனத்தில் கொள்ளவும்; ஆனால் மற்றபடி அனைத்து கட்டளை வரி கிளையன்ட்களிலும் Linux மற்றும் Windows வரைகலை கிளையன்ட்களிலும் நன்றாக வேலை செய்யும்.</p>
+</section>
+</section>
+<h4 id="endpoint_independent_nat">endpoint_independent_nat</h4>
+<p>இந்த விருப்பம் எந்த விளைவையும் ஏற்படுத்தாது. இதை உள்ளமைவிலிருந்து அகற்றலாம்.</p>
+<p>sing-box 1.14.0 முதல், மேப்பிங் மற்றும் வடிகட்டல் நடத்தையைத் தனிப்பயனாக்க <a href="/ta/docs/configuration/shared/udp-nat/">UDP NAT புலங்கள்</a> ஐப் பயன்படுத்தவும்.</p>
+<h4 id="stack">stack</h4>
+<aside data-type="error" data-title="sing-box 1.15.0 இல் வழக்கொழிந்தது">
+<p><code>stack</code> வழக்கொழிந்தது, sing-box 1.17.0 இல் அகற்றப்படும். sing-tun இன் சொந்த TCP/IP அடுக்கைப் பயன்படுத்த <code>stack</code> விருப்பத்தை அகற்றவும். <a href="/ta/docs/migration/#migrate-tun-stack">இடம்பெயர்வு</a> ஐப் பார்க்கவும்.</p>
+</aside>
+<aside data-type="info" data-title="sing-box 1.15.0 இல் மாற்றங்கள்">
+<p>1.15.0 முதல், sing-tun தனது சொந்த TCP/IP அடுக்கைப் பயன்படுத்துகிறது; இது உச்ச செயல்திறன், ஆற்றல் திறன் மற்றும் நினைவகப் பயன்பாடு ஆகியவற்றில் முந்தைய அனைத்துச் செயலாக்கங்களையும் விடக் கணிசமான மேம்பாடுகளைக் கொண்டுள்ளது.</p>
+<p>⚠️ <code>with_gvisor</code> <a href="/ta/docs/installation/build-from-source/#build-tags">உருவாக்கக் குறிச்சொல்</a> இனி இயல்புநிலையாக சேர்க்கப்படாது; இது இல்லாமல் <code>gvisor</code> அல்லது <code>mixed</code> ஐ உள்ளமைப்பது வழக்கொழிதல் எச்சரிக்கையைத் தூண்டி sing-tun இன் சொந்த TCP/IP அடுக்கிற்குத் திரும்பும்.</p>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0 இல் மாற்றங்கள்">
+<p>🗑️ பழைய LWIP அடுக்கு வழக்கொழிந்து அகற்றப்பட்டுவிட்டது.</p>
+</aside>
+<p>TCP/IP அடுக்கு.</p>
+<table>
+<thead>
+<tr><th>அடுக்கு</th><th>விளக்கம்</th></tr>
+</thead>
+<tbody>
+<tr><td><code>system</code></td><td>கணினிப் பிணைய அடுக்கைப் பயன்படுத்தி L3 இலிருந்து L4 க்கு மொழிபெயர்ப்பு செய்</td></tr>
+<tr><td><code>gvisor</code></td><td><a href="https://github.com/google/gvisor">gVisor</a> இன் மெய்நிகர் பிணைய அடுக்கைப் பயன்படுத்தி L3 இலிருந்து L4 க்கு மொழிபெயர்ப்பு செய்</td></tr>
+<tr><td><code>mixed</code></td><td><code>system</code> TCP அடுக்கும் <code>gvisor</code> UDP அடுக்கும் கலந்தது</td></tr>
+</tbody>
+</table>
+<h4 id="multi_queue">multi_queue</h4>
+<aside data-type="info" data-title="">
+<p>Linux இல் மட்டுமே ஆதரிக்கப்படுகிறது, மேலும் sing-tun இன் சொந்த TCP/IP அடுக்கு தேவை.</p>
+</aside>
+<p><code>IFF_MULTI_QUEUE</code> அடிப்படையிலான பல-வரிசை (multi-queue) ஆதரவை இயக்கு; இது CPU கோர்களின் எண்ணிக்கைக்கு ஏற்ப தரவுத் திறனை அளவிட உதவும்.</p>
+<h4 id="include_interface">include_interface</h4>
+<aside data-type="info" data-title="">
+<p>இடைமுக விதிகள் Linux இல் மட்டுமே ஆதரிக்கப்படுகின்றன, மேலும் <code>auto_route</code> தேவை.</p>
+</aside>
+<p>வழித்தடத்தில் இடைமுகங்களை வரம்புப்படுத்து. இயல்புநிலையாக வரம்பு இல்லை.</p>
+<p><code>exclude_interface</code> உடன் முரண்படுகிறது.</p>
+<h4 id="exclude_interface">exclude_interface</h4>
+<aside data-type="warn" data-title="">
+<p><code>strict_route</code> இயக்கப்பட்டிருக்கும்போது, விலக்கப்பட்ட இடைமுகங்களுக்கான திரும்பும் போக்குவரத்து தானாக விலக்கப்படாது; எனவே அவற்றையும் சேர்க்கவும் (எடுத்துக்காட்டு: <code>br-lan</code> மற்றும் <code>pppoe-wan</code>).</p>
+</aside>
+<p>வழித்தடத்திலிருந்து இடைமுகங்களை விலக்கு.</p>
+<p><code>include_interface</code> உடன் முரண்படுகிறது.</p>
+<h4 id="include_uid">include_uid</h4>
+<aside data-type="info" data-title="">
+<p>UID விதிகள் Linux இல் மட்டுமே ஆதரிக்கப்படுகின்றன, மேலும் <code>auto_route</code> தேவை.</p>
+</aside>
+<p>வழித்தடத்தில் பயனர்களை வரம்புப்படுத்து. இயல்புநிலையாக வரம்பு இல்லை.</p>
+<h4 id="include_uid_range">include_uid_range</h4>
+<p>வழித்தடத்தில் பயனர்களை வரம்பாக (range) வரம்புப்படுத்து.</p>
+<h4 id="exclude_uid">exclude_uid</h4>
+<p>வழித்தடத்திலிருந்து பயனர்களை விலக்கு.</p>
+<h4 id="exclude_uid_range">exclude_uid_range</h4>
+<p>வழித்தடத்திலிருந்து பயனர்களை வரம்பாக விலக்கு.</p>
+<h4 id="include_android_user">include_android_user</h4>
+<aside data-type="info" data-title="">
+<p>Android பயனர் மற்றும் தொகுப்பு விதிகள் Android இல் மட்டுமே ஆதரிக்கப்படுகின்றன, மேலும் <code>auto_route</code> தேவை.</p>
+</aside>
+<p>வழித்தடத்தில் Android பயனர்களை வரம்புப்படுத்து.</p>
+<table>
+<thead>
+<tr><th>பொது பயனர்</th><th>ஐடி</th></tr>
+</thead>
+<tbody>
+<tr><td>முதன்மை (Main)</td><td>0</td></tr>
+<tr><td>பணி சுயவிவரம் (Work Profile)</td><td>10</td></tr>
+</tbody>
+</table>
+<h4 id="include_package">include_package</h4>
+<p>வழித்தடத்தில் Android தொகுப்புகளை வரம்புப்படுத்து.</p>
+<h4 id="exclude_package">exclude_package</h4>
+<p>வழித்தடத்திலிருந்து Android தொகுப்புகளை விலக்கு.</p>
+<h4 id="include_mac_address">include_mac_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<aside data-type="info" data-title="">
+<p><code>auto_route</code> மற்றும் <code>auto_redirect</code> இயக்கப்பட்ட Linux இல் மட்டுமே ஆதரிக்கப்படுகிறது.</p>
+</aside>
+<p>வழித்தடத்தில் MAC முகவரிகளை வரம்புப்படுத்து. இயல்புநிலையாக வரம்பு இல்லை.</p>
+<p><code>exclude_mac_address</code> உடன் முரண்படுகிறது.</p>
+<h4 id="exclude_mac_address">exclude_mac_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<aside data-type="info" data-title="">
+<p><code>auto_route</code> மற்றும் <code>auto_redirect</code> இயக்கப்பட்ட Linux இல் மட்டுமே ஆதரிக்கப்படுகிறது.</p>
+</aside>
+<p>வழித்தடத்திலிருந்து MAC முகவரிகளை விலக்கு.</p>
+<p><code>include_mac_address</code> உடன் முரண்படுகிறது.</p>
+<h4 id="platform">platform</h4>
+<p>கிளையன்ட் பயன்பாடுகள் வழங்கும் இயங்குதள-குறிப்பிட்ட அமைப்புகள்.</p>
+<h4 id="platformhttp_proxy">platform.http_proxy</h4>
+<p>கணினி HTTP ப்ராக்ஸி அமைப்புகள்.</p>
+<h4 id="platformhttp_proxyenabled">platform.http_proxy.enabled</h4>
+<p>கணினி HTTP ப்ராக்ஸியை இயக்கு.</p>
+<h4 id="platformhttp_proxyserver">platform.http_proxy.server</h4>
+<p><strong>அவசியம்</strong></p>
+<p>HTTP ப்ராக்ஸி சர்வர் முகவரி.</p>
+<h4 id="platformhttp_proxyserver_port">platform.http_proxy.server_port</h4>
+<p><strong>அவசியம்</strong></p>
+<p>HTTP ப்ராக்ஸி சர்வர் போர்ட்.</p>
+<h4 id="platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</h4>
+<aside data-type="info" data-title="">
+<p>Apple இயங்குதளங்களில், <code>bypass_domain</code> உருப்படிகள் ஹோஸ்ட்பெயர் <strong>பின்னொட்டுகளைப்</strong> பொருத்தும்.</p>
+</aside>
+<p>HTTP ப்ராக்ஸியைத் தவிர்த்துச் செல்லும் ஹோஸ்ட்பெயர்கள்.</p>
+<h4 id="platformhttp_proxymatch_domain">platform.http_proxy.match_domain</h4>
+<aside data-type="info" data-title="">
+<p>Apple இயங்குதளங்களின் வரைகலை கிளையன்ட்களில் மட்டுமே ஆதரிக்கப்படுகிறது.</p>
+</aside>
+<p>HTTP ப்ராக்ஸியைப் பயன்படுத்தும் ஹோஸ்ட்பெயர்கள்.</p>
+<h3 id="udp-nat-fields">UDP NAT புலங்கள்</h3>
+<p>விவரங்களுக்கு <a href="/ta/docs/configuration/shared/udp-nat/">UDP NAT புலங்கள்</a> ஐப் பார்க்கவும்.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ta","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Tun","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/tun","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ta","slug":["configuration","inbound","tun"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ta","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ta","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tun · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ta/docs/configuration/inbound/tun/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

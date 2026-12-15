@@ -1,0 +1,397 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-server","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"zh-Hant","slug":["configuration","endpoint","openvpn-server"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"zh-Hant","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","zh-Hant","docs","configuration","endpoint","openvpn-server",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"zh-Hant","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T5638,<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<aside data-type="info" data-title="sing-box 1.15.0 中的變更">
+<ul>
+<li>➕ <a href="#usersaddress">users.address</a></li>
+</ul>
+</aside>
+<h2 id="結構">結構</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-server&quot;,
+  &quot;tag&quot;: &quot;ovpn-server&quot;,
+
+  ... // 監聽欄位
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;remote&quot;: &quot;&quot;,
+  &quot;remote_port&quot;: 0,
+  &quot;max_clients&quot;: 1024,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;subnet&quot;,
+  &quot;duplicate_cn&quot;: false,
+  &quot;users&quot;: [
+    {
+      &quot;username&quot;: &quot;&quot;,
+      &quot;password&quot;: &quot;&quot;,
+      &quot;address&quot;: []
+    }
+  ],
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;key&quot;: [],
+    &quot;key_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;verify_client_certificate&quot;: &quot;require&quot;,
+    &quot;client_name&quot;: &quot;&quot;,
+    &quot;client_name_type&quot;: &quot;name&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;tls_crypt&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;,
+      &quot;force_cookie&quot;: false
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;push&quot;: {
+    &quot;routes&quot;: [],
+    &quot;dns&quot;: [],
+    &quot;dns_servers&quot;: [],
+    &quot;search_domains&quot;: [],
+    &quot;dhcp_options&quot;: [],
+    &quot;redirect_gateway&quot;: false,
+    &quot;redirect_gateway_flags&quot;: [],
+    &quot;block_outside_dns&quot;: false,
+    &quot;ping_interval&quot;: &quot;&quot;,
+    &quot;ping_restart&quot;: &quot;&quot;
+  },
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;handshake_window&quot;: &quot;1m&quot;,
+
+  ... // UDP NAT 欄位
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>當內容只有一項時，可以省略 JSON 陣列 [] 標記。</p>
+</aside>
+<h2 id="監聽欄位">監聽欄位</h2>
+<p>詳情請參閱<a href="/zh-Hant/docs/configuration/shared/listen/">監聽欄位</a>。<code>udp_timeout</code> 屬於下方的 <a href="#udp-nat-%E6%AC%84%E4%BD%8D">UDP NAT 欄位</a>。</p>
+<h2 id="欄位">欄位</h2>
+<h3 id="system">system</h3>
+<p>使用系統介面。</p>
+<p>需要權限，且不得與現有的系統介面衝突。</p>
+<p>停用時，sing-box 會使用內部網路堆疊。</p>
+<h3 id="name">name</h3>
+<p>系統介面的自訂介面名稱。</p>
+<p>預設使用自動產生的 <code>ovpn</code> 介面名稱。</p>
+<h3 id="mtu">mtu</h3>
+<p>OpenVPN 介面 MTU。</p>
+<p>預設使用 <code>1500</code>。</p>
+<h3 id="mode">mode</h3>
+<p>OpenVPN 工作階段模式，可為 <code>tls</code> 或 <code>static_key</code>。</p>
+<p>預設使用 <code>tls</code>。</p>
+<p><code>static_key</code> 僅服務單一對等端，沒有 TLS 控制通道，也不提供前向保密。</p>
+<h3 id="network">network</h3>
+<p>OpenVPN 傳輸網路，可為 <code>udp</code> 或 <code>tcp</code>。</p>
+<p>預設使用 <code>udp</code>。</p>
+<p>每個端點僅服務一種傳輸網路；若要同時服務 TCP 與 UDP，請設定兩個端點，並使用各自獨立的 <code>address</code> 子網路。</p>
+<h3 id="remote">remote</h3>
+<p>UDP <code>static_key</code> 伺服器的固定遠端對等端位址。</p>
+<p>在 UDP <code>static_key</code> 模式下，須與 <code>remote_port</code> 一併設定。</p>
+<h3 id="remote_port">remote_port</h3>
+<p>UDP <code>static_key</code> 伺服器的固定遠端對等端連接埠。</p>
+<p>在 UDP <code>static_key</code> 模式下，須與 <code>remote</code> 一併設定。</p>
+<h3 id="max_clients">max_clients</h3>
+<p>已建立及等待中的 TLS 用戶端工作階段數量上限。</p>
+<p>預設使用 <code>1024</code>。最大值為 <code>16777215</code>。</p>
+<p>在 <code>static_key</code> 模式下必須為 <code>0</code> 或 <code>1</code>。</p>
+<h3 id="address">address</h3>
+<p><strong>必填</strong></p>
+<p>OpenVPN 伺服器位址前綴清單。</p>
+<p>最多支援一個 IPv4 前綴和一個 IPv6 前綴。</p>
+<p>前綴位址會指派給伺服器介面。套用遮罩後的前綴會作為用戶端位址池與路由。</p>
+<p>第一個 IPv4 與 IPv6 前綴位址會作為端點的本機位址。</p>
+<p>在 <code>static_key</code> 模式下，這些是本機通道前綴，而非位址池。</p>
+<h3 id="peer_address">peer_address</h3>
+<p>IPv4 通道對等端位址。</p>
+<p>在 <code>static_key</code> 模式下設定 IPv4 <code>address</code> 時必填。</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>IPv6 通道對等端位址。</p>
+<p>在 <code>static_key</code> 模式下設定 IPv6 <code>address</code> 時必填。</p>
+<h3 id="topology">topology</h3>
+<p>推送給用戶端的 OpenVPN 拓撲，可為 <code>subnet</code>、<code>p2p</code> 或 <code>net30</code>。</p>
+<p>TLS 模式預設使用 <code>subnet</code>。<code>static_key</code> 模式預設使用 <code>p2p</code>。</p>
+<h3 id="duplicate_cn">duplicate_cn</h3>
+<p>允許多個使用相同已驗證憑證一般名稱（CN）或使用者名稱的用戶端同時連線。</p>
+<p>停用時，新驗證的工作階段會取代具有相同身分的現有工作階段，並在可用時沿用其通道位址。</p>
+<p>預設停用。</p>
+<p>僅適用於 TLS 模式。</p>
+<h3 id="users">users</h3>
+<p>OpenVPN 使用者名稱/密碼使用者清單。</p>
+<p>設定後，除了 <code>tls.verify_client_certificate</code> 所設定的任何憑證策略外，用戶端還必須通過使用者名稱/密碼驗證。</p>
+<p>僅適用於 TLS 模式。</p>
+<h3 id="usersusername">users.username</h3>
+<p>使用者名稱。</p>
+<h3 id="userspassword">users.password</h3>
+<p>密碼。</p>
+<h3 id="usersaddress">users.address</h3>
+<aside data-type="info" data-title="自 sing-box 1.15.0 起"></aside>
+<p>為該使用者保留的 <a href="#address">address</a> 範圍內 IP 前綴清單。</p>
+<h3 id="static_key">static_key</h3>
+<p>OpenVPN 靜態金鑰內容。</p>
+<p>在 <code>static_key</code> 模式下必填。</p>
+<p>與 <code>static_key_path</code> 衝突。</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>OpenVPN 靜態金鑰路徑。</p>
+<p>在 <code>static_key</code> 模式下未設定 <code>static_key</code> 時必填。</p>
+<p>與 <code>static_key</code> 衝突。</p>
+<h3 id="key_direction">key_direction</h3>
+<p>靜態金鑰方向，可為 <code>server</code> 或 <code>client</code>。</p>
+<p>留空時以雙向方式使用金鑰。慣例上，伺服器使用 <code>server</code>，對等端使用 <code>client</code>。</p>
+<p>僅適用於 <code>static_key</code> 模式。</p>
+<h3 id="tls">tls</h3>
+<p>在 TLS 模式下必填。</p>
+<p>OpenVPN 控制通道 TLS 設定。</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>TLS 伺服器憑證內容。</p>
+<p><code>tls.certificate</code> 與 <code>tls.certificate_path</code> 須擇一設定。</p>
+<p>與 <code>tls.certificate_path</code> 衝突。</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>TLS 伺服器憑證路徑。</p>
+<p><code>tls.certificate</code> 與 <code>tls.certificate_path</code> 須擇一設定。</p>
+<p>與 <code>tls.certificate</code> 衝突。</p>
+<h3 id="tlskey">tls.key</h3>
+<p>TLS 伺服器私密金鑰內容。</p>
+<p><code>tls.key</code> 與 <code>tls.key_path</code> 須擇一設定。</p>
+<p>與 <code>tls.key_path</code> 衝突。</p>
+<h3 id="tlskey_path">tls.key_path</h3>
+<p>TLS 伺服器私密金鑰路徑。</p>
+<p><code>tls.key</code> 與 <code>tls.key_path</code> 須擇一設定。</p>
+<p>與 <code>tls.key</code> 衝突。</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>TLS CA 憑證內容，用於驗證用戶端憑證。</p>
+<p>當 <code>tls.verify_client_certificate</code> 為 <code>require</code> 或 <code>optional</code> 時，<code>tls.client_certificate</code>、<code>tls.client_certificate_path</code> 與 <code>tls.peer_fingerprint</code> 須擇一設定。</p>
+<p>與 <code>tls.client_certificate_path</code> 衝突。</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>TLS CA 憑證路徑，用於驗證用戶端憑證。</p>
+<p>當 <code>tls.verify_client_certificate</code> 為 <code>require</code> 或 <code>optional</code> 時，<code>tls.client_certificate</code>、<code>tls.client_certificate_path</code> 與 <code>tls.peer_fingerprint</code> 須擇一設定。</p>
+<p>與 <code>tls.client_certificate</code> 衝突。</p>
+<h3 id="tlsverify_client_certificate">tls.verify_client_certificate</h3>
+<p>OpenVPN 用戶端憑證策略，可為 <code>require</code>、<code>optional</code> 或 <code>none</code>。</p>
+<p>預設使用 <code>require</code>。</p>
+<p>設為 <code>optional</code> 時，若用戶端提供憑證則會驗證，但也允許沒有憑證的用戶端。</p>
+<p>設為 <code>none</code> 時，不會要求用戶端憑證。</p>
+<h3 id="tlsclient_name">tls.client_name</h3>
+<p>預期的用戶端憑證名稱。留空時停用。</p>
+<h3 id="tlsclient_name_type">tls.client_name_type</h3>
+<p><code>tls.client_name</code> 所比對的憑證欄位，可為 <code>subject</code>、<code>name</code> 或 <code>name-prefix</code>。</p>
+<p>設定 <code>tls.client_name</code> 時預設使用 <code>name</code>。</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>允許的用戶端葉憑證 SHA-256 指紋。可在沒有用戶端 CA 的情況下僅以指紋進行驗證。</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>憑證撤銷清單的路徑，用於拒絕已撤銷的用戶端憑證。</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>用戶端憑證必須具備的金鑰用途遮罩，使用 OpenVPN <code>remote-cert-ku</code> 格式。</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>用戶端憑證必須具備的延伸金鑰用途。與明確設定的 <code>tls.remote_certificate_tls</code> 衝突。</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>用戶端憑證用途檢查，可為 <code>server</code>、<code>client</code> 或 <code>none</code>。預設使用 <code>client</code>。</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>憑證設定檔，可為 <code>insecure</code>、<code>legacy</code>、<code>preferred</code> 或 <code>suiteb</code>。</p>
+<p>預設使用 <code>legacy</code>。</p>
+<p><code>insecure</code> 會接受以 MD5 和 SHA-1 簽署的憑證鏈及較短的舊式金鑰，以相容無法變更的對等端。僅在對等端無法升級時使用。<code>legacy</code> 接受 SHA-1，但拒絕 MD5 簽章；<code>preferred</code> 則要求更強的簽章與金鑰。</p>
+<p>選擇 <code>suiteb</code> 時，若 <code>tls.cipher</code> 留空，TLS 1.2 加密套件清單預設使用 Suite B ECDHE-ECDSA AES-GCM 套件；若 <code>tls.groups</code> 留空，TLS 群組預設使用 <code>secp256r1</code> 和 <code>secp384r1</code>。</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>已棄用的 Netscape 憑證類型檢查，可為 <code>server</code> 或 <code>client</code>。</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>最低 TLS 版本。預設使用 <code>1.2</code>。</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>最高 TLS 版本。預設使用支援的最高版本。</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>TLS 1.2 及更早版本允許的 OpenSSL 或 IANA 加密套件名稱，以冒號分隔，例如 <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> 或 <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>。清單順序會被忽略。</p>
+<p>留空時使用預設的 TLS 加密套件。</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>以冒號分隔的 TLS 金鑰交換群組。清單順序會被忽略。</p>
+<p>支援的群組為 <code>X25519</code>、<code>X25519MLKEM768</code>、<code>secp256r1</code>、<code>secp384r1</code> 和 <code>secp521r1</code>，包括其常見的 OpenSSL 與 NIST 別名。名稱不區分大小寫。</p>
+<p>留空時使用預設的 TLS 群組。</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>OpenVPN 控制通道封裝。</p>
+<p>等同於 OpenVPN 的 <code>tls-auth</code>、<code>tls-crypt</code> 和 <code>tls-crypt-v2</code>。</p>
+<p>預設停用。</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p><strong>必填</strong></p>
+<p>控制通道封裝類型，可為 <code>tls_auth</code>、<code>tls_crypt</code> 或 <code>tls_crypt_v2</code>。</p>
+<p>使用 <code>tls_crypt_v2</code> 時，金鑰為伺服器金鑰。</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>控制通道封裝金鑰內容。</p>
+<p><code>tls.control_wrap.key</code> 與 <code>tls.control_wrap.key_path</code> 須擇一設定。</p>
+<p>與 <code>tls.control_wrap.key_path</code> 衝突。</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>控制通道封裝金鑰路徑。</p>
+<p><code>tls.control_wrap.key</code> 與 <code>tls.control_wrap.key_path</code> 須擇一設定。</p>
+<p>與 <code>tls.control_wrap.key</code> 衝突。</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p>OpenVPN <code>tls-auth</code> 金鑰方向，可為 <code>server</code> 或 <code>client</code>。</p>
+<p>僅在 <code>tls.control_wrap.type</code> 為 <code>tls_auth</code> 時適用。</p>
+<p><code>server</code> 對應 OpenVPN 金鑰方向 <code>0</code>，<code>client</code> 對應 <code>1</code>；慣例上伺服器使用 <code>0</code>，用戶端使用 <code>1</code>。</p>
+<p>留空時以雙向方式使用金鑰，與兩端皆省略 <code>key-direction</code> 時的行為一致。</p>
+<h3 id="tlscontrol_wrapforce_cookie">tls.control_wrap.force_cookie</h3>
+<p>要求透過 UDP 連線的 <code>tls-crypt-v2</code> 用戶端支援無狀態工作階段 Cookie。</p>
+<p>僅在 <code>tls.control_wrap.type</code> 為 <code>tls_crypt_v2</code> 時適用。停用時，會依照上游 <code>allow-noncookie</code> 行為接受不支援 Cookie 的用戶端。</p>
+<p>預設停用。</p>
+<h3 id="cipher">cipher</h3>
+<p><code>static_key</code> 模式所用的資料通道加密演算法。</p>
+<p>留空時使用上游靜態金鑰模式的預設值 <code>BF-CBC</code>。支援的靜態金鑰加密演算法為
+AES-CBC、ARIA-CBC、Camellia-CBC、DES-CBC、Blowfish-CBC、CAST5-CBC 系列，以及 <code>SEED-CBC</code>、<code>SM4-CBC</code> 和 <code>NONE</code>。</p>
+<p>僅適用於 <code>static_key</code> 模式。</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>允許的 OpenVPN 資料通道加密演算法。</p>
+<p>預設使用 <code>AES-256-GCM</code>、<code>AES-128-GCM</code> 和 <code>CHACHA20-POLY1305</code>。</p>
+<p>AES-GCM 系列包括 <code>AES-192-GCM</code>。保留的加密演算法包括 AES、ARIA、Camellia、
+DES、Blowfish 和 CAST5 的 CBC、CFB 與 OFB 形式，SEED 和 SM4 的 CBC、CFB 與 OFB 形式，以及 <code>NONE</code>。CFB 與 OFB 僅適用於 TLS 模式。</p>
+<p>僅適用於 TLS 模式。</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>供不支援加密演算法協商之舊版用戶端使用的 OpenVPN 資料通道加密演算法。</p>
+<p>等同於 OpenVPN 的 <code>data-ciphers-fallback</code>。</p>
+<p>預設停用。</p>
+<p>僅適用於 TLS 模式。</p>
+<h3 id="auth">auth</h3>
+<p>OpenVPN 資料通道驗證摘要演算法。</p>
+<p>預設使用 <code>SHA1</code>。僅套用於非 AEAD 資料加密演算法與 <code>tls_auth</code>。</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>用於限制 TCP MSS 的最大封裝後封包大小。上游預設計算方式在預設 MTU 下使用 <code>1492</code>。</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>停用 MSS 限制，包括預設限制。</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>明確設定 <code>mss_fix</code> 時的計算模式，可為 <code>mtu</code> 或 <code>fixed</code>。需要設定 <code>mss_fix</code>。</p>
+<h3 id="replay_window">replay_window</h3>
+<p>UDP 資料通道重放視窗大小。預設使用 <code>64</code>。</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>UDP 重放視窗時長。預設使用 <code>15s</code>。此值必須為整數秒。</p>
+<h3 id="push">push</h3>
+<p>推送給用戶端的選項。</p>
+<h3 id="pushroutes">push.routes</h3>
+<p>要推送給用戶端的路由。</p>
+<p>可混合使用 IPv4 與 IPv6 前綴。</p>
+<h3 id="pushdns">push.dns</h3>
+<p>要推送給用戶端的 DNS 伺服器位址。</p>
+<p>使用舊式的 <code>dhcp-option DNS</code>/<code>DNS6</code>。在相容的用戶端上，推送的新式 DNS 伺服器群組會覆寫這些位址。</p>
+<h3 id="pushdns_servers">push.dns_servers</h3>
+<p>要推送的新式 OpenVPN DNS 伺服器群組。每個項目包含 <code>priority</code>、<code>addresses</code>，以及選填的 <code>resolve_domains</code>、<code>dnssec</code>、<code>transport</code> 和 <code>sni</code>。</p>
+<p>位址接受 IP 位址或 <code>IP:port</code>（IPv6 連接埠使用 <code>[IPv6]:port</code>）。<code>transport</code> 可為 <code>plain</code>、<code>dot</code> 或 <code>doh</code>；<code>dnssec</code> 可為 <code>yes</code>、<code>optional</code> 或 <code>no</code>。OpenVPN 用戶端僅套用優先順序數字最小的群組。</p>
+<h3 id="pushsearch_domains">push.search_domains</h3>
+<p>要推送的新式 OpenVPN 搜尋網域。</p>
+<h3 id="pushdhcp_options">push.dhcp_options</h3>
+<p>要推送的其他舊式 <code>dhcp-option</code> 值，不含 <code>dhcp-option</code> 前綴。</p>
+<h3 id="pushredirect_gateway">push.redirect_gateway</h3>
+<p>向用戶端推送 <code>redirect-gateway</code>，依照 <code>push.redirect_gateway_flags</code> 將用戶端流量經由 VPN 路由。</p>
+<p><code>push.redirect_gateway_flags</code> 為空時，預設使用 <code>def1</code>。</p>
+<h3 id="pushredirect_gateway_flags">push.redirect_gateway_flags</h3>
+<p>要推送給用戶端的 OpenVPN <code>redirect-gateway</code> 旗標。</p>
+<p>僅在啟用 <code>push.redirect_gateway</code> 時適用。</p>
+<p>預設使用 <code>def1</code>。</p>
+<h3 id="pushblock_outside_dns">push.block_outside_dns</h3>
+<p>向用戶端推送 <code>block-outside-dns</code>，在 Windows 用戶端上封鎖 VPN 以外的 DNS 查詢。</p>
+<h3 id="pushping_interval">push.ping_interval</h3>
+<p>推送給用戶端的 OpenVPN <code>ping</code> 間隔。</p>
+<p>未傳送任何封包經過此間隔後，用戶端會向伺服器傳送資料通道 ping。</p>
+<p>此值必須為整數秒。</p>
+<p>預設停用。</p>
+<h3 id="pushping_restart">push.ping_restart</h3>
+<p>推送給用戶端的 OpenVPN <code>ping-restart</code> 逾時。</p>
+<p>未收到任何封包經過此逾時後，用戶端會重新連線至伺服器。</p>
+<p>此值必須為整數秒。</p>
+<p>預設停用。</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>未向用戶端傳送任何封包經過此間隔後，伺服器會傳送資料通道 ping。</p>
+<p>此值套用於伺服器。若要設定用戶端，請使用 <code>push.ping_interval</code>。</p>
+<p>此值必須為整數秒。</p>
+<p>預設停用。</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>未收到任何封包經過此時間後，伺服器會關閉該用戶端工作階段。</p>
+<p>此值套用於伺服器。若要設定用戶端，請使用 <code>push.ping_restart</code>。</p>
+<p>此值必須為整數秒。</p>
+<p>預設停用。</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>OpenVPN TLS 重新協商間隔。</p>
+<p>留空時使用 OpenVPN 預設值 <code>1h</code>。</p>
+<p>僅適用於 TLS 模式。</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>停用依時間進行的 TLS 重新協商，包括預設間隔。</p>
+<p>僅適用於 TLS 模式。</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>傳輸達此位元組數後重新協商資料通道金鑰。<code>0</code> 會使用取決於加密演算法的 OpenVPN 預設值。</p>
+<p>僅適用於 TLS 模式。</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>傳輸達此封包數後重新協商資料通道金鑰。<code>0</code> 會使用取決於加密演算法的 OpenVPN 預設值。</p>
+<p>僅適用於 TLS 模式。</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>初始 TLS 交握及每次 TLS 重新協商允許的最長時間。</p>
+<p>預設使用 <code>1m</code>。</p>
+<p>僅適用於 TLS 模式。</p>
+<h2 id="udp-nat-欄位">UDP NAT 欄位</h2>
+<p>這些欄位用於設定經由 OpenVPN 介面之流量的 UDP 工作階段。</p>
+<p>詳情請參閱 <a href="/zh-Hant/docs/configuration/shared/udp-nat/">UDP NAT 欄位</a>。</p>
+14:["$","$L23",null,{"lang":"zh-Hant","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenVPN 伺服器","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"OpenVPN 伺服器 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-Hant/docs/configuration/endpoint/openvpn-server/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

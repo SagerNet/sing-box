@@ -1,0 +1,266 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/rule_action","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"bg","slug":["configuration","dns","rule_action"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"bg","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","bg","docs","configuration","dns","rule_action",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"bg","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T3dff,<aside data-type="info" data-title="Промени в sing-box 1.14.0">
+<ul>
+<li>⏳ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#evaluate">evaluate</a></li>
+<li>➕ <a href="#respond">respond</a></li>
+<li>➕ <a href="#disable_optimistic_cache">disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">timeout</a></li>
+<li>➕ <a href="#race">race</a></li>
+<li>➕ <a href="#speculative">speculative</a></li>
+<li>➕ <a href="#remove_client_subnet">remove_client_subnet</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Промени в sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#predefined">predefined</a></li>
+</ul>
+</aside>
+<h3 id="структура">Структура</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;&quot;,
+  &quot;race&quot;: false,
+
+  ... // Полета за действието
+}
+</code></pre>
+<h4 id="action">action</h4>
+<p>Действието, което да се изпълни. По подразбиране се използва <code>route</code>.</p>
+<h4 id="race">race</h4>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<p>Достъпно само с действията <code>route</code>, <code>respond</code>, <code>reject</code> и <code>predefined</code>.</p>
+<p>Изисква <a href="/bg/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> (за логическите правила – в подправилата).
+В конфликт със <code>speculative</code>.</p>
+<p>По подразбиране правилата се съпоставят едно след друго в изброения ред: правило с <code>match_response</code>
+изчаква отговорите, към които се отнася, и никое следващо правило не се съпоставя, докато то не бъде оценено.</p>
+<p>Правило с активирано <code>race</code> не спазва този ред: съпоставянето на правилата продължава след него, докато
+отговорите, към които се отнася, все още са в изчакване, така че съпоставянето на race правилата протича паралелно – помежду им
+и с правилата след тях. Всяко race правило се оценява веднага щом отговорите, към които
+се отнася, станат достъпни, а първото съвпаднало race правило незабавно прекратява оценяването на правилата;
+останалите заявки се отменят.</p>
+<p>Правилата без <code>race</code> продължават да действат строго в изброения ред: докато предходно race правило
+все още не е оценено, действието на всяко друго съвпаднало правило се задържа, докато не стане ясно, че никое race правило
+не е съвпаднало.</p>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;,  // по подразбиране
+  &quot;server&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route</code> наследява класическото поведение на правилата за насочване на DNS заявки към посочения сървър.</p>
+<h4 id="server">server</h4>
+<p><strong>Задължително</strong></p>
+<p>Етикет на целевия сървър.</p>
+<h4 id="speculative">speculative</h4>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<p>В конфликт с <code>race</code>. Няма ефект без предходно правило <code>race</code>.</p>
+<p>По подразбиране никоя заявка не се изпраща паралелно с изчакващите race правила: съвпаднало действие <code>route</code>
+задържа заявката си, докато не стане ясно, че никое race правило не е съвпаднало.</p>
+<p>Когато <code>speculative</code> е активирано, заявката се изпраща веднага щом правилото съвпадне, паралелно с
+изчакващите race правила; отговорът ѝ се използва едва след като никое race правило не е съвпаднало.</p>
+<h4 id="strategy">strategy</h4>
+<aside data-type="error" data-title="Остаряло в sing-box 1.14.0">
+<p><code>strategy</code> е остаряло в sing-box 1.14.0 и ще бъде премахнато в sing-box 1.16.0.</p>
+</aside>
+<p>Задава стратегията за домейни за тази заявка.</p>
+<p>Една от <code>prefer_ipv4</code> <code>prefer_ipv6</code> <code>ipv4_only</code> <code>ipv6_only</code>.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>Деактивира кеша и записването в кеша за тази заявка.</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<p>Деактивира оптимистичното DNS кеширане за тази заявка.</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>Презаписва TTL в DNS отговорите.</p>
+<h4 id="timeout">timeout</h4>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<p>Заменя времето за изчакване на DNS заявката за съвпадналите заявки.</p>
+<p>Заменя <code>dns.timeout</code>.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>По подразбиране добавя към всяка заявка допълнителен OPT запис <code>edns0-subnet</code> с посочения IP префикс.</p>
+<p>Ако стойността е IP адрес вместо префикс, автоматично се добавя <code>/32</code> или <code>/128</code>.</p>
+<p>Заменя <code>dns.client_subnet</code>.</p>
+<h4 id="remove_client_subnet">remove_client_subnet</h4>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<p>Премахва допълнителния OPT запис <code>edns0-subnet</code> от заявката и потиска <code>dns.client_subnet</code>.</p>
+<p>В конфликт с <code>client_subnet</code>.</p>
+<h3 id="evaluate">evaluate</h3>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;evaluate&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;tag&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>evaluate</code> изпраща DNS заявка към посочения сървър и запазва оценения отговор, за да могат следващите правила
+да се съпоставят с него чрез <a href="/bg/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> и полетата за отговор.
+За разлика от <code>route</code>, то <strong>не</strong> прекратява оценяването на правилата.</p>
+<p>Разрешено е само в DNS правила от най-горно ниво (не в логически подправила).
+Правилата, които използват <a href="/bg/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> или полетата за съвпадение на отговора,
+изискват предходно правило от най-горно ниво с действие <code>evaluate</code>.</p>
+<h4 id="server-1">server</h4>
+<p><strong>Задължително</strong></p>
+<p>Етикет на целевия сървър.</p>
+<h4 id="tag">tag</h4>
+<p>Етикет на оценения отговор.</p>
+<p>Към етикетиран отговор се препраща само чрез <a href="/bg/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> с този етикет;
+<code>match_response: true</code> препраща към отговора на последното действие <code>evaluate</code> без <code>tag</code>.</p>
+<h4 id="speculative-1">speculative</h4>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<p>Няма ефект без предходно правило <code>race</code>.</p>
+<p>По подразбиране никоя заявка не се изпраща паралелно с изчакващите race правила: съвпаднало действие <code>evaluate</code>
+задържа заявката си и съпоставянето на правилата спира там, докато не стане ясно, че никое race правило не е съвпаднало.</p>
+<p>Когато <code>speculative</code> е активирано, заявката се изпраща веднага щом правилото съвпадне, паралелно с
+изчакващите race правила, а съпоставянето на правилата продължава, без да ги изчаква.</p>
+<h4 id="disable_cache-1">disable_cache</h4>
+<p>Деактивира кеша и записването в кеша за тази заявка.</p>
+<h4 id="disable_optimistic_cache-1">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<p>Деактивира оптимистичното DNS кеширане за тази заявка.</p>
+<h4 id="rewrite_ttl-1">rewrite_ttl</h4>
+<p>Презаписва TTL в DNS отговорите.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<p>Заменя времето за изчакване на DNS заявката за съвпадналите заявки.</p>
+<p>Заменя <code>dns.timeout</code>.</p>
+<h4 id="client_subnet-1">client_subnet</h4>
+<p>По подразбиране добавя към всяка заявка допълнителен OPT запис <code>edns0-subnet</code> с посочения IP префикс.</p>
+<p>Ако стойността е IP адрес вместо префикс, автоматично се добавя <code>/32</code> или <code>/128</code>.</p>
+<p>Заменя <code>dns.client_subnet</code>.</p>
+<h4 id="remove_client_subnet-1">remove_client_subnet</h4>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<p>Премахва допълнителния OPT запис <code>edns0-subnet</code> от заявката и потиска <code>dns.client_subnet</code>.</p>
+<p>В конфликт с <code>client_subnet</code>.</p>
+<h3 id="respond">respond</h3>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;respond&quot;
+}
+</code></pre>
+<p><code>respond</code> прекратява оценяването на правилата и връща оценения отговор от предходно действие <a href="/bg/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>.</p>
+<p>Разрешено е само след предходно правило <code>evaluate</code> от най-горно ниво. Ако по време на изпълнение действието бъде достигнато без оценен отговор, заявката завършва с грешка, вместо да премине към следващите правила.</p>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route-options</code> задава опции за маршрутизиране.</p>
+<h3 id="reject">reject</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;&quot;,
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code> отхвърля DNS заявки.</p>
+<h4 id="method">method</h4>
+<ul>
+<li><code>default</code>: отговаря с REFUSED.</li>
+<li><code>drop</code>: отхвърля заявката без отговор.</li>
+</ul>
+<p>По подразбиране се използва <code>default</code>.</p>
+<h4 id="no_drop">no_drop</h4>
+<p>Ако не е активирано, <code>method</code> ще бъде временно презаписан на <code>drop</code> след 50 задействания за 30 s.</p>
+<p>Не е достъпно, когато <code>method</code> е зададен на drop.</p>
+<h3 id="predefined">predefined</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;predefined&quot;,
+  &quot;rcode&quot;: &quot;&quot;,
+  &quot;answer&quot;: [],
+  &quot;ns&quot;: [],
+  &quot;extra&quot;: []
+}
+</code></pre>
+<p><code>predefined</code> отговаря с предварително зададени DNS записи.</p>
+<h4 id="rcode">rcode</h4>
+<p>Кодът на отговора.</p>
+<table>
+<thead>
+<tr><th>Стойност</th><th>Стойност в наследения rcode сървър</th><th>Описание</th></tr>
+</thead>
+<tbody>
+<tr><td><code>NOERROR</code></td><td><code>success</code></td><td>OK</td></tr>
+<tr><td><code>FORMERR</code></td><td><code>format_error</code></td><td>Грешна заявка</td></tr>
+<tr><td><code>SERVFAIL</code></td><td><code>server_failure</code></td><td>Грешка на сървъра</td></tr>
+<tr><td><code>NXDOMAIN</code></td><td><code>name_error</code></td><td>Не е намерено</td></tr>
+<tr><td><code>NOTIMP</code></td><td><code>not_implemented</code></td><td>Не е реализирано</td></tr>
+<tr><td><code>REFUSED</code></td><td><code>refused</code></td><td>Отказано</td></tr>
+</tbody>
+</table>
+<p>По подразбиране се използва <code>NOERROR</code>.</p>
+<h4 id="answer">answer</h4>
+<p>Списък с текстови DNS записи, връщани като отговори.</p>
+<p>Примери:</p>
+<table>
+<thead>
+<tr><th>Тип запис</th><th>Пример</th></tr>
+</thead>
+<tbody>
+<tr><td><code>A</code></td><td><code>localhost. IN A 127.0.0.1</code></td></tr>
+<tr><td><code>AAAA</code></td><td><code>localhost. IN AAAA ::1</code></td></tr>
+<tr><td><code>TXT</code></td><td><code>localhost. IN TXT \&quot;Hello\&quot;</code></td></tr>
+</tbody>
+</table>
+<h4 id="ns">ns</h4>
+<p>Списък с текстови DNS записи, връщани като сървъри за имена.</p>
+<h4 id="extra">extra</h4>
+<p>Списък с текстови DNS записи, връщани като допълнителни записи.</p>
+14:["$","$L23",null,{"lang":"bg","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Действие на DNS правило","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Действие на DNS правило · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/bg/docs/configuration/dns/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

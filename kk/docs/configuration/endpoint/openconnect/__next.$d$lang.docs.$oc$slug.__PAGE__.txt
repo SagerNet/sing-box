@@ -1,0 +1,442 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T817b,<aside data-type="info" data-title="sing-box 1.14.0 нұсқасынан бастап"></aside>
+<aside data-type="info" data-title="sing-box 1.15.0 нұсқасындағы өзгерістер">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<p><strong>Тек клиент</strong></p>
+<h2 id="structure">Құрылым</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openconnect&quot;,
+  &quot;tag&quot;: &quot;oc-client&quot;,
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+
+  ... // UDP NAT өрістері
+
+  &quot;server&quot;: &quot;vpn.example.com&quot;,
+  &quot;flavor&quot;: &quot;anyconnect&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_group&quot;: &quot;&quot;,
+  &quot;cookie&quot;: &quot;&quot;,
+  &quot;token&quot;: {
+    &quot;mode&quot;: &quot;&quot;,
+    &quot;secret&quot;: &quot;&quot;,
+    &quot;secret_path&quot;: &quot;&quot;,
+    &quot;pin&quot;: &quot;&quot;,
+    &quot;password&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;counter&quot;: 0
+  },
+  &quot;reported_os&quot;: &quot;&quot;,
+  &quot;user_agent&quot;: &quot;&quot;,
+  &quot;version&quot;: &quot;&quot;,
+  &quot;local_hostname&quot;: &quot;&quot;,
+  &quot;mobile&quot;: {
+    &quot;platform_version&quot;: &quot;&quot;,
+    &quot;device_type&quot;: &quot;&quot;,
+    &quot;device_unique_id&quot;: &quot;&quot;
+  },
+  &quot;csd&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;hip&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;tncc&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;user_agent&quot;: &quot;&quot;,
+    &quot;machine_identification_enabled&quot;: false,
+    &quot;certificates&quot;: [
+      {
+        &quot;certificate&quot;: [],
+        &quot;certificate_path&quot;: &quot;&quot;
+      }
+    ]
+  },
+  &quot;fortinet_host_check&quot;: {
+    &quot;hostcheck&quot;: &quot;&quot;,
+    &quot;check_virtual_desktop&quot;: &quot;&quot;
+  },
+  &quot;no_udp&quot;: false,
+  &quot;dtls_local_port&quot;: 0,
+  &quot;compression_disabled&quot;: false,
+  &quot;compression_mode&quot;: &quot;&quot;,
+  &quot;ipv6_disabled&quot;: false,
+  &quot;http_keepalive_disabled&quot;: false,
+  &quot;xml_post_disabled&quot;: false,
+  &quot;external_auth_disabled&quot;: false,
+  &quot;password_authentication_disabled&quot;: false,
+  &quot;tcp_keep_alive_enabled&quot;: false,
+  &quot;pfs&quot;: false,
+  &quot;mtu&quot;: 0,
+  &quot;base_mtu&quot;: 0,
+  &quot;dpd_interval&quot;: &quot;&quot;,
+  &quot;reconnect_timeout&quot;: &quot;&quot;,
+  &quot;trojan_interval&quot;: &quot;&quot;,
+  &quot;queue_length&quot;: 0,
+  &quot;allow_insecure_crypto&quot;: false,
+  &quot;tls&quot;: {
+    &quot;insecure&quot;: false,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;system_trust_disabled&quot;: false,
+    &quot;certificate_authority&quot;: [],
+    &quot;certificate_authority_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;client_key_password&quot;: &quot;&quot;,
+    &quot;mca_certificate&quot;: [],
+    &quot;mca_certificate_path&quot;: &quot;&quot;,
+    &quot;mca_key&quot;: [],
+    &quot;mca_key_path&quot;: &quot;&quot;,
+    &quot;mca_key_password&quot;: &quot;&quot;
+  },
+  &quot;form_entries&quot;: [
+    {
+      &quot;form_id&quot;: &quot;&quot;,
+      &quot;submission_key&quot;: &quot;&quot;,
+      &quot;name&quot;: &quot;&quot;,
+      &quot;value&quot;: &quot;&quot;,
+      &quot;promote&quot;: false
+    }
+  ],
+  &quot;on_demand&quot;: false,
+
+  ... // Dial өрістері
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Мазмұн бір ғана элементтен тұрса, JSON массивінің [] белгісін жазбауға болады.</p>
+</aside>
+<h2 id="fields">Өрістер</h2>
+<h3 id="system">system</h3>
+<p>Жүйелік интерфейсті пайдалану.</p>
+<p>Артықшылықтарды қажет етеді және бар жүйелік интерфейстермен қайшы келмеуі керек.</p>
+<p>Өшірулі болса, sing-box ішкі желілік стекті пайдаланады.</p>
+<h3 id="name">name</h3>
+<p>Жүйелік интерфейстің теңшелетін атауы.</p>
+<p>Әдепкі бойынша автоматты түрде жасалған <code>oc</code> интерфейс атауы қолданылады.</p>
+<h3 id="server">server</h3>
+<p><strong>Міндетті</strong></p>
+<p>OpenConnect VPN серверінің HTTPS URL мекенжайы.</p>
+<p>Көрсетілмесе, <code>https://</code> схемасы қосылады. URL пайдаланушы ақпараты, сұраулар және фрагменттер қолдалмайды.</p>
+<h3 id="flavor">flavor</h3>
+<p>OpenConnect протоколының нұсқасы: <code>anyconnect</code>, <code>gp</code>, <code>fortinet</code>, <code>f5</code>, <code>pulse</code> немесе <code>nc</code>.</p>
+<p>Әдепкі бойынша <code>anyconnect</code> қолданылады.</p>
+<h3 id="username">username</h3>
+<p>Сәйкес аутентификация пішінінің өрістерін толтыруға арналған пайдаланушы аты.</p>
+<h3 id="password">password</h3>
+<p>Сәйкес аутентификация пішінінің өрістерін толтыруға арналған құпиясөз.</p>
+<h3 id="auth_group">auth_group</h3>
+<p>Таңдалған протокол нұсқасы қолдайтын кезде сәйкес топты, аймақты (realm), доменді немесе шлюз таңдауын алдын ала таңдауға арналған аутентификация тобы.</p>
+<h3 id="cookie">cookie</h3>
+<p>Тіркелгі деректерін алдымен сұрамай-ақ қосылуға арналған бар аутентификация сеансы.</p>
+<p>Қабылданатын пішім <code>flavor</code> мәніне байланысты:</p>
+<ul>
+<li><code>anyconnect</code>: <code>webvpn</code> мәні немесе құрамында <code>webvpn</code> бар нүктелі үтірмен бөлінген cookie тізімі.</li>
+<li><code>gp</code>: GlobalProtect аутентификациясы қайтарған толық аутентификацияланған сұрау жолы.</li>
+<li><code>nc</code>: <code>DSID</code> мәні немесе құрамында <code>DSID</code> бар нүктелі үтірмен бөлінген cookie тізімі.</li>
+<li><code>pulse</code>: Бастапқы Pulse аутентификация cookie мәні.</li>
+<li><code>f5</code>: <code>MRHSession</code> мәні немесе құрамында <code>MRHSession</code> және қосымша <code>F5_ST</code> бар нүктелі үтірмен бөлінген cookie тізімі.</li>
+<li><code>fortinet</code>: <code>SVPNCOOKIE</code> мәні немесе құрамында <code>SVPNCOOKIE</code> бар нүктелі үтірмен бөлінген cookie тізімі.</li>
+</ul>
+<p>Сервер ұсынылған сеансты қабылдамаса, әдеттегі аутентификация орындалады.</p>
+<h3 id="token">token</h3>
+<p>Сәйкес токен өрістеріне немесе HTTP Bearer аутентификациясына автоматты жауап беруге арналған токен конфигурациясы.</p>
+<p><code>token.secret</code> немесе <code>token.secret_path</code> біреуі міндетті.</p>
+<h3 id="tokenmode">token.mode</h3>
+<p><strong>Міндетті</strong></p>
+<p>Токен режимі, мыналардың бірі:</p>
+<ul>
+<li><code>totp</code>: Уақытқа негізделген бір реттік құпиясөз.</li>
+<li><code>hotp</code>: HMAC негізіндегі бір реттік құпиясөз.</li>
+<li><code>stoken</code>: RSA SecurID бағдарламалық токені.</li>
+<li><code>oidc</code>: HTTP Bearer аутентификациясы үшін пайдаланылатын OIDC қол жеткізу токені.</li>
+</ul>
+<h3 id="tokensecret">token.secret</h3>
+<p>Бағдарламалық токен құпиясы.</p>
+<p><code>totp</code> және <code>hotp</code> үшін Base32 құпиясы, <code>base32:</code> префиксі бар құпия немесе сәйкес түрдегі <code>otpauth://</code> URI болуы мүмкін.</p>
+<p><code>stoken</code> үшін кодталған RSA SecurID CTF токенінің мазмұны.</p>
+<p><code>oidc</code> үшін қол жеткізу токенінің мәні.</p>
+<p><code>token.secret_path</code> өрісімен үйлеспейді.</p>
+<h3 id="tokensecret_path">token.secret_path</h3>
+<p>Бағдарламалық токен құпиясына немесе OIDC қол жеткізу токеніне апаратын жол.</p>
+<p><code>token.secret</code> өрісімен үйлеспейді.</p>
+<h3 id="tokenpin">token.pin</h3>
+<p><code>stoken</code> режиміне арналған RSA SecurID PIN коды.</p>
+<h3 id="tokenpassword">token.password</h3>
+<p><code>stoken</code> режимінде құпиясөзбен қорғалған RSA SecurID токенін шифрдан шығаруға арналған құпиясөз.</p>
+<h3 id="tokendevice_id">token.device_id</h3>
+<p><code>stoken</code> режимінде құрылғыға байланған RSA SecurID токенін шифрдан шығаруға арналған құрылғы идентификаторы.</p>
+<h3 id="tokencounter">token.counter</h3>
+<p><code>hotp</code> режиміне арналған бастапқы санауыш.</p>
+<p>Нөл болса, <code>otpauth://</code> URI ішіндегі санауыш (бар болса) қолданылады; әйтпесе санауыш нөлден басталады.</p>
+<h3 id="reported_os">reported_os</h3>
+<p>Таңдалған протокол нұсқасы қолдаған кезде VPN серверіне хабарланатын операциялық жүйе идентификаторы.</p>
+<p><code>anyconnect</code>, <code>gp</code> және <code>pulse</code> үшін қолдау көрсетілетін мәндер: <code>linux</code>, <code>linux-64</code>, <code>win</code>, <code>mac-intel</code>, <code>android</code> және <code>apple-ios</code>.</p>
+<p>Әдепкі мән жүйелік платформаға сәйкес таңдалады: Windows жүйесінде <code>win</code>, macOS жүйесінде <code>mac-intel</code>, Android жүйесінде <code>android</code>, iOS жүйесінде <code>apple-ios</code>, ал басқа 64-биттік немесе 32-биттік жүйелерде <code>linux-64</code> немесе <code>linux</code>.</p>
+<h3 id="user_agent">user_agent</h3>
+<p>Таңдалған протокол нұсқасы қолдаған кезде VPN серверіне хабарланатын User-Agent.</p>
+<p>Әдепкі мән протокол нұсқасына байланысты. AnyConnect, Network Connect, Pulse және F5 <code>AnyConnect-compatible OpenConnect VPN Agent v9.21</code> пайдаланады; GlobalProtect <code>PAN GlobalProtect</code> пайдаланады; Fortinet <code>Mozilla/5.0 SV1</code> пайдаланады.</p>
+<h3 id="version">version</h3>
+<p>Таңдалған протокол нұсқасы қолдаған кезде <code>user_agent</code> өрісінен бөлек хабарланатын клиент нұсқасы.</p>
+<p>Әдепкі бойынша <code>v9.21</code> қолданылады.</p>
+<h3 id="local_hostname">local_hostname</h3>
+<p>Таңдалған протокол нұсқасы қолдаған кезде VPN серверіне хабарланатын жергілікті хост атауы.</p>
+<p>Әдепкі бойынша жүйелік хост атауы, ал ол қолжетімсіз болса <code>localhost</code> қолданылады.</p>
+<h3 id="mobile">mobile</h3>
+<p>AnyConnect мобильді клиент идентификаторы. Бапталған кезде барлық үш өріс міндетті.</p>
+<h3 id="mobileplatform_version">mobile.platform_version</h3>
+<p>AnyConnect серверіне хабарланатын мобильді операциялық жүйе нұсқасы.</p>
+<h3 id="mobiledevice_type">mobile.device_type</h3>
+<p>AnyConnect серверіне хабарланатын мобильді құрылғы моделі немесе түрі.</p>
+<h3 id="mobiledevice_unique_id">mobile.device_unique_id</h3>
+<p>AnyConnect серверіне хабарланатын мобильді құрылғы идентификаторы.</p>
+<h3 id="csd">csd</h3>
+<p>AnyConnect CSD/хост сканерлеу сәйкестік параметрлері.</p>
+<p>Сервер сұраған кезде әдепкі бойынша кірістірілген CSD өңдеуі қолданылады.</p>
+<h3 id="csdwrapper_path">csd.wrapper_path</h3>
+<p>Сыртқы AnyConnect CSD орама (wrapper) орындалатын файлының жолы.</p>
+<p>Бос болса, кірістірілген CSD өңдеуі қолданылады.</p>
+<h3 id="hip">hip</h3>
+<p>GlobalProtect HIP тексеру және есеп беру параметрлері.</p>
+<p>Сервер сұраған кезде әдепкі бойынша кірістірілген HIP есеп беруі қолданылады.</p>
+<h3 id="hipwrapper_path">hip.wrapper_path</h3>
+<p>Сыртқы GlobalProtect HIP есеп орамасының орындалатын файлының жолы.</p>
+<p>Бос болса, кірістірілген HIP есеп беруі қолданылады.</p>
+<h3 id="tncc">tncc</h3>
+<p>Network Connect TNCC сәйкестік параметрлері.</p>
+<p>Сервер сұраған кезде әдепкі бойынша кірістірілген TNCC өңдеуі қолданылады.</p>
+<h3 id="tnccwrapper_path">tncc.wrapper_path</h3>
+<p>Сыртқы Network Connect TNCC орамасының орындалатын файлының жолы.</p>
+<p>Бос болса, кірістірілген TNCC өңдеуі қолданылады.</p>
+<p><code>tncc.device_id</code>, <code>tncc.user_agent</code>, <code>tncc.machine_identification_enabled</code> және <code>tncc.certificates</code> өрістерімен үйлеспейді.</p>
+<h3 id="tnccdevice_id">tncc.device_id</h3>
+<p>Кірістірілген TNCC өңдеушісі хабарлайтын құрылғы идентификаторы.</p>
+<p><code>tncc.wrapper_path</code> өрісімен үйлеспейді.</p>
+<h3 id="tnccuser_agent">tncc.user_agent</h3>
+<p>Кірістірілген TNCC өңдеушісі пайдаланатын User-Agent.</p>
+<p>Әдепкі бойынша <code>Neoteris HC Http</code> қолданылады.</p>
+<p><code>tncc.wrapper_path</code> өрісімен үйлеспейді.</p>
+<h3 id="tnccmachine_identification_enabled">tncc.machine_identification_enabled</h3>
+<p>Платформаны, хост атауын және бақыланатын MAC мекенжайларын қоса алғанда, кірістірілген TNCC машинаны сәйкестендіруін қосу.</p>
+<p><code>tncc.wrapper_path</code> өрісімен үйлеспейді.</p>
+<h3 id="tncccertificates">tncc.certificates</h3>
+<p>Кірістірілген TNCC өңдеушісі сертификат сұрауларына жауап беру үшін пайдаланатын машина сертификаттары.</p>
+<p><code>tncc.machine_identification_enabled</code> өрісін қажет етеді.</p>
+<p><code>tncc.wrapper_path</code> өрісімен үйлеспейді.</p>
+<h3 id="tncccertificatescertificate">tncc.certificates.certificate</h3>
+<p>PEM пішіміндегі TNCC машина сертификатының мазмұны.</p>
+<p><code>tncc.certificates.certificate_path</code> өрісімен үйлеспейді.</p>
+<h3 id="tncccertificatescertificate_path">tncc.certificates.certificate_path</h3>
+<p>PEM пішіміндегі TNCC машина сертификатының жолы.</p>
+<p><code>tncc.certificates.certificate</code> өрісімен үйлеспейді.</p>
+<h3 id="fortinet_host_check">fortinet_host_check</h3>
+<p>Сервер сұраған кезде жіберілетін Fortinet hostcheck нәтижесін қайта анықтау.</p>
+<p><code>fortinet_host_check.hostcheck</code> бос болса өшіріледі.</p>
+<p>Кейбір Fortinet серверлері hostcheck тексеруін тек танылған FortiClient User-Agent агенттерінен сұрайды. Сервер саясаты талап етсе, <code>user_agent</code> өрісін баптаңыз.</p>
+<h3 id="fortinet_host_checkhostcheck">fortinet_host_check.hostcheck</h3>
+<p>Fortinet hostcheck нәтиже жолы.</p>
+<p>Стандартты пішім – <code>&lt;security-status&gt;,&lt;os-version&gt;</code>, мысалы <code>0100,10.0.19042</code>. <code>security-status</code> ретімен үшінші тарап брандмауэрін, үшінші тарап антивирусын, FortiClient брандмауэрін және FortiClient антивирусын білдіретін төрт <code>0</code> немесе <code>1</code> таңбасынан тұрады.</p>
+<h3 id="fortinet_host_checkcheck_virtual_desktop">fortinet_host_check.check_virtual_desktop</h3>
+<p>Fortinet виртуалды жұмыс үстелін тексеру нәтижесінің жолы.</p>
+<p>FortiClient әдетте <code>|</code> белгісімен біріктірілген қос нүктемен бөлінген MAC мекенжайларын жібереді, мысалы <code>74:78:27:4d:81:93|84:1b:77:3a:95:84</code>.</p>
+<h3 id="no_udp">no_udp</h3>
+<p>DTLS немесе ESP қосалқы деректер арнасын өшіріп, тек TLS деректер арнасын пайдалану.</p>
+<h3 id="dtls_local_port">dtls_local_port</h3>
+<p>Тікелей DTLS немесе ESP қосалқы деректер арнасы пайдаланатын жергілікті UDP порты.</p>
+<p>Әдепкі бойынша автоматты түрде таңдалған уақытша порт қолданылады.</p>
+<h3 id="compression_disabled">compression_disabled</h3>
+<p>AnyConnect сығуын келісуді өшіру.</p>
+<p>Әдепкі бойынша сервер қолдаса, CSTP және DTLS үшін күйсіз <code>oc-lz4</code> және <code>lzs</code> сығуы келісіледі.</p>
+<p><code>compression_mode</code> мәні <code>all</code> болғанда онымен үйлеспейді.</p>
+<h3 id="compression_mode">compression_mode</h3>
+<p>AnyConnect сығу режимі, мыналардың бірі:</p>
+<ul>
+<li><code>stateless</code>: Күйсіз <code>oc-lz4</code> және <code>lzs</code> сығуын жариялау.</li>
+<li><code>all</code>: CSTP үшін күйлі <code>deflate</code> сығуын қосымша жариялау.</li>
+</ul>
+<p>Әдепкі бойынша <code>stateless</code> қолданылады.</p>
+<h3 id="ipv6_disabled">ipv6_disabled</h3>
+<p>IPv6 туннель конфигурациясын сұрау мен пайдалануды өшіру.</p>
+<h3 id="http_keepalive_disabled">http_keepalive_disabled</h3>
+<p>Аутентификация және конфигурация сұраулары кезінде HTTP қосылымын қайта пайдалануды өшіру.</p>
+<h3 id="xml_post_disabled">xml_post_disabled</h3>
+<p>AnyConnect XML POST аутентификациясын өшіріп, аутентификацияны ескі GET ағынымен бастау.</p>
+<h3 id="external_auth_disabled">external_auth_disabled</h3>
+<p>AnyConnect, GlobalProtect және Fortinet үшін SSO және SAML сияқты сыртқы браузер аутентификациясын өшіру.</p>
+<h3 id="password_authentication_disabled">password_authentication_disabled</h3>
+<p>Сервер сәтсіз аутентификация пішінін қайтарса, OpenConnect <code>--no-passwd</code> мінез-құлқына сәйкес AnyConnect аутентификациясын тоқтату.</p>
+<h3 id="tcp_keep_alive_enabled">tcp_keep_alive_enabled</h3>
+<p>Тікелей VPN сервер қосылымдары үшін TCP keep-alive қосу.</p>
+<p><code>tcp_keep_alive</code> немесе <code>tcp_keep_alive_interval</code> орнату да оны қосады. Екі ұзақтықтың ешқайсысынсыз қосылғанда операциялық жүйенің әдепкі мәндері қолданылады.</p>
+<p><code>disable_tcp_keep_alive</code> өрісімен үйлеспейді.</p>
+<h3 id="pfs">pfs</h3>
+<p>TLS 1.2 және одан ерте нұсқалар үшін алға құпиялылығы (forward secrecy) бар TLS шифрлар жиынтығын талап ету.</p>
+<h3 id="mtu">mtu</h3>
+<p>Қалаулы туннель MTU мәні.</p>
+<p>Келісілген MTU осы мәнмен шектеледі.</p>
+<p><code>576</code>-дан кіші нөлдік емес мәндер <code>576</code> ретінде қарастырылады. Ең үлкен мән – <code>65535</code>.</p>
+<h3 id="base_mtu">base_mtu</h3>
+<p>Сыртқы IP, тасымалдау және протокол үстеме шығындарынан кейін AnyConnect, GlobalProtect, F5 және Fortinet туннелінің MTU мәнін есептеуге арналған базалық жол MTU.</p>
+<p>Әдепкі бойынша <code>1406</code> қолданылады.</p>
+<p>Бұл нұсқалар <code>1280</code>-нен кіші мәндерді <code>1280</code> ретінде қарастырады. Ең үлкен мән – <code>65535</code>.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Өлі пирді анықтау (DPD) аралығын қайта анықтау.</p>
+<p>Әдепкі бойынша сервер берген немесе протокол нұсқасына тән аралық қолданылады.</p>
+<p><code>2s</code>-тан кіші оң мәндер <code>2s</code> ретінде қарастырылады. Мән теріс болмауы керек.</p>
+<h3 id="reconnect_timeout">reconnect_timeout</h3>
+<p>Сәтсіз қайта қосылу әрекеттерінен кейінгі жинақталған кідірістің ең үлкен уақыты.</p>
+<p>Әдепкі бойынша <code>300s</code> қолданылады.</p>
+<p>Мән теріс болмауы керек.</p>
+<h3 id="trojan_interval">trojan_interval</h3>
+<p>GlobalProtect HIP есептері немесе Network Connect TNCC тексерулері арасындағы аралықты қайта анықтау.</p>
+<p>Әдепкі бойынша сервер берген аралық қолданылады. Сервер бермесе, GlobalProtect <code>1h</code> пайдаланады.</p>
+<p>Мән теріс болмауы керек.</p>
+<h3 id="queue_length">queue_length</h3>
+<p>VPN тасымалдауы мен туннель интерфейсі арасындағы кіріс және шығыс пакеттер кезегінің ұзындығы.</p>
+<p>Әдепкі бойынша <code>32</code> қолданылады.</p>
+<h3 id="allow_insecure_crypto">allow_insecure_crypto</h3>
+<p>Ескі VPN серверлері талап ететін әлсіз TLS және DTLS шифрлар жиынтығын және TLS 1.0 үйлесімділігін қосу.</p>
+<p>Әдепкі бойынша өшірулі; әйтпесе 1.2-ден төмен TLS нұсқалары қабылданбайды.</p>
+<h3 id="tls">tls</h3>
+<p>OpenConnect TLS конфигурациясы.</p>
+<h3 id="tlsinsecure">tls.insecure</h3>
+<p>VPN серверінің сертификаты мен хост атауын тексеруді өшіру.</p>
+<p>Әдепкі бойынша өшірулі. Мүмкіндігінше <code>tls.certificate_authority</code> немесе <code>tls.peer_fingerprint</code> пайдаланыңыз.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>TLS SNI және сертификаттың хост атауын тексеру үшін пайдаланылатын сервер атауы.</p>
+<p>Әдепкі бойынша <code>server</code> өрісіндегі хост атауы қолданылады.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Рұқсат етілген сервер сертификатының саусақ іздері. Бір жол немесе тізім көрсетілуі мүмкін.</p>
+<p>Қолдау көрсетілетін пішімдер:</p>
+<ul>
+<li>OpenConnect <code>--servercert</code> параметрімен үйлесімді префикссіз SHA-1 сертификат саусақ ізі.</li>
+<li><code>sha1:&lt;hex&gt;</code>: SHA-1 SPKI саусақ ізі.</li>
+<li><code>sha256:&lt;hex&gt;</code>: SHA-256 SPKI саусақ ізі.</li>
+<li><code>pin-sha256:&lt;base64&gt;</code>: Base64 кодталған SHA-256 SPKI түйреуіші.</li>
+</ul>
+<p>Әр пішімдегі кодталған саусақ ізін кемінде төрт таңбадан тұратын префикске дейін қысқартуға болады. Бапталған кезде пир сертификаты осы саусақ іздерінің біріне сәйкес келуі керек; сәйкестік басқа жағдайда сенімсіз сертификатты растай алады.</p>
+<h3 id="tlssystem_trust_disabled">tls.system_trust_disabled</h3>
+<p>Жүйелік CA сертификаттар қорын өшіру.</p>
+<p>Қосылған кезде сенім орнату үшін <code>tls.certificate_authority</code> немесе <code>tls.peer_fingerprint</code> пайдаланыңыз.</p>
+<h3 id="tlscertificate_authority">tls.certificate_authority</h3>
+<p>PEM пішіміндегі қосымша сенімді CA сертификаттарының мазмұны.</p>
+<p>Сертификаттар жүйелік сертификаттар қорына қосылады.</p>
+<p><code>tls.certificate_authority_path</code> өрісімен үйлеспейді.</p>
+<h3 id="tlscertificate_authority_path">tls.certificate_authority_path</h3>
+<p>PEM пішіміндегі қосымша сенімді CA сертификаттарының жолы.</p>
+<p>Сертификаттар жүйелік сертификаттар қорына қосылады.</p>
+<p><code>tls.certificate_authority</code> өрісімен үйлеспейді.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>PEM пішіміндегі клиент сертификаттар тізбегінің мазмұны.</p>
+<p><code>tls.client_certificate_path</code> өрісімен үйлеспейді.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>PEM пішіміндегі клиент сертификаттар тізбегінің жолы.</p>
+<p><code>tls.client_certificate</code> өрісімен үйлеспейді.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>PEM пішіміндегі клиенттің жеке кілтінің мазмұны.</p>
+<p><code>tls.client_key_path</code> өрісімен үйлеспейді.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>PEM пішіміндегі клиенттің жеке кілтінің жолы.</p>
+<p><code>tls.client_key</code> өрісімен үйлеспейді.</p>
+<p>Клиент сертификаты мен кілті екеуі де орнатылуы немесе екеуі де бос болуы керек.</p>
+<h3 id="tlsclient_key_password">tls.client_key_password</h3>
+<p>Шифрланған клиенттің жеке кілтіне арналған құпиясөз.</p>
+<h3 id="tlsmca_certificate">tls.mca_certificate</h3>
+<p>PEM пішіміндегі AnyConnect көп сертификатты аутентификация (MCA) сертификаттар тізбегінің мазмұны.</p>
+<p><code>tls.mca_certificate_path</code> өрісімен үйлеспейді.</p>
+<h3 id="tlsmca_certificate_path">tls.mca_certificate_path</h3>
+<p>PEM пішіміндегі AnyConnect көп сертификатты аутентификация (MCA) сертификаттар тізбегінің жолы.</p>
+<p><code>tls.mca_certificate</code> өрісімен үйлеспейді.</p>
+<h3 id="tlsmca_key">tls.mca_key</h3>
+<p>PEM пішіміндегі AnyConnect көп сертификатты аутентификация (MCA) жеке кілтінің мазмұны.</p>
+<p><code>tls.mca_key_path</code> өрісімен үйлеспейді.</p>
+<h3 id="tlsmca_key_path">tls.mca_key_path</h3>
+<p>PEM пішіміндегі AnyConnect көп сертификатты аутентификация (MCA) жеке кілтінің жолы.</p>
+<p><code>tls.mca_key</code> өрісімен үйлеспейді.</p>
+<p>MCA сертификаты мен кілті екеуі де орнатылуы немесе екеуі де бос болуы керек.</p>
+<h3 id="tlsmca_key_password">tls.mca_key_password</h3>
+<p>Шифрланған MCA жеке кілтіне арналған құпиясөз.</p>
+<h3 id="form_entries">form_entries</h3>
+<p>Аутентификация пішінінің өрістерін қайта анықтау.</p>
+<p>Жазба орнатылған кезде <code>submission_key</code> бойынша немесе <code>form_id</code> мен <code>name</code> тіркесімі бойынша сәйкестендіріледі. Кейінірек сәйкес келетін жазбалар басымдыққа ие.</p>
+<h3 id="form_entriesform_id">form_entries.form_id</h3>
+<p><code>form_entries.submission_key</code> бос болғанда <code>form_entries.name</code> өрісімен бірге пайдаланылатын аутентификация пішінінің идентификаторы.</p>
+<h3 id="form_entriessubmission_key">form_entries.submission_key</h3>
+<p>Аутентификация өрісін жіберу кілті.</p>
+<p><code>form_entries.submission_key</code> немесе <code>form_entries.form_id</code> мен <code>form_entries.name</code> екеуі де міндетті.</p>
+<h3 id="form_entriesname">form_entries.name</h3>
+<p><code>form_entries.submission_key</code> бос болғанда <code>form_entries.form_id</code> өрісімен бірге пайдаланылатын аутентификация өрісінің атауы.</p>
+<h3 id="form_entriesvalue">form_entries.value</h3>
+<p>Сәйкес аутентификация өрісіне автоматты түрде берілетін мән.</p>
+<p><code>form_entries.promote</code> өрісімен үйлеспейді.</p>
+<h3 id="form_entriespromote">form_entries.promote</h3>
+<p>Автоматты мән берудің орнына сәйкес аутентификация өрісін интерактивті түрде сұрау.</p>
+<p><code>form_entries.value</code> өрісімен үйлеспейді.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="sing-box 1.15.0 нұсқасынан бастап"></aside>
+<p>Қажет болғанда соңғы нүкте байланысын үзуге рұқсат беру.</p>
+<h2 id="udp-nat-fields">UDP NAT өрістері</h2>
+<p>Толығырақ: <a href="/kk/docs/configuration/shared/udp-nat/">UDP NAT өрістері</a>.</p>
+<h2 id="dial-fields">Dial өрістері</h2>
+<p>Толығырақ: <a href="/kk/docs/configuration/shared/dial/">Dial өрістері</a>.</p>
+<h2 id="interactive-authentication">Интерактивті аутентификация</h2>
+<p>Соңғы нүктені аутентификациялау және басқару үшін sing-box басқару тақтасындағы немесе кез келген sing-box графикалық клиентіндегі <code>Құралдар</code> &gt; <code>Соңғы нүктелер</code> бөлімін пайдаланыңыз.</p>
+<h2 id="dns">DNS</h2>
+<p>Берілген DNS параметрлерін пайдалану үшін <a href="/kk/docs/configuration/dns/server/openconnect/">OpenConnect DNS серверін</a> баптаңыз.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"kk","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenConnect клиенті","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openconnect","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"kk","slug":["configuration","endpoint","openconnect"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"kk","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"kk","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OpenConnect клиенті · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/kk/docs/configuration/endpoint/openconnect/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

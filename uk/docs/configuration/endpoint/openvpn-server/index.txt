@@ -1,0 +1,407 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-server","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"uk","slug":["configuration","endpoint","openvpn-server"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"uk","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","uk","docs","configuration","endpoint","openvpn-server",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"uk","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T7a53,<aside data-type="info" data-title="Починаючи з sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Зміни в sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#usersaddress">users.address</a></li>
+</ul>
+</aside>
+<h2 id="structure">Структура</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-server&quot;,
+  &quot;tag&quot;: &quot;ovpn-server&quot;,
+
+  ... // Поля прослуховування
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;remote&quot;: &quot;&quot;,
+  &quot;remote_port&quot;: 0,
+  &quot;max_clients&quot;: 1024,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;subnet&quot;,
+  &quot;duplicate_cn&quot;: false,
+  &quot;users&quot;: [
+    {
+      &quot;username&quot;: &quot;&quot;,
+      &quot;password&quot;: &quot;&quot;,
+      &quot;address&quot;: []
+    }
+  ],
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;key&quot;: [],
+    &quot;key_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;verify_client_certificate&quot;: &quot;require&quot;,
+    &quot;client_name&quot;: &quot;&quot;,
+    &quot;client_name_type&quot;: &quot;name&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;tls_crypt&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;,
+      &quot;force_cookie&quot;: false
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;push&quot;: {
+    &quot;routes&quot;: [],
+    &quot;dns&quot;: [],
+    &quot;dns_servers&quot;: [],
+    &quot;search_domains&quot;: [],
+    &quot;dhcp_options&quot;: [],
+    &quot;redirect_gateway&quot;: false,
+    &quot;redirect_gateway_flags&quot;: [],
+    &quot;block_outside_dns&quot;: false,
+    &quot;ping_interval&quot;: &quot;&quot;,
+    &quot;ping_restart&quot;: &quot;&quot;
+  },
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;handshake_window&quot;: &quot;1m&quot;,
+
+  ... // Поля UDP NAT
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Якщо вміст складається лише з одного елемента, JSON-масив [] можна не вказувати</p>
+</aside>
+<h2 id="listen-fields">Поля прослуховування</h2>
+<p>Докладніше див. у розділі <a href="/uk/docs/configuration/shared/listen/">Поля прослуховування</a>. <code>udp_timeout</code> входить до <a href="#udp-nat-fields">полів UDP NAT</a> нижче.</p>
+<h2 id="fields">Поля</h2>
+<h3 id="system">system</h3>
+<p>Використовувати системний інтерфейс.</p>
+<p>Потрібні привілеї; не повинен конфліктувати з наявними системними інтерфейсами.</p>
+<p>Якщо вимкнено, sing-box використовує внутрішній мережевий стек.</p>
+<h3 id="name">name</h3>
+<p>Користувацьке імʼя системного інтерфейсу.</p>
+<p>За замовчуванням використовується автоматично згенероване імʼя інтерфейсу <code>ovpn</code>.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU інтерфейсу OpenVPN.</p>
+<p>За замовчуванням використовується <code>1500</code>.</p>
+<h3 id="mode">mode</h3>
+<p>Режим сеансу OpenVPN: <code>tls</code> або <code>static_key</code>.</p>
+<p>За замовчуванням використовується <code>tls</code>.</p>
+<p><code>static_key</code> обслуговує один вузол без керувального каналу TLS і прямої секретності.</p>
+<h3 id="network">network</h3>
+<p>Транспортна мережа OpenVPN: <code>udp</code> або <code>tcp</code>.</p>
+<p>За замовчуванням використовується <code>udp</code>.</p>
+<p>Кожна кінцева точка обслуговує лише одну транспортну мережу; щоб обслуговувати і TCP, і UDP,
+налаштуйте дві кінцеві точки з різними підмережами <code>address</code>.</p>
+<h3 id="remote">remote</h3>
+<p>Фіксована адреса віддаленого вузла для UDP-сервера <code>static_key</code>.</p>
+<p>Обовʼязково разом із <code>remote_port</code> у режимі UDP <code>static_key</code>.</p>
+<h3 id="remote_port">remote_port</h3>
+<p>Фіксований порт віддаленого вузла для UDP-сервера <code>static_key</code>.</p>
+<p>Обовʼязково разом із <code>remote</code> у режимі UDP <code>static_key</code>.</p>
+<h3 id="max_clients">max_clients</h3>
+<p>Максимальна кількість установлених і очікуваних клієнтських сеансів TLS.</p>
+<p>За замовчуванням — <code>1024</code>. Максимальне значення — <code>16777215</code>.</p>
+<p>У режимі <code>static_key</code> має бути <code>0</code> або <code>1</code>.</p>
+<h3 id="address">address</h3>
+<p><strong>Обов’язково</strong></p>
+<p>Список префіксів адрес сервера OpenVPN.</p>
+<p>Підтримується не більше одного префікса IPv4 і одного префікса IPv6.</p>
+<p>Адреса префікса призначається інтерфейсу сервера. Префікс із маскою використовується як пул адрес клієнтів і маршрут.</p>
+<p>Перші адреси префіксів IPv4 та IPv6 використовуються як локальні адреси кінцевої точки.</p>
+<p>У режимі <code>static_key</code> це локальні префікси тунелю, а не пули адрес.</p>
+<h3 id="peer_address">peer_address</h3>
+<p>Адреса вузла тунелю IPv4.</p>
+<p>Обовʼязково, якщо в режимі <code>static_key</code> задано IPv4-адресу в <code>address</code>.</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>Адреса вузла тунелю IPv6.</p>
+<p>Обовʼязково, якщо в режимі <code>static_key</code> задано IPv6-адресу в <code>address</code>.</p>
+<h3 id="topology">topology</h3>
+<p>Топологія OpenVPN, що передається клієнтам: <code>subnet</code>, <code>p2p</code> або <code>net30</code>.</p>
+<p>У режимі TLS за замовчуванням використовується <code>subnet</code>. У режимі
+<code>static_key</code> за замовчуванням використовується <code>p2p</code>.</p>
+<h3 id="duplicate_cn">duplicate_cn</h3>
+<p>Дозволити кілька активних клієнтів з однаковим загальним іменем автентифікованого сертифіката або іменем користувача.</p>
+<p>Якщо вимкнено, новий автентифікований сеанс замінює наявний сеанс із тим самим ідентифікатором і за можливості повторно використовує його адресу тунелю.</p>
+<p>За замовчуванням вимкнено.</p>
+<p>Доступно лише в режимі TLS.</p>
+<h3 id="users">users</h3>
+<p>Список користувачів OpenVPN з іменем користувача й паролем.</p>
+<p>Якщо задано, клієнти мають пройти автентифікацію за іменем користувача й паролем на додачу до політики сертифікатів, заданої в <code>tls.verify_client_certificate</code>.</p>
+<p>Доступно лише в режимі TLS.</p>
+<h3 id="usersusername">users.username</h3>
+<p>Імʼя користувача.</p>
+<h3 id="userspassword">users.password</h3>
+<p>Пароль.</p>
+<h3 id="usersaddress">users.address</h3>
+<aside data-type="info" data-title="Починаючи з sing-box 1.15.0"></aside>
+<p>Список IP-префіксів у межах <a href="#address">address</a>, зарезервованих за користувачем.</p>
+<h3 id="static_key">static_key</h3>
+<p>Вміст статичного ключа OpenVPN.</p>
+<p>Обовʼязково в режимі <code>static_key</code>.</p>
+<p>Конфліктує з <code>static_key_path</code>.</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>Шлях до статичного ключа OpenVPN.</p>
+<p>Обовʼязково в режимі <code>static_key</code>, якщо не задано <code>static_key</code>.</p>
+<p>Конфліктує з <code>static_key</code>.</p>
+<h3 id="key_direction">key_direction</h3>
+<p>Напрямок статичного ключа: <code>server</code> або <code>client</code>.</p>
+<p>Якщо не задано, ключ використовується в обох напрямках. Зазвичай сервер використовує
+<code>server</code>, а вузол — <code>client</code>.</p>
+<p>Доступно лише в режимі <code>static_key</code>.</p>
+<h3 id="tls">tls</h3>
+<p>Обовʼязково в режимі TLS.</p>
+<p>Конфігурація TLS керувального каналу OpenVPN.</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>Вміст сертифіката TLS-сервера.</p>
+<p>Потрібен <code>tls.certificate</code> або <code>tls.certificate_path</code>.</p>
+<p>Конфліктує з <code>tls.certificate_path</code>.</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>Шлях до сертифіката TLS-сервера.</p>
+<p>Потрібен <code>tls.certificate</code> або <code>tls.certificate_path</code>.</p>
+<p>Конфліктує з <code>tls.certificate</code>.</p>
+<h3 id="tlskey">tls.key</h3>
+<p>Вміст закритого ключа TLS-сервера.</p>
+<p>Потрібен <code>tls.key</code> або <code>tls.key_path</code>.</p>
+<p>Конфліктує з <code>tls.key_path</code>.</p>
+<h3 id="tlskey_path">tls.key_path</h3>
+<p>Шлях до закритого ключа TLS-сервера.</p>
+<p>Потрібен <code>tls.key</code> або <code>tls.key_path</code>.</p>
+<p>Конфліктує з <code>tls.key</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Вміст сертифіката CA TLS для перевірки сертифікатів клієнтів.</p>
+<p>Якщо <code>tls.verify_client_certificate</code> має значення <code>require</code> або <code>optional</code>, потрібен один із параметрів <code>tls.client_certificate</code>, <code>tls.client_certificate_path</code> або <code>tls.peer_fingerprint</code>.</p>
+<p>Конфліктує з <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Шлях до сертифіката CA TLS для перевірки сертифікатів клієнтів.</p>
+<p>Якщо <code>tls.verify_client_certificate</code> має значення <code>require</code> або <code>optional</code>, потрібен один із параметрів <code>tls.client_certificate</code>, <code>tls.client_certificate_path</code> або <code>tls.peer_fingerprint</code>.</p>
+<p>Конфліктує з <code>tls.client_certificate</code>.</p>
+<h3 id="tlsverify_client_certificate">tls.verify_client_certificate</h3>
+<p>Політика сертифікатів клієнтів OpenVPN: <code>require</code>, <code>optional</code> або <code>none</code>.</p>
+<p>За замовчуванням використовується <code>require</code>.</p>
+<p>За значення <code>optional</code> сертифікат клієнта перевіряється, якщо його надано, але клієнти без сертифіката допускаються.</p>
+<p>За значення <code>none</code> сертифікати клієнтів не запитуються.</p>
+<h3 id="tlsclient_name">tls.client_name</h3>
+<p>Очікуване імʼя сертифіката клієнта. Якщо не задано, вимкнено.</p>
+<h3 id="tlsclient_name_type">tls.client_name_type</h3>
+<p>Поле сертифіката, що зіставляється з <code>tls.client_name</code>: <code>subject</code>, <code>name</code> або <code>name-prefix</code>.</p>
+<p>Якщо задано <code>tls.client_name</code>, за замовчуванням використовується <code>name</code>.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Дозволені відбитки SHA-256 кінцевих сертифікатів клієнтів. Перевірку лише за відбитком можна використовувати без CA клієнтів.</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>Шлях до списку відкликання сертифікатів для відхилення відкликаних сертифікатів клієнтів.</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>Обовʼязкові маски використання ключа сертифіката клієнта у форматі <code>remote-cert-ku</code> OpenVPN.</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>Обовʼязкове розширене використання ключа сертифіката клієнта. Конфліктує з явно заданим <code>tls.remote_certificate_tls</code>.</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>Перевірка призначення сертифіката клієнта: <code>server</code>, <code>client</code> або <code>none</code>. За замовчуванням використовується <code>client</code>.</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>Профіль сертифікатів: <code>insecure</code>, <code>legacy</code>, <code>preferred</code> або <code>suiteb</code>.</p>
+<p>За замовчуванням використовується <code>legacy</code>.</p>
+<p><code>insecure</code> приймає ланцюжки сертифікатів із підписами MD5 і SHA-1 та застарілі ключі
+меншої довжини для сумісності з вузлами, які не можна змінити. Використовуйте його, лише якщо вузол
+неможливо оновити. <code>legacy</code> приймає SHA-1, але відхиляє підписи MD5; <code>preferred</code>
+вимагає стійкіших підписів і ключів.</p>
+<p>Якщо вибрано <code>suiteb</code>, за порожнього <code>tls.cipher</code> список шифрів TLS 1.2 за замовчуванням складається з наборів Suite B ECDHE-ECDSA AES-GCM, а за порожнього <code>tls.groups</code> групами TLS за замовчуванням є <code>secp256r1</code> і <code>secp384r1</code>.</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>Застаріла перевірка типу сертифіката Netscape: <code>server</code> або <code>client</code>.</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>Мінімальна версія TLS. За замовчуванням — <code>1.2</code>.</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>Максимальна версія TLS. За замовчуванням використовується максимальна підтримувана версія.</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>Розділені двокрапками імена наборів шифрів OpenSSL або IANA, дозволених для TLS 1.2 і раніших версій, наприклад <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> або <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>. Порядок у списку ігнорується.</p>
+<p>Якщо не задано, використовуються набори шифрів TLS за замовчуванням.</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>Розділені двокрапками групи обміну ключами TLS. Порядок у списку ігнорується.</p>
+<p>Підтримуються групи <code>X25519</code>, <code>X25519MLKEM768</code>, <code>secp256r1</code>, <code>secp384r1</code> і <code>secp521r1</code>, зокрема їхні поширені псевдоніми OpenSSL і NIST. Імена нечутливі до регістру.</p>
+<p>Якщо не задано, використовуються групи TLS за замовчуванням.</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>Обгортання керувального каналу OpenVPN.</p>
+<p>Еквівалентно <code>tls-auth</code>, <code>tls-crypt</code> і <code>tls-crypt-v2</code> в OpenVPN.</p>
+<p>За замовчуванням вимкнено.</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p><strong>Обов’язково</strong></p>
+<p>Тип обгортання керувального каналу: <code>tls_auth</code>, <code>tls_crypt</code> або <code>tls_crypt_v2</code>.</p>
+<p>Для <code>tls_crypt_v2</code> ключем є ключ сервера.</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>Вміст ключа обгортання керувального каналу.</p>
+<p>Потрібен <code>tls.control_wrap.key</code> або <code>tls.control_wrap.key_path</code>.</p>
+<p>Конфліктує з <code>tls.control_wrap.key_path</code>.</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>Шлях до ключа обгортання керувального каналу.</p>
+<p>Потрібен <code>tls.control_wrap.key</code> або <code>tls.control_wrap.key_path</code>.</p>
+<p>Конфліктує з <code>tls.control_wrap.key</code>.</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p>Напрямок ключа <code>tls-auth</code> OpenVPN: <code>server</code> або <code>client</code>.</p>
+<p>Доступно, лише якщо <code>tls.control_wrap.type</code> має значення <code>tls_auth</code>.</p>
+<p><code>server</code> відповідає напрямку ключа OpenVPN <code>0</code>, а <code>client</code> — <code>1</code>; за домовленістю сервери використовують <code>0</code>, а клієнти — <code>1</code>.</p>
+<p>Якщо не задано, ключ використовується в обох напрямках, що відповідає відсутності <code>key-direction</code> на обох вузлах.</p>
+<h3 id="tlscontrol_wrapforce_cookie">tls.control_wrap.force_cookie</h3>
+<p>Вимагати від клієнтів <code>tls-crypt-v2</code> через UDP підтримки cookie сеансів без збереження стану.</p>
+<p>Доступно, лише якщо <code>tls.control_wrap.type</code> має значення <code>tls_crypt_v2</code>. Якщо вимкнено,
+клієнти без підтримки cookie приймаються згідно з поведінкою <code>allow-noncookie</code> оригінального OpenVPN.</p>
+<p>За замовчуванням вимкнено.</p>
+<h3 id="cipher">cipher</h3>
+<p>Шифр каналу даних, що використовується в режимі <code>static_key</code>.</p>
+<p>Якщо не задано, використовується шифр за замовчуванням оригінального OpenVPN для статичного ключа — <code>BF-CBC</code>. Підтримувані
+шифри для статичного ключа: сімейства AES-CBC, ARIA-CBC, Camellia-CBC, DES-CBC,
+Blowfish-CBC, CAST5-CBC, а також <code>SEED-CBC</code>, <code>SM4-CBC</code> і <code>NONE</code>.</p>
+<p>Доступно лише в режимі <code>static_key</code>.</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>Дозволені шифри каналу даних OpenVPN.</p>
+<p>За замовчуванням використовуються <code>AES-256-GCM</code>, <code>AES-128-GCM</code> і <code>CHACHA20-POLY1305</code>.</p>
+<p>Сімейство AES-GCM містить <code>AES-192-GCM</code>. Збережено також форми CBC,
+CFB і OFB для AES, ARIA, Camellia, DES, Blowfish і CAST5, форми CBC,
+CFB і OFB для SEED і SM4, а також <code>NONE</code>. CFB і OFB доступні лише
+в режимі TLS.</p>
+<p>Доступно лише в режимі TLS.</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>Шифр каналу даних OpenVPN для застарілих клієнтів, які не підтримують узгодження шифрів.</p>
+<p>Еквівалентно <code>data-ciphers-fallback</code> в OpenVPN.</p>
+<p>За замовчуванням вимкнено.</p>
+<p>Доступно лише в режимі TLS.</p>
+<h3 id="auth">auth</h3>
+<p>Дайджест автентифікації каналу даних OpenVPN.</p>
+<p>За замовчуванням використовується <code>SHA1</code>. Застосовується лише до шифрів даних без AEAD і до <code>tls_auth</code>.</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>Максимальний розмір інкапсульованого пакета для обмеження TCP MSS. Розрахунок за замовчуванням оригінального OpenVPN використовує <code>1492</code> за MTU за замовчуванням.</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>Вимкнути обмеження MSS, зокрема обмеження за замовчуванням.</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>Режим розрахунку для явно заданого <code>mss_fix</code>: <code>mtu</code> або <code>fixed</code>. Потрібен <code>mss_fix</code>.</p>
+<h3 id="replay_window">replay_window</h3>
+<p>Розмір вікна захисту від повторів каналу даних UDP. За замовчуванням — <code>64</code>.</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>Тривалість вікна захисту від повторів UDP. За замовчуванням — <code>15s</code>. Значення має бути задане в цілих секундах.</p>
+<h3 id="push">push</h3>
+<p>Параметри, що передаються клієнтам.</p>
+<h3 id="pushroutes">push.routes</h3>
+<p>Маршрути, що передаються клієнтам.</p>
+<p>Префікси IPv4 та IPv6 можна змішувати.</p>
+<h3 id="pushdns">push.dns</h3>
+<p>Адреси DNS-серверів, що передаються клієнтам.</p>
+<p>Використовуються застарілі <code>dhcp-option DNS</code>/<code>DNS6</code>. На сумісних клієнтах передана сучасна група DNS-серверів перевизначає ці адреси.</p>
+<h3 id="pushdns_servers">push.dns_servers</h3>
+<p>Сучасні групи DNS-серверів OpenVPN, що передаються. Кожен запис містить <code>priority</code>, <code>addresses</code> і необовʼязкові <code>resolve_domains</code>, <code>dnssec</code>, <code>transport</code> та <code>sni</code>.</p>
+<p>Адреси приймають IP-адресу або <code>IP:port</code> (порти IPv6 записуються як <code>[IPv6]:port</code>). <code>transport</code> — одне з <code>plain</code>, <code>dot</code> або <code>doh</code>; <code>dnssec</code> — одне з <code>yes</code>, <code>optional</code> або <code>no</code>. Клієнти OpenVPN застосовують лише групу з найменшим номером пріоритету.</p>
+<h3 id="pushsearch_domains">push.search_domains</h3>
+<p>Сучасні домени пошуку OpenVPN, що передаються.</p>
+<h3 id="pushdhcp_options">push.dhcp_options</h3>
+<p>Додаткові застарілі значення <code>dhcp-option</code>, що передаються, без префікса <code>dhcp-option</code>.</p>
+<h3 id="pushredirect_gateway">push.redirect_gateway</h3>
+<p>Передавати клієнтам <code>redirect-gateway</code>, який спрямовує трафік клієнтів через VPN згідно з <code>push.redirect_gateway_flags</code>.</p>
+<p>Якщо <code>push.redirect_gateway_flags</code> порожній, за замовчуванням використовується <code>def1</code>.</p>
+<h3 id="pushredirect_gateway_flags">push.redirect_gateway_flags</h3>
+<p>Прапорці <code>redirect-gateway</code> OpenVPN, що передаються клієнтам.</p>
+<p>Доступно, лише якщо ввімкнено <code>push.redirect_gateway</code>.</p>
+<p>За замовчуванням використовується <code>def1</code>.</p>
+<h3 id="pushblock_outside_dns">push.block_outside_dns</h3>
+<p>Передавати клієнтам <code>block-outside-dns</code>, який блокує DNS-запити поза VPN на клієнтах Windows.</p>
+<h3 id="pushping_interval">push.ping_interval</h3>
+<p>Інтервал <code>ping</code> OpenVPN, що передається клієнтам.</p>
+<p>Якщо протягом інтервалу не було надіслано жодного пакета, клієнт надсилає серверу ping каналом даних.</p>
+<p>Значення має бути задане в цілих секундах.</p>
+<p>За замовчуванням вимкнено.</p>
+<h3 id="pushping_restart">push.ping_restart</h3>
+<p>Тайм-аут <code>ping-restart</code> OpenVPN, що передається клієнтам.</p>
+<p>Якщо протягом тайм-ауту не було отримано жодного пакета, клієнт повторно підключається до сервера.</p>
+<p>Значення має бути задане в цілих секундах.</p>
+<p>За замовчуванням вимкнено.</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>Інтервал, після якого сервер надсилає ping каналом даних, якщо клієнту не було надіслано жодного пакета.</p>
+<p>Це значення застосовується до сервера. Для налаштування клієнтів використовуйте <code>push.ping_interval</code>.</p>
+<p>Значення має бути задане в цілих секундах.</p>
+<p>За замовчуванням вимкнено.</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>Час без отримання пакетів, після якого сервер закриває сеанс клієнта.</p>
+<p>Це значення застосовується до сервера. Для налаштування клієнтів використовуйте <code>push.ping_restart</code>.</p>
+<p>Значення має бути задане в цілих секундах.</p>
+<p>За замовчуванням вимкнено.</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>Інтервал повторного узгодження TLS OpenVPN.</p>
+<p>Якщо не задано, використовується значення OpenVPN за замовчуванням — <code>1h</code>.</p>
+<p>Доступно лише в режимі TLS.</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>Вимкнути повторне узгодження TLS за часом, зокрема з інтервалом за замовчуванням.</p>
+<p>Доступно лише в режимі TLS.</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>Повторно узгоджувати ключі каналу даних після вказаної кількості байтів. <code>0</code> означає залежне від шифру значення OpenVPN за замовчуванням.</p>
+<p>Доступно лише в режимі TLS.</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>Повторно узгоджувати ключі каналу даних після вказаної кількості пакетів. <code>0</code> означає залежне від шифру значення OpenVPN за замовчуванням.</p>
+<p>Доступно лише в режимі TLS.</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>Максимальний час, відведений на початкове рукостискання TLS і кожне повторне узгодження TLS.</p>
+<p>За замовчуванням використовується <code>1m</code>.</p>
+<p>Доступно лише в режимі TLS.</p>
+<h2 id="udp-nat-fields">Поля UDP NAT</h2>
+<p>Ці поля налаштовують UDP-сеанси для трафіку через інтерфейс OpenVPN.</p>
+<p>Докладніше див. у розділі <a href="/uk/docs/configuration/shared/udp-nat/">Поля UDP NAT</a>.</p>
+14:["$","$L23",null,{"lang":"uk","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Сервер OpenVPN","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Сервер OpenVPN · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/uk/docs/configuration/endpoint/openvpn-server/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

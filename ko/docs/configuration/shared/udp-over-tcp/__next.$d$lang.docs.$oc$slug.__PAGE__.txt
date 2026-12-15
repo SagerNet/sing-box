@@ -1,0 +1,126 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:Tc4f,<aside data-type="warn" data-title="">
+<p>SagerNet이 만든 독자 프로토콜이며, shadowsocks의 일부가 아닙니다.</p>
+</aside>
+<p>UDP over TCP 프로토콜은 TCP를 통해 UDP 패킷을 전송하는 데 사용됩니다.</p>
+<h3 id="구조">구조</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;version&quot;: 2
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>버전을 지정하지 않는 경우 이 구조를 불리언 값으로 대체할 수 있습니다.</p>
+</aside>
+<h3 id="필드">필드</h3>
+<h4 id="enabled">enabled</h4>
+<p>UDP over TCP 프로토콜을 활성화합니다.</p>
+<h4 id="version">version</h4>
+<p>프로토콜 버전으로, <code>1</code> 또는 <code>2</code>입니다.</p>
+<p>기본값은 2입니다.</p>
+<h3 id="애플리케이션-지원">애플리케이션 지원</h3>
+<table>
+<thead>
+<tr><th>프로젝트</th><th>UoT v1</th><th>UoT v2</th></tr>
+</thead>
+<tbody>
+<tr><td>sing-box</td><td>v0 (2022/08/11)</td><td>v1.2-beta9</td></tr>
+<tr><td>Clash.Meta</td><td>v1.12.0 (2022/07/02)</td><td>v1.14.3 (2023/03/31)</td></tr>
+<tr><td>Shadowrocket</td><td>v2.2.12 (2022/08/13)</td><td>/</td></tr>
+</tbody>
+</table>
+<h3 id="프로토콜-세부-정보">프로토콜 세부 정보</h3>
+<h4 id="프로토콜-버전-1">프로토콜 버전 1</h4>
+<p>클라이언트는 상위 계층 프록시 프로토콜에 매직 주소 <code>sp.udp-over-tcp.arpa</code>를 요청하여 이 요청임을 나타냅니다.</p>
+<h4 id="스트림-형식">스트림 형식</h4>
+<table>
+<thead>
+<tr><th>ATYP</th><th>주소</th><th>포트</th><th>길이</th><th>데이터</th></tr>
+</thead>
+<tbody>
+<tr><td>u8</td><td>가변 길이</td><td>u16be</td><td>u16be</td><td>가변 길이</td></tr>
+</tbody>
+</table>
+<p><strong>ATYP / 주소 / 포트</strong>: SOCKS 주소 형식을 사용하지만 주소 유형이 다릅니다.</p>
+<table>
+<thead>
+<tr><th>ATYP</th><th>주소 유형</th></tr>
+</thead>
+<tbody>
+<tr><td><code>0x00</code></td><td>IPv4 주소</td></tr>
+<tr><td><code>0x01</code></td><td>IPv6 주소</td></tr>
+<tr><td><code>0x02</code></td><td>도메인 이름</td></tr>
+</tbody>
+</table>
+<h4 id="프로토콜-버전-2">프로토콜 버전 2</h4>
+<p>프로토콜 버전 2는 새로운 매직 주소 <code>sp.v2.udp-over-tcp.arpa</code>를 사용합니다.</p>
+<h5 id="요청-형식">요청 형식</h5>
+<table>
+<thead>
+<tr><th>isConnect</th><th>ATYP</th><th>주소</th><th>포트</th></tr>
+</thead>
+<tbody>
+<tr><td>u8</td><td>u8</td><td>가변 길이</td><td>u16be</td></tr>
+</tbody>
+</table>
+<p><strong>isConnect</strong>: 스트림이 connect 형식을 사용함을 나타내려면 1로, 사용하지 않으려면 0으로 설정합니다.</p>
+<p><strong>ATYP / 주소 / 포트</strong>: 요청 대상이며, SOCKS 주소 형식을 사용합니다.</p>
+<h5 id="connect-스트림-형식">Connect 스트림 형식</h5>
+<table>
+<thead>
+<tr><th>길이</th><th>데이터</th></tr>
+</thead>
+<tbody>
+<tr><td>u16be</td><td>가변 길이</td></tr>
+</tbody>
+</table>
+<h5 id="비-connect-스트림-형식">비 Connect 스트림 형식</h5>
+<p>프로토콜 버전 1의 스트림 형식과 동일합니다.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ko","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"UDP over TCP","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/udp-over-tcp","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ko","slug":["configuration","shared","udp-over-tcp"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ko","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"UDP over TCP · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ko/docs/configuration/shared/udp-over-tcp/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+23:"$undefined"
+16:"$undefined"

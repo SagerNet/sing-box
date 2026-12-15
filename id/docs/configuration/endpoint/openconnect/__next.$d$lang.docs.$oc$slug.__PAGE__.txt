@@ -1,0 +1,442 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T5eea,<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Perubahan di sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<p><strong>Khusus klien</strong></p>
+<h2 id="structure">Struktur</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openconnect&quot;,
+  &quot;tag&quot;: &quot;oc-client&quot;,
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+
+  ... // Field UDP NAT
+
+  &quot;server&quot;: &quot;vpn.example.com&quot;,
+  &quot;flavor&quot;: &quot;anyconnect&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_group&quot;: &quot;&quot;,
+  &quot;cookie&quot;: &quot;&quot;,
+  &quot;token&quot;: {
+    &quot;mode&quot;: &quot;&quot;,
+    &quot;secret&quot;: &quot;&quot;,
+    &quot;secret_path&quot;: &quot;&quot;,
+    &quot;pin&quot;: &quot;&quot;,
+    &quot;password&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;counter&quot;: 0
+  },
+  &quot;reported_os&quot;: &quot;&quot;,
+  &quot;user_agent&quot;: &quot;&quot;,
+  &quot;version&quot;: &quot;&quot;,
+  &quot;local_hostname&quot;: &quot;&quot;,
+  &quot;mobile&quot;: {
+    &quot;platform_version&quot;: &quot;&quot;,
+    &quot;device_type&quot;: &quot;&quot;,
+    &quot;device_unique_id&quot;: &quot;&quot;
+  },
+  &quot;csd&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;hip&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;tncc&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;user_agent&quot;: &quot;&quot;,
+    &quot;machine_identification_enabled&quot;: false,
+    &quot;certificates&quot;: [
+      {
+        &quot;certificate&quot;: [],
+        &quot;certificate_path&quot;: &quot;&quot;
+      }
+    ]
+  },
+  &quot;fortinet_host_check&quot;: {
+    &quot;hostcheck&quot;: &quot;&quot;,
+    &quot;check_virtual_desktop&quot;: &quot;&quot;
+  },
+  &quot;no_udp&quot;: false,
+  &quot;dtls_local_port&quot;: 0,
+  &quot;compression_disabled&quot;: false,
+  &quot;compression_mode&quot;: &quot;&quot;,
+  &quot;ipv6_disabled&quot;: false,
+  &quot;http_keepalive_disabled&quot;: false,
+  &quot;xml_post_disabled&quot;: false,
+  &quot;external_auth_disabled&quot;: false,
+  &quot;password_authentication_disabled&quot;: false,
+  &quot;tcp_keep_alive_enabled&quot;: false,
+  &quot;pfs&quot;: false,
+  &quot;mtu&quot;: 0,
+  &quot;base_mtu&quot;: 0,
+  &quot;dpd_interval&quot;: &quot;&quot;,
+  &quot;reconnect_timeout&quot;: &quot;&quot;,
+  &quot;trojan_interval&quot;: &quot;&quot;,
+  &quot;queue_length&quot;: 0,
+  &quot;allow_insecure_crypto&quot;: false,
+  &quot;tls&quot;: {
+    &quot;insecure&quot;: false,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;system_trust_disabled&quot;: false,
+    &quot;certificate_authority&quot;: [],
+    &quot;certificate_authority_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;client_key_password&quot;: &quot;&quot;,
+    &quot;mca_certificate&quot;: [],
+    &quot;mca_certificate_path&quot;: &quot;&quot;,
+    &quot;mca_key&quot;: [],
+    &quot;mca_key_path&quot;: &quot;&quot;,
+    &quot;mca_key_password&quot;: &quot;&quot;
+  },
+  &quot;form_entries&quot;: [
+    {
+      &quot;form_id&quot;: &quot;&quot;,
+      &quot;submission_key&quot;: &quot;&quot;,
+      &quot;name&quot;: &quot;&quot;,
+      &quot;value&quot;: &quot;&quot;,
+      &quot;promote&quot;: false
+    }
+  ],
+  &quot;on_demand&quot;: false,
+
+  ... // Field Dial
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Jika hanya ada satu item, tanda kurung siku <code>[]</code> pada larik JSON dapat dihilangkan.</p>
+</aside>
+<h2 id="fields">Field</h2>
+<h3 id="system">system</h3>
+<p>Menggunakan antarmuka sistem.</p>
+<p>Memerlukan hak akses dan tidak boleh bertentangan dengan antarmuka sistem yang ada.</p>
+<p>Jika dinonaktifkan, sing-box menggunakan stack jaringan internal.</p>
+<h3 id="name">name</h3>
+<p>Nama antarmuka kustom untuk antarmuka sistem.</p>
+<p>Nama antarmuka <code>oc</code> yang dibuat otomatis digunakan secara default.</p>
+<h3 id="server">server</h3>
+<p><strong>Wajib</strong></p>
+<p>URL HTTPS server VPN OpenConnect.</p>
+<p>Skema <code>https://</code> akan ditambahkan jika tidak disertakan. Informasi pengguna URL, kueri, dan fragmen tidak didukung.</p>
+<h3 id="flavor">flavor</h3>
+<p>Varian protokol OpenConnect, salah satu dari <code>anyconnect</code>, <code>gp</code>, <code>fortinet</code>, <code>f5</code>, <code>pulse</code>, atau <code>nc</code>.</p>
+<p><code>anyconnect</code> digunakan secara default.</p>
+<h3 id="username">username</h3>
+<p>Nama pengguna yang digunakan untuk mengisi field formulir autentikasi yang cocok.</p>
+<h3 id="password">password</h3>
+<p>Kata sandi yang digunakan untuk mengisi field formulir autentikasi yang cocok.</p>
+<h3 id="auth_group">auth_group</h3>
+<p>Grup autentikasi yang digunakan untuk memilih lebih dulu grup, realm, domain, atau gateway yang cocok jika didukung oleh varian yang dipilih.</p>
+<h3 id="cookie">cookie</h3>
+<p>Sesi autentikasi yang sudah ada untuk terhubung tanpa meminta kredensial terlebih dahulu.</p>
+<p>Format yang diterima bergantung pada <code>flavor</code>:</p>
+<ul>
+<li><code>anyconnect</code>: Nilai <code>webvpn</code>, atau daftar cookie yang dipisahkan titik koma yang memuat <code>webvpn</code>.</li>
+<li><code>gp</code>: String kueri terautentikasi lengkap yang dikembalikan oleh autentikasi GlobalProtect.</li>
+<li><code>nc</code>: Nilai <code>DSID</code>, atau daftar cookie yang dipisahkan titik koma yang memuat <code>DSID</code>.</li>
+<li><code>pulse</code>: Nilai cookie autentikasi Pulse mentah.</li>
+<li><code>f5</code>: Nilai <code>MRHSession</code>, atau daftar cookie yang dipisahkan titik koma yang memuat <code>MRHSession</code> dan secara opsional <code>F5_ST</code>.</li>
+<li><code>fortinet</code>: Nilai <code>SVPNCOOKIE</code>, atau daftar cookie yang dipisahkan titik koma yang memuat <code>SVPNCOOKIE</code>.</li>
+</ul>
+<p>Jika server menolak sesi yang diberikan, autentikasi normal akan dicoba.</p>
+<h3 id="token">token</h3>
+<p>Konfigurasi token untuk menjawab field token yang cocok atau autentikasi HTTP Bearer secara otomatis.</p>
+<p>Salah satu dari <code>token.secret</code> atau <code>token.secret_path</code> wajib diisi.</p>
+<h3 id="tokenmode">token.mode</h3>
+<p><strong>Wajib</strong></p>
+<p>Mode token, salah satu dari:</p>
+<ul>
+<li><code>totp</code>: Kata sandi sekali pakai berbasis waktu.</li>
+<li><code>hotp</code>: Kata sandi sekali pakai berbasis HMAC.</li>
+<li><code>stoken</code>: Token perangkat lunak RSA SecurID.</li>
+<li><code>oidc</code>: Token akses OIDC yang digunakan untuk autentikasi HTTP Bearer.</li>
+</ul>
+<h3 id="tokensecret">token.secret</h3>
+<p>Rahasia token perangkat lunak.</p>
+<p>Untuk <code>totp</code> dan <code>hotp</code>, dapat berupa rahasia Base32, rahasia berawalan <code>base32:</code>, atau URI <code>otpauth://</code> dengan jenis yang sesuai.</p>
+<p>Untuk <code>stoken</code>, ini adalah konten token CTF RSA SecurID yang dienkode.</p>
+<p>Untuk <code>oidc</code>, ini adalah nilai token akses.</p>
+<p>Bertentangan dengan <code>token.secret_path</code>.</p>
+<h3 id="tokensecret_path">token.secret_path</h3>
+<p>Jalur ke rahasia token perangkat lunak atau token akses OIDC.</p>
+<p>Bertentangan dengan <code>token.secret</code>.</p>
+<h3 id="tokenpin">token.pin</h3>
+<p>PIN RSA SecurID untuk mode <code>stoken</code>.</p>
+<h3 id="tokenpassword">token.password</h3>
+<p>Kata sandi untuk mendekripsi token RSA SecurID yang dilindungi kata sandi pada mode <code>stoken</code>.</p>
+<h3 id="tokendevice_id">token.device_id</h3>
+<p>ID perangkat untuk mendekripsi token RSA SecurID yang terikat perangkat pada mode <code>stoken</code>.</p>
+<h3 id="tokencounter">token.counter</h3>
+<p>Penghitung awal untuk mode <code>hotp</code>.</p>
+<p>Jika nol, penghitung dari URI <code>otpauth://</code> akan digunakan jika ada; jika tidak, penghitung dimulai dari nol.</p>
+<h3 id="reported_os">reported_os</h3>
+<p>Identitas sistem operasi yang dilaporkan ke server VPN jika didukung oleh varian yang dipilih.</p>
+<p>Untuk <code>anyconnect</code>, <code>gp</code>, dan <code>pulse</code>, nilai yang didukung adalah <code>linux</code>, <code>linux-64</code>, <code>win</code>, <code>mac-intel</code>, <code>android</code>, dan <code>apple-ios</code>.</p>
+<p>Nilai default dipilih berdasarkan platform sistem: <code>win</code> di Windows, <code>mac-intel</code> di macOS, <code>android</code> di Android, <code>apple-ios</code> di iOS, dan <code>linux-64</code> atau <code>linux</code> pada sistem 64-bit atau 32-bit lainnya.</p>
+<h3 id="user_agent">user_agent</h3>
+<p>User-Agent yang dilaporkan ke server VPN jika didukung oleh varian yang dipilih.</p>
+<p>Nilai default bergantung pada varian. AnyConnect, Network Connect, Pulse, dan F5 menggunakan <code>AnyConnect-compatible OpenConnect VPN Agent v9.21</code>; GlobalProtect menggunakan <code>PAN GlobalProtect</code>; Fortinet menggunakan <code>Mozilla/5.0 SV1</code>.</p>
+<h3 id="version">version</h3>
+<p>Versi klien yang dilaporkan secara terpisah dari <code>user_agent</code> jika didukung oleh varian yang dipilih.</p>
+<p><code>v9.21</code> digunakan secara default.</p>
+<h3 id="local_hostname">local_hostname</h3>
+<p>Nama host lokal yang dilaporkan ke server VPN jika didukung oleh varian yang dipilih.</p>
+<p>Nama host sistem digunakan secara default, atau <code>localhost</code> jika tidak tersedia.</p>
+<h3 id="mobile">mobile</h3>
+<p>Identitas klien seluler AnyConnect. Saat dikonfigurasi, ketiga field wajib diisi.</p>
+<h3 id="mobileplatform_version">mobile.platform_version</h3>
+<p>Versi sistem operasi seluler yang dilaporkan ke server AnyConnect.</p>
+<h3 id="mobiledevice_type">mobile.device_type</h3>
+<p>Model atau jenis perangkat seluler yang dilaporkan ke server AnyConnect.</p>
+<h3 id="mobiledevice_unique_id">mobile.device_unique_id</h3>
+<p>Pengenal perangkat seluler yang dilaporkan ke server AnyConnect.</p>
+<h3 id="csd">csd</h3>
+<p>Opsi kepatuhan pemindaian host/CSD AnyConnect.</p>
+<p>Penanganan CSD bawaan digunakan secara default saat diminta oleh server.</p>
+<h3 id="csdwrapper_path">csd.wrapper_path</h3>
+<p>Jalur ke berkas eksekusi wrapper CSD AnyConnect eksternal.</p>
+<p>Penanganan CSD bawaan digunakan jika kosong.</p>
+<h3 id="hip">hip</h3>
+<p>Opsi pemeriksaan dan pelaporan HIP GlobalProtect.</p>
+<p>Pelaporan HIP bawaan digunakan secara default saat diminta oleh server.</p>
+<h3 id="hipwrapper_path">hip.wrapper_path</h3>
+<p>Jalur ke berkas eksekusi wrapper laporan HIP GlobalProtect eksternal.</p>
+<p>Pelaporan HIP bawaan digunakan jika kosong.</p>
+<h3 id="tncc">tncc</h3>
+<p>Opsi kepatuhan TNCC Network Connect.</p>
+<p>Penanganan TNCC bawaan digunakan secara default saat diminta oleh server.</p>
+<h3 id="tnccwrapper_path">tncc.wrapper_path</h3>
+<p>Jalur ke berkas eksekusi wrapper TNCC Network Connect eksternal.</p>
+<p>Penanganan TNCC bawaan digunakan jika kosong.</p>
+<p>Bertentangan dengan <code>tncc.device_id</code>, <code>tncc.user_agent</code>, <code>tncc.machine_identification_enabled</code>, dan <code>tncc.certificates</code>.</p>
+<h3 id="tnccdevice_id">tncc.device_id</h3>
+<p>ID perangkat yang dilaporkan oleh penangan TNCC bawaan.</p>
+<p>Bertentangan dengan <code>tncc.wrapper_path</code>.</p>
+<h3 id="tnccuser_agent">tncc.user_agent</h3>
+<p>User-Agent yang digunakan oleh penangan TNCC bawaan.</p>
+<p><code>Neoteris HC Http</code> digunakan secara default.</p>
+<p>Bertentangan dengan <code>tncc.wrapper_path</code>.</p>
+<h3 id="tnccmachine_identification_enabled">tncc.machine_identification_enabled</h3>
+<p>Mengaktifkan identifikasi mesin TNCC bawaan, termasuk platform, nama host, dan alamat MAC yang teramati.</p>
+<p>Bertentangan dengan <code>tncc.wrapper_path</code>.</p>
+<h3 id="tncccertificates">tncc.certificates</h3>
+<p>Sertifikat mesin yang digunakan oleh penangan TNCC bawaan untuk menjawab permintaan sertifikat.</p>
+<p>Memerlukan <code>tncc.machine_identification_enabled</code>.</p>
+<p>Bertentangan dengan <code>tncc.wrapper_path</code>.</p>
+<h3 id="tncccertificatescertificate">tncc.certificates.certificate</h3>
+<p>Konten sertifikat mesin TNCC dalam format PEM.</p>
+<p>Bertentangan dengan <code>tncc.certificates.certificate_path</code>.</p>
+<h3 id="tncccertificatescertificate_path">tncc.certificates.certificate_path</h3>
+<p>Jalur sertifikat mesin TNCC dalam format PEM.</p>
+<p>Bertentangan dengan <code>tncc.certificates.certificate</code>.</p>
+<h3 id="fortinet_host_check">fortinet_host_check</h3>
+<p>Penimpaan hasil hostcheck Fortinet, dikirim saat diminta oleh server.</p>
+<p>Dinonaktifkan jika <code>fortinet_host_check.hostcheck</code> kosong.</p>
+<p>Beberapa server Fortinet hanya meminta hostcheck dari user agent FortiClient yang dikenali. Konfigurasikan <code>user_agent</code> jika diwajibkan oleh kebijakan server.</p>
+<h3 id="fortinet_host_checkhostcheck">fortinet_host_check.hostcheck</h3>
+<p>String hasil hostcheck Fortinet.</p>
+<p>Format konvensionalnya adalah <code>&lt;security-status&gt;,&lt;os-version&gt;</code>, misalnya <code>0100,10.0.19042</code>. <code>security-status</code> berisi empat karakter <code>0</code> atau <code>1</code> yang secara berurutan mewakili firewall pihak ketiga, antivirus pihak ketiga, firewall FortiClient, dan antivirus FortiClient.</p>
+<h3 id="fortinet_host_checkcheck_virtual_desktop">fortinet_host_check.check_virtual_desktop</h3>
+<p>String hasil pemeriksaan desktop virtual Fortinet.</p>
+<p>FortiClient secara konvensional mengirim alamat MAC yang dipisahkan titik dua dan digabungkan dengan <code>|</code>, misalnya <code>74:78:27:4d:81:93|84:1b:77:3a:95:84</code>.</p>
+<h3 id="no_udp">no_udp</h3>
+<p>Menonaktifkan saluran data sekunder DTLS atau ESP dan hanya menggunakan saluran data TLS.</p>
+<h3 id="dtls_local_port">dtls_local_port</h3>
+<p>Port UDP lokal yang digunakan oleh saluran data sekunder DTLS atau ESP langsung.</p>
+<p>Port sementara yang dipilih secara otomatis digunakan secara default.</p>
+<h3 id="compression_disabled">compression_disabled</h3>
+<p>Menonaktifkan negosiasi kompresi AnyConnect.</p>
+<p>Secara default, kompresi stateless <code>oc-lz4</code> dan <code>lzs</code> dinegosiasikan untuk CSTP dan DTLS apabila didukung oleh server.</p>
+<p>Bertentangan dengan <code>compression_mode</code> yang diatur ke <code>all</code>.</p>
+<h3 id="compression_mode">compression_mode</h3>
+<p>Mode kompresi AnyConnect, salah satu dari:</p>
+<ul>
+<li><code>stateless</code>: Mengiklankan kompresi stateless <code>oc-lz4</code> dan <code>lzs</code>.</li>
+<li><code>all</code>: Selain itu mengiklankan kompresi stateful <code>deflate</code> untuk CSTP.</li>
+</ul>
+<p><code>stateless</code> digunakan secara default.</p>
+<h3 id="ipv6_disabled">ipv6_disabled</h3>
+<p>Menonaktifkan permintaan dan penggunaan konfigurasi terowongan IPv6.</p>
+<h3 id="http_keepalive_disabled">http_keepalive_disabled</h3>
+<p>Menonaktifkan penggunaan ulang koneksi HTTP selama permintaan autentikasi dan konfigurasi.</p>
+<h3 id="xml_post_disabled">xml_post_disabled</h3>
+<p>Menonaktifkan autentikasi XML POST AnyConnect dan memulai autentikasi dengan alur GET lama.</p>
+<h3 id="external_auth_disabled">external_auth_disabled</h3>
+<p>Menonaktifkan autentikasi browser eksternal seperti SSO dan SAML untuk AnyConnect, GlobalProtect, dan Fortinet.</p>
+<h3 id="password_authentication_disabled">password_authentication_disabled</h3>
+<p>Membatalkan autentikasi AnyConnect jika server mengembalikan formulir autentikasi yang tidak berhasil, sesuai perilaku <code>--no-passwd</code> pada OpenConnect.</p>
+<h3 id="tcp_keep_alive_enabled">tcp_keep_alive_enabled</h3>
+<p>Mengaktifkan TCP keep-alive untuk koneksi server VPN langsung.</p>
+<p>Mengatur <code>tcp_keep_alive</code> atau <code>tcp_keep_alive_interval</code> juga mengaktifkannya. Jika diaktifkan tanpa kedua durasi tersebut, default sistem operasi digunakan.</p>
+<p>Bertentangan dengan <code>disable_tcp_keep_alive</code>.</p>
+<h3 id="pfs">pfs</h3>
+<p>Mewajibkan cipher suite TLS dengan forward secrecy untuk TLS 1.2 dan yang lebih lama.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU terowongan pilihan.</p>
+<p>MTU yang dinegosiasikan dibatasi hingga nilai ini.</p>
+<p>Nilai bukan nol di bawah <code>576</code> diperlakukan sebagai <code>576</code>. Nilai maksimumnya adalah <code>65535</code>.</p>
+<h3 id="base_mtu">base_mtu</h3>
+<p>MTU jalur dasar yang digunakan untuk menghitung MTU terowongan AnyConnect, GlobalProtect, F5, dan Fortinet setelah overhead IP luar, transport, dan protokol.</p>
+<p><code>1406</code> digunakan secara default.</p>
+<p>Varian ini memperlakukan nilai di bawah <code>1280</code> sebagai <code>1280</code>. Nilai maksimumnya adalah <code>65535</code>.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Menimpa interval Dead Peer Detection.</p>
+<p>Interval yang diberikan server atau khusus varian digunakan secara default.</p>
+<p>Nilai positif di bawah <code>2s</code> diperlakukan sebagai <code>2s</code>. Nilai tidak boleh negatif.</p>
+<h3 id="reconnect_timeout">reconnect_timeout</h3>
+<p>Waktu backoff terakumulasi maksimum setelah upaya penyambungan ulang gagal.</p>
+<p><code>300s</code> digunakan secara default.</p>
+<p>Nilai tidak boleh negatif.</p>
+<h3 id="trojan_interval">trojan_interval</h3>
+<p>Menimpa interval antara laporan HIP GlobalProtect atau pemeriksaan TNCC Network Connect.</p>
+<p>Interval yang diberikan server digunakan secara default. GlobalProtect menggunakan <code>1h</code> jika server tidak menyediakannya.</p>
+<p>Nilai tidak boleh negatif.</p>
+<h3 id="queue_length">queue_length</h3>
+<p>Panjang antrean paket masuk dan keluar antara transport VPN dan antarmuka terowongan.</p>
+<p><code>32</code> digunakan secara default.</p>
+<h3 id="allow_insecure_crypto">allow_insecure_crypto</h3>
+<p>Mengaktifkan cipher suite TLS dan DTLS yang lemah serta kompatibilitas TLS 1.0 yang diperlukan oleh server VPN lama.</p>
+<p>Dinonaktifkan secara default; versi TLS di bawah 1.2 akan ditolak jika tidak diaktifkan.</p>
+<h3 id="tls">tls</h3>
+<p>Konfigurasi TLS OpenConnect.</p>
+<h3 id="tlsinsecure">tls.insecure</h3>
+<p>Menonaktifkan verifikasi sertifikat dan nama host server VPN.</p>
+<p>Dinonaktifkan secara default. Utamakan <code>tls.certificate_authority</code> atau <code>tls.peer_fingerprint</code> jika memungkinkan.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>Nama server yang digunakan untuk SNI TLS dan verifikasi nama host sertifikat.</p>
+<p>Nama host dari <code>server</code> digunakan secara default.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Sidik jari sertifikat server yang diizinkan. Dapat berupa satu string atau daftar.</p>
+<p>Format yang didukung:</p>
+<ul>
+<li>Sidik jari sertifikat SHA-1 tanpa awalan yang kompatibel dengan <code>--servercert</code> OpenConnect.</li>
+<li><code>sha1:&lt;hex&gt;</code>: Sidik jari SPKI SHA-1.</li>
+<li><code>sha256:&lt;hex&gt;</code>: Sidik jari SPKI SHA-256.</li>
+<li><code>pin-sha256:&lt;base64&gt;</code>: Pin SPKI SHA-256 berenkode Base64.</li>
+</ul>
+<p>Sidik jari yang dienkode pada setiap format dapat disingkat menjadi prefiks minimal empat karakter. Saat dikonfigurasi, sertifikat peer harus cocok dengan salah satu sidik jari ini; kecocokan dapat mengesahkan sertifikat yang tidak dipercaya secara normal.</p>
+<h3 id="tlssystem_trust_disabled">tls.system_trust_disabled</h3>
+<p>Menonaktifkan kumpulan sertifikat CA sistem.</p>
+<p>Gunakan <code>tls.certificate_authority</code> atau <code>tls.peer_fingerprint</code> untuk membangun kepercayaan saat opsi ini diaktifkan.</p>
+<h3 id="tlscertificate_authority">tls.certificate_authority</h3>
+<p>Konten sertifikat CA tepercaya tambahan dalam format PEM.</p>
+<p>Sertifikat ditambahkan ke kumpulan sertifikat sistem.</p>
+<p>Bertentangan dengan <code>tls.certificate_authority_path</code>.</p>
+<h3 id="tlscertificate_authority_path">tls.certificate_authority_path</h3>
+<p>Jalur ke sertifikat CA tepercaya tambahan dalam format PEM.</p>
+<p>Sertifikat ditambahkan ke kumpulan sertifikat sistem.</p>
+<p>Bertentangan dengan <code>tls.certificate_authority</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Konten rantai sertifikat klien dalam format PEM.</p>
+<p>Bertentangan dengan <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Jalur rantai sertifikat klien dalam format PEM.</p>
+<p>Bertentangan dengan <code>tls.client_certificate</code>.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>Konten kunci privat klien dalam format PEM.</p>
+<p>Bertentangan dengan <code>tls.client_key_path</code>.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>Jalur kunci privat klien dalam format PEM.</p>
+<p>Bertentangan dengan <code>tls.client_key</code>.</p>
+<p>Sertifikat klien dan kuncinya harus keduanya diisi atau keduanya kosong.</p>
+<h3 id="tlsclient_key_password">tls.client_key_password</h3>
+<p>Kata sandi untuk kunci privat klien yang terenkripsi.</p>
+<h3 id="tlsmca_certificate">tls.mca_certificate</h3>
+<p>Konten rantai sertifikat autentikasi multi-sertifikat (MCA) AnyConnect dalam format PEM.</p>
+<p>Bertentangan dengan <code>tls.mca_certificate_path</code>.</p>
+<h3 id="tlsmca_certificate_path">tls.mca_certificate_path</h3>
+<p>Jalur rantai sertifikat autentikasi multi-sertifikat (MCA) AnyConnect dalam format PEM.</p>
+<p>Bertentangan dengan <code>tls.mca_certificate</code>.</p>
+<h3 id="tlsmca_key">tls.mca_key</h3>
+<p>Konten kunci privat autentikasi multi-sertifikat (MCA) AnyConnect dalam format PEM.</p>
+<p>Bertentangan dengan <code>tls.mca_key_path</code>.</p>
+<h3 id="tlsmca_key_path">tls.mca_key_path</h3>
+<p>Jalur kunci privat autentikasi multi-sertifikat (MCA) AnyConnect dalam format PEM.</p>
+<p>Bertentangan dengan <code>tls.mca_key</code>.</p>
+<p>Sertifikat MCA dan kuncinya harus keduanya diisi atau keduanya kosong.</p>
+<h3 id="tlsmca_key_password">tls.mca_key_password</h3>
+<p>Kata sandi untuk kunci privat MCA yang terenkripsi.</p>
+<h3 id="form_entries">form_entries</h3>
+<p>Penimpaan field formulir autentikasi.</p>
+<p>Entri dicocokkan berdasarkan <code>submission_key</code> jika diatur, atau berdasarkan kombinasi <code>form_id</code> dan <code>name</code>. Entri cocok yang lebih belakang memiliki prioritas lebih tinggi.</p>
+<h3 id="form_entriesform_id">form_entries.form_id</h3>
+<p>Pengenal formulir autentikasi yang digunakan bersama <code>form_entries.name</code> saat <code>form_entries.submission_key</code> kosong.</p>
+<h3 id="form_entriessubmission_key">form_entries.submission_key</h3>
+<p>Kunci pengiriman field autentikasi.</p>
+<p>Salah satu dari <code>form_entries.submission_key</code> atau kedua <code>form_entries.form_id</code> dan <code>form_entries.name</code> wajib diisi.</p>
+<h3 id="form_entriesname">form_entries.name</h3>
+<p>Nama field autentikasi yang digunakan bersama <code>form_entries.form_id</code> saat <code>form_entries.submission_key</code> kosong.</p>
+<h3 id="form_entriesvalue">form_entries.value</h3>
+<p>Nilai yang diberikan secara otomatis untuk field autentikasi yang cocok.</p>
+<p>Bertentangan dengan <code>form_entries.promote</code>.</p>
+<h3 id="form_entriespromote">form_entries.promote</h3>
+<p>Meminta field autentikasi yang cocok secara interaktif alih-alih memberikan nilai otomatis.</p>
+<p>Bertentangan dengan <code>form_entries.value</code>.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="Sejak sing-box 1.15.0"></aside>
+<p>Mengizinkan endpoint diputus koneksinya saat diperlukan.</p>
+<h2 id="udp-nat-fields">Field UDP NAT</h2>
+<p>Lihat <a href="/id/docs/configuration/shared/udp-nat/">Field UDP NAT</a> untuk detailnya.</p>
+<h2 id="dial-fields">Field Dial</h2>
+<p>Lihat <a href="/id/docs/configuration/shared/dial/">Field Dial</a> untuk detailnya.</p>
+<h2 id="interactive-authentication">Autentikasi interaktif</h2>
+<p>Gunakan <code>Alat</code> &gt; <code>Endpoint</code> di dasbor sing-box atau klien grafis sing-box mana pun untuk mengautentikasi dan mengelola endpoint.</p>
+<h2 id="dns">DNS</h2>
+<p>Konfigurasikan <a href="/id/docs/configuration/dns/server/openconnect/">server DNS OpenConnect</a> untuk menggunakan pengaturan DNS yang didorong.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"id","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Klien OpenConnect","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openconnect","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"id","slug":["configuration","endpoint","openconnect"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"id","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"id","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Klien OpenConnect · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/id/docs/configuration/endpoint/openconnect/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,174 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2675,<h2 id="1150">1.15.0</h2>
+<h4 id="tun-stack-option">TUN-alternativet <code>stack</code></h4>
+<p>TUN-alternativet <code>stack</code> är föråldrat och tas bort i sing-box 1.17.0.</p>
+<p>Sedan 1.15.0 använder sing-tun en egen TCP/IP-stack med betydande förbättringar jämfört med alla tidigare
+implementationer i fråga om topprestanda, energieffektivitet och minnesanvändning.
+Ta bort alternativet <code>stack</code> för att använda den, se <a href="/sv/docs/migration/#migrate-tun-stack">Migrering</a>.</p>
+<p><a href="/sv/docs/installation/build-from-source/#build-tags">Byggtaggen</a> <code>with_gvisor</code> ingår inte längre som standard.
+Att konfigurera <code>gvisor</code> eller <code>mixed</code> utan den utlöser en varning om föråldrad funktion och faller tillbaka till sing-tuns egen TCP/IP-stack.</p>
+<h4 id="numeric-fallback_delay-in-route-rule-actions">Numeriskt <code>fallback_delay</code> i åtgärder för routningsregler</h4>
+<p>Numeriskt <code>fallback_delay</code> i åtgärder för routningsregler är föråldrat.
+Använd en varaktighetssträng (t.ex. <code>&quot;300ms&quot;</code>) istället.</p>
+<p>Det gamla formatet tas bort i sing-box 1.17.0.</p>
+<h2 id="11410">1.14.10</h2>
+<h4 id="ccm--och-ocm-tjänster">CCM- och OCM-tjänster</h4>
+<p>CCM- och OCM-tjänsterna togs bort i sing-box 1.14.10.</p>
+<p>Den här användningen har inget värde; använd ADE istället. Båda tjänsterna har länge inte kunnat fungera korrekt och medför risker.</p>
+<h2 id="1140">1.14.0</h2>
+<h4 id="legacy-download_detour-remote-rule-set-option">Äldre alternativ <code>download_detour</code> för fjärregeluppsättningar</h4>
+<p>Det äldre alternativet <code>download_detour</code> för fjärregeluppsättningar är föråldrat.
+Använd <code>http_client</code> istället.</p>
+<p>Det gamla fältet tas bort i sing-box 1.16.0.</p>
+<h4 id="implicit-default-http-client">Implicit standard-HTTP-klient</h4>
+<p>Implicit standard-HTTP-klient som använder standard-outbound för fjärregeluppsättningar är föråldrad.
+Konfigurera <code>http_clients</code> och <code>route.default_http_client</code> explicit.</p>
+<p>Det gamla beteendet tas bort i sing-box 1.16.0.</p>
+<h4 id="inline-acme-options-in-tls">Inbäddade ACME-alternativ i TLS</h4>
+<p>Inbäddade ACME-alternativ (<code>tls.acme</code>) är föråldrade
+och kan ersättas av ACME-certifikatleverantören,
+se <a href="/sv/docs/migration/#migrate-inline-acme-to-certificate-provider">Migrering</a>.</p>
+<p>De gamla fälten tas bort i sing-box 1.16.0.</p>
+<h4 id="legacy-strategy-dns-rule-action-option">Äldre alternativ <code>strategy</code> för åtgärder i DNS-regler</h4>
+<p>Det äldre alternativet <code>strategy</code> för åtgärder i DNS-regler är föråldrat.</p>
+<p>De gamla fälten tas bort i sing-box 1.16.0.</p>
+<h4 id="legacy-rule_set_ip_cidr_accept_empty-dns-rule-item">Äldre DNS-regelobjekt <code>rule_set_ip_cidr_accept_empty</code></h4>
+<p>Det äldre DNS-regelobjektet <code>rule_set_ip_cidr_accept_empty</code> är föråldrat,
+se <a href="/sv/docs/migration/#migrate-address-filter-fields-to-response-matching">Migrering</a>.</p>
+<p>De gamla fälten tas bort i sing-box 1.16.0.</p>
+<h4 id="independent_cache-dns-option">DNS-alternativet <code>independent_cache</code></h4>
+<p>DNS-alternativet <code>independent_cache</code> är föråldrat,
+se <a href="/sv/docs/migration/#migrate-independent-dns-cache">Migrering</a>.</p>
+<p>De gamla fälten tas bort i sing-box 1.16.0.</p>
+<h4 id="store_rdrc-cache-file-option">Cachefilsalternativet <code>store_rdrc</code></h4>
+<p>Cachefilsalternativet <code>store_rdrc</code> är föråldrat,
+se <a href="/sv/docs/migration/#migrate-store_rdrc">Migrering</a>.</p>
+<p>De gamla fälten tas bort i sing-box 1.16.0.</p>
+<h4 id="legacy-address-filter-fields-in-dns-rules">Äldre adressfilterfält i DNS-regler</h4>
+<p>Äldre adressfilterfält (<code>ip_cidr</code>, <code>ip_is_private</code> utan <code>match_response</code>)
+i DNS-regler är föråldrade,
+se <a href="/sv/docs/migration/#migrate-address-filter-fields-to-response-matching">Migrering</a>.</p>
+<p>Det gamla beteendet tas bort i sing-box 1.16.0.</p>
+<h2 id="1120">1.12.0</h2>
+<h4 id="legacy-dns-server-formats">Äldre format för DNS-servrar</h4>
+<p>DNS-servrar har omarbetats,
+se <a href="/sv/docs/migration/#migrate-to-new-dns-server-formats">Migrering</a>.</p>
+<p>De gamla formaten togs bort i sing-box 1.14.0.</p>
+<h4 id="outbound-dns-rule-item">DNS-regelobjektet <code>outbound</code></h4>
+<p>Äldre <code>outbound</code>-DNS-regler är föråldrade
+och kan ersättas av Dial-fält,
+se <a href="/sv/docs/migration/#migrate-outbound-dns-rule-items-to-domain-resolver">Migrering</a>.</p>
+<h4 id="legacy-ech-fields">Äldre ECH-fält</h4>
+<p>ECH-stödet har migrerats till standardbiblioteket i sing-box 1.12.0,
+som saknar stöd för PQ-signaturscheman,
+så <code>pq_signature_schemes_enabled</code> har blivit föråldrat och fungerar inte längre.</p>
+<p>Dessutom har <code>dynamic_record_sizing_disabled</code> ingenting med ECH att göra,
+lades till av misstag, har blivit föråldrat och fungerar inte längre.</p>
+<p>Dessa fält togs bort i sing-box 1.13.0.</p>
+<h2 id="1110">1.11.0</h2>
+<h4 id="legacy-special-outbounds">Äldre special-outbounds</h4>
+<p>Äldre special-outbounds (<code>block</code> / <code>dns</code>) är föråldrade
+och kan ersättas av regelåtgärder,
+se <a href="/sv/docs/migration/#migrate-legacy-special-outbounds-to-rule-actions">Migrering</a>.</p>
+<p>De gamla fälten togs bort i sing-box 1.13.0.</p>
+<h4 id="legacy-inbound-fields">Äldre inbound-fält</h4>
+<p>Äldre inbound-fält (<code>inbound.&lt;sniff/domain_strategy/...&gt;</code>) är föråldrade
+och kan ersättas av regelåtgärder,
+se <a href="/sv/docs/migration/#migrate-legacy-inbound-fields-to-rule-actions">Migrering</a>.</p>
+<p>De gamla fälten togs bort i sing-box 1.13.0.</p>
+<h4 id="destination-override-fields-in-direct-outbound">Fält för åsidosättande av mål i direct-outbound</h4>
+<p>Fält för åsidosättande av mål (<code>override_address</code> / <code>override_port</code>) i direct-outbound är föråldrade
+och kan ersättas av regelåtgärder,
+se <a href="/sv/docs/migration/#migrate-destination-override-fields-to-route-options">Migrering</a>.</p>
+<p>De gamla fälten togs bort i sing-box 1.13.0.</p>
+<h4 id="wireguard-outbound">WireGuard-outbound</h4>
+<p>WireGuard-outbound är föråldrat och kan ersättas av endpoint,
+se <a href="/sv/docs/migration/#migrate-wireguard-outbound-to-endpoint">Migrering</a>.</p>
+<p>Den gamla outbound-typen togs bort i sing-box 1.13.0.</p>
+<h4 id="gso-option-in-tun">GSO-alternativet i TUN</h4>
+<p>GSO har inga fördelar i scenarier med transparent proxy, är föråldrat och fungerar inte längre i TUN.</p>
+<p>De gamla fälten togs bort i sing-box 1.13.0.</p>
+<h2 id="1100">1.10.0</h2>
+<h4 id="tun-address-fields-are-merged">Adressfälten i TUN har slagits samman</h4>
+<p><code>inet4_address</code> och <code>inet6_address</code> har slagits samman till <code>address</code>,
+<code>inet4_route_address</code> och <code>inet6_route_address</code> har slagits samman till <code>route_address</code>,
+<code>inet4_route_exclude_address</code> och <code>inet6_route_exclude_address</code> har slagits samman till <code>route_exclude_address</code>.</p>
+<p>De gamla fälten togs bort i sing-box 1.12.0.</p>
+<h4 id="match-source-rule-items-are-renamed">Regelobjekt för källmatchning har bytt namn</h4>
+<p>Routnings- och DNS-regelobjektet <code>rule_set_ipcidr_match_source</code> har bytt namn till
+<code>rule_set_ip_cidr_match_source</code> och togs bort i sing-box 1.11.0.</p>
+<h4 id="drop-support-for-go118-and-go119">Borttaget stöd för Go 1.18 och Go 1.19</h4>
+<p>På grund av underhållssvårigheter kräver sing-box 1.10.0 minst Go 1.20 för att kompilera.</p>
+<h2 id="180">1.8.0</h2>
+<h4 id="cache-file-and-related-features-in-clash-api">Cachefil och relaterade funktioner i Clash API</h4>
+<p><code>cache_file</code> och relaterade funktioner i Clash API har migrerats till fristående <code>cache_file</code>-alternativ,
+se <a href="/sv/docs/migration/#migrate-cache-file-from-clash-api-to-independent-options">Migrering</a>.</p>
+<h4 id="geoip">GeoIP</h4>
+<p>GeoIP är föråldrat och togs bort i sing-box 1.12.0.</p>
+<p>MaxMinds nationella GeoIP-databas, som en databas för IP-klassificering,
+är inte helt lämplig för att kringgå trafik,
+och alla befintliga implementationer lider av hög minnesanvändning och svår hantering.</p>
+<p>sing-box 1.8.0 introducerar <a href="/sv/docs/configuration/rule-set/">regeluppsättningar</a>, som helt kan ersätta GeoIP,
+se <a href="/sv/docs/migration/#migrate-geoip-to-rule-sets">Migrering</a>.</p>
+<h4 id="geosite">Geosite</h4>
+<p>Geosite är föråldrat och togs bort i sing-box 1.12.0.</p>
+<p>Geosite, projektet <code>domain-list-community</code> som underhålls av V2Ray som en tidig lösning för trafikkringgående,
+lider av flera problem, bl.a. bristande underhåll, oprecisa regler och svår hantering.</p>
+<p>sing-box 1.8.0 introducerar <a href="/sv/docs/configuration/rule-set/">regeluppsättningar</a>, som helt kan ersätta Geosite,
+se <a href="/sv/docs/migration/#migrate-geosite-to-rule-sets">Migrering</a>.</p>
+<h2 id="160">1.6.0</h2>
+<p>Följande funktioner markerades som föråldrade i 1.5.0 och togs bort helt i 1.6.0.</p>
+<h4 id="shadowsocksr">ShadowsocksR</h4>
+<p>Stöd för ShadowsocksR har aldrig varit aktiverat som standard. Eftersom den vanligaste proxysäljpanelen i den
+olagliga branschen slutade använda protokollet finns det ingen anledning att fortsätta underhålla det.</p>
+<h4 id="proxy-protocol">Proxy Protocol</h4>
+<p>Proxy Protocol lades till via en Pull Request, har problem, används bara i backend för HTTP-multiplexorer som nginx,
+är påträngande och saknar mening för proxyändamål.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"sv","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Lista över föråldrade funktioner","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"deprecated","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"sv","slug":["deprecated"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"sv","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"sv","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Lista över föråldrade funktioner · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/sv/docs/deprecated/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

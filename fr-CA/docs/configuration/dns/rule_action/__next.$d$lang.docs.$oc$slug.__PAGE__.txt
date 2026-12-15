@@ -1,0 +1,276 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T333f,<aside data-type="info" data-title="Modifications dans sing-box 1.14.0">
+<ul>
+<li>⏳ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#evaluate">evaluate</a></li>
+<li>➕ <a href="#respond">respond</a></li>
+<li>➕ <a href="#disable_optimistic_cache">disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">timeout</a></li>
+<li>➕ <a href="#race">race</a></li>
+<li>➕ <a href="#speculative">speculative</a></li>
+<li>➕ <a href="#remove_client_subnet">remove_client_subnet</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Modifications dans sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#predefined">predefined</a></li>
+</ul>
+</aside>
+<h3 id="structure">Structure</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;&quot;,
+  &quot;race&quot;: false,
+
+  ... // Champs de l’action
+}
+</code></pre>
+<h4 id="action">action</h4>
+<p>L’action à effectuer. <code>route</code> est utilisé par défaut.</p>
+<h4 id="race">race</h4>
+<aside data-type="info" data-title="Depuis sing-box 1.14.0"></aside>
+<p>Disponible uniquement avec les actions <code>route</code>, <code>respond</code>, <code>reject</code> et <code>predefined</code>.</p>
+<p>Nécessite <a href="/fr-CA/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> (dans les sous-règles pour les règles logiques).
+Incompatible avec <code>speculative</code>.</p>
+<p>Par défaut, les règles sont évaluées l’une après l’autre dans l’ordre de la liste : une règle avec <code>match_response</code>
+attend les réponses qu’elle référence, et aucune règle ultérieure n’est évaluée tant qu’elle n’a pas été jugée.</p>
+<p>Une règle avec <code>race</code> activé ne respecte pas cet ordre : l’évaluation des règles se poursuit au-delà d’elle tant que
+les réponses qu’elle référence sont encore en attente; l’évaluation des règles race s’exécute donc en parallèle,
+entre elles et avec les règles qui les suivent. Chaque règle race est jugée dès que les réponses qu’elle référence
+sont disponibles, et la première règle race qui correspond met immédiatement fin à l’évaluation des règles;
+les requêtes restantes sont annulées.</p>
+<p>Les règles sans <code>race</code> prennent toujours effet strictement dans l’ordre de la liste : tant qu’une règle race précédente
+n’a pas été jugée, l’action de toute autre règle correspondante est suspendue jusqu’à ce qu’il soit établi qu’aucune règle race
+n’a correspondu.</p>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;,  // par défaut
+  &quot;server&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route</code> reprend le comportement classique des règles, qui consiste à acheminer les requêtes DNS vers le serveur indiqué.</p>
+<h4 id="server">server</h4>
+<p><strong>Obligatoire</strong></p>
+<p>Étiquette du serveur cible.</p>
+<h4 id="speculative">speculative</h4>
+<aside data-type="info" data-title="Depuis sing-box 1.14.0"></aside>
+<p>Incompatible avec <code>race</code>. Sans effet en l’absence d’une règle <code>race</code> précédente.</p>
+<p>Par défaut, aucune requête n’est envoyée en parallèle des règles race en attente : une action <code>route</code> correspondante
+retient sa requête jusqu’à ce qu’il soit établi qu’aucune règle race n’a correspondu.</p>
+<p>Lorsque <code>speculative</code> est activé, la requête est envoyée dès que la règle correspond, en parallèle des
+règles race en attente; sa réponse n’est utilisée qu’une fois établi qu’aucune règle race n’a correspondu.</p>
+<h4 id="strategy">strategy</h4>
+<aside data-type="error" data-title="Obsolète depuis sing-box 1.14.0">
+<p><code>strategy</code> est obsolète depuis sing-box 1.14.0 et sera supprimé dans sing-box 1.16.0.</p>
+</aside>
+<p>Définit la stratégie de domaine pour cette requête.</p>
+<p>L’une des valeurs <code>prefer_ipv4</code> <code>prefer_ipv6</code> <code>ipv4_only</code> <code>ipv6_only</code>.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>Désactive le cache et l’enregistrement en cache pour cette requête.</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="Depuis sing-box 1.14.0"></aside>
+<p>Désactive la mise en cache DNS optimiste pour cette requête.</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>Réécrit le TTL des réponses DNS.</p>
+<h4 id="timeout">timeout</h4>
+<aside data-type="info" data-title="Depuis sing-box 1.14.0"></aside>
+<p>Remplace le délai d’expiration des requêtes DNS correspondantes.</p>
+<p>Remplace <code>dns.timeout</code>.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>Ajoute par défaut à chaque requête un enregistrement supplémentaire OPT <code>edns0-subnet</code> avec le préfixe IP indiqué.</p>
+<p>Si la valeur est une adresse IP et non un préfixe, <code>/32</code> ou <code>/128</code> est ajouté automatiquement.</p>
+<p>Remplace <code>dns.client_subnet</code>.</p>
+<h4 id="remove_client_subnet">remove_client_subnet</h4>
+<aside data-type="info" data-title="Depuis sing-box 1.14.0"></aside>
+<p>Supprime l’enregistrement supplémentaire OPT <code>edns0-subnet</code> de la requête et neutralise <code>dns.client_subnet</code>.</p>
+<p>Incompatible avec <code>client_subnet</code>.</p>
+<h3 id="evaluate">evaluate</h3>
+<aside data-type="info" data-title="Depuis sing-box 1.14.0"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;evaluate&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;tag&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>evaluate</code> envoie une requête DNS au serveur indiqué et conserve la réponse évaluée afin que les règles suivantes
+puissent l’utiliser pour la correspondance avec <a href="/fr-CA/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> et les champs de réponse.
+Contrairement à <code>route</code>, elle ne met <strong>pas</strong> fin à l’évaluation des règles.</p>
+<p>Autorisé uniquement dans les règles DNS de premier niveau (pas dans les sous-règles logiques).
+Les règles qui utilisent <a href="/fr-CA/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> ou les champs de correspondance de réponse
+nécessitent une règle de premier niveau précédente avec l’action <code>evaluate</code>.</p>
+<h4 id="server-1">server</h4>
+<p><strong>Obligatoire</strong></p>
+<p>Étiquette du serveur cible.</p>
+<h4 id="tag">tag</h4>
+<p>Étiquette de la réponse évaluée.</p>
+<p>Une réponse étiquetée n’est référencée qu’au moyen de <a href="/fr-CA/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> avec l’étiquette;
+<code>match_response: true</code> référence la réponse de la dernière action <code>evaluate</code> sans <code>tag</code>.</p>
+<h4 id="speculative-1">speculative</h4>
+<aside data-type="info" data-title="Depuis sing-box 1.14.0"></aside>
+<p>Sans effet en l’absence d’une règle <code>race</code> précédente.</p>
+<p>Par défaut, aucune requête n’est envoyée en parallèle des règles race en attente : une action <code>evaluate</code> correspondante
+retient sa requête, et l’évaluation des règles s’arrête là, jusqu’à ce qu’il soit établi qu’aucune règle race n’a correspondu.</p>
+<p>Lorsque <code>speculative</code> est activé, la requête est envoyée dès que la règle correspond, en parallèle des
+règles race en attente, et l’évaluation des règles se poursuit sans les attendre.</p>
+<h4 id="disable_cache-1">disable_cache</h4>
+<p>Désactive le cache et l’enregistrement en cache pour cette requête.</p>
+<h4 id="disable_optimistic_cache-1">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="Depuis sing-box 1.14.0"></aside>
+<p>Désactive la mise en cache DNS optimiste pour cette requête.</p>
+<h4 id="rewrite_ttl-1">rewrite_ttl</h4>
+<p>Réécrit le TTL des réponses DNS.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="Depuis sing-box 1.14.0"></aside>
+<p>Remplace le délai d’expiration des requêtes DNS correspondantes.</p>
+<p>Remplace <code>dns.timeout</code>.</p>
+<h4 id="client_subnet-1">client_subnet</h4>
+<p>Ajoute par défaut à chaque requête un enregistrement supplémentaire OPT <code>edns0-subnet</code> avec le préfixe IP indiqué.</p>
+<p>Si la valeur est une adresse IP et non un préfixe, <code>/32</code> ou <code>/128</code> est ajouté automatiquement.</p>
+<p>Remplace <code>dns.client_subnet</code>.</p>
+<h4 id="remove_client_subnet-1">remove_client_subnet</h4>
+<aside data-type="info" data-title="Depuis sing-box 1.14.0"></aside>
+<p>Supprime l’enregistrement supplémentaire OPT <code>edns0-subnet</code> de la requête et neutralise <code>dns.client_subnet</code>.</p>
+<p>Incompatible avec <code>client_subnet</code>.</p>
+<h3 id="respond">respond</h3>
+<aside data-type="info" data-title="Depuis sing-box 1.14.0"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;respond&quot;
+}
+</code></pre>
+<p><code>respond</code> met fin à l’évaluation des règles et renvoie la réponse évaluée par une action <a href="/fr-CA/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> précédente.</p>
+<p>Autorisé uniquement après une règle <code>evaluate</code> de premier niveau. Si l’action est atteinte à l’exécution sans réponse évaluée, la requête échoue avec une erreur au lieu de passer aux règles suivantes.</p>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route-options</code> définit des options de routage.</p>
+<h3 id="reject">reject</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;&quot;,
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code> rejette les requêtes DNS.</p>
+<h4 id="method">method</h4>
+<ul>
+<li><code>default</code> : répond avec REFUSED.</li>
+<li><code>drop</code> : abandonne la requête.</li>
+</ul>
+<p><code>default</code> est utilisé par défaut.</p>
+<h4 id="no_drop">no_drop</h4>
+<p>Si cette option n’est pas activée, <code>method</code> est temporairement remplacé par <code>drop</code> après 50 déclenchements en 30 s.</p>
+<p>Non disponible lorsque <code>method</code> est défini sur drop.</p>
+<h3 id="predefined">predefined</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;predefined&quot;,
+  &quot;rcode&quot;: &quot;&quot;,
+  &quot;answer&quot;: [],
+  &quot;ns&quot;: [],
+  &quot;extra&quot;: []
+}
+</code></pre>
+<p><code>predefined</code> répond avec des enregistrements DNS prédéfinis.</p>
+<h4 id="rcode">rcode</h4>
+<p>Le code de réponse.</p>
+<table>
+<thead>
+<tr><th>Valeur</th><th>Valeur dans l’ancien serveur rcode</th><th>Description</th></tr>
+</thead>
+<tbody>
+<tr><td><code>NOERROR</code></td><td><code>success</code></td><td>OK</td></tr>
+<tr><td><code>FORMERR</code></td><td><code>format_error</code></td><td>Requête incorrecte</td></tr>
+<tr><td><code>SERVFAIL</code></td><td><code>server_failure</code></td><td>Défaillance du serveur</td></tr>
+<tr><td><code>NXDOMAIN</code></td><td><code>name_error</code></td><td>Introuvable</td></tr>
+<tr><td><code>NOTIMP</code></td><td><code>not_implemented</code></td><td>Non implémenté</td></tr>
+<tr><td><code>REFUSED</code></td><td><code>refused</code></td><td>Refusé</td></tr>
+</tbody>
+</table>
+<p><code>NOERROR</code> est utilisé par défaut.</p>
+<h4 id="answer">answer</h4>
+<p>Liste d’enregistrements DNS au format texte à renvoyer comme réponses.</p>
+<p>Exemples :</p>
+<table>
+<thead>
+<tr><th>Type d’enregistrement</th><th>Exemple</th></tr>
+</thead>
+<tbody>
+<tr><td><code>A</code></td><td><code>localhost. IN A 127.0.0.1</code></td></tr>
+<tr><td><code>AAAA</code></td><td><code>localhost. IN AAAA ::1</code></td></tr>
+<tr><td><code>TXT</code></td><td><code>localhost. IN TXT \&quot;Hello\&quot;</code></td></tr>
+</tbody>
+</table>
+<h4 id="ns">ns</h4>
+<p>Liste d’enregistrements DNS au format texte à renvoyer comme serveurs de noms.</p>
+<h4 id="extra">extra</h4>
+<p>Liste d’enregistrements DNS au format texte à renvoyer comme enregistrements supplémentaires.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"fr-CA","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Action de règle DNS","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/rule_action","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"fr-CA","slug":["configuration","dns","rule_action"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"fr-CA","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"fr-CA","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Action de règle DNS · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/fr-CA/docs/configuration/dns/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,232 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T4a22,<aside data-type="info" data-title="sing-box 1.15.0 മുതൽ"></aside>
+<p><code>ikev2-client</code> എൻഡ്‌പോയിന്റ് ഒരു IKEv2/IPsec (<a href="https://datatracker.ietf.org/doc/html/rfc7296">RFC 7296</a>) ക്ലയന്റാണ്.</p>
+<h2 id="structure">ഘടന</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ikev2-client&quot;,
+  &quot;tag&quot;: &quot;ikev2-client&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 500,
+  &quot;transport&quot;: &quot;udp&quot;,
+  &quot;nat_traversal_port&quot;: 4500,
+  &quot;tcp_fallback&quot;: true,
+  &quot;tcp_fallback_port&quot;: 4500,
+  &quot;local_id&quot;: &quot;&quot;,
+  &quot;remote_id&quot;: &quot;&quot;,
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;pre_shared_key&quot;: &quot;&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;client_key&quot;: [],
+  &quot;client_key_path&quot;: &quot;&quot;,
+  &quot;eap_tls&quot;: {
+    &quot;identity&quot;: &quot;&quot;,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;
+  },
+  &quot;ike_proposals&quot;: [],
+  &quot;esp_proposals&quot;: [],
+  &quot;post_quantum&quot;: &quot;&quot;,
+  &quot;dpd_interval&quot;: &quot;2m&quot;,
+  &quot;ike_lifetime&quot;: &quot;4h&quot;,
+  &quot;child_lifetime&quot;: &quot;2h&quot;,
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 0,
+  &quot;on_demand&quot;: false,
+
+  ... // UDP NAT ഫീൽഡുകൾ
+  ... // ഡയൽ ഫീൽഡുകൾ
+}
+</code></pre>
+<h2 id="fields">ഫീൽഡുകൾ</h2>
+<h3 id="server">server</h3>
+<p><strong>ആവശ്യമാണ്</strong></p>
+<p>സെർവർ വിലാസം.</p>
+<h3 id="server_port">server_port</h3>
+<p>തിരഞ്ഞെടുത്ത ട്രാൻസ്പോർട്ടിനുള്ള പ്രാരംഭ പോർട്ട്. <code>udp</code>-ന് ഡിഫോൾട്ടായി <code>500</code>-ഉം <code>udp_encapsulation</code>, <code>tcp</code> എന്നിവയ്ക്ക് <code>4500</code>-ഉം ആണ്.</p>
+<h3 id="transport">transport</h3>
+<table>
+<thead>
+<tr><th>മൂല്യം</th><th>സ്വഭാവം</th></tr>
+</thead>
+<tbody>
+<tr><td><code>udp</code></td><td><code>server_port</code>-ൽ ആരംഭിച്ച്, തുടർന്ന് <code>nat_traversal_port</code>-ലേക്ക് മാറുക (<a href="https://datatracker.ietf.org/doc/html/rfc3948">RFC 3948</a>).</td></tr>
+<tr><td><code>udp_encapsulation</code></td><td>ആദ്യ സന്ദേശം മുതൽ <code>server_port</code>-ൽ UDP എൻകാപ്സുലേഷൻ ഉപയോഗിക്കുക.</td></tr>
+<tr><td><code>tcp</code></td><td><code>server_port</code>-ൽ TCP എൻകാപ്സുലേഷൻ ഉപയോഗിക്കുക (<a href="https://datatracker.ietf.org/doc/html/rfc9329">RFC 9329</a>).</td></tr>
+</tbody>
+</table>
+<p>ഡിഫോൾട്ടായി <code>udp</code>.</p>
+<h3 id="nat_traversal_port">nat_traversal_port</h3>
+<p>NAT ട്രാവേഴ്സലിനുള്ള UDP പോർട്ട്. <code>udp</code>-ൽ മാത്രം ലഭ്യം. ഡിഫോൾട്ടായി <code>4500</code>.</p>
+<p><code>server_port</code>-ന്റെ അതേ പോർട്ടിലേക്ക് സജ്ജീകരിച്ചാൽ, ആദ്യ സന്ദേശം മുതൽ UDP എൻകാപ്സുലേഷൻ ആരംഭിക്കുന്നു.</p>
+<h3 id="tcp_fallback">tcp_fallback</h3>
+<p>കണക്ഷൻ സജ്ജീകരണ സമയത്ത് <code>udp</code> അല്ലെങ്കിൽ <code>udp_encapsulation</code> ട്രാൻസ്പോർട്ട് പരാജയപ്പെട്ടാൽ TCP വഴി വീണ്ടും ശ്രമിക്കുക.</p>
+<p>ഡിഫോൾട്ടായി പ്രവർത്തനരഹിതമാണ്.</p>
+<h3 id="tcp_fallback_port">tcp_fallback_port</h3>
+<p><code>tcp_fallback</code> പ്രവർത്തനക്ഷമമാക്കുമ്പോൾ ഉപയോഗിക്കേണ്ട TCP പോർട്ട്. ഡിഫോൾട്ടായി <code>4500</code>.</p>
+<h3 id="local_id">local_id</h3>
+<p>ക്ലയന്റിന്റെ IKE ഐഡന്റിറ്റി.</p>
+<table>
+<thead>
+<tr><th>ഫോർമാറ്റ്</th><th>ഐഡന്റിറ്റി തരം</th></tr>
+</thead>
+<tbody>
+<tr><td>IP വിലാസം</td><td><code>ID_IPV4_ADDR</code> / <code>ID_IPV6_ADDR</code></td></tr>
+<tr><td>ഡൊമെയ്ൻ നാമം, അല്ലെങ്കിൽ <code>@</code>-ന് ശേഷം ഒരു ഡൊമെയ്ൻ</td><td><code>ID_FQDN</code></td></tr>
+<tr><td>ഇമെയിൽ വിലാസം, അല്ലെങ്കിൽ <code>@@</code>-ന് ശേഷം ഒരു മൂല്യം</td><td><code>ID_RFC822_ADDR</code></td></tr>
+<tr><td><code>@#</code>-ന് ശേഷം ഹെക്സാഡെസിമൽ അക്കങ്ങൾ</td><td><code>ID_KEY_ID</code></td></tr>
+<tr><td><code>dn:</code>-ന് ശേഷം ഒരു ഡിസ്റ്റിംഗ്വിഷ്ഡ് നാമം</td><td><code>ID_DER_ASN1_DN</code></td></tr>
+<tr><td><code>%null</code></td><td><code>ID_NULL</code></td></tr>
+</tbody>
+</table>
+<p>ഒരു ഡിസ്റ്റിംഗ്വിഷ്ഡ് നാമം <code>openssl x509 -subject</code> പ്രിന്റ് ചെയ്യുന്നതുപോലെ സർട്ടിഫിക്കറ്റ് സബ്ജക്റ്റിന്റെ ക്രമത്തിലാണ് എഴുതുന്നത്, ഉദാഹരണത്തിന് <code>dn:C=US, O=Example, CN=client</code>.</p>
+<p>സർട്ടിഫിക്കറ്റ് പ്രാമാണീകരണത്തിന് സർട്ടിഫിക്കറ്റ് ഐഡന്റിറ്റി, EAP-TLS-ന് EAP ഐഡന്റിറ്റി, EAP-MSCHAPv2-ന് <code>username</code>, പ്രീ-ഷെയർഡ് കീയ്ക്ക് ഒരു റാൻഡം കീ ID എന്നിവയാണ് ഡിഫോൾട്ട്.</p>
+<p>ഒരു സർട്ടിഫിക്കറ്റ് ഉപയോഗിച്ച് പ്രാമാണീകരിക്കുമ്പോൾ, അത് സർട്ടിഫിക്കറ്റുമായി പൊരുത്തപ്പെടണം.</p>
+<h3 id="remote_id">remote_id</h3>
+<p>സെർവറിന്റെ IKE ഐഡന്റിറ്റി, <code>local_id</code>-യുടെ അതേ ഫോർമാറ്റിൽ.</p>
+<p>സജ്ജീകരിക്കുമ്പോൾ, സെർവർ ഈ ഐഡന്റിറ്റി ഉപയോഗിച്ച് പ്രാമാണീകരിക്കണം.</p>
+<p>ഡിഫോൾട്ടായി, സെർവർ സർട്ടിഫിക്കറ്റ് <code>server</code>-ന് സാധുതയുള്ളതായിരിക്കണം.</p>
+<h3 id="certificate">certificate</h3>
+<p>സെർവർ സർട്ടിഫിക്കറ്റ് പരിശോധിക്കാനുള്ള വിശ്വസനീയ CA സർട്ടിഫിക്കറ്റ് ലൈൻ അറേ, PEM ഫോർമാറ്റിൽ.</p>
+<p>ശൂന്യമാണെങ്കിൽ, <a href="/ml/docs/configuration/certificate/">സർട്ടിഫിക്കറ്റിൽ</a> കോൺഫിഗർ ചെയ്തിട്ടുള്ള വിശ്വസനീയ CA സർട്ടിഫിക്കറ്റുകൾ ഉപയോഗിക്കുന്നു.</p>
+<p>പ്രീ-ഷെയർഡ് കീ ഉപയോഗിക്കുമ്പോൾ സെർവർ സർട്ടിഫിക്കറ്റ് പരിശോധിക്കുന്നില്ല.</p>
+<h3 id="certificate_path">certificate_path</h3>
+<p>സെർവർ സർട്ടിഫിക്കറ്റ് പരിശോധിക്കാനുള്ള വിശ്വസനീയ CA സർട്ടിഫിക്കറ്റുകളിലേക്കുള്ള പാത, PEM ഫോർമാറ്റിൽ.</p>
+<h3 id="pre_shared_key">pre_shared_key</h3>
+<p>ഒരു പ്രീ-ഷെയർഡ് കീ ഉപയോഗിച്ച് പ്രാമാണീകരിക്കുക.</p>
+<p>സെർവറും അതേ കീ ഉപയോഗിച്ചാണ് പ്രാമാണീകരിക്കുന്നത്.</p>
+<p><code>pre_shared_key</code>, <code>username</code>, <code>client_certificate</code> അല്ലെങ്കിൽ <code>client_certificate_path</code>, <code>eap_tls</code> എന്നിവയിൽ കൃത്യമായി ഒരെണ്ണം സജ്ജീകരിക്കണം.</p>
+<h3 id="username">username</h3>
+<p>EAP-MSCHAPv2 ഉപയോക്തൃനാമം.</p>
+<h3 id="password">password</h3>
+<p>EAP-MSCHAPv2 പാസ്‌വേഡ്.</p>
+<h3 id="client_certificate">client_certificate</h3>
+<p>IKEv2 സർട്ടിഫിക്കറ്റ് പ്രാമാണീകരണത്തിനുള്ള ക്ലയന്റ് സർട്ടിഫിക്കറ്റ് ചെയിൻ ലൈൻ അറേ, PEM ഫോർമാറ്റിൽ.</p>
+<h3 id="client_certificate_path">client_certificate_path</h3>
+<p>IKEv2 സർട്ടിഫിക്കറ്റ് പ്രാമാണീകരണത്തിനുള്ള ക്ലയന്റ് സർട്ടിഫിക്കറ്റ് ചെയിനിലേക്കുള്ള പാത, PEM ഫോർമാറ്റിൽ.</p>
+<h3 id="client_key">client_key</h3>
+<p>IKEv2 സർട്ടിഫിക്കറ്റ് പ്രാമാണീകരണത്തിനുള്ള ക്ലയന്റ് പ്രൈവറ്റ് കീ ലൈൻ അറേ, PEM ഫോർമാറ്റിൽ.</p>
+<h3 id="client_key_path">client_key_path</h3>
+<p>IKEv2 സർട്ടിഫിക്കറ്റ് പ്രാമാണീകരണത്തിനുള്ള ക്ലയന്റ് പ്രൈവറ്റ് കീയിലേക്കുള്ള പാത, PEM ഫോർമാറ്റിൽ.</p>
+<h3 id="eap_tls">eap_tls</h3>
+<p>EAP-TLS ഉപയോഗിച്ച് പ്രാമാണീകരിക്കുക.</p>
+<p><code>eap_tls</code>-നുള്ളിൽ <code>client_certificate</code> അല്ലെങ്കിൽ <code>client_certificate_path</code>-ഉം <code>client_key</code> അല്ലെങ്കിൽ <code>client_key_path</code>-ഉം സജ്ജീകരിക്കുക.</p>
+<h4 id="identity">identity</h4>
+<p>EAP ഐഡന്റിറ്റി.</p>
+<p>ഡിഫോൾട്ടായി ക്ലയന്റ് സർട്ടിഫിക്കറ്റ് ഐഡന്റിറ്റി ഉപയോഗിക്കുന്നു.</p>
+<h4 id="server_name">server_name</h4>
+<p>ആന്തരിക TLS സെർവർ സർട്ടിഫിക്കറ്റ് പരിശോധിക്കാനുള്ള സെർവർ നാമം.</p>
+<p>ഡിഫോൾട്ടായി <code>remote_id</code> അല്ലെങ്കിൽ <code>server</code> ഉപയോഗിക്കുന്നു.</p>
+<h4 id="certificate-1">certificate</h4>
+<p>ആന്തരിക TLS സെർവർ സർട്ടിഫിക്കറ്റ് പരിശോധിക്കാനുള്ള വിശ്വസനീയ CA സർട്ടിഫിക്കറ്റ് ലൈൻ അറേ, PEM ഫോർമാറ്റിൽ.</p>
+<p>ഡിഫോൾട്ടായി ബാഹ്യ വിശ്വസനീയ CA സർട്ടിഫിക്കറ്റുകൾ ഉപയോഗിക്കുന്നു.</p>
+<h4 id="certificate_path-1">certificate_path</h4>
+<p>ആന്തരിക TLS സെർവർ സർട്ടിഫിക്കറ്റ് പരിശോധിക്കാനുള്ള വിശ്വസനീയ CA സർട്ടിഫിക്കറ്റുകളിലേക്കുള്ള പാത, PEM ഫോർമാറ്റിൽ.</p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p>ക്ലയന്റ് സർട്ടിഫിക്കറ്റ് ചെയിൻ ലൈൻ അറേ, PEM ഫോർമാറ്റിൽ.</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p>ക്ലയന്റ് സർട്ടിഫിക്കറ്റ് ചെയിനിലേക്കുള്ള പാത, PEM ഫോർമാറ്റിൽ.</p>
+<h4 id="client_key-1">client_key</h4>
+<p>ക്ലയന്റ് പ്രൈവറ്റ് കീ ലൈൻ അറേ, PEM ഫോർമാറ്റിൽ.</p>
+<h4 id="client_key_path-1">client_key_path</h4>
+<p>ക്ലയന്റ് പ്രൈവറ്റ് കീയിലേക്കുള്ള പാത, PEM ഫോർമാറ്റിൽ.</p>
+<h3 id="ike_proposals">ike_proposals</h3>
+<p>strongSwan ഫോർമാറ്റിലുള്ള IKE SA നിർദ്ദേശങ്ങൾ.</p>
+<p>പഴയ പിയറുകൾക്കായി, IKE, ESP നിർദ്ദേശങ്ങൾ <code>sha1</code>, <code>modp1024</code> എന്നിവയെ പിന്തുണയ്ക്കുന്നു. IKE നിർദ്ദേശങ്ങൾ <code>prfsha1</code>-നെയും പിന്തുണയ്ക്കുന്നു. ഈ അൽഗോരിതങ്ങൾ ഡിഫോൾട്ടായി പ്രവർത്തനരഹിതമാണ്.</p>
+<p><code>post_quantum</code>-മായി പരസ്പര വിരുദ്ധമാണ്.</p>
+<h3 id="esp_proposals">esp_proposals</h3>
+<p>strongSwan ഫോർമാറ്റിലുള്ള ESP (Child SA) നിർദ്ദേശങ്ങൾ. ഒരു Child SA റീകീ ചെയ്യുമ്പോൾ ഈ നിർദ്ദേശങ്ങളിലെ കീ എക്സ്ചേഞ്ച് രീതികൾ ബാധകമാണ്.</p>
+<h3 id="post_quantum">post_quantum</h3>
+<p>IKE SA-യ്ക്ക് അധിക കീ എക്സ്ചേഞ്ചായി ML-KEM ഉപയോഗിക്കുക (<a href="https://datatracker.ietf.org/doc/html/rfc9370">RFC 9370</a>).</p>
+<table>
+<thead>
+<tr><th>മൂല്യം</th><th>സ്വഭാവം</th></tr>
+</thead>
+<tbody>
+<tr><td><code>preferred</code></td><td>ഹൈബ്രിഡ് കീ എക്സ്ചേഞ്ചിന് മുൻഗണന നൽകുകയും ക്ലാസിക്കൽ കീ എക്സ്ചേഞ്ച് അനുവദിക്കുകയും ചെയ്യുക.</td></tr>
+<tr><td><code>required</code></td><td>ഹൈബ്രിഡ് കീ എക്സ്ചേഞ്ച് നിർബന്ധമാക്കുക.</td></tr>
+</tbody>
+</table>
+<p>ഡിഫോൾട്ടായി പ്രവർത്തനരഹിതമാണ്. ഈ ക്രമീകരണം ESP നിർദ്ദേശങ്ങളെ മാറ്റുന്നില്ല.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>പിയറിനെ പ്രോബ് ചെയ്യുന്നതിന് മുമ്പുള്ള നിഷ്ക്രിയ ഇടവേള. ഡിഫോൾട്ടായി <code>2m</code>.</p>
+<h3 id="ike_lifetime">ike_lifetime</h3>
+<p>ഒരു IKE SA-യുടെ പരമാവധി ആയുസ്സ്. ഡിഫോൾട്ടായി <code>4h</code>.</p>
+<h3 id="child_lifetime">child_lifetime</h3>
+<p>ഒരു Child SA-യുടെ പരമാവധി ആയുസ്സ്. ഡിഫോൾട്ടായി <code>2h</code>.</p>
+<h3 id="system">system</h3>
+<p>സിസ്റ്റം ഇന്റർഫേസ് ഉപയോഗിക്കുക.</p>
+<p>പ്രത്യേക അനുമതി ആവശ്യമാണ്, കൂടാതെ നിലവിലുള്ള സിസ്റ്റം ഇന്റർഫേസുകളുമായി പൊരുത്തക്കേട് ഉണ്ടാകരുത്.</p>
+<p>എൻഡ്‌പോയിന്റ് ഇന്റർഫേസ് വിലാസങ്ങളും MTU-ഉം കോൺഫിഗർ ചെയ്യുന്നു, എന്നാൽ ഓപ്പറേറ്റിംഗ് സിസ്റ്റം റൂട്ടുകളോ DNS ക്രമീകരണങ്ങളോ ഇൻസ്റ്റാൾ ചെയ്യുന്നില്ല.</p>
+<p>പ്രവർത്തനരഹിതമാണെങ്കിൽ, sing-box ആന്തരിക നെറ്റ്‌വർക്ക് സ്റ്റാക്ക് ഉപയോഗിക്കുന്നു.</p>
+<h3 id="name">name</h3>
+<p>സിസ്റ്റം ഇന്റർഫേസിനായുള്ള ഇഷ്ടാനുസൃത ഇന്റർഫേസ് നാമം.</p>
+<p>ഡിഫോൾട്ടായി സ്വയമേവ സൃഷ്ടിച്ച <code>ikev2</code> ഇന്റർഫേസ് നാമം ഉപയോഗിക്കുന്നു.</p>
+<h3 id="mtu">mtu</h3>
+<p>ടണൽ MTU.</p>
+<p>സജ്ജീകരിക്കുമ്പോൾ, 1500-ബൈറ്റ് പാതയ്ക്ക് അത് വഹിക്കാൻ കഴിയുന്നില്ലെങ്കിൽ പോലും (ഉദാഹരണത്തിന്, ജംബോ-ഫ്രെയിം ലിങ്കുകളിൽ) അത് ഉപയോഗിക്കുന്നു, കൂടാതെ ചെറിയ പാത MTU കണ്ടെത്തുമ്പോൾ മാത്രം കുറയ്ക്കുന്നു.</p>
+<p>ഡിഫോൾട്ടായി, 1500-ബൈറ്റ് പാതയിൽ ഉൾക്കൊള്ളുന്ന ഏറ്റവും വലിയ MTU ഉപയോഗിക്കുന്നു, ചെറിയ പാത MTU കണ്ടെത്തുമ്പോൾ അത് കുറയ്ക്കുന്നു.</p>
+<h3 id="on_demand">on_demand</h3>
+<p>ആവശ്യമുള്ളപ്പോൾ എൻഡ്‌പോയിന്റ് വിച്ഛേദിക്കാൻ അനുവദിക്കുക.</p>
+<h2 id="udp-nat-fields">UDP NAT ഫീൽഡുകൾ</h2>
+<p>വിശദാംശങ്ങൾക്ക് <a href="/ml/docs/configuration/shared/udp-nat/">UDP NAT ഫീൽഡുകൾ</a> കാണുക.</p>
+<h2 id="dial-fields">ഡയൽ ഫീൽഡുകൾ</h2>
+<p>വിശദാംശങ്ങൾക്ക് <a href="/ml/docs/configuration/shared/dial/">ഡയൽ ഫീൽഡുകൾ</a> കാണുക.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ml","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"IKEv2 ക്ലയന്റ്","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/ikev2-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ml","slug":["configuration","endpoint","ikev2-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ml","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ml","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"IKEv2 ക്ലയന്റ് · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ml/docs/configuration/endpoint/ikev2-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

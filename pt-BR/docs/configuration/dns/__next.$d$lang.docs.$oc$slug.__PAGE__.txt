@@ -1,0 +1,152 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T13ad,<aside data-type="info" data-title="Alterações no sing-box 1.14.0">
+<ul>
+<li>⏳ <a href="#independent_cache">independent_cache</a></li>
+<li>➕ <a href="#optimistic">optimistic</a></li>
+<li>➕ <a href="#timeout">timeout</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Alterações no sing-box 1.12.0">
+<ul>
+<li>✨ <a href="/pt-BR/docs/configuration/dns/server/">servers</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Alterações no sing-box 1.11.0">
+<ul>
+<li>➕ <a href="#cache_capacity">cache_capacity</a></li>
+</ul>
+</aside>
+<h3 id="estrutura">Estrutura</h3>
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [],
+    &quot;rules&quot;: [],
+    &quot;final&quot;: &quot;&quot;,
+    &quot;strategy&quot;: &quot;&quot;,
+    &quot;disable_cache&quot;: false,
+    &quot;disable_expire&quot;: false,
+    &quot;cache_capacity&quot;: 0,
+    &quot;optimistic&quot;: false, // ou {}
+    &quot;timeout&quot;: &quot;&quot;,
+    &quot;reverse_mapping&quot;: false,
+    &quot;client_subnet&quot;: &quot;&quot;,
+
+    // Obsoleto
+
+    &quot;independent_cache&quot;: false,
+
+    // Removido
+
+    &quot;fakeip&quot;: {}
+  }
+}
+
+</code></pre>
+<h3 id="campos">Campos</h3>
+<table>
+<thead>
+<tr><th>Chave</th><th>Formato</th></tr>
+</thead>
+<tbody>
+<tr><td><code>servers</code></td><td>Lista de <a href="/pt-BR/docs/configuration/dns/server/">servidores DNS</a></td></tr>
+<tr><td><code>rules</code></td><td>Lista de <a href="/pt-BR/docs/configuration/dns/rule/">regras de DNS</a></td></tr>
+<tr><td><code>fakeip</code></td><td>🗑️ <a href="/pt-BR/docs/configuration/dns/fakeip/">FakeIP</a></td></tr>
+</tbody>
+</table>
+<h4 id="final">final</h4>
+<p>Tag do servidor DNS padrão.</p>
+<p>Se estiver vazio, o primeiro servidor será usado.</p>
+<h4 id="strategy">strategy</h4>
+<p>Estratégia de domínio padrão para resolver nomes de domínio.</p>
+<p>Um destes: <code>prefer_ipv4</code> <code>prefer_ipv6</code> <code>ipv4_only</code> <code>ipv6_only</code>.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>Desativa o cache de DNS.</p>
+<p>Conflita com <code>optimistic</code>.</p>
+<h4 id="disable_expire">disable_expire</h4>
+<p>Desativa a expiração do cache de DNS.</p>
+<p>Conflita com <code>optimistic</code>.</p>
+<h4 id="independent_cache">independent_cache</h4>
+<aside data-type="error" data-title="Obsoleto no sing-box 1.14.0">
+<p><code>independent_cache</code> está obsoleto e será removido no sing-box 1.16.0; consulte <a href="/pt-BR/docs/migration/#migrate-independent-dns-cache">Migração</a>.</p>
+</aside>
+<p>Torna o cache de cada servidor DNS independente para fins especiais. Quando ativado, reduz levemente o desempenho.</p>
+<h4 id="cache_capacity">cache_capacity</h4>
+<p>Capacidade do cache LRU.</p>
+<p>Valores menores que 1024 são ignorados.</p>
+<h4 id="optimistic">optimistic</h4>
+<aside data-type="info" data-title="Desde o sing-box 1.14.0"></aside>
+<p>Ativa o cache de DNS otimista. Quando uma entrada de DNS em cache expirou, mas ainda está dentro da janela de tempo limite,
+a resposta desatualizada é retornada imediatamente enquanto uma atualização em segundo plano é disparada.</p>
+<p>Conflita com <code>disable_cache</code> e <code>disable_expire</code>.</p>
+<p>Aceita um booleano ou um objeto. Quando definido como <code>true</code>, o tempo limite padrão de <code>3d</code> é usado.</p>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;timeout&quot;: &quot;3d&quot;
+}
+</code></pre>
+<h5 id="enabled">enabled</h5>
+<p>Ativa o cache de DNS otimista.</p>
+<h5 id="timeout">timeout</h5>
+<p>O tempo máximo durante o qual uma entrada de cache expirada pode ser servida de forma otimista.</p>
+<p><code>3d</code> é usado por padrão.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="Desde o sing-box 1.14.0"></aside>
+<p>Tempo limite padrão para cada consulta DNS.</p>
+<p><code>10s</code> é usado por padrão.</p>
+<p>Pode ser substituído por <code>rules.[].timeout</code> (ação de regra de DNS), <code>resolve.timeout</code> (ação de regra de roteamento) ou <code>domain_resolver.timeout</code>.</p>
+<h4 id="reverse_mapping">reverse_mapping</h4>
+<p>Armazena um mapeamento reverso de endereços IP após responder a uma consulta DNS para fornecer nomes de domínio durante o roteamento.</p>
+<p>Como esse processo depende de um aplicativo resolver nomes de domínio antes de fazer uma solicitação, ele pode
+causar problemas em ambientes como o macOS, onde o DNS é intermediado e armazenado em cache pelo sistema.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>Anexa por padrão um registro extra OPT <code>edns0-subnet</code> com o prefixo IP especificado a cada consulta.</p>
+<p>Se o valor for um endereço IP em vez de um prefixo, <code>/32</code> ou <code>/128</code> será anexado automaticamente.</p>
+<p>Pode ser substituído por <code>rules.[].client_subnet</code> (ação de regra de DNS), <code>resolve.client_subnet</code> (ação de regra de roteamento) ou <code>domain_resolver.client_subnet</code>.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"pt-BR","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"DNS","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"pt-BR","slug":["configuration","dns"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"pt-BR","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"pt-BR","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"DNS · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/pt-BR/docs/configuration/dns/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

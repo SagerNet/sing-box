@@ -1,0 +1,24 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>sing-box</title>
+<link rel="canonical" href="https://sing-box.sagernet.org/zh-Hans/docs/configuration/dns/">
+<script>
+let target = "/zh-Hans/docs/configuration/dns/";
+let hash = location.hash;
+const aliases = {"fakeip":"/zh-Hans/docs/configuration/dns/fakeip/","timeout_1":"timeout-1"};
+try {
+  const key = decodeURIComponent(hash.slice(1));
+  if (Object.hasOwn(aliases, key)) {
+    const alias = aliases[key];
+    if (alias.startsWith("/")) {
+      target = alias;
+      hash = "";
+    } else {
+      hash = "#" + alias;
+    }
+  }
+} catch {}
+location.replace(target + location.search + hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=/zh-Hans/docs/configuration/dns/"></noscript>
+<a href="/zh-Hans/docs/configuration/dns/">sing-box</a>

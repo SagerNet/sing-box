@@ -1,0 +1,266 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/rule_action","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"hr","slug":["configuration","dns","rule_action"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"hr","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","hr","docs","configuration","dns","rule_action",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"hr","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T2f91,<aside data-type="info" data-title="Promjene u verziji sing-box 1.14.0">
+<ul>
+<li>⏳ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#evaluate">evaluate</a></li>
+<li>➕ <a href="#respond">respond</a></li>
+<li>➕ <a href="#disable_optimistic_cache">disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">timeout</a></li>
+<li>➕ <a href="#race">race</a></li>
+<li>➕ <a href="#speculative">speculative</a></li>
+<li>➕ <a href="#remove_client_subnet">remove_client_subnet</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Promjene u verziji sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#predefined">predefined</a></li>
+</ul>
+</aside>
+<h3 id="struktura">Struktura</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;&quot;,
+  &quot;race&quot;: false,
+
+  ... // Polja akcije
+}
+</code></pre>
+<h4 id="action">action</h4>
+<p>Akcija koja se izvodi. Zadano se koristi <code>route</code>.</p>
+<h4 id="race">race</h4>
+<aside data-type="info" data-title="Od verzije sing-box 1.14.0"></aside>
+<p>Dostupno samo s akcijama <code>route</code>, <code>respond</code>, <code>reject</code> i <code>predefined</code>.</p>
+<p>Zahtijeva <a href="/hr/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> (za logička pravila, u podpravilima).
+U sukobu sa <code>speculative</code>.</p>
+<p>Prema zadanim postavkama pravila se podudaraju jedno za drugim redoslijedom navođenja: pravilo s <code>match_response</code>
+čeka odgovore na koje se poziva i nijedno se kasnije pravilo ne podudara dok ono ne bude procijenjeno.</p>
+<p>Pravilo s omogućenim <code>race</code> ne drži se tog redoslijeda: podudaranje pravila nastavlja se iza njega dok
+su odgovori na koje se poziva još na čekanju, pa se podudaranje race pravila izvodi paralelno – međusobno
+i s pravilima nakon njih. Svako race pravilo procjenjuje se čim su dostupni odgovori na koje
+se poziva, a prvo race pravilo koje se podudari odmah prekida evaluaciju pravila;
+preostali upiti se otkazuju.</p>
+<p>Pravila bez <code>race</code> i dalje djeluju strogo redoslijedom navođenja: dok prethodno race pravilo
+još nije procijenjeno, akcija bilo kojeg drugog podudarnog pravila zadržava se sve dok se nijedno race pravilo
+ne podudari.</p>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;,  // zadano
+  &quot;server&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route</code> nasljeđuje klasično ponašanje pravila usmjeravanja DNS zahtjeva na navedeni poslužitelj.</p>
+<h4 id="server">server</h4>
+<p><strong>Obavezno</strong></p>
+<p>Oznaka ciljnog poslužitelja.</p>
+<h4 id="speculative">speculative</h4>
+<aside data-type="info" data-title="Od verzije sing-box 1.14.0"></aside>
+<p>U sukobu s <code>race</code>. Nema učinka bez prethodnog <code>race</code> pravila.</p>
+<p>Prema zadanim postavkama nijedan se upit ne šalje paralelno s race pravilima na čekanju: podudarna akcija <code>route</code>
+zadržava svoj upit sve dok se nijedno race pravilo ne podudari.</p>
+<p>Kada je <code>speculative</code> omogućeno, upit se šalje čim se pravilo podudari, paralelno s
+race pravilima na čekanju; njegov se odgovor koristi tek nakon što se nijedno race pravilo ne podudari.</p>
+<h4 id="strategy">strategy</h4>
+<aside data-type="error" data-title="Zastarjelo u verziji sing-box 1.14.0">
+<p><code>strategy</code> je zastarjelo u verziji sing-box 1.14.0 i bit će uklonjeno u verziji sing-box 1.16.0.</p>
+</aside>
+<p>Postavlja strategiju domena za ovaj upit.</p>
+<p>Jedno od <code>prefer_ipv4</code> <code>prefer_ipv6</code> <code>ipv4_only</code> <code>ipv6_only</code>.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>Onemogućuje predmemoriju i spremanje u predmemoriju za ovaj upit.</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="Od verzije sing-box 1.14.0"></aside>
+<p>Onemogućuje optimistično DNS predmemoriranje za ovaj upit.</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>Prepisuje TTL u DNS odgovorima.</p>
+<h4 id="timeout">timeout</h4>
+<aside data-type="info" data-title="Od verzije sing-box 1.14.0"></aside>
+<p>Nadjačava vremensko ograničenje DNS upita za podudarne upite.</p>
+<p>Nadjačava <code>dns.timeout</code>.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>Prema zadanim postavkama svakom upitu dodaje dodatni OPT zapis <code>edns0-subnet</code> s navedenim IP prefiksom.</p>
+<p>Ako je vrijednost IP adresa umjesto prefiksa, automatski se dodaje <code>/32</code> ili <code>/128</code>.</p>
+<p>Nadjačava <code>dns.client_subnet</code>.</p>
+<h4 id="remove_client_subnet">remove_client_subnet</h4>
+<aside data-type="info" data-title="Od verzije sing-box 1.14.0"></aside>
+<p>Uklanja dodatni OPT zapis <code>edns0-subnet</code> iz upita i potiskuje <code>dns.client_subnet</code>.</p>
+<p>U sukobu s <code>client_subnet</code>.</p>
+<h3 id="evaluate">evaluate</h3>
+<aside data-type="info" data-title="Od verzije sing-box 1.14.0"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;evaluate&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;tag&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>evaluate</code> šalje DNS upit navedenom poslužitelju i sprema evaluirani odgovor kako bi se sljedeća pravila
+mogla podudarati s njim pomoću <a href="/hr/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> i polja odgovora.
+Za razliku od <code>route</code>, <strong>ne</strong> prekida evaluaciju pravila.</p>
+<p>Dopušteno je samo u DNS pravilima najviše razine (ne unutar logičkih podpravila).
+Pravila koja koriste <a href="/hr/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> ili polja podudaranja odgovora
+zahtijevaju prethodno pravilo najviše razine s akcijom <code>evaluate</code>.</p>
+<h4 id="server-1">server</h4>
+<p><strong>Obavezno</strong></p>
+<p>Oznaka ciljnog poslužitelja.</p>
+<h4 id="tag">tag</h4>
+<p>Oznaka evaluiranog odgovora.</p>
+<p>Na označeni odgovor poziva se samo putem <a href="/hr/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> s tom oznakom;
+<code>match_response: true</code> poziva se na odgovor posljednje akcije <code>evaluate</code> bez <code>tag</code>.</p>
+<h4 id="speculative-1">speculative</h4>
+<aside data-type="info" data-title="Od verzije sing-box 1.14.0"></aside>
+<p>Nema učinka bez prethodnog <code>race</code> pravila.</p>
+<p>Prema zadanim postavkama nijedan se upit ne šalje paralelno s race pravilima na čekanju: podudarna akcija <code>evaluate</code>
+zadržava svoj upit, a podudaranje pravila tu se zaustavlja, sve dok se nijedno race pravilo ne podudari.</p>
+<p>Kada je <code>speculative</code> omogućeno, upit se šalje čim se pravilo podudari, paralelno s
+race pravilima na čekanju, a podudaranje pravila nastavlja se bez čekanja na njih.</p>
+<h4 id="disable_cache-1">disable_cache</h4>
+<p>Onemogućuje predmemoriju i spremanje u predmemoriju za ovaj upit.</p>
+<h4 id="disable_optimistic_cache-1">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="Od verzije sing-box 1.14.0"></aside>
+<p>Onemogućuje optimistično DNS predmemoriranje za ovaj upit.</p>
+<h4 id="rewrite_ttl-1">rewrite_ttl</h4>
+<p>Prepisuje TTL u DNS odgovorima.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="Od verzije sing-box 1.14.0"></aside>
+<p>Nadjačava vremensko ograničenje DNS upita za podudarne upite.</p>
+<p>Nadjačava <code>dns.timeout</code>.</p>
+<h4 id="client_subnet-1">client_subnet</h4>
+<p>Prema zadanim postavkama svakom upitu dodaje dodatni OPT zapis <code>edns0-subnet</code> s navedenim IP prefiksom.</p>
+<p>Ako je vrijednost IP adresa umjesto prefiksa, automatski se dodaje <code>/32</code> ili <code>/128</code>.</p>
+<p>Nadjačava <code>dns.client_subnet</code>.</p>
+<h4 id="remove_client_subnet-1">remove_client_subnet</h4>
+<aside data-type="info" data-title="Od verzije sing-box 1.14.0"></aside>
+<p>Uklanja dodatni OPT zapis <code>edns0-subnet</code> iz upita i potiskuje <code>dns.client_subnet</code>.</p>
+<p>U sukobu s <code>client_subnet</code>.</p>
+<h3 id="respond">respond</h3>
+<aside data-type="info" data-title="Od verzije sing-box 1.14.0"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;respond&quot;
+}
+</code></pre>
+<p><code>respond</code> prekida evaluaciju pravila i vraća evaluirani odgovor prethodne akcije <a href="/hr/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>.</p>
+<p>Dopušteno je samo nakon prethodnog pravila <code>evaluate</code> najviše razine. Ako se tijekom izvođenja do akcije dođe bez evaluiranog odgovora, zahtjev ne uspijeva s pogreškom umjesto da prijeđe na kasnija pravila.</p>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route-options</code> postavlja opcije za usmjeravanje.</p>
+<h3 id="reject">reject</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;&quot;,
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code> odbija DNS zahtjeve.</p>
+<h4 id="method">method</h4>
+<ul>
+<li><code>default</code>: odgovor s REFUSED.</li>
+<li><code>drop</code>: odbacivanje zahtjeva.</li>
+</ul>
+<p>Zadano se koristi <code>default</code>.</p>
+<h4 id="no_drop">no_drop</h4>
+<p>Ako nije omogućeno, <code>method</code> će se privremeno prepisati na <code>drop</code> nakon 50 okidanja unutar 30 s.</p>
+<p>Nije dostupno kada je <code>method</code> postavljeno na drop.</p>
+<h3 id="predefined">predefined</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;predefined&quot;,
+  &quot;rcode&quot;: &quot;&quot;,
+  &quot;answer&quot;: [],
+  &quot;ns&quot;: [],
+  &quot;extra&quot;: []
+}
+</code></pre>
+<p><code>predefined</code> odgovara unaprijed definiranim DNS zapisima.</p>
+<h4 id="rcode">rcode</h4>
+<p>Kôd odgovora.</p>
+<table>
+<thead>
+<tr><th>Vrijednost</th><th>Vrijednost u naslijeđenom rcode poslužitelju</th><th>Opis</th></tr>
+</thead>
+<tbody>
+<tr><td><code>NOERROR</code></td><td><code>success</code></td><td>U redu</td></tr>
+<tr><td><code>FORMERR</code></td><td><code>format_error</code></td><td>Neispravan zahtjev</td></tr>
+<tr><td><code>SERVFAIL</code></td><td><code>server_failure</code></td><td>Pogreška poslužitelja</td></tr>
+<tr><td><code>NXDOMAIN</code></td><td><code>name_error</code></td><td>Nije pronađeno</td></tr>
+<tr><td><code>NOTIMP</code></td><td><code>not_implemented</code></td><td>Nije implementirano</td></tr>
+<tr><td><code>REFUSED</code></td><td><code>refused</code></td><td>Odbijeno</td></tr>
+</tbody>
+</table>
+<p>Zadano se koristi <code>NOERROR</code>.</p>
+<h4 id="answer">answer</h4>
+<p>Popis tekstualnih DNS zapisa koji se vraćaju kao odgovori.</p>
+<p>Primjeri:</p>
+<table>
+<thead>
+<tr><th>Vrsta zapisa</th><th>Primjer</th></tr>
+</thead>
+<tbody>
+<tr><td><code>A</code></td><td><code>localhost. IN A 127.0.0.1</code></td></tr>
+<tr><td><code>AAAA</code></td><td><code>localhost. IN AAAA ::1</code></td></tr>
+<tr><td><code>TXT</code></td><td><code>localhost. IN TXT \&quot;Hello\&quot;</code></td></tr>
+</tbody>
+</table>
+<h4 id="ns">ns</h4>
+<p>Popis tekstualnih DNS zapisa koji se vraćaju kao poslužitelji naziva.</p>
+<h4 id="extra">extra</h4>
+<p>Popis tekstualnih DNS zapisa koji se vraćaju kao dodatni zapisi.</p>
+14:["$","$L23",null,{"lang":"hr","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Akcija DNS pravila","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Akcija DNS pravila · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/hr/docs/configuration/dns/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

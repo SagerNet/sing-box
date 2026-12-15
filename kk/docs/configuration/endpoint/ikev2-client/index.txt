@@ -1,0 +1,222 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/ikev2-client","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"kk","slug":["configuration","endpoint","ikev2-client"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"kk","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","kk","docs","configuration","endpoint","ikev2-client",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"kk","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T3942,<aside data-type="info" data-title="sing-box 1.15.0 нұсқасынан бастап"></aside>
+<p><code>ikev2-client</code> соңғы нүктесі – IKEv2/IPsec (<a href="https://datatracker.ietf.org/doc/html/rfc7296">RFC 7296</a>) клиенті.</p>
+<h2 id="structure">Құрылым</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ikev2-client&quot;,
+  &quot;tag&quot;: &quot;ikev2-client&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 500,
+  &quot;transport&quot;: &quot;udp&quot;,
+  &quot;nat_traversal_port&quot;: 4500,
+  &quot;tcp_fallback&quot;: true,
+  &quot;tcp_fallback_port&quot;: 4500,
+  &quot;local_id&quot;: &quot;&quot;,
+  &quot;remote_id&quot;: &quot;&quot;,
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;pre_shared_key&quot;: &quot;&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;client_key&quot;: [],
+  &quot;client_key_path&quot;: &quot;&quot;,
+  &quot;eap_tls&quot;: {
+    &quot;identity&quot;: &quot;&quot;,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;
+  },
+  &quot;ike_proposals&quot;: [],
+  &quot;esp_proposals&quot;: [],
+  &quot;post_quantum&quot;: &quot;&quot;,
+  &quot;dpd_interval&quot;: &quot;2m&quot;,
+  &quot;ike_lifetime&quot;: &quot;4h&quot;,
+  &quot;child_lifetime&quot;: &quot;2h&quot;,
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 0,
+  &quot;on_demand&quot;: false,
+
+  ... // UDP NAT өрістері
+  ... // Dial өрістері
+}
+</code></pre>
+<h2 id="fields">Өрістер</h2>
+<h3 id="server">server</h3>
+<p><strong>Міндетті</strong></p>
+<p>Сервер мекенжайы.</p>
+<h3 id="server_port">server_port</h3>
+<p>Таңдалған тасымалдау протоколының бастапқы порты. Әдепкі бойынша <code>udp</code> үшін <code>500</code>, <code>udp_encapsulation</code> және <code>tcp</code> үшін <code>4500</code> қолданылады.</p>
+<h3 id="transport">transport</h3>
+<table>
+<thead>
+<tr><th>Мән</th><th>Мінез-құлық</th></tr>
+</thead>
+<tbody>
+<tr><td><code>udp</code></td><td><code>server_port</code> портынан бастап, кейін <code>nat_traversal_port</code> портына ауысады (<a href="https://datatracker.ietf.org/doc/html/rfc3948">RFC 3948</a>).</td></tr>
+<tr><td><code>udp_encapsulation</code></td><td>Бірінші хабарламадан бастап <code>server_port</code> портында UDP инкапсуляциясын пайдаланады.</td></tr>
+<tr><td><code>tcp</code></td><td><code>server_port</code> портында TCP инкапсуляциясын пайдаланады (<a href="https://datatracker.ietf.org/doc/html/rfc9329">RFC 9329</a>).</td></tr>
+</tbody>
+</table>
+<p>Әдепкі бойынша <code>udp</code> қолданылады.</p>
+<h3 id="nat_traversal_port">nat_traversal_port</h3>
+<p>NAT өтуіне арналған UDP порты. Тек <code>udp</code> режимінде қолжетімді. Әдепкі бойынша <code>4500</code> қолданылады.</p>
+<p>Егер <code>server_port</code> портымен бірдей етіп орнатылса, UDP инкапсуляциясы бірінші хабарламадан басталады.</p>
+<h3 id="tcp_fallback">tcp_fallback</h3>
+<p>Байланыс орнату кезінде <code>udp</code> немесе <code>udp_encapsulation</code> тасымалдауы сәтсіз болса, TCP арқылы қайталап көру.</p>
+<p>Әдепкі бойынша өшірулі.</p>
+<h3 id="tcp_fallback_port">tcp_fallback_port</h3>
+<p><code>tcp_fallback</code> қосулы кезде пайдаланылатын TCP порты. Әдепкі бойынша <code>4500</code> қолданылады.</p>
+<h3 id="local_id">local_id</h3>
+<p>Клиенттің IKE идентификаторы.</p>
+<table>
+<thead>
+<tr><th>Пішім</th><th>Идентификатор түрі</th></tr>
+</thead>
+<tbody>
+<tr><td>IP мекенжайы</td><td><code>ID_IPV4_ADDR</code> / <code>ID_IPV6_ADDR</code></td></tr>
+<tr><td>Домен атауы немесе <code>@</code> белгісінен кейінгі домен</td><td><code>ID_FQDN</code></td></tr>
+<tr><td>Электрондық пошта немесе <code>@@</code> белгісінен кейінгі мән</td><td><code>ID_RFC822_ADDR</code></td></tr>
+<tr><td><code>@#</code> белгісінен кейінгі он алтылық цифрлар</td><td><code>ID_KEY_ID</code></td></tr>
+<tr><td><code>dn:</code> белгісінен кейінгі ерекше атау (DN)</td><td><code>ID_DER_ASN1_DN</code></td></tr>
+<tr><td><code>%null</code></td><td><code>ID_NULL</code></td></tr>
+</tbody>
+</table>
+<p>Ерекше атау <code>openssl x509 -subject</code> шығаратын сертификат субъектісінің ретімен жазылады, мысалы: <code>dn:C=US, O=Example, CN=client</code>.</p>
+<p>Әдепкі мән: сертификат арқылы аутентификацияда – сертификат идентификаторы, EAP-TLS үшін – EAP идентификаторы, EAP-MSCHAPv2 үшін – <code>username</code>, ал алдын ала ортақ кілт үшін – кездейсоқ кілт идентификаторы.</p>
+<p>Сертификат арқылы аутентификация кезінде сертификатқа сәйкес келуі керек.</p>
+<h3 id="remote_id">remote_id</h3>
+<p>Сервердің IKE идентификаторы (<code>local_id</code> пішімімен бірдей).</p>
+<p>Орнатылса, сервер осы идентификатормен аутентификациялануы керек.</p>
+<p>Әдепкі бойынша сервер сертификаты <code>server</code> үшін жарамды болуы керек.</p>
+<h3 id="certificate">certificate</h3>
+<p>Сервер сертификатын тексеруге арналған сенімді CA сертификаттарының PEM пішіміндегі жолдар массиві.</p>
+<p>Бос болса, <a href="/kk/docs/configuration/certificate/">Сертификат</a> бөлімінде бапталған сенімді CA сертификаттары қолданылады.</p>
+<p>Алдын ала ортақ кілт пайдаланылғанда сервер сертификаты тексерілмейді.</p>
+<h3 id="certificate_path">certificate_path</h3>
+<p>Сервер сертификатын тексеруге арналған сенімді CA сертификаттарының PEM пішіміндегі жолы.</p>
+<h3 id="pre_shared_key">pre_shared_key</h3>
+<p>Алдын ала ортақ кілт арқылы аутентификациялану.</p>
+<p>Сервер де дәл осы кілтпен тексеріледі.</p>
+<p><code>pre_shared_key</code>, <code>username</code>, <code>client_certificate</code> немесе <code>client_certificate_path</code> және <code>eap_tls</code> ішінен дәл біреуі орнатылуы керек.</p>
+<h3 id="username">username</h3>
+<p>EAP-MSCHAPv2 пайдаланушы аты.</p>
+<h3 id="password">password</h3>
+<p>EAP-MSCHAPv2 құпиясөзі.</p>
+<h3 id="client_certificate">client_certificate</h3>
+<p>IKEv2 сертификат аутентификациясына арналған клиент сертификаттар тізбегінің PEM пішіміндегі жолдар массиві.</p>
+<h3 id="client_certificate_path">client_certificate_path</h3>
+<p>IKEv2 сертификат аутентификациясына арналған клиент сертификаттар тізбегінің PEM пішіміндегі жолы.</p>
+<h3 id="client_key">client_key</h3>
+<p>IKEv2 сертификат аутентификациясына арналған клиенттің жеке кілтінің PEM пішіміндегі жолдар массиві.</p>
+<h3 id="client_key_path">client_key_path</h3>
+<p>IKEv2 сертификат аутентификациясына арналған клиенттің жеке кілтінің PEM пішіміндегі жолы.</p>
+<h3 id="eap_tls">eap_tls</h3>
+<p>EAP-TLS арқылы аутентификациялану.</p>
+<p><code>eap_tls</code> ішінде <code>client_certificate</code> немесе <code>client_certificate_path</code> және <code>client_key</code> немесе <code>client_key_path</code> мәндерін орнатыңыз.</p>
+<h4 id="identity">identity</h4>
+<p>EAP идентификаторы.</p>
+<p>Әдепкі бойынша клиент сертификатының идентификаторы қолданылады.</p>
+<h4 id="server_name">server_name</h4>
+<p>Ішкі TLS сервер сертификатын тексеруге арналған сервер атауы.</p>
+<p>Әдепкі бойынша <code>remote_id</code> немесе <code>server</code> қолданылады.</p>
+<h4 id="certificate-1">certificate</h4>
+<p>Ішкі TLS сервер сертификатын тексеруге арналған сенімді CA сертификаттарының PEM пішіміндегі жолдар массиві.</p>
+<p>Әдепкі бойынша сыртқы сенімді CA сертификаттары қолданылады.</p>
+<h4 id="certificate_path-1">certificate_path</h4>
+<p>Ішкі TLS сервер сертификатын тексеруге арналған сенімді CA сертификаттарының PEM пішіміндегі жолы.</p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p>Клиент сертификаттар тізбегінің PEM пішіміндегі жолдар массиві.</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p>Клиент сертификаттар тізбегінің PEM пішіміндегі жолы.</p>
+<h4 id="client_key-1">client_key</h4>
+<p>Клиенттің жеке кілтінің PEM пішіміндегі жолдар массиві.</p>
+<h4 id="client_key_path-1">client_key_path</h4>
+<p>Клиенттің жеке кілтінің PEM пішіміндегі жолы.</p>
+<h3 id="ike_proposals">ike_proposals</h3>
+<p>strongSwan пішіміндегі IKE SA ұсыныстары.</p>
+<p>Ескі пирлер үшін IKE және ESP ұсыныстары <code>sha1</code> мен <code>modp1024</code> алгоритмдерін қолдайды. IKE ұсыныстары <code>prfsha1</code> алгоритмін де қолдайды. Бұл алгоритмдер әдепкі бойынша өшірулі.</p>
+<p><code>post_quantum</code> параметрімен үйлеспейді.</p>
+<h3 id="esp_proposals">esp_proposals</h3>
+<p>strongSwan пішіміндегі ESP (Child SA) ұсыныстары. Бұл ұсыныстардағы кілт алмасу әдістері Child SA кілтін жаңарту кезінде қолданылады.</p>
+<h3 id="post_quantum">post_quantum</h3>
+<p>IKE SA үшін қосымша кілт алмасу ретінде ML-KEM пайдалану (<a href="https://datatracker.ietf.org/doc/html/rfc9370">RFC 9370</a>).</p>
+<table>
+<thead>
+<tr><th>Мән</th><th>Мінез-құлық</th></tr>
+</thead>
+<tbody>
+<tr><td><code>preferred</code></td><td>Гибридті кілт алмасуға басымдық беріп, классикалық кілт алмасуға да рұқсат береді.</td></tr>
+<tr><td><code>required</code></td><td>Гибридті кілт алмасуды талап етеді.</td></tr>
+</tbody>
+</table>
+<p>Әдепкі бойынша өшірулі. Бұл параметр ESP ұсыныстарын өзгертпейді.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Пирді тексеру алдындағы бос тұру аралығы. Әдепкі бойынша <code>2m</code> қолданылады.</p>
+<h3 id="ike_lifetime">ike_lifetime</h3>
+<p>IKE SA ең ұзақ қызмет ету мерзімі. Әдепкі бойынша <code>4h</code> қолданылады.</p>
+<h3 id="child_lifetime">child_lifetime</h3>
+<p>Child SA ең ұзақ қызмет ету мерзімі. Әдепкі бойынша <code>2h</code> қолданылады.</p>
+<h3 id="system">system</h3>
+<p>Жүйелік интерфейсті пайдалану.</p>
+<p>Артықшылықтарды қажет етеді және бар жүйелік интерфейстермен қайшы келмеуі керек.</p>
+<p>Соңғы нүкте интерфейс мекенжайлары мен MTU мәнін баптайды, бірақ операциялық жүйенің маршруттарын немесе DNS параметрлерін орнатпайды.</p>
+<p>Өшірулі болса, sing-box ішкі желілік стекті пайдаланады.</p>
+<h3 id="name">name</h3>
+<p>Жүйелік интерфейстің теңшелетін атауы.</p>
+<p>Әдепкі бойынша автоматты түрде жасалған <code>ikev2</code> интерфейс атауы қолданылады.</p>
+<h3 id="mtu">mtu</h3>
+<p>Туннель MTU мәні.</p>
+<p>Орнатылса, 1500 байттық жол оны өткізе алмаса да (мысалы, jumbo-frame арналарында) қолданылады және тек кішірек жол MTU анықталғанда ғана төмендетіледі.</p>
+<p>Әдепкі бойынша 1500 байттық жолға сыятын ең үлкен MTU қолданылады және кішірек жол MTU анықталғанда төмендетіледі.</p>
+<h3 id="on_demand">on_demand</h3>
+<p>Қажет болғанда соңғы нүкте байланысын үзуге рұқсат беру.</p>
+<h2 id="udp-nat-fields">UDP NAT өрістері</h2>
+<p>Толығырақ: <a href="/kk/docs/configuration/shared/udp-nat/">UDP NAT өрістері</a>.</p>
+<h2 id="dial-fields">Dial өрістері</h2>
+<p>Толығырақ: <a href="/kk/docs/configuration/shared/dial/">Dial өрістері</a>.</p>
+14:["$","$L23",null,{"lang":"kk","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"IKEv2 клиенті","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"IKEv2 клиенті · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/kk/docs/configuration/endpoint/ikev2-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

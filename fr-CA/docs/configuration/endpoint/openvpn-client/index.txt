@@ -1,0 +1,455 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-client","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"fr-CA","slug":["configuration","endpoint","openvpn-client"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"fr-CA","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","fr-CA","docs","configuration","endpoint","openvpn-client",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"fr-CA","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T6aa3,<aside data-type="info" data-title="Depuis sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Modifications dans sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<h2 id="structure">Structure</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-client&quot;,
+  &quot;tag&quot;: &quot;ovpn-client&quot;,
+
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1194,
+  &quot;servers&quot;: [
+    {
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 1194,
+      &quot;network&quot;: &quot;udp&quot;
+    }
+  ],
+  &quot;remote_random&quot;: false,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_retry&quot;: &quot;none&quot;,
+  &quot;static_challenge&quot;: &quot;&quot;,
+  &quot;static_challenge_echo&quot;: false,
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;server_name_type&quot;: &quot;name&quot;,
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;fragment&quot;: 0,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;compression&quot;: &quot;&quot;,
+  &quot;compression_lzo&quot;: &quot;&quot;,
+  &quot;allow_compression&quot;: &quot;no&quot;,
+  &quot;route_no_pull&quot;: false,
+  &quot;pull_filters&quot;: [
+    {
+      &quot;action&quot;: &quot;ignore&quot;,
+      &quot;text&quot;: &quot;route &quot;
+    }
+  ],
+  &quot;routes&quot;: [],
+  &quot;route_gateway&quot;: &quot;&quot;,
+  &quot;route_metric&quot;: 0,
+  &quot;redirect_gateway&quot;: false,
+  &quot;redirect_gateway_flags&quot;: [],
+  &quot;redirect_private&quot;: false,
+  &quot;block_ipv6&quot;: false,
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;ping_restart_disabled&quot;: false,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;tls_timeout&quot;: &quot;&quot;,
+  &quot;handshake_window&quot;: &quot;&quot;,
+  &quot;explicit_exit_notify&quot;: 0,
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;on_demand&quot;: false,
+
+  ... // Champs UDP NAT
+
+  ... // Champs de connexion
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Vous pouvez omettre les crochets de tableau JSON [] lorsque le contenu ne comporte qu’un seul élément.</p>
+</aside>
+<h2 id="fields">Champs</h2>
+<h3 id="mode">mode</h3>
+<p>Mode de session OpenVPN : <code>tls</code> ou <code>static_key</code>.</p>
+<p><code>tls</code> est utilisé par défaut.</p>
+<p><code>static_key</code> est un mode OpenVPN obsolète sans canal de contrôle TLS ni
+confidentialité persistante.</p>
+<h3 id="server">server</h3>
+<p>Adresse du serveur OpenVPN.</p>
+<p><code>server</code> ou <code>servers</code> est obligatoire.</p>
+<p>Incompatible avec <code>servers</code>.</p>
+<h3 id="server_port">server_port</h3>
+<p>Port du serveur OpenVPN.</p>
+<p>Requis lorsque <code>server</code> est défini.</p>
+<h3 id="servers">servers</h3>
+<p>Liste des serveurs OpenVPN.</p>
+<p>Le client essaie les serveurs dans l’ordre et passe au serveur suivant en cas d’échec de connexion.</p>
+<p><code>server</code> ou <code>servers</code> est obligatoire.</p>
+<p>Incompatible avec <code>server</code>.</p>
+<h3 id="serversserver">servers.server</h3>
+<p><strong>Obligatoire</strong></p>
+<p>Adresse du serveur OpenVPN.</p>
+<h3 id="serversserver_port">servers.server_port</h3>
+<p><strong>Obligatoire</strong></p>
+<p>Port du serveur OpenVPN.</p>
+<h3 id="serversnetwork">servers.network</h3>
+<p>Réseau de transport OpenVPN pour ce serveur : <code>udp</code> ou <code>tcp</code>.</p>
+<p>Le <code>network</code> de niveau supérieur est utilisé par défaut.</p>
+<h3 id="remote_random">remote_random</h3>
+<p>Mélange aléatoirement l’ordre de <code>servers</code> avant la connexion.</p>
+<p>Désactivé par défaut.</p>
+<h3 id="network">network</h3>
+<p>Réseau de transport OpenVPN par défaut : <code>udp</code> ou <code>tcp</code>.</p>
+<p><code>udp</code> est utilisé par défaut.</p>
+<p>Cette valeur s’applique à <code>server</code> et aux entrées de <code>servers</code> sans <code>network</code> propre.</p>
+<h3 id="address">address</h3>
+<p>Préfixes de tunnel IPv4 et IPv6 locaux.</p>
+<p>Au moins une adresse est requise en mode <code>static_key</code>. En mode TLS, ces
+adresses sont facultatives et peuvent être remplacées par des adresses obtenues du
+serveur.</p>
+<h3 id="peer_address">peer_address</h3>
+<p>Adresse du pair de tunnel et passerelle RPV IPv4.</p>
+<p>Requis lorsqu’une <code>address</code> IPv4 est configurée en mode <code>static_key</code>.</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>Adresse du pair de tunnel et passerelle RPV IPv6.</p>
+<p>Requis lorsqu’une <code>address</code> IPv6 est configurée en mode <code>static_key</code>.</p>
+<h3 id="topology">topology</h3>
+<p>Topologie du tunnel : <code>net30</code>, <code>p2p</code> ou <code>subnet</code>.</p>
+<p>En mode TLS, la topologie obtenue du serveur est utilisée si ce champ est vide.</p>
+<h3 id="username">username</h3>
+<p>Nom d’utilisateur pour l’authentification OpenVPN par nom d’utilisateur et mot de passe.</p>
+<p>Disponible uniquement en mode TLS.</p>
+<h3 id="password">password</h3>
+<p>Mot de passe pour l’authentification OpenVPN par nom d’utilisateur et mot de passe.</p>
+<h3 id="auth_retry">auth_retry</h3>
+<p>Comportement après l’échec de l’authentification par nom d’utilisateur et mot de passe : <code>none</code>, <code>nointeract</code> ou <code>interact</code>.</p>
+<p><code>none</code> est utilisé par défaut et considère un échec d’authentification permanent comme définitif.</p>
+<p><code>nointeract</code> et <code>interact</code> autorisent de nouvelles tentatives d’authentification.</p>
+<h3 id="static_challenge">static_challenge</h3>
+<p>Texte de défi statique affiché lors de la demande d’une réponse d’authentification.</p>
+<h3 id="static_challenge_echo">static_challenge_echo</h3>
+<p>Affiche la réponse au défi statique en texte clair.</p>
+<h3 id="static_key">static_key</h3>
+<p>Contenu de la clé statique OpenVPN.</p>
+<p>Requis en mode <code>static_key</code>.</p>
+<p>Incompatible avec <code>static_key_path</code>.</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>Chemin de la clé statique OpenVPN.</p>
+<p>Requis en mode <code>static_key</code> lorsque <code>static_key</code> n’est pas défini.</p>
+<p>Incompatible avec <code>static_key</code>.</p>
+<h3 id="key_direction">key_direction</h3>
+<p>Direction de la clé statique : <code>server</code> ou <code>client</code>.</p>
+<p>La clé est utilisée dans les deux sens si ce champ est vide. Disponible uniquement en mode <code>static_key</code>.</p>
+<h3 id="tls">tls</h3>
+<p>Requis en mode TLS.</p>
+<p>Configuration TLS du canal de contrôle OpenVPN.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>Nom attendu du certificat du serveur.</p>
+<p>La vérification du nom du certificat est désactivée si ce champ est vide.</p>
+<h3 id="tlsserver_name_type">tls.server_name_type</h3>
+<p>Champ du certificat comparé à <code>tls.server_name</code> : <code>subject</code>, <code>name</code> ou <code>name-prefix</code>.</p>
+<p><code>name</code> est utilisé par défaut lorsque <code>tls.server_name</code> est défini.</p>
+<p><code>subject</code> correspond au sujet complet du certificat, <code>name</code> correspond exactement au nom commun et <code>name-prefix</code> correspond à un préfixe du nom commun.</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>Contenu du certificat d’AC de confiance.</p>
+<p>L’un des champs <code>tls.certificate</code>, <code>tls.certificate_path</code> ou <code>tls.peer_fingerprint</code> est obligatoire.</p>
+<p>Incompatible avec <code>tls.certificate_path</code>.</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>Chemin du certificat d’AC de confiance.</p>
+<p>L’un des champs <code>tls.certificate</code>, <code>tls.certificate_path</code> ou <code>tls.peer_fingerprint</code> est obligatoire.</p>
+<p>Incompatible avec <code>tls.certificate</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Contenu du certificat client.</p>
+<p>Incompatible avec <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Chemin du certificat client.</p>
+<p>Incompatible avec <code>tls.client_certificate</code>.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>Contenu de la clé privée du client.</p>
+<p>Incompatible avec <code>tls.client_key_path</code>.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>Chemin de la clé privée du client.</p>
+<p>Incompatible avec <code>tls.client_key</code>.</p>
+<p>Le certificat et la clé du client doivent être tous deux définis ou tous deux vides.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Empreintes SHA-256 autorisées du certificat feuille du serveur.</p>
+<p>Chaque empreinte doit comporter 64 caractères hexadécimaux en minuscules, sans séparateurs.</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>Chemin d’une liste de révocation de certificats PEM ou DER utilisée pour rejeter les certificats de serveur révoqués.</p>
+<p>Désactivé par défaut.</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>Masques d’utilisation de clé requis pour le certificat du serveur, écrits en valeurs hexadécimales au format <code>remote-cert-ku</code> d’OpenVPN.</p>
+<p>Le certificat doit contenir tous les bits d’au moins un des masques configurés.</p>
+<p>Désactivé par défaut.</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>Utilisation étendue de clé requise pour le certificat du serveur.</p>
+<p>Les noms OpenSSL, les identifiants d’objet et les alias <code>server</code> et <code>client</code> sont acceptés.</p>
+<p>S’il est défini, ce champ remplace la vérification <code>tls.remote_certificate_tls</code> par défaut.</p>
+<p>Incompatible avec un <code>tls.remote_certificate_tls</code> configuré explicitement.</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>Vérification de l’usage du certificat du pair : <code>server</code>, <code>client</code> ou <code>none</code>.</p>
+<p><code>server</code> est utilisé par défaut.</p>
+<p><code>none</code> désactive la vérification de l’usage du certificat.</p>
+<p>Incompatible avec <code>tls.remote_certificate_eku</code>.</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>Profil de certificat : <code>insecure</code>, <code>legacy</code>, <code>preferred</code> ou <code>suiteb</code>.</p>
+<p><code>legacy</code> est utilisé par défaut.</p>
+<p><code>insecure</code> accepte les chaînes de certificats signées en MD5 et SHA-1 ainsi que des clés
+anciennes plus courtes, pour la compatibilité avec des pairs non modifiables. Ne l’utilisez que si le pair ne peut pas
+être mis à niveau. <code>legacy</code> accepte SHA-1 mais rejette les signatures MD5; <code>preferred</code>
+exige des signatures et des clés plus robustes.</p>
+<p>Lorsque <code>suiteb</code> est sélectionné, la liste de chiffrements TLS 1.2 correspond par défaut aux suites Suite B ECDHE-ECDSA AES-GCM si <code>tls.cipher</code> est vide, et les groupes TLS correspondent par défaut à <code>secp256r1</code> et <code>secp384r1</code> si <code>tls.groups</code> est vide.</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>Vérification obsolète du type de certificat Netscape : <code>server</code> ou <code>client</code>.</p>
+<p>Désactivé par défaut. Privilégiez <code>tls.remote_certificate_tls</code>.</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>Version TLS minimale : <code>1.0</code>, <code>1.1</code>, <code>1.2</code> ou <code>1.3</code>.</p>
+<p><code>1.2</code> est utilisé par défaut.</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>Version TLS maximale : <code>1.0</code>, <code>1.1</code>, <code>1.2</code> ou <code>1.3</code>.</p>
+<p>La version maximale prise en charge est utilisée par défaut.</p>
+<p>La valeur ne peut pas être inférieure à <code>tls.version_min</code>.</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>Noms de suites de chiffrement OpenSSL ou IANA séparés par des deux-points, autorisés pour TLS 1.2 et les versions antérieures, comme <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> ou <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>. L’ordre de la liste est ignoré.</p>
+<p>Les suites de chiffrement TLS par défaut sont utilisées si ce champ est vide.</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>Groupes d’échange de clés TLS séparés par des deux-points. L’ordre de la liste est ignoré.</p>
+<p>Les groupes pris en charge sont <code>X25519</code>, <code>X25519MLKEM768</code>, <code>secp256r1</code>, <code>secp384r1</code> et <code>secp521r1</code>, y compris leurs alias OpenSSL et NIST courants. Les noms ne sont pas sensibles à la casse.</p>
+<p>Les groupes TLS par défaut sont utilisés si ce champ est vide.</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>Encapsulation du canal de contrôle OpenVPN.</p>
+<p>Équivalent aux options <code>tls-auth</code>, <code>tls-crypt</code> et <code>tls-crypt-v2</code> d’OpenVPN.</p>
+<p>Désactivé si ce champ est vide.</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p>Type d’encapsulation du canal de contrôle : <code>tls_auth</code>, <code>tls_crypt</code> ou <code>tls_crypt_v2</code>.</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>Contenu de la clé d’encapsulation du canal de contrôle.</p>
+<p>Incompatible avec <code>tls.control_wrap.key_path</code>.</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>Chemin de la clé d’encapsulation du canal de contrôle.</p>
+<p>Incompatible avec <code>tls.control_wrap.key</code>.</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p>Direction de la clé <code>tls-auth</code> : <code>server</code> ou <code>client</code>.</p>
+<p>Disponible uniquement lorsque <code>tls.control_wrap.type</code> vaut <code>tls_auth</code>. La clé est utilisée dans les deux sens si ce champ est vide.</p>
+<h3 id="cipher">cipher</h3>
+<p>Chiffrement du canal de données utilisé en mode <code>static_key</code>.</p>
+<p>La valeur par défaut d’OpenVPN pour les clés statiques, <code>BF-CBC</code>, est utilisée si ce champ est vide. Les chiffrements à clé statique comprennent <code>BF-CBC</code>,
+<code>CAST5-CBC</code>, <code>DES-CBC</code>, <code>DES-EDE-CBC</code>, <code>DES-EDE3-CBC</code>, les familles AES-CBC,
+ARIA-CBC et Camellia-CBC, <code>SEED-CBC</code>, <code>SM4-CBC</code> et <code>NONE</code>.</p>
+<p>Disponible uniquement en mode <code>static_key</code>.</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>Chiffrements autorisés pour le canal de données OpenVPN.</p>
+<p>Disponible uniquement en mode TLS.</p>
+<p><code>AES-256-GCM</code>, <code>AES-128-GCM</code> et <code>CHACHA20-POLY1305</code> sont utilisés par défaut.</p>
+<p>La famille AES-GCM comprend <code>AES-192-GCM</code>. Les chiffrements conservés comprennent les formes CBC,
+CFB et OFB d’AES, ARIA, Camellia, DES, Blowfish et CAST5, les formes CBC,
+CFB et OFB de SEED et SM4, ainsi que <code>NONE</code>. CFB et OFB ne sont disponibles
+qu’en mode TLS.</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>Chiffrement du canal de données pour les pairs qui ne prennent pas en charge la négociation des chiffrements.</p>
+<p>Désactivé par défaut.</p>
+<p>Disponible uniquement en mode TLS.</p>
+<h3 id="auth">auth</h3>
+<p>Condensat d’authentification du canal de données OpenVPN.</p>
+<p><code>SHA1</code> est utilisé par défaut. Il ne s’applique qu’aux chiffrements de données non AEAD et à <code>tls_auth</code>.</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>Taille maximale des paquets UDP OpenVPN, utilisée pour limiter le MSS des connexions TCP envoyées dans le tunnel.</p>
+<p>Si ce champ est vide, la valeur par défaut d’OpenVPN est utilisée : <code>fragment</code> s’il est configuré,
+sinon <code>1492</code> pour le MTU de tunnel par défaut ou le MTU de tunnel configuré.</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>Désactive la limitation du MSS, y compris la limitation par défaut.</p>
+<p>Incompatible avec <code>mss_fix</code> et <code>mss_fix_mode</code>.</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>Mode de calcul du MSS d’OpenVPN pour un <code>mss_fix</code> explicite : <code>mtu</code> ou <code>fixed</code>.</p>
+<p>Une valeur vide utilise le calcul OpenVPN normal tenant compte de l’encapsulation. <code>mtu</code> tient également compte des en-têtes IP externes et de transport UDP/TCP. <code>fixed</code> traite <code>mss_fix</code> comme la taille d’un paquet IPv4 interne.</p>
+<p>Nécessite <code>mss_fix</code>.</p>
+<h3 id="fragment">fragment</h3>
+<p>Taille maximale des paquets UDP OpenVPN utilisée pour la fragmentation du canal de données OpenVPN.</p>
+<p>Désactivé avec <code>0</code>. Une valeur non nulle doit être au moins égale à <code>68</code>.</p>
+<p>Incompatible avec le transport TCP.</p>
+<h3 id="replay_window">replay_window</h3>
+<p>Taille de la fenêtre anti-rejeu du canal de données UDP. <code>64</code> est utilisé par défaut. Le maximum est <code>65536</code>.</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>Durée de la fenêtre anti-rejeu du canal de données UDP. <code>15s</code> est utilisé par défaut et le maximum est <code>10m</code>.</p>
+<p>La valeur doit être un nombre entier de secondes.</p>
+<h3 id="compression">compression</h3>
+<p>Mode de tramage <code>compress</code> d’OpenVPN : <code>none</code>, <code>no</code>, <code>lz4</code>, <code>lz4-v2</code>, <code>stub</code>, <code>stub-v2</code>, <code>disabled</code> ou <code>off</code>.</p>
+<p>Désactivé par défaut.</p>
+<h3 id="compression_lzo">compression_lzo</h3>
+<p>Mode <code>comp-lzo</code> d’OpenVPN : <code>none</code>, <code>no</code>, <code>yes</code>, <code>adaptive</code>, <code>asym</code>, <code>disabled</code> ou <code>off</code>.</p>
+<p>Désactivé par défaut.</p>
+<h3 id="allow_compression">allow_compression</h3>
+<p>Politique pour la compression envoyée par le serveur : <code>no</code>, <code>asym</code> ou <code>yes</code>.</p>
+<p><code>no</code> est utilisé par défaut et n’autorise que le tramage de compression stub. <code>asym</code> accepte les paquets compressés du serveur mais ne compresse pas les paquets sortants. <code>yes</code> est un ancien alias de <code>asym</code>.</p>
+<p>Incompatible avec une compression non stub activée par <code>compression</code> ou <code>compression_lzo</code> lorsque la valeur est <code>no</code>.</p>
+<h3 id="route_no_pull">route_no_pull</h3>
+<p>Ignore les routes, les paramètres DNS et DHCP, les métriques de route, <code>redirect-gateway</code>,
+<code>redirect-private</code>, <code>block-ipv6</code> et <code>block-outside-dns</code> envoyés par le serveur.</p>
+<p>Désactivé par défaut.</p>
+<h3 id="pull_filters">pull_filters</h3>
+<p>Filtres ordonnés pour les options envoyées par le serveur.</p>
+<p>Le premier filtre dont le <code>text</code> est un préfixe (sensible à la casse) de l’option envoyée complète est appliqué. Les options ne correspondant à aucun filtre sont acceptées.</p>
+<h3 id="pull_filtersaction">pull_filters.action</h3>
+<p><strong>Obligatoire</strong></p>
+<p>Action du filtre : <code>accept</code>, <code>ignore</code> ou <code>reject</code>.</p>
+<p><code>accept</code> applique l’option, <code>ignore</code> l’écarte et <code>reject</code> met fin à la connexion.</p>
+<h3 id="pull_filterstext">pull_filters.text</h3>
+<p><strong>Obligatoire</strong></p>
+<p>Préfixe sensible à la casse à comparer au nom et à la valeur de l’option envoyée.</p>
+<p>Par exemple, <code>route </code> correspond aux options de route IPv4 envoyées sans correspondre à <code>route-gateway</code>.</p>
+<h3 id="routes">routes</h3>
+<p>Préfixes IPv4 et IPv6 que le routage de sing-box préfère acheminer par ce point de terminaison OpenVPN.</p>
+<p>Ces routes s’ajoutent aux routes acceptées du serveur.</p>
+<h3 id="route_gateway">route_gateway</h3>
+<p>Passerelle IPv4 des routes passant par le point de terminaison OpenVPN.</p>
+<p>Si ce champ est vide, la passerelle RPV reçue du serveur est utilisée.</p>
+<h3 id="route_metric">route_metric</h3>
+<p>Métrique par défaut des routes passant par le point de terminaison OpenVPN.</p>
+<p>La valeur par défaut de la plateforme est utilisée avec <code>0</code>.</p>
+<h3 id="redirect_gateway">redirect_gateway</h3>
+<p>Préfère le point de terminaison OpenVPN pour toutes les destinations IPv4 dans le routage de sing-box.</p>
+<p>Désactivé par défaut.</p>
+<h3 id="redirect_gateway_flags">redirect_gateway_flags</h3>
+<p>Indicateurs <code>redirect-gateway</code> d’OpenVPN.</p>
+<p><code>!ipv4</code> désactive la préférence IPv4, <code>def1</code> la représente avec deux préfixes <code>/1</code>,
+et <code>ipv6</code> préfère également les préfixes IPv6 propres à OpenVPN.
+<code>local</code>, <code>autolocal</code>, <code>bypass-dhcp</code> et <code>bypass-dns</code> n’ont aucun effet.
+<code>block-local</code> n’est pas pris en charge.</p>
+<p>Vide par défaut.</p>
+<h3 id="redirect_private">redirect_private</h3>
+<p>Accepte <code>redirect_gateway_flags</code> sans ajouter de préférence pour la route par défaut.</p>
+<p>Désactivé par défaut.</p>
+<h3 id="block_ipv6">block_ipv6</h3>
+<p>Rejette localement le trafic IPv6 au lieu de l’envoyer par le RPV.</p>
+<p>Désactivé par défaut.</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>Intervalle après lequel le client envoie un ping sur le canal de données lorsqu’aucun paquet n’a été envoyé au serveur.</p>
+<p>Une valeur <code>ping</code> d’OpenVPN envoyée par le serveur remplace cette valeur.</p>
+<p>La valeur doit être un nombre entier de secondes.</p>
+<p>Désactivé par défaut.</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>Durée sans réception de paquet après laquelle le client se reconnecte au serveur.</p>
+<p>Une valeur <code>ping-restart</code> d’OpenVPN envoyée par le serveur remplace cette valeur.</p>
+<p>La valeur doit être un nombre entier de secondes.</p>
+<p>Si ce champ est vide, <code>120s</code> est utilisé pour les connexions UDP avec pull activé, jusqu’à ce que le
+serveur envoie une autre valeur. Aucun délai de réception par défaut n’est utilisé pour TCP.</p>
+<h3 id="ping_restart_disabled">ping_restart_disabled</h3>
+<p>Désactive le délai initial de pull UDP de <code>120s</code> et tout délai de redémarrage sur ping configuré localement.</p>
+<p>Incompatible avec <code>ping_restart</code>.</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>Intervalle de renégociation TLS d’OpenVPN.</p>
+<p>Si ce champ est vide, la valeur par défaut d’OpenVPN, <code>1h</code>, est utilisée.</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>Désactive la renégociation TLS basée sur le temps, y compris l’intervalle par défaut.</p>
+<p>Incompatible avec <code>renegotiate_interval</code>.</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>Renégocie les clés du canal de données après ce nombre d’octets. <code>0</code> utilise la valeur par défaut d’OpenVPN, qui dépend du chiffrement.</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>Renégocie les clés du canal de données après ce nombre de paquets. <code>0</code> utilise la valeur par défaut d’OpenVPN, qui dépend du chiffrement.</p>
+<h3 id="tls_timeout">tls_timeout</h3>
+<p>Délai de retransmission initial des paquets de contrôle TLS. La valeur par défaut d’OpenVPN, <code>2s</code>, est utilisée si ce champ est vide.</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>Durée maximale autorisée pour la négociation TLS initiale et chaque renégociation. La valeur par défaut d’OpenVPN, <code>1m</code>, est utilisée si ce champ est vide.</p>
+<h3 id="explicit_exit_notify">explicit_exit_notify</h3>
+<p>Nombre de notifications de sortie OpenVPN envoyées à la fermeture d’une connexion UDP.</p>
+<p>Les notifications sont envoyées à une seconde d’intervalle. Désactivé avec <code>0</code>.</p>
+<h3 id="system">system</h3>
+<p>Utilise une interface système.</p>
+<p>Nécessite des privilèges et ne doit pas entrer en conflit avec des interfaces système existantes.</p>
+<p>Si cette option est désactivée, sing-box utilise la pile réseau interne.</p>
+<h3 id="name">name</h3>
+<p>Nom personnalisé de l’interface système.</p>
+<p>Un nom d’interface <code>ovpn</code> généré automatiquement est utilisé par défaut.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU de l’interface OpenVPN.</p>
+<p>Si ce champ est vide, <code>1500</code> est utilisé jusqu’à la réception d’un MTU envoyé par le serveur.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="Depuis sing-box 1.15.0"></aside>
+<p>Autorise la déconnexion du point de terminaison lorsque c’est nécessaire.</p>
+<h2 id="udp-nat-fields">Champs UDP NAT</h2>
+<p>Voir <a href="/fr-CA/docs/configuration/shared/udp-nat/">Champs UDP NAT</a> pour plus de détails.</p>
+<h2 id="dial-fields">Champs de connexion</h2>
+<p>Voir <a href="/fr-CA/docs/configuration/shared/dial/">Champs de connexion</a> pour plus de détails.</p>
+<h2 id="interactive-authentication">Authentification interactive</h2>
+<p>Utilisez <code>Outils</code> &gt; <code>Points de terminaison</code> dans le tableau de bord sing-box ou dans n’importe quel client graphique sing-box pour authentifier et gérer le point de terminaison.</p>
+14:["$","$L23",null,{"lang":"fr-CA","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Client OpenVPN","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Client OpenVPN · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/fr-CA/docs/configuration/endpoint/openvpn-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

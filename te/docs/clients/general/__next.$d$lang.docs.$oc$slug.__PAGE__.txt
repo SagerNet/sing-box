@@ -1,0 +1,91 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1517,<p>sing-box గ్రాఫికల్ క్లయింట్‌లు ఏకరీతిగా అమలు చేసే ఫంక్షన్‌లను వివరిస్తుంది.</p>
+<h3 id="ప్రొఫైల్">ప్రొఫైల్</h3>
+<p>ప్రొఫైల్ ఒక sing-box కాన్ఫిగరేషన్ ఫైల్‌ను మరియు దాని స్థితిని వివరిస్తుంది.</p>
+<h4 id="స్థానికం">స్థానికం</h4>
+<ul>
+<li>స్థానిక ప్రొఫైల్ కనిష్ట స్థితితో కూడిన స్థానిక sing-box కాన్ఫిగరేషన్‌ను సూచిస్తుంది</li>
+<li>కాన్ఫిగరేషన్ కంటెంట్‌ను సవరించడానికి గ్రాఫికల్ క్లయింట్ తప్పనిసరిగా ఒక ఎడిటర్‌ను అందించాలి</li>
+</ul>
+<h4 id="icloud-ios-మరియు-macos-లో">iCloud (iOS మరియు macOS లో)</h4>
+<ul>
+<li>iCloud ప్రొఫైల్ iCloud ను నవీకరణ మూలంగా కలిగిన రిమోట్ sing-box కాన్ఫిగరేషన్‌ను సూచిస్తుంది</li>
+<li>కాన్ఫిగరేషన్ ఫైల్ iCloud కింద ఉన్న sing-box ఫోల్డర్‌లో నిల్వ చేయబడుతుంది</li>
+<li>కాన్ఫిగరేషన్ కంటెంట్‌ను సవరించడానికి గ్రాఫికల్ క్లయింట్ తప్పనిసరిగా ఒక ఎడిటర్‌ను అందించాలి</li>
+</ul>
+<h4 id="రిమోట్">రిమోట్</h4>
+<ul>
+<li>రిమోట్ ప్రొఫైల్ ఒక URL ను నవీకరణ మూలంగా కలిగిన రిమోట్ sing-box కాన్ఫిగరేషన్‌ను సూచిస్తుంది.</li>
+<li>గ్రాఫికల్ క్లయింట్ కాన్ఫిగరేషన్ కంటెంట్ వీక్షకాన్ని అందించాలి</li>
+<li>గ్రాఫికల్ క్లయింట్ తప్పనిసరిగా స్వయంచాలక ప్రొఫైల్ నవీకరణ (డిఫాల్ట్ వ్యవధి 60 నిమిషాలు) మరియు HTTP Basic
+ప్రామాణీకరణను అమలు చేయాలి.</li>
+</ul>
+<p>అదే సమయంలో, ఒక నిర్దిష్ట URL Scheme ద్వారా రిమోట్ ప్రొఫైల్‌లను దిగుమతి చేసుకోవడానికి గ్రాఫికల్ క్లయింట్
+తప్పనిసరిగా మద్దతును అందించాలి. URL ఈ క్రింది విధంగా నిర్వచించబడింది:</p>
+<pre><code>sing-box://import-remote-profile?url=urlEncodedURL#urlEncodedName
+</code></pre>
+<h3 id="డ్యాష్బోర్డ్">డ్యాష్‌బోర్డ్</h3>
+<p>sing-box సేవ నడుస్తున్నప్పుడు, సేవను నిర్వహించడానికి గ్రాఫికల్ క్లయింట్ ఒక డ్యాష్‌బోర్డ్ ఇంటర్‌ఫేస్‌ను అందించాలి.</p>
+<h4 id="స్థితి">స్థితి</h4>
+<p>డ్యాష్‌బోర్డ్ మెమరీ, కనెక్షన్ మరియు ట్రాఫిక్ వంటి స్థితి సమాచారాన్ని ప్రదర్శించాలి.</p>
+<h4 id="మోడ్">మోడ్</h4>
+<p>కాన్ఫిగరేషన్ కనీసం రెండు <code>clash_mode</code> విలువలను ఉపయోగించినప్పుడు, మార్చడానికి డ్యాష్‌బోర్డ్ ఒక మోడ్ సెలెక్టర్‌ను అందించాలి.</p>
+<h4 id="గ్రూప్లు">గ్రూప్‌లు</h4>
+<p>కాన్ఫిగరేషన్‌లో గ్రూప్ అవుట్‌బౌండ్‌లు (ప్రత్యేకంగా, Selector లేదా URLTest) ఉన్నప్పుడు,
+స్థితి ప్రదర్శన లేదా మార్పు కోసం డ్యాష్‌బోర్డ్ ఒక గ్రూప్ సెలెక్టర్‌ను అందించాలి.</p>
+<h3 id="ఇతరాలు">ఇతరాలు</h3>
+<h4 id="కోర్">కోర్</h4>
+<p>గ్రాఫికల్ క్లయింట్‌లు ఒక కోర్ విభాగాన్ని అందించాలి:</p>
+<ul>
+<li>ప్రస్తుత sing-box వెర్షన్‌ను ప్రదర్శిస్తుంది</li>
+<li>వర్కింగ్ డైరెక్టరీని శుభ్రం చేయడానికి ఒక బటన్‌ను అందిస్తుంది</li>
+<li>మెమరీ పరిమితి స్విచ్‌ను అందిస్తుంది</li>
+</ul>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"te","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"సాధారణం","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"clients/general","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"te","slug":["clients","general"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"te","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"te","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"సాధారణం · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/te/docs/clients/general/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+23:"$undefined"
+16:"$undefined"

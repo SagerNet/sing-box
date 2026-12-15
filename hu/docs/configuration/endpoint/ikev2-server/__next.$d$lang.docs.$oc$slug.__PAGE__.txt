@@ -1,0 +1,214 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2a6d,<aside data-type="info" data-title="A sing-box 1.15.0 verziója óta"></aside>
+<p>Az <code>ikev2-server</code> végpont egy IKEv2/IPsec (<a href="https://datatracker.ietf.org/doc/html/rfc7296">RFC 7296</a>) szerver.</p>
+<h2 id="structure">Szerkezet</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ikev2-server&quot;,
+  &quot;tag&quot;: &quot;ikev2-server&quot;,
+
+  ... // Listen-mezők
+
+  &quot;nat_traversal_port&quot;: 4500,
+  &quot;tcp_encapsulation&quot;: false,
+  &quot;tcp_port&quot;: 4500,
+  &quot;local_id&quot;: &quot;&quot;,
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;key&quot;: [],
+  &quot;key_path&quot;: &quot;&quot;,
+  &quot;certificate_provider&quot;: &quot;&quot;,
+  &quot;pre_shared_key&quot;: &quot;&quot;,
+  &quot;users&quot;: [
+    {
+      &quot;username&quot;: &quot;&quot;,
+      &quot;password&quot;: &quot;&quot;,
+      &quot;address&quot;: []
+    }
+  ],
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;eap_tls&quot;: {
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;
+  },
+  &quot;ike_proposals&quot;: [],
+  &quot;esp_proposals&quot;: [],
+  &quot;post_quantum&quot;: &quot;&quot;,
+  &quot;dpd_interval&quot;: &quot;2m&quot;,
+  &quot;ike_lifetime&quot;: &quot;4h&quot;,
+  &quot;child_lifetime&quot;: &quot;2h&quot;,
+  &quot;address&quot;: [],
+  &quot;advertise_routes&quot;: [],
+  &quot;dns&quot;: [],
+  &quot;split_dns_domains&quot;: [],
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 0,
+
+  ... // UDP NAT-mezők
+}
+</code></pre>
+<h2 id="listen-fields">Listen-mezők</h2>
+<p>Részletekért lásd: <a href="/hu/docs/configuration/shared/listen/">Listen-mezők</a>. Az <code>udp_timeout</code> az alábbi <a href="#udp-nat-fields">UDP NAT-mezők</a> része.</p>
+<p>A <code>listen_port</code> az IKE UDP-portja, alapértelmezés szerint <code>500</code>.</p>
+<p>A natív IKEv2-kliensek, például az iOS, macOS és Windows beépített kliensei, csak az alapértelmezett portokra csatlakoznak.</p>
+<aside data-type="info" data-title="Windows">
+<p>Ha a Windows csak az 1024 bites MODP csoportot ajánlja fel, nem tud csatlakozni a szerver alapértelmezett ajánlataival.
+Az alábbi parancs erősebb csoport használatára állítja be a Windowst.</p>
+<pre><code class="language-powershell">Set-VpnConnectionIPsecConfiguration -ConnectionName &lt;name&gt; -AuthenticationTransformConstants GCMAES256 -CipherTransformConstants GCMAES256 -EncryptionMethod AES256 -IntegrityCheckMethod SHA256 -DHGroup Group14 -PfsGroup None -Force
+</code></pre>
+</aside>
+<h2 id="fields">Mezők</h2>
+<h3 id="nat_traversal_port">nat_traversal_port</h3>
+<p>UDP-port NAT traversalhoz (<a href="https://datatracker.ietf.org/doc/html/rfc3948">RFC 3948</a>).</p>
+<p>Alapértelmezés szerint <code>4500</code>.</p>
+<p>Ha megegyezik a <code>listen_port</code> értékével, csak ezt a portot használja, és a klienseknek az első üzenettől kezdve NAT traversal keretezést kell használniuk.</p>
+<h3 id="tcp_encapsulation">tcp_encapsulation</h3>
+<p>Kapcsolatok fogadása TCP-n keresztül is (<a href="https://datatracker.ietf.org/doc/html/rfc9329">RFC 9329</a>).</p>
+<h3 id="tcp_port">tcp_port</h3>
+<p>TCP-port a <code>tcp_encapsulation</code> számára.</p>
+<p>Alapértelmezés szerint <code>4500</code>.</p>
+<h3 id="local_id">local_id</h3>
+<p>A szerver IKE-azonosítója; a formátumhoz lásd az IKEv2-kliens <a href="/hu/docs/configuration/endpoint/ikev2-client/#local_id">local_id</a> mezőjét.</p>
+<p>Alapértelmezés szerint a tanúsítvány azonosítója.</p>
+<p>Tanúsítvány nélkül alapértelmezés szerint az a helyi cím, amelyhez a kliens csatlakozik.</p>
+<p>Tanúsítvánnyal meg kell egyeznie a tanúsítvánnyal.</p>
+<p>Azoknak a klienseknek, amelyek távoli azonosítót adnak meg, ezt az értéket kell használniuk.</p>
+<h3 id="certificate">certificate</h3>
+<p>Szervertanúsítvány-lánc sorainak tömbje, PEM formátumban.</p>
+<h3 id="certificate_path">certificate_path</h3>
+<p>A szervertanúsítvány-lánc elérési útja, PEM formátumban.</p>
+<h3 id="key">key</h3>
+<p>A szerver privát kulcsának sorait tartalmazó tömb, PEM formátumban.</p>
+<h3 id="key_path">key_path</h3>
+<p>A szerver privát kulcsának elérési útja, PEM formátumban.</p>
+<h3 id="certificate_provider">certificate_provider</h3>
+<p>Karakterlánc vagy objektum.</p>
+<p>Karakterláncként egy megosztott <a href="/hu/docs/configuration/shared/certificate-provider/">Tanúsítványszolgáltató</a> címkéje.</p>
+<p>Objektumként beágyazott tanúsítványszolgáltató. Az elérhető típusokhoz és mezőkhöz lásd: <a href="/hu/docs/configuration/shared/certificate-provider/">Tanúsítványszolgáltató</a>.</p>
+<p>Ütközik a <code>certificate</code>, <code>certificate_path</code>, <code>key</code> és <code>key_path</code> mezőkkel.</p>
+<p>A tanúsítványt a kliens által kért tartománynév-azonosítóval (annak <code>remote_id</code> értékével) mint szervernévvel kéri le.
+Ha a kliens nem kér azonosítót vagy nem tartománynév-azonosítót kér, a szervernév üres, ezért a szolgáltatónak név nélküli tanúsítványt kell kiszolgálnia, például az ACME-szolgáltató <a href="/hu/docs/configuration/shared/certificate-provider/acme/#default_server_name">default_server_name</a> mezőjével.</p>
+<h3 id="pre_shared_key">pre_shared_key</h3>
+<p>Ezzel az előre megosztott kulccsal hitelesített kliensek elfogadása.</p>
+<p>A <code>pre_shared_key</code>, a <code>users</code>, a <code>client_certificate</code> vagy <code>client_certificate_path</code>, valamint az <code>eap_tls</code> közül legalább egyet meg kell adni.</p>
+<h3 id="users">users</h3>
+<p>EAP-MSCHAPv2 felhasználók elfogadása.</p>
+<p>Szervertanúsítványt igényel.</p>
+<h3 id="usersaddress">users.address</h3>
+<p>A felhasználónak fenntartott, <a href="#address">address</a> tartományba eső IP-előtagok listája.</p>
+<h3 id="client_certificate">client_certificate</h3>
+<p>Megbízható CA-tanúsítványok sorainak tömbje a klienstanúsítványok ellenőrzéséhez, PEM formátumban.</p>
+<p>IKEv2 tanúsítványos hitelesítést használó kliensek elfogadása.</p>
+<p>Szervertanúsítványt igényel.</p>
+<h3 id="client_certificate_path">client_certificate_path</h3>
+<p>A klienstanúsítványok ellenőrzéséhez használt megbízható CA-tanúsítványok elérési útja, PEM formátumban.</p>
+<h3 id="eap_tls">eap_tls</h3>
+<p>EAP-TLS hitelesítést használó kliensek elfogadása.</p>
+<p>A szervertanúsítvány belső TLS szervertanúsítványként szolgál.</p>
+<p>Az EAP-TLS klienstanúsítványok ellenőrzéséhez adja meg az <code>eap_tls.client_certificate</code> vagy az <code>eap_tls.client_certificate_path</code> mezőt.</p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p>Megbízható CA-tanúsítványok sorainak tömbje a klienstanúsítványok ellenőrzéséhez, PEM formátumban.</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p>A klienstanúsítványok ellenőrzéséhez használt megbízható CA-tanúsítványok elérési útja, PEM formátumban.</p>
+<h3 id="ike_proposals">ike_proposals</h3>
+<p>IKE SA ajánlatok strongSwan formátumban.</p>
+<p>Régebbi partnerekhez az IKE- és ESP-ajánlatok támogatják a <code>sha1</code> és <code>modp1024</code> algoritmusokat. Az IKE-ajánlatok a <code>prfsha1</code> algoritmust is támogatják. Ezek az algoritmusok alapértelmezés szerint le vannak tiltva.</p>
+<p>Kölcsönösen kizárja a <code>post_quantum</code> beállítást.</p>
+<h3 id="esp_proposals">esp_proposals</h3>
+<p>ESP (Child SA) ajánlatok strongSwan formátumban. Az ajánlatokban szereplő kulcscsere-módszerek Child SA újrakulcsolásakor lépnek életbe.</p>
+<h3 id="post_quantum">post_quantum</h3>
+<p>ML-KEM használata kiegészítő kulcscseréhez az IKE SA esetén (<a href="https://datatracker.ietf.org/doc/html/rfc9370">RFC 9370</a>).</p>
+<table>
+<thead>
+<tr><th>Érték</th><th>Viselkedés</th></tr>
+</thead>
+<tbody>
+<tr><td><code>preferred</code></td><td>Hibrid kulcscsere előnyben részesítése, a klasszikus kulcscsere engedélyezésével.</td></tr>
+<tr><td><code>required</code></td><td>Hibrid kulcscsere megkövetelése.</td></tr>
+</tbody>
+</table>
+<p>Alapértelmezés szerint letiltva. Ez a beállítás nem módosítja az ESP-ajánlatokat.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Tétlenségi időtartam a partner ellenőrzése előtt. Alapértelmezés szerint <code>2m</code>.</p>
+<h3 id="ike_lifetime">ike_lifetime</h3>
+<p>Egy IKE SA maximális élettartama. Alapértelmezés szerint <code>4h</code>.</p>
+<h3 id="child_lifetime">child_lifetime</h3>
+<p>Egy Child SA maximális élettartama. Alapértelmezés szerint <code>2h</code>.</p>
+<h3 id="address">address</h3>
+<p><strong>Kötelező</strong></p>
+<p>Az alagúthálózat IP-előtagjainak listája.</p>
+<p>Az előtag címét maga a szerver használja, az előtag többi címét pedig a kliensek kapják meg.</p>
+<h3 id="advertise_routes">advertise_routes</h3>
+<p>Az alagúthálózaton felül a klienseknek meghirdetendő IP-előtagok listája.</p>
+<p>A kliensektől más célállomások felé érkező forgalom elutasításra kerül.</p>
+<p>Alapértelmezés szerint minden cím meghirdetésre kerül.</p>
+<h3 id="dns">dns</h3>
+<p>A klienseknek leküldendő DNS-szervercímek.</p>
+<h3 id="split_dns_domains">split_dns_domains</h3>
+<p>A klienseknek leküldendő split DNS-tartományok listája (<a href="https://datatracker.ietf.org/doc/html/rfc8598">RFC 8598</a>).</p>
+<p>Az ezek alá tartozó nevek feloldása a leküldött DNS-szerverekkel történik.</p>
+<p>Igényli a <code>dns</code> mezőt.</p>
+<h3 id="system">system</h3>
+<p>Rendszerinterfész használata.</p>
+<p>Rendszergazdai jogosultságot igényel, és nem ütközhet meglévő rendszerinterfészekkel.</p>
+<p>A végpont beállítja az interfész címeit és az MTU értékét, de nem telepít operációsrendszer-szintű útvonalakat vagy DNS-beállításokat.</p>
+<p>Ha le van tiltva, a sing-box a belső hálózati vermet használja.</p>
+<h3 id="name">name</h3>
+<p>Egyéni interfésznév a rendszerinterfészhez.</p>
+<p>Alapértelmezés szerint automatikusan generált <code>ikev2</code> interfésznév.</p>
+<h3 id="mtu">mtu</h3>
+<p>Alagút MTU értéke.</p>
+<p>Ha meg van adva, akkor is ezt használja, ha egy 1500 bájtos útvonal nem képes átvinni (például jumbo-frame kapcsolatokon).</p>
+<p>Alapértelmezés szerint az 1500 bájtos útvonalba beleférő legnagyobb MTU értéket használja.</p>
+<p>Mindkét esetben, ha egy kliensnél kisebb path MTU észlelhető, csak annál a kliensnél csökken.</p>
+<h2 id="udp-nat-fields">UDP NAT-mezők</h2>
+<p>Részletekért lásd: <a href="/hu/docs/configuration/shared/udp-nat/">UDP NAT-mezők</a>.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"hu","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"IKEv2-szerver","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/ikev2-server","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"hu","slug":["configuration","endpoint","ikev2-server"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"hu","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"hu","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"IKEv2-szerver · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/hu/docs/configuration/endpoint/ikev2-server/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

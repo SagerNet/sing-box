@@ -1,0 +1,438 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-client","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"el","slug":["configuration","endpoint","openvpn-client"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"el","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","el","docs","configuration","endpoint","openvpn-client",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"el","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T97cd,<aside data-type="info" data-title="Από το sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Αλλαγές στο sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<h2 id="structure">Δομή</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-client&quot;,
+  &quot;tag&quot;: &quot;ovpn-client&quot;,
+
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1194,
+  &quot;servers&quot;: [
+    {
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 1194,
+      &quot;network&quot;: &quot;udp&quot;
+    }
+  ],
+  &quot;remote_random&quot;: false,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_retry&quot;: &quot;none&quot;,
+  &quot;static_challenge&quot;: &quot;&quot;,
+  &quot;static_challenge_echo&quot;: false,
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;server_name_type&quot;: &quot;name&quot;,
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;fragment&quot;: 0,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;compression&quot;: &quot;&quot;,
+  &quot;compression_lzo&quot;: &quot;&quot;,
+  &quot;allow_compression&quot;: &quot;no&quot;,
+  &quot;route_no_pull&quot;: false,
+  &quot;pull_filters&quot;: [
+    {
+      &quot;action&quot;: &quot;ignore&quot;,
+      &quot;text&quot;: &quot;route &quot;
+    }
+  ],
+  &quot;routes&quot;: [],
+  &quot;route_gateway&quot;: &quot;&quot;,
+  &quot;route_metric&quot;: 0,
+  &quot;redirect_gateway&quot;: false,
+  &quot;redirect_gateway_flags&quot;: [],
+  &quot;redirect_private&quot;: false,
+  &quot;block_ipv6&quot;: false,
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;ping_restart_disabled&quot;: false,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;tls_timeout&quot;: &quot;&quot;,
+  &quot;handshake_window&quot;: &quot;&quot;,
+  &quot;explicit_exit_notify&quot;: 0,
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;on_demand&quot;: false,
+
+  ... // Πεδία UDP NAT
+
+  ... // Πεδία Dial
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Μπορείτε να παραλείψετε τον πίνακα JSON [] όταν το περιεχόμενο είναι μόνο ένα στοιχείο.</p>
+</aside>
+<h2 id="fields">Πεδία</h2>
+<h3 id="mode">mode</h3>
+<p>Λειτουργία συνεδρίας OpenVPN, μία από τις <code>tls</code> ή <code>static_key</code>.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>tls</code>.</p>
+<p>Το <code>static_key</code> είναι μια καταργημένη λειτουργία OpenVPN χωρίς κανάλι ελέγχου TLS ή forward secrecy.</p>
+<h3 id="server">server</h3>
+<p>Διεύθυνση διακομιστή OpenVPN.</p>
+<p>Απαιτείται είτε το <code>server</code> είτε το <code>servers</code>.</p>
+<p>Έρχεται σε διένεξη με το <code>servers</code>.</p>
+<h3 id="server_port">server_port</h3>
+<p>Θύρα διακομιστή OpenVPN.</p>
+<p>Απαιτείται όταν έχει οριστεί το <code>server</code>.</p>
+<h3 id="servers">servers</h3>
+<p>Λίστα διακομιστών OpenVPN.</p>
+<p>Το πρόγραμμα-πελάτης δοκιμάζει τους διακομιστές με τη σειρά και προχωρά στον επόμενο όταν αποτύχει μια σύνδεση.</p>
+<p>Απαιτείται είτε το <code>server</code> είτε το <code>servers</code>.</p>
+<p>Έρχεται σε διένεξη με το <code>server</code>.</p>
+<h3 id="serversserver">servers.server</h3>
+<p><strong>Υποχρεωτικό</strong></p>
+<p>Διεύθυνση διακομιστή OpenVPN.</p>
+<h3 id="serversserver_port">servers.server_port</h3>
+<p><strong>Υποχρεωτικό</strong></p>
+<p>Θύρα διακομιστή OpenVPN.</p>
+<h3 id="serversnetwork">servers.network</h3>
+<p>Δίκτυο μεταφοράς OpenVPN για αυτόν τον διακομιστή, ένα από τα <code>udp</code> ή <code>tcp</code>.</p>
+<p>Από προεπιλογή χρησιμοποιείται το <code>network</code> ανώτατου επιπέδου.</p>
+<h3 id="remote_random">remote_random</h3>
+<p>Τυχαιοποίηση της σειράς του <code>servers</code> πριν από τη σύνδεση.</p>
+<p>Απενεργοποιημένο από προεπιλογή.</p>
+<h3 id="network">network</h3>
+<p>Προεπιλεγμένο δίκτυο μεταφοράς OpenVPN, ένα από τα <code>udp</code> ή <code>tcp</code>.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>udp</code>.</p>
+<p>Αυτή η τιμή εφαρμόζεται στο <code>server</code> και σε καταχωρίσεις του <code>servers</code> χωρίς δικό τους <code>network</code>.</p>
+<h3 id="address">address</h3>
+<p>Τοπικά προθέματα σήραγγας IPv4 και IPv6.</p>
+<p>Στη λειτουργία <code>static_key</code> απαιτείται τουλάχιστον μία διεύθυνση. Στη λειτουργία TLS αυτές οι διευθύνσεις είναι προαιρετικές και μπορούν να αντικατασταθούν από διευθύνσεις που λαμβάνονται από τον διακομιστή.</p>
+<h3 id="peer_address">peer_address</h3>
+<p>Διεύθυνση απομακρυσμένου κόμβου σήραγγας IPv4 και πύλη VPN.</p>
+<p>Απαιτείται όταν έχει διαμορφωθεί μια διεύθυνση IPv4 στο <code>address</code> στη λειτουργία <code>static_key</code>.</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>Διεύθυνση απομακρυσμένου κόμβου σήραγγας IPv6 και πύλη VPN.</p>
+<p>Απαιτείται όταν έχει διαμορφωθεί μια διεύθυνση IPv6 στο <code>address</code> στη λειτουργία <code>static_key</code>.</p>
+<h3 id="topology">topology</h3>
+<p>Τοπολογία σήραγγας, μία από τις <code>net30</code>, <code>p2p</code> ή <code>subnet</code>.</p>
+<p>Όταν είναι κενή στη λειτουργία TLS, χρησιμοποιείται η τοπολογία που λαμβάνεται από τον διακομιστή.</p>
+<h3 id="username">username</h3>
+<p>Όνομα χρήστη για έλεγχο ταυτότητας ονόματος χρήστη/κωδικού πρόσβασης OpenVPN.</p>
+<p>Διαθέσιμο μόνο στη λειτουργία TLS.</p>
+<h3 id="password">password</h3>
+<p>Κωδικός πρόσβασης για έλεγχο ταυτότητας ονόματος χρήστη/κωδικού πρόσβασης OpenVPN.</p>
+<h3 id="auth_retry">auth_retry</h3>
+<p>Συμπεριφορά μετά από αποτυχία ελέγχου ταυτότητας ονόματος χρήστη/κωδικού πρόσβασης, μία από τις <code>none</code>, <code>nointeract</code> ή <code>interact</code>.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>none</code>, το οποίο αντιμετωπίζει μια μόνιμη αποτυχία ελέγχου ταυτότητας ως οριστική.</p>
+<p>Τα <code>nointeract</code> και <code>interact</code> επιτρέπουν νέες προσπάθειες ελέγχου ταυτότητας.</p>
+<h3 id="static_challenge">static_challenge</h3>
+<p>Κείμενο στατικής πρόκλησης που εμφανίζεται κατά την αίτηση απάντησης ελέγχου ταυτότητας.</p>
+<h3 id="static_challenge_echo">static_challenge_echo</h3>
+<p>Εμφάνιση της απάντησης στατικής πρόκλησης ως απλό κείμενο.</p>
+<h3 id="static_key">static_key</h3>
+<p>Περιεχόμενο στατικού κλειδιού OpenVPN.</p>
+<p>Απαιτείται στη λειτουργία <code>static_key</code>.</p>
+<p>Έρχεται σε διένεξη με το <code>static_key_path</code>.</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>Διαδρομή στατικού κλειδιού OpenVPN.</p>
+<p>Απαιτείται στη λειτουργία <code>static_key</code> όταν δεν έχει οριστεί το <code>static_key</code>.</p>
+<p>Έρχεται σε διένεξη με το <code>static_key</code>.</p>
+<h3 id="key_direction">key_direction</h3>
+<p>Κατεύθυνση στατικού κλειδιού, μία από τις <code>server</code> ή <code>client</code>.</p>
+<p>Αν είναι κενή, το κλειδί χρησιμοποιείται αμφίδρομα. Διαθέσιμο μόνο στη λειτουργία <code>static_key</code>.</p>
+<h3 id="tls">tls</h3>
+<p>Απαιτείται στη λειτουργία TLS.</p>
+<p>Διαμόρφωση TLS του καναλιού ελέγχου OpenVPN.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>Αναμενόμενο όνομα πιστοποιητικού διακομιστή.</p>
+<p>Αν είναι κενό, η επαλήθευση ονόματος πιστοποιητικού απενεργοποιείται.</p>
+<h3 id="tlsserver_name_type">tls.server_name_type</h3>
+<p>Πεδίο πιστοποιητικού που αντιστοιχίζεται από το <code>tls.server_name</code>, ένα από τα <code>subject</code>, <code>name</code> ή <code>name-prefix</code>.</p>
+<p>Όταν έχει οριστεί το <code>tls.server_name</code>, χρησιμοποιείται από προεπιλογή <code>name</code>.</p>
+<p>Το <code>subject</code> αντιστοιχίζει το πλήρες θέμα του πιστοποιητικού, το <code>name</code> αντιστοιχίζει ακριβώς το κοινό όνομα (common name) και το <code>name-prefix</code> αντιστοιχίζει ένα πρόθεμα κοινού ονόματος.</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>Περιεχόμενο αξιόπιστου πιστοποιητικού CA.</p>
+<p>Απαιτείται ένα από τα <code>tls.certificate</code>, <code>tls.certificate_path</code> ή <code>tls.peer_fingerprint</code>.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.certificate_path</code>.</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>Διαδρομή αξιόπιστου πιστοποιητικού CA.</p>
+<p>Απαιτείται ένα από τα <code>tls.certificate</code>, <code>tls.certificate_path</code> ή <code>tls.peer_fingerprint</code>.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.certificate</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Περιεχόμενο πιστοποιητικού πελάτη.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Διαδρομή πιστοποιητικού πελάτη.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.client_certificate</code>.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>Περιεχόμενο ιδιωτικού κλειδιού πελάτη.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.client_key_path</code>.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>Διαδρομή ιδιωτικού κλειδιού πελάτη.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.client_key</code>.</p>
+<p>Το πιστοποιητικό πελάτη και το κλειδί πρέπει είτε να έχουν οριστεί και τα δύο είτε να είναι και τα δύο κενά.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Επιτρεπόμενα αποτυπώματα SHA-256 του τελικού (leaf) πιστοποιητικού διακομιστή.</p>
+<p>Κάθε αποτύπωμα πρέπει να αποτελείται από 64 πεζούς δεκαεξαδικούς χαρακτήρες χωρίς διαχωριστικά.</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>Διαδρομή προς λίστα ανάκλησης πιστοποιητικών PEM ή DER που χρησιμοποιείται για την απόρριψη ανακληθέντων πιστοποιητικών διακομιστή.</p>
+<p>Απενεργοποιημένο από προεπιλογή.</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>Απαιτούμενες μάσκες χρήσης κλειδιού πιστοποιητικού διακομιστή, γραμμένες ως δεκαεξαδικές τιμές σε μορφή OpenVPN <code>remote-cert-ku</code>.</p>
+<p>Το πιστοποιητικό πρέπει να περιέχει όλα τα bit από τουλάχιστον μία διαμορφωμένη μάσκα.</p>
+<p>Απενεργοποιημένο από προεπιλογή.</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>Απαιτούμενη εκτεταμένη χρήση κλειδιού πιστοποιητικού διακομιστή.</p>
+<p>Γίνονται αποδεκτά ονόματα OpenSSL, αναγνωριστικά αντικειμένων (OID) και τα ψευδώνυμα <code>server</code> και <code>client</code>.</p>
+<p>Όταν έχει οριστεί, αυτό το πεδίο αντικαθιστά τον προεπιλεγμένο έλεγχο <code>tls.remote_certificate_tls</code>.</p>
+<p>Έρχεται σε διένεξη με ένα ρητά διαμορφωμένο <code>tls.remote_certificate_tls</code>.</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>Έλεγχος σκοπού πιστοποιητικού απομακρυσμένου κόμβου, ένας από τους <code>server</code>, <code>client</code> ή <code>none</code>.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>server</code>.</p>
+<p>Το <code>none</code> απενεργοποιεί τον έλεγχο σκοπού πιστοποιητικού.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.remote_certificate_eku</code>.</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>Προφίλ πιστοποιητικού, ένα από τα <code>insecure</code>, <code>legacy</code>, <code>preferred</code> ή <code>suiteb</code>.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>legacy</code>.</p>
+<p>Το <code>insecure</code> αποδέχεται αλυσίδες πιστοποιητικών υπογεγραμμένες με MD5 και SHA-1 καθώς και μικρότερα παλαιά κλειδιά για συμβατότητα με αμετάβλητους κόμβους. Χρησιμοποιήστε το μόνο όταν ο απομακρυσμένος κόμβος δεν μπορεί να αναβαθμιστεί. Το <code>legacy</code> αποδέχεται SHA-1 αλλά απορρίπτει υπογραφές MD5· το <code>preferred</code> απαιτεί ισχυρότερες υπογραφές και κλειδιά.</p>
+<p>Όταν επιλέγεται <code>suiteb</code>, η λίστα κρυπτογράφησης TLS 1.2 έχει από προεπιλογή τις σουίτες Suite B ECDHE-ECDSA AES-GCM όταν το <code>tls.cipher</code> είναι κενό, και οι ομάδες TLS έχουν από προεπιλογή <code>secp256r1</code> και <code>secp384r1</code> όταν το <code>tls.groups</code> είναι κενό.</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>Καταργημένος έλεγχος τύπου πιστοποιητικού Netscape, ένας από τους <code>server</code> ή <code>client</code>.</p>
+<p>Απενεργοποιημένο από προεπιλογή. Προτιμήστε το <code>tls.remote_certificate_tls</code>.</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>Ελάχιστη έκδοση TLS, μία από τις <code>1.0</code>, <code>1.1</code>, <code>1.2</code> ή <code>1.3</code>.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>1.2</code>.</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>Μέγιστη έκδοση TLS, μία από τις <code>1.0</code>, <code>1.1</code>, <code>1.2</code> ή <code>1.3</code>.</p>
+<p>Από προεπιλογή χρησιμοποιείται η μέγιστη υποστηριζόμενη έκδοση.</p>
+<p>Η τιμή δεν μπορεί να είναι μικρότερη από το <code>tls.version_min</code>.</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>Ονόματα σουιτών κρυπτογράφησης OpenSSL ή IANA χωρισμένα με άνω και κάτω τελεία που επιτρέπονται για TLS 1.2 και παλαιότερες εκδόσεις, όπως <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> ή <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>. Η σειρά της λίστας αγνοείται.</p>
+<p>Όταν είναι κενό, χρησιμοποιούνται οι προεπιλεγμένες σουίτες κρυπτογράφησης TLS.</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>Ομάδες ανταλλαγής κλειδιών TLS χωρισμένες με άνω και κάτω τελεία. Η σειρά της λίστας αγνοείται.</p>
+<p>Οι υποστηριζόμενες ομάδες είναι <code>X25519</code>, <code>X25519MLKEM768</code>, <code>secp256r1</code>, <code>secp384r1</code> και <code>secp521r1</code>, συμπεριλαμβανομένων των κοινών ψευδωνύμων τους σε OpenSSL και NIST. Δεν γίνεται διάκριση πεζών-κεφαλαίων στα ονόματα.</p>
+<p>Όταν είναι κενό, χρησιμοποιούνται οι προεπιλεγμένες ομάδες TLS.</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>Περιτύλιξη καναλιού ελέγχου OpenVPN.</p>
+<p>Ισοδυναμεί με τα <code>tls-auth</code>, <code>tls-crypt</code> και <code>tls-crypt-v2</code> του OpenVPN.</p>
+<p>Απενεργοποιημένο αν είναι κενό.</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p>Τύπος περιτύλιξης καναλιού ελέγχου, ένας από τους <code>tls_auth</code>, <code>tls_crypt</code> ή <code>tls_crypt_v2</code>.</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>Περιεχόμενο κλειδιού περιτύλιξης καναλιού ελέγχου.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.control_wrap.key_path</code>.</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>Διαδρομή κλειδιού περιτύλιξης καναλιού ελέγχου.</p>
+<p>Έρχεται σε διένεξη με το <code>tls.control_wrap.key</code>.</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p>Κατεύθυνση κλειδιού <code>tls-auth</code>, μία από τις <code>server</code> ή <code>client</code>.</p>
+<p>Διαθέσιμο μόνο όταν το <code>tls.control_wrap.type</code> είναι <code>tls_auth</code>. Αν είναι κενό, το κλειδί χρησιμοποιείται αμφίδρομα.</p>
+<h3 id="cipher">cipher</h3>
+<p>Κρυπτογράφηση καναλιού δεδομένων που χρησιμοποιείται στη λειτουργία <code>static_key</code>.</p>
+<p>Όταν είναι κενό, χρησιμοποιείται η προεπιλογή στατικού κλειδιού του OpenVPN <code>BF-CBC</code>. Οι κρυπτογραφήσεις στατικού κλειδιού περιλαμβάνουν <code>BF-CBC</code>, <code>CAST5-CBC</code>, <code>DES-CBC</code>, <code>DES-EDE-CBC</code>, <code>DES-EDE3-CBC</code>, τις οικογένειες AES-CBC, ARIA-CBC και Camellia-CBC, <code>SEED-CBC</code>, <code>SM4-CBC</code> και <code>NONE</code>.</p>
+<p>Διαθέσιμο μόνο στη λειτουργία <code>static_key</code>.</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>Επιτρεπόμενες κρυπτογραφήσεις καναλιού δεδομένων OpenVPN.</p>
+<p>Διαθέσιμο μόνο στη λειτουργία TLS.</p>
+<p>Από προεπιλογή χρησιμοποιούνται <code>AES-256-GCM</code>, <code>AES-128-GCM</code> και <code>CHACHA20-POLY1305</code>.</p>
+<p>Η οικογένεια AES-GCM περιλαμβάνει το <code>AES-192-GCM</code>. Οι διατηρημένες κρυπτογραφήσεις περιλαμβάνουν τις μορφές CBC, CFB και OFB των AES, ARIA, Camellia, DES, Blowfish και CAST5, τις μορφές CBC, CFB και OFB των SEED και SM4, καθώς και <code>NONE</code>. Οι μορφές CFB και OFB είναι διαθέσιμες μόνο στη λειτουργία TLS.</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>Κρυπτογράφηση καναλιού δεδομένων για κόμβους που δεν υποστηρίζουν διαπραγμάτευση κρυπτογράφησης.</p>
+<p>Απενεργοποιημένο από προεπιλογή.</p>
+<p>Διαθέσιμο μόνο στη λειτουργία TLS.</p>
+<h3 id="auth">auth</h3>
+<p>Σύνοψη (digest) ελέγχου ταυτότητας καναλιού δεδομένων OpenVPN.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>SHA1</code>. Εφαρμόζεται μόνο σε μη-AEAD κρυπτογραφήσεις δεδομένων και σε <code>tls_auth</code>.</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>Μέγιστο μέγεθος πακέτου UDP OpenVPN που χρησιμοποιείται για τον περιορισμό (clamping) του MSS συνδέσεων TCP που αποστέλλονται μέσω της σήραγγας.</p>
+<p>Όταν είναι κενό, χρησιμοποιείται η προεπιλογή του OpenVPN: <code>fragment</code> όταν έχει διαμορφωθεί, διαφορετικά <code>1492</code> για το προεπιλεγμένο MTU σήραγγας ή το διαμορφωμένο MTU σήραγγας.</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>Απενεργοποίηση περιορισμού MSS, συμπεριλαμβανομένου του προεπιλεγμένου περιορισμού.</p>
+<p>Έρχεται σε διένεξη με τα <code>mss_fix</code> και <code>mss_fix_mode</code>.</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>Λειτουργία υπολογισμού MSS του OpenVPN για ένα ρητό <code>mss_fix</code>, μία από τις <code>mtu</code> ή <code>fixed</code>.</p>
+<p>Μια κενή τιμή χρησιμοποιεί τον κανονικό υπολογισμό του OpenVPN με επίγνωση ενθυλάκωσης. Το <code>mtu</code> λαμβάνει επίσης υπόψη τις εξωτερικές κεφαλίδες IP και μεταφοράς UDP/TCP. Το <code>fixed</code> αντιμετωπίζει το <code>mss_fix</code> ως εσωτερικό μέγεθος πακέτου IPv4.</p>
+<p>Απαιτεί <code>mss_fix</code>.</p>
+<h3 id="fragment">fragment</h3>
+<p>Μέγιστο μέγεθος πακέτου UDP OpenVPN που χρησιμοποιείται για τον κατακερματισμό του καναλιού δεδομένων OpenVPN.</p>
+<p>Απενεργοποιημένο όταν είναι <code>0</code>. Μια μη μηδενική τιμή πρέπει να είναι τουλάχιστον <code>68</code>.</p>
+<p>Έρχεται σε διένεξη με τη μεταφορά TCP.</p>
+<h3 id="replay_window">replay_window</h3>
+<p>Μέγεθος παραθύρου επανάληψης (replay window) καναλιού δεδομένων UDP. Από προεπιλογή χρησιμοποιείται <code>64</code>. Το μέγιστο είναι <code>65536</code>.</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>Διάρκεια παραθύρου επανάληψης καναλιού δεδομένων UDP. Από προεπιλογή χρησιμοποιείται <code>15s</code> και το μέγιστο είναι <code>10m</code>.</p>
+<p>Η τιμή πρέπει να χρησιμοποιεί ακέραια δευτερόλεπτα.</p>
+<h3 id="compression">compression</h3>
+<p>Λειτουργία πλαισίωσης <code>compress</code> του OpenVPN, μία από τις <code>none</code>, <code>no</code>, <code>lz4</code>, <code>lz4-v2</code>, <code>stub</code>, <code>stub-v2</code>, <code>disabled</code> ή <code>off</code>.</p>
+<p>Απενεργοποιημένο από προεπιλογή.</p>
+<h3 id="compression_lzo">compression_lzo</h3>
+<p>Λειτουργία <code>comp-lzo</code> του OpenVPN, μία από τις <code>none</code>, <code>no</code>, <code>yes</code>, <code>adaptive</code>, <code>asym</code>, <code>disabled</code> ή <code>off</code>.</p>
+<p>Απενεργοποιημένο από προεπιλογή.</p>
+<h3 id="allow_compression">allow_compression</h3>
+<p>Πολιτική για τη συμπίεση που προωθείται από τον διακομιστή, μία από τις <code>no</code>, <code>asym</code> ή <code>yes</code>.</p>
+<p>Από προεπιλογή χρησιμοποιείται <code>no</code>, το οποίο επιτρέπει μόνο πλαισίωση stub συμπίεσης. Το <code>asym</code> αποδέχεται συμπιεσμένα πακέτα από τον διακομιστή αλλά δεν συμπιέζει τα εξερχόμενα πακέτα. Το <code>yes</code> είναι ένα παλιό ψευδώνυμο για το <code>asym</code>.</p>
+<p>Έρχεται σε διένεξη με μη-stub συμπίεση ενεργοποιημένη μέσω <code>compression</code> ή <code>compression_lzo</code> όταν έχει οριστεί σε <code>no</code>.</p>
+<h3 id="route_no_pull">route_no_pull</h3>
+<p>Αγνόηση διαδρομών, ρυθμίσεων DNS και DHCP, μετρικών διαδρομής, <code>redirect-gateway</code>, <code>redirect-private</code>, <code>block-ipv6</code> και <code>block-outside-dns</code> που προωθούνται από τον διακομιστή.</p>
+<p>Απενεργοποιημένο από προεπιλογή.</p>
+<h3 id="pull_filters">pull_filters</h3>
+<p>Διατεταγμένα φίλτρα για επιλογές που προωθούνται από τον διακομιστή.</p>
+<p>Εφαρμόζεται το πρώτο φίλτρο του οποίου το <code>text</code> αποτελεί πρόθεμα (με διάκριση πεζών-κεφαλαίων) της πλήρους προωθημένης επιλογής. Επιλογές που δεν αντιστοιχούν σε κανένα φίλτρο γίνονται αποδεκτές.</p>
+<h3 id="pull_filtersaction">pull_filters.action</h3>
+<p><strong>Υποχρεωτικό</strong></p>
+<p>Ενέργεια φίλτρου, μία από τις <code>accept</code>, <code>ignore</code> ή <code>reject</code>.</p>
+<p>Το <code>accept</code> εφαρμόζει την επιλογή, το <code>ignore</code> την απορρίπτει και το <code>reject</code> τερματίζει τη σύνδεση.</p>
+<h3 id="pull_filterstext">pull_filters.text</h3>
+<p><strong>Υποχρεωτικό</strong></p>
+<p>Πρόθεμα με διάκριση πεζών-κεφαλαίων για αντιστοίχιση με το όνομα και την τιμή της προωθημένης επιλογής.</p>
+<p>Για παράδειγμα, το <code>route </code> αντιστοιχίζει προωθημένες επιλογές διαδρομής IPv4 χωρίς να αντιστοιχίζει το <code>route-gateway</code>.</p>
+<h3 id="routes">routes</h3>
+<p>Προθέματα IPv4 και IPv6 που προτιμώνται από τη δρομολόγηση του sing-box για αυτό το τελικό σημείο OpenVPN.</p>
+<p>Αυτές οι διαδρομές χρησιμοποιούνται επιπλέον των διαδρομών που γίνονται αποδεκτές από τον διακομιστή.</p>
+<h3 id="route_gateway">route_gateway</h3>
+<p>Πύλη IPv4 για διαδρομές μέσω του τελικού σημείου OpenVPN.</p>
+<p>Όταν είναι κενή, χρησιμοποιείται η πύλη VPN που λαμβάνεται από τον διακομιστή.</p>
+<h3 id="route_metric">route_metric</h3>
+<p>Προεπιλεγμένη μετρική για διαδρομές μέσω του τελικού σημείου OpenVPN.</p>
+<p>Όταν είναι <code>0</code>, χρησιμοποιείται η προεπιλογή της πλατφόρμας.</p>
+<h3 id="redirect_gateway">redirect_gateway</h3>
+<p>Προτίμηση του τελικού σημείου OpenVPN για όλους τους προορισμούς IPv4 στη δρομολόγηση του sing-box.</p>
+<p>Απενεργοποιημένο από προεπιλογή.</p>
+<h3 id="redirect_gateway_flags">redirect_gateway_flags</h3>
+<p>Σημαίες <code>redirect-gateway</code> του OpenVPN.</p>
+<p>Το <code>!ipv4</code> απενεργοποιεί την προτίμηση IPv4, το <code>def1</code> την αναπαριστά με δύο προθέματα <code>/1</code> και το <code>ipv6</code> προτιμά επίσης τα συγκεκριμένα προθέματα IPv6 του OpenVPN. Τα <code>local</code>, <code>autolocal</code>, <code>bypass-dhcp</code> και <code>bypass-dns</code> δεν έχουν κανένα αποτέλεσμα. Το <code>block-local</code> δεν υποστηρίζεται.</p>
+<p>Κενό από προεπιλογή.</p>
+<h3 id="redirect_private">redirect_private</h3>
+<p>Αποδοχή του <code>redirect_gateway_flags</code> χωρίς προσθήκη προτίμησης προεπιλεγμένης διαδρομής.</p>
+<p>Απενεργοποιημένο από προεπιλογή.</p>
+<h3 id="block_ipv6">block_ipv6</h3>
+<p>Τοπική απόρριψη κίνησης IPv6 αντί της αποστολής της μέσω του VPN.</p>
+<p>Απενεργοποιημένο από προεπιλογή.</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>Διάστημα μετά το οποίο το πρόγραμμα-πελάτης αποστέλλει ένα ping καναλιού δεδομένων όταν δεν έχει σταλεί κανένα πακέτο στον διακομιστή.</p>
+<p>Μια τιμή <code>ping</code> OpenVPN που προωθείται από τον διακομιστή υπερισχύει αυτής της τιμής.</p>
+<p>Η τιμή πρέπει να χρησιμοποιεί ακέραια δευτερόλεπτα.</p>
+<p>Απενεργοποιημένο από προεπιλογή.</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>Χρόνος χωρίς λήψη πακέτου μετά τον οποίο το πρόγραμμα-πελάτης επανασυνδέεται στον διακομιστή.</p>
+<p>Μια τιμή <code>ping-restart</code> OpenVPN που προωθείται από τον διακομιστή υπερισχύει αυτής της τιμής.</p>
+<p>Η τιμή πρέπει να χρησιμοποιεί ακέραια δευτερόλεπτα.</p>
+<p>Όταν είναι κενή, χρησιμοποιείται <code>120s</code> για συνδέσεις UDP με ενεργοποιημένο pull έως ότου ο διακομιστής προωθήσει άλλη τιμή. Δεν χρησιμοποιείται προεπιλεγμένο χρονικό όριο λήψης για TCP.</p>
+<h3 id="ping_restart_disabled">ping_restart_disabled</h3>
+<p>Απενεργοποίηση του αρχικού χρονικού ορίου pull UDP <code>120s</code> και οποιουδήποτε τοπικά διαμορφωμένου χρονικού ορίου επανεκκίνησης ping.</p>
+<p>Έρχεται σε διένεξη με το <code>ping_restart</code>.</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>Διάστημα επαναδιαπραγμάτευσης TLS του OpenVPN.</p>
+<p>Όταν είναι κενό, χρησιμοποιείται η προεπιλογή του OpenVPN <code>1h</code>.</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>Απενεργοποίηση χρονικά καθορισμένης επαναδιαπραγμάτευσης TLS, συμπεριλαμβανομένου του προεπιλεγμένου διαστήματος.</p>
+<p>Έρχεται σε διένεξη με το <code>renegotiate_interval</code>.</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>Επαναδιαπραγμάτευση κλειδιών καναλιού δεδομένων μετά από αυτόν τον αριθμό byte. Το <code>0</code> χρησιμοποιεί την προεπιλογή του OpenVPN ανάλογα με την κρυπτογράφηση.</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>Επαναδιαπραγμάτευση κλειδιών καναλιού δεδομένων μετά από αυτόν τον αριθμό πακέτων. Το <code>0</code> χρησιμοποιεί την προεπιλογή του OpenVPN ανάλογα με την κρυπτογράφηση.</p>
+<h3 id="tls_timeout">tls_timeout</h3>
+<p>Αρχικό χρονικό όριο επανεκπομπής για πακέτα ελέγχου TLS. Όταν είναι κενό, χρησιμοποιείται η προεπιλογή του OpenVPN <code>2s</code>.</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>Μέγιστος επιτρεπόμενος χρόνος για την αρχική χειραψία TLS και κάθε επαναδιαπραγμάτευση. Όταν είναι κενό, χρησιμοποιείται η προεπιλογή του OpenVPN <code>1m</code>.</p>
+<h3 id="explicit_exit_notify">explicit_exit_notify</h3>
+<p>Αριθμός ειδοποιήσεων εξόδου OpenVPN που αποστέλλονται κατά το κλείσιμο μιας σύνδεσης UDP.</p>
+<p>Οι ειδοποιήσεις αποστέλλονται με διαφορά ενός δευτερολέπτου. Απενεργοποιημένο όταν είναι <code>0</code>.</p>
+<h3 id="system">system</h3>
+<p>Χρήση διεπαφής συστήματος.</p>
+<p>Απαιτεί αυξημένα δικαιώματα και δεν μπορεί να έρχεται σε διένεξη με υπάρχουσες διεπαφές συστήματος.</p>
+<p>Αν είναι απενεργοποιημένο, το sing-box χρησιμοποιεί την εσωτερική στοίβα δικτύου.</p>
+<h3 id="name">name</h3>
+<p>Προσαρμοσμένο όνομα διεπαφής για τη διεπαφή συστήματος.</p>
+<p>Από προεπιλογή χρησιμοποιείται ένα αυτόματα δημιουργημένο όνομα διεπαφής <code>ovpn</code>.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU διεπαφής OpenVPN.</p>
+<p>Όταν είναι κενό, χρησιμοποιείται <code>1500</code> έως ότου ληφθεί MTU προωθημένο από τον διακομιστή.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="Από το sing-box 1.15.0"></aside>
+<p>Επιτρέπει την αποσύνδεση του τελικού σημείου όταν χρειάζεται.</p>
+<h2 id="udp-nat-fields">Πεδία UDP NAT</h2>
+<p>Για λεπτομέρειες, ανατρέξτε στα <a href="/el/docs/configuration/shared/udp-nat/">Πεδία UDP NAT</a>.</p>
+<h2 id="dial-fields">Πεδία Dial</h2>
+<p>Για λεπτομέρειες, ανατρέξτε στα <a href="/el/docs/configuration/shared/dial/">Πεδία Dial</a>.</p>
+<h2 id="interactive-authentication">Διαδραστικός έλεγχος ταυτότητας</h2>
+<p>Χρησιμοποιήστε <code>Εργαλεία</code> &gt; <code>Τελικά σημεία</code> στον πίνακα ελέγχου του sing-box ή σε οποιοδήποτε γραφικό πρόγραμμα-πελάτη του sing-box για έλεγχο ταυτότητας και διαχείριση του τελικού σημείου.</p>
+14:["$","$L23",null,{"lang":"el","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Πρόγραμμα-πελάτης OpenVPN","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Πρόγραμμα-πελάτης OpenVPN · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/el/docs/configuration/endpoint/openvpn-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

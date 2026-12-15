@@ -1,0 +1,570 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/tun","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"es-419","slug":["configuration","inbound","tun"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"es-419","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","es-419","docs","configuration","inbound","tun",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"es-419","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T6c66,<aside data-type="info" data-title="Cambios en sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#multi_queue">multi_queue</a></li>
+<li>⏳ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Cambios en sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#include_mac_address">include_mac_address</a></li>
+<li>➕ <a href="#exclude_mac_address">exclude_mac_address</a></li>
+<li>➕ <a href="#dns_mode">dns_mode</a></li>
+<li>➕ <a href="#dns_address">dns_address</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+<li>➕ <a href="/es-419/docs/configuration/shared/udp-nat/#udp_mapping">udp_mapping</a></li>
+<li>➕ <a href="/es-419/docs/configuration/shared/udp-nat/#udp_filtering">udp_filtering</a></li>
+<li>➕ <a href="/es-419/docs/configuration/shared/udp-nat/#udp_nat_max">udp_nat_max</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Cambios en sing-box 1.13.3">
+<ul>
+<li>⚠️ <a href="#strict_route">strict_route</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Cambios en sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#auto_redirect_reset_mark">auto_redirect_reset_mark</a></li>
+<li>➕ <a href="#auto_redirect_nfqueue">auto_redirect_nfqueue</a></li>
+<li>➕ <a href="#exclude_mptcp">exclude_mptcp</a></li>
+<li>➕ <a href="#auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Cambios en sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#loopback_address">loopback_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Cambios en sing-box 1.11.0">
+<ul>
+<li>🗑️ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#route_address_set">route_address_set</a></li>
+<li>⚠️ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Cambios en sing-box 1.10.0">
+<ul>
+<li>➕ <a href="#address">address</a></li>
+<li>⏳ <a href="#inet4_address">inet4_address</a></li>
+<li>⏳ <a href="#inet6_address">inet6_address</a></li>
+<li>➕ <a href="#route_address">route_address</a></li>
+<li>⏳ <a href="#inet4_route_address">inet4_route_address</a></li>
+<li>⏳ <a href="#inet6_route_address">inet6_route_address</a></li>
+<li>➕ <a href="#route_exclude_address">route_exclude_address</a></li>
+<li>⏳ <a href="#inet4_route_exclude_address">inet4_route_exclude_address</a></li>
+<li>⏳ <a href="#inet6_route_exclude_address">inet6_route_exclude_address</a></li>
+<li>➕ <a href="#iproute2_table_index">iproute2_table_index</a></li>
+<li>➕ <a href="#iproute2_rule_index">iproute2_rule_index</a></li>
+<li>➕ <a href="#auto_redirect">auto_redirect</a></li>
+<li>➕ <a href="#auto_redirect_input_mark">auto_redirect_input_mark</a></li>
+<li>➕ <a href="#auto_redirect_output_mark">auto_redirect_output_mark</a></li>
+<li>➕ <a href="#route_address_set">route_address_set</a></li>
+<li>➕ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Cambios en sing-box 1.9.0">
+<ul>
+<li>➕ <a href="#platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</a></li>
+<li>➕ <a href="#platformhttp_proxymatch_domain">platform.http_proxy.match_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Cambios en sing-box 1.8.0">
+<ul>
+<li>➕ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="">
+<p>Solo compatible con Linux, Windows y macOS.</p>
+</aside>
+<h3 id="estructura">Estructura</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;tun&quot;,
+  &quot;tag&quot;: &quot;tun-in&quot;,
+  &quot;interface_name&quot;: &quot;tun0&quot;,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;address&quot;: [
+    &quot;172.18.0.1/30&quot;,
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;mtu&quot;: 9000,
+  &quot;dns_mode&quot;: &quot;hijack&quot;,
+  &quot;dns_address&quot;: [
+    &quot;172.18.0.2&quot;,
+    &quot;fdfe:dcba:9876::2&quot;
+  ],
+  &quot;auto_route&quot;: true,
+  &quot;iproute2_table_index&quot;: 2022,
+  &quot;iproute2_rule_index&quot;: 9000,
+  &quot;auto_redirect&quot;: true,
+  &quot;auto_redirect_input_mark&quot;: &quot;0x2023&quot;,
+  &quot;auto_redirect_output_mark&quot;: &quot;0x2024&quot;,
+  &quot;auto_redirect_reset_mark&quot;: &quot;0x2025&quot;,
+  &quot;auto_redirect_nfqueue&quot;: 100,
+  &quot;auto_redirect_iproute2_fallback_rule_index&quot;: 32768,
+  &quot;exclude_mptcp&quot;: false,
+  &quot;loopback_address&quot;: [
+    &quot;10.7.0.1&quot;
+  ],
+  &quot;strict_route&quot;: true,
+  &quot;route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;,
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;,
+    &quot;fc00::/7&quot;
+  ],
+  &quot;route_address_set&quot;: [
+    &quot;geoip-cloudflare&quot;
+  ],
+  &quot;route_exclude_address_set&quot;: [
+    &quot;geoip-cn&quot;
+  ],
+  &quot;endpoint_independent_nat&quot;: false,
+
+  ... // Campos de UDP NAT
+
+  &quot;multi_queue&quot;: false,
+  &quot;include_interface&quot;: [
+    &quot;lan0&quot;
+  ],
+  &quot;exclude_interface&quot;: [
+    &quot;lan1&quot;
+  ],
+  &quot;include_uid&quot;: [
+    0
+  ],
+  &quot;include_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;exclude_uid&quot;: [
+    1000
+  ],
+  &quot;exclude_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;include_android_user&quot;: [
+    0,
+    10
+  ],
+  &quot;include_package&quot;: [
+    &quot;com.android.chrome&quot;
+  ],
+  &quot;exclude_package&quot;: [
+    &quot;com.android.captiveportallogin&quot;
+  ],
+  &quot;include_mac_address&quot;: [
+    &quot;00:11:22:33:44:55&quot;
+  ],
+  &quot;exclude_mac_address&quot;: [
+    &quot;66:77:88:99:aa:bb&quot;
+  ],
+  &quot;platform&quot;: {
+    &quot;http_proxy&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 8080,
+      &quot;bypass_domain&quot;: [],
+      &quot;match_domain&quot;: []
+    }
+  },
+  // Obsoleto
+  &quot;stack&quot;: &quot;system&quot;,
+  &quot;gso&quot;: false,
+  &quot;inet4_address&quot;: [
+    &quot;172.19.0.1/30&quot;
+  ],
+  &quot;inet6_address&quot;: [
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;inet4_route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;
+  ],
+  &quot;inet6_route_address&quot;: [
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;inet4_route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;
+  ],
+  &quot;inet6_route_exclude_address&quot;: [
+    &quot;fc00::/7&quot;
+  ]
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Puedes omitir los corchetes del array JSON [] cuando el contenido tiene un solo elemento</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>Si tun se ejecuta en modo sin privilegios, las direcciones y la MTU no se configuran automáticamente; asegúrate de que los ajustes sean correctos.</p>
+</aside>
+<h3 id="campos">Campos</h3>
+<h4 id="interface_name">interface_name</h4>
+<p>Nombre del dispositivo virtual; si está vacío, se selecciona automáticamente.</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="Desde sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Solo compatible con Linux.</p>
+</aside>
+<p>Crea la interfaz tun en el espacio de nombres de red especificado, por nombre, ruta o etiqueta de un
+<a href="/es-419/docs/configuration/network-namespace/">espacio de nombres de red</a>.</p>
+<p>Si se establece, <code>auto_route</code> y <code>auto_redirect</code> funcionan dentro del espacio de nombres, y no se requieren privilegios de root
+si el espacio de nombres pertenece al usuario actual.</p>
+<p>Incompatible con <code>platform</code>.</p>
+<h4 id="address">address</h4>
+<p>Prefijo IPv4 e IPv6 de la interfaz tun.</p>
+<h4 id="inet4_address">inet4_address</h4>
+<aside data-type="error" data-title="Obsoleto en sing-box 1.10.0">
+<p><code>inet4_address</code> se ha fusionado en <code>address</code> y se eliminará en sing-box 1.12.0.</p>
+</aside>
+<p>Prefijo IPv4 de la interfaz tun.</p>
+<h4 id="inet6_address">inet6_address</h4>
+<aside data-type="error" data-title="Obsoleto en sing-box 1.10.0">
+<p><code>inet6_address</code> se ha fusionado en <code>address</code> y se eliminará en sing-box 1.12.0.</p>
+</aside>
+<p>Prefijo IPv6 de la interfaz tun.</p>
+<h4 id="mtu">mtu</h4>
+<p>La unidad máxima de transmisión.</p>
+<h4 id="dns_mode">dns_mode</h4>
+<aside data-type="info" data-title="Desde sing-box 1.14.0"></aside>
+<p>Cómo se administra el DNS en la interfaz TUN.</p>
+<table>
+<thead>
+<tr><th>Modo</th><th>Descripción</th></tr>
+</thead>
+<tbody>
+<tr><td><code>disabled</code></td><td>No configura el DNS nativo ni secuestra el tráfico DNS.</td></tr>
+<tr><td><code>native</code></td><td>Establece el DNS nativo de la interfaz de la plataforma cuando es posible: DNS por interfaz en Windows y en las plataformas de Apple, y DNS de interfaz de <code>systemd-resolved</code> en Linux.</td></tr>
+<tr><td><code>hijack</code></td><td>Igual que <code>native</code>, con el secuestro adicional del puerto 53 que se describe a continuación.</td></tr>
+</tbody>
+</table>
+<p>Se usa <code>hijack</code> de forma predeterminada cuando <a href="#auto_route"><code>auto_route</code></a> está habilitado; en caso contrario, se usa <code>disabled</code>.</p>
+<p><code>hijack</code> agrega lo siguiente a <code>native</code>:</p>
+<p><em>En Linux</em>: el DNS que envía el propio host a direcciones de sus propias interfaces
+(como <code>127.0.0.53</code> o la IP del lado LAN del host) no se secuestra.</p>
+<ul>
+<li>Sin <code>auto_redirect</code>, el tráfico del puerto 53 dirigido a subredes conectadas directamente
+también se enruta a través de TUN. El DNS que envían otros dispositivos a direcciones de las
+interfaces del host (como los clientes de la LAN que usan la IP del lado LAN de la puerta de enlace como
+servidor DNS) no se secuestra.</li>
+<li>Con <code>auto_redirect</code>, el tráfico del puerto 53 se redirige a
+<a href="#dns_address"><code>dns_address</code></a>, incluido el DNS que envían otros dispositivos a
+direcciones de las interfaces del host.</li>
+</ul>
+<p><em>En Windows con <a href="#strict_route"><code>strict_route</code></a></em>: se bloquea el tráfico del puerto 53 que pasa
+por interfaces distintas de TUN.</p>
+<h4 id="dns_address">dns_address</h4>
+<aside data-type="info" data-title="Desde sing-box 1.14.0"></aside>
+<p>Lista de direcciones de servidores DNS que usa <a href="#dns_mode"><code>dns_mode</code></a>.</p>
+<p>Si no se establece, se usa la dirección siguiente a la primera entrada IPv4 e IPv6 de
+<a href="#address"><code>address</code></a>, y las conexiones a ella se gestionan como una acción de enrutamiento
+<a href="/es-419/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a>.</p>
+<p>Si se establece, configura una regla de enrutamiento
+<a href="/es-419/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a> para administrar el tráfico DNS hacia estas direcciones.</p>
+<h4 id="gso">gso</h4>
+<aside data-type="error" data-title="Obsoleto en sing-box 1.11.0">
+<p>GSO no aporta ventajas en escenarios de proxy transparente, está obsoleto, ya no funciona y se eliminará en sing-box 1.12.0.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Solo compatible con Linux con <code>auto_route</code> habilitado.</p>
+</aside>
+<p>Habilita la descarga de segmentación genérica (GSO).</p>
+<h4 id="auto_route">auto_route</h4>
+<p>Establece la ruta predeterminada hacia Tun.</p>
+<aside data-type="info" data-title="">
+<p>Para evitar bucles de tráfico, establece <code>route.auto_detect_interface</code>, <code>route.default_interface</code> o <code>outbound.bind_interface</code></p>
+</aside>
+<aside data-type="info" data-title="Uso con la VPN de Android">
+<p>De forma predeterminada, la VPN tiene prioridad sobre tun. Para que tun pase por la VPN, activa <code>route.override_android_vpn</code>.</p>
+</aside>
+<aside data-type="info" data-title="Habilita también auto_redirect">
+<p>Siempre se recomienda <code>auto_redirect</code> en Linux: ofrece un mejor enrutamiento, mayor rendimiento (mejor que tproxy) y evita conflictos entre TUN y las redes bridge de Docker.</p>
+</aside>
+<h4 id="iproute2_table_index">iproute2_table_index</h4>
+<p>Índice de la tabla de iproute2 de Linux generada por <code>auto_route</code>.</p>
+<p>Se usa <code>2022</code> de forma predeterminada.</p>
+<h4 id="iproute2_rule_index">iproute2_rule_index</h4>
+<p>Índice inicial de las reglas de iproute2 de Linux generadas por <code>auto_route</code>.</p>
+<p>Se usa <code>9000</code> de forma predeterminada.</p>
+<h4 id="auto_redirect">auto_redirect</h4>
+<aside data-type="info" data-title="">
+<p>Solo compatible con Linux con <code>auto_route</code> habilitado.</p>
+</aside>
+<p>Mejora el enrutamiento y el rendimiento de TUN mediante nftables.</p>
+<p>Siempre se recomienda <code>auto_redirect</code> en Linux: ofrece un mejor enrutamiento,
+mayor rendimiento (mejor que tproxy)
+y evita conflictos entre TUN y las redes bridge de Docker.</p>
+<p>La coincidencia previa requiere compatibilidad con nfqueue en el kernel (<code>nfnetlink_queue</code>).</p>
+<p><code>auto_redirect</code> es totalmente compatible con Android mediante el servicio root del cliente gráfico
+o un shell root, incluido el tráfico reenviado (punto de acceso, repetidor).</p>
+<p><code>auto_redirect</code> también inserta automáticamente reglas de compatibilidad
+en la tabla fw4 de OpenWrt, es decir,
+funciona en routers sin ninguna configuración adicional.</p>
+<p>Incompatible con <code>route.default_mark</code> y <code>[dialOptions].routing_mark</code>.</p>
+<h4 id="auto_redirect_input_mark">auto_redirect_input_mark</h4>
+<p>Marca de entrada de conexiones que usa <code>auto_redirect</code>.</p>
+<p>Se usa <code>0x2023</code> de forma predeterminada (<code>0x400000</code> en Android).</p>
+<h4 id="auto_redirect_output_mark">auto_redirect_output_mark</h4>
+<p>Marca de salida de conexiones que usa <code>auto_redirect</code>.</p>
+<p>Se usa <code>0x2024</code> de forma predeterminada (<code>0x200000</code> en Android).</p>
+<h4 id="auto_redirect_reset_mark">auto_redirect_reset_mark</h4>
+<p>Marca de restablecimiento de conexiones que usa la coincidencia previa de <code>auto_redirect</code>.</p>
+<p>Se usa <code>0x2025</code> de forma predeterminada (<code>0x600000</code> en Android).</p>
+<h4 id="auto_redirect_nfqueue">auto_redirect_nfqueue</h4>
+<p>Número de NFQueue que usa la coincidencia previa de <code>auto_redirect</code>.</p>
+<p>Se usa <code>100</code> de forma predeterminada.</p>
+<h4 id="auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</h4>
+<p>Índice de la regla de respaldo de iproute2 de Linux generada por <code>auto_redirect</code>.</p>
+<p>Esta regla se comprueba después de las reglas predeterminadas del sistema (32766: main, 32767: default)
+y enruta el tráfico a la tabla de sing-box solo cuando no se encuentra ninguna ruta en las tablas del sistema.</p>
+<p>Se usa <code>32768</code> de forma predeterminada.</p>
+<h4 id="exclude_mptcp">exclude_mptcp</h4>
+<aside data-type="info" data-title="">
+<p>Solo compatible con Linux con nftables; requiere <code>auto_route</code> y <code>auto_redirect</code> habilitados.</p>
+</aside>
+<p>MPTCP no se puede enviar a través de un proxy transparente debido a limitaciones del protocolo.</p>
+<p>Este tráfico suele generarse en sistemas de Apple.</p>
+<p>Si se habilita, las conexiones MPTCP omiten sing-box y se conectan directamente; de lo contrario, se rechazan de forma predeterminada para evitar errores.</p>
+<h4 id="loopback_address">loopback_address</h4>
+<p>Las direcciones de bucle invertido hacen que las conexiones TCP a la dirección especificada se conecten a la dirección de origen.</p>
+<p>Establecer el valor en <code>10.7.0.1</code> consigue el mismo comportamiento que SideStore/StosVPN.</p>
+<p>Cuando <code>auto_redirect</code> está habilitado, se puede conseguir el mismo comportamiento para los dispositivos de la LAN (no solo el local) actuando como puerta de enlace.</p>
+<h4 id="strict_route">strict_route</h4>
+<p>Aplica reglas de enrutamiento estrictas cuando <code>auto_route</code> está habilitado:</p>
+<p><em>En Linux</em>:</p>
+<ul>
+<li>Hace que las redes no compatibles sean inalcanzables</li>
+<li>Por motivos heredados, cuando no están habilitados ni <code>strict_route</code> ni <code>auto_redirect</code>, ningún tráfico ICMP pasa por TUN.</li>
+<li>Cuando <code>auto_redirect</code> está habilitado, <code>strict_route</code> también afecta al tráfico <code>SO_BINDTODEVICE</code>:
+<ul>
+<li>Habilitado: el tráfico <code>SO_BINDTODEVICE</code> se redirige a través de sing-box.</li>
+<li>Deshabilitado: el tráfico <code>SO_BINDTODEVICE</code> omite sing-box.</li>
+</ul>
+</li>
+</ul>
+<p><em>En Windows</em>:</p>
+<ul>
+<li>Hace que las redes no compatibles sean inalcanzables</li>
+<li>Evita las fugas de DNS causadas por el
+<a href="https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd197552%28v%3Dws.10%29">comportamiento normal de resolución DNS con múltiples interfaces</a> de Windows</li>
+</ul>
+<p>Puede impedir que algunas aplicaciones de Windows (como VirtualBox) funcionen correctamente en determinadas situaciones.</p>
+<h4 id="route_address">route_address</h4>
+<p>Usa rutas personalizadas en lugar de la predeterminada cuando <code>auto_route</code> está habilitado.</p>
+<h4 id="inet4_route_address">inet4_route_address</h4>
+<aside data-type="error" data-title="Obsoleto en sing-box 1.10.0">
+<p><code>inet4_route_address</code> está obsoleto y se eliminará en sing-box 1.12.0; usa <a href="#route_address">route_address</a>
+en su lugar.</p>
+</aside>
+<p>Usa rutas personalizadas en lugar de la predeterminada cuando <code>auto_route</code> está habilitado.</p>
+<h4 id="inet6_route_address">inet6_route_address</h4>
+<aside data-type="error" data-title="Obsoleto en sing-box 1.10.0">
+<p><code>inet6_route_address</code> está obsoleto y se eliminará en sing-box 1.12.0; usa <a href="#route_address">route_address</a>
+en su lugar.</p>
+</aside>
+<p>Usa rutas personalizadas en lugar de la predeterminada cuando <code>auto_route</code> está habilitado.</p>
+<h4 id="route_exclude_address">route_exclude_address</h4>
+<p>Excluye rutas personalizadas cuando <code>auto_route</code> está habilitado.</p>
+<h4 id="inet4_route_exclude_address">inet4_route_exclude_address</h4>
+<aside data-type="error" data-title="Obsoleto en sing-box 1.10.0">
+<p><code>inet4_route_exclude_address</code> está obsoleto y se eliminará en sing-box 1.12.0;
+usa <a href="#route_exclude_address">route_exclude_address</a> en su lugar.</p>
+</aside>
+<p>Excluye rutas personalizadas cuando <code>auto_route</code> está habilitado.</p>
+<h4 id="inet6_route_exclude_address">inet6_route_exclude_address</h4>
+<aside data-type="error" data-title="Obsoleto en sing-box 1.10.0">
+<p><code>inet6_route_exclude_address</code> está obsoleto y se eliminará en sing-box 1.12.0;
+usa <a href="#route_exclude_address">route_exclude_address</a> en su lugar.</p>
+</aside>
+<p>Excluye rutas personalizadas cuando <code>auto_route</code> está habilitado.</p>
+<h4 id="route_address_set">route_address_set</h4>
+<section>
+<section data-tab="Con auto_redirect habilitado">
+<aside data-type="info" data-title="">
+<p>Solo compatible con Linux; requiere <code>auto_route</code> y <code>auto_redirect</code> habilitados.</p>
+</aside>
+<p>Evalúa las reglas de IP CIDR de destino de los conjuntos de reglas especificados durante la coincidencia previa.
+El tráfico que no coincide omite las rutas de sing-box.</p>
+<p>Incompatible con <code>route.default_mark</code> y <code>[dialOptions].routing_mark</code>.</p>
+</section>
+<section data-tab="Sin auto_redirect habilitado">
+<p>Agrega a las rutas las reglas de IP CIDR de destino de los conjuntos de reglas especificados; equivale a añadirlas a <code>route_address</code>.
+El tráfico que no coincide omite las rutas de sing-box.</p>
+<p>Ten en cuenta que <strong>no funciona en los clientes gráficos de Android y Apple</strong>,
+ya que no pueden administrar un gran número de rutas,
+pero por lo demás funciona correctamente en todos los clientes de línea de comandos y en los clientes gráficos de Linux y Windows.</p>
+</section>
+</section>
+<h4 id="route_exclude_address_set">route_exclude_address_set</h4>
+<section>
+<section data-tab="Con auto_redirect habilitado">
+<aside data-type="info" data-title="">
+<p>Solo compatible con Linux; requiere <code>auto_route</code> y <code>auto_redirect</code> habilitados.</p>
+</aside>
+<p>Evalúa las reglas de IP CIDR de destino de los conjuntos de reglas especificados durante la coincidencia previa.
+El tráfico que coincide omite las rutas de sing-box.</p>
+</section>
+<section data-tab="Sin auto_redirect habilitado">
+<p>Agrega a las rutas las reglas de IP CIDR de destino de los conjuntos de reglas especificados; equivale a añadirlas a <code>route_exclude_address</code>.
+El tráfico que coincide omite las rutas de sing-box.</p>
+<p>Ten en cuenta que <strong>no funciona en los clientes gráficos de Android y Apple</strong>,
+ya que no pueden administrar un gran número de rutas,
+pero por lo demás funciona correctamente en todos los clientes de línea de comandos y en los clientes gráficos de Linux y Windows.</p>
+</section>
+</section>
+<h4 id="endpoint_independent_nat">endpoint_independent_nat</h4>
+<p>Esta opción no tiene efecto y se puede eliminar de la configuración.</p>
+<p>Desde sing-box 1.14.0, usa los <a href="/es-419/docs/configuration/shared/udp-nat/">campos de UDP NAT</a>
+para personalizar el comportamiento de asignación y filtrado.</p>
+<h4 id="stack">stack</h4>
+<aside data-type="error" data-title="Obsoleto en sing-box 1.15.0">
+<p><code>stack</code> está obsoleto y se eliminará en sing-box 1.17.0.
+Elimina la opción <code>stack</code> para usar la pila TCP/IP propia de sing-tun.
+Consulta <a href="/es-419/docs/migration/#migrate-tun-stack">Migración</a>.</p>
+</aside>
+<aside data-type="info" data-title="Cambios en sing-box 1.15.0">
+<p>Desde 1.15.0, sing-tun usa su propia pila TCP/IP, con mejoras sustanciales respecto a todas las implementaciones
+anteriores en rendimiento máximo, eficiencia energética y uso de memoria.</p>
+<p>⚠️ La <a href="/es-419/docs/installation/build-from-source/#build-tags">etiqueta de compilación</a> <code>with_gvisor</code> ya no se incluye de forma predeterminada;
+configurar <code>gvisor</code> o <code>mixed</code> sin ella genera un aviso de obsolescencia y se recurre a la pila TCP/IP propia de sing-tun.</p>
+</aside>
+<aside data-type="info" data-title="Cambios en sing-box 1.8.0">
+<p>🗑️ La pila LWIP heredada ha quedado obsoleta y se ha eliminado.</p>
+</aside>
+<p>Pila TCP/IP.</p>
+<table>
+<thead>
+<tr><th>Pila</th><th>Descripción</th></tr>
+</thead>
+<tbody>
+<tr><td><code>system</code></td><td>Realiza la traducción de L3 a L4 con la pila de red del sistema</td></tr>
+<tr><td><code>gvisor</code></td><td>Realiza la traducción de L3 a L4 con la pila de red virtual de <a href="https://github.com/google/gvisor">gVisor</a></td></tr>
+<tr><td><code>mixed</code></td><td>Combina la pila TCP <code>system</code> y la pila UDP <code>gvisor</code></td></tr>
+</tbody>
+</table>
+<h4 id="multi_queue">multi_queue</h4>
+<aside data-type="info" data-title="">
+<p>Solo compatible con Linux; requiere la pila TCP/IP propia de sing-tun.</p>
+</aside>
+<p>Habilita la compatibilidad con varias colas basada en <code>IFF_MULTI_QUEUE</code>, lo que permite que el rendimiento escale con el número de núcleos de CPU.</p>
+<h4 id="include_interface">include_interface</h4>
+<aside data-type="info" data-title="">
+<p>Las reglas de interfaz solo son compatibles con Linux y requieren auto_route.</p>
+</aside>
+<p>Limita las interfaces en el enrutamiento. Sin límite de forma predeterminada.</p>
+<p>Incompatible con <code>exclude_interface</code>.</p>
+<h4 id="exclude_interface">exclude_interface</h4>
+<aside data-type="warn" data-title="">
+<p>Cuando <code>strict_route</code> está habilitado, el tráfico de retorno a las interfaces excluidas no se excluye automáticamente, así que añádelas también (por ejemplo, <code>br-lan</code> y <code>pppoe-wan</code>).</p>
+</aside>
+<p>Excluye interfaces del enrutamiento.</p>
+<p>Incompatible con <code>include_interface</code>.</p>
+<h4 id="include_uid">include_uid</h4>
+<aside data-type="info" data-title="">
+<p>Las reglas de UID solo son compatibles con Linux y requieren auto_route.</p>
+</aside>
+<p>Limita los usuarios en el enrutamiento. Sin límite de forma predeterminada.</p>
+<h4 id="include_uid_range">include_uid_range</h4>
+<p>Limita los usuarios en el enrutamiento, por rangos.</p>
+<h4 id="exclude_uid">exclude_uid</h4>
+<p>Excluye usuarios del enrutamiento.</p>
+<h4 id="exclude_uid_range">exclude_uid_range</h4>
+<p>Excluye usuarios del enrutamiento, por rangos.</p>
+<h4 id="include_android_user">include_android_user</h4>
+<aside data-type="info" data-title="">
+<p>Las reglas de usuarios y paquetes de Android solo son compatibles con Android y requieren auto_route.</p>
+</aside>
+<p>Limita los usuarios de Android en el enrutamiento.</p>
+<table>
+<thead>
+<tr><th>Usuario habitual</th><th>ID</th></tr>
+</thead>
+<tbody>
+<tr><td>Principal</td><td>0</td></tr>
+<tr><td>Perfil de trabajo</td><td>10</td></tr>
+</tbody>
+</table>
+<h4 id="include_package">include_package</h4>
+<p>Limita los paquetes de Android en el enrutamiento.</p>
+<h4 id="exclude_package">exclude_package</h4>
+<p>Excluye paquetes de Android del enrutamiento.</p>
+<h4 id="include_mac_address">include_mac_address</h4>
+<aside data-type="info" data-title="Desde sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Solo compatible con Linux con <code>auto_route</code> y <code>auto_redirect</code> habilitados.</p>
+</aside>
+<p>Limita las direcciones MAC en el enrutamiento. Sin límite de forma predeterminada.</p>
+<p>Incompatible con <code>exclude_mac_address</code>.</p>
+<h4 id="exclude_mac_address">exclude_mac_address</h4>
+<aside data-type="info" data-title="Desde sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Solo compatible con Linux con <code>auto_route</code> y <code>auto_redirect</code> habilitados.</p>
+</aside>
+<p>Excluye direcciones MAC del enrutamiento.</p>
+<p>Incompatible con <code>include_mac_address</code>.</p>
+<h4 id="platform">platform</h4>
+<p>Ajustes específicos de la plataforma, proporcionados por las aplicaciones cliente.</p>
+<h4 id="platformhttp_proxy">platform.http_proxy</h4>
+<p>Ajustes del proxy HTTP del sistema.</p>
+<h4 id="platformhttp_proxyenabled">platform.http_proxy.enabled</h4>
+<p>Habilita el proxy HTTP del sistema.</p>
+<h4 id="platformhttp_proxyserver">platform.http_proxy.server</h4>
+<p><strong>Obligatorio</strong></p>
+<p>Dirección del servidor proxy HTTP.</p>
+<h4 id="platformhttp_proxyserver_port">platform.http_proxy.server_port</h4>
+<p><strong>Obligatorio</strong></p>
+<p>Puerto del servidor proxy HTTP.</p>
+<h4 id="platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</h4>
+<aside data-type="info" data-title="">
+<p>En las plataformas de Apple, los elementos de <code>bypass_domain</code> coinciden con <strong>sufijos</strong> de nombre de host.</p>
+</aside>
+<p>Nombres de host que omiten el proxy HTTP.</p>
+<h4 id="platformhttp_proxymatch_domain">platform.http_proxy.match_domain</h4>
+<aside data-type="info" data-title="">
+<p>Solo compatible con los clientes gráficos de las plataformas de Apple.</p>
+</aside>
+<p>Nombres de host que usan el proxy HTTP.</p>
+<h3 id="campos-de-udp-nat">Campos de UDP NAT</h3>
+<p>Consulta <a href="/es-419/docs/configuration/shared/udp-nat/">Campos de UDP NAT</a> para más detalles.</p>
+14:["$","$L23",null,{"lang":"es-419","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Tun","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Tun · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/es-419/docs/configuration/inbound/tun/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

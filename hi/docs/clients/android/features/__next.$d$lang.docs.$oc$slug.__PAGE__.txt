@@ -1,0 +1,122 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1bc0,<h4 id="ui-options">UI विकल्प</h4>
+<ul>
+<li>नोटिफ़िकेशन में रियलटाइम नेटवर्क स्पीड दिखाता है</li>
+</ul>
+<h4 id="service">सर्विस</h4>
+<p>SFA की मदद से आप ForegroundService या VpnService (जब TUN की ज़रूरत हो) के ज़रिए sing-box चला सकते हैं।</p>
+<h4 id="tun">TUN</h4>
+<p>SFA, Android VpnService के ज़रिए बिना विशेषाधिकार वाला TUN इंप्लीमेंटेशन देता है।</p>
+<table>
+<thead>
+<tr><th>TUN इनबाउंड विकल्प</th><th>उपलब्ध</th><th>टिप्पणी</th></tr>
+</thead>
+<tbody>
+<tr><td><code>interface_name</code></td><td>❌</td><td>Android द्वारा प्रबंधित</td></tr>
+<tr><td><code>address</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>mtu</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>auto_route</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>strict_route</code></td><td>❌</td><td>इंप्लीमेंट नहीं किया गया</td></tr>
+<tr><td><code>route_address</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>route_exclude_address</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>stack</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>include_interface</code></td><td>❌</td><td>अनुमति नहीं</td></tr>
+<tr><td><code>exclude_interface</code></td><td>❌</td><td>अनुमति नहीं</td></tr>
+<tr><td><code>include_uid</code></td><td>❌</td><td>अनुमति नहीं</td></tr>
+<tr><td><code>exclude_uid</code></td><td>❌</td><td>अनुमति नहीं</td></tr>
+<tr><td><code>include_android_user</code></td><td>❌</td><td>अनुमति नहीं</td></tr>
+<tr><td><code>include_package</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>exclude_package</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>platform</code></td><td>✅</td><td>/</td></tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr><th>रूट/DNS नियम विकल्प</th><th>उपलब्ध</th><th>टिप्पणी</th></tr>
+</thead>
+<tbody>
+<tr><td><code>process_name</code></td><td>❌</td><td>अनुमति नहीं</td></tr>
+<tr><td><code>process_path</code></td><td>❌</td><td>अनुमति नहीं</td></tr>
+<tr><td><code>process_path_regex</code></td><td>❌</td><td>अनुमति नहीं</td></tr>
+<tr><td><code>package_name</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>package_name_regex</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>user</code></td><td>❌</td><td>इसके बजाय <code>package_name</code> का इस्तेमाल करें</td></tr>
+<tr><td><code>user_id</code></td><td>❌</td><td>इसके बजाय <code>package_name</code> का इस्तेमाल करें</td></tr>
+<tr><td><code>wifi_ssid</code></td><td>✅</td><td>सटीक लोकेशन अनुमति ज़रूरी है</td></tr>
+<tr><td><code>wifi_bssid</code></td><td>✅</td><td>सटीक लोकेशन अनुमति ज़रूरी है</td></tr>
+</tbody>
+</table>
+<aside data-type="info" data-title="Google Play वर्शन">
+<p>Google Play, SFA को <code>QUERY_ALL_PACKAGES</code> अनुमति इस्तेमाल करने की इजाज़त नहीं देता,
+इसलिए प्रति-ऐप प्रॉक्सी और <code>package_name</code> नियमों के लिए Google Play वर्शन में Shizuku, Root या Xposed ज़रूरी है।</p>
+</aside>
+<aside data-type="info" data-title="सिस्टम DNS">
+<p>Android की स्टैंडर्ड सिस्टम DNS क्वेरी ऐप्स की ओर से <code>netd</code> भेजता है,
+इसलिए मूल ऐप DNS नियमों को नहीं दिखता; इसके बजाय <code>route.rules</code> में <code>package_name</code> कॉन्फ़िगर करें।</p>
+</aside>
+<h3 id="override">ओवरराइड</h3>
+<p>प्रोफ़ाइल कॉन्फ़िगरेशन आइटम को प्लेटफ़ॉर्म-विशिष्ट मानों से ओवरराइड करता है।</p>
+<h4 id="per-app-proxy">प्रति-ऐप प्रॉक्सी</h4>
+<p>SFA में आप ग्राफ़िकल इंटरफ़ेस में उन Android ऐप्स की सूची चुन सकते हैं जिन्हें प्रॉक्सी या बायपास करना है,
+ताकि <code>include_package</code> और <code>exclude_package</code> कॉन्फ़िगरेशन आइटम ओवरराइड हो सकें।</p>
+<p>खास तौर पर, सिलेक्टर “चीनी ऐप्स” स्कैनिंग फ़ीचर भी देता है, जिससे चीनी यूज़र्स को उन ऐप्स को बायपास करने का बेहतरीन
+अनुभव मिलता है जिन्हें प्रॉक्सी की ज़रूरत नहीं है। विशेष रूप से, dex क्लास पाथ और अन्य तरीकों से चीनी ऐप्लिकेशन या SDK की
+विशेषताएँ स्कैन की जाती हैं, जिससे लगभग कोई ऐप छूटता नहीं।</p>
+<aside data-type="warn" data-title="लॉकडाउन">
+<p>प्रति-ऐप प्रॉक्सी को सिस्टम के <em>हमेशा चालू रहने वाला वीपीएन</em> और <em>वीपीएन के बिना कनेक्शन ब्लॉक करें</em> (लॉकडाउन) के साथ इस्तेमाल नहीं किया जा सकता,
+क्योंकि Android, VPN से बाहर रखे गए ऐप्स का नेटवर्क एक्सेस ब्लॉक कर देता है।
+इसके बजाय, <code>route.rules</code> में <code>package_name</code> से ऐप्स को बायपास करें और उन्हें <code>direct</code> आउटबाउंड पर रूट करें।</p>
+</aside>
+<h3 id="chore">अन्य</h3>
+<ul>
+<li>वर्किंग डायरेक्टरी <code>/sdcard/Android/data/io.nekohasekai.sfa/files</code> (एक्सटर्नल फ़ाइल डायरेक्टरी) में है</li>
+<li>क्रैश लॉग <code>$working_directory/crash_reports</code> के तहत आर्काइव किए जाते हैं</li>
+</ul>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"hi","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"फ़ीचर","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"clients/android/features","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"hi","slug":["clients","android","features"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"hi","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"hi","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"फ़ीचर · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/hi/docs/clients/android/features/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

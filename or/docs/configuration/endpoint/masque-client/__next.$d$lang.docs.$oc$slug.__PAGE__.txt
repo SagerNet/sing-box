@@ -1,0 +1,153 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2599,<aside data-type="info" data-title="sing-box 1.15.0 ଠାରୁ"></aside>
+<p><code>masque-client</code> ଏଣ୍ଡପଏଣ୍ଟ ହେଉଛି ଏକ HTTP ଉପରେ IP ପ୍ରକ୍ସିଂ (<a href="https://datatracker.ietf.org/doc/html/rfc9484">RFC 9484</a>, CONNECT-IP) କ୍ଲାଏଣ୍ଟ।</p>
+<h2 id="ଗଠନ">ଗଠନ</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;masque-client&quot;,
+  &quot;tag&quot;: &quot;masque-client&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 443,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;protocol&quot;: &quot;connect-ip&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;version&quot;: 0,
+  &quot;disable_version_fallback&quot;: false,
+  &quot;http2_connect_mode&quot;: &quot;extended&quot;,
+  &quot;capsule_include_context_id&quot;: true,
+  &quot;tls&quot;: {},
+  &quot;address&quot;: [],
+  &quot;advertise_routes&quot;: [],
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1280,
+  &quot;on_demand&quot;: false,
+
+  ... // HTTP2 ଫିଲ୍ଡଗୁଡ଼ିକ / QUIC ଫିଲ୍ଡଗୁଡ଼ିକ
+  ... // UDP NAT ଫିଲ୍ଡଗୁଡ଼ିକ
+  ... // ଡାଏଲ୍ ଫିଲ୍ଡଗୁଡ଼ିକ
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>ବିଷୟବସ୍ତୁ କେବଳ ଗୋଟିଏ ଆଇଟମ୍ ଥିଲେ ଆପଣ JSON ଆରେ [] ଟ୍ୟାଗ୍ ଉପେକ୍ଷା କରିପାରିବେ</p>
+</aside>
+<h2 id="ଫିଲ୍ଡଗୁଡ଼ିକ">ଫିଲ୍ଡଗୁଡ଼ିକ</h2>
+<h3 id="server">server</h3>
+<p><strong>ଆବଶ୍ୟକ</strong></p>
+<p>ସର୍ଭର ଠିକଣା।</p>
+<h3 id="server_port">server_port</h3>
+<p><strong>ଆବଶ୍ୟକ</strong></p>
+<p>ସର୍ଭର ପୋର୍ଟ।</p>
+<h3 id="username">username</h3>
+<p>ମୌଳିକ ପ୍ରମାଣୀକରଣ ବ୍ୟବହାରକାରୀ ନାମ।</p>
+<h3 id="password">password</h3>
+<p>ମୌଳିକ ପ୍ରମାଣୀକରଣ ପାସୱାର୍ଡ।</p>
+<h3 id="protocol">protocol</h3>
+<p>HTTP/1.1 <code>Upgrade</code> ହେଡର୍ କିମ୍ବା HTTP/2 ଏବଂ HTTP/3 Extended CONNECT <code>:protocol</code> ସୁଡୋ-ହେଡର୍‌ରେ ପଠାଯାଉଥିବା ପ୍ରୋଟୋକଲ୍ ଟୋକେନ୍।</p>
+<p>ଡିଫଲ୍ଟ ଭାବରେ <code>connect-ip</code>।</p>
+<h3 id="path">path</h3>
+<p>IP ପ୍ରକ୍ସିଂ ସମ୍ବଳର URI ଟେମ୍ପଲେଟ୍ ପାଥ୍, ଏଥିରେ <code>target</code> ଏବଂ <code>ipproto</code> ଭେରିଏବଲ୍ ଥାଇପାରେ।</p>
+<p>ଡିଫଲ୍ଟ ଭାବରେ <code>/.well-known/masque/ip/{target}/{ipproto}/</code> ବ୍ୟବହୃତ ହୁଏ।</p>
+<h3 id="headers">headers</h3>
+<p>HTTP ଅନୁରୋଧର ଅତିରିକ୍ତ ହେଡର୍।</p>
+<h3 id="version">version</h3>
+<p>HTTP ସଂସ୍କରଣ।</p>
+<p>ଉପଲବ୍ଧ ମୂଲ୍ୟ: <code>1</code>, <code>2</code>, <code>3</code>।</p>
+<p>ଡିଫଲ୍ଟ ଭାବରେ <code>3</code> ବ୍ୟବହୃତ ହୁଏ।</p>
+<p><code>2</code> ହେଲେ, <a href="#quic-%E0%AC%AB%E0%AC%BF%E0%AC%B2%E0%AD%8D%E0%AC%A1%E0%AC%97%E0%AD%81%E0%AC%A1%E0%AC%BC%E0%AC%BF%E0%AC%95">QUIC ଫିଲ୍ଡଗୁଡ଼ିକ</a> ବଦଳରେ <a href="#http2-%E0%AC%AB%E0%AC%BF%E0%AC%B2%E0%AD%8D%E0%AC%A1%E0%AC%97%E0%AD%81%E0%AC%A1%E0%AC%BC%E0%AC%BF%E0%AC%95">HTTP2 ଫିଲ୍ଡଗୁଡ଼ିକ</a> ବ୍ୟବହୃତ ହୁଏ।</p>
+<h3 id="disable_version_fallback">disable_version_fallback</h3>
+<p>ନିମ୍ନ HTTP ସଂସ୍କରଣକୁ ସ୍ୱୟଂଚାଳିତ ଫଲବ୍ୟାକ୍ ଅକ୍ଷମ କରନ୍ତୁ।</p>
+<h3 id="http2_connect_mode">http2_connect_mode</h3>
+<p>HTTP/3 ରୁ ଫଲବ୍ୟାକ୍ ସମେତ HTTP/2 ପାଇଁ CONNECT ଅନୁରୋଧ ଫର୍ମାଟ୍ ଚୟନ କରେ।</p>
+<ul>
+<li><code>extended</code> (ଡିଫଲ୍ଟ) <a href="#protocol">protocol</a> ଏବଂ <a href="#path">path</a> ସହ Extended CONNECT ବ୍ୟବହାର କରେ।</li>
+<li><code>plain</code> ହୋଷ୍ଟ ଏବଂ ପୋର୍ଟକୁ ଏକ ନିୟମିତ CONNECT ଅନୁରୋଧ ପଠାଏ। ଏହା <code>:protocol</code>, <code>:scheme</code> ଏବଂ <code>:path</code> ଛାଡ଼ିଦିଏ ଏବଂ <code>Capsule-Protocol</code> ହେଡର୍ ଯୋଡ଼େ ନାହିଁ।
+ସର୍ଭର ଦ୍ୱାରା ଆବଶ୍ୟକ କୌଣସି ହେଡର୍ ପାଇଁ <a href="#headers">headers</a> ବ୍ୟବହାର କରନ୍ତୁ।</li>
+</ul>
+<h3 id="capsule_include_context_id">capsule_include_context_id</h3>
+<p>DATAGRAM କ୍ୟାପସୁଲ୍‌ରେ ପ୍ରତ୍ୟେକ IP ପ୍ୟାକେଟ୍ ପୂର୍ବରୁ Context ID 0 ଅନ୍ତର୍ଭୁକ୍ତ କରନ୍ତୁ। ଡିଫଲ୍ଟ ଭାବରେ ସକ୍ଷମ।</p>
+<p>DATAGRAM କ୍ୟାପସୁଲ୍‌ରେ ର' IP ପ୍ୟାକେଟ୍ ପଠାଉଥିବା ଏବଂ ଗ୍ରହଣ କରୁଥିବା ସର୍ଭରଗୁଡ଼ିକ ପାଇଁ ଏହି ବିକଳ୍ପ ଅକ୍ଷମ କରନ୍ତୁ।
+ନେଟିଭ୍ HTTP/3 ଡାଟାଗ୍ରାମ୍ ସର୍ବଦା Context ID ଅନ୍ତର୍ଭୁକ୍ତ କରେ।</p>
+<h3 id="tls">tls</h3>
+<p>TLS କନଫିଗରେସନ୍, <a href="/or/docs/configuration/shared/tls/#%E0%AC%86%E0%AC%89%E0%AC%9F%E0%AC%AC%E0%AC%BE%E0%AC%89%E0%AC%A3%E0%AD%8D%E0%AC%A1">TLS</a> ଦେଖନ୍ତୁ।</p>
+<p>HTTP/3 ପାଇଁ ଆବଶ୍ୟକ।</p>
+<h3 id="address">address</h3>
+<p>CIDR ନୋଟେସନ୍‌ରେ ଷ୍ଟାଟିକ୍ ସ୍ଥାନୀୟ ଟନେଲ୍ ଠିକଣା, ଉଦାହରଣ ସ୍ୱରୂପ <code>192.0.2.2/32</code> ଏବଂ <code>2001:db8::2/128</code>।</p>
+<p>ଖାଲି ଥିଲେ, କ୍ଲାଏଣ୍ଟ ସର୍ଭରରୁ ଠିକଣା ଅନୁରୋଧ କରେ।
+କନଫିଗର୍ ଥିଲେ, କ୍ଲାଏଣ୍ଟ ପ୍ରତ୍ୟେକ ସଂଯୋଗରେ ଏହି ଠିକଣାଗୁଡ଼ିକ ବ୍ୟବହାର କରେ ଏବଂ ସର୍ଭରରୁ ଠିକଣା ଆବଣ୍ଟନ ଉପେକ୍ଷା କରେ।
+କ୍ଲାଏଣ୍ଟ <a href="#advertise_routes">advertise_routes</a> ବ୍ୟତୀତ ଏହି ପ୍ରିଫିକ୍ସଗୁଡ଼ିକ ପାଇଁ ଉଦ୍ଦିଷ୍ଟ ପ୍ୟାକେଟ୍ ଗ୍ରହଣ କରେ।</p>
+<h3 id="advertise_routes">advertise_routes</h3>
+<p>ସର୍ଭରକୁ ବିଜ୍ଞାପିତ କରିବାକୁ ଥିବା IP ପ୍ରିଫିକ୍ସ ତାଲିକା।</p>
+<p>ସର୍ଭର ଏହି ପ୍ରିଫିକ୍ସଗୁଡ଼ିକ ପାଇଁ ଟ୍ରାଫିକ୍ ଏହି ଏଣ୍ଡପଏଣ୍ଟରେ ରୁଟ୍ କରିବ, ଯେଉଁଠାରେ ଏହା ଇନବାଉଣ୍ଡ ଟ୍ରାଫିକ୍ ଭାବରେ ପରିଚାଳିତ ହୁଏ।</p>
+<h3 id="system">system</h3>
+<p>ସିଷ୍ଟମ୍ ଇଣ୍ଟରଫେସ୍ ବ୍ୟବହାର କରନ୍ତୁ।</p>
+<p>ବିଶେଷାଧିକାର ଆବଶ୍ୟକ ଏବଂ ବିଦ୍ୟମାନ ସିଷ୍ଟମ୍ ଇଣ୍ଟରଫେସ୍ ସହ ବିରୋଧ କରିପାରିବ ନାହିଁ।</p>
+<p>ଅକ୍ଷମ ହେଲେ, sing-box ଆଭ୍ୟନ୍ତରୀଣ ନେଟୱର୍କ ଷ୍ଟାକ୍ ବ୍ୟବହାର କରେ।</p>
+<h3 id="name">name</h3>
+<p>ସିଷ୍ଟମ୍ ଇଣ୍ଟରଫେସ୍ ପାଇଁ କଷ୍ଟମ୍ ଇଣ୍ଟରଫେସ୍ ନାମ।</p>
+<p>ଡିଫଲ୍ଟ ଭାବରେ ଏକ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଉତ୍ପନ୍ନ <code>masque</code> ଇଣ୍ଟରଫେସ୍ ନାମ ବ୍ୟବହୃତ ହୁଏ।</p>
+<h3 id="mtu">mtu</h3>
+<p>ଟନେଲ୍ MTU।</p>
+<p>ଡିଫଲ୍ଟ ଭାବରେ <code>1280</code> ବ୍ୟବହୃତ ହେବ।</p>
+<h3 id="on_demand">on_demand</h3>
+<p>ଆବଶ୍ୟକ ହେଲେ ଏଣ୍ଡପଏଣ୍ଟ ବିଚ୍ଛିନ୍ନ ହେବାକୁ ଅନୁମତି ଦିଅନ୍ତୁ।</p>
+<h2 id="http2-ଫିଲ୍ଡଗୁଡ଼ିକ">HTTP2 ଫିଲ୍ଡଗୁଡ଼ିକ</h2>
+<p>ଯେତେବେଳେ <code>version</code> ହେଉଛି <code>2</code>।</p>
+<p>ବିବରଣୀ ପାଇଁ <a href="/or/docs/configuration/shared/http2/">HTTP2 ଫିଲ୍ଡଗୁଡ଼ିକ</a> ଦେଖନ୍ତୁ।</p>
+<h2 id="quic-ଫିଲ୍ଡଗୁଡ଼ିକ">QUIC ଫିଲ୍ଡଗୁଡ଼ିକ</h2>
+<p>ଯେତେବେଳେ <code>version</code> ହେଉଛି <code>3</code> (ଡିଫଲ୍ଟ)।</p>
+<p>ବିବରଣୀ ପାଇଁ <a href="/or/docs/configuration/shared/quic/">QUIC ଫିଲ୍ଡଗୁଡ଼ିକ</a> ଦେଖନ୍ତୁ।</p>
+<h2 id="udp-nat-ଫିଲ୍ଡଗୁଡ଼ିକ">UDP NAT ଫିଲ୍ଡଗୁଡ଼ିକ</h2>
+<p>ବିବରଣୀ ପାଇଁ <a href="/or/docs/configuration/shared/udp-nat/">UDP NAT ଫିଲ୍ଡଗୁଡ଼ିକ</a> ଦେଖନ୍ତୁ।</p>
+<h2 id="ଡାଏଲ୍-ଫିଲ୍ଡଗୁଡ଼ିକ">ଡାଏଲ୍ ଫିଲ୍ଡଗୁଡ଼ିକ</h2>
+<p>ବିବରଣୀ ପାଇଁ <a href="/or/docs/configuration/shared/dial/">ଡାଏଲ୍ ଫିଲ୍ଡଗୁଡ଼ିକ</a> ଦେଖନ୍ତୁ।</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"or","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"MASQUE କ୍ଲାଏଣ୍ଟ","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/masque-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"or","slug":["configuration","endpoint","masque-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"or","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"or","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"MASQUE କ୍ଲାଏଣ୍ଟ · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/or/docs/configuration/endpoint/masque-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

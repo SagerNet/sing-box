@@ -1,0 +1,174 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2902,<h2 id="1150">1.15.0</h2>
+<h4 id="tun-stack-option">TUN <code>stack</code> parinktis</h4>
+<p>TUN <code>stack</code> parinktis yra nebenaudotina ir bus pašalinta sing-box 1.17.0 versijoje.</p>
+<p>Nuo 1.15.0 sing-tun naudoja savo TCP/IP steką, pasižymintį reikšmingais patobulinimais, palyginti su visais ankstesniais
+sprendimais, didžiausio našumo, energijos vartojimo efektyvumo ir atminties naudojimo srityse.
+Pašalinkite <code>stack</code> parinktį, kad jį naudotumėte; žr. <a href="/lt/docs/migration/#migrate-tun-stack">Perkėlimas</a>.</p>
+<p><code>with_gvisor</code> <a href="/lt/docs/installation/build-from-source/#build-tags">kompiliavimo žymė</a> pagal numatytuosius nustatymus nebeįtraukiama;
+sukonfigūravus <code>gvisor</code> arba <code>mixed</code> be jos, parodomas įspėjimas apie nenaudotiną funkciją ir grįžtama prie paties sing-tun TCP/IP steko.</p>
+<h4 id="numeric-fallback_delay-in-route-rule-actions">Skaitinė <code>fallback_delay</code> maršrutizavimo taisyklių veiksmuose</h4>
+<p>Skaitinė <code>fallback_delay</code> maršrutizavimo taisyklių veiksmuose yra nebenaudotina;
+vietoj jos naudokite trukmės eilutę (pvz., <code>&quot;300ms&quot;</code>).</p>
+<p>Senasis formatas bus pašalintas sing-box 1.17.0 versijoje.</p>
+<h2 id="11410">1.14.10</h2>
+<h4 id="ccm-ir-ocm-paslaugos">CCM ir OCM paslaugos</h4>
+<p>CCM ir OCM paslaugos buvo pašalintos sing-box 1.14.10 versijoje.</p>
+<p>Toks naudojimas neturi jokios vertės; vietoj jo naudokite ADE. Abi paslaugos jau seniai negali tinkamai veikti ir kelia riziką.</p>
+<h2 id="1140">1.14.0</h2>
+<h4 id="legacy-download_detour-remote-rule-set-option">Senoji <code>download_detour</code> nuotolinio taisyklių rinkinio parinktis</h4>
+<p>Senoji <code>download_detour</code> nuotolinio taisyklių rinkinio parinktis yra nebenaudotina;
+vietoj jos naudokite <code>http_client</code>.</p>
+<p>Senasis laukas bus pašalintas sing-box 1.16.0 versijoje.</p>
+<h4 id="implicit-default-http-client">Numanomas numatytasis HTTP klientas</h4>
+<p>Numanomas numatytasis HTTP klientas, naudojantis numatytąjį išeinantįjį ryšį nuotoliniams taisyklių rinkiniams, yra nebenaudotinas.
+Aiškiai sukonfigūruokite <code>http_clients</code> ir <code>route.default_http_client</code>.</p>
+<p>Senoji elgsena bus pašalinta sing-box 1.16.0 versijoje.</p>
+<h4 id="inline-acme-options-in-tls">Įterptosios ACME parinktys TLS konfigūracijoje</h4>
+<p>Įterptosios ACME parinktys (<code>tls.acme</code>) yra nebenaudotinos
+ir gali būti pakeistos ACME sertifikatų teikėju;
+žr. <a href="/lt/docs/migration/#migrate-inline-acme-to-certificate-provider">Perkėlimas</a>.</p>
+<p>Senieji laukai bus pašalinti sing-box 1.16.0 versijoje.</p>
+<h4 id="legacy-strategy-dns-rule-action-option">Senoji <code>strategy</code> DNS taisyklės veiksmo parinktis</h4>
+<p>Senoji <code>strategy</code> DNS taisyklės veiksmo parinktis yra nebenaudotina.</p>
+<p>Senieji laukai bus pašalinti sing-box 1.16.0 versijoje.</p>
+<h4 id="legacy-rule_set_ip_cidr_accept_empty-dns-rule-item">Senasis <code>rule_set_ip_cidr_accept_empty</code> DNS taisyklės elementas</h4>
+<p>Senasis <code>rule_set_ip_cidr_accept_empty</code> DNS taisyklės elementas yra nebenaudotinas;
+žr. <a href="/lt/docs/migration/#migrate-address-filter-fields-to-response-matching">Perkėlimas</a>.</p>
+<p>Senieji laukai bus pašalinti sing-box 1.16.0 versijoje.</p>
+<h4 id="independent_cache-dns-option"><code>independent_cache</code> DNS parinktis</h4>
+<p><code>independent_cache</code> DNS parinktis yra nebenaudotina;
+žr. <a href="/lt/docs/migration/#migrate-independent-dns-cache">Perkėlimas</a>.</p>
+<p>Senieji laukai bus pašalinti sing-box 1.16.0 versijoje.</p>
+<h4 id="store_rdrc-cache-file-option"><code>store_rdrc</code> podėlio failo parinktis</h4>
+<p><code>store_rdrc</code> podėlio failo parinktis yra nebenaudotina;
+žr. <a href="/lt/docs/migration/#migrate-store_rdrc">Perkėlimas</a>.</p>
+<p>Senieji laukai bus pašalinti sing-box 1.16.0 versijoje.</p>
+<h4 id="legacy-address-filter-fields-in-dns-rules">Senieji adresų filtrų laukai DNS taisyklėse</h4>
+<p>Senieji adresų filtrų laukai (<code>ip_cidr</code>, <code>ip_is_private</code> be <code>match_response</code>)
+DNS taisyklėse yra nebenaudotini;
+žr. <a href="/lt/docs/migration/#migrate-address-filter-fields-to-response-matching">Perkėlimas</a>.</p>
+<p>Senoji elgsena bus pašalinta sing-box 1.16.0 versijoje.</p>
+<h2 id="1120">1.12.0</h2>
+<h4 id="legacy-dns-server-formats">Senieji DNS serverių formatai</h4>
+<p>DNS serveriai pertvarkyti;
+žr. <a href="/lt/docs/migration/#migrate-to-new-dns-server-formats">Perkėlimas</a>.</p>
+<p>Senieji formatai buvo pašalinti sing-box 1.14.0 versijoje.</p>
+<h4 id="outbound-dns-rule-item"><code>outbound</code> DNS taisyklės elementas</h4>
+<p>Senosios <code>outbound</code> DNS taisyklės yra nebenaudotinos
+ir gali būti pakeistos Dial laukais;
+žr. <a href="/lt/docs/migration/#migrate-outbound-dns-rule-items-to-domain-resolver">Perkėlimas</a>.</p>
+<h4 id="legacy-ech-fields">Senieji ECH laukai</h4>
+<p>sing-box 1.12.0 versijoje ECH palaikymas buvo perkeltas į standartinę biblioteką (stdlib),
+kuri nepalaiko PQ parašų schemų,
+todėl <code>pq_signature_schemes_enabled</code> tapo nebenaudotinas ir nebeveikia.</p>
+<p>Taip pat <code>dynamic_record_sizing_disabled</code> neturi nieko bendro su ECH,
+buvo pridėtas per klaidą, tapo nebenaudotinas ir nebeveikia.</p>
+<p>Šie laukai buvo pašalinti sing-box 1.13.0 versijoje.</p>
+<h2 id="1110">1.11.0</h2>
+<h4 id="legacy-special-outbounds">Senieji specialūs išeinantieji ryšiai</h4>
+<p>Senieji specialūs išeinantieji ryšiai (<code>block</code> / <code>dns</code>) yra nebenaudotini
+ir gali būti pakeisti taisyklių veiksmais;
+žr. <a href="/lt/docs/migration/#migrate-legacy-special-outbounds-to-rule-actions">Perkėlimas</a>.</p>
+<p>Senieji laukai buvo pašalinti sing-box 1.13.0 versijoje.</p>
+<h4 id="legacy-inbound-fields">Senieji įeinančiųjų ryšių laukai</h4>
+<p>Senieji įeinančiųjų ryšių laukai (<code>inbound.&lt;sniff/domain_strategy/...&gt;</code>) yra nebenaudotini
+ir gali būti pakeisti taisyklių veiksmais;
+žr. <a href="/lt/docs/migration/#migrate-legacy-inbound-fields-to-rule-actions">Perkėlimas</a>.</p>
+<p>Senieji laukai buvo pašalinti sing-box 1.13.0 versijoje.</p>
+<h4 id="destination-override-fields-in-direct-outbound">Paskirties perrašymo laukai direct išeinančiajame ryšyje</h4>
+<p>Paskirties perrašymo laukai (<code>override_address</code> / <code>override_port</code>) <code>direct</code> išeinančiajame ryšyje yra nebenaudotini
+ir gali būti pakeisti taisyklių veiksmais;
+žr. <a href="/lt/docs/migration/#migrate-destination-override-fields-to-route-options">Perkėlimas</a>.</p>
+<p>Senieji laukai buvo pašalinti sing-box 1.13.0 versijoje.</p>
+<h4 id="wireguard-outbound">WireGuard išeinantysis ryšys</h4>
+<p>WireGuard išeinantysis ryšys yra nebenaudotinas ir gali būti pakeistas galiniu tašku;
+žr. <a href="/lt/docs/migration/#migrate-wireguard-outbound-to-endpoint">Perkėlimas</a>.</p>
+<p>Senasis išeinantysis ryšys buvo pašalintas sing-box 1.13.0 versijoje.</p>
+<h4 id="gso-option-in-tun">GSO parinktis TUN sąsajoje</h4>
+<p>GSO nesuteikia pranašumų skaidraus tarpinio serverio scenarijuose, yra nebenaudotinas ir TUN sąsajoje nebeveikia.</p>
+<p>Senieji laukai buvo pašalinti sing-box 1.13.0 versijoje.</p>
+<h2 id="1100">1.10.0</h2>
+<h4 id="tun-address-fields-are-merged">Sujungti TUN adresų laukai</h4>
+<p><code>inet4_address</code> ir <code>inet6_address</code> sujungti į <code>address</code>,
+<code>inet4_route_address</code> ir <code>inet6_route_address</code> sujungti į <code>route_address</code>,
+<code>inet4_route_exclude_address</code> ir <code>inet6_route_exclude_address</code> sujungti į <code>route_exclude_address</code>.</p>
+<p>Senieji laukai buvo pašalinti sing-box 1.12.0 versijoje.</p>
+<h4 id="match-source-rule-items-are-renamed">Pervadinti šaltinio atitikimo taisyklių elementai</h4>
+<p><code>rule_set_ipcidr_match_source</code> maršrutizavimo ir DNS taisyklių elementai pervadinti į
+<code>rule_set_ip_cidr_match_source</code> ir buvo pašalinti sing-box 1.11.0 versijoje.</p>
+<h4 id="drop-support-for-go118-and-go119">Nutrauktas go1.18 ir go1.19 palaikymas</h4>
+<p>Dėl priežiūros sunkumų sing-box 1.10.0 kompiliavimui reikalinga bent Go 1.20.</p>
+<h2 id="180">1.8.0</h2>
+<h4 id="cache-file-and-related-features-in-clash-api">Podėlio failas ir susijusios funkcijos Clash API</h4>
+<p><code>cache_file</code> ir susijusios funkcijos Clash API perkeltos į atskiras <code>cache_file</code> parinktis;
+žr. <a href="/lt/docs/migration/#migrate-cache-file-from-clash-api-to-independent-options">Perkėlimas</a>.</p>
+<h4 id="geoip">GeoIP</h4>
+<p>GeoIP yra nebenaudotinas ir buvo pašalintas sing-box 1.12.0 versijoje.</p>
+<p>MaxMind GeoIP nacionalinė duomenų bazė, kaip IP klasifikavimo duomenų bazė,
+nėra visiškai tinkama srautui apeiti,
+o visi esami įgyvendinimai pasižymi dideliu atminties naudojimu ir sudėtingu valdymu.</p>
+<p>sing-box 1.8.0 pristatė <a href="/lt/docs/configuration/rule-set/">taisyklių rinkinį</a>, kuris gali visiškai pakeisti GeoIP;
+žr. <a href="/lt/docs/migration/#migrate-geoip-to-rule-sets">Perkėlimas</a>.</p>
+<h4 id="geosite">Geosite</h4>
+<p>Geosite yra nebenaudotinas ir buvo pašalintas sing-box 1.12.0 versijoje.</p>
+<p>Geosite – V2Ray prižiūrimas projektas <code>domain-list-community</code> kaip ankstyvas srauto apėjimo sprendimas –
+turi daugybę problemų, įskaitant priežiūros trūkumą, netikslias taisykles ir sudėtingą valdymą.</p>
+<p>sing-box 1.8.0 pristatė <a href="/lt/docs/configuration/rule-set/">taisyklių rinkinį</a>, kuris gali visiškai pakeisti Geosite;
+žr. <a href="/lt/docs/migration/#migrate-geosite-to-rule-sets">Perkėlimas</a>.</p>
+<h2 id="160">1.6.0</h2>
+<p>Šios funkcijos 1.5.0 versijoje buvo pažymėtos kaip nebenaudotinos, o 1.6.0 versijoje visiškai pašalintos.</p>
+<h4 id="shadowsocksr">ShadowsocksR</h4>
+<p>ShadowsocksR palaikymas niekada nebuvo įjungtas pagal numatytuosius nustatymus; kadangi dažniausiai nelegalioje industrijoje naudojama
+tarpinių serverių pardavimo panelė nustojo naudoti šį protokolą, toliau jo palaikyti nėra prasmės.</p>
+<h4 id="proxy-protocol">Proxy Protocol</h4>
+<p>Proxy Protocol buvo pridėtas per Pull Request, turi problemų, naudojamas tik HTTP tankintuvų, pvz., nginx, užnugaryje,
+yra invazinis ir beprasmis tarpinio serverio tikslams.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"lt","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Nebenaudotinų funkcijų sąrašas","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"deprecated","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"lt","slug":["deprecated"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"lt","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"lt","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Nebenaudotinų funkcijų sąrašas · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/lt/docs/deprecated/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

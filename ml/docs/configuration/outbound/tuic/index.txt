@@ -1,0 +1,115 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/outbound/tuic","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ml","slug":["configuration","outbound","tuic"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ml","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ml","docs","configuration","outbound","tuic",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ml","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T177b,<h3 id="structure">ഘടന</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;tuic&quot;,
+  &quot;tag&quot;: &quot;tuic-out&quot;,
+  
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1080,
+  &quot;uuid&quot;: &quot;2DD61D93-75D8-4DA4-AC0E-6AECE7EAC365&quot;,
+  &quot;password&quot;: &quot;hello&quot;,
+  &quot;congestion_control&quot;: &quot;cubic&quot;,
+  &quot;udp_relay_mode&quot;: &quot;native&quot;,
+  &quot;udp_over_stream&quot;: false,
+  &quot;zero_rtt_handshake&quot;: false,
+  &quot;heartbeat&quot;: &quot;10s&quot;,
+  &quot;network&quot;: &quot;tcp&quot;,
+  &quot;tls&quot;: {},
+
+  ... // QUIC ഫീൽഡുകൾ
+
+  ... // ഡയൽ ഫീൽഡുകൾ
+}
+</code></pre>
+<h3 id="fields">ഫീൽഡുകൾ</h3>
+<h4 id="server">server</h4>
+<p><strong>ആവശ്യമാണ്</strong></p>
+<p>സെർവർ വിലാസം.</p>
+<h4 id="server_port">server_port</h4>
+<p><strong>ആവശ്യമാണ്</strong></p>
+<p>സെർവർ പോർട്ട്.</p>
+<h4 id="uuid">uuid</h4>
+<p><strong>ആവശ്യമാണ്</strong></p>
+<p>TUIC ഉപയോക്തൃ uuid.</p>
+<h4 id="password">password</h4>
+<p>TUIC ഉപയോക്തൃ പാസ്‌വേഡ്.</p>
+<h4 id="congestion_control">congestion_control</h4>
+<p>QUIC കൺജഷൻ കൺട്രോൾ അൽഗോരിതം.</p>
+<p>ഇവയിലൊന്ന്: <code>cubic</code>, <code>new_reno</code>, <code>bbr</code></p>
+<p>ഡിഫോൾട്ടായി <code>cubic</code> ഉപയോഗിക്കുന്നു.</p>
+<h4 id="udp_relay_mode">udp_relay_mode</h4>
+<p>UDP പാക്കറ്റ് റിലേ മോഡ്.</p>
+<table>
+<thead>
+<tr><th align="left">മോഡ്</th><th align="left">വിവരണം</th></tr>
+</thead>
+<tbody>
+<tr><td align="left">native</td><td align="left">നേറ്റീവ് UDP സവിശേഷതകൾ</td></tr>
+<tr><td align="left">quic</td><td align="left">QUIC സ്ട്രീമുകൾ ഉപയോഗിച്ചുള്ള നഷ്ടരഹിത UDP റിലേ, അധിക ഓവർഹെഡ് ഉണ്ടാകുന്നു</td></tr>
+</tbody>
+</table>
+<p>ഡിഫോൾട്ടായി <code>native</code> ഉപയോഗിക്കുന്നു.</p>
+<p><code>udp_over_stream</code>-മായി വൈരുദ്ധ്യമുണ്ട്.</p>
+<h4 id="udp_over_stream">udp_over_stream</h4>
+<p>TUIC നൽകാത്ത QUIC സ്ട്രീം അധിഷ്ഠിത UDP റിലേ മോഡ് നൽകുന്നതിനായി രൂപകൽപ്പന ചെയ്ത <a href="/ml/docs/configuration/shared/udp-over-tcp/">UDP over TCP പ്രോട്ടോക്കോളിന്റെ</a> TUIC പോർട്ടാണിത്. ഇതൊരു ആഡ്-ഓൺ പ്രോട്ടോക്കോൾ ആയതിനാൽ, നിങ്ങൾ sing-box അല്ലെങ്കിൽ ഈ പ്രോട്ടോക്കോളുമായി പൊരുത്തപ്പെടുന്ന മറ്റൊരു പ്രോഗ്രാം സെർവറായി ഉപയോഗിക്കേണ്ടതുണ്ട്.</p>
+<p>ശരിയായ ഒരു UDP പ്രോക്സി സാഹചര്യത്തിൽ ഈ മോഡിന് ഗുണകരമായ ഫലമൊന്നുമില്ല, സ്ട്രീമിംഗ് UDP ട്രാഫിക് (അടിസ്ഥാനപരമായി QUIC സ്ട്രീമുകൾ) റിലേ ചെയ്യാൻ മാത്രമേ ഇത് ഉപയോഗിക്കാവൂ.</p>
+<p><code>udp_relay_mode</code>-മായി വൈരുദ്ധ്യമുണ്ട്.</p>
+<h4 id="zero_rtt_handshake">zero_rtt_handshake</h4>
+<p>ക്ലയന്റ് ഭാഗത്ത് 0-RTT QUIC കണക്ഷൻ ഹാൻഡ്‌ഷെയ്ക്ക് പ്രവർത്തനക്ഷമമാക്കുക<br />
+പ്രോട്ടോക്കോൾ പൂർണ്ണമായും മൾട്ടിപ്ലക്സ് ആയതിനാൽ ഇത് പ്രകടനത്തെ വലിയതോതിൽ ബാധിക്കുന്നില്ല</p>
+<aside data-type="warn" data-title="">
+<p>റീപ്ലേ ആക്രമണങ്ങൾക്ക് സാധ്യതയുള്ളതിനാൽ ഇത് പ്രവർത്തനരഹിതമാക്കാൻ ശക്തമായി ശുപാർശ ചെയ്യുന്നു.
+<a href="https://blog.cloudflare.com/even-faster-connection-establishment-with-quic-0-rtt-resumption/#attack-of-the-clones">Attack of the clones</a> കാണുക</p>
+</aside>
+<h4 id="heartbeat">heartbeat</h4>
+<p>കണക്ഷൻ സജീവമായി നിലനിർത്താൻ ഹാർട്ട്ബീറ്റ് പാക്കറ്റുകൾ അയയ്ക്കുന്നതിനുള്ള ഇടവേള.</p>
+<p>ഡിഫോൾട്ടായി <code>10s</code> ഉപയോഗിക്കുന്നു.</p>
+<h4 id="network">network</h4>
+<p>പ്രവർത്തനക്ഷമമാക്കിയ നെറ്റ്‌വർക്ക്.</p>
+<p><code>tcp</code>, <code>udp</code> എന്നിവയിലൊന്ന്.</p>
+<p>ഡിഫോൾട്ടായി രണ്ടും പ്രവർത്തനക്ഷമമാണ്.</p>
+<h4 id="tls">tls</h4>
+<p><strong>ആവശ്യമാണ്</strong></p>
+<p>TLS കോൺഫിഗറേഷൻ, <a href="/ml/docs/configuration/shared/tls/#outbound">TLS</a> കാണുക.</p>
+<h3 id="quic-fields">QUIC ഫീൽഡുകൾ</h3>
+<p>വിശദാംശങ്ങൾക്ക് <a href="/ml/docs/configuration/shared/quic/">QUIC ഫീൽഡുകൾ</a> കാണുക.</p>
+<h3 id="dial-fields">ഡയൽ ഫീൽഡുകൾ</h3>
+<p>വിശദാംശങ്ങൾക്ക് <a href="/ml/docs/configuration/shared/dial/">ഡയൽ ഫീൽഡുകൾ</a> കാണുക.</p>
+14:["$","$L23",null,{"lang":"ml","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"TUIC","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"TUIC · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ml/docs/configuration/outbound/tuic/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

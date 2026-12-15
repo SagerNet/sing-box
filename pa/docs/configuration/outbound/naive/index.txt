@@ -1,0 +1,133 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/outbound/naive","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"pa","slug":["configuration","outbound","naive"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"pa","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","pa","docs","configuration","outbound","naive",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"pa","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T1da9,<h3 id="structure">ਢਾਂਚਾ</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;naive&quot;,
+  &quot;tag&quot;: &quot;naive-out&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 443,
+  &quot;username&quot;: &quot;sekai&quot;,
+  &quot;password&quot;: &quot;password&quot;,
+  &quot;insecure_concurrency&quot;: 0,
+  &quot;extra_headers&quot;: {},
+  &quot;stream_receive_window&quot;: &quot;&quot;,
+  &quot;udp_over_tcp&quot;: false | {},
+  &quot;quic&quot;: false,
+  &quot;quic_congestion_control&quot;: &quot;&quot;,
+  &quot;quic_session_receive_window&quot;: &quot;&quot;,
+  &quot;tls&quot;: {},
+
+  ... // ਡਾਇਲ ਫ਼ੀਲਡ
+}
+</code></pre>
+<aside data-type="warn" data-title="ਪਲੇਟਫ਼ਾਰਮ ਸਮਰਥਨ">
+<p>NaiveProxy ਆਊਟਬਾਊਂਡ ਸਿਰਫ਼ Apple ਪਲੇਟਫ਼ਾਰਮਾਂ, Android, Windows ਅਤੇ ਕੁਝ Linux ਬਿਲਡਾਂ 'ਤੇ ਉਪਲਬਧ ਹੈ।</p>
+<p><strong>ਅਧਿਕਾਰਤ ਰੀਲੀਜ਼ ਬਿਲਡ ਵੇਰੀਐਂਟ:</strong></p>
+<table>
+<thead>
+<tr><th>ਬਿਲਡ ਵੇਰੀਐਂਟ</th><th>ਪਲੇਟਫ਼ਾਰਮ</th><th>ਵੇਰਵਾ</th></tr>
+</thead>
+<tbody>
+<tr><td>(ਕੋਈ ਸਫ਼ਿਕਸ ਨਹੀਂ)</td><td>Linux amd64/arm64</td><td>purego ਬਿਲਡ, <code>libcronet.so</code> ਸ਼ਾਮਲ</td></tr>
+<tr><td><code>-glibc</code></td><td>Linux 386/amd64/arm/arm64/mipsle/mips64le/riscv64/loong64</td><td>CGO ਬਿਲਡ, glibc ਨਾਲ ਡਾਇਨਾਮਿਕ ਤੌਰ 'ਤੇ ਲਿੰਕ, glibc &gt;= 2.31 (loong64: &gt;= 2.36) ਲੋੜੀਂਦਾ</td></tr>
+<tr><td><code>-musl</code></td><td>Linux 386/amd64/arm/arm64/mipsle/riscv64/loong64</td><td>CGO ਬਿਲਡ, musl ਨਾਲ ਸਥਿਰ ਤੌਰ 'ਤੇ ਲਿੰਕ</td></tr>
+<tr><td>(ਕੋਈ ਸਫ਼ਿਕਸ ਨਹੀਂ)</td><td>Windows amd64/arm64</td><td>purego ਬਿਲਡ, <code>libcronet.dll</code> ਸ਼ਾਮਲ</td></tr>
+</tbody>
+</table>
+<p>Linux ਲਈ, ਆਪਣੀ ਡਿਸਟ੍ਰੀਬਿਊਸ਼ਨ ਦੀ libc ਕਿਸਮ ਦੇ ਆਧਾਰ 'ਤੇ glibc ਜਾਂ musl ਵੇਰੀਐਂਟ ਚੁਣੋ।</p>
+<p><strong>ਰਨਟਾਈਮ ਲੋੜਾਂ:</strong></p>
+<ul>
+<li><strong>Linux purego</strong>: <code>libcronet.so</code> sing-box ਬਾਈਨਰੀ ਵਾਲੀ ਡਾਇਰੈਕਟਰੀ ਵਿੱਚ ਜਾਂ ਸਿਸਟਮ ਲਾਇਬ੍ਰੇਰੀ ਪਾਥ ਵਿੱਚ ਹੋਣਾ ਲਾਜ਼ਮੀ ਹੈ</li>
+<li><strong>Windows</strong>: <code>libcronet.dll</code> <code>sing-box.exe</code> ਵਾਲੀ ਡਾਇਰੈਕਟਰੀ ਵਿੱਚ ਜਾਂ <code>PATH</code> ਵਿੱਚ ਸੂਚੀਬੱਧ ਡਾਇਰੈਕਟਰੀ ਵਿੱਚ ਹੋਣਾ ਲਾਜ਼ਮੀ ਹੈ</li>
+</ul>
+<p>ਖ਼ੁਦ-ਬਿਲਡ ਕੀਤੀਆਂ ਬਾਈਨਰੀਆਂ ਲਈ, <a href="/pa/docs/installation/build-from-source/#with_naive_outbound">ਸਰੋਤ ਤੋਂ ਬਿਲਡ ਕਰੋ</a> ਦੇਖੋ।</p>
+</aside>
+<h3 id="fields">ਫ਼ੀਲਡ</h3>
+<h4 id="server">server</h4>
+<p><strong>ਲੋੜੀਂਦਾ</strong></p>
+<p>ਸਰਵਰ ਦਾ ਪਤਾ।</p>
+<h4 id="server_port">server_port</h4>
+<p><strong>ਲੋੜੀਂਦਾ</strong></p>
+<p>ਸਰਵਰ ਦਾ ਪੋਰਟ।</p>
+<h4 id="username">username</h4>
+<p>ਪ੍ਰਮਾਣੀਕਰਨ ਵਰਤੋਂਕਾਰ ਨਾਮ।</p>
+<h4 id="password">password</h4>
+<p>ਪ੍ਰਮਾਣੀਕਰਨ ਪਾਸਵਰਡ।</p>
+<h4 id="insecure_concurrency">insecure_concurrency</h4>
+<p>ਸਮਕਾਲੀ ਟਨਲ ਕਨੈਕਸ਼ਨਾਂ ਦੀ ਗਿਣਤੀ। ਕਈ ਕਨੈਕਸ਼ਨ ਟਰੈਫ਼ਿਕ ਵਿਸ਼ਲੇਸ਼ਣ ਰਾਹੀਂ ਟਨਲਿੰਗ ਦਾ ਪਤਾ ਲਗਾਉਣਾ ਸੌਖਾ ਬਣਾ ਦਿੰਦੇ ਹਨ, ਜੋ ਟਰੈਫ਼ਿਕ ਵਿਸ਼ਲੇਸ਼ਣ ਦਾ ਵਿਰੋਧ ਕਰਨ ਦੇ NaiveProxy ਦੇ ਡਿਜ਼ਾਈਨ ਦੇ ਉਦੇਸ਼ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਂਦਾ ਹੈ।</p>
+<h4 id="extra_headers">extra_headers</h4>
+<p>HTTP ਬੇਨਤੀਆਂ ਵਿੱਚ ਭੇਜਣ ਲਈ ਵਾਧੂ ਹੈਡਰ।</p>
+<h4 id="stream_receive_window">stream_receive_window</h4>
+<p>ਫ਼ਲੋ ਕੰਟਰੋਲ ਵਿੰਡੋ।</p>
+<p>ਜਦੋਂ <code>quic</code> ਸਮਰੱਥ ਹੋਵੇ, ਤਾਂ ਇਹ ਸ਼ੁਰੂਆਤੀ QUIC ਸਟ੍ਰੀਮ ਪ੍ਰਾਪਤੀ ਵਿੰਡੋ ਸੈੱਟ ਕਰਦਾ ਹੈ ਅਤੇ ਡਿਫ਼ੌਲਟ ਤੌਰ 'ਤੇ <code>6 MB</code> ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।</p>
+<p>ਨਹੀਂ ਤਾਂ, ਇਹ HTTP/2 ਸੈਸ਼ਨ ਪ੍ਰਾਪਤੀ ਵਿੰਡੋ ਸੈੱਟ ਕਰਦਾ ਹੈ, ਸਟ੍ਰੀਮ ਪ੍ਰਾਪਤੀ ਵਿੰਡੋ ਇਸ ਦੇ ਅੱਧੇ 'ਤੇ ਸੈੱਟ ਹੁੰਦੀ ਹੈ, ਅਤੇ iOS 'ਤੇ ਡਿਫ਼ੌਲਟ ਤੌਰ 'ਤੇ <code>4 MB</code> ਅਤੇ ਹੋਰ ਪਲੇਟਫ਼ਾਰਮਾਂ 'ਤੇ <code>128 MB</code> ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।</p>
+<h4 id="udp_over_tcp">udp_over_tcp</h4>
+<p>UDP over TCP ਪ੍ਰੋਟੋਕੋਲ ਸੈਟਿੰਗਾਂ।</p>
+<p>ਵੇਰਵਿਆਂ ਲਈ <a href="/pa/docs/configuration/shared/udp-over-tcp/">UDP Over TCP</a> ਦੇਖੋ।</p>
+<h4 id="quic">quic</h4>
+<p>HTTP/2 ਦੀ ਬਜਾਏ QUIC ਵਰਤੋ।</p>
+<h4 id="quic_congestion_control">quic_congestion_control</h4>
+<p>QUIC ਭੀੜ ਨਿਯੰਤਰਣ ਐਲਗੋਰਿਦਮ।</p>
+<table>
+<thead>
+<tr><th>ਐਲਗੋਰਿਦਮ</th><th>ਵੇਰਵਾ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>bbr</code></td><td>BBR</td></tr>
+<tr><td><code>bbr2</code></td><td>BBRv2</td></tr>
+<tr><td><code>cubic</code></td><td>CUBIC</td></tr>
+<tr><td><code>reno</code></td><td>New Reno</td></tr>
+</tbody>
+</table>
+<p>ਡਿਫ਼ੌਲਟ ਤੌਰ 'ਤੇ <code>cubic</code> ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ (Chromium ਦਾ ਡਿਫ਼ੌਲਟ, ਜਿਸ 'ਤੇ NaiveProxy ਆਧਾਰਿਤ ਹੈ)।</p>
+<h4 id="quic_session_receive_window">quic_session_receive_window</h4>
+<aside data-type="info" data-title="">
+<p>ਸਿਰਫ਼ ਉਦੋਂ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ ਜਦੋਂ <code>quic</code> ਸਮਰੱਥ ਹੋਵੇ।</p>
+</aside>
+<p>ਸ਼ੁਰੂਆਤੀ QUIC ਸੈਸ਼ਨ ਪ੍ਰਾਪਤੀ ਵਿੰਡੋ।</p>
+<p>ਡਿਫ਼ੌਲਟ ਤੌਰ 'ਤੇ <code>15 MB</code> ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।</p>
+<h4 id="tls">tls</h4>
+<p><strong>ਲੋੜੀਂਦਾ</strong></p>
+<p>TLS ਸੰਰਚਨਾ, <a href="/pa/docs/configuration/shared/tls/#outbound">TLS</a> ਦੇਖੋ।</p>
+<p>ਸਿਰਫ਼ <code>server_name</code>, <code>certificate</code>, <code>certificate_path</code> ਅਤੇ <code>ech</code> ਸਮਰਥਿਤ ਹਨ।</p>
+<p>ਸਵੈ-ਹਸਤਾਖਰਿਤ ਸਰਟੀਫ਼ਿਕੇਟ ਟਰੈਫ਼ਿਕ ਵਿਵਹਾਰ ਨੂੰ ਕਾਫ਼ੀ ਬਦਲ ਦਿੰਦੇ ਹਨ, ਜੋ ਟਰੈਫ਼ਿਕ ਵਿਸ਼ਲੇਸ਼ਣ ਦਾ ਵਿਰੋਧ ਕਰਨ ਦੇ NaiveProxy ਦੇ ਡਿਜ਼ਾਈਨ ਦੇ ਉਦੇਸ਼ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਂਦਾ ਹੈ, ਅਤੇ ਉਤਪਾਦਨ ਵਿੱਚ ਨਹੀਂ ਵਰਤੇ ਜਾਣੇ ਚਾਹੀਦੇ।</p>
+<h3 id="dial-fields">ਡਾਇਲ ਫ਼ੀਲਡ</h3>
+<p>ਵੇਰਵਿਆਂ ਲਈ <a href="/pa/docs/configuration/shared/dial/">ਡਾਇਲ ਫ਼ੀਲਡ</a> ਦੇਖੋ।</p>
+14:["$","$L23",null,{"lang":"pa","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Naive","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Naive · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/pa/docs/configuration/outbound/naive/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

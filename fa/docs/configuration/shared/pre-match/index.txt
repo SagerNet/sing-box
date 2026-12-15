@@ -1,0 +1,92 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/pre-match","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"fa","slug":["configuration","shared","pre-match"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"fa","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","fa","docs","configuration","shared","pre-match",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"fa","dir":"rtl","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T11c1,<aside data-type="info" data-title="تغییرات در sing-box 1.14.0">
+<ul>
+<li>⚠️ <a href="#route">route</a></li>
+<li>➕ <a href="#sniff">sniff</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="تغییرات در sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+</ul>
+</aside>
+<p>پیش‌تطبیق (Pre-match) تطبیق قواعدی است که پیش از برقراری اتصال اجرا می‌شود.</p>
+<h3 id="how-it-works">نحوهٔ عملکرد</h3>
+<p>هنگامی که یک ورودی لایهٔ ۳ (TUN، WireGuard یا Tailscale) درخواست اتصالی دریافت می‌کند، اتصال هنوز برقرار نشده است:
+برای اتصال‌های TCP هیچ دادهٔ اتصالی در دسترس نیست، در حالی که برای اتصال‌های UDP فقط نخستین بسته در دسترس است.
+در این مرحله، sing-box قواعد مسیریابی را در حالت پیش‌تطبیق (pre-match) اجرا می‌کند.</p>
+<p>هنگامی که قاعده‌ای با عملی مطابقت داشته باشد که به دادهٔ اتصال بیشتری از آنچه در دسترس است نیاز دارد، پیش‌تطبیق در همان قاعده متوقف می‌شود.</p>
+<h3 id="supported-actions">عمل‌های پشتیبانی‌شده</h3>
+<h4 id="reject">reject</h4>
+<p>رد کردن با TCP RST / ICMP unreachable.</p>
+<p>برای جزئیات، <a href="/fa/docs/configuration/route/rule_action/#reject">reject</a> را ببینید.</p>
+<h4 id="route">route</h4>
+<aside data-type="info" data-title="تغییرات در sing-box 1.14.0">
+<p>از sing-box 1.14.0، اتصال‌های TCP و UDP نیز می‌توانند در لایهٔ ۳ (L3) فوروارد شوند؛
+پیش‌تر فقط اتصال‌های ICMP پشتیبانی می‌شدند.</p>
+</aside>
+<p>فوروارد مستقیم اتصال‌ها در لایهٔ ۳ (L3) به خروجی مشخص‌شده،
+بدون عبور از تبدیل L3 به L4.</p>
+<p>مقصدهای پشتیبانی‌شده:</p>
+<ul>
+<li>اتصال‌های ICMP: خروجی‌های Direct و Bridge، و endpointهای WireGuard / Tailscale.</li>
+<li>اتصال‌های TCP و UDP: خروجی‌های Bridge، و endpointهای WireGuard / Tailscale.</li>
+</ul>
+<p>فورواردینگ L3 همچنین هنگامی اعمال می‌شود که هیچ قاعده‌ای تطابق نداشته باشد و خروجی پیش‌فرض یک مقصد پشتیبانی‌شده باشد؛
+برای گروه‌های خروجی، از خروجی انتخاب‌شدهٔ فعلی استفاده می‌شود.</p>
+<p>مقصدهای FakeIP نیازمند اجرای عمل <code>resolve</code> در پیش‌تطبیق هستند،
+در غیر این صورت اتصال‌ها رد می‌شوند.</p>
+<p>برای جزئیات، <a href="/fa/docs/configuration/route/rule_action/#route">route</a> را ببینید.</p>
+<h4 id="sniff">sniff</h4>
+<aside data-type="info" data-title="از sing-box 1.14.0"></aside>
+<p>برای اتصال‌های UDP، شنود (sniffing) روی نخستین بسته اجرا می‌شود و تطبیق قواعد با فرادادهٔ کشف‌شده ادامه می‌یابد.</p>
+<p>هنگامی که snifferها به دادهٔ بیشتری نیاز داشته باشند (مانند یک QUIC Client Hello تکه‌تکه‌شده)، پیش‌تطبیق در همان قاعده متوقف می‌شود.</p>
+<p>برای اتصال‌های TCP، پیش‌تطبیق همیشه در همان قاعده متوقف می‌شود.</p>
+<p>برای جزئیات، <a href="/fa/docs/configuration/route/rule_action/#sniff">sniff</a> را ببینید.</p>
+<h4 id="bypass">bypass</h4>
+<aside data-type="info" data-title="">
+<p>فقط در Linux با <code>auto_redirect</code> فعال پشتیبانی می‌شود.</p>
+</aside>
+<p>دور زدن sing-box و اتصال مستقیم در سطح هسته (kernel).</p>
+<p>اگر <code>outbound</code> مشخص نشده باشد، این قاعده فقط در پیش‌تطبیق ناشی از auto redirect تطبیق پیدا می‌کند
+و در سایر زمینه‌ها نادیده گرفته می‌شود.</p>
+<p>در سایر زمینه‌ها، bypass همراه با <code>outbound</code> مانند عمل <code>route</code> رفتار می‌کند.</p>
+<p>برای جزئیات، <a href="/fa/docs/configuration/route/rule_action/#bypass">bypass</a> را ببینید.</p>
+14:["$","$L23",null,{"lang":"fa","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"پیش‌تطبیق (Pre-match)","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"پیش‌تطبیق (Pre-match) · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/fa/docs/configuration/shared/pre-match/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

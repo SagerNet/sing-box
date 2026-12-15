@@ -1,0 +1,218 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T24e5,<aside data-type="info" data-title="Változások a sing-box 1.14.0 verziójában">
+<ul>
+<li>➕ <a href="#hop_interval_max">hop_interval_max</a></li>
+<li>➕ <a href="#bbr_profile">bbr_profile</a></li>
+<li>➕ <a href="#disable_chrome_parrot">disable_chrome_parrot</a></li>
+<li>➕ <a href="#realm">realm</a></li>
+<li>⚠️ <a href="#obfstype">obfs</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Változások a sing-box 1.11.0 verziójában">
+<ul>
+<li>➕ <a href="#server_ports">server_ports</a></li>
+<li>➕ <a href="#hop_interval">hop_interval</a></li>
+</ul>
+</aside>
+<h3 id="structure">Szerkezet</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;hysteria2&quot;,
+  &quot;tag&quot;: &quot;hy2-out&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1080,
+  &quot;server_ports&quot;: [
+    &quot;2080:3000&quot;
+  ],
+  &quot;hop_interval&quot;: &quot;&quot;,
+  &quot;hop_interval_max&quot;: &quot;&quot;,
+  &quot;up_mbps&quot;: 100,
+  &quot;down_mbps&quot;: 100,
+  &quot;obfs&quot;: {
+    &quot;type&quot;: &quot;salamander&quot;,
+    &quot;password&quot;: &quot;cry_me_a_r1ver&quot;
+  },
+  &quot;password&quot;: &quot;goofy_ahh_password&quot;,
+  &quot;network&quot;: &quot;tcp&quot;,
+  &quot;tls&quot;: {},
+
+  ... // QUIC-mezők
+
+  &quot;bbr_profile&quot;: &quot;&quot;,
+  &quot;brutal_debug&quot;: false,
+  &quot;disable_chrome_parrot&quot;: false,
+  &quot;realm&quot;: {
+    &quot;server_url&quot;: &quot;https://realm.example.com&quot;,
+    &quot;token&quot;: &quot;&quot;,
+    &quot;realm_id&quot;: &quot;&quot;,
+    &quot;stun_servers&quot;: [],
+    &quot;ip_version&quot;: 0,
+    &quot;port_mapping&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;timeout&quot;: &quot;&quot;,
+      &quot;lifetime&quot;: &quot;&quot;
+    },
+    &quot;http_client&quot;: {}
+  },
+
+  ... // Dial-mezők
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>A JSON-tömb [] jelölése elhagyható, ha a tartalom csak egyetlen elemből áll.</p>
+</aside>
+<aside data-type="warn" data-title="Eltérés a hivatalos Hysteria2-től">
+<p>A hivatalos Hysteria2 támogat egy <strong>userpass</strong> nevű hitelesítési módszert,
+amely lényegében a <code>&lt;username&gt;:&lt;password&gt;</code> kombinációt használja tényleges jelszóként,
+míg a sing-box nem biztosítja ezt az álnevet.
+Ha a sing-boxot a hivatalos programmal kívánja használni,
+vegye figyelembe, hogy ezt a kombinációt kell megadnia jelszóként.</p>
+</aside>
+<h3 id="fields">Mezők</h3>
+<h4 id="server">server</h4>
+<p><strong>Kötelező</strong></p>
+<p>A szerver címe.</p>
+<p>Ütközik a <code>realm</code> mezővel.</p>
+<h4 id="server_port">server_port</h4>
+<p><strong>Kötelező</strong></p>
+<p>A szerver portja.</p>
+<p>Figyelmen kívül marad, ha a <code>server_ports</code> be van állítva.</p>
+<p>Ütközik a <code>realm</code> mezővel.</p>
+<h4 id="server_ports">server_ports</h4>
+<p>Szerver porttartomány-lista.</p>
+<p>Ütközik a <code>server_port</code> és a <code>realm</code> mezőkkel.</p>
+<h4 id="hop_interval">hop_interval</h4>
+<p>Portváltási (port hopping) időköz.</p>
+<p>Alapértelmezés szerint <code>30s</code>.</p>
+<h4 id="hop_interval_max">hop_interval_max</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>Maximális portváltási időköz véletlenszerűsítéshez.</p>
+<p>Ha be van állítva, a tényleges portváltási időköz véletlenszerűen kerül kiválasztásra a <code>hop_interval</code> és a <code>hop_interval_max</code> között.</p>
+<h4 id="up_mbps-down_mbps">up_mbps, down_mbps</h4>
+<p>Maximális sávszélesség Mbps-ben.</p>
+<p>Üres érték esetén a Hysteria CC helyett a BBR torlódásvezérlési algoritmus kerül felhasználásra.</p>
+<h4 id="obfstype">obfs.type</h4>
+<p>QUIC forgalom-obfuszkátor típusa: <code>salamander</code> vagy <code>gecko</code>.</p>
+<p>Üres érték esetén le van tiltva.</p>
+<h4 id="obfspassword">obfs.password</h4>
+<p>QUIC forgalom-obfuszkátor jelszó.</p>
+<h4 id="obfsmin_packet_size">obfs.min_packet_size</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>Minimális hálózati csomagméret bájtban. Csak Gecko esetén.</p>
+<p>Alapértelmezés szerint <code>512</code>.</p>
+<h4 id="obfsmax_packet_size">obfs.max_packet_size</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>Maximális hálózati csomagméret bájtban. Csak Gecko esetén.</p>
+<p>Alapértelmezés szerint <code>1200</code>.</p>
+<h4 id="password">password</h4>
+<p>Hitelesítési jelszó.</p>
+<h4 id="network">network</h4>
+<p>Engedélyezett hálózat.</p>
+<p>Értéke <code>tcp</code> vagy <code>udp</code>.</p>
+<p>Alapértelmezés szerint mindkettő engedélyezve van.</p>
+<h4 id="tls">tls</h4>
+<p><strong>Kötelező</strong></p>
+<p>TLS-konfiguráció, lásd: <a href="/hu/docs/configuration/shared/tls/#outbound">TLS</a>.</p>
+<h3 id="quic-fields">QUIC-mezők</h3>
+<p>Részletekért lásd: <a href="/hu/docs/configuration/shared/quic/">QUIC-mezők</a>.</p>
+<h4 id="bbr_profile">bbr_profile</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>BBR torlódásvezérlési algoritmus profilja: <code>conservative</code>, <code>standard</code> vagy <code>aggressive</code>.</p>
+<p>Alapértelmezés szerint <code>standard</code>.</p>
+<h4 id="brutal_debug">brutal_debug</h4>
+<p>Hibakeresési naplózás engedélyezése a Hysteria Brutal CC számára.</p>
+<h4 id="disable_chrome_parrot">disable_chrome_parrot</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>A Chrome QUIC-ujjlenyomat utánzásának letiltása.</p>
+<p>Ha nincs letiltva, a kliens QUIC kézfogása a Chrome-ét utánozza, így a Hysteria forgalom nehezebben azonosítható a kézfogás ujjlenyomata alapján.</p>
+<p>A Chrome-nak való megfeleléshez a kliens a Chrome saját QUIC paramétereit használja, amelyek néhány beállítást felülírnak:
+az <code>idle_timeout</code> 30 másodpercre van rögzítve, a <code>max_concurrent_streams</code> és az <code>initial_packet_size</code> a Chrome értékeivel helyettesítődik, a fogadási ablakok pedig a Chrome kezdeti értékeiről indulnak, mielőtt a konfigurált maximumokra nőnének.</p>
+<aside data-type="warn" data-title="">
+<p>A Chrome nem jelzi az Ed25519 támogatását, ezért az Ed25519 tanúsítványt használó szerverrel a kézfogás sikertelen lesz. Használjon helyette ECDSA vagy RSA tanúsítványt.</p>
+</aside>
+<h4 id="realm">realm</h4>
+<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<p>Csatlakozás Hysteria2 szerverhez egy Hysteria Realm találkozási (rendezvous) szolgáltatáson keresztül.</p>
+<p>Ütközik a <code>server</code>, <code>server_port</code> és <code>server_ports</code> mezőkkel.</p>
+<p>A TLS SNI alapértelmezés szerint a <code>server_url</code> állomásnév-része. Állítsa be a <code>tls.server_name</code> mezőt, hogy illeszkedjen a Hysteria2 szerver által bemutatott tanúsítványhoz.</p>
+<p>A találkozási szolgáltatáshoz lásd: <a href="/hu/docs/configuration/service/hysteria-realm/">Hysteria Realm</a>.</p>
+<h4 id="realmserver_url">realm.server_url</h4>
+<p><strong>Kötelező</strong></p>
+<p>A Realm találkozási szolgáltatás URL-címe.</p>
+<h4 id="realmtoken">realm.token</h4>
+<p>Bearer token a realmhez. Meg kell egyeznie a realmben konfigurált <code>users[].token</code> értékek egyikével.</p>
+<h4 id="realmrealm_id">realm.realm_id</h4>
+<p><strong>Kötelező</strong></p>
+<p>Ugyanaz a slot-azonosító, amelyet a cél Hysteria2 szerver regisztrált.</p>
+<h4 id="realmstun_servers">realm.stun_servers</h4>
+<p><strong>Kötelező</strong></p>
+<p>A kliens nyilvános címeinek felderítésére használt STUN-szerverek listája (<code>host</code> vagy <code>host:port</code>).</p>
+<p>A tartománynevek feloldása a Dial-mezők <a href="/hu/docs/configuration/shared/dial/#domain_resolver"><code>domain_resolver</code></a> beállításával történik.</p>
+<h4 id="realmip_version">realm.ip_version</h4>
+<p>A realm-kapcsolatok (STUN, hole punching és az eredményül kapott QUIC útvonal) korlátozása egyetlen IP-verzióra.</p>
+<p><code>4</code> vagy <code>6</code>. Üres érték esetén mindkettő használatos.</p>
+<h4 id="realmport_mapping">realm.port_mapping</h4>
+<p>UDP-portleképezés fenntartása a helyi átjárón UPnP vagy NAT-PMP segítségével.</p>
+<p>Javítja a hole-punching megbízhatóságát az ezt támogató átjárók mögött.</p>
+<p>IPv4-et igényel: ütközik az <code>&quot;ip_version&quot;: 6</code> beállítással.</p>
+<h4 id="realmport_mappingenabled">realm.port_mapping.enabled</h4>
+<p>Portleképezés engedélyezése.</p>
+<h4 id="realmport_mappingtimeout">realm.port_mapping.timeout</h4>
+<p>Időkorlát az átjáró felderítéséhez és a leképezési műveletekhez.</p>
+<p>Alapértelmezés szerint <code>10s</code>.</p>
+<h4 id="realmport_mappinglifetime">realm.port_mapping.lifetime</h4>
+<p>A leképezés bérleti élettartama.</p>
+<p>Alapértelmezés szerint <code>10m</code>.</p>
+<h4 id="realmhttp_client">realm.http_client</h4>
+<p>A realmmel való kommunikációhoz használt HTTP-kliens.</p>
+<p>Részletekért lásd: <a href="/hu/docs/configuration/shared/http-client/">HTTP-kliens</a>.</p>
+<h3 id="dial-fields">Dial-mezők</h3>
+<p>Részletekért lásd: <a href="/hu/docs/configuration/shared/dial/">Dial-mezők</a>.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"hu","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Hysteria2","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/outbound/hysteria2","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"hu","slug":["configuration","outbound","hysteria2"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"hu","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"hu","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hysteria2 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/hu/docs/configuration/outbound/hysteria2/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

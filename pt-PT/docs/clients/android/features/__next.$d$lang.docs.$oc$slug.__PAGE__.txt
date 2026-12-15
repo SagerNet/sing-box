@@ -1,0 +1,123 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T12e0,<h4 id="opções-da-interface">Opções da interface</h4>
+<ul>
+<li>Apresentar a velocidade da rede em tempo real na notificação</li>
+</ul>
+<h4 id="serviço">Serviço</h4>
+<p>O SFA permite executar o sing-box através de ForegroundService ou VpnService (quando o TUN é necessário).</p>
+<h4 id="tun">TUN</h4>
+<p>O SFA disponibiliza uma implementação de TUN sem privilégios através do VpnService do Android.</p>
+<table>
+<thead>
+<tr><th>Opção da entrada TUN</th><th>Disponível</th><th>Nota</th></tr>
+</thead>
+<tbody>
+<tr><td><code>interface_name</code></td><td>❌</td><td>Gerido pelo Android</td></tr>
+<tr><td><code>address</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>mtu</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>auto_route</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>strict_route</code></td><td>❌</td><td>Não implementado</td></tr>
+<tr><td><code>route_address</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>route_exclude_address</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>stack</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>include_interface</code></td><td>❌</td><td>Sem permissão</td></tr>
+<tr><td><code>exclude_interface</code></td><td>❌</td><td>Sem permissão</td></tr>
+<tr><td><code>include_uid</code></td><td>❌</td><td>Sem permissão</td></tr>
+<tr><td><code>exclude_uid</code></td><td>❌</td><td>Sem permissão</td></tr>
+<tr><td><code>include_android_user</code></td><td>❌</td><td>Sem permissão</td></tr>
+<tr><td><code>include_package</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>exclude_package</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>platform</code></td><td>✅</td><td>/</td></tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr><th>Opção de regra de encaminhamento/DNS</th><th>Disponível</th><th>Nota</th></tr>
+</thead>
+<tbody>
+<tr><td><code>process_name</code></td><td>❌</td><td>Sem permissão</td></tr>
+<tr><td><code>process_path</code></td><td>❌</td><td>Sem permissão</td></tr>
+<tr><td><code>process_path_regex</code></td><td>❌</td><td>Sem permissão</td></tr>
+<tr><td><code>package_name</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>package_name_regex</code></td><td>✅</td><td>/</td></tr>
+<tr><td><code>user</code></td><td>❌</td><td>Utilize <code>package_name</code></td></tr>
+<tr><td><code>user_id</code></td><td>❌</td><td>Utilize <code>package_name</code></td></tr>
+<tr><td><code>wifi_ssid</code></td><td>✅</td><td>Requer a permissão de localização exata</td></tr>
+<tr><td><code>wifi_bssid</code></td><td>✅</td><td>Requer a permissão de localização exata</td></tr>
+</tbody>
+</table>
+<aside data-type="info" data-title="Versão do Google Play">
+<p>O Google Play não permite que o SFA utilize a permissão <code>QUERY_ALL_PACKAGES</code>,
+pelo que a versão do Google Play requer Shizuku, root ou Xposed para utilizar o proxy por aplicação e as regras <code>package_name</code>.</p>
+</aside>
+<aside data-type="info" data-title="DNS do sistema">
+<p>No Android, as consultas DNS padrão do sistema são enviadas pelo <code>netd</code> em nome das aplicações,
+pelo que a aplicação de origem não é visível para as regras de DNS; configure <code>package_name</code> em <code>route.rules</code>.</p>
+</aside>
+<h3 id="substituição">Substituição</h3>
+<p>Substitui itens da configuração do perfil por valores específicos da plataforma.</p>
+<h4 id="proxy-por-aplicação">Proxy por aplicação</h4>
+<p>O SFA permite selecionar na interface gráfica uma lista de aplicações Android que devem utilizar o proxy ou contorná-lo,
+para substituir os itens de configuração <code>include_package</code> e <code>exclude_package</code>.</p>
+<p>Em particular, o seletor disponibiliza também a funcionalidade de análise de “aplicações chinesas”, que proporciona aos
+utilizadores chineses uma excelente experiência para contornar o proxy nas aplicações que não precisam dele. Concretamente,
+ao analisar as características de aplicações ou SDK chineses através do caminho de classes dex e de outros meios, quase
+não existem omissões.</p>
+<aside data-type="warn" data-title="Bloqueio">
+<p>O proxy por aplicação não pode ser utilizado em conjunto com as opções do sistema <em>VPN sempre ativada</em> e <em>Bloquear ligações sem VPN</em> (bloqueio),
+uma vez que o Android bloqueia o acesso à rede das aplicações excluídas da VPN.
+Em alternativa, contorne as aplicações com <code>package_name</code> em <code>route.rules</code> e encaminhe-as para uma saída <code>direct</code>.</p>
+</aside>
+<h3 id="diversos">Diversos</h3>
+<ul>
+<li>O diretório de trabalho encontra-se em <code>/sdcard/Android/data/io.nekohasekai.sfa/files</code> (diretório de ficheiros externos)</li>
+<li>Os registos de falhas são arquivados em <code>$working_directory/crash_reports</code></li>
+</ul>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"pt-PT","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Funcionalidades","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"clients/android/features","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"pt-PT","slug":["clients","android","features"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"pt-PT","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"pt-PT","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Funcionalidades · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/pt-PT/docs/clients/android/features/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

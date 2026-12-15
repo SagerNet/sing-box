@@ -1,0 +1,212 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/outbound/hysteria2","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"pa","slug":["configuration","outbound","hysteria2"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"pa","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","pa","docs","configuration","outbound","hysteria2",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"pa","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T338c,<aside data-type="info" data-title="sing-box 1.14.0 ਵਿੱਚ ਬਦਲਾਅ">
+<ul>
+<li>➕ <a href="#hop_interval_max">hop_interval_max</a></li>
+<li>➕ <a href="#bbr_profile">bbr_profile</a></li>
+<li>➕ <a href="#disable_chrome_parrot">disable_chrome_parrot</a></li>
+<li>➕ <a href="#realm">realm</a></li>
+<li>⚠️ <a href="#obfstype">obfs</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0 ਵਿੱਚ ਬਦਲਾਅ">
+<ul>
+<li>➕ <a href="#server_ports">server_ports</a></li>
+<li>➕ <a href="#hop_interval">hop_interval</a></li>
+</ul>
+</aside>
+<h3 id="structure">ਢਾਂਚਾ</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;hysteria2&quot;,
+  &quot;tag&quot;: &quot;hy2-out&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1080,
+  &quot;server_ports&quot;: [
+    &quot;2080:3000&quot;
+  ],
+  &quot;hop_interval&quot;: &quot;&quot;,
+  &quot;hop_interval_max&quot;: &quot;&quot;,
+  &quot;up_mbps&quot;: 100,
+  &quot;down_mbps&quot;: 100,
+  &quot;obfs&quot;: {
+    &quot;type&quot;: &quot;salamander&quot;,
+    &quot;password&quot;: &quot;cry_me_a_r1ver&quot;
+  },
+  &quot;password&quot;: &quot;goofy_ahh_password&quot;,
+  &quot;network&quot;: &quot;tcp&quot;,
+  &quot;tls&quot;: {},
+
+  ... // QUIC ਫ਼ੀਲਡ
+
+  &quot;bbr_profile&quot;: &quot;&quot;,
+  &quot;brutal_debug&quot;: false,
+  &quot;disable_chrome_parrot&quot;: false,
+  &quot;realm&quot;: {
+    &quot;server_url&quot;: &quot;https://realm.example.com&quot;,
+    &quot;token&quot;: &quot;&quot;,
+    &quot;realm_id&quot;: &quot;&quot;,
+    &quot;stun_servers&quot;: [],
+    &quot;ip_version&quot;: 0,
+    &quot;port_mapping&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;timeout&quot;: &quot;&quot;,
+      &quot;lifetime&quot;: &quot;&quot;
+    },
+    &quot;http_client&quot;: {}
+  },
+
+  ... // ਡਾਇਲ ਫ਼ੀਲਡ
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>ਜਦੋਂ ਸਮੱਗਰੀ ਸਿਰਫ਼ ਇੱਕ ਆਈਟਮ ਹੋਵੇ ਤਾਂ ਤੁਸੀਂ JSON ਐਰੇ [] ਟੈਗ ਨੂੰ ਅਣਡਿੱਠ ਕਰ ਸਕਦੇ ਹੋ</p>
+</aside>
+<aside data-type="warn" data-title="ਅਧਿਕਾਰਤ Hysteria2 ਨਾਲੋਂ ਅੰਤਰ">
+<p>ਅਧਿਕਾਰਤ Hysteria2 <strong>userpass</strong> ਨਾਮਕ ਪ੍ਰਮਾਣੀਕਰਨ ਵਿਧੀ ਦਾ ਸਮਰਥਨ ਕਰਦਾ ਹੈ,
+ਜੋ ਅਸਲ ਵਿੱਚ <code>&lt;username&gt;:&lt;password&gt;</code> ਦੇ ਸੁਮੇਲ ਨੂੰ ਅਸਲ ਪਾਸਵਰਡ ਵਜੋਂ ਵਰਤਦਾ ਹੈ,
+ਜਦੋਂ ਕਿ sing-box ਇਹ ਉਪਨਾਮ ਪ੍ਰਦਾਨ ਨਹੀਂ ਕਰਦਾ।
+ਜੇ ਤੁਸੀਂ ਅਧਿਕਾਰਤ ਪ੍ਰੋਗਰਾਮ ਨਾਲ sing-box ਵਰਤਣ ਦੀ ਯੋਜਨਾ ਬਣਾ ਰਹੇ ਹੋ,
+ਤਾਂ ਧਿਆਨ ਦਿਓ ਕਿ ਤੁਹਾਨੂੰ ਪਾਸਵਰਡ ਵਜੋਂ ਉਹੀ ਸੁਮੇਲ ਭਰਨਾ ਪਵੇਗਾ।</p>
+</aside>
+<h3 id="fields">ਫ਼ੀਲਡ</h3>
+<h4 id="server">server</h4>
+<p><strong>ਲੋੜੀਂਦਾ</strong></p>
+<p>ਸਰਵਰ ਦਾ ਪਤਾ।</p>
+<p><code>realm</code> ਨਾਲ ਟਕਰਾਅ।</p>
+<h4 id="server_port">server_port</h4>
+<p><strong>ਲੋੜੀਂਦਾ</strong></p>
+<p>ਸਰਵਰ ਦਾ ਪੋਰਟ।</p>
+<p>ਜੇ <code>server_ports</code> ਸੈੱਟ ਹੋਵੇ ਤਾਂ ਅਣਡਿੱਠ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।</p>
+<p><code>realm</code> ਨਾਲ ਟਕਰਾਅ।</p>
+<h4 id="server_ports">server_ports</h4>
+<p>ਸਰਵਰ ਪੋਰਟ ਰੇਂਜ ਸੂਚੀ।</p>
+<p><code>server_port</code> ਅਤੇ <code>realm</code> ਨਾਲ ਟਕਰਾਅ।</p>
+<h4 id="hop_interval">hop_interval</h4>
+<p>ਪੋਰਟ ਹੌਪਿੰਗ ਅੰਤਰਾਲ।</p>
+<p>ਡਿਫ਼ੌਲਟ ਤੌਰ 'ਤੇ <code>30s</code> ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।</p>
+<h4 id="hop_interval_max">hop_interval_max</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 ਤੋਂ"></aside>
+<p>ਵੱਧ ਤੋਂ ਵੱਧ ਪੋਰਟ ਹੌਪਿੰਗ ਅੰਤਰਾਲ, ਰੈਂਡਮਾਈਜ਼ੇਸ਼ਨ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।</p>
+<p>ਜੇ ਸੈੱਟ ਕੀਤਾ ਜਾਵੇ, ਤਾਂ ਅਸਲ ਹੌਪ ਅੰਤਰਾਲ <code>hop_interval</code> ਅਤੇ <code>hop_interval_max</code> ਵਿਚਕਾਰ ਰੈਂਡਮ ਤੌਰ 'ਤੇ ਚੁਣਿਆ ਜਾਵੇਗਾ।</p>
+<h4 id="up_mbps-down_mbps">up_mbps, down_mbps</h4>
+<p>ਵੱਧ ਤੋਂ ਵੱਧ ਬੈਂਡਵਿਡਥ, Mbps ਵਿੱਚ।</p>
+<p>ਜੇ ਖਾਲੀ ਹੋਵੇ, ਤਾਂ Hysteria CC ਦੀ ਬਜਾਏ BBR ਭੀੜ ਨਿਯੰਤਰਣ ਐਲਗੋਰਿਦਮ ਵਰਤਿਆ ਜਾਵੇਗਾ।</p>
+<h4 id="obfstype">obfs.type</h4>
+<p>QUIC ਟਰੈਫ਼ਿਕ ਓਬਫ਼ਸਕੇਟਰ ਕਿਸਮ, <code>salamander</code> ਜਾਂ <code>gecko</code> ਵਿੱਚੋਂ ਇੱਕ।</p>
+<p>ਜੇ ਖਾਲੀ ਹੋਵੇ ਤਾਂ ਅਸਮਰੱਥ।</p>
+<h4 id="obfspassword">obfs.password</h4>
+<p>QUIC ਟਰੈਫ਼ਿਕ ਓਬਫ਼ਸਕੇਟਰ ਪਾਸਵਰਡ।</p>
+<h4 id="obfsmin_packet_size">obfs.min_packet_size</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 ਤੋਂ"></aside>
+<p>ਬਾਈਟਾਂ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ਔਨ-ਵਾਇਰ ਪੈਕੇਟ ਆਕਾਰ। ਸਿਰਫ਼ Gecko।</p>
+<p>ਡਿਫ਼ੌਲਟ ਤੌਰ 'ਤੇ <code>512</code> ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।</p>
+<h4 id="obfsmax_packet_size">obfs.max_packet_size</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 ਤੋਂ"></aside>
+<p>ਬਾਈਟਾਂ ਵਿੱਚ ਵੱਧ ਤੋਂ ਵੱਧ ਔਨ-ਵਾਇਰ ਪੈਕੇਟ ਆਕਾਰ। ਸਿਰਫ਼ Gecko।</p>
+<p>ਡਿਫ਼ੌਲਟ ਤੌਰ 'ਤੇ <code>1200</code> ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।</p>
+<h4 id="password">password</h4>
+<p>ਪ੍ਰਮਾਣੀਕਰਨ ਪਾਸਵਰਡ।</p>
+<h4 id="network">network</h4>
+<p>ਸਮਰੱਥ ਨੈੱਟਵਰਕ</p>
+<p><code>tcp</code> ਜਾਂ <code>udp</code> ਵਿੱਚੋਂ ਇੱਕ।</p>
+<p>ਡਿਫ਼ੌਲਟ ਤੌਰ 'ਤੇ ਦੋਵੇਂ ਸਮਰੱਥ ਹਨ।</p>
+<h4 id="tls">tls</h4>
+<p><strong>ਲੋੜੀਂਦਾ</strong></p>
+<p>TLS ਸੰਰਚਨਾ, <a href="/pa/docs/configuration/shared/tls/#outbound">TLS</a> ਦੇਖੋ।</p>
+<h3 id="quic-fields">QUIC ਫ਼ੀਲਡ</h3>
+<p>ਵੇਰਵਿਆਂ ਲਈ <a href="/pa/docs/configuration/shared/quic/">QUIC ਫ਼ੀਲਡ</a> ਦੇਖੋ।</p>
+<h4 id="bbr_profile">bbr_profile</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 ਤੋਂ"></aside>
+<p>BBR ਭੀੜ ਨਿਯੰਤਰਣ ਐਲਗੋਰਿਦਮ ਪ੍ਰੋਫ਼ਾਈਲ, <code>conservative</code>, <code>standard</code> ਜਾਂ <code>aggressive</code> ਵਿੱਚੋਂ ਇੱਕ।</p>
+<p>ਡਿਫ਼ੌਲਟ ਤੌਰ 'ਤੇ <code>standard</code> ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।</p>
+<h4 id="brutal_debug">brutal_debug</h4>
+<p>Hysteria Brutal CC ਲਈ ਡੀਬੱਗ ਜਾਣਕਾਰੀ ਲੌਗਿੰਗ ਸਮਰੱਥ ਕਰੋ।</p>
+<h4 id="disable_chrome_parrot">disable_chrome_parrot</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 ਤੋਂ"></aside>
+<p>Chrome QUIC ਫ਼ਿੰਗਰਪ੍ਰਿੰਟ ਨਕਲ ਅਸਮਰੱਥ ਕਰੋ।</p>
+<p>ਜੇ ਇਹ ਅਸਮਰੱਥ ਨਾ ਹੋਵੇ, ਤਾਂ ਕਲਾਇੰਟ ਦੇ QUIC ਹੈਂਡਸ਼ੇਕ ਨੂੰ Chrome ਦੀ ਨਕਲ ਕਰਨ ਲਈ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਜੋ Hysteria ਟਰੈਫ਼ਿਕ
+ਨੂੰ ਹੈਂਡਸ਼ੇਕ ਫ਼ਿੰਗਰਪ੍ਰਿੰਟਿੰਗ ਰਾਹੀਂ ਪਛਾਣਨਾ ਔਖਾ ਹੋਵੇ।</p>
+<p>Chrome ਨਾਲ ਮੇਲ ਕਰਨ ਲਈ, ਕਲਾਇੰਟ Chrome ਦੇ ਆਪਣੇ QUIC ਪੈਰਾਮੀਟਰ ਵਰਤਦਾ ਹੈ, ਜੋ ਕੁਝ ਸੈਟਿੰਗਾਂ ਨੂੰ ਓਵਰਰਾਈਡ ਕਰਦੇ ਹਨ:
+<code>idle_timeout</code> 30 ਸਕਿੰਟਾਂ 'ਤੇ ਸਥਿਰ ਹੁੰਦਾ ਹੈ, <code>max_concurrent_streams</code> ਅਤੇ <code>initial_packet_size</code> ਨੂੰ
+Chrome ਦੇ ਮੁੱਲਾਂ ਨਾਲ ਬਦਲ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ ਅਤੇ ਪ੍ਰਾਪਤੀ ਵਿੰਡੋਆਂ ਸੰਰਚਿਤ
+ਅਧਿਕਤਮ ਤੱਕ ਵਧਣ ਤੋਂ ਪਹਿਲਾਂ Chrome ਦੇ ਸ਼ੁਰੂਆਤੀ ਮੁੱਲਾਂ 'ਤੇ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ।</p>
+<aside data-type="warn" data-title="">
+<p>Chrome Ed25519 ਲਈ ਸਮਰਥਨ ਘੋਸ਼ਿਤ ਨਹੀਂ ਕਰਦਾ, ਇਸ ਲਈ Ed25519 ਸਰਟੀਫ਼ਿਕੇਟ ਵਰਤਣ ਵਾਲਾ ਸਰਵਰ
+ਹੈਂਡਸ਼ੇਕ ਵਿੱਚ ਅਸਫ਼ਲ ਹੋ ਜਾਵੇਗਾ। ਇਸ ਦੀ ਬਜਾਏ ECDSA ਜਾਂ RSA ਸਰਟੀਫ਼ਿਕੇਟ ਵਰਤੋ।</p>
+</aside>
+<h4 id="realm">realm</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 ਤੋਂ"></aside>
+<p>Hysteria Realm ਰੌਂਦੇਵੂ ਸੇਵਾ ਰਾਹੀਂ Hysteria2 ਸਰਵਰ ਨਾਲ ਕਨੈਕਟ ਕਰੋ।</p>
+<p><code>server</code>, <code>server_port</code> ਅਤੇ <code>server_ports</code> ਨਾਲ ਟਕਰਾਅ।</p>
+<p>TLS SNI ਡਿਫ਼ੌਲਟ ਤੌਰ 'ਤੇ <code>server_url</code> ਦੇ ਹੋਸਟ ਹਿੱਸੇ 'ਤੇ ਸੈੱਟ ਹੁੰਦਾ ਹੈ। Hysteria2 ਸਰਵਰ ਵੱਲੋਂ ਪੇਸ਼ ਕੀਤੇ ਸਰਟੀਫ਼ਿਕੇਟ ਨਾਲ ਮੇਲ ਕਰਨ ਲਈ <code>tls.server_name</code> ਸੈੱਟ ਕਰੋ।</p>
+<p>ਰੌਂਦੇਵੂ ਸੇਵਾ ਲਈ <a href="/pa/docs/configuration/service/hysteria-realm/">Hysteria Realm</a> ਦੇਖੋ।</p>
+<h4 id="realmserver_url">realm.server_url</h4>
+<p><strong>ਲੋੜੀਂਦਾ</strong></p>
+<p>Realm ਰੌਂਦੇਵੂ ਸੇਵਾ URL।</p>
+<h4 id="realmtoken">realm.token</h4>
+<p>realm ਲਈ Bearer ਟੋਕਨ। realm 'ਤੇ ਸੰਰਚਿਤ <code>users[].token</code> ਵਿੱਚੋਂ ਇੱਕ ਨਾਲ ਮੇਲ ਖਾਣਾ ਲਾਜ਼ਮੀ ਹੈ।</p>
+<h4 id="realmrealm_id">realm.realm_id</h4>
+<p><strong>ਲੋੜੀਂਦਾ</strong></p>
+<p>ਉਹੀ ਸਲਾਟ ਪਛਾਣਕਰਤਾ ਜੋ ਟਾਰਗੇਟ Hysteria2 ਸਰਵਰ ਨੇ ਰਜਿਸਟਰ ਕੀਤਾ ਸੀ।</p>
+<h4 id="realmstun_servers">realm.stun_servers</h4>
+<p><strong>ਲੋੜੀਂਦਾ</strong></p>
+<p>ਇਸ ਕਲਾਇੰਟ ਦੇ ਜਨਤਕ ਪਤੇ ਖੋਜਣ ਲਈ ਵਰਤੇ ਜਾਣ ਵਾਲੇ STUN ਸਰਵਰਾਂ (<code>host</code> ਜਾਂ <code>host:port</code>) ਦੀ ਸੂਚੀ।</p>
+<p>ਡੋਮੇਨ ਨਾਮਾਂ ਨੂੰ ਡਾਇਲ ਫ਼ੀਲਡਾਂ ਵਿੱਚੋਂ <a href="/pa/docs/configuration/shared/dial/#domain_resolver"><code>domain_resolver</code></a> ਵਰਤ ਕੇ ਹੱਲ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।</p>
+<h4 id="realmip_version">realm.ip_version</h4>
+<p>realm ਕਨੈਕਸ਼ਨਾਂ (STUN, ਹੋਲ ਪੰਚਿੰਗ ਅਤੇ ਨਤੀਜੇ ਵਜੋਂ QUIC ਪਾਥ) ਨੂੰ ਇੱਕੋ IP ਵਰਜਨ ਤੱਕ ਸੀਮਿਤ ਕਰੋ।</p>
+<p><code>4</code> ਜਾਂ <code>6</code>। ਜੇ ਖਾਲੀ ਹੋਵੇ ਤਾਂ ਦੋਵੇਂ ਵਰਤੇ ਜਾਂਦੇ ਹਨ।</p>
+<h4 id="realmport_mapping">realm.port_mapping</h4>
+<p>UPnP ਜਾਂ NAT-PMP ਰਾਹੀਂ ਲੋਕਲ ਗੇਟਵੇ 'ਤੇ UDP ਪੋਰਟ ਮੈਪਿੰਗ ਬਣਾਈ ਰੱਖੋ।</p>
+<p>ਇਸ ਦਾ ਸਮਰਥਨ ਕਰਨ ਵਾਲੇ ਗੇਟਵੇਅਾਂ ਦੇ ਪਿੱਛੇ ਹੋਲ-ਪੰਚਿੰਗ ਦੀ ਭਰੋਸੇਯੋਗਤਾ ਵਿੱਚ ਸੁਧਾਰ ਕਰਦਾ ਹੈ।</p>
+<p>IPv4 ਲੋੜੀਂਦਾ ਹੈ: <code>&quot;ip_version&quot;: 6</code> ਨਾਲ ਟਕਰਾਅ।</p>
+<h4 id="realmport_mappingenabled">realm.port_mapping.enabled</h4>
+<p>ਪੋਰਟ ਮੈਪਿੰਗ ਸਮਰੱਥ ਕਰੋ।</p>
+<h4 id="realmport_mappingtimeout">realm.port_mapping.timeout</h4>
+<p>ਗੇਟਵੇ ਖੋਜ ਅਤੇ ਮੈਪਿੰਗ ਕਾਰਵਾਈਆਂ ਲਈ ਟਾਈਮਆਊਟ।</p>
+<p>ਡਿਫ਼ੌਲਟ ਤੌਰ 'ਤੇ <code>10s</code> ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।</p>
+<h4 id="realmport_mappinglifetime">realm.port_mapping.lifetime</h4>
+<p>ਮੈਪਿੰਗ ਦਾ ਲੀਜ਼ ਜੀਵਨਕਾਲ।</p>
+<p>ਡਿਫ਼ੌਲਟ ਤੌਰ 'ਤੇ <code>10m</code> ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।</p>
+<h4 id="realmhttp_client">realm.http_client</h4>
+<p>realm ਨਾਲ ਗੱਲਬਾਤ ਕਰਨ ਲਈ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ HTTP ਕਲਾਇੰਟ।</p>
+<p>ਵੇਰਵਿਆਂ ਲਈ <a href="/pa/docs/configuration/shared/http-client/">HTTP ਕਲਾਇੰਟ</a> ਦੇਖੋ।</p>
+<h3 id="dial-fields">ਡਾਇਲ ਫ਼ੀਲਡ</h3>
+<p>ਵੇਰਵਿਆਂ ਲਈ <a href="/pa/docs/configuration/shared/dial/">ਡਾਇਲ ਫ਼ੀਲਡ</a> ਦੇਖੋ।</p>
+14:["$","$L23",null,{"lang":"pa","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Hysteria2","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Hysteria2 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/pa/docs/configuration/outbound/hysteria2/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

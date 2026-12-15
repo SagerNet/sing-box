@@ -1,0 +1,138 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/outbound/hysteria","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"bn","slug":["configuration","outbound","hysteria"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"bn","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","bn","docs","configuration","outbound","hysteria",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"bn","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T13f9,<aside data-type="info" data-title="sing-box 1.12.0-এ পরিবর্তন">
+<ul>
+<li>➕ <a href="#server_ports">server_ports</a></li>
+<li>➕ <a href="#hop_interval">hop_interval</a></li>
+</ul>
+</aside>
+<h3 id="structure">গঠন</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;hysteria&quot;,
+  &quot;tag&quot;: &quot;hysteria-out&quot;,
+  
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1080,
+  &quot;server_ports&quot;: [
+    &quot;2080:3000&quot;
+  ],
+  &quot;hop_interval&quot;: &quot;&quot;,
+  &quot;up&quot;: &quot;100 Mbps&quot;,
+  &quot;up_mbps&quot;: 100,
+  &quot;down&quot;: &quot;100 Mbps&quot;,
+  &quot;down_mbps&quot;: 100,
+  &quot;obfs&quot;: &quot;fuck me till the daylight&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;auth_str&quot;: &quot;password&quot;,
+  &quot;network&quot;: &quot;&quot;,
+  &quot;tls&quot;: {},
+
+  ... // QUIC ফিল্ড
+
+  ... // ডায়াল ফিল্ড
+
+  // অপ্রচলিত
+
+  &quot;recv_window_conn&quot;: 0,
+  &quot;recv_window&quot;: 0,
+  &quot;disable_mtu_discovery&quot;: false
+}
+</code></pre>
+<h3 id="fields">ফিল্ড</h3>
+<h4 id="server">server</h4>
+<p><strong>আবশ্যক</strong></p>
+<p>সার্ভারের অ্যাড্রেস।</p>
+<h4 id="server_port">server_port</h4>
+<p><strong>আবশ্যক</strong></p>
+<p>সার্ভারের পোর্ট।</p>
+<h4 id="server_ports">server_ports</h4>
+<p>সার্ভার পোর্ট রেঞ্জের তালিকা।</p>
+<p><code>server_port</code>-এর সাথে সাংঘর্ষিক।</p>
+<h4 id="hop_interval">hop_interval</h4>
+<p>পোর্ট হপিংয়ের বিরতি।</p>
+<p>ডিফল্টভাবে <code>30s</code> ব্যবহৃত হয়।</p>
+<h4 id="up-down">up, down</h4>
+<p><strong>আবশ্যক</strong></p>
+<p>ফরম্যাট: <code>[পূর্ণসংখ্যা] [একক]</code> যেমন <code>100 Mbps, 640 KBps, 2 Gbps</code></p>
+<p>সমর্থিত একক (কেস সেনসিটিভ, b = বিট, B = বাইট, 8b=1B):</p>
+<pre><code>bps (প্রতি সেকেন্ডে বিট)
+Bps (প্রতি সেকেন্ডে বাইট)
+Kbps (প্রতি সেকেন্ডে কিলোবিট)
+KBps (প্রতি সেকেন্ডে কিলোবাইট)
+Mbps (প্রতি সেকেন্ডে মেগাবিট)
+MBps (প্রতি সেকেন্ডে মেগাবাইট)
+Gbps (প্রতি সেকেন্ডে গিগাবিট)
+GBps (প্রতি সেকেন্ডে গিগাবাইট)
+Tbps (প্রতি সেকেন্ডে টেরাবিট)
+TBps (প্রতি সেকেন্ডে টেরাবাইট)
+</code></pre>
+<h4 id="up_mbps-down_mbps">up_mbps, down_mbps</h4>
+<p><strong>আবশ্যক</strong></p>
+<p>Mbps-এ <code>up, down</code>।</p>
+<h4 id="obfs">obfs</h4>
+<p>অবফাস্কেটেড পাসওয়ার্ড।</p>
+<h4 id="auth">auth</h4>
+<p>অথেনটিকেশন পাসওয়ার্ড, base64 ফরম্যাটে।</p>
+<h4 id="auth_str">auth_str</h4>
+<p>অথেনটিকেশন পাসওয়ার্ড।</p>
+<h4 id="network">network</h4>
+<p>চালু থাকা নেটওয়ার্ক।</p>
+<p><code>tcp</code> <code>udp</code>-এর মধ্যে একটি।</p>
+<p>ডিফল্টভাবে উভয়ই চালু থাকে।</p>
+<h4 id="tls">tls</h4>
+<p><strong>আবশ্যক</strong></p>
+<p>TLS কনফিগারেশন, দেখুন <a href="/bn/docs/configuration/shared/tls/#outbound">TLS</a>।</p>
+<h3 id="quic-fields">QUIC ফিল্ড</h3>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/shared/quic/">QUIC ফিল্ড</a> দেখুন।</p>
+<h3 id="dial-fields">ডায়াল ফিল্ড</h3>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/shared/dial/">ডায়াল ফিল্ড</a> দেখুন।</p>
+<h3 id="deprecated-fields">অপ্রচলিত ফিল্ড</h3>
+<h4 id="recv_window_conn">recv_window_conn</h4>
+<aside data-type="error" data-title="sing-box 1.14.0-এ অপ্রচলিত">
+<p>এর পরিবর্তে QUIC ফিল্ড <code>stream_receive_window</code> ব্যবহার করুন।</p>
+</aside>
+<h4 id="recv_window">recv_window</h4>
+<aside data-type="error" data-title="sing-box 1.14.0-এ অপ্রচলিত">
+<p>এর পরিবর্তে QUIC ফিল্ড <code>connection_receive_window</code> ব্যবহার করুন।</p>
+</aside>
+<h4 id="disable_mtu_discovery">disable_mtu_discovery</h4>
+<aside data-type="error" data-title="sing-box 1.14.0-এ অপ্রচলিত">
+<p>এর পরিবর্তে QUIC ফিল্ড <code>disable_path_mtu_discovery</code> ব্যবহার করুন।</p>
+</aside>
+14:["$","$L23",null,{"lang":"bn","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Hysteria","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Hysteria · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/bn/docs/configuration/outbound/hysteria/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

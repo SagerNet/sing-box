@@ -1,0 +1,81 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"clients/general","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"bn","slug":["clients","general"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"bn","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","bn","docs","clients","general",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"bn","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T12fe,<p>sing-box গ্রাফিক্যাল ক্লায়েন্টগুলিতে অভিন্নভাবে ইমপ্লিমেন্ট করা ফাংশনগুলির বর্ণনা ও ব্যাখ্যা।</p>
+<h3 id="profile">প্রোফাইল</h3>
+<p>প্রোফাইল একটি sing-box কনফিগারেশন ফাইল ও তার অবস্থা বর্ণনা করে।</p>
+<h4 id="local">লোকাল</h4>
+<ul>
+<li>লোকাল প্রোফাইল ন্যূনতম অবস্থাসহ একটি লোকাল sing-box কনফিগারেশন নির্দেশ করে</li>
+<li>কনফিগারেশনের বিষয়বস্তু পরিবর্তনের জন্য গ্রাফিক্যাল ক্লায়েন্টকে অবশ্যই একটি এডিটর দিতে হবে</li>
+</ul>
+<h4 id="icloud-on-ios-and-macos">iCloud (iOS ও macOS-এ)</h4>
+<ul>
+<li>iCloud প্রোফাইল এমন একটি রিমোট sing-box কনফিগারেশন নির্দেশ করে যার আপডেট সোর্স iCloud</li>
+<li>কনফিগারেশন ফাইলটি iCloud-এর অধীনে sing-box ফোল্ডারে সংরক্ষিত থাকে</li>
+<li>কনফিগারেশনের বিষয়বস্তু পরিবর্তনের জন্য গ্রাফিক্যাল ক্লায়েন্টকে অবশ্যই একটি এডিটর দিতে হবে</li>
+</ul>
+<h4 id="remote">রিমোট</h4>
+<ul>
+<li>রিমোট প্রোফাইল এমন একটি রিমোট sing-box কনফিগারেশন নির্দেশ করে যার আপডেট সোর্স একটি URL।</li>
+<li>গ্রাফিক্যাল ক্লায়েন্টের একটি কনফিগারেশন কনটেন্ট ভিউয়ার দেওয়া উচিত</li>
+<li>গ্রাফিক্যাল ক্লায়েন্টকে অবশ্যই স্বয়ংক্রিয় প্রোফাইল আপডেট (ডিফল্ট ব্যবধান 60 মিনিট) ও HTTP Basic
+অথরাইজেশন ইমপ্লিমেন্ট করতে হবে।</li>
+</ul>
+<p>একই সাথে, গ্রাফিক্যাল ক্লায়েন্টকে একটি নির্দিষ্ট URL Scheme-এর মাধ্যমে রিমোট প্রোফাইল ইমপোর্টের সমর্থন দিতে হবে।
+URL-টি নিম্নরূপে সংজ্ঞায়িত:</p>
+<pre><code>sing-box://import-remote-profile?url=urlEncodedURL#urlEncodedName
+</code></pre>
+<h3 id="dashboard">ড্যাশবোর্ড</h3>
+<p>sing-box সার্ভিস চলার সময়, সার্ভিসটি পরিচালনার জন্য গ্রাফিক্যাল ক্লায়েন্টের একটি ড্যাশবোর্ড ইন্টারফেস দেওয়া উচিত।</p>
+<h4 id="status">স্ট্যাটাস</h4>
+<p>ড্যাশবোর্ডে মেমরি, কানেকশন ও ট্র্যাফিকের মতো স্ট্যাটাস তথ্য দেখানো উচিত।</p>
+<h4 id="mode">মোড</h4>
+<p>কনফিগারেশনে অন্তত দুটি <code>clash_mode</code> মান ব্যবহৃত হলে, ড্যাশবোর্ডে পরিবর্তনের জন্য একটি মোড সিলেক্টর দেওয়া উচিত।</p>
+<h4 id="groups">গ্রুপ</h4>
+<p>কনফিগারেশনে গ্রুপ আউটবাউন্ড (নির্দিষ্টভাবে, Selector বা URLTest) থাকলে,
+স্ট্যাটাস দেখানো বা পরিবর্তনের জন্য ড্যাশবোর্ডে একটি গ্রুপ সিলেক্টর দেওয়া উচিত।</p>
+<h3 id="chore">বিবিধ</h3>
+<h4 id="core">কোর</h4>
+<p>গ্রাফিক্যাল ক্লায়েন্টগুলির একটি কোর অংশ দেওয়া উচিত:</p>
+<ul>
+<li>বর্তমান sing-box সংস্করণ দেখায়</li>
+<li>ওয়ার্কিং ডিরেক্টরি পরিষ্কার করার একটি বোতাম দেয়</li>
+<li>একটি মেমরি লিমিটার সুইচ দেয়</li>
+</ul>
+14:["$","$L23",null,{"lang":"bn","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"সাধারণ","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"সাধারণ · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/bn/docs/clients/general/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

@@ -1,0 +1,174 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T41aa,<h2 id="1150">1.15.0</h2>
+<h4 id="tun-stack-option">TUN <code>stack</code> पर्याय</h4>
+<p>TUN <code>stack</code> पर्याय कालबाह्य आहे आणि sing-box 1.17.0 मध्ये काढून टाकला जाईल.</p>
+<p>1.15.0 पासून, sing-tun स्वतःचा TCP/IP स्टॅक वापरतो, ज्यामध्ये मागील सर्व अंमलबजावणींच्या तुलनेत
+कमाल कामगिरी, ऊर्जा कार्यक्षमता आणि मेमरी वापरात मोठी सुधारणा आहे.
+तो वापरण्यासाठी <code>stack</code> पर्याय काढून टाका, <a href="/mr/docs/migration/#migrate-tun-stack">स्थलांतर</a> पहा.</p>
+<p><code>with_gvisor</code> <a href="/mr/docs/installation/build-from-source/#build-tags">बिल्ड टॅग</a> आता डिफॉल्टनुसार समाविष्ट नाही;
+त्याशिवाय <code>gvisor</code> किंवा <code>mixed</code> कॉन्फिगर केल्यास कालबाह्यता चेतावणी येते आणि sing-tun च्या स्वतःच्या TCP/IP स्टॅकवर फॉलबॅक होते.</p>
+<h4 id="numeric-fallback_delay-in-route-rule-actions">रूट नियम ॲक्शनमधील संख्यात्मक <code>fallback_delay</code></h4>
+<p>रूट नियम ॲक्शनमधील संख्यात्मक <code>fallback_delay</code> कालबाह्य आहे,
+त्याऐवजी कालावधी दर्शवणारी स्ट्रिंग (उदा. <code>&quot;300ms&quot;</code>) वापरा.</p>
+<p>जुना फॉरमॅट sing-box 1.17.0 मध्ये काढून टाकला जाईल.</p>
+<h2 id="11410">1.14.10</h2>
+<h4 id="ccm-आणि-ocm-सेवा">CCM आणि OCM सेवा</h4>
+<p>CCM आणि OCM सेवा sing-box 1.14.10 मध्ये काढून टाकल्या गेल्या.</p>
+<p>या वापराला कोणतेही मूल्य नाही; त्याऐवजी ADE वापरा. दोन्ही सेवा बराच काळ योग्य प्रकारे कार्य करू शकलेल्या नाहीत आणि त्यांत धोके आहेत.</p>
+<h2 id="1140">1.14.0</h2>
+<h4 id="legacy-download_detour-remote-rule-set-option">लेगसी <code>download_detour</code> रिमोट रूल-सेट पर्याय</h4>
+<p>लेगसी <code>download_detour</code> रिमोट रूल-सेट पर्याय कालबाह्य आहे,
+त्याऐवजी <code>http_client</code> वापरा.</p>
+<p>जुने फील्ड sing-box 1.16.0 मध्ये काढून टाकले जाईल.</p>
+<h4 id="implicit-default-http-client">अंतर्निहित डिफॉल्ट HTTP क्लायंट</h4>
+<p>रिमोट रूल-सेटसाठी डिफॉल्ट आउटबाउंड वापरणारा अंतर्निहित डिफॉल्ट HTTP क्लायंट कालबाह्य आहे.
+<code>http_clients</code> आणि <code>route.default_http_client</code> स्पष्टपणे कॉन्फिगर करा.</p>
+<p>जुने वर्तन sing-box 1.16.0 मध्ये काढून टाकले जाईल.</p>
+<h4 id="inline-acme-options-in-tls">TLS मधील इनलाइन ACME पर्याय</h4>
+<p>इनलाइन ACME पर्याय (<code>tls.acme</code>) कालबाह्य आहेत
+आणि त्यांची जागा ACME प्रमाणपत्र प्रदाता घेऊ शकतो,
+<a href="/mr/docs/migration/#migrate-inline-acme-to-certificate-provider">स्थलांतर</a> पहा.</p>
+<p>जुनी फील्ड sing-box 1.16.0 मध्ये काढून टाकली जातील.</p>
+<h4 id="legacy-strategy-dns-rule-action-option">लेगसी <code>strategy</code> DNS नियम ॲक्शन पर्याय</h4>
+<p>लेगसी <code>strategy</code> DNS नियम ॲक्शन पर्याय कालबाह्य आहे.</p>
+<p>जुनी फील्ड sing-box 1.16.0 मध्ये काढून टाकली जातील.</p>
+<h4 id="legacy-rule_set_ip_cidr_accept_empty-dns-rule-item">लेगसी <code>rule_set_ip_cidr_accept_empty</code> DNS नियम आयटम</h4>
+<p>लेगसी <code>rule_set_ip_cidr_accept_empty</code> DNS नियम आयटम कालबाह्य आहे,
+<a href="/mr/docs/migration/#migrate-address-filter-fields-to-response-matching">स्थलांतर</a> पहा.</p>
+<p>जुनी फील्ड sing-box 1.16.0 मध्ये काढून टाकली जातील.</p>
+<h4 id="independent_cache-dns-option"><code>independent_cache</code> DNS पर्याय</h4>
+<p><code>independent_cache</code> DNS पर्याय कालबाह्य आहे,
+<a href="/mr/docs/migration/#migrate-independent-dns-cache">स्थलांतर</a> पहा.</p>
+<p>जुनी फील्ड sing-box 1.16.0 मध्ये काढून टाकली जातील.</p>
+<h4 id="store_rdrc-cache-file-option"><code>store_rdrc</code> कॅश फाइल पर्याय</h4>
+<p><code>store_rdrc</code> कॅश फाइल पर्याय कालबाह्य आहे,
+<a href="/mr/docs/migration/#migrate-store_rdrc">स्थलांतर</a> पहा.</p>
+<p>जुनी फील्ड sing-box 1.16.0 मध्ये काढून टाकली जातील.</p>
+<h4 id="legacy-address-filter-fields-in-dns-rules">DNS नियमांमधील लेगसी ॲड्रेस फिल्टर फील्ड</h4>
+<p>DNS नियमांमधील लेगसी ॲड्रेस फिल्टर फील्ड (<code>match_response</code> शिवाय <code>ip_cidr</code>, <code>ip_is_private</code>)
+कालबाह्य आहेत,
+<a href="/mr/docs/migration/#migrate-address-filter-fields-to-response-matching">स्थलांतर</a> पहा.</p>
+<p>जुने वर्तन sing-box 1.16.0 मध्ये काढून टाकले जाईल.</p>
+<h2 id="1120">1.12.0</h2>
+<h4 id="legacy-dns-server-formats">लेगसी DNS सर्व्हर फॉरमॅट</h4>
+<p>DNS सर्व्हर पुनर्रचित केले गेले आहेत,
+<a href="/mr/docs/migration/#migrate-to-new-dns-server-formats">स्थलांतर</a> पहा.</p>
+<p>जुने फॉरमॅट sing-box 1.14.0 मध्ये काढून टाकले गेले.</p>
+<h4 id="outbound-dns-rule-item"><code>outbound</code> DNS नियम आयटम</h4>
+<p>लेगसी <code>outbound</code> DNS नियम कालबाह्य आहेत
+आणि त्यांची जागा डायल फील्ड घेऊ शकतात,
+<a href="/mr/docs/migration/#migrate-outbound-dns-rule-items-to-domain-resolver">स्थलांतर</a> पहा.</p>
+<h4 id="legacy-ech-fields">लेगसी ECH फील्ड</h4>
+<p>sing-box 1.12.0 मध्ये ECH समर्थन stdlib वापरण्यासाठी स्थलांतरित केले गेले आहे,
+ज्यात PQ स्वाक्षरी योजनांना समर्थन नाही,
+त्यामुळे <code>pq_signature_schemes_enabled</code> कालबाह्य झाले आहे आणि आता काम करत नाही.</p>
+<p>तसेच, <code>dynamic_record_sizing_disabled</code> चा ECH शी काहीही संबंध नाही,
+ते चुकीने जोडले गेले होते, ते कालबाह्य झाले आहे आणि आता काम करत नाही.</p>
+<p>ही फील्ड sing-box 1.13.0 मध्ये काढून टाकली गेली.</p>
+<h2 id="1110">1.11.0</h2>
+<h4 id="legacy-special-outbounds">लेगसी विशेष आउटबाउंड</h4>
+<p>लेगसी विशेष आउटबाउंड (<code>block</code> / <code>dns</code>) कालबाह्य आहेत
+आणि त्यांची जागा नियम ॲक्शन घेऊ शकतात,
+<a href="/mr/docs/migration/#migrate-legacy-special-outbounds-to-rule-actions">स्थलांतर</a> पहा.</p>
+<p>जुनी फील्ड sing-box 1.13.0 मध्ये काढून टाकली गेली.</p>
+<h4 id="legacy-inbound-fields">लेगसी इनबाउंड फील्ड</h4>
+<p>लेगसी इनबाउंड फील्ड (<code>inbound.&lt;sniff/domain_strategy/...&gt;</code>) कालबाह्य आहेत
+आणि त्यांची जागा नियम ॲक्शन घेऊ शकतात,
+<a href="/mr/docs/migration/#migrate-legacy-inbound-fields-to-rule-actions">स्थलांतर</a> पहा.</p>
+<p>जुनी फील्ड sing-box 1.13.0 मध्ये काढून टाकली गेली.</p>
+<h4 id="destination-override-fields-in-direct-outbound">direct आउटबाउंडमधील गंतव्य ओव्हरराइड फील्ड</h4>
+<p>direct आउटबाउंडमधील गंतव्य ओव्हरराइड फील्ड (<code>override_address</code> / <code>override_port</code>) कालबाह्य आहेत
+आणि त्यांची जागा नियम ॲक्शन घेऊ शकतात,
+<a href="/mr/docs/migration/#migrate-destination-override-fields-to-route-options">स्थलांतर</a> पहा.</p>
+<p>जुनी फील्ड sing-box 1.13.0 मध्ये काढून टाकली गेली.</p>
+<h4 id="wireguard-outbound">WireGuard आउटबाउंड</h4>
+<p>WireGuard आउटबाउंड कालबाह्य आहे आणि त्याची जागा एंडपॉइंट घेऊ शकतो,
+<a href="/mr/docs/migration/#migrate-wireguard-outbound-to-endpoint">स्थलांतर</a> पहा.</p>
+<p>जुना आउटबाउंड sing-box 1.13.0 मध्ये काढून टाकला गेला.</p>
+<h4 id="gso-option-in-tun">TUN मधील GSO पर्याय</h4>
+<p>ट्रान्सपरंट प्रॉक्सी परिस्थितीत GSO चा कोणताही फायदा नाही, ते कालबाह्य झाले आहे आणि TUN मध्ये आता काम करत नाही.</p>
+<p>जुनी फील्ड sing-box 1.13.0 मध्ये काढून टाकली गेली.</p>
+<h2 id="1100">1.10.0</h2>
+<h4 id="tun-address-fields-are-merged">TUN ॲड्रेस फील्ड विलीन केली गेली</h4>
+<p><code>inet4_address</code> आणि <code>inet6_address</code> हे <code>address</code> मध्ये विलीन केले गेले आहेत,
+<code>inet4_route_address</code> आणि <code>inet6_route_address</code> हे <code>route_address</code> मध्ये विलीन केले गेले आहेत,
+<code>inet4_route_exclude_address</code> आणि <code>inet6_route_exclude_address</code> हे <code>route_exclude_address</code> मध्ये विलीन केले गेले आहेत.</p>
+<p>जुनी फील्ड sing-box 1.12.0 मध्ये काढून टाकली गेली.</p>
+<h4 id="match-source-rule-items-are-renamed">मॅच सोर्स नियम आयटमचे नाव बदलले</h4>
+<p><code>rule_set_ipcidr_match_source</code> रूट आणि DNS नियम आयटमचे नाव बदलून
+<code>rule_set_ip_cidr_match_source</code> केले गेले आहे आणि ते sing-box 1.11.0 मध्ये काढून टाकले गेले.</p>
+<h4 id="drop-support-for-go118-and-go119">go1.18 आणि go1.19 साठी समर्थन बंद</h4>
+<p>देखभालीच्या अडचणींमुळे, sing-box 1.10.0 कंपाइल करण्यासाठी किमान Go 1.20 आवश्यक आहे.</p>
+<h2 id="180">1.8.0</h2>
+<h4 id="cache-file-and-related-features-in-clash-api">Clash API मधील कॅश फाइल आणि संबंधित वैशिष्ट्ये</h4>
+<p>Clash API मधील <code>cache_file</code> आणि संबंधित वैशिष्ट्ये स्वतंत्र <code>cache_file</code> पर्यायांमध्ये स्थलांतरित केली गेली आहेत,
+<a href="/mr/docs/migration/#migrate-cache-file-from-clash-api-to-independent-options">स्थलांतर</a> पहा.</p>
+<h4 id="geoip">GeoIP</h4>
+<p>GeoIP कालबाह्य झाले आहे आणि sing-box 1.12.0 मध्ये काढून टाकले गेले.</p>
+<p>maxmind GeoIP राष्ट्रीय डेटाबेस, एक IP वर्गीकरण डेटाबेस म्हणून,
+ट्रॅफिक बायपास करण्यासाठी पूर्णपणे योग्य नाही,
+आणि सर्व विद्यमान अंमलबजावणींमध्ये जास्त मेमरी वापर व कठीण व्यवस्थापनाची समस्या आहे.</p>
+<p>sing-box 1.8.0 मध्ये <a href="/mr/docs/configuration/rule-set/">रूल-सेट</a> सादर केले आहे, जे GeoIP ची पूर्ण जागा घेऊ शकते,
+<a href="/mr/docs/migration/#migrate-geoip-to-rule-sets">स्थलांतर</a> पहा.</p>
+<h4 id="geosite">Geosite</h4>
+<p>Geosite कालबाह्य झाले आहे आणि sing-box 1.12.0 मध्ये काढून टाकले गेले.</p>
+<p>Geosite, हा सुरुवातीचा ट्रॅफिक बायपास उपाय म्हणून V2Ray ने सांभाळलेला <code>domain-list-community</code> प्रकल्प,
+देखभालीचा अभाव, चुकीचे नियम आणि कठीण व्यवस्थापन अशा अनेक समस्यांनी ग्रस्त आहे.</p>
+<p>sing-box 1.8.0 मध्ये <a href="/mr/docs/configuration/rule-set/">रूल-सेट</a> सादर केले आहे, जे Geosite ची पूर्ण जागा घेऊ शकते,
+<a href="/mr/docs/migration/#migrate-geosite-to-rule-sets">स्थलांतर</a> पहा.</p>
+<h2 id="160">1.6.0</h2>
+<p>खालील वैशिष्ट्ये 1.5.0 मध्ये कालबाह्य म्हणून चिन्हांकित केली जातील आणि 1.6.0 मध्ये पूर्णपणे काढून टाकली जातील.</p>
+<h4 id="shadowsocksr">ShadowsocksR</h4>
+<p>ShadowsocksR समर्थन कधीही डिफॉल्टनुसार सक्षम नव्हते, कारण बेकायदेशीर उद्योगात सर्वाधिक वापरल्या जाणाऱ्या
+प्रॉक्सी विक्री पॅनेलने हा प्रोटोकॉल वापरणे बंद केल्यामुळे त्याची देखभाल सुरू ठेवण्यात अर्थ नाही.</p>
+<h4 id="proxy-protocol">Proxy Protocol</h4>
+<p>Proxy Protocol Pull Request मधून जोडला गेला होता, त्यात समस्या आहेत, तो फक्त nginx सारख्या HTTP मल्टीप्लेक्सरच्या बॅकएंडद्वारे वापरला जातो,
+तो हस्तक्षेपकारी आहे आणि प्रॉक्सी उद्देशांसाठी निरर्थक आहे.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"mr","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"कालबाह्य वैशिष्ट्य यादी","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"deprecated","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"mr","slug":["deprecated"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"mr","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"mr","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"कालबाह्य वैशिष्ट्य यादी · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/mr/docs/deprecated/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

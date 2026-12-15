@@ -1,0 +1,198 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T18ca,<p>V2Ray Transport je nabor zasebnih protokolov, ki jih je izumil v2ray in ki so onesnažili imena drugih protokolov, na primer
+<code>trojan-grpc</code> v orodju clash.</p>
+<h3 id="structure">Struktura</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;&quot;
+}
+</code></pre>
+<p>Razpoložljivi prenosi:</p>
+<ul>
+<li>HTTP</li>
+<li>WebSocket</li>
+<li>QUIC</li>
+<li>gRPC</li>
+<li>HTTPUpgrade</li>
+</ul>
+<aside data-type="warn" data-title="Razlika glede na v2ray-core">
+<ul>
+<li>Ni prenosa TCP; navaden HTTP je združen v prenos HTTP.</li>
+<li>Ni prenosa mKCP.</li>
+<li>Ni prenosa DomainSocket.</li>
+</ul>
+</aside>
+<aside data-type="info" data-title="">
+<p>Oznako polja JSON [] lahko izpustite, kadar vsebina vsebuje samo en element</p>
+</aside>
+<h3 id="http">HTTP</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;http&quot;,
+  &quot;host&quot;: [],
+  &quot;path&quot;: &quot;&quot;,
+  &quot;method&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;idle_timeout&quot;: &quot;15s&quot;,
+  &quot;ping_timeout&quot;: &quot;15s&quot;
+}
+</code></pre>
+<aside data-type="warn" data-title="Razlika glede na v2ray-core">
+<p>TLS ni vsiljen. Če TLS ni nastavljen, se uporabi navaden HTTP 1.1.</p>
+</aside>
+<h4 id="host">host</h4>
+<p>Seznam domen gostitelja.</p>
+<p>Odjemalec izbere naključno, strežnik pa preveri, če polje ni prazno.</p>
+<h4 id="path">path</h4>
+<aside data-type="warn" data-title="">
+<p>Dokumentacija V2Ray navaja, da mora biti pot med strežnikom in odjemalcem enaka,
+vendar dejanska koda odjemalcu omogoča dodajanje katere koli pripone poti.
+sing-box ima enako vedenje kot V2Ray, vendar upoštevajte, da to vedenje ne obstaja pri prenosih <code>WebSocket</code> in <code>HTTPUpgrade</code>.</p>
+</aside>
+<p>Pot zahteve HTTP.</p>
+<p>Strežnik jo bo preveril.</p>
+<h4 id="method">method</h4>
+<p>Metoda zahteve HTTP.</p>
+<p>Strežnik jo bo preveril, če ni prazna.</p>
+<h4 id="headers">headers</h4>
+<p>Dodatne glave zahteve HTTP.</p>
+<p>Strežnik jih bo zapisal v odgovor, če niso prazne.</p>
+<h4 id="idle_timeout">idle_timeout</h4>
+<p>Pri strežniku HTTP2:</p>
+<p>Določa čas, po katerem naj se nedejavni odjemalci zaprejo z okvirjem GOAWAY. Okvirji PING se ne štejejo za dejavnost.</p>
+<p>Pri odjemalcu HTTP2:</p>
+<p>Določa časovno obdobje, po katerem se izvede preverjanje delovanja z okvirjem ping, če na povezavi ni bil prejet noben
+okvir. Upoštevajte, da se odgovor na ping šteje za prejet okvir, zato se bo preverjanje delovanja, če na povezavi ni drugega
+prometa, izvajalo ob vsakem intervalu. Če je vrednost enaka nič, se preverjanje delovanja ne bo
+izvajalo.</p>
+<p>Privzeto se uporabi nič.</p>
+<h4 id="ping_timeout">ping_timeout</h4>
+<p>Pri odjemalcu HTTP2:</p>
+<p>Določa časovno omejitev po pošiljanju okvirja PING, v kateri mora prispeti odgovor.
+Če odgovor na okvir PING ne prispe v določenem času, se povezava zapre.
+Privzeta časovna omejitev je 15 sekund.</p>
+<h3 id="websocket">WebSocket</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ws&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;max_early_data&quot;: 0,
+  &quot;early_data_header_name&quot;: &quot;&quot;
+}
+</code></pre>
+<h4 id="path-1">path</h4>
+<p>Pot zahteve HTTP.</p>
+<p>Strežnik jo bo preveril.</p>
+<h4 id="headers-1">headers</h4>
+<p>Dodatne glave zahteve HTTP.</p>
+<p>Strežnik jih bo zapisal v odgovor, če niso prazne.</p>
+<h4 id="max_early_data">max_early_data</h4>
+<p>Dovoljena velikost koristnega tovora v zahtevi. Omogočeno, če ni enako nič.</p>
+<h4 id="early_data_header_name">early_data_header_name</h4>
+<p>Zgodnji podatki se privzeto pošiljajo v poti namesto v glavi.</p>
+<p>Za združljivost s projektom Xray-core to nastavite na <code>Sec-WebSocket-Protocol</code>.</p>
+<p>Ujemati se mora s strežnikom.</p>
+<h3 id="quic">QUIC</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;quic&quot;
+}
+</code></pre>
+<aside data-type="warn" data-title="Razlika glede na v2ray-core">
+<p>Ni podpore za dodatno šifriranje:
+to je v bistvu dvojno šifriranje. Poleg tega Xray-core tukaj ni združljiv s projektom v2ray-core.</p>
+</aside>
+<h3 id="grpc">gRPC</h3>
+<aside data-type="info" data-title="">
+<p>Standardni gRPC ima dobro združljivost, vendar slabo zmogljivost in privzeto ni vključen; glejte <a href="/sl/docs/installation/build-from-source/#build-tags">Namestitev</a>.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;grpc&quot;,
+  &quot;service_name&quot;: &quot;TunService&quot;,
+  &quot;idle_timeout&quot;: &quot;15s&quot;,
+  &quot;ping_timeout&quot;: &quot;15s&quot;,
+  &quot;permit_without_stream&quot;: false
+}
+</code></pre>
+<h4 id="service_name">service_name</h4>
+<p>Ime storitve gRPC.</p>
+<h4 id="idle_timeout-1">idle_timeout</h4>
+<p>Pri standardnem strežniku/odjemalcu gRPC:</p>
+<p>Če prenos po tem času ne zazna nobene dejavnosti,
+pošlje ping sogovorniku, da preveri, ali je povezava še dejavna.</p>
+<p>Pri privzetem strežniku/odjemalcu gRPC:</p>
+<p>Ima enako vedenje kot ustrezna nastavitev pri prenosu HTTP.</p>
+<h4 id="ping_timeout-1">ping_timeout</h4>
+<p>Pri standardnem strežniku/odjemalcu gRPC:</p>
+<p>Časovna omejitev, v kateri odjemalec po preverjanju keep-alive čaka na dejavnost.
+Če dejavnost ni zaznana, se povezava zapre.</p>
+<p>Pri privzetem strežniku/odjemalcu gRPC:</p>
+<p>Ima enako vedenje kot ustrezna nastavitev pri prenosu HTTP.</p>
+<h4 id="permit_without_stream">permit_without_stream</h4>
+<p>Pri standardnem odjemalcu gRPC:</p>
+<p>Če je omogočeno, prenos odjemalca pošilja preverjanja keep-alive tudi brez aktivnih povezav.
+Če je onemogočeno, se ob odsotnosti aktivnih povezav <code>idle_timeout</code> in <code>ping_timeout</code> prezreta in preverjanja keep-alive
+se ne pošiljajo.</p>
+<p>Privzeto onemogočeno.</p>
+<h3 id="httpupgrade">HTTPUpgrade</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;httpupgrade&quot;,
+  &quot;host&quot;: &quot;&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {}
+}
+</code></pre>
+<h4 id="host-1">host</h4>
+<p>Domena gostitelja.</p>
+<p>Strežnik jo bo preveril, če ni prazna.</p>
+<h4 id="path-2">path</h4>
+<p>Pot zahteve HTTP.</p>
+<p>Strežnik jo bo preveril.</p>
+<h4 id="headers-2">headers</h4>
+<p>Dodatne glave zahteve HTTP.</p>
+<p>Strežnik jih bo zapisal v odgovor, če niso prazne.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"sl","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Prenos V2Ray","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/v2ray-transport","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"sl","slug":["configuration","shared","v2ray-transport"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"sl","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"sl","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Prenos V2Ray · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/sl/docs/configuration/shared/v2ray-transport/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

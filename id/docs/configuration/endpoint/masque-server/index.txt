@@ -1,0 +1,116 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/masque-server","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"id","slug":["configuration","endpoint","masque-server"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"id","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","id","docs","configuration","endpoint","masque-server",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"id","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:Tf2c,<aside data-type="info" data-title="Sejak sing-box 1.15.0"></aside>
+<p>Endpoint <code>masque-server</code> adalah server proxy IP melalui HTTP (<a href="https://datatracker.ietf.org/doc/html/rfc9484">RFC 9484</a>, CONNECT-IP).</p>
+<h2 id="structure">Struktur</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;masque-server&quot;,
+  &quot;tag&quot;: &quot;masque-server&quot;,
+
+  ... // Field Listen
+
+  &quot;version&quot;: [],
+  &quot;users&quot;: [
+    {
+      &quot;username&quot;: &quot;&quot;,
+      &quot;password&quot;: &quot;&quot;,
+      &quot;address&quot;: []
+    }
+  ],
+  &quot;tls&quot;: {},
+  &quot;path&quot;: &quot;&quot;,
+  &quot;address&quot;: [],
+  &quot;advertise_routes&quot;: [],
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1280,
+
+  ... // Field HTTP2 / Field QUIC
+  ... // Field UDP NAT
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Jika hanya ada satu item, tanda kurung siku <code>[]</code> pada larik JSON dapat dihilangkan.</p>
+</aside>
+<h2 id="listen-fields">Field Listen</h2>
+<p>Lihat <a href="/id/docs/configuration/shared/listen/">Field Listen</a> untuk detailnya. <code>udp_timeout</code> adalah bagian dari <a href="#udp-nat-fields">Field UDP NAT</a> di bawah.</p>
+<h2 id="fields">Field</h2>
+<h3 id="version">version</h3>
+<p>Daftar versi HTTP yang disajikan.</p>
+<p>Nilai yang tersedia: <code>1</code>, <code>2</code>, <code>3</code>.</p>
+<p>Semua versi digunakan secara default.</p>
+<p>TLS wajib untuk <code>3</code>.</p>
+<h3 id="users">users</h3>
+<p>Pengguna HTTP, diverifikasi melalui header <code>Authorization</code>.</p>
+<p>Tidak diperlukan autentikasi jika kosong.</p>
+<h3 id="usersaddress">users.address</h3>
+<p>Daftar prefiks IP dalam <a href="#address">address</a> yang dicadangkan untuk pengguna.</p>
+<h3 id="tls">tls</h3>
+<p>Konfigurasi TLS, lihat <a href="/id/docs/configuration/shared/tls/#inbound">TLS</a>.</p>
+<p>Proxy IP harus dijalankan melalui TLS atau QUIC. Biarkan nonaktif hanya apabila server ditempatkan di balik perantara HTTP yang mengakhiri TLS.</p>
+<h3 id="path">path</h3>
+<p>Jalur templat URI untuk sumber daya proxy IP, dapat berisi variabel <code>target</code> dan <code>ipproto</code>.</p>
+<p><code>/.well-known/masque/ip/{target}/{ipproto}/</code> digunakan secara default.</p>
+<h3 id="address">address</h3>
+<p><strong>Wajib</strong></p>
+<p>Daftar prefiks IP jaringan terowongan, maksimal satu untuk setiap versi IP.</p>
+<p>Alamat pada prefiks digunakan oleh server itu sendiri, alamat lain dalam prefiks ditetapkan kepada klien.</p>
+<h3 id="advertise_routes">advertise_routes</h3>
+<p>Daftar prefiks IP yang diiklankan ke klien, selain jaringan terowongan.</p>
+<p>Lalu lintas dari klien ke tujuan lain akan ditolak.</p>
+<p>Semua alamat diiklankan secara default.</p>
+<h3 id="system">system</h3>
+<p>Menggunakan antarmuka sistem.</p>
+<p>Memerlukan hak akses dan tidak boleh bertentangan dengan antarmuka sistem yang ada.</p>
+<p>Jika dinonaktifkan, sing-box menggunakan stack jaringan internal.</p>
+<h3 id="name">name</h3>
+<p>Nama antarmuka kustom untuk antarmuka sistem.</p>
+<p>Nama antarmuka <code>masque</code> yang dibuat otomatis digunakan secara default.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU terowongan.</p>
+<p><code>1280</code> akan digunakan secara default.</p>
+<h2 id="http2-fields">Field HTTP2</h2>
+<p>Saat <code>version</code> memuat <code>2</code>.</p>
+<p>Lihat <a href="/id/docs/configuration/shared/http2/">Field HTTP2</a> untuk detailnya.</p>
+<h2 id="quic-fields">Field QUIC</h2>
+<p>Saat <code>version</code> memuat <code>3</code> (default), <a href="#http2-fields">Field HTTP2</a> digantikan oleh Field QUIC.</p>
+<p>Lihat <a href="/id/docs/configuration/shared/quic/">Field QUIC</a> untuk detailnya.</p>
+<h2 id="udp-nat-fields">Field UDP NAT</h2>
+<p>Lihat <a href="/id/docs/configuration/shared/udp-nat/">Field UDP NAT</a> untuk detailnya.</p>
+14:["$","$L23",null,{"lang":"id","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Server MASQUE","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Server MASQUE · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/id/docs/configuration/endpoint/masque-server/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

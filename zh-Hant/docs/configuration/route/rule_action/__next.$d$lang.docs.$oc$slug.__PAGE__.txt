@@ -1,0 +1,267 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T29c3,<aside data-type="info" data-title="sing-box 1.13.0 中的變更">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+<li>⚠️ <a href="#reject">reject</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0 中的變更">
+<ul>
+<li>➕ <a href="#disable_optimistic_cache">resolve.disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">resolve.timeout</a></li>
+<li>➕ <a href="#tls_spoof">tls_spoof</a></li>
+<li>➕ <a href="#tls_spoof_method">tls_spoof_method</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 中的變更">
+<ul>
+<li>➕ <a href="#tls_fragment">tls_fragment</a></li>
+<li>➕ <a href="#tls_fragment_fallback_delay">tls_fragment_fallback_delay</a></li>
+<li>➕ <a href="#tls_record_fragment">tls_record_fragment</a></li>
+<li>➕ <a href="#disable_cache">resolve.disable_cache</a></li>
+<li>➕ <a href="#rewrite_ttl">resolve.rewrite_ttl</a></li>
+<li>➕ <a href="#client_subnet">resolve.client_subnet</a></li>
+</ul>
+</aside>
+<h2 id="最終動作">最終動作</h2>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;, // 預設
+  &quot;outbound&quot;: &quot;&quot;,
+ 
+  ... // route-options 欄位
+}
+</code></pre>
+<p><code>route</code> 沿用傳統規則的行為，將連線路由至指定的出站。</p>
+<h4 id="outbound">outbound</h4>
+<p><strong>必填</strong></p>
+<p>目標出站的標籤。</p>
+<h4 id="route-options-欄位">route-options 欄位</h4>
+<p>請參閱下方的 <code>route-options</code> 欄位。</p>
+<h3 id="bypass">bypass</h3>
+<aside data-type="info" data-title="">
+<p>僅支援 Linux，且需啟用 <code>auto_redirect</code>。</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;bypass&quot;,
+  &quot;outbound&quot;: &quot;&quot;,
+
+  ... // route-options 欄位
+}
+</code></pre>
+<p><code>bypass</code> 會在預先比對階段，於核心層級讓 auto redirect 連線繞過 sing-box。</p>
+<p>對於非 auto redirect 連線及已建立的連線，若已指定 <code>outbound</code>，行為與 <code>route</code> 相同；否則將略過此規則。</p>
+<h4 id="outbound-1">outbound</h4>
+<p>目標出站的標籤。</p>
+<p>若未指定，此規則僅會在來自 auto redirect 的<a href="/zh-Hant/docs/configuration/shared/pre-match/">預先比對</a>中符合，在其他情境中將被略過。</p>
+<h4 id="route-options-欄位-1">route-options 欄位</h4>
+<p>請參閱下方的 <code>route-options</code> 欄位。</p>
+<h3 id="reject">reject</h3>
+<aside data-type="info" data-title="sing-box 1.13.0 中的變更">
+<p>可以使用 <code>reject</code> 動作拒絕（或直接回覆）ICMP echo（ping）請求。</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;default&quot;, // 預設
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code> 會拒絕連線。</p>
+<p>若尚未執行 <code>sniff</code> 動作，將使用指定的方法拒絕 tun 連線。</p>
+<p>對於非 tun 連線及已建立的連線，將直接關閉。</p>
+<h4 id="method">method</h4>
+<p>對於 TCP 與 UDP 連線：</p>
+<ul>
+<li><code>default</code>：對 TCP 連線回覆 TCP RST，對 UDP 封包回覆 ICMP 連接埠無法連線。</li>
+<li><code>drop</code>：丟棄封包。</li>
+</ul>
+<p>對於 ICMP echo 請求：</p>
+<ul>
+<li><code>default</code>：回覆 ICMP 主機無法連線。</li>
+<li><code>drop</code>：丟棄封包。</li>
+<li><code>reply</code>：回覆 ICMP echo reply。</li>
+</ul>
+<h4 id="no_drop">no_drop</h4>
+<p>若未啟用，在 30 秒內觸發 50 次後，<code>method</code> 將被暫時覆寫為 <code>drop</code>。</p>
+<p>當 <code>method</code> 設為 drop 時無法使用。</p>
+<h3 id="hijack-dns">hijack-dns</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;hijack-dns&quot;
+}
+</code></pre>
+<p><code>hijack-dns</code> 會將 DNS 請求劫持至 sing-box DNS 模組。</p>
+<h2 id="非最終動作">非最終動作</h2>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;override_address&quot;: &quot;&quot;,
+  &quot;override_port&quot;: 0,
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;fallback_delay&quot;: &quot;&quot;,
+  &quot;udp_disable_domain_unmapping&quot;: false,
+  &quot;udp_connect&quot;: false,
+  &quot;udp_timeout&quot;: &quot;&quot;,
+  &quot;tls_fragment&quot;: false,
+  &quot;tls_fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;tls_record_fragment&quot;: false,
+  &quot;tls_spoof&quot;: &quot;&quot;,
+  &quot;tls_spoof_method&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>route-options</code> 用於設定路由選項。</p>
+<h4 id="override_address">override_address</h4>
+<p>覆寫連線的目標位址。</p>
+<h4 id="override_port">override_port</h4>
+<p>覆寫連線的目標連接埠。</p>
+<h4 id="network_strategy">network_strategy</h4>
+<p>詳情請參閱<a href="/zh-Hant/docs/configuration/shared/dial/#network_strategy">撥號欄位</a>。</p>
+<p>僅在出站為 direct，且未設定 <code>outbound.bind_interface</code>、<code>outbound.inet4_bind_address</code> 與 <code>outbound.inet6_bind_address</code> 時生效。</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<p>詳情請參閱<a href="/zh-Hant/docs/configuration/shared/dial/#fallback_delay">撥號欄位</a>。</p>
+<h4 id="udp_disable_domain_unmapping">udp_disable_domain_unmapping</h4>
+<p>若啟用，對於目標為網域的 UDP 代理請求，將在回應中傳送原始封包位址，而非對應的網域。</p>
+<p>此選項用於相容不支援接收網域位址 UDP 封包的用戶端，例如 Surge。</p>
+<h4 id="udp_connect">udp_connect</h4>
+<p>若啟用，將嘗試以 connect 方式將 UDP 連線連接至目標，而非 listen。</p>
+<h4 id="udp_timeout">udp_timeout</h4>
+<p>UDP 連線的逾時時間。</p>
+<p>設定比入站中 UDP 逾時時間更大的值將不會生效。</p>
+<p>已探測到協定之連線的預設值：</p>
+<table>
+<thead>
+<tr><th>逾時</th><th>協定</th></tr>
+</thead>
+<tbody>
+<tr><td><code>10s</code></td><td><code>dns</code>, <code>ntp</code>, <code>stun</code></td></tr>
+<tr><td><code>30s</code></td><td><code>quic</code>, <code>dtls</code></td></tr>
+</tbody>
+</table>
+<p>若未探測到協定，以下連接埠預設將被識別為對應協定：</p>
+<table>
+<thead>
+<tr><th>連接埠</th><th>協定</th></tr>
+</thead>
+<tbody>
+<tr><td>53</td><td><code>dns</code></td></tr>
+<tr><td>123</td><td><code>ntp</code></td></tr>
+<tr><td>443</td><td><code>quic</code></td></tr>
+<tr><td>3478</td><td><code>stun</code></td></tr>
+</tbody>
+</table>
+<h4 id="tls_fragment">tls_fragment</h4>
+<p>將 TLS 交握分段以繞過防火牆。</p>
+<p>此功能旨在規避基於<strong>明文封包比對</strong>的簡易防火牆，不應用於規避真正的審查。</p>
+<p>由於效能不佳，請先嘗試 <code>tls_record_fragment</code>，並僅套用於已知遭封鎖的伺服器名稱。</p>
+<p>在 Linux、Apple 平台及 Windows（需要管理員權限）上，可自動偵測等待時間。否則，將回退為等待 <code>tls_fragment_fallback_delay</code> 指定的固定時間。</p>
+<p>此外，若實際等待時間小於 20ms，同樣會回退為等待固定時間，因為此時目標會被視為位於本機或透明代理之後。</p>
+<h4 id="tls_fragment_fallback_delay">tls_fragment_fallback_delay</h4>
+<p>TLS 分段無法自動判定等待時間時使用的回退值。</p>
+<p>預設使用 <code>500ms</code>。</p>
+<h4 id="tls_record_fragment">tls_record_fragment</h4>
+<p>將 TLS 交握分段為多個 TLS 記錄以繞過防火牆。</p>
+<h4 id="tls_spoof">tls_spoof</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<aside data-type="info" data-title="">
+<p>僅支援 Linux、macOS 與 Windows，且需要提升的權限。</p>
+</aside>
+<p>在真實的 ClientHello 之前注入攜帶此 SNI 的偽造 TLS ClientHello，以欺騙僅放行特定主機名稱的 SNI 過濾中間設備。</p>
+<p>詳情及所需權限請參閱出站 TLS 的 <a href="/zh-Hant/docs/configuration/shared/tls/#spoof"><code>spoof</code></a>。</p>
+<h4 id="tls_spoof_method">tls_spoof_method</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>偽造分段被真實伺服器拒絕的方式。完整的可用值表格與平台說明請參閱出站 TLS 的 <a href="/zh-Hant/docs/configuration/shared/tls/#spoof_method"><code>spoof_method</code></a>。</p>
+<h3 id="sniff">sniff</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;sniff&quot;,
+  &quot;sniffer&quot;: [],
+  &quot;timeout&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>sniff</code> 會對連線執行協定探測。</p>
+<h4 id="sniffer">sniffer</h4>
+<p>啟用的探測器。</p>
+<p>預設啟用所有探測器。</p>
+<p>可用的協定值請參閱<a href="/zh-Hant/docs/configuration/route/sniff/">協定探測</a>。</p>
+<h4 id="timeout">timeout</h4>
+<p>探測的逾時時間。</p>
+<p>預設使用 <code>300ms</code>。</p>
+<h3 id="resolve">resolve</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;resolve&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null
+}
+</code></pre>
+<p><code>resolve</code> 會將請求目標從網域解析為 IP 位址。</p>
+<h4 id="server">server</h4>
+<p>指定要使用的 DNS 伺服器標籤，而非透過 DNS 路由選擇。</p>
+<h4 id="strategy">strategy</h4>
+<p>DNS 解析策略，可用值為：<code>prefer_ipv4</code>、<code>prefer_ipv6</code>、<code>ipv4_only</code>、<code>ipv6_only</code>。</p>
+<p>預設使用 <code>dns.strategy</code>。</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>在此查詢中停用快取讀取與快取儲存。</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>在此查詢中停用樂觀 DNS 快取。</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>改寫 DNS 回應中的 TTL。</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>覆寫此次查詢的 DNS 查詢逾時時間。</p>
+<p>將覆寫 <code>dns.timeout</code>。</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>預設為每個查詢附加帶有指定 IP 前綴的 <code>edns0-subnet</code> OPT 額外記錄。</p>
+<p>若值為 IP 位址而非前綴，將自動附加 <code>/32</code> 或 <code>/128</code>。</p>
+<p>將覆寫 <code>dns.client_subnet</code>。</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"zh-Hant","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"規則動作","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/route/rule_action","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"zh-Hant","slug":["configuration","route","rule_action"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"zh-Hant","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"zh-Hant","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"規則動作 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-Hant/docs/configuration/route/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,125 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T177b,<h3 id="structure">ഘടന</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;tuic&quot;,
+  &quot;tag&quot;: &quot;tuic-out&quot;,
+  
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1080,
+  &quot;uuid&quot;: &quot;2DD61D93-75D8-4DA4-AC0E-6AECE7EAC365&quot;,
+  &quot;password&quot;: &quot;hello&quot;,
+  &quot;congestion_control&quot;: &quot;cubic&quot;,
+  &quot;udp_relay_mode&quot;: &quot;native&quot;,
+  &quot;udp_over_stream&quot;: false,
+  &quot;zero_rtt_handshake&quot;: false,
+  &quot;heartbeat&quot;: &quot;10s&quot;,
+  &quot;network&quot;: &quot;tcp&quot;,
+  &quot;tls&quot;: {},
+
+  ... // QUIC ഫീൽഡുകൾ
+
+  ... // ഡയൽ ഫീൽഡുകൾ
+}
+</code></pre>
+<h3 id="fields">ഫീൽഡുകൾ</h3>
+<h4 id="server">server</h4>
+<p><strong>ആവശ്യമാണ്</strong></p>
+<p>സെർവർ വിലാസം.</p>
+<h4 id="server_port">server_port</h4>
+<p><strong>ആവശ്യമാണ്</strong></p>
+<p>സെർവർ പോർട്ട്.</p>
+<h4 id="uuid">uuid</h4>
+<p><strong>ആവശ്യമാണ്</strong></p>
+<p>TUIC ഉപയോക്തൃ uuid.</p>
+<h4 id="password">password</h4>
+<p>TUIC ഉപയോക്തൃ പാസ്‌വേഡ്.</p>
+<h4 id="congestion_control">congestion_control</h4>
+<p>QUIC കൺജഷൻ കൺട്രോൾ അൽഗോരിതം.</p>
+<p>ഇവയിലൊന്ന്: <code>cubic</code>, <code>new_reno</code>, <code>bbr</code></p>
+<p>ഡിഫോൾട്ടായി <code>cubic</code> ഉപയോഗിക്കുന്നു.</p>
+<h4 id="udp_relay_mode">udp_relay_mode</h4>
+<p>UDP പാക്കറ്റ് റിലേ മോഡ്.</p>
+<table>
+<thead>
+<tr><th align="left">മോഡ്</th><th align="left">വിവരണം</th></tr>
+</thead>
+<tbody>
+<tr><td align="left">native</td><td align="left">നേറ്റീവ് UDP സവിശേഷതകൾ</td></tr>
+<tr><td align="left">quic</td><td align="left">QUIC സ്ട്രീമുകൾ ഉപയോഗിച്ചുള്ള നഷ്ടരഹിത UDP റിലേ, അധിക ഓവർഹെഡ് ഉണ്ടാകുന്നു</td></tr>
+</tbody>
+</table>
+<p>ഡിഫോൾട്ടായി <code>native</code> ഉപയോഗിക്കുന്നു.</p>
+<p><code>udp_over_stream</code>-മായി വൈരുദ്ധ്യമുണ്ട്.</p>
+<h4 id="udp_over_stream">udp_over_stream</h4>
+<p>TUIC നൽകാത്ത QUIC സ്ട്രീം അധിഷ്ഠിത UDP റിലേ മോഡ് നൽകുന്നതിനായി രൂപകൽപ്പന ചെയ്ത <a href="/ml/docs/configuration/shared/udp-over-tcp/">UDP over TCP പ്രോട്ടോക്കോളിന്റെ</a> TUIC പോർട്ടാണിത്. ഇതൊരു ആഡ്-ഓൺ പ്രോട്ടോക്കോൾ ആയതിനാൽ, നിങ്ങൾ sing-box അല്ലെങ്കിൽ ഈ പ്രോട്ടോക്കോളുമായി പൊരുത്തപ്പെടുന്ന മറ്റൊരു പ്രോഗ്രാം സെർവറായി ഉപയോഗിക്കേണ്ടതുണ്ട്.</p>
+<p>ശരിയായ ഒരു UDP പ്രോക്സി സാഹചര്യത്തിൽ ഈ മോഡിന് ഗുണകരമായ ഫലമൊന്നുമില്ല, സ്ട്രീമിംഗ് UDP ട്രാഫിക് (അടിസ്ഥാനപരമായി QUIC സ്ട്രീമുകൾ) റിലേ ചെയ്യാൻ മാത്രമേ ഇത് ഉപയോഗിക്കാവൂ.</p>
+<p><code>udp_relay_mode</code>-മായി വൈരുദ്ധ്യമുണ്ട്.</p>
+<h4 id="zero_rtt_handshake">zero_rtt_handshake</h4>
+<p>ക്ലയന്റ് ഭാഗത്ത് 0-RTT QUIC കണക്ഷൻ ഹാൻഡ്‌ഷെയ്ക്ക് പ്രവർത്തനക്ഷമമാക്കുക<br />
+പ്രോട്ടോക്കോൾ പൂർണ്ണമായും മൾട്ടിപ്ലക്സ് ആയതിനാൽ ഇത് പ്രകടനത്തെ വലിയതോതിൽ ബാധിക്കുന്നില്ല</p>
+<aside data-type="warn" data-title="">
+<p>റീപ്ലേ ആക്രമണങ്ങൾക്ക് സാധ്യതയുള്ളതിനാൽ ഇത് പ്രവർത്തനരഹിതമാക്കാൻ ശക്തമായി ശുപാർശ ചെയ്യുന്നു.
+<a href="https://blog.cloudflare.com/even-faster-connection-establishment-with-quic-0-rtt-resumption/#attack-of-the-clones">Attack of the clones</a> കാണുക</p>
+</aside>
+<h4 id="heartbeat">heartbeat</h4>
+<p>കണക്ഷൻ സജീവമായി നിലനിർത്താൻ ഹാർട്ട്ബീറ്റ് പാക്കറ്റുകൾ അയയ്ക്കുന്നതിനുള്ള ഇടവേള.</p>
+<p>ഡിഫോൾട്ടായി <code>10s</code> ഉപയോഗിക്കുന്നു.</p>
+<h4 id="network">network</h4>
+<p>പ്രവർത്തനക്ഷമമാക്കിയ നെറ്റ്‌വർക്ക്.</p>
+<p><code>tcp</code>, <code>udp</code> എന്നിവയിലൊന്ന്.</p>
+<p>ഡിഫോൾട്ടായി രണ്ടും പ്രവർത്തനക്ഷമമാണ്.</p>
+<h4 id="tls">tls</h4>
+<p><strong>ആവശ്യമാണ്</strong></p>
+<p>TLS കോൺഫിഗറേഷൻ, <a href="/ml/docs/configuration/shared/tls/#outbound">TLS</a> കാണുക.</p>
+<h3 id="quic-fields">QUIC ഫീൽഡുകൾ</h3>
+<p>വിശദാംശങ്ങൾക്ക് <a href="/ml/docs/configuration/shared/quic/">QUIC ഫീൽഡുകൾ</a> കാണുക.</p>
+<h3 id="dial-fields">ഡയൽ ഫീൽഡുകൾ</h3>
+<p>വിശദാംശങ്ങൾക്ക് <a href="/ml/docs/configuration/shared/dial/">ഡയൽ ഫീൽഡുകൾ</a> കാണുക.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ml","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"TUIC","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/outbound/tuic","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ml","slug":["configuration","outbound","tuic"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ml","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ml","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"TUIC · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ml/docs/configuration/outbound/tuic/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

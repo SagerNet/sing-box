@@ -1,0 +1,234 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T4885,<aside data-type="info" data-title="sing-box 1.14.0-ലെ മാറ്റങ്ങൾ">
+<ul>
+<li>⚠️ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⚠️ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0-ലെ മാറ്റങ്ങൾ">
+<ul>
+<li>➕ <a href="#disable_tcp_keep_alive">disable_tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive">tcp_keep_alive</a></li>
+<li>➕ <a href="#tcp_keep_alive_interval">tcp_keep_alive_interval</a></li>
+<li>➕ <a href="#bind_address_no_port">bind_address_no_port</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0-ലെ മാറ്റങ്ങൾ">
+<ul>
+<li>➕ <a href="#domain_resolver">domain_resolver</a></li>
+<li>⏳ <a href="#domain_strategy">domain_strategy</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0-ലെ മാറ്റങ്ങൾ">
+<ul>
+<li>➕ <a href="#network_strategy">network_strategy</a></li>
+<li>⚠️ <a href="#fallback_delay">fallback_delay</a></li>
+<li>⚠️ <a href="#network_type">network_type</a></li>
+<li>⚠️ <a href="#fallback_network_type">fallback_network_type</a></li>
+</ul>
+</aside>
+<h3 id="structure">ഘടന</h3>
+<pre><code class="language-json">{
+  &quot;detour&quot;: &quot;&quot;,
+  &quot;bind_interface&quot;: &quot;&quot;,
+  &quot;inet4_bind_address&quot;: &quot;&quot;,
+  &quot;inet6_bind_address&quot;: &quot;&quot;,
+  &quot;bind_address_no_port&quot;: false,
+  &quot;routing_mark&quot;: 0,
+  &quot;reuse_addr&quot;: false,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;connect_timeout&quot;: &quot;&quot;,
+  &quot;tcp_fast_open&quot;: false,
+  &quot;tcp_multi_path&quot;: false,
+  &quot;disable_tcp_keep_alive&quot;: false,
+  &quot;tcp_keep_alive&quot;: &quot;&quot;,
+  &quot;tcp_keep_alive_interval&quot;: &quot;&quot;,
+  &quot;udp_fragment&quot;: false,
+
+  &quot;domain_resolver&quot;: &quot;&quot;, // അല്ലെങ്കിൽ {}
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;network_type&quot;: [],
+  &quot;fallback_network_type&quot;: [],
+  &quot;fallback_delay&quot;: &quot;&quot;,
+
+  // കാലഹരണപ്പെട്ടത്
+  
+  &quot;domain_strategy&quot;: &quot;&quot;
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>ഉള്ളടക്കം ഒരു ഇനം മാത്രമാകുമ്പോൾ നിങ്ങൾക്ക് JSON Array [] ടാഗ് ഒഴിവാക്കാം</p>
+</aside>
+<h3 id="fields">ഫീൽഡുകൾ</h3>
+<h4 id="detour">detour</h4>
+<p>അപ്‌സ്ട്രീം ഔട്ട്‌ബൗണ്ടിന്റെ ടാഗ്.</p>
+<p>പ്രവർത്തനക്ഷമമാക്കിയാൽ, മറ്റ് എല്ലാ ഫീൽഡുകളും അവഗണിക്കപ്പെടും.</p>
+<h4 id="bind_interface">bind_interface</h4>
+<p>ബൈൻഡ് ചെയ്യേണ്ട നെറ്റ്‌വർക്ക് ഇന്റർഫേസ്.</p>
+<h4 id="inet4_bind_address">inet4_bind_address</h4>
+<p>ബൈൻഡ് ചെയ്യേണ്ട IPv4 വിലാസം.</p>
+<h4 id="inet6_bind_address">inet6_bind_address</h4>
+<p>ബൈൻഡ് ചെയ്യേണ്ട IPv6 വിലാസം.</p>
+<h4 id="bind_address_no_port">bind_address_no_port</h4>
+<aside data-type="info" data-title="">
+<p>Linux-ൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>ഒരു സോഴ്സ് വിലാസത്തിലേക്ക് ബൈൻഡ് ചെയ്യുമ്പോൾ ഒരു പോർട്ട് റിസർവ് ചെയ്യരുത്.</p>
+<p>പൂർണ്ണ 4-ടപ്പിൾ (സോഴ്സ് IP, സോഴ്സ് പോർട്ട്, ലക്ഷ്യസ്ഥാന IP, ലക്ഷ്യസ്ഥാന പോർട്ട്) വ്യത്യസ്തമായിരിക്കുന്നിടത്തോളം ഒന്നിലധികം കണക്ഷനുകൾക്കായി ഒരേ സോഴ്സ് പോർട്ട് പുനരുപയോഗിക്കാൻ ഇത് അനുവദിക്കുന്നു.</p>
+<h4 id="routing_mark">routing_mark</h4>
+<aside data-type="info" data-title="">
+<p>Linux-ൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>netfilter റൂട്ടിംഗ് മാർക്ക് സജ്ജീകരിക്കുക.</p>
+<p>പൂർണ്ണസംഖ്യകളും (ഉദാ. <code>1234</code>) സ്ട്രിംഗ് ഹെക്സാഡെസിമലുകളും (ഉദാ. <code>&quot;0x1234&quot;</code>) പിന്തുണയ്ക്കുന്നു.</p>
+<h4 id="reuse_addr">reuse_addr</h4>
+<p>ലിസണർ വിലാസം പുനരുപയോഗിക്കുക.</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="">
+<p>Linux-ൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>നെറ്റ്‌വർക്ക് നെയിംസ്‌പേസ്, പേര് അല്ലെങ്കിൽ പാത സജ്ജീകരിക്കുക.</p>
+<p>sing-box 1.14.0 മുതൽ, ഒരു <a href="/ml/docs/configuration/network-namespace/">നെറ്റ്‌വർക്ക് നെയിംസ്‌പേസിന്റെ</a> ടാഗും ഉപയോഗിക്കാം.
+ഒരു <code>unshare</code> നെറ്റ്‌വർക്ക് നെയിംസ്‌പേസിനെ പരാമർശിക്കുന്നത് ഒഴിവാക്കണം.</p>
+<h4 id="connect_timeout">connect_timeout</h4>
+<p>കണക്റ്റ് ടൈംഔട്ട്, golang-ന്റെ Duration ഫോർമാറ്റിൽ.</p>
+<p>ഡ്യൂറേഷൻ സ്ട്രിംഗ് എന്നത് ചിഹ്നത്തോടുകൂടിയതോ അല്ലാതെയോ ഉള്ള ദശാംശ സംഖ്യകളുടെ ക്രമമാണ്, ഓരോന്നിനും ഓപ്ഷണൽ ഭിന്നസംഖ്യയും യൂണിറ്റ് സഫിക്സും ഉണ്ടാകും, ഉദാഹരണത്തിന് &quot;300ms&quot;, &quot;-1.5h&quot; അല്ലെങ്കിൽ &quot;2h45m&quot;.
+സാധുവായ സമയ യൂണിറ്റുകൾ &quot;ns&quot;, &quot;us&quot; (അല്ലെങ്കിൽ &quot;µs&quot;), &quot;ms&quot;, &quot;s&quot;, &quot;m&quot;, &quot;h&quot; എന്നിവയാണ്.</p>
+<h4 id="tcp_fast_open">tcp_fast_open</h4>
+<p>TCP Fast Open പ്രവർത്തനക്ഷമമാക്കുക.</p>
+<h4 id="tcp_multi_path">tcp_multi_path</h4>
+<aside data-type="warn" data-title="">
+<p>Go 1.21 ആവശ്യമാണ്.</p>
+</aside>
+<p>TCP Multi Path പ്രവർത്തനക്ഷമമാക്കുക.</p>
+<h4 id="disable_tcp_keep_alive">disable_tcp_keep_alive</h4>
+<p>TCP കീപ്പ് അലൈവ് പ്രവർത്തനരഹിതമാക്കുക.</p>
+<h4 id="tcp_keep_alive">tcp_keep_alive</h4>
+<aside data-type="info" data-title="">
+<p>ഡിഫോൾട്ട് മൂല്യം <code>10m</code>-ൽ നിന്ന് <code>5m</code> ആയി മാറ്റി.</p>
+</aside>
+<p>TCP കീപ്പ് അലൈവ് പ്രാരംഭ കാലയളവ്.</p>
+<p>ഡിഫോൾട്ടായി <code>5m</code> ഉപയോഗിക്കുന്നു.</p>
+<h4 id="tcp_keep_alive_interval">tcp_keep_alive_interval</h4>
+<p>TCP കീപ്പ് അലൈവ് ഇടവേള.</p>
+<p>ഡിഫോൾട്ടായി <code>75s</code> ഉപയോഗിക്കുന്നു.</p>
+<h4 id="udp_fragment">udp_fragment</h4>
+<p>UDP ഫ്രാഗ്മെന്റേഷൻ പ്രവർത്തനക്ഷമമാക്കുക.</p>
+<h4 id="domain_resolver">domain_resolver</h4>
+<aside data-type="warn" data-title="">
+<p><code>outbound</code> DNS നിയമ ഇനങ്ങൾ ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, sing-box 1.14.0-ൽ നീക്കം ചെയ്യപ്പെടും, അതിനാൽ sing-box 1.14.0 മുതൽ സെർവർ വിലാസത്തിൽ ഡൊമെയ്ൻ നാമം ഉപയോഗിക്കുന്ന ഔട്ട്‌ബൗണ്ട്/എൻഡ്‌പോയിന്റുകൾക്ക് ഈ ഇനം ആവശ്യമാണ്.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>ഒരൊറ്റ DNS സെർവർ മാത്രം കോൺഫിഗർ ചെയ്യുമ്പോൾ <code>domain_resolver</code> അല്ലെങ്കിൽ <code>route.default_domain_resolver</code> ഓപ്ഷണലാണ്.</p>
+</aside>
+<p>ഡൊമെയ്ൻ നാമങ്ങൾ റിസോൾവ് ചെയ്യാൻ ഉപയോഗിക്കേണ്ട ഡൊമെയ്ൻ റിസോൾവർ സജ്ജീകരിക്കുക.</p>
+<p>ഈ ഓപ്ഷൻ <code>action</code> ഫീൽഡ് ഇല്ലാതെ <a href="/ml/docs/configuration/dns/rule_action/#route">route DNS നിയമ പ്രവർത്തനത്തിന്റെ</a> അതേ ഫോർമാറ്റ് ഉപയോഗിക്കുന്നു.</p>
+<p>ഈ ഓപ്ഷൻ നേരിട്ട് ഒരു സ്ട്രിംഗായി സജ്ജീകരിക്കുന്നത് ഈ ഓപ്ഷന്റെ <code>server</code> സജ്ജീകരിക്കുന്നതിന് തുല്യമാണ്.</p>
+<table>
+<thead>
+<tr><th>ഔട്ട്‌ബൗണ്ട്/എൻഡ്‌പോയിന്റുകൾ</th><th>ബാധിക്കപ്പെടുന്ന ഡൊമെയ്നുകൾ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>അഭ്യർത്ഥനയിലെ ഡൊമെയ്ൻ</td></tr>
+<tr><td>മറ്റുള്ളവ</td><td>സെർവർ വിലാസത്തിലെ ഡൊമെയ്ൻ, ECH കോൺഫിഗ് അന്വേഷണത്തിന്റെ ഡൊമെയ്ൻ</td></tr>
+</tbody>
+</table>
+<h4 id="network_strategy">network_strategy</h4>
+<aside data-type="info" data-title="">
+<p><code>auto_detect_interface</code> പ്രവർത്തനക്ഷമമാക്കിയ Android, Apple പ്ലാറ്റ്‌ഫോമുകളിലെ ഗ്രാഫിക്കൽ ക്ലയന്റുകളിൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>നെറ്റ്‌വർക്ക് ഇന്റർഫേസുകൾ തിരഞ്ഞെടുക്കാനുള്ള തന്ത്രം.</p>
+<p>ലഭ്യമായ മൂല്യങ്ങൾ:</p>
+<ul>
+<li><code>default</code> (ഡിഫോൾട്ട്): ഡിഫോൾട്ട് നെറ്റ്‌വർക്കിലേക്കോ <code>network_type</code>-ൽ വ്യക്തമാക്കിയ നെറ്റ്‌വർക്കുകളിലേക്കോ ക്രമത്തിൽ കണക്റ്റ് ചെയ്യുക.</li>
+<li><code>hybrid</code>: എല്ലാ നെറ്റ്‌വർക്കുകളിലേക്കോ <code>network_type</code>-ൽ വ്യക്തമാക്കിയ നെറ്റ്‌വർക്കുകളിലേക്കോ ഒരേസമയം കണക്റ്റ് ചെയ്യുക.</li>
+<li><code>fallback</code>: ഡിഫോൾട്ട് നെറ്റ്‌വർക്കിലേക്കോ <code>network_type</code>-ൽ വ്യക്തമാക്കിയ മുൻഗണനാ നെറ്റ്‌വർക്കുകളിലേക്കോ ഒരേസമയം കണക്റ്റ് ചെയ്യുക, ലഭ്യമല്ലാതാകുമ്പോഴോ ടൈംഔട്ട് ആകുമ്പോഴോ ഫോൾബാക്ക് നെറ്റ്‌വർക്കുകൾ ശ്രമിക്കുക.</li>
+</ul>
+<p>ഫോൾബാക്കിനായി, മുൻഗണനാ ഇന്റർഫേസുകൾ പരാജയപ്പെടുമ്പോഴോ ടൈംഔട്ട് ആകുമ്പോഴോ, അത് 15s ഫാസ്റ്റ് ഫോൾബാക്ക് അവസ്ഥയിലേക്ക് പ്രവേശിക്കുന്നു (എല്ലാ മുൻഗണനാ, ഫോൾബാക്ക് നെറ്റ്‌വർക്കുകളിലേക്കും ഒരേസമയം കണക്റ്റ് ചെയ്യുന്നു), മുൻഗണനാ നെറ്റ്‌വർക്കുകൾ വീണ്ടെടുത്താൽ ഉടൻ പുറത്തുകടക്കുന്നു.</p>
+<p><code>bind_interface</code>, <code>inet4_bind_address</code>, <code>inet6_bind_address</code> എന്നിവയുമായി വൈരുദ്ധ്യമുണ്ട്.</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p><code>auto_detect_interface</code> പ്രവർത്തനക്ഷമമാക്കിയ Android, Apple പ്ലാറ്റ്‌ഫോമുകളിലെ ഗ്രാഫിക്കൽ ക്ലയന്റുകളിൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p><code>default</code> അല്ലെങ്കിൽ <code>hybrid</code> നെറ്റ്‌വർക്ക് തന്ത്രം ഉപയോഗിക്കുമ്പോൾ ഉപയോഗിക്കേണ്ട നെറ്റ്‌വർക്ക് തരങ്ങൾ അല്ലെങ്കിൽ <code>fallback</code> നെറ്റ്‌വർക്ക് തന്ത്രം ഉപയോഗിക്കുമ്പോൾ ഉപയോഗിക്കേണ്ട മുൻഗണനാ നെറ്റ്‌വർക്ക് തരങ്ങൾ.</p>
+<p>ലഭ്യമായ മൂല്യങ്ങൾ: <code>wifi</code>, <code>cellular</code>, <code>ethernet</code>, <code>other</code>.</p>
+<p>ഡിഫോൾട്ടായി ഉപകരണത്തിന്റെ ഡിഫോൾട്ട് നെറ്റ്‌വർക്ക് ഉപയോഗിക്കുന്നു.</p>
+<h4 id="fallback_network_type">fallback_network_type</h4>
+<aside data-type="info" data-title="">
+<p><code>auto_detect_interface</code> പ്രവർത്തനക്ഷമമാക്കിയ Android, Apple പ്ലാറ്റ്‌ഫോമുകളിലെ ഗ്രാഫിക്കൽ ക്ലയന്റുകളിൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p><code>fallback</code> നെറ്റ്‌വർക്ക് തന്ത്രം ഉപയോഗിക്കുമ്പോൾ മുൻഗണനാ നെറ്റ്‌വർക്കുകൾ ലഭ്യമല്ലാതാകുമ്പോഴോ ടൈംഔട്ട് ആകുമ്പോഴോ ഉപയോഗിക്കേണ്ട ഫോൾബാക്ക് നെറ്റ്‌വർക്ക് തരങ്ങൾ.</p>
+<p>ഡിഫോൾട്ടായി മുൻഗണനാ നെറ്റ്‌വർക്കുകൾ ഒഴികെയുള്ള മറ്റ് എല്ലാ നെറ്റ്‌വർക്കുകളും ഉപയോഗിക്കുന്നു.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<aside data-type="info" data-title="">
+<p><code>auto_detect_interface</code> പ്രവർത്തനക്ഷമമാക്കിയ Android, Apple പ്ലാറ്റ്‌ഫോമുകളിലെ ഗ്രാഫിക്കൽ ക്ലയന്റുകളിൽ മാത്രം പിന്തുണയ്ക്കുന്നു.</p>
+</aside>
+<p>ഒരു RFC 6555 ഫാസ്റ്റ് ഫോൾബാക്ക് കണക്ഷൻ ആരംഭിക്കുന്നതിന് മുമ്പ് കാത്തിരിക്കേണ്ട സമയം.</p>
+<p><code>domain_strategy</code>-യ്ക്ക്, IPv4/IPv6 തെറ്റായി കോൺഫിഗർ ചെയ്തതായി കണക്കാക്കി മറ്റ് തരത്തിലുള്ള വിലാസങ്ങളിലേക്ക് ഫോൾബാക്ക് ചെയ്യുന്നതിന് മുമ്പ് കണക്ഷൻ വിജയിക്കാനായി കാത്തിരിക്കേണ്ട സമയം.</p>
+<p><code>network_strategy</code>-യ്ക്ക്, മറ്റ് ഇന്റർഫേസുകളിലേക്ക് ഫോൾബാക്ക് ചെയ്യുന്നതിന് മുമ്പ് കണക്ഷൻ വിജയിക്കാനായി കാത്തിരിക്കേണ്ട സമയം.</p>
+<p><code>domain_strategy</code> അല്ലെങ്കിൽ <code>network_strategy</code> സജ്ജീകരിക്കുമ്പോൾ മാത്രമേ ബാധകമാകൂ.</p>
+<p>ഡിഫോൾട്ടായി <code>300ms</code> ഉപയോഗിക്കുന്നു.</p>
+<h4 id="domain_strategy">domain_strategy</h4>
+<aside data-type="error" data-title="sing-box 1.12.0-ൽ ഒഴിവാക്കി">
+<p><code>domain_strategy</code> ഒഴിവാക്കപ്പെട്ടിരിക്കുന്നു, sing-box 1.14.0-ൽ നീക്കം ചെയ്യപ്പെടും, <a href="/ml/docs/migration/#migrate-outbound-domain-strategy-option-to-domain-resolver">മൈഗ്രേഷൻ</a> കാണുക.</p>
+</aside>
+<p>ലഭ്യമായ മൂല്യങ്ങൾ: <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>.</p>
+<p>സജ്ജീകരിച്ചാൽ, കണക്റ്റ് ചെയ്യുന്നതിന് മുമ്പ് അഭ്യർത്ഥിച്ച ഡൊമെയ്ൻ നാമം IP ആയി റിസോൾവ് ചെയ്യപ്പെടും.</p>
+<table>
+<thead>
+<tr><th>ഔട്ട്‌ബൗണ്ട്</th><th>ബാധിക്കപ്പെടുന്ന ഡൊമെയ്നുകൾ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>direct</code></td><td>അഭ്യർത്ഥനയിലെ ഡൊമെയ്ൻ</td></tr>
+<tr><td>മറ്റുള്ളവ</td><td>സെർവർ വിലാസത്തിലെ ഡൊമെയ്ൻ</td></tr>
+</tbody>
+</table>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ml","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"ഡയൽ ഫീൽഡുകൾ","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/dial","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ml","slug":["configuration","shared","dial"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ml","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ml","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ഡയൽ ഫീൽഡുകൾ · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ml/docs/configuration/shared/dial/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

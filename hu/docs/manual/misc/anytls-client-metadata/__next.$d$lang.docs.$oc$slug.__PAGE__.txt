@@ -1,0 +1,93 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:Tf6b,<p>Az AnyTLS protokollnak van egy tervezési hibája: a beállítási kerete megköveteli a klienstől,
+hogy elküldje szoftvernevét és verzióját a szervernek, a protokollspecifikáció pedig
+előírja, hogy a kliensek ne álcázzák ezt az információt.</p>
+<p>Ez a mező nem szolgál semmilyen protokollcélt – az AnyTLS már rendelkezik külön verziómezővel
+a kompatibilitás egyeztetésére, és a nyílt forráskódú szervermegvalósítás
+nem használja a kliens metaadatait. A mező azonban lehetővé teszi a szolgáltatóknak a klienstípusok gyűjtését és nyomon követését, a
+platformspecifikus kliensek esetében pedig olyan magánjellegű adatok kikövetkeztetését, mint az operációs rendszer típusa és verziótartománya –
+ami olyan dolog, aminek nem lenne szabad megjelennie, és amit a felhasználók nem is várnak el egy
+cenzúraellenes protokollban. Jelentéseket kaptunk arról, hogy
+kereskedelmi proxyszolgáltatók ezt az információt használják az AnyTLS által a sing-box
+integrációjához biztosított hivatalos könyvtárból érkező kapcsolatok azonosítására és blokkolására,
+állítólag azért, mert visszaélő felhasználók sing-boxszal vagy ugyanezt a hivatalos könyvtárat használó kliensekkel csatlakoznak a szervereikhez. Ez arra utal, hogy
+a kliens metaadatait a gyakorlatban is gyűjtik és megkülönböztetésre használják.</p>
+<p>A protokollspecifikáció azt állítja, hogy „álcázásának nincs értéke”. Ezzel
+nem értünk egyet: a helyzet analóg azzal, ahogy a böngészők megvalósítják a TLS ECH GREASE-t –
+enélkül az adatvédelmet szem előtt tartó kliensek ujjlenyomat alapján azonosíthatók és
+eltérő elbánásban részesíthetők.</p>
+<h2 id="status">Állapot</h2>
+<h3 id="2025-02-20">2025-02-20</h3>
+<p>Beolvasztottuk a
+<a href="https://github.com/SagerNet/sing-box/pull/2615">protokollt hozzáadó pull requestet</a>.
+Mivel a számunkra biztosított megvalósításban a metaadat <code>sing-anytls/&lt;library version&gt;</code> értékre volt rögzítve,
+és nem vizsgáltuk meg alaposan a protokollspecifikációt és a többi megvalósítást, tévesen azt hittük, hogy
+ez nem minősül személyes adatnak.</p>
+<h3 id="2025-04-05">2025-04-05</h3>
+<p>A protokolldokumentum
+<a href="https://github.com/anytls/anytls-go/commit/8812aae7ab29dd88bb89067b9ca676e2e7e29171">kiegészült</a>
+azzal a követelménnyel, hogy a harmadik féltől származó megvalósítások töltsék ki a valódi szoftvernevet
+és verziót, azt állítva, hogy „álcázásának nincs értéke”.</p>
+<h3 id="2026-07-18">2026-07-18</h3>
+<p>A <a href="https://github.com/SagerNet/sing-box/pull/4311">sing-boxhoz benyújtott egyik pull requestről</a>
+kiderült, hogy emellett feltölti a <code>sing-box</code> nevet és a tényleges verziót is;
+a változtatást ezt követően visszavontuk, és soha nem került kiadásra.</p>
+<h3 id="2026-08-03">2026-08-03</h3>
+<p>Megjelent a sing-box 1.13.16 és a 1.14.0-beta.5; az AnyTLS kérésekben szereplő kliens metaadat
+mostantól alapértelmezés szerint üres. A kompatibilitás érdekében a
+kimenő kapcsolatok <a href="/hu/docs/configuration/outbound/anytls/#client_metadata">client_metadata</a>
+beállításával a felhasználók egyéni értéket adhatnak meg.</p>
+<p>Mivel a nyílt forráskódú szervermegvalósítás nem használja ezt az információt, és
+nincs jogos felhasználási célja, ez nem minősül kompatibilitástörő változtatásnak.</p>
+<h2 id="recommendations">Ajánlások</h2>
+<p>Javasoljuk, hogy az AnyTLS protokoll távolítsa el a kliens metaadatokat, vagy váltsa fel
+olyan beállítással, amely alapértelmezés szerint nem kerül elküldésre, és a felhasználó által testreszabható;
+valamint hogy más kliensmegvalósítások is tegyenek lépéseket a kliens metaadatokon alapuló statisztikagyűjtés és megkülönböztetés közös megállítása érdekében.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"hu","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"AnyTLS kliens metaadatok","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"manual/misc/anytls-client-metadata","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"hu","slug":["manual","misc","anytls-client-metadata"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"hu","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"hu","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"AnyTLS kliens metaadatok · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/hu/docs/manual/misc/anytls-client-metadata/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

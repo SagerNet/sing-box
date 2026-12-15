@@ -1,0 +1,101 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T13fa,<p>sing-box-ലേക്ക് പൂർണ്ണമായി വിവർത്തനം ചെയ്യാൻ കഴിയാത്ത മറ്റ് പ്രോജക്റ്റുകളിൽ നിന്നുള്ള ചില റൂൾ സെറ്റ് ഫോർമാറ്റുകൾ sing-box പിന്തുണയ്ക്കുന്നു, നിലവിൽ AdGuard DNS ഫിൽട്ടർ മാത്രം.</p>
+<p>ഈ ഫോർമാറ്റുകൾ സോഴ്സ് ഫോർമാറ്റുകളായി നേരിട്ട് പിന്തുണയ്ക്കുന്നില്ല, പകരം നിങ്ങൾ അവയെ ബൈനറി റൂൾ സെറ്റിലേക്ക് പരിവർത്തനം ചെയ്യേണ്ടതുണ്ട്.</p>
+<h2 id="convert">പരിവർത്തനം ചെയ്യുക</h2>
+<p>ബൈനറി റൂൾ സെറ്റിലേക്ക് പരിവർത്തനം ചെയ്യാൻ <code>sing-box rule-set convert --type adguard [--output &lt;file-name&gt;.srs] &lt;file-name&gt;.txt</code> ഉപയോഗിക്കുക.</p>
+<h2 id="performance">പ്രകടനം</h2>
+<p>AdGuard എല്ലാ നിയമങ്ങളും മെമ്മറിയിൽ സൂക്ഷിക്കുകയും അവയെ ക്രമത്തിൽ പൊരുത്തപ്പെടുത്തുകയും ചെയ്യുന്നു, എന്നാൽ sing-box ഉയർന്ന പ്രകടനവും കുറഞ്ഞ മെമ്മറി ഉപയോഗവും തിരഞ്ഞെടുക്കുന്നു. ഇതിന്റെ വിട്ടുവീഴ്ച എന്ന നിലയിൽ, ഏത് നിയമ ഇനമാണ് പൊരുത്തപ്പെട്ടതെന്ന് നിങ്ങൾക്ക് അറിയാൻ കഴിയില്ല.</p>
+<h2 id="compatibility">അനുയോജ്യത</h2>
+<p><a href="https://github.com/AdguardTeam/AdGuardSDNSFilter">AdGuardSDNSFilter</a>-ലെ മിക്കവാറും എല്ലാ നിയമങ്ങളും <a href="https://github.com/ppfeufer/adguard-filter-list">adguard-filter-list</a>-ൽ ലിസ്റ്റ് ചെയ്തിട്ടുള്ള റൂൾ സെറ്റുകളിലെ നിയമങ്ങളും പിന്തുണയ്ക്കുന്നു.</p>
+<h2 id="supported-formats">പിന്തുണയ്ക്കുന്ന ഫോർമാറ്റുകൾ</h2>
+<h3 id="adguard-filter">AdGuard ഫിൽട്ടർ</h3>
+<h4 id="basic-rule-syntax">അടിസ്ഥാന നിയമ സിന്റാക്സ്</h4>
+<table>
+<thead>
+<tr><th>സിന്റാക്സ്</th><th>പിന്തുണ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>@@</code></td><td>✅</td></tr>
+<tr><td><code>||</code></td><td>✅</td></tr>
+<tr><td><code>|</code></td><td>✅</td></tr>
+<tr><td><code>^</code></td><td>✅</td></tr>
+<tr><td><code>*</code></td><td>✅</td></tr>
+</tbody>
+</table>
+<h4 id="host-syntax">ഹോസ്റ്റ് സിന്റാക്സ്</h4>
+<table>
+<thead>
+<tr><th>സിന്റാക്സ്</th><th>ഉദാഹരണം</th><th>പിന്തുണ</th></tr>
+</thead>
+<tbody>
+<tr><td>സ്കീം</td><td><code>https://</code></td><td>⚠️ അവഗണിച്ചു</td></tr>
+<tr><td>ഡൊമെയ്ൻ ഹോസ്റ്റ്</td><td><code>example.org</code></td><td>✅</td></tr>
+<tr><td>IP ഹോസ്റ്റ്</td><td><code>1.1.1.1</code>, <code>10.0.0.</code></td><td>❌</td></tr>
+<tr><td>റെഗുലർ എക്സ്പ്രഷൻ</td><td><code>/regexp/</code></td><td>✅</td></tr>
+<tr><td>പോർട്ട്</td><td><code>example.org:80</code></td><td>❌</td></tr>
+<tr><td>പാത</td><td><code>example.org/path/ad.js</code></td><td>❌</td></tr>
+</tbody>
+</table>
+<h4 id="modifier-syntax">മോഡിഫയർ സിന്റാക്സ്</h4>
+<table>
+<thead>
+<tr><th>മോഡിഫയർ</th><th>പിന്തുണ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>$important</code></td><td>✅</td></tr>
+<tr><td><code>$dnsrewrite=0.0.0.0</code></td><td>⚠️ അവഗണിച്ചു</td></tr>
+<tr><td>മറ്റ് ഏതെങ്കിലും മോഡിഫയറുകൾ</td><td>❌</td></tr>
+</tbody>
+</table>
+<h3 id="hosts">Hosts</h3>
+<p><code>0.0.0.0</code> IP വിലാസങ്ങളുള്ള ഇനങ്ങൾ മാത്രമേ സ്വീകരിക്കുകയുള്ളൂ.</p>
+<h3 id="simple">ലളിതം</h3>
+<p>എല്ലാ നിയമ വരികളും സാധുവായ ഡൊമെയ്നുകളാകുമ്പോൾ, അവയെ ലളിതമായ വരി-വരിയായുള്ള ഡൊമെയ്ൻ നിയമങ്ങളായി കണക്കാക്കുന്നു, അവ hosts പോലെ തന്നെ കൃത്യമായ അതേ ഡൊമെയ്നുമായി മാത്രമേ പൊരുത്തപ്പെടൂ.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ml","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"AdGuard DNS ഫിൽട്ടർ","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/rule-set/adguard","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ml","slug":["configuration","rule-set","adguard"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ml","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ml","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"AdGuard DNS ഫിൽട്ടർ · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ml/docs/configuration/rule-set/adguard/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

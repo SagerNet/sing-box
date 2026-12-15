@@ -1,0 +1,174 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T33bc,<h2 id="1150">1.15.0</h2>
+<h4 id="tun-stack-option">Параметр TUN <code>stack</code></h4>
+<p>Параметр TUN <code>stack</code> застарів і буде видалений у sing-box 1.17.0.</p>
+<p>Починаючи з 1.15.0 sing-tun використовує власний стек TCP/IP із суттєвими покращеннями порівняно
+з усіма попередніми реалізаціями щодо пікової продуктивності, енергоефективності та споживання памʼяті.
+Видаліть параметр <code>stack</code>, щоб використовувати його, див. <a href="/uk/docs/migration/#migrate-tun-stack">Міграція</a>.</p>
+<p><a href="/uk/docs/installation/build-from-source/#build-tags">Тег збірки</a> <code>with_gvisor</code> більше не додається за замовчуванням;
+налаштування <code>gvisor</code> або <code>mixed</code> без нього викликає попередження про застарілість і повернення до власного стека TCP/IP sing-tun.</p>
+<h4 id="numeric-fallback_delay-in-route-rule-actions">Числовий <code>fallback_delay</code> у діях правил маршрутизації</h4>
+<p>Числовий формат <code>fallback_delay</code> у діях правил маршрутизації застарів,
+використовуйте замість нього рядок тривалості (наприклад, <code>&quot;300ms&quot;</code>).</p>
+<p>Старий формат буде видалено в sing-box 1.17.0.</p>
+<h2 id="11410">1.14.10</h2>
+<h4 id="служби-ccm-та-ocm">Служби CCM та OCM</h4>
+<p>Служби CCM та OCM видалено в sing-box 1.14.10.</p>
+<p>Таке використання не має цінності; використовуйте замість нього ADE. Обидві служби вже давно не можуть працювати належним чином і несуть ризики.</p>
+<h2 id="1140">1.14.0</h2>
+<h4 id="legacy-download_detour-remote-rule-set-option">Застарілий параметр віддаленого набору правил <code>download_detour</code></h4>
+<p>Застарілий параметр віддаленого набору правил <code>download_detour</code> визнано застарілим,
+використовуйте замість нього <code>http_client</code>.</p>
+<p>Старе поле буде видалено в sing-box 1.16.0.</p>
+<h4 id="implicit-default-http-client">Неявний HTTP-клієнт за замовчуванням</h4>
+<p>Неявний HTTP-клієнт за замовчуванням, який використовує вихідний за замовчуванням для віддалених наборів правил, застарів.
+Налаштуйте <code>http_clients</code> та <code>route.default_http_client</code> явно.</p>
+<p>Стару поведінку буде видалено в sing-box 1.16.0.</p>
+<h4 id="inline-acme-options-in-tls">Вбудовані параметри ACME в TLS</h4>
+<p>Вбудовані параметри ACME (<code>tls.acme</code>) застаріли
+та можуть бути замінені постачальником сертифікатів ACME,
+див. <a href="/uk/docs/migration/#migrate-inline-acme-to-certificate-provider">Міграція</a>.</p>
+<p>Старі поля буде видалено в sing-box 1.16.0.</p>
+<h4 id="legacy-strategy-dns-rule-action-option">Застарілий параметр дії правила DNS <code>strategy</code></h4>
+<p>Застарілий параметр дії правила DNS <code>strategy</code> визнано застарілим.</p>
+<p>Старі поля буде видалено в sing-box 1.16.0.</p>
+<h4 id="legacy-rule_set_ip_cidr_accept_empty-dns-rule-item">Застарілий елемент правила DNS <code>rule_set_ip_cidr_accept_empty</code></h4>
+<p>Застарілий елемент правила DNS <code>rule_set_ip_cidr_accept_empty</code> визнано застарілим,
+див. <a href="/uk/docs/migration/#migrate-address-filter-fields-to-response-matching">Міграція</a>.</p>
+<p>Старі поля буде видалено в sing-box 1.16.0.</p>
+<h4 id="independent_cache-dns-option">Параметр DNS <code>independent_cache</code></h4>
+<p>Параметр DNS <code>independent_cache</code> застарів,
+див. <a href="/uk/docs/migration/#migrate-independent-dns-cache">Міграція</a>.</p>
+<p>Старі поля буде видалено в sing-box 1.16.0.</p>
+<h4 id="store_rdrc-cache-file-option">Параметр файлу кешу <code>store_rdrc</code></h4>
+<p>Параметр файлу кешу <code>store_rdrc</code> застарів,
+див. <a href="/uk/docs/migration/#migrate-store_rdrc">Міграція</a>.</p>
+<p>Старі поля буде видалено в sing-box 1.16.0.</p>
+<h4 id="legacy-address-filter-fields-in-dns-rules">Застарілі поля фільтрації адрес у правилах DNS</h4>
+<p>Застарілі поля фільтрації адрес (<code>ip_cidr</code>, <code>ip_is_private</code> без <code>match_response</code>)
+у правилах DNS застаріли,
+див. <a href="/uk/docs/migration/#migrate-address-filter-fields-to-response-matching">Міграція</a>.</p>
+<p>Стару поведінку буде видалено в sing-box 1.16.0.</p>
+<h2 id="1120">1.12.0</h2>
+<h4 id="legacy-dns-server-formats">Застарілі формати DNS-серверів</h4>
+<p>DNS-сервери перероблено,
+див. <a href="/uk/docs/migration/#migrate-to-new-dns-server-formats">Міграція</a>.</p>
+<p>Старі формати видалено в sing-box 1.14.0.</p>
+<h4 id="outbound-dns-rule-item">Елемент правила DNS <code>outbound</code></h4>
+<p>Застарілі правила DNS з <code>outbound</code> визнано застарілими
+та можуть бути замінені полями підключення,
+див. <a href="/uk/docs/migration/#migrate-outbound-dns-rule-items-to-domain-resolver">Міграція</a>.</p>
+<h4 id="legacy-ech-fields">Застарілі поля ECH</h4>
+<p>У sing-box 1.12.0 підтримку ECH переведено на стандартну бібліотеку,
+яка не підтримує постквантові схеми підпису (PQ),
+тому <code>pq_signature_schemes_enabled</code> застаріло й більше не працює.</p>
+<p>Крім того, <code>dynamic_record_sizing_disabled</code> не має стосунку до ECH,
+було додано помилково, визнано застарілим і більше не працює.</p>
+<p>Ці поля видалено в sing-box 1.13.0.</p>
+<h2 id="1110">1.11.0</h2>
+<h4 id="legacy-special-outbounds">Застарілі спеціальні вихідні</h4>
+<p>Застарілі спеціальні вихідні (<code>block</code> / <code>dns</code>) визнано застарілими
+та можуть бути замінені діями правил,
+див. <a href="/uk/docs/migration/#migrate-legacy-special-outbounds-to-rule-actions">Міграція</a>.</p>
+<p>Старі поля видалено в sing-box 1.13.0.</p>
+<h4 id="legacy-inbound-fields">Застарілі поля вхідних</h4>
+<p>Застарілі поля вхідних (<code>inbound.&lt;sniff/domain_strategy/...&gt;</code>) визнано застарілими
+та можуть бути замінені діями правил,
+див. <a href="/uk/docs/migration/#migrate-legacy-inbound-fields-to-rule-actions">Міграція</a>.</p>
+<p>Старі поля видалено в sing-box 1.13.0.</p>
+<h4 id="destination-override-fields-in-direct-outbound">Поля перевизначення призначення у вихідному direct</h4>
+<p>Поля перевизначення призначення (<code>override_address</code> / <code>override_port</code>) у вихідному direct застаріли
+та можуть бути замінені діями правил,
+див. <a href="/uk/docs/migration/#migrate-destination-override-fields-to-route-options">Міграція</a>.</p>
+<p>Старі поля видалено в sing-box 1.13.0.</p>
+<h4 id="wireguard-outbound">Вихідний WireGuard</h4>
+<p>Вихідний WireGuard застарів і може бути замінений кінцевою точкою,
+див. <a href="/uk/docs/migration/#migrate-wireguard-outbound-to-endpoint">Міграція</a>.</p>
+<p>Старий вихідний видалено в sing-box 1.13.0.</p>
+<h4 id="gso-option-in-tun">Параметр GSO в TUN</h4>
+<p>GSO не має переваг у сценаріях прозорого проксіювання, застарів і більше не працює в TUN.</p>
+<p>Старі поля видалено в sing-box 1.13.0.</p>
+<h2 id="1100">1.10.0</h2>
+<h4 id="tun-address-fields-are-merged">Обʼєднання адресних полів TUN</h4>
+<p>Поля <code>inet4_address</code> і <code>inet6_address</code> обʼєднано в <code>address</code>,
+<code>inet4_route_address</code> і <code>inet6_route_address</code> — у <code>route_address</code>,
+<code>inet4_route_exclude_address</code> і <code>inet6_route_exclude_address</code> — у <code>route_exclude_address</code>.</p>
+<p>Старі поля видалено в sing-box 1.12.0.</p>
+<h4 id="match-source-rule-items-are-renamed">Перейменування елементів правил зіставлення джерела</h4>
+<p>Елементи правил маршрутизації та DNS <code>rule_set_ipcidr_match_source</code> перейменовано на
+<code>rule_set_ip_cidr_match_source</code> і видалено в sing-box 1.11.0.</p>
+<h4 id="drop-support-for-go118-and-go119">Припинення підтримки go1.18 і go1.19</h4>
+<p>Через складнощі супроводу для компіляції sing-box 1.10.0 потрібен щонайменше Go 1.20.</p>
+<h2 id="180">1.8.0</h2>
+<h4 id="cache-file-and-related-features-in-clash-api">Файл кешу та повʼязані функції в Clash API</h4>
+<p><code>cache_file</code> і повʼязані функції в Clash API перенесено до незалежних параметрів <code>cache_file</code>,
+див. <a href="/uk/docs/migration/#migrate-cache-file-from-clash-api-to-independent-options">Міграція</a>.</p>
+<h4 id="geoip">GeoIP</h4>
+<p>GeoIP застарів і його видалено в sing-box 1.12.0.</p>
+<p>Національна база даних MaxMind GeoIP, будучи базою класифікації IP-адрес,
+не цілком підходить для розділення трафіку,
+а всі наявні реалізації мають високе споживання памʼяті та складність керування.</p>
+<p>У sing-box 1.8.0 представлено <a href="/uk/docs/configuration/rule-set/">набір правил</a>, який повністю замінює GeoIP,
+див. <a href="/uk/docs/migration/#migrate-geoip-to-rule-sets">Міграція</a>.</p>
+<h4 id="geosite">Geosite</h4>
+<p>Geosite застарів і його видалено в sing-box 1.12.0.</p>
+<p>Geosite — проєкт <code>domain-list-community</code>, підтримуваний V2Ray як раннє рішення для розділення трафіку, —
+має низку проблем, серед яких брак супроводу, неточні правила та складність керування.</p>
+<p>У sing-box 1.8.0 представлено <a href="/uk/docs/configuration/rule-set/">набір правил</a>, який повністю замінює Geosite,
+див. <a href="/uk/docs/migration/#migrate-geosite-to-rule-sets">Міграція</a>.</p>
+<h2 id="160">1.6.0</h2>
+<p>Наведені нижче функції було позначено як застарілі в 1.5.0 і повністю видалено в 1.6.0.</p>
+<h4 id="shadowsocksr">ShadowsocksR</h4>
+<p>Підтримка ShadowsocksR ніколи не була увімкнена за замовчуванням; оскільки найпоширеніша панель продажу проксі в
+тіньовій індустрії припинила використовувати цей протокол, продовжувати його підтримку немає сенсу.</p>
+<h4 id="proxy-protocol">Proxy Protocol</h4>
+<p>Proxy Protocol було додано через Pull Request, він має проблеми, використовується лише на бекенді HTTP-мультиплексорів на кшталт nginx,
+є інвазивним і не має сенсу для проксіювання.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"uk","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Список застарілих функцій","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"deprecated","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"uk","slug":["deprecated"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"uk","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"uk","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Список застарілих функцій · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/uk/docs/deprecated/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

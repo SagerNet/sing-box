@@ -1,0 +1,623 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/rule","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"bg","slug":["configuration","dns","rule"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"bg","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","bg","docs","configuration","dns","rule",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"bg","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T8b39,<aside data-type="info" data-title="Промени в sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#dns_server_address">dns_server_address</a></li>
+<li>➕ <a href="#dns_search_domain">dns_search_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Промени в sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#source_mac_address">source_mac_address</a></li>
+<li>➕ <a href="#source_hostname">source_hostname</a></li>
+<li>➕ <a href="#preferred_by">preferred_by</a></li>
+<li>➕ <a href="#match_response">match_response</a></li>
+<li>⏳ <a href="#rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</a></li>
+<li>➕ <a href="#response_rcode">response_rcode</a></li>
+<li>➕ <a href="#response_answer">response_answer</a></li>
+<li>➕ <a href="#response_ns">response_ns</a></li>
+<li>➕ <a href="#response_extra">response_extra</a></li>
+<li>➕ <a href="#package_name_regex">package_name_regex</a></li>
+<li>➕ <a href="#query_client_subnet">query_client_subnet</a></li>
+<li>➕ <a href="#query_dnssec">query_dnssec</a></li>
+<li>⚠️ <a href="#ip_version">ip_version</a></li>
+<li>⚠️ <a href="#query_type">query_type</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Промени в sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#interface_address">interface_address</a></li>
+<li>➕ <a href="#network_interface_address">network_interface_address</a></li>
+<li>➕ <a href="#default_interface_address">default_interface_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Промени в sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#ip_accept_any">ip_accept_any</a></li>
+<li>⏳ <a href="#outbound">outbound</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Промени в sing-box 1.11.0">
+<ul>
+<li>➕ <a href="#action">action</a></li>
+<li>⚠️ <a href="#server">server</a></li>
+<li>⚠️ <a href="#disable_cache">disable_cache</a></li>
+<li>⚠️ <a href="#rewrite_ttl">rewrite_ttl</a></li>
+<li>⚠️ <a href="#client_subnet">client_subnet</a></li>
+<li>➕ <a href="#network_type">network_type</a></li>
+<li>➕ <a href="#network_is_expensive">network_is_expensive</a></li>
+<li>➕ <a href="#network_is_constrained">network_is_constrained</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Промени в sing-box 1.10.0">
+<ul>
+<li>⏳ <a href="#rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</a></li>
+<li>➕ <a href="#rule_set_ip_cidr_match_source">rule_set_ip_cidr_match_source</a></li>
+<li>➕ <a href="#rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</a></li>
+<li>➕ <a href="#process_path_regex">process_path_regex</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Промени в sing-box 1.9.0">
+<ul>
+<li>➕ <a href="#geoip">geoip</a></li>
+<li>➕ <a href="#ip_cidr">ip_cidr</a></li>
+<li>➕ <a href="#ip_is_private">ip_is_private</a></li>
+<li>➕ <a href="#client_subnet">client_subnet</a></li>
+<li>➕ <a href="#rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Промени в sing-box 1.8.0">
+<ul>
+<li>➕ <a href="#rule_set">rule_set</a></li>
+<li>➕ <a href="#source_ip_is_private">source_ip_is_private</a></li>
+<li>⏳ <a href="#geoip">geoip</a></li>
+<li>⏳ <a href="#geosite">geosite</a></li>
+</ul>
+</aside>
+<h3 id="структура">Структура</h3>
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;inbound&quot;: [
+          &quot;mixed-in&quot;
+        ],
+        &quot;ip_version&quot;: 6,
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;HTTPS&quot;,
+          32768
+        ],
+        &quot;query_client_subnet&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;query_dnssec&quot;: false,
+        &quot;network&quot;: &quot;tcp&quot;,
+        &quot;auth_user&quot;: [
+          &quot;usera&quot;,
+          &quot;userb&quot;
+        ],
+        &quot;protocol&quot;: [
+          &quot;tls&quot;,
+          &quot;http&quot;,
+          &quot;quic&quot;
+        ],
+        &quot;domain&quot;: [
+          &quot;test.com&quot;
+        ],
+        &quot;domain_suffix&quot;: [
+          &quot;.cn&quot;
+        ],
+        &quot;domain_keyword&quot;: [
+          &quot;test&quot;
+        ],
+        &quot;domain_regex&quot;: [
+          &quot;^stun\\..+&quot;
+        ],
+        &quot;source_ip_cidr&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;source_ip_is_private&quot;: false,
+        &quot;source_port&quot;: [
+          12345
+        ],
+        &quot;source_port_range&quot;: [
+          &quot;1000:2000&quot;,
+          &quot;:3000&quot;,
+          &quot;4000:&quot;
+        ],
+        &quot;port&quot;: [
+          80,
+          443
+        ],
+        &quot;port_range&quot;: [
+          &quot;1000:2000&quot;,
+          &quot;:3000&quot;,
+          &quot;4000:&quot;
+        ],
+        &quot;process_name&quot;: [
+          &quot;curl&quot;
+        ],
+        &quot;process_path&quot;: [
+          &quot;/usr/bin/curl&quot;
+        ],
+        &quot;process_path_regex&quot;: [
+          &quot;^/usr/bin/.+&quot;
+        ],
+        &quot;package_name&quot;: [
+          &quot;com.termux&quot;
+        ],
+        &quot;package_name_regex&quot;: [
+          &quot;^com\\.termux.*&quot;
+        ],
+        &quot;user&quot;: [
+          &quot;sekai&quot;
+        ],
+        &quot;user_id&quot;: [
+          1000
+        ],
+        &quot;clash_mode&quot;: &quot;direct&quot;,
+        &quot;network_type&quot;: [
+          &quot;wifi&quot;
+        ],
+        &quot;network_is_expensive&quot;: false,
+        &quot;network_is_constrained&quot;: false,
+        &quot;interface_address&quot;: {
+          &quot;en0&quot;: [
+            &quot;2000::/3&quot;
+          ]
+        },
+        &quot;network_interface_address&quot;: {
+          &quot;wifi&quot;: [
+            &quot;2000::/3&quot;
+          ]
+        },
+        &quot;default_interface_address&quot;: [
+          &quot;2000::/3&quot;
+        ],
+        &quot;source_mac_address&quot;: [
+          &quot;00:11:22:33:44:55&quot;
+        ],
+        &quot;source_hostname&quot;: [
+          &quot;my-device&quot;
+        ],
+        &quot;preferred_by&quot;: [
+          &quot;local&quot;,
+          &quot;ts-dns&quot;
+        ],
+        &quot;dns_server_address&quot;: {
+          &quot;local&quot;: [
+            &quot;192.168.1.1/32&quot;
+          ]
+        },
+        &quot;dns_search_domain&quot;: {
+          &quot;ts-dns&quot;: [
+            &quot;example.ts.net&quot;
+          ]
+        },
+        &quot;wifi_ssid&quot;: [
+          &quot;My WIFI&quot;
+        ],
+        &quot;wifi_bssid&quot;: [
+          &quot;00:00:00:00:00:00&quot;
+        ],
+        &quot;rule_set&quot;: [
+          &quot;geoip-cn&quot;,
+          &quot;geosite-cn&quot;
+        ],
+        &quot;rule_set_ip_cidr_match_source&quot;: false,
+        &quot;match_response&quot;: false,
+        &quot;ip_cidr&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;ip_is_private&quot;: false,
+        &quot;ip_accept_any&quot;: false,
+        &quot;response_rcode&quot;: &quot;&quot;,
+        &quot;response_answer&quot;: [],
+        &quot;response_ns&quot;: [],
+        &quot;response_extra&quot;: [],
+        &quot;invert&quot;: false,
+        &quot;outbound&quot;: [
+          &quot;direct&quot;
+        ],
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;,
+
+        // Остаряло
+
+        &quot;rule_set_ip_cidr_accept_empty&quot;: false,
+        &quot;rule_set_ipcidr_match_source&quot;: false,
+        &quot;geosite&quot;: [
+          &quot;cn&quot;
+        ],
+        &quot;source_geoip&quot;: [
+          &quot;private&quot;
+        ],
+        &quot;geoip&quot;: [
+          &quot;cn&quot;
+        ]
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;and&quot;,
+        &quot;rules&quot;: [],
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Можете да пропуснете означението за JSON масив [], когато съдържанието е само един елемент</p>
+</aside>
+<h3 id="полета-по-подразбиране">Полета по подразбиране</h3>
+<aside data-type="info" data-title="">
+<p>Правилото по подразбиране използва следната логика на съвпадение:<br />
+(<code>domain</code> || <code>domain_suffix</code> || <code>domain_keyword</code> || <code>domain_regex</code> || <code>geosite</code> || <code>ip_cidr</code> || <code>ip_is_private</code> || <code>ip_accept_any</code>) &amp;&amp;<br />
+(<code>port</code> || <code>port_range</code>) &amp;&amp;<br />
+(<code>source_geoip</code> || <code>source_ip_cidr</code> || <code>source_ip_is_private</code>) &amp;&amp;<br />
+(<code>source_port</code> || <code>source_port_range</code>) &amp;&amp;<br />
+<code>други полета</code></p>
+<p>Когато набор от правила съдържа само едно правило по подразбиране без <code>invert</code>, неговите полета се считат за обединени във външното правило съгласно горната логика; в противен случай то се съпоставя като <code>other field</code>; различните набори от правила винаги запазват семантиката ИЛИ.</p>
+</aside>
+<h4 id="inbound">inbound</h4>
+<p>Етикети на <a href="/bg/docs/configuration/inbound/">входящи връзки</a>.</p>
+<h4 id="ip_version">ip_version</h4>
+<aside data-type="info" data-title="Промени в sing-box 1.14.0">
+<p>Това поле вече се прилага и когато DNS правило се съпоставя от вътрешно
+разрешаване на домейн, което не е насочено към конкретен DNS сървър, като например
+действие на правило за маршрутизиране <a href="/bg/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a> без
+зададен <code>server</code>. Вижте
+<a href="/bg/docs/migration/#ip_version-and-query_type-behavior-changes-in-dns-rules">Миграция</a>.</p>
+<p>Задаването на това поле прави DNS правилото несъвместимо в същата DNS
+конфигурация с наследените полета за филтриране на адреси в DNS правилата, наследената
+опция <code>strategy</code> на действието на DNS правило и наследения
+елемент на DNS правило <code>rule_set_ip_cidr_accept_empty</code>. За комбиниране с
+филтриране по адреси използвайте действието <a href="/bg/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>
+и <a href="#match_response"><code>match_response</code></a>.</p>
+</aside>
+<p>4 (DNS заявка A) или 6 (DNS заявка AAAA).</p>
+<p>Ако е празно, не е ограничено.</p>
+<h4 id="query_type">query_type</h4>
+<aside data-type="info" data-title="Промени в sing-box 1.14.0">
+<p>Това поле вече се прилага и когато DNS правило се съпоставя от вътрешно
+разрешаване на домейн, което не е насочено към конкретен DNS сървър, като например
+действие на правило за маршрутизиране <a href="/bg/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a> без
+зададен <code>server</code>. Вижте
+<a href="/bg/docs/migration/#ip_version-and-query_type-behavior-changes-in-dns-rules">Миграция</a>.</p>
+<p>Задаването на това поле прави DNS правилото несъвместимо в същата DNS
+конфигурация с наследените полета за филтриране на адреси в DNS правилата, наследената
+опция <code>strategy</code> на действието на DNS правило и наследения
+елемент на DNS правило <code>rule_set_ip_cidr_accept_empty</code>. За комбиниране с
+филтриране по адреси използвайте действието <a href="/bg/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>
+и <a href="#match_response"><code>match_response</code></a>.</p>
+</aside>
+<p>Тип на DNS заявката. Стойностите могат да бъдат цели числа или низове с имена на типове.</p>
+<h4 id="query_client_subnet">query_client_subnet</h4>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<p>Съвпадение с допълнителния OPT запис <code>edns0-subnet</code> (EDNS Client Subnet) в заявката.</p>
+<p>Изброен префикс съвпада, когато не е по-специфичен от получената клиентска подмрежа и съдържа нейния адрес.</p>
+<p>Ако стойността е IP адрес вместо префикс, автоматично се добавя <code>/32</code> или <code>/128</code>.</p>
+<h4 id="query_dnssec">query_dnssec</h4>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<p>Съвпадение със заявки със зададен бит DNSSEC OK (<code>DO</code>).</p>
+<h4 id="network">network</h4>
+<p><code>tcp</code> или <code>udp</code>.</p>
+<h4 id="auth_user">auth_user</h4>
+<p>Потребителско име, вижте всяка входяща връзка за подробности.</p>
+<h4 id="protocol">protocol</h4>
+<p>Разпознат протокол, вижте <a href="/bg/docs/configuration/route/sniff/">Разпознаване</a> за подробности.</p>
+<h4 id="domain">domain</h4>
+<p>Съвпадение с пълния домейн.</p>
+<h4 id="domain_suffix">domain_suffix</h4>
+<p>Съвпадение със суфикса на домейна.</p>
+<h4 id="domain_keyword">domain_keyword</h4>
+<p>Съвпадение с домейна по ключова дума.</p>
+<h4 id="domain_regex">domain_regex</h4>
+<p>Съвпадение с домейна по регулярен израз.</p>
+<h4 id="geosite">geosite</h4>
+<aside data-type="error" data-title="Остаряло в sing-box 1.8.0">
+<p>Geosite е остарял и ще бъде премахнат в sing-box 1.12.0, вижте <a href="/bg/docs/migration/#migrate-geosite-to-rule-sets">Миграция</a>.</p>
+</aside>
+<p>Съвпадение с geosite.</p>
+<h4 id="source_geoip">source_geoip</h4>
+<aside data-type="error" data-title="Остаряло в sing-box 1.8.0">
+<p>GeoIP е остарял и ще бъде премахнат в sing-box 1.12.0, вижте <a href="/bg/docs/migration/#migrate-geoip-to-rule-sets">Миграция</a>.</p>
+</aside>
+<p>Съвпадение с geoip на източника.</p>
+<h4 id="source_ip_cidr">source_ip_cidr</h4>
+<p>Съвпадение с IP CIDR на източника.</p>
+<h4 id="source_ip_is_private">source_ip_is_private</h4>
+<p>Съвпадение с непубличен IP адрес на източника.</p>
+<h4 id="source_port">source_port</h4>
+<p>Съвпадение с порта на източника.</p>
+<h4 id="source_port_range">source_port_range</h4>
+<p>Съвпадение с диапазона от портове на източника.</p>
+<h4 id="port">port</h4>
+<p>Съвпадение с порта.</p>
+<h4 id="port_range">port_range</h4>
+<p>Съвпадение с диапазона от портове.</p>
+<h4 id="process_name">process_name</h4>
+<aside data-type="info" data-title="">
+<p>Поддържа се само в Linux, Windows и macOS.</p>
+</aside>
+<p>Съвпадение с името на процеса.</p>
+<h4 id="process_path">process_path</h4>
+<aside data-type="info" data-title="">
+<p>Поддържа се само в Linux, Windows и macOS.</p>
+</aside>
+<p>Съвпадение с пътя на процеса.</p>
+<h4 id="process_path_regex">process_path_regex</h4>
+<aside data-type="info" data-title="">
+<p>Поддържа се само в Linux, Windows и macOS.</p>
+</aside>
+<p>Съвпадение с пътя на процеса по регулярен израз.</p>
+<h4 id="package_name">package_name</h4>
+<p>Съвпадение с името на пакета за Android.</p>
+<h4 id="package_name_regex">package_name_regex</h4>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<p>Съвпадение с името на пакета за Android по регулярен израз.</p>
+<h4 id="user">user</h4>
+<aside data-type="info" data-title="">
+<p>Поддържа се само в Linux.</p>
+</aside>
+<p>Съвпадение с потребителското име.</p>
+<h4 id="user_id">user_id</h4>
+<aside data-type="info" data-title="">
+<p>Поддържа се само в Linux.</p>
+</aside>
+<p>Съвпадение с потребителския ID.</p>
+<h4 id="clash_mode">clash_mode</h4>
+<p>Съвпадение с режима на Clash.</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p>Поддържа се само в графичните клиенти за Android и платформите на Apple.</p>
+</aside>
+<p>Съвпадение с типа на мрежата.</p>
+<p>Възможни стойности: <code>wifi</code>, <code>cellular</code>, <code>ethernet</code> и <code>other</code>.</p>
+<h4 id="network_is_expensive">network_is_expensive</h4>
+<aside data-type="info" data-title="">
+<p>Поддържа се само в графичните клиенти за Android и платформите на Apple.</p>
+</aside>
+<p>Съвпада, ако мрежата се счита за отчитана (в Android) или за скъпа,
+като например клетъчна мрежа или личен хотспот (на платформите на Apple).</p>
+<h4 id="network_is_constrained">network_is_constrained</h4>
+<aside data-type="info" data-title="">
+<p>Поддържа се само в графичните клиенти за платформите на Apple.</p>
+</aside>
+<p>Съвпада, ако мрежата е в режим на икономия на данни.</p>
+<h4 id="interface_address">interface_address</h4>
+<aside data-type="info" data-title="">
+<p>Поддържа се само в Linux, Windows и macOS.</p>
+</aside>
+<p>Съвпадение с адреса на интерфейса.</p>
+<h4 id="network_interface_address">network_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>Поддържа се само в графичните клиенти за Android и платформите на Apple.</p>
+</aside>
+<p>Съвпадение с адреса на мрежовия интерфейс (същите стойности като <code>network_type</code>).</p>
+<h4 id="default_interface_address">default_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>Поддържа се само в Linux, Windows и macOS.</p>
+</aside>
+<p>Съвпадение с адреса на интерфейса по подразбиране.</p>
+<h4 id="source_mac_address">source_mac_address</h4>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Поддържа се само в Linux, macOS или в графичните клиенти за Android и macOS. Вижте <a href="/bg/docs/configuration/shared/neighbor/">Разрешаване на съседи</a> за настройка.</p>
+</aside>
+<p>Съвпадение с MAC адреса на изходното устройство.</p>
+<h4 id="source_hostname">source_hostname</h4>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Поддържа се само в Linux, macOS или в графичните клиенти за Android и macOS. Вижте <a href="/bg/docs/configuration/shared/neighbor/">Разрешаване на съседи</a> за настройка.</p>
+</aside>
+<p>Съвпадение с името на хоста на изходното устройство от DHCP наемите.</p>
+<h4 id="preferred_by">preferred_by</h4>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<p>Съвпадение с предпочитаните домейни на посочените DNS сървъри.</p>
+<table>
+<thead>
+<tr><th>Тип</th><th>Съвпадение</th></tr>
+</thead>
+<tbody>
+<tr><td><code>hosts</code></td><td>Съвпада с предварително зададени записи и записи във файлове hosts</td></tr>
+<tr><td><code>local</code></td><td>Съвпада със записи hosts, хостове, разрешени чрез съседи, и локални mDNS домейни</td></tr>
+<tr><td><code>mdns</code></td><td>Съвпада с локални mDNS домейни (<code>*.local.</code> и обратни зони IPv4/IPv6 link-local)</td></tr>
+<tr><td><code>tailscale</code></td><td>Съвпада с хостове на MagicDNS и суфикси на DNS маршрути</td></tr>
+<tr><td><code>openvpn</code></td><td>Съвпада със split DNS и домейни за търсене, изпратени от VPN сървъра</td></tr>
+<tr><td><code>openconnect</code></td><td>Съвпада със split DNS и домейни за търсене, изпратени от VPN сървъра</td></tr>
+<tr><td><code>ikev2</code></td><td>Съвпада със split DNS домейни, изпратени от VPN сървъра</td></tr>
+<tr><td><code>resolved</code></td><td>Съвпада със split DNS и домейни за търсене от връзките на systemd-resolved</td></tr>
+</tbody>
+</table>
+<h4 id="dns_server_address">dns_server_address</h4>
+<aside data-type="info" data-title="От sing-box 1.15.0"></aside>
+<p>Съвпадение с адресите на посочените DNS сървъри.</p>
+<table>
+<thead>
+<tr><th>Тип</th><th>Съвпадение</th></tr>
+</thead>
+<tbody>
+<tr><td><code>local</code></td><td>Съвпада със системните DNS сървъри</td></tr>
+<tr><td><code>dhcp</code></td><td>Съвпада с DNS сървъри от DHCP</td></tr>
+<tr><td><code>resolved</code></td><td>Съвпада с DNS сървъри от връзките на systemd-resolved</td></tr>
+<tr><td><code>tailscale</code></td><td>Съвпада с DNS резолверите на tailnet</td></tr>
+<tr><td><code>openvpn</code></td><td>Съвпада с DNS сървъри, изпратени от VPN сървъра</td></tr>
+<tr><td><code>openconnect</code></td><td>Съвпада с DNS сървъри, изпратени от VPN сървъра</td></tr>
+<tr><td><code>ikev2</code></td><td>Съвпада с DNS сървъри, изпратени от VPN сървъра</td></tr>
+</tbody>
+</table>
+<h4 id="dns_search_domain">dns_search_domain</h4>
+<aside data-type="info" data-title="От sing-box 1.15.0"></aside>
+<p>Съвпадение с домейните за търсене на посочените DNS сървъри.</p>
+<table>
+<thead>
+<tr><th>Тип</th><th>Съвпадение</th></tr>
+</thead>
+<tbody>
+<tr><td><code>local</code></td><td>Съвпада със системните домейни за търсене</td></tr>
+<tr><td><code>dhcp</code></td><td>Съвпада с домейни за търсене от DHCP</td></tr>
+<tr><td><code>resolved</code></td><td>Съвпада с домейни за търсене от връзките на systemd-resolved</td></tr>
+<tr><td><code>tailscale</code></td><td>Съвпада с домейните за търсене на tailnet</td></tr>
+<tr><td><code>openvpn</code></td><td>Съвпада с домейни за търсене, изпратени от VPN сървъра</td></tr>
+<tr><td><code>openconnect</code></td><td>Съвпада с домейни за търсене, изпратени от VPN сървъра</td></tr>
+<tr><td><code>ikev2</code></td><td>Съвпада със split DNS домейни, изпратени от VPN сървъра</td></tr>
+</tbody>
+</table>
+<h4 id="wifi_ssid">wifi_ssid</h4>
+<aside data-type="info" data-title="">
+<p>Поддържа се само в графичните клиенти за Android и платформите на Apple или в Linux.</p>
+</aside>
+<p>Съвпадение с WiFi SSID.</p>
+<h4 id="wifi_bssid">wifi_bssid</h4>
+<aside data-type="info" data-title="">
+<p>Поддържа се само в графичните клиенти за Android и платформите на Apple или в Linux.</p>
+</aside>
+<p>Съвпадение с WiFi BSSID.</p>
+<h4 id="rule_set">rule_set</h4>
+<p>Съвпадение с <a href="/bg/docs/configuration/route/#rule_set">набор от правила</a>.</p>
+<h4 id="rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</h4>
+<aside data-type="error" data-title="Остаряло в sing-box 1.10.0">
+<p><code>rule_set_ipcidr_match_source</code> е преименувано на <code>rule_set_ip_cidr_match_source</code> и ще бъде премахнато в sing-box 1.11.0.</p>
+</aside>
+<p>Елементите на правила <code>ip_cidr</code> в наборите от правила се съпоставят с IP адреса на източника.</p>
+<h4 id="rule_set_ip_cidr_match_source">rule_set_ip_cidr_match_source</h4>
+<p>Елементите на правила <code>ip_cidr</code> в наборите от правила се съпоставят с IP адреса на източника.</p>
+<h4 id="match_response">match_response</h4>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<p>Активира съпоставяне въз основа на отговора. Когато е активирано, това правило се съпоставя с оценения отговор
+(зададен от предходно действие <a href="/bg/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>),
+вместо само с първоначалната заявка.</p>
+<p><code>true</code> или <code>tag</code> на действие <code>evaluate</code>: <code>true</code> се съпоставя с отговора на последното
+действие <code>evaluate</code> без <code>tag</code>; етикет се съпоставя с отговора на действието <code>evaluate</code> с този етикет.</p>
+<p>Оцененият отговор може да бъде върнат директно и от последващо действие <a href="/bg/docs/configuration/dns/rule_action/#respond"><code>respond</code></a>;
+в правило с етикет <code>match_response</code> действието <code>respond</code> връща етикетирания отговор.</p>
+<p>Задължително за полетата за съвпадение на отговора (<code>response_rcode</code>, <code>response_answer</code>, <code>response_ns</code>, <code>response_extra</code>).
+Задължително е и за <code>ip_cidr</code>, <code>ip_is_private</code> и <code>ip_accept_any</code>, когато се използват с <code>evaluate</code> или с полетата за съвпадение на отговора.</p>
+<h4 id="ip_accept_any">ip_accept_any</h4>
+<p>Съвпада, когато отговорът на DNS заявката съдържа поне един адрес.</p>
+<h4 id="invert">invert</h4>
+<p>Обръща резултата от съвпадението.</p>
+<h4 id="outbound">outbound</h4>
+<aside data-type="error" data-title="Остаряло в sing-box 1.12.0">
+<p>Елементите на правила <code>outbound</code> са остарели и ще бъдат премахнати в sing-box 1.14.0, вижте <a href="/bg/docs/migration/#migrate-outbound-dns-rule-items-to-domain-resolver">Миграция</a>.</p>
+</aside>
+<p>Съвпадение с изходящата връзка.</p>
+<p><code>any</code> може да се използва като стойност за съвпадение с всяка изходяща връзка.</p>
+<h4 id="action">action</h4>
+<p><strong>Задължително</strong></p>
+<p>Вижте <a href="/bg/docs/configuration/dns/rule_action/">Действия на DNS правила</a> за подробности.</p>
+<h4 id="server">server</h4>
+<aside data-type="error" data-title="Остаряло в sing-box 1.11.0">
+<p>Преместено в <a href="/bg/docs/configuration/dns/rule_action/#route">Действие на DNS правило</a>.</p>
+</aside>
+<h4 id="disable_cache">disable_cache</h4>
+<aside data-type="error" data-title="Остаряло в sing-box 1.11.0">
+<p>Преместено в <a href="/bg/docs/configuration/dns/rule_action/#route">Действие на DNS правило</a>.</p>
+</aside>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<aside data-type="error" data-title="Остаряло в sing-box 1.11.0">
+<p>Преместено в <a href="/bg/docs/configuration/dns/rule_action/#route">Действие на DNS правило</a>.</p>
+</aside>
+<h4 id="client_subnet">client_subnet</h4>
+<aside data-type="error" data-title="Остаряло в sing-box 1.11.0">
+<p>Преместено в <a href="/bg/docs/configuration/dns/rule_action/#route">Действие на DNS правило</a>.</p>
+</aside>
+<h3 id="legacy-address-filter-fields">Наследени полета за филтриране на адреси</h3>
+<aside data-type="error" data-title="Остаряло в sing-box 1.14.0">
+<p>Наследените полета за филтриране на адреси са остарели и ще бъдат премахнати в sing-box 1.16.0,
+вижте <a href="/bg/docs/migration/#migrate-address-filter-fields-to-response-matching">Миграция</a>.</p>
+</aside>
+<p>Действат само за заявки за адреси (A/AAAA/HTTPS). Когато резултатите от заявката не съвпадат с елементите на правилото за филтриране на адреси, текущото правило се пропуска.</p>
+<aside data-type="info" data-title="">
+<p>Елементите <code>ip_cidr</code> във включените набори от правила също действат като поле за филтриране на адреси.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Активирайте <code>experimental.cache_file.store_rdrc</code>, за да кеширате резултатите.</p>
+</aside>
+<h4 id="geoip">geoip</h4>
+<aside data-type="error" data-title="Премахнато в sing-box 1.12.0">
+<p>GeoIP е остарял в sing-box 1.8.0 и е премахнат в sing-box 1.12.0, вижте <a href="/bg/docs/migration/#migrate-geoip-to-rule-sets">Миграция</a>.</p>
+</aside>
+<p>Съвпадение на GeoIP с отговора на заявката.</p>
+<h4 id="ip_cidr">ip_cidr</h4>
+<p>Съвпадение на IP CIDR с отговора на заявката.</p>
+<p>Като наследено поле за филтриране на адреси е остаряло. Използвайте го вместо това с <code>match_response</code>,
+вижте <a href="/bg/docs/migration/#migrate-address-filter-fields-to-response-matching">Миграция</a>.</p>
+<h4 id="ip_is_private">ip_is_private</h4>
+<p>Съвпадение на частен IP адрес с отговора на заявката.</p>
+<p>Като наследено поле за филтриране на адреси е остаряло. Използвайте го вместо това с <code>match_response</code>,
+вижте <a href="/bg/docs/migration/#migrate-address-filter-fields-to-response-matching">Миграция</a>.</p>
+<h4 id="rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</h4>
+<aside data-type="error" data-title="Остаряло в sing-box 1.14.0">
+<p><code>rule_set_ip_cidr_accept_empty</code> е остаряло и ще бъде премахнато в sing-box 1.16.0,
+вижте <a href="/bg/docs/migration/#migrate-address-filter-fields-to-response-matching">Миграция</a>.</p>
+</aside>
+<p>Правилата <code>ip_cidr</code> в наборите от правила приемат празен отговор на заявката.</p>
+<h3 id="полета-за-съвпадение-на-отговора">Полета за съвпадение на отговора</h3>
+<aside data-type="info" data-title="От sing-box 1.14.0"></aside>
+<p>Полета за съвпадение с оценения отговор. Изискват <code>match_response</code> да е зададено на <code>true</code>
+и предходно правило с действие <a href="/bg/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>, което да попълни отговора.</p>
+<p>Този оценен отговор може да бъде върнат директно и от последващо действие <a href="/bg/docs/configuration/dns/rule_action/#respond"><code>respond</code></a>.</p>
+<h4 id="response_rcode">response_rcode</h4>
+<p>Съвпадение с кода на DNS отговора.</p>
+<p>Приеманите стойности са същите като в <a href="/bg/docs/configuration/dns/rule_action/#rcode">rcode на предварително зададеното действие</a>.</p>
+<h4 id="response_answer">response_answer</h4>
+<p>Съвпадение със записите за отговор на DNS.</p>
+<p>Форматът на записите е същият като в <a href="/bg/docs/configuration/dns/rule_action/#answer">answer на предварително зададеното действие</a>.</p>
+<h4 id="response_ns">response_ns</h4>
+<p>Съвпадение със записите за сървъри за имена на DNS.</p>
+<p>Форматът на записите е същият като в <a href="/bg/docs/configuration/dns/rule_action/#ns">ns на предварително зададеното действие</a>.</p>
+<h4 id="response_extra">response_extra</h4>
+<p>Съвпадение с допълнителните DNS записи.</p>
+<p>Форматът на записите е същият като в <a href="/bg/docs/configuration/dns/rule_action/#extra">extra на предварително зададеното действие</a>.</p>
+<h3 id="логически-полета">Логически полета</h3>
+<h4 id="type">type</h4>
+<p><code>logical</code></p>
+<h4 id="mode">mode</h4>
+<p><code>and</code> или <code>or</code></p>
+<h4 id="rules">rules</h4>
+<p>Включени правила.</p>
+14:["$","$L23",null,{"lang":"bg","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"DNS правило","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"DNS правило · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/bg/docs/configuration/dns/rule/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

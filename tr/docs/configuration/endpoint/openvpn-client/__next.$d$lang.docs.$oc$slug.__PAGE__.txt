@@ -1,0 +1,448 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T6931,<aside data-type="info" data-title="sing-box 1.14.0 sürümünden itibaren"></aside>
+<aside data-type="info" data-title="sing-box 1.15.0 sürümündeki değişiklikler">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<h2 id="structure">Yapı</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-client&quot;,
+  &quot;tag&quot;: &quot;ovpn-client&quot;,
+
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1194,
+  &quot;servers&quot;: [
+    {
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 1194,
+      &quot;network&quot;: &quot;udp&quot;
+    }
+  ],
+  &quot;remote_random&quot;: false,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_retry&quot;: &quot;none&quot;,
+  &quot;static_challenge&quot;: &quot;&quot;,
+  &quot;static_challenge_echo&quot;: false,
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;server_name_type&quot;: &quot;name&quot;,
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;fragment&quot;: 0,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;compression&quot;: &quot;&quot;,
+  &quot;compression_lzo&quot;: &quot;&quot;,
+  &quot;allow_compression&quot;: &quot;no&quot;,
+  &quot;route_no_pull&quot;: false,
+  &quot;pull_filters&quot;: [
+    {
+      &quot;action&quot;: &quot;ignore&quot;,
+      &quot;text&quot;: &quot;route &quot;
+    }
+  ],
+  &quot;routes&quot;: [],
+  &quot;route_gateway&quot;: &quot;&quot;,
+  &quot;route_metric&quot;: 0,
+  &quot;redirect_gateway&quot;: false,
+  &quot;redirect_gateway_flags&quot;: [],
+  &quot;redirect_private&quot;: false,
+  &quot;block_ipv6&quot;: false,
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;ping_restart_disabled&quot;: false,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;tls_timeout&quot;: &quot;&quot;,
+  &quot;handshake_window&quot;: &quot;&quot;,
+  &quot;explicit_exit_notify&quot;: 0,
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;on_demand&quot;: false,
+
+  ... // UDP NAT alanları
+
+  ... // Dial alanları
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>İçerik yalnızca tek bir öğeden oluşuyorsa JSON dizisi [] işaretini kullanmayabilirsiniz.</p>
+</aside>
+<h2 id="fields">Alanlar</h2>
+<h3 id="mode">mode</h3>
+<p>OpenVPN oturum modu: <code>tls</code> veya <code>static_key</code>.</p>
+<p>Varsayılan olarak <code>tls</code> kullanılır.</p>
+<p><code>static_key</code>, TLS denetim kanalı ve ileri gizliliği olmayan kullanımdan kaldırılmış bir OpenVPN modudur.</p>
+<h3 id="server">server</h3>
+<p>OpenVPN sunucu adresi.</p>
+<p><code>server</code> veya <code>servers</code> alanlarından biri zorunludur.</p>
+<p><code>servers</code> ile çakışır.</p>
+<h3 id="server_port">server_port</h3>
+<p>OpenVPN sunucu bağlantı noktası.</p>
+<p><code>server</code> ayarlandığında zorunludur.</p>
+<h3 id="servers">servers</h3>
+<p>OpenVPN sunucularının listesi.</p>
+<p>İstemci sunucuları sırayla dener ve bağlantı başarısız olduğunda sonraki sunucuya geçer.</p>
+<p><code>server</code> veya <code>servers</code> alanlarından biri zorunludur.</p>
+<p><code>server</code> ile çakışır.</p>
+<h3 id="serversserver">servers.server</h3>
+<p><strong>Zorunlu</strong></p>
+<p>OpenVPN sunucu adresi.</p>
+<h3 id="serversserver_port">servers.server_port</h3>
+<p><strong>Zorunlu</strong></p>
+<p>OpenVPN sunucu bağlantı noktası.</p>
+<h3 id="serversnetwork">servers.network</h3>
+<p>Bu sunucu için OpenVPN aktarım ağı: <code>udp</code> veya <code>tcp</code>.</p>
+<p>Varsayılan olarak üst düzey <code>network</code> değeri kullanılır.</p>
+<h3 id="remote_random">remote_random</h3>
+<p>Bağlanmadan önce <code>servers</code> sırasını rastgele karıştırır.</p>
+<p>Varsayılan olarak devre dışıdır.</p>
+<h3 id="network">network</h3>
+<p>Varsayılan OpenVPN aktarım ağı: <code>udp</code> veya <code>tcp</code>.</p>
+<p>Varsayılan olarak <code>udp</code> kullanılır.</p>
+<p>Bu değer <code>server</code> ve kendi <code>network</code> alanı olmayan <code>servers</code> girdileri için geçerlidir.</p>
+<h3 id="address">address</h3>
+<p>Yerel IPv4 ve IPv6 tünel önekleri.</p>
+<p><code>static_key</code> modunda en az bir adres zorunludur. TLS modunda bu adresler isteğe bağlıdır ve sunucudan çekilen adreslerle değiştirilebilir.</p>
+<h3 id="peer_address">peer_address</h3>
+<p>IPv4 tünel eş adresi ve VPN ağ geçidi.</p>
+<p><code>static_key</code> modunda bir IPv4 <code>address</code> yapılandırıldığında zorunludur.</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>IPv6 tünel eş adresi ve VPN ağ geçidi.</p>
+<p><code>static_key</code> modunda bir IPv6 <code>address</code> yapılandırıldığında zorunludur.</p>
+<h3 id="topology">topology</h3>
+<p>Tünel topolojisi: <code>net30</code>, <code>p2p</code> veya <code>subnet</code>.</p>
+<p>TLS modunda boş bırakıldığında sunucudan çekilen topoloji kullanılır.</p>
+<h3 id="username">username</h3>
+<p>OpenVPN kullanıcı adı/parola kimlik doğrulaması için kullanıcı adı.</p>
+<p>Yalnızca TLS modunda kullanılabilir.</p>
+<h3 id="password">password</h3>
+<p>OpenVPN kullanıcı adı/parola kimlik doğrulaması için parola.</p>
+<h3 id="auth_retry">auth_retry</h3>
+<p>Kullanıcı adı/parola kimlik doğrulaması başarısız olduktan sonraki davranış: <code>none</code>, <code>nointeract</code> veya <code>interact</code>.</p>
+<p>Varsayılan olarak <code>none</code> kullanılır ve kalıcı kimlik doğrulama hatasını kesin hata olarak değerlendirir.</p>
+<p><code>nointeract</code> ve <code>interact</code> kimlik doğrulamanın yeniden denenmesine izin verir.</p>
+<h3 id="static_challenge">static_challenge</h3>
+<p>Kimlik doğrulama yanıtı istenirken gösterilen statik sınama metni.</p>
+<h3 id="static_challenge_echo">static_challenge_echo</h3>
+<p>Statik sınama yanıtını düz metin olarak gösterir.</p>
+<h3 id="static_key">static_key</h3>
+<p>OpenVPN statik anahtar içeriği.</p>
+<p><code>static_key</code> modunda zorunludur.</p>
+<p><code>static_key_path</code> ile çakışır.</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>OpenVPN statik anahtar yolu.</p>
+<p><code>static_key</code> ayarlı değilse <code>static_key</code> modunda zorunludur.</p>
+<p><code>static_key</code> ile çakışır.</p>
+<h3 id="key_direction">key_direction</h3>
+<p>Statik anahtar yönü: <code>server</code> veya <code>client</code>.</p>
+<p>Boşsa anahtar çift yönlü kullanılır. Yalnızca <code>static_key</code> modunda kullanılabilir.</p>
+<h3 id="tls">tls</h3>
+<p>TLS modunda zorunludur.</p>
+<p>OpenVPN denetim kanalı TLS yapılandırması.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>Beklenen sunucu sertifikası adı.</p>
+<p>Boşsa sertifika adı doğrulaması devre dışıdır.</p>
+<h3 id="tlsserver_name_type">tls.server_name_type</h3>
+<p><code>tls.server_name</code> ile eşleştirilen sertifika alanı: <code>subject</code>, <code>name</code> veya <code>name-prefix</code>.</p>
+<p><code>tls.server_name</code> ayarlandığında varsayılan olarak <code>name</code> kullanılır.</p>
+<p><code>subject</code> tam sertifika konusunu, <code>name</code> tam ortak adı (Common Name) ve <code>name-prefix</code> ortak ad önekini eşleştirir.</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>Güvenilen CA sertifikası içeriği.</p>
+<p><code>tls.certificate</code>, <code>tls.certificate_path</code> veya <code>tls.peer_fingerprint</code> alanlarından biri zorunludur.</p>
+<p><code>tls.certificate_path</code> ile çakışır.</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>Güvenilen CA sertifikası yolu.</p>
+<p><code>tls.certificate</code>, <code>tls.certificate_path</code> veya <code>tls.peer_fingerprint</code> alanlarından biri zorunludur.</p>
+<p><code>tls.certificate</code> ile çakışır.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>İstemci sertifikası içeriği.</p>
+<p><code>tls.client_certificate_path</code> ile çakışır.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>İstemci sertifikası yolu.</p>
+<p><code>tls.client_certificate</code> ile çakışır.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>İstemci özel anahtarı içeriği.</p>
+<p><code>tls.client_key_path</code> ile çakışır.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>İstemci özel anahtarı yolu.</p>
+<p><code>tls.client_key</code> ile çakışır.</p>
+<p>İstemci sertifikası ve anahtarının her ikisi de ayarlı veya her ikisi de boş olmalıdır.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Sunucu yaprak (leaf) sertifikasının izin verilen SHA-256 parmak izleri.</p>
+<p>Her parmak izi ayırıcı olmadan 64 küçük harfli onaltılık karakter olmalıdır.</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>İptal edilen sunucu sertifikalarını reddetmek için PEM veya DER sertifika iptal listesi (CRL) yolu.</p>
+<p>Varsayılan olarak devre dışıdır.</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>OpenVPN <code>remote-cert-ku</code> biçiminde onaltılık değerler olarak yazılan zorunlu sunucu sertifikası anahtar kullanımı maskeleri.</p>
+<p>Sertifika yapılandırılan maskelerden en az birindeki tüm bitleri içermelidir.</p>
+<p>Varsayılan olarak devre dışıdır.</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>Zorunlu sunucu sertifikası genişletilmiş anahtar kullanımı (extended key usage).</p>
+<p>OpenSSL adları, nesne tanımlayıcıları (OID) ve <code>server</code> ile <code>client</code> takma adları kabul edilir.</p>
+<p>Ayarlandığında bu alan varsayılan <code>tls.remote_certificate_tls</code> denetiminin yerini alır.</p>
+<p>Açıkça yapılandırılmış <code>tls.remote_certificate_tls</code> ile çakışır.</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>Eş sertifikası amaç denetimi: <code>server</code>, <code>client</code> veya <code>none</code>.</p>
+<p>Varsayılan olarak <code>server</code> kullanılır.</p>
+<p><code>none</code> sertifika amaç denetimini devre dışı bırakır.</p>
+<p><code>tls.remote_certificate_eku</code> ile çakışır.</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>Sertifika profili: <code>insecure</code>, <code>legacy</code>, <code>preferred</code> veya <code>suiteb</code>.</p>
+<p>Varsayılan olarak <code>legacy</code> kullanılır.</p>
+<p><code>insecure</code>, yükseltilemeyen eşlerle uyumluluk için MD5 ve SHA-1 imzalı sertifika zincirlerini ve daha küçük eski anahtarları kabul eder. Yalnızca eş yükseltilemiyorsa kullanın. <code>legacy</code> SHA-1’i kabul eder ancak MD5 imzalarını reddeder; <code>preferred</code> daha güçlü imzalar ve anahtarlar gerektirir.</p>
+<p><code>suiteb</code> seçildiğinde <code>tls.cipher</code> boşsa TLS 1.2 şifre listesi varsayılan olarak Suite B ECDHE-ECDSA AES-GCM paketlerine, <code>tls.groups</code> boşsa TLS grupları varsayılan olarak <code>secp256r1</code> ve <code>secp384r1</code> değerlerine ayarlanır.</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>Kullanımdan kaldırılmış Netscape sertifika türü denetimi: <code>server</code> veya <code>client</code>.</p>
+<p>Varsayılan olarak devre dışıdır. Bunun yerine <code>tls.remote_certificate_tls</code> kullanın.</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>En düşük TLS sürümü: <code>1.0</code>, <code>1.1</code>, <code>1.2</code> veya <code>1.3</code>.</p>
+<p>Varsayılan olarak <code>1.2</code> kullanılır.</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>En yüksek TLS sürümü: <code>1.0</code>, <code>1.1</code>, <code>1.2</code> veya <code>1.3</code>.</p>
+<p>Varsayılan olarak desteklenen en yüksek sürüm kullanılır.</p>
+<p>Değer <code>tls.version_min</code> değerinden düşük olamaz.</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>TLS 1.2 ve öncesi için izin verilen iki nokta üst üste ile ayrılmış OpenSSL veya IANA şifre paketi adları; örneğin <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> veya <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>. Liste sırası yok sayılır.</p>
+<p>Boşsa varsayılan TLS şifre paketleri kullanılır.</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>İki nokta üst üste ile ayrılmış TLS anahtar değişimi grupları. Liste sırası yok sayılır.</p>
+<p>Desteklenen gruplar yaygın OpenSSL ve NIST takma adlarıyla birlikte <code>X25519</code>, <code>X25519MLKEM768</code>, <code>secp256r1</code>, <code>secp384r1</code> ve <code>secp521r1</code> şeklindedir. Adlar büyük/küçük harfe duyarlı değildir.</p>
+<p>Boşsa varsayılan TLS grupları kullanılır.</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>OpenVPN denetim kanalı sarmalaması.</p>
+<p>OpenVPN <code>tls-auth</code>, <code>tls-crypt</code> ve <code>tls-crypt-v2</code> ile eşdeğerdir.</p>
+<p>Boşsa devre dışıdır.</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p>Denetim kanalı sarmalama türü: <code>tls_auth</code>, <code>tls_crypt</code> veya <code>tls_crypt_v2</code>.</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>Denetim kanalı sarmalama anahtarı içeriği.</p>
+<p><code>tls.control_wrap.key_path</code> ile çakışır.</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>Denetim kanalı sarmalama anahtarı yolu.</p>
+<p><code>tls.control_wrap.key</code> ile çakışır.</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p><code>tls-auth</code> anahtar yönü: <code>server</code> veya <code>client</code>.</p>
+<p>Yalnızca <code>tls.control_wrap.type</code> değeri <code>tls_auth</code> olduğunda kullanılabilir. Boşsa anahtar çift yönlü kullanılır.</p>
+<h3 id="cipher">cipher</h3>
+<p><code>static_key</code> modunda kullanılan veri kanalı şifresi.</p>
+<p>Boşsa üst akış statik anahtar varsayılanı olan <code>BF-CBC</code> kullanılır. Statik anahtar şifreleri <code>BF-CBC</code>, <code>CAST5-CBC</code>, <code>DES-CBC</code>, <code>DES-EDE-CBC</code>, <code>DES-EDE3-CBC</code>, AES-CBC, ARIA-CBC ve Camellia-CBC ailelerini, <code>SEED-CBC</code>, <code>SM4-CBC</code> ve <code>NONE</code> değerlerini içerir.</p>
+<p>Yalnızca <code>static_key</code> modunda kullanılabilir.</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>İzin verilen OpenVPN veri kanalı şifreleri.</p>
+<p>Yalnızca TLS modunda kullanılabilir.</p>
+<p>Varsayılan olarak <code>AES-256-GCM</code>, <code>AES-128-GCM</code> ve <code>CHACHA20-POLY1305</code> kullanılır.</p>
+<p>AES-GCM ailesi <code>AES-192-GCM</code> şifresini de içerir. Korunan şifreler AES, ARIA, Camellia, DES, Blowfish ve CAST5’in CBC, CFB ve OFB biçimlerini, SEED ve SM4’ün CBC, CFB ve OFB biçimlerini ve <code>NONE</code> değerini içerir. CFB ve OFB yalnızca TLS modunda kullanılabilir.</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>Şifre anlaşmasını desteklemeyen eşler için veri kanalı şifresi.</p>
+<p>Varsayılan olarak devre dışıdır.</p>
+<p>Yalnızca TLS modunda kullanılabilir.</p>
+<h3 id="auth">auth</h3>
+<p>OpenVPN veri kanalı kimlik doğrulama özeti (digest).</p>
+<p>Varsayılan olarak <code>SHA1</code> kullanılır. Yalnızca AEAD olmayan veri şifreleri ve <code>tls_auth</code> için geçerlidir.</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>Tünelden gönderilen TCP bağlantılarının MSS değerini sınırlamak (clamp) için kullanılan en büyük OpenVPN UDP paket büyüklüğü.</p>
+<p>Boşsa üst akış OpenVPN varsayılanı kullanılır: yapılandırılmışsa <code>fragment</code>, aksi hâlde varsayılan tünel MTU’su için <code>1492</code> veya yapılandırılan tünel MTU’su.</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>Varsayılan sınırlama dâhil MSS sınırlamasını devre dışı bırakır.</p>
+<p><code>mss_fix</code> ve <code>mss_fix_mode</code> ile çakışır.</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>Açıkça ayarlanmış bir <code>mss_fix</code> için OpenVPN MSS hesaplama modu: <code>mtu</code> veya <code>fixed</code>.</p>
+<p>Boş değer normal OpenVPN kapsülleme duyarlı hesaplamayı kullanır. <code>mtu</code> dış IP ve UDP/TCP aktarım üst bilgilerini de hesaba katar. <code>fixed</code> ise <code>mss_fix</code> değerini iç IPv4 paket büyüklüğü olarak ele alır.</p>
+<p><code>mss_fix</code> gerektirir.</p>
+<h3 id="fragment">fragment</h3>
+<p>OpenVPN veri kanalı parçalaması için kullanılan en büyük OpenVPN UDP paket büyüklüğü.</p>
+<p><code>0</code> olduğunda devre dışıdır. Sıfır olmayan değer en az <code>68</code> olmalıdır.</p>
+<p>TCP aktarımıyla çakışır.</p>
+<h3 id="replay_window">replay_window</h3>
+<p>UDP veri kanalı yeniden oynatma (replay) pencere boyutu. Varsayılan olarak <code>64</code> kullanılır. En büyük değer <code>65536</code>’dır.</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>UDP veri kanalı yeniden oynatma pencere süresi. Varsayılan olarak <code>15s</code> kullanılır ve en fazla <code>10m</code> olabilir.</p>
+<p>Değer tam saniye cinsinden olmalıdır.</p>
+<h3 id="compression">compression</h3>
+<p>OpenVPN <code>compress</code> çerçeveleme modu: <code>none</code>, <code>no</code>, <code>lz4</code>, <code>lz4-v2</code>, <code>stub</code>, <code>stub-v2</code>, <code>disabled</code> veya <code>off</code>.</p>
+<p>Varsayılan olarak devre dışıdır.</p>
+<h3 id="compression_lzo">compression_lzo</h3>
+<p>OpenVPN <code>comp-lzo</code> modu: <code>none</code>, <code>no</code>, <code>yes</code>, <code>adaptive</code>, <code>asym</code>, <code>disabled</code> veya <code>off</code>.</p>
+<p>Varsayılan olarak devre dışıdır.</p>
+<h3 id="allow_compression">allow_compression</h3>
+<p>Sunucu tarafından gönderilen sıkıştırma politikası: <code>no</code>, <code>asym</code> veya <code>yes</code>.</p>
+<p>Varsayılan olarak <code>no</code> kullanılır ve yalnızca sıkıştırma stub çerçevelemesine izin verir. <code>asym</code> sunucudan gelen sıkıştırılmış paketleri kabul eder ancak giden paketleri sıkıştırmaz. <code>yes</code>, <code>asym</code> için eski bir takma addır.</p>
+<p><code>no</code> olarak ayarlandığında <code>compression</code> veya <code>compression_lzo</code> tarafından etkinleştirilen stub dışı sıkıştırmayla çakışır.</p>
+<h3 id="route_no_pull">route_no_pull</h3>
+<p>Sunucu tarafından gönderilen yönlendirmeleri, DNS ve DHCP ayarlarını, yönlendirme metriklerini, <code>redirect-gateway</code>, <code>redirect-private</code>, <code>block-ipv6</code> ve <code>block-outside-dns</code> seçeneklerini yok sayar.</p>
+<p>Varsayılan olarak devre dışıdır.</p>
+<h3 id="pull_filters">pull_filters</h3>
+<p>Sunucu tarafından gönderilen seçenekler için sıralı filtreler.</p>
+<p><code>text</code> değeri tam gönderilen seçeneğin büyük/küçük harfe duyarlı öneki olan ilk filtre uygulanır. Hiçbir filtreyle eşleşmeyen seçenekler kabul edilir.</p>
+<h3 id="pull_filtersaction">pull_filters.action</h3>
+<p><strong>Zorunlu</strong></p>
+<p>Filtre eylemi: <code>accept</code>, <code>ignore</code> veya <code>reject</code>.</p>
+<p><code>accept</code> seçeneği uygular, <code>ignore</code> yok sayar ve <code>reject</code> bağlantıyı sonlandırır.</p>
+<h3 id="pull_filterstext">pull_filters.text</h3>
+<p><strong>Zorunlu</strong></p>
+<p>Gönderilen seçenek adı ve değeriyle eşleştirilecek büyük/küçük harfe duyarlı önek.</p>
+<p>Örneğin <code>route </code>, <code>route-gateway</code> seçeneğiyle eşleşmeden gönderilen IPv4 yönlendirme seçenekleriyle eşleşir.</p>
+<h3 id="routes">routes</h3>
+<p>Bu OpenVPN uç noktası için sing-box yönlendirmesi tarafından tercih edilen IPv4 ve IPv6 önekleri.</p>
+<p>Bu yönlendirmeler sunucudan kabul edilen yönlendirmelere ek olarak kullanılır.</p>
+<h3 id="route_gateway">route_gateway</h3>
+<p>OpenVPN uç noktası üzerinden yönlendirmeler için IPv4 ağ geçidi.</p>
+<p>Boşsa sunucudan alınan VPN ağ geçidi kullanılır.</p>
+<h3 id="route_metric">route_metric</h3>
+<p>OpenVPN uç noktası üzerinden yönlendirmeler için varsayılan metrik.</p>
+<p><code>0</code> olduğunda platform varsayılanı kullanılır.</p>
+<h3 id="redirect_gateway">redirect_gateway</h3>
+<p>sing-box yönlendirmesinde tüm IPv4 hedefleri için OpenVPN uç noktasını tercih eder.</p>
+<p>Varsayılan olarak devre dışıdır.</p>
+<h3 id="redirect_gateway_flags">redirect_gateway_flags</h3>
+<p>OpenVPN <code>redirect-gateway</code> bayrakları.</p>
+<p><code>!ipv4</code> IPv4 tercihini devre dışı bırakır, <code>def1</code> bunu iki <code>/1</code> önekiyle temsil eder ve <code>ipv6</code> üst akışa özgü IPv6 öneklerini de tercih eder. <code>local</code>, <code>autolocal</code>, <code>bypass-dhcp</code> ve <code>bypass-dns</code> etkisizdir. <code>block-local</code> desteklenmez.</p>
+<p>Varsayılan olarak boştur.</p>
+<h3 id="redirect_private">redirect_private</h3>
+<p>Varsayılan yönlendirme tercihi eklemeden <code>redirect_gateway_flags</code> bayraklarını kabul eder.</p>
+<p>Varsayılan olarak devre dışıdır.</p>
+<h3 id="block_ipv6">block_ipv6</h3>
+<p>IPv6 trafiğini VPN üzerinden göndermek yerine yerel olarak reddeder.</p>
+<p>Varsayılan olarak devre dışıdır.</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>Sunucuya paket gönderilmediğinde istemcinin veri kanalı ping’i göndermesinden önceki aralık.</p>
+<p>Sunucu tarafından gönderilen bir OpenVPN <code>ping</code> değeri bu değeri geçersiz kılar.</p>
+<p>Değer tam saniye cinsinden olmalıdır.</p>
+<p>Varsayılan olarak devre dışıdır.</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>Paket alınmadan geçen ve sonrasında istemcinin sunucuya yeniden bağlandığı süre.</p>
+<p>Sunucu tarafından gönderilen bir OpenVPN <code>ping-restart</code> değeri bu değeri geçersiz kılar.</p>
+<p>Değer tam saniye cinsinden olmalıdır.</p>
+<p>Boşsa pull etkin UDP bağlantıları için sunucu başka bir değer gönderene kadar <code>120s</code> kullanılır. TCP için varsayılan alma zaman aşımı kullanılmaz.</p>
+<h3 id="ping_restart_disabled">ping_restart_disabled</h3>
+<p>Başlangıç <code>120s</code> UDP pull zaman aşımını ve yerel olarak yapılandırılmış tüm ping-restart zaman aşımlarını devre dışı bırakır.</p>
+<p><code>ping_restart</code> ile çakışır.</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>OpenVPN TLS yeniden anlaşma aralığı.</p>
+<p>Boşsa OpenVPN varsayılanı <code>1h</code> kullanılır.</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>Varsayılan aralık dâhil zaman tabanlı TLS yeniden anlaşmasını devre dışı bırakır.</p>
+<p><code>renegotiate_interval</code> ile çakışır.</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>Bu kadar bayttan sonra veri kanalı anahtarlarını yeniden anlaşır. <code>0</code>, şifreye bağlı OpenVPN varsayılanını kullanır.</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>Bu kadar paketten sonra veri kanalı anahtarlarını yeniden anlaşır. <code>0</code>, şifreye bağlı OpenVPN varsayılanını kullanır.</p>
+<h3 id="tls_timeout">tls_timeout</h3>
+<p>TLS denetim paketleri için başlangıç yeniden iletim zaman aşımı. Boşsa OpenVPN varsayılanı <code>2s</code> kullanılır.</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>İlk TLS el sıkışması ve her yeniden anlaşma için izin verilen en uzun süre. Boşsa OpenVPN varsayılanı <code>1m</code> kullanılır.</p>
+<h3 id="explicit_exit_notify">explicit_exit_notify</h3>
+<p>UDP bağlantısı kapatılırken gönderilen OpenVPN çıkış bildirimlerinin sayısı.</p>
+<p>Bildirimler birer saniye arayla gönderilir. <code>0</code> olduğunda devre dışıdır.</p>
+<h3 id="system">system</h3>
+<p>Sistem arayüzünü kullanır.</p>
+<p>Ayrıcalık gerektirir ve mevcut sistem arayüzleriyle çakışmamalıdır.</p>
+<p>Devre dışı bırakılırsa sing-box dahili ağ yığınını kullanır.</p>
+<h3 id="name">name</h3>
+<p>Sistem arayüzü için özel arayüz adı.</p>
+<p>Varsayılan olarak otomatik oluşturulan bir <code>ovpn</code> arayüz adı kullanılır.</p>
+<h3 id="mtu">mtu</h3>
+<p>OpenVPN arayüz MTU değeri.</p>
+<p>Boşsa sunucu tarafından gönderilen bir MTU alınana kadar <code>1500</code> kullanılır.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="sing-box 1.15.0 sürümünden itibaren"></aside>
+<p>Gerektiğinde uç nokta bağlantısının kesilmesine izin verir.</p>
+<h2 id="udp-nat-fields">UDP NAT alanları</h2>
+<p>Ayrıntılar için <a href="/tr/docs/configuration/shared/udp-nat/">UDP NAT alanları</a> bölümüne bakın.</p>
+<h2 id="dial-fields">Dial alanları</h2>
+<p>Ayrıntılar için <a href="/tr/docs/configuration/shared/dial/">Dial alanları</a> bölümüne bakın.</p>
+<h2 id="interactive-authentication">Etkileşimli kimlik doğrulama</h2>
+<p>Uç noktada kimlik doğrulaması yapmak ve uç noktayı yönetmek için sing-box kontrol panelinde veya herhangi bir sing-box grafik istemcisinde <code>Araçlar</code> &gt; <code>Uç noktalar</code> menüsünü kullanın.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"tr","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenVPN İstemcisi","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"tr","slug":["configuration","endpoint","openvpn-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"tr","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"tr","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OpenVPN İstemcisi · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/tr/docs/configuration/endpoint/openvpn-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

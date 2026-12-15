@@ -1,0 +1,448 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T6cd5,<aside data-type="info" data-title="A sing-box 1.14.0 verziója óta"></aside>
+<aside data-type="info" data-title="Változások a sing-box 1.15.0 verziójában">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<h2 id="structure">Szerkezet</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-client&quot;,
+  &quot;tag&quot;: &quot;ovpn-client&quot;,
+
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1194,
+  &quot;servers&quot;: [
+    {
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 1194,
+      &quot;network&quot;: &quot;udp&quot;
+    }
+  ],
+  &quot;remote_random&quot;: false,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_retry&quot;: &quot;none&quot;,
+  &quot;static_challenge&quot;: &quot;&quot;,
+  &quot;static_challenge_echo&quot;: false,
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;server_name_type&quot;: &quot;name&quot;,
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;fragment&quot;: 0,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;compression&quot;: &quot;&quot;,
+  &quot;compression_lzo&quot;: &quot;&quot;,
+  &quot;allow_compression&quot;: &quot;no&quot;,
+  &quot;route_no_pull&quot;: false,
+  &quot;pull_filters&quot;: [
+    {
+      &quot;action&quot;: &quot;ignore&quot;,
+      &quot;text&quot;: &quot;route &quot;
+    }
+  ],
+  &quot;routes&quot;: [],
+  &quot;route_gateway&quot;: &quot;&quot;,
+  &quot;route_metric&quot;: 0,
+  &quot;redirect_gateway&quot;: false,
+  &quot;redirect_gateway_flags&quot;: [],
+  &quot;redirect_private&quot;: false,
+  &quot;block_ipv6&quot;: false,
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;ping_restart_disabled&quot;: false,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;tls_timeout&quot;: &quot;&quot;,
+  &quot;handshake_window&quot;: &quot;&quot;,
+  &quot;explicit_exit_notify&quot;: 0,
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;on_demand&quot;: false,
+
+  ... // UDP NAT-mezők
+
+  ... // Dial-mezők
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>A JSON-tömb [] jelölése elhagyható, ha a tartalom csak egyetlen elemből áll.</p>
+</aside>
+<h2 id="fields">Mezők</h2>
+<h3 id="mode">mode</h3>
+<p>OpenVPN munkamenetmód: <code>tls</code> vagy <code>static_key</code>.</p>
+<p>Alapértelmezés szerint <code>tls</code>.</p>
+<p>A <code>static_key</code> egy elavult OpenVPN mód TLS vezérlőcsatorna és forward secrecy nélkül.</p>
+<h3 id="server">server</h3>
+<p>OpenVPN-szerver címe.</p>
+<p>A <code>server</code> vagy a <code>servers</code> egyikének megadása kötelező.</p>
+<p>Ütközik a <code>servers</code> mezővel.</p>
+<h3 id="server_port">server_port</h3>
+<p>OpenVPN-szerver portja.</p>
+<p>Kötelező, ha a <code>server</code> meg van adva.</p>
+<h3 id="servers">servers</h3>
+<p>OpenVPN-szerverek listája.</p>
+<p>A kliens sorrendben próbálja meg a szervereket, és csatlakozási hiba esetén a következő szerverre lép.</p>
+<p>A <code>server</code> vagy a <code>servers</code> egyikének megadása kötelező.</p>
+<p>Ütközik a <code>server</code> mezővel.</p>
+<h3 id="serversserver">servers.server</h3>
+<p><strong>Kötelező</strong></p>
+<p>OpenVPN-szerver címe.</p>
+<h3 id="serversserver_port">servers.server_port</h3>
+<p><strong>Kötelező</strong></p>
+<p>OpenVPN-szerver portja.</p>
+<h3 id="serversnetwork">servers.network</h3>
+<p>Ehhez a szerverhez tartozó OpenVPN szállítási hálózat: <code>udp</code> vagy <code>tcp</code>.</p>
+<p>Alapértelmezés szerint a felső szintű <code>network</code> érték kerül felhasználásra.</p>
+<h3 id="remote_random">remote_random</h3>
+<p>A <code>servers</code> lista sorrendjének véletlenszerű megkeverése csatlakozás előtt.</p>
+<p>Alapértelmezés szerint le van tiltva.</p>
+<h3 id="network">network</h3>
+<p>Alapértelmezett OpenVPN szállítási hálózat: <code>udp</code> vagy <code>tcp</code>.</p>
+<p>Alapértelmezés szerint <code>udp</code>.</p>
+<p>Ez az érték a <code>server</code> mezőre és a saját <code>network</code> értékkel nem rendelkező <code>servers</code> bejegyzésekre vonatkozik.</p>
+<h3 id="address">address</h3>
+<p>Helyi IPv4 és IPv6 alagút-előtagok.</p>
+<p><code>static_key</code> módban legalább egy cím megadása kötelező. TLS módban ezek a címek opcionálisak, és a szervertől lekért címek felülírhatják őket.</p>
+<h3 id="peer_address">peer_address</h3>
+<p>IPv4 alagút partnercíme és VPN-átjárója.</p>
+<p>Kötelező, ha <code>static_key</code> módban IPv4 <code>address</code> van konfigurálva.</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>IPv6 alagút partnercíme és VPN-átjárója.</p>
+<p>Kötelező, ha <code>static_key</code> módban IPv6 <code>address</code> van konfigurálva.</p>
+<h3 id="topology">topology</h3>
+<p>Alagúttopológia: <code>net30</code>, <code>p2p</code> vagy <code>subnet</code>.</p>
+<p>TLS módban üres érték esetén a szervertől lekért topológia kerül felhasználásra.</p>
+<h3 id="username">username</h3>
+<p>Felhasználónév az OpenVPN felhasználónév/jelszó hitelesítéshez.</p>
+<p>Csak TLS módban érhető el.</p>
+<h3 id="password">password</h3>
+<p>Jelszó az OpenVPN felhasználónév/jelszó hitelesítéshez.</p>
+<h3 id="auth_retry">auth_retry</h3>
+<p>Viselkedés a felhasználónév/jelszó hitelesítés sikertelensége után: <code>none</code>, <code>nointeract</code> vagy <code>interact</code>.</p>
+<p>Alapértelmezés szerint <code>none</code>, amely a végleges hitelesítési hibát végzetesnek tekinti.</p>
+<p>A <code>nointeract</code> és az <code>interact</code> lehetővé teszi a hitelesítés újrapróbálkozását.</p>
+<h3 id="static_challenge">static_challenge</h3>
+<p>Hitelesítési válasz bekérésekor megjelenített statikus kihívásszöveg.</p>
+<h3 id="static_challenge_echo">static_challenge_echo</h3>
+<p>A statikus kihívásra adott válasz megjelenítése egyszerű szövegként.</p>
+<h3 id="static_key">static_key</h3>
+<p>OpenVPN statikus kulcs tartalma.</p>
+<p>Kötelező <code>static_key</code> módban.</p>
+<p>Ütközik a <code>static_key_path</code> mezővel.</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>OpenVPN statikus kulcs elérési útja.</p>
+<p>Kötelező <code>static_key</code> módban, ha a <code>static_key</code> nincs megadva.</p>
+<p>Ütközik a <code>static_key</code> mezővel.</p>
+<h3 id="key_direction">key_direction</h3>
+<p>Statikus kulcs iránya: <code>server</code> vagy <code>client</code>.</p>
+<p>Üres érték esetén a kulcs kétirányúan használatos. Csak <code>static_key</code> módban érhető el.</p>
+<h3 id="tls">tls</h3>
+<p>Kötelező TLS módban.</p>
+<p>OpenVPN vezérlőcsatorna TLS-konfiguráció.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>Elvárt szervertanúsítvány-név.</p>
+<p>Üres érték esetén a tanúsítványnév ellenőrzése le van tiltva.</p>
+<h3 id="tlsserver_name_type">tls.server_name_type</h3>
+<p>A <code>tls.server_name</code> által ellenőrzött tanúsítványmező: <code>subject</code>, <code>name</code> vagy <code>name-prefix</code>.</p>
+<p>Alapértelmezés szerint <code>name</code>, ha a <code>tls.server_name</code> meg van adva.</p>
+<p>A <code>subject</code> a teljes tanúsítványtárgyra (subject), a <code>name</code> pontosan a Common Name mezőre, a <code>name-prefix</code> pedig a Common Name előtagjára illeszkedik.</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>Megbízható CA-tanúsítvány tartalma.</p>
+<p>A <code>tls.certificate</code>, <code>tls.certificate_path</code> vagy <code>tls.peer_fingerprint</code> egyikének megadása kötelező.</p>
+<p>Ütközik a <code>tls.certificate_path</code> mezővel.</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>Megbízható CA-tanúsítvány elérési útja.</p>
+<p>A <code>tls.certificate</code>, <code>tls.certificate_path</code> vagy <code>tls.peer_fingerprint</code> egyikének megadása kötelező.</p>
+<p>Ütközik a <code>tls.certificate</code> mezővel.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Klientanúsítvány tartalma.</p>
+<p>Ütközik a <code>tls.client_certificate_path</code> mezővel.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Klientanúsítvány elérési útja.</p>
+<p>Ütközik a <code>tls.client_certificate</code> mezővel.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>Kliens privát kulcs tartalma.</p>
+<p>Ütközik a <code>tls.client_key_path</code> mezővel.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>Kliens privát kulcs elérési útja.</p>
+<p>Ütközik a <code>tls.client_key</code> mezővel.</p>
+<p>A klientanúsítványt és a kulcsot együtt kell megadni, vagy mindkettőnek üresnek kell lennie.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>A szerver végponti (leaf) tanúsítványának engedélyezett SHA-256 ujjlenyomatai.</p>
+<p>Minden ujjlenyomatnak 64 kisbetűs hexadecimális karakterből kell állnia, elválasztók nélkül.</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>PEM vagy DER formátumú tanúsítvány-visszavonási lista (CRL) elérési útja a visszavont szervertanúsítványok elutasításához.</p>
+<p>Alapértelmezés szerint le van tiltva.</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>Kötelező szervertanúsítvány-kulcshasználati (key usage) maszkok, hexadecimális értékekként megadva az OpenVPN <code>remote-cert-ku</code> formátumában.</p>
+<p>A tanúsítványnak tartalmaznia kell legalább egy konfigurált maszk összes bitjét.</p>
+<p>Alapértelmezés szerint le van tiltva.</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>Kötelező szervertanúsítvány kiterjesztett kulcshasználat (extended key usage).</p>
+<p>OpenSSL-nevek, objektumazonosítók (OID), valamint a <code>server</code> és <code>client</code> álnevek elfogadottak.</p>
+<p>Beállítása felülírja az alapértelmezett <code>tls.remote_certificate_tls</code> ellenőrzést.</p>
+<p>Ütközik a kifejezetten beállított <code>tls.remote_certificate_tls</code> mezővel.</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>Partner tanúsítványának cél-ellenőrzése: <code>server</code>, <code>client</code> vagy <code>none</code>.</p>
+<p>Alapértelmezés szerint <code>server</code>.</p>
+<p>A <code>none</code> letiltja a tanúsítványcél-ellenőrzést.</p>
+<p>Ütközik a <code>tls.remote_certificate_eku</code> mezővel.</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>Tanúsítványprofil: <code>insecure</code>, <code>legacy</code>, <code>preferred</code> vagy <code>suiteb</code>.</p>
+<p>Alapértelmezés szerint <code>legacy</code>.</p>
+<p>Az <code>insecure</code> elfogadja az MD5 és SHA-1 aláírású tanúsítványláncokat és a kisebb régi kulcsokat a nem frissíthető partnerekkel való kompatibilitás érdekében. Csak akkor használja, ha a partner nem frissíthető. A <code>legacy</code> elfogadja az SHA-1, de elutasítja az MD5 aláírásokat; a <code>preferred</code> erősebb aláírásokat és kulcsokat követel meg.</p>
+<p>A <code>suiteb</code> kiválasztásakor a TLS 1.2 titkosítási csomaglista üres <code>tls.cipher</code> esetén alapértelmezés szerint a Suite B ECDHE-ECDSA AES-GCM csomagokra áll, a TLS-csoportok pedig üres <code>tls.groups</code> esetén a <code>secp256r1</code> és <code>secp384r1</code> csoportokra.</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>Elavult Netscape tanúsítványtípus-ellenőrzés: <code>server</code> vagy <code>client</code>.</p>
+<p>Alapértelmezés szerint le van tiltva. Használja inkább a <code>tls.remote_certificate_tls</code> mezőt.</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>Minimális TLS-verzió: <code>1.0</code>, <code>1.1</code>, <code>1.2</code> vagy <code>1.3</code>.</p>
+<p>Alapértelmezés szerint <code>1.2</code>.</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>Maximális TLS-verzió: <code>1.0</code>, <code>1.1</code>, <code>1.2</code> vagy <code>1.3</code>.</p>
+<p>Alapértelmezés szerint a legnagyobb támogatott verzió.</p>
+<p>Az érték nem lehet kisebb, mint <code>tls.version_min</code>.</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>Kettősponttal elválasztott OpenSSL vagy IANA titkosításicsomag-nevek TLS 1.2 és korábbi verziókhoz, például <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> vagy <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>. A lista sorrendje figyelmen kívül marad.</p>
+<p>Üres érték esetén az alapértelmezett TLS titkosítási csomagok kerülnek felhasználásra.</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>Kettősponttal elválasztott TLS kulcscsere-csoportok. A lista sorrendje figyelmen kívül marad.</p>
+<p>Támogatott csoportok: <code>X25519</code>, <code>X25519MLKEM768</code>, <code>secp256r1</code>, <code>secp384r1</code> és <code>secp521r1</code>, beleértve azok elterjedt OpenSSL- és NIST-álneveit. A nevek nem kis- és nagybetűérzékenyek.</p>
+<p>Üres érték esetén az alapértelmezett TLS-csoportok kerülnek felhasználásra.</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>OpenVPN vezérlőcsatorna-burkolás.</p>
+<p>Egyenértékű az OpenVPN <code>tls-auth</code>, <code>tls-crypt</code> és <code>tls-crypt-v2</code> beállításaival.</p>
+<p>Üres érték esetén le van tiltva.</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p>Vezérlőcsatorna-burkolás típusa: <code>tls_auth</code>, <code>tls_crypt</code> vagy <code>tls_crypt_v2</code>.</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>Vezérlőcsatorna-burkolási kulcs tartalma.</p>
+<p>Ütközik a <code>tls.control_wrap.key_path</code> mezővel.</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>Vezérlőcsatorna-burkolási kulcs elérési útja.</p>
+<p>Ütközik a <code>tls.control_wrap.key</code> mezővel.</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p><code>tls-auth</code> kulcsiránya: <code>server</code> vagy <code>client</code>.</p>
+<p>Csak akkor érhető el, ha <code>tls.control_wrap.type</code> értéke <code>tls_auth</code>. Üres érték esetén a kulcs kétirányúan használatos.</p>
+<h3 id="cipher">cipher</h3>
+<p><code>static_key</code> módban használt adatcsatorna-titkosító.</p>
+<p>Üres érték esetén a felsőbb ág (upstream) statikus kulcsú alapértelmezése, a <code>BF-CBC</code> kerül felhasználásra. A statikus kulcsú titkosítók közé tartoznak: <code>BF-CBC</code>, <code>CAST5-CBC</code>, <code>DES-CBC</code>, <code>DES-EDE-CBC</code>, <code>DES-EDE3-CBC</code>, az AES-CBC, ARIA-CBC és Camellia-CBC családok, a <code>SEED-CBC</code>, az <code>SM4-CBC</code> és a <code>NONE</code>.</p>
+<p>Csak <code>static_key</code> módban érhető el.</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>Engedélyezett OpenVPN adatcsatorna-titkosítók.</p>
+<p>Csak TLS módban érhető el.</p>
+<p>Alapértelmezés szerint <code>AES-256-GCM</code>, <code>AES-128-GCM</code> és <code>CHACHA20-POLY1305</code>.</p>
+<p>Az AES-GCM család tartalmazza az <code>AES-192-GCM</code> algoritmust is. A megtartott titkosítók közé tartoznak az AES, ARIA, Camellia, DES, Blowfish és CAST5 CBC, CFB és OFB változatai, a SEED és az SM4 CBC, CFB és OFB változatai, valamint a <code>NONE</code>. A CFB és OFB csak TLS módban érhető el.</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>Adatcsatorna-titkosító olyan partnerek számára, amelyek nem támogatják a titkosító-egyeztetést.</p>
+<p>Alapértelmezés szerint le van tiltva.</p>
+<p>Csak TLS módban érhető el.</p>
+<h3 id="auth">auth</h3>
+<p>OpenVPN adatcsatorna-hitelesítési kivonat (digest).</p>
+<p>Alapértelmezés szerint <code>SHA1</code>. Csak nem AEAD adatcsatorna-titkosítókra és <code>tls_auth</code> esetén érvényes.</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>Maximális OpenVPN UDP-csomagméret, amely az alagúton áthaladó TCP-kapcsolatok MSS-ének korlátozására (clamping) szolgál.</p>
+<p>Üres érték esetén az OpenVPN alapértelmezése kerül felhasználásra: ha <code>fragment</code> be van állítva, akkor az, egyébként <code>1492</code> az alapértelmezett alagút MTU esetén, vagy a konfigurált alagút MTU.</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>Az MSS-korlátozás letiltása, beleértve az alapértelmezett korlátozást is.</p>
+<p>Ütközik az <code>mss_fix</code> és az <code>mss_fix_mode</code> mezőkkel.</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>OpenVPN MSS-számítási mód kifejezetten megadott <code>mss_fix</code> esetén: <code>mtu</code> vagy <code>fixed</code>.</p>
+<p>Üres érték a normál, OpenVPN beágyazást figyelembe vevő számítást alkalmazza. Az <code>mtu</code> figyelembe veszi a külső IP és UDP/TCP szállítási fejléceket is. A <code>fixed</code> az <code>mss_fix</code> értékét belső IPv4-csomagméretként kezeli.</p>
+<p>Igényli az <code>mss_fix</code> mezőt.</p>
+<h3 id="fragment">fragment</h3>
+<p>Az OpenVPN adatcsatorna-töredezéshez (fragmentation) használt maximális OpenVPN UDP-csomagméret.</p>
+<p><code>0</code> esetén le van tiltva. A nem nulla értéknek legalább <code>68</code>-nak kell lennie.</p>
+<p>Ütközik a TCP-átvitellel.</p>
+<h3 id="replay_window">replay_window</h3>
+<p>UDP adatcsatorna visszajátszás-elleni ablakmérete. Alapértelmezés szerint <code>64</code>. A maximum <code>65536</code>.</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>UDP adatcsatorna visszajátszás-elleni ablak időtartama. Alapértelmezés szerint <code>15s</code>, a maximum <code>10m</code>.</p>
+<p>Az értéknek egész másodpercekben kell lennie.</p>
+<h3 id="compression">compression</h3>
+<p>OpenVPN <code>compress</code> keretezési mód: <code>none</code>, <code>no</code>, <code>lz4</code>, <code>lz4-v2</code>, <code>stub</code>, <code>stub-v2</code>, <code>disabled</code> vagy <code>off</code>.</p>
+<p>Alapértelmezés szerint le van tiltva.</p>
+<h3 id="compression_lzo">compression_lzo</h3>
+<p>OpenVPN <code>comp-lzo</code> mód: <code>none</code>, <code>no</code>, <code>yes</code>, <code>adaptive</code>, <code>asym</code>, <code>disabled</code> vagy <code>off</code>.</p>
+<p>Alapértelmezés szerint le van tiltva.</p>
+<h3 id="allow_compression">allow_compression</h3>
+<p>A szerver által küldött tömörítésre vonatkozó szabályzat: <code>no</code>, <code>asym</code> vagy <code>yes</code>.</p>
+<p>Alapértelmezés szerint <code>no</code>, amely csak tömörítési stub keretezést engedélyez. Az <code>asym</code> elfogadja a szervertől érkező tömörített csomagokat, de nem tömöríti a kimenő csomagokat. A <code>yes</code> az <code>asym</code> régi álneve.</p>
+<p><code>no</code> érték esetén ütközik a <code>compression</code> vagy <code>compression_lzo</code> által engedélyezett nem stub tömörítéssel.</p>
+<h3 id="route_no_pull">route_no_pull</h3>
+<p>A szerver által küldött útvonalak, DNS- és DHCP-beállítások, útvonalmetrikák, valamint a <code>redirect-gateway</code>, <code>redirect-private</code>, <code>block-ipv6</code> és <code>block-outside-dns</code> beállítások figyelmen kívül hagyása.</p>
+<p>Alapértelmezés szerint le van tiltva.</p>
+<h3 id="pull_filters">pull_filters</h3>
+<p>Rendezett szűrők a szerver által küldött beállításokhoz.</p>
+<p>Az első olyan szűrő lép életbe, amelynek <code>text</code> értéke kis- és nagybetűérzékeny előtagja a teljes küldött beállításnak. A szűrőkre nem illeszkedő beállítások elfogadásra kerülnek.</p>
+<h3 id="pull_filtersaction">pull_filters.action</h3>
+<p><strong>Kötelező</strong></p>
+<p>Szűrőművelet: <code>accept</code>, <code>ignore</code> vagy <code>reject</code>.</p>
+<p>Az <code>accept</code> alkalmazza a beállítást, az <code>ignore</code> eldobja, a <code>reject</code> pedig bontja a kapcsolatot.</p>
+<h3 id="pull_filterstext">pull_filters.text</h3>
+<p><strong>Kötelező</strong></p>
+<p>Kis- és nagybetűérzékeny előtag, amely a küldött beállítás nevére és értékére illeszkedik.</p>
+<p>Például a <code>route </code> a küldött IPv4 útvonalbeállításokra illeszkedik anélkül, hogy a <code>route-gateway</code> beállításra illeszkedne.</p>
+<h3 id="routes">routes</h3>
+<p>A sing-box útválasztás által ehhez az OpenVPN végponthoz előnyben részesített IPv4 és IPv6 előtagok.</p>
+<p>Ezek az útvonalak a szervertől elfogadott útvonalakon felül kerülnek felhasználásra.</p>
+<h3 id="route_gateway">route_gateway</h3>
+<p>IPv4 átjáró az OpenVPN végponton keresztüli útvonalakhoz.</p>
+<p>Üres érték esetén a szervertől kapott VPN-átjáró kerül felhasználásra.</p>
+<h3 id="route_metric">route_metric</h3>
+<p>Alapértelmezett metrika az OpenVPN végponton keresztüli útvonalakhoz.</p>
+<p><code>0</code> esetén a platform alapértelmezése kerül felhasználásra.</p>
+<h3 id="redirect_gateway">redirect_gateway</h3>
+<p>Az OpenVPN végpont előnyben részesítése minden IPv4 célhoz a sing-box útválasztásban.</p>
+<p>Alapértelmezés szerint le van tiltva.</p>
+<h3 id="redirect_gateway_flags">redirect_gateway_flags</h3>
+<p>OpenVPN <code>redirect-gateway</code> jelzők.</p>
+<p>A <code>!ipv4</code> letiltja az IPv4 előnyben részesítést, a <code>def1</code> két <code>/1</code> előtaggal valósítja meg, az <code>ipv6</code> pedig a felsőbb ág szerinti IPv6 előtagokat is előnyben részesíti. A <code>local</code>, <code>autolocal</code>, <code>bypass-dhcp</code> és <code>bypass-dns</code> jelzőknek nincs hatásuk. A <code>block-local</code> nem támogatott.</p>
+<p>Alapértelmezés szerint üres.</p>
+<h3 id="redirect_private">redirect_private</h3>
+<p>A <code>redirect_gateway_flags</code> elfogadása alapértelmezett útvonal-preferencia hozzáadása nélkül.</p>
+<p>Alapértelmezés szerint le van tiltva.</p>
+<h3 id="block_ipv6">block_ipv6</h3>
+<p>Az IPv6 forgalom helyi elutasítása a VPN-en keresztüli küldés helyett.</p>
+<p>Alapértelmezés szerint le van tiltva.</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>Az az időintervallum, amely után a kliens adatcsatorna-pinget küld, ha nem küldött csomagot a szervernek.</p>
+<p>A szerver által küldött OpenVPN <code>ping</code> érték felülírja ezt az értéket.</p>
+<p>Az értéknek egész másodpercekben kell lennie.</p>
+<p>Alapértelmezés szerint le van tiltva.</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>Az az időtartam csomag fogadása nélkül, amely után a kliens újracsatlakozik a szerverhez.</p>
+<p>A szerver által küldött OpenVPN <code>ping-restart</code> érték felülírja ezt az értéket.</p>
+<p>Az értéknek egész másodpercekben kell lennie.</p>
+<p>Üres érték esetén <code>120s</code> használatos a pull-engedélyezett UDP-kapcsolatokhoz, amíg a szerver más értéket nem küld. TCP esetén nincs alapértelmezett fogadási időkorlát.</p>
+<h3 id="ping_restart_disabled">ping_restart_disabled</h3>
+<p>A kezdeti <code>120s</code> UDP pull időkorlát és minden helyileg konfigurált ping-restart időkorlát letiltása.</p>
+<p>Ütközik a <code>ping_restart</code> mezővel.</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>OpenVPN TLS újratárgyalási intervallum.</p>
+<p>Üres érték esetén az OpenVPN alapértelmezett <code>1h</code> értéke kerül felhasználásra.</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>Az időalapú TLS újratárgyalás letiltása, beleértve az alapértelmezett intervallumot is.</p>
+<p>Ütközik a <code>renegotiate_interval</code> mezővel.</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>Az adatcsatorna-kulcsok újratárgyalása ennyi bájt után. A <code>0</code> érték a titkosítótól függő OpenVPN alapértelmezést használja.</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>Az adatcsatorna-kulcsok újratárgyalása ennyi csomag után. A <code>0</code> érték a titkosítótól függő OpenVPN alapértelmezést használja.</p>
+<h3 id="tls_timeout">tls_timeout</h3>
+<p>Kezdeti újraküldési időkorlát TLS vezérlőcsomagokhoz. Üres érték esetén az OpenVPN alapértelmezett <code>2s</code> értéke kerül felhasználásra.</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>A kezdeti TLS kézfogáshoz és minden újratárgyaláshoz engedélyezett maximális idő. Üres érték esetén az OpenVPN alapértelmezett <code>1m</code> értéke kerül felhasználásra.</p>
+<h3 id="explicit_exit_notify">explicit_exit_notify</h3>
+<p>UDP-kapcsolat bezárásakor küldött OpenVPN kilépési értesítések száma.</p>
+<p>Az értesítések egy másodperc különbséggel kerülnek elküldésre. <code>0</code> esetén le van tiltva.</p>
+<h3 id="system">system</h3>
+<p>Rendszerinterfész használata.</p>
+<p>Rendszergazdai jogosultságot igényel, és nem ütközhet meglévő rendszerinterfészekkel.</p>
+<p>Ha le van tiltva, a sing-box a belső hálózati vermet használja.</p>
+<h3 id="name">name</h3>
+<p>Egyéni interfésznév a rendszerinterfészhez.</p>
+<p>Alapértelmezés szerint automatikusan generált <code>ovpn</code> interfésznév kerül felhasználásra.</p>
+<h3 id="mtu">mtu</h3>
+<p>OpenVPN interfész MTU értéke.</p>
+<p>Üres érték esetén <code>1500</code> kerül felhasználásra, amíg szerver által küldött MTU nem érkezik.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="A sing-box 1.15.0 verziója óta"></aside>
+<p>Lehetővé teszi a végpont bontását, amikor szükséges.</p>
+<h2 id="udp-nat-fields">UDP NAT-mezők</h2>
+<p>Részletekért lásd: <a href="/hu/docs/configuration/shared/udp-nat/">UDP NAT-mezők</a>.</p>
+<h2 id="dial-fields">Dial-mezők</h2>
+<p>Részletekért lásd: <a href="/hu/docs/configuration/shared/dial/">Dial-mezők</a>.</p>
+<h2 id="interactive-authentication">Interaktív hitelesítés</h2>
+<p>A végpont hitelesítéséhez és kezeléséhez használja a sing-box vezérlőpult vagy bármely grafikus sing-box kliens <code>Eszközök</code> &gt; <code>Végpontok</code> menüjét.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"hu","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenVPN-kliens","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"hu","slug":["configuration","endpoint","openvpn-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"hu","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"hu","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OpenVPN-kliens · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/hu/docs/configuration/endpoint/openvpn-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

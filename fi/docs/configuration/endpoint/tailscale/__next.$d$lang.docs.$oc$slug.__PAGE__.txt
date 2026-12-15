@@ -1,0 +1,200 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T23a8,<aside data-type="info" data-title="Muutokset sing-box 1.15.0:ssa">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Muutokset sing-box 1.14.0:ssa">
+<ul>
+<li>➕ <a href="#listen_port">listen_port</a></li>
+<li>➕ <a href="#ssh_server">ssh_server</a></li>
+<li>➕ <a href="#taildrop_directory">taildrop_directory</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Muutokset sing-box 1.13.0:ssa">
+<ul>
+<li>➕ <a href="#relay_server_port">relay_server_port</a></li>
+<li>➕ <a href="#relay_server_static_endpoints">relay_server_static_endpoints</a></li>
+<li>➕ <a href="#system_interface">system_interface</a></li>
+<li>➕ <a href="#system_interface_name">system_interface_name</a></li>
+<li>➕ <a href="#system_interface_mtu">system_interface_mtu</a></li>
+<li>➕ <a href="#advertise_tags">advertise_tags</a></li>
+</ul>
+</aside>
+<h3 id="structure">Rakenne</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;tailscale&quot;,
+  &quot;tag&quot;: &quot;ts-ep&quot;,
+  &quot;state_directory&quot;: &quot;&quot;,
+  &quot;auth_key&quot;: &quot;&quot;,
+  &quot;control_url&quot;: &quot;&quot;,
+  &quot;ephemeral&quot;: false,
+  &quot;hostname&quot;: &quot;&quot;,
+  &quot;accept_routes&quot;: false,
+  &quot;exit_node&quot;: &quot;&quot;,
+  &quot;exit_node_allow_lan_access&quot;: false,
+  &quot;advertise_routes&quot;: [],
+  &quot;advertise_exit_node&quot;: false,
+  &quot;advertise_tags&quot;: [],
+  &quot;listen_port&quot;: 0,
+  &quot;relay_server_port&quot;: 0,
+  &quot;relay_server_static_endpoints&quot;: [],
+  &quot;system_interface&quot;: false,
+  &quot;system_interface_name&quot;: &quot;&quot;,
+  &quot;system_interface_mtu&quot;: 0,
+  &quot;udp_timeout&quot;: &quot;5m&quot;,
+  &quot;ssh_server&quot;: false, // tai {}
+  &quot;taildrop_directory&quot;: &quot;&quot;,
+  &quot;on_demand&quot;: false,
+
+  ... // Dial-kentät
+}
+</code></pre>
+<h3 id="fields">Kentät</h3>
+<h4 id="state_directory">state_directory</h4>
+<p>Hakemisto, johon Tailscalen tila tallennetaan.</p>
+<p>Oletuksena käytetään arvoa <code>tailscale</code>.</p>
+<p>Esimerkki: <code>$HOME/.tailscale</code></p>
+<h4 id="auth_key">auth_key</h4>
+<aside data-type="info" data-title="">
+<p>Todennusavain ei ole pakollinen. Oletuksena sing-box kirjaa kirjautumis-URL:n lokiin.</p>
+</aside>
+<p>Todennusavain solmun luomiseen. Jos solmu on jo luotu (aiemmin tallennetusta tilasta), tätä kenttää ei käytetä.</p>
+<h4 id="control_url">control_url</h4>
+<p>Koordinointipalvelimen URL-osoite.</p>
+<p>Oletuksena käytetään osoitetta <code>https://controlplane.tailscale.com</code>.</p>
+<h4 id="ephemeral">ephemeral</h4>
+<p>Ilmaisee, rekisteröidäänkö instanssi tilapäisenä solmuna (<a href="https://tailscale.com/s/ephemeral-nodes">https://tailscale.com/s/ephemeral-nodes</a>).</p>
+<h4 id="hostname">hostname</h4>
+<p>Solmun isäntänimi.</p>
+<p>Oletuksena käytetään järjestelmän isäntänimeä.</p>
+<aside data-type="info" data-title="sing-box 1.14.0:sta alkaen">
+<p>iOS:ssä, tvOS:ssä ja Androidissa käytetään oletuksena laitteen nimeä.</p>
+</aside>
+<p>Esimerkki: <code>localhost</code></p>
+<h4 id="accept_routes">accept_routes</h4>
+<p>Ilmaisee, hyväksyykö solmu muiden solmujen ilmoittamat reitit.</p>
+<h4 id="exit_node">exit_node</h4>
+<p>Käytettävän poistumissolmun nimi tai IP-osoite.</p>
+<h4 id="exit_node_allow_lan_access">exit_node_allow_lan_access</h4>
+<aside data-type="info" data-title="">
+<p>Jos poistumissolmulla ei ole vastaavaa ilmoitettua reittiä, yksityistä liikennettä ei voida reitittää poistumissolmuun, vaikka <code>exit_node_allow_lan_access</code> olisi asetettu.</p>
+</aside>
+<p>Ilmaisee, reititetäänkö paikallisesti saavutettavat aliverkot suoraan vai poistumissolmun kautta.</p>
+<h4 id="advertise_routes">advertise_routes</h4>
+<p>CIDR-etuliitteet, jotka ilmoitetaan Tailscale-verkkoon nykyisen solmun kautta saavutettaviksi.</p>
+<p>Esimerkki: <code>[&quot;192.168.1.1/24&quot;]</code></p>
+<h4 id="advertise_exit_node">advertise_exit_node</h4>
+<p>Ilmaisee, ilmoittaako solmu itsensä poistumissolmuksi.</p>
+<h4 id="advertise_tags">advertise_tags</h4>
+<p>Solmulle ilmoitettavat tunnisteet ACL-sääntöjen valvontaa varten.</p>
+<p>Esimerkki: <code>[&quot;tag:server&quot;]</code></p>
+<h4 id="listen_port">listen_port</h4>
+<aside data-type="info" data-title="sing-box 1.14.0:sta alkaen"></aside>
+<p>UDP-portti, jota kuunnellaan WireGuard- ja vertaisliikennettä varten.</p>
+<p>Portti valitaan automaattisesti oletuksena.</p>
+<h4 id="relay_server_port">relay_server_port</h4>
+<p>Portti, jota kuunnellaan muilta Tailscale-solmuilta saapuvia välitysyhteyksiä varten.</p>
+<h4 id="relay_server_static_endpoints">relay_server_static_endpoints</h4>
+<p>Välityspalvelimelle ilmoitettavat staattiset päätepisteet.</p>
+<h4 id="system_interface">system_interface</h4>
+<p>Luo järjestelmän TUN-verkkoliitäntä Tailscalelle.</p>
+<h4 id="system_interface_name">system_interface_name</h4>
+<p>Mukautettu TUN-liitännän nimi. Oletuksena käytetään nimeä <code>tailscale</code> (tai macOS:ssä <code>utun</code>).</p>
+<h4 id="system_interface_mtu">system_interface_mtu</h4>
+<p>Ohita TUN-liitännän MTU. Oletuksena käytetään Tailscalen omaa MTU-arvoa.</p>
+<h4 id="udp_timeout">udp_timeout</h4>
+<p>UDP NAT:n vanhenemisaika.</p>
+<p>Oletuksena käytetään arvoa <code>5m</code>.</p>
+<h4 id="ssh_server">ssh_server</h4>
+<aside data-type="info" data-title="sing-box 1.14.0:sta alkaen"></aside>
+<p>Suorita Tailscale SSH -palvelin tailnet-portissa 22.</p>
+<p>Pääsyä hallitaan Tailscalen hallintakonsolin SSH ACL:llä, joka yhdistää kunkin yhteyden paikalliseen käyttäjään. Se, miten käyttäjä selvitetään ja mitkä käyttäjät sallitaan, riippuu alustasta:</p>
+<ul>
+<li><strong>Linux</strong> ja <strong>macOS</strong>: vaihtaminen muuksi käyttäjäksi kuin siksi, jona sing-box suoritetaan, vaatii root-oikeudet.</li>
+<li><strong>Windows</strong>: komentoriviasiakkaassa hylätään istunnot, jotka on yhdistetty muuhun paikalliseen tiliin kuin siihen, jona sing-box suoritetaan. Graafisessa asiakasohjelmassa tätä rajoitusta ei ole.</li>
+<li><strong>Android</strong>: <code>root</code> on pääkäyttäjä (UID 0) ja <code>shell</code> on ADB-komentotulkkikäyttäjä (UID 2000); kaikki muut nimet tulkitaan asennetun apin pakettinimeksi, ja prosessi suoritetaan kyseisen apin UID:llä sen tietohakemisto kotihakemistona. <code>termux</code> on oikopolku paketille <code>com.termux</code> ja <code>sing-box</code> apin omalle pakettinimelle; kun Termux on asennettu, käyttäjät <code>root</code> ja <code>termux</code> lataavat Termux-ympäristön. Suorittaminen sing-box-appina itsenään ei vaadi root-oikeuksia, kun taas kaikki muut käyttäjät edellyttävät myönnettyä root-pääsyä.</li>
+<li><strong>macOS</strong>: SSH-palvelin on käytettävissä vain erillisessä versiossa ja vaatii Helper Service -palvelun; App Store -versiota ei tueta.</li>
+<li><strong>iOS</strong>: SSH-palvelin on käytettävissä vain jailbreak-versiossa; App Store- ja TestFlight-versioita ei tueta.</li>
+<li><strong>tvOS</strong>: ei vielä tuettu.</li>
+</ul>
+<p>Objektimuoto:</p>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;disable_pty&quot;: false,
+  &quot;disable_sftp&quot;: false,
+  &quot;disable_forwarding&quot;: false
+}
+</code></pre>
+<p>Kentän <code>ssh_server</code> asettaminen arvoon <code>true</code> vastaa arvoa <code>{ &quot;enabled&quot;: true }</code>.</p>
+<h4 id="ssh_serverenabled">ssh_server.enabled</h4>
+<p>Ota SSH-palvelin käyttöön.</p>
+<h4 id="ssh_serverdisable_pty">ssh_server.disable_pty</h4>
+<p>Hylkää PTY-varauspyynnöt.</p>
+<h4 id="ssh_serverdisable_sftp">ssh_server.disable_sftp</h4>
+<p>Hylkää SFTP-alijärjestelmä.</p>
+<h4 id="ssh_serverdisable_forwarding">ssh_server.disable_forwarding</h4>
+<p>Hylkää paikallinen ja etä-TCP- sekä Unix-pistokkeiden edelleenlähetys, mukaan lukien SSH-agentin edelleenlähetys.</p>
+<h4 id="taildrop_directory">taildrop_directory</h4>
+<aside data-type="info" data-title="sing-box 1.14.0:sta alkaen"></aside>
+<p>Hakemisto, johon tailnet-vertaisilta vastaanotetut tiedostot tallennetaan.</p>
+<p>Suhteelliset polut tulkitaan suhteessa työhakemistoon samoin kuin kentässä <a href="#state_directory">state_directory</a>.</p>
+<p>Oletuksena käytetään arvoa <code>Taildrop</code>.</p>
+<h4 id="on_demand">on_demand</h4>
+<aside data-type="info" data-title="sing-box 1.15.0:sta alkaen"></aside>
+<p>Salli päätepisteen yhteyden katkaiseminen tarvittaessa.</p>
+<h3 id="dial-fields">Dial-kentät</h3>
+<aside data-type="info" data-title="">
+<p>Tailscale-päätepisteiden Dial-kentät ohjaavat vain yhteyden muodostamista ohjaustasoon eivätkä liity varsinaisiin yhteyksiin.</p>
+</aside>
+<p>Katso lisätietoja kohdasta <a href="/fi/docs/configuration/shared/dial/">Dial-kentät</a>.</p>
+<h3 id="interactive-authentication">Vuorovaikutteinen todennus</h3>
+<p>Todenna ja hallitse päätepistettä sing-boxin hallintapaneelin tai minkä tahansa sing-boxin graafisen asiakkaan kohdassa <code>Työkalut</code> &gt; <code>Päätepisteet</code>.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"fi","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Tailscale","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/tailscale","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"fi","slug":["configuration","endpoint","tailscale"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"fi","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"fi","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tailscale · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/fi/docs/configuration/endpoint/tailscale/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

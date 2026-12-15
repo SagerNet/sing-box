@@ -1,0 +1,151 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"installation/build-from-source","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"zh-Hans","slug":["installation","build-from-source"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"zh-Hans","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","zh-Hans","docs","installation","build-from-source",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"zh-Hans","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T1f4f,<h2 id="要求">要求</h2>
+<h3 id="sing-box-115">sing-box 1.15</h3>
+<ul>
+<li>Go 1.26.11 - ~</li>
+</ul>
+<h3 id="sing-box-114">sing-box 1.14</h3>
+<ul>
+<li>Go 1.26.0 - ~</li>
+</ul>
+<h3 id="sing-box-111">sing-box 1.11</h3>
+<ul>
+<li>Go 1.23.1 - ~</li>
+</ul>
+<h3 id="sing-box-110">sing-box 1.10</h3>
+<ul>
+<li>Go 1.20.0 - ~</li>
+</ul>
+<h3 id="sing-box-19">sing-box 1.9</h3>
+<ul>
+<li>Go 1.18.5 - 1.22.x</li>
+<li>Go 1.20.0 - 1.22.x，启用 <code>with_quic</code> 或 <code>with_utls</code> 标记时</li>
+</ul>
+<h2 id="简单构建">简单构建</h2>
+<pre><code class="language-bash">make
+</code></pre>
+<p>或者构建二进制文件并将其安装到 <code>$GOBIN</code>：</p>
+<pre><code class="language-bash">make install
+</code></pre>
+<h2 id="自定义构建">自定义构建</h2>
+<pre><code class="language-bash">TAGS=&quot;tag_a tag_b&quot; make
+</code></pre>
+<p>或</p>
+<pre><code class="language-bash">go build -tags &quot;tag_a tag_b&quot; ./cmd/sing-box
+</code></pre>
+<h2 id="构建标记">构建标记</h2>
+<table>
+<thead>
+<tr><th>构建标记</th><th>默认启用</th><th>说明</th></tr>
+</thead>
+<tbody>
+<tr><td><code>with_quic</code></td><td>✅</td><td>构建 QUIC 支持，参阅 <a href="/zh-Hans/docs/configuration/dns/server/">QUIC 和 HTTP3 DNS 传输层</a>、<a href="/zh-Hans/docs/configuration/inbound/naive/">Naive 入站</a>、<a href="/zh-Hans/docs/configuration/inbound/hysteria/">Hysteria 入站</a>、<a href="/zh-Hans/docs/configuration/outbound/hysteria/">Hysteria 出站</a> 和 <a href="/zh-Hans/docs/configuration/shared/v2ray-transport/#quic">V2Ray 传输层#QUIC</a>。</td></tr>
+<tr><td><code>with_grpc</code></td><td>❌</td><td>构建标准 gRPC 支持，参阅 <a href="/zh-Hans/docs/configuration/shared/v2ray-transport/#grpc">V2Ray 传输层#gRPC</a>。</td></tr>
+<tr><td><code>with_dhcp</code></td><td>✅</td><td>构建 DHCP 支持，参阅 <a href="/zh-Hans/docs/configuration/dns/server/">DHCP DNS 传输层</a>。</td></tr>
+<tr><td><code>with_wireguard</code></td><td>✅</td><td>构建 WireGuard 支持，参阅 <a href="/zh-Hans/docs/configuration/outbound/wireguard/">WireGuard 出站</a>。</td></tr>
+<tr><td><code>with_ikev2</code></td><td>✅</td><td>构建 IKEv2 支持，参阅 <a href="/zh-Hans/docs/configuration/endpoint/ikev2-client/">IKEv2 客户端端点</a>、<a href="/zh-Hans/docs/configuration/endpoint/ikev2-server/">IKEv2 服务器端点</a> 和 <a href="/zh-Hans/docs/configuration/dns/server/ikev2/">IKEv2 DNS 服务器</a>。</td></tr>
+<tr><td><code>with_utls</code></td><td>✅</td><td>为 TLS 出站构建 <a href="https://github.com/refraction-networking/utls">uTLS</a> 支持，参阅 <a href="/zh-Hans/docs/configuration/shared/tls/#utls">TLS</a>。</td></tr>
+<tr><td><code>with_acme</code></td><td>✅</td><td>构建 ACME TLS 证书签发支持，参阅 <a href="/zh-Hans/docs/configuration/shared/tls/">TLS</a>。</td></tr>
+<tr><td><code>with_clash_api</code></td><td>✅</td><td>构建 Clash API 支持，参阅 <a href="/zh-Hans/docs/configuration/experimental/clash-api/">Clash API</a>。</td></tr>
+<tr><td><code>with_v2ray_api</code></td><td>❌</td><td>构建 V2Ray API 支持，参阅 <a href="/zh-Hans/docs/configuration/experimental/v2ray-api/">V2Ray API</a>。</td></tr>
+<tr><td><code>with_gvisor</code></td><td>❌</td><td>构建 gVisor 支持，已弃用的 <code>gvisor</code> / <code>mixed</code> <a href="/zh-Hans/docs/configuration/inbound/tun/#stack">Tun 栈</a> 需要。</td></tr>
+<tr><td><code>with_embedded_tor</code>（需要 CGO）</td><td>❌</td><td>构建嵌入式 Tor 支持，参阅 <a href="/zh-Hans/docs/configuration/outbound/tor/">Tor 出站</a>。</td></tr>
+<tr><td><code>with_tailscale</code></td><td>✅</td><td>构建 Tailscale 支持，参阅 <a href="/zh-Hans/docs/configuration/endpoint/tailscale/">Tailscale 端点</a>。</td></tr>
+<tr><td><code>with_naive_outbound</code></td><td>✅</td><td>构建 NaiveProxy 出站支持，参阅 <a href="/zh-Hans/docs/configuration/outbound/naive/">NaiveProxy 出站</a>。</td></tr>
+<tr><td><code>with_cloudflared</code></td><td>✅</td><td>构建 Cloudflare Tunnel 入站支持，参阅 <a href="/zh-Hans/docs/configuration/inbound/cloudflared/">Cloudflared 入站</a>。</td></tr>
+<tr><td><code>badlinkname</code></td><td>✅</td><td>启用 <code>go:linkname</code> 以访问标准库内部函数。</td></tr>
+<tr><td><code>tfogo_checklinkname0</code></td><td>✅</td><td>表示构建使用 <code>-checklinkname=0</code> 链接器标志，需要与 <code>badlinkname</code> 一起使用。</td></tr>
+</tbody>
+</table>
+<p>除非您确实知道您正在添加什么，否则不建议更改默认构建标记列表。</p>
+<h2 id="链接器标志">链接器标志</h2>
+<p>官方构建所需的链接器标志维护在 <code>release/LDFLAGS</code> 中。下游构建应原样使用该文件。</p>
+<table>
+<thead>
+<tr><th>标志</th><th>说明</th></tr>
+</thead>
+<tbody>
+<tr><td><code>-checklinkname=0</code></td><td>需要与 <code>badlinkname</code> 构建标记一起使用。</td></tr>
+</tbody>
+</table>
+<h2 id="面向下游打包者">面向下游打包者</h2>
+<p>默认构建标记列表和链接器标志以文件形式存放在仓库中，供下游打包者直接引用：</p>
+<table>
+<thead>
+<tr><th>文件</th><th>说明</th></tr>
+</thead>
+<tbody>
+<tr><td><code>release/DEFAULT_BUILD_TAGS</code></td><td>Linux（常见架构）、Darwin 和 Android 的默认标签。</td></tr>
+<tr><td><code>release/DEFAULT_BUILD_TAGS_WINDOWS</code></td><td>Windows 的默认标签（包含 <code>with_purego</code>）。</td></tr>
+<tr><td><code>release/DEFAULT_BUILD_TAGS_OTHERS</code></td><td>其他平台的默认标签（不含 <code>with_naive_outbound</code>）。</td></tr>
+<tr><td><code>release/LDFLAGS</code></td><td>必需的链接器标志（参见上文）。</td></tr>
+</tbody>
+</table>
+<h2 id="with_naive_outbound">with_naive_outbound</h2>
+<p>NaiveProxy 出站需要根据目标平台进行特殊的构建配置。</p>
+<h3 id="支持的平台">支持的平台</h3>
+<table>
+<thead>
+<tr><th>平台</th><th>架构</th><th>模式</th><th>要求</th></tr>
+</thead>
+<tbody>
+<tr><td>Linux</td><td>amd64, arm64</td><td>purego</td><td>无（官方发布版本已包含库文件）</td></tr>
+<tr><td>Linux</td><td>386, amd64, arm, arm64, mipsle, mips64le, riscv64, loong64</td><td>CGO</td><td>Chromium 工具链，运行时需要 glibc &gt;= 2.31（loong64: &gt;= 2.36）</td></tr>
+<tr><td>Linux (musl)</td><td>386, amd64, arm, arm64, mipsle, riscv64, loong64</td><td>CGO</td><td>Chromium 工具链</td></tr>
+<tr><td>Windows</td><td>amd64, arm64</td><td>purego</td><td>无（官方发布版本已包含库文件）</td></tr>
+<tr><td>Apple 平台</td><td>*</td><td>CGO</td><td>Xcode</td></tr>
+<tr><td>Android</td><td>*</td><td>CGO</td><td>Android NDK</td></tr>
+</tbody>
+</table>
+<h3 id="windows">Windows</h3>
+<p>使用 <code>with_purego</code> 标记。</p>
+<p>官方发布版本已包含 <code>libcronet.dll</code>。自行构建时，从 <a href="https://github.com/sagernet/cronet-go/releases">cronet-go 发布页</a> 下载并放置在 <code>sing-box.exe</code> 相同目录或 <code>PATH</code> 中的任意目录。</p>
+<h3 id="linux-purego-仅-amd64arm64">Linux (purego, 仅 amd64/arm64)</h3>
+<p>使用 <code>with_purego</code> 标记。</p>
+<p>官方发布版本已包含 <code>libcronet.so</code>。自行构建时，从 <a href="https://github.com/sagernet/cronet-go/releases">cronet-go 发布页</a> 下载并放置在 sing-box 二进制文件相同目录或系统库路径中。</p>
+<h3 id="linux-cgo">Linux (CGO)</h3>
+<p>参阅 <a href="https://github.com/sagernet/cronet-go#linux-build-instructions">cronet-go</a>。</p>
+<ul>
+<li><strong>glibc 构建</strong>：运行时需要 glibc &gt;= 2.31</li>
+<li><strong>musl 构建</strong>：使用 <code>with_musl</code> 标记，静态链接，无运行时要求</li>
+</ul>
+<h3 id="apple-平台--android">Apple 平台 / Android</h3>
+<p>参阅 <a href="https://github.com/sagernet/cronet-go">cronet-go</a>。</p>
+14:["$","$L23",null,{"lang":"zh-Hans","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"从源代码构建","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"从源代码构建 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-Hans/docs/installation/build-from-source/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

@@ -1,0 +1,174 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2cfd,<h2 id="1150">1.15.0</h2>
+<h4 id="tùy-chọn-stack-của-tun">Tùy chọn <code>stack</code> của TUN</h4>
+<p>Tùy chọn <code>stack</code> của TUN đã ngừng hỗ trợ và sẽ bị xóa trong sing-box 1.17.0.</p>
+<p>Kể từ 1.15.0, sing-tun sử dụng ngăn xếp TCP/IP riêng, với những cải tiến đáng kể so với tất cả các triển khai
+trước đây về hiệu năng đỉnh, hiệu quả năng lượng và mức sử dụng bộ nhớ.
+Hãy xóa tùy chọn <code>stack</code> để sử dụng nó, xem <a href="/vi/docs/migration/#migrate-tun-stack">Di chuyển</a>.</p>
+<p><a href="/vi/docs/installation/build-from-source/#build-tags">Thẻ biên dịch</a> <code>with_gvisor</code> không còn được bao gồm theo mặc định;
+cấu hình <code>gvisor</code> hoặc <code>mixed</code> khi không có nó sẽ kích hoạt cảnh báo ngừng hỗ trợ và chuyển về ngăn xếp TCP/IP riêng của sing-tun.</p>
+<h4 id="fallback_delay-dạng-số-trong-hành-động-quy-tắc-định-tuyến"><code>fallback_delay</code> dạng số trong hành động quy tắc định tuyến</h4>
+<p><code>fallback_delay</code> dạng số trong hành động quy tắc định tuyến đã ngừng hỗ trợ,
+hãy dùng chuỗi thời lượng (chẳng hạn <code>&quot;300ms&quot;</code>) thay thế.</p>
+<p>Định dạng cũ sẽ bị xóa trong sing-box 1.17.0.</p>
+<h2 id="11410">1.14.10</h2>
+<h4 id="dịch-vụ-ccm-và-ocm">Dịch vụ CCM và OCM</h4>
+<p>Các dịch vụ CCM và OCM đã bị xóa trong sing-box 1.14.10.</p>
+<p>Cách sử dụng này không có giá trị; hãy dùng ADE thay thế. Cả hai dịch vụ từ lâu đã không thể hoạt động bình thường và tiềm ẩn rủi ro.</p>
+<h2 id="1140">1.14.0</h2>
+<h4 id="tùy-chọn-rule-set-từ-xa-download_detour-cũ">Tùy chọn bộ quy tắc từ xa <code>download_detour</code> cũ</h4>
+<p>Tùy chọn bộ quy tắc từ xa <code>download_detour</code> cũ đã ngừng hỗ trợ,
+hãy dùng <code>http_client</code> thay thế.</p>
+<p>Trường cũ sẽ bị xóa trong sing-box 1.16.0.</p>
+<h4 id="máy-khách-http-mặc-định-ngầm-định">Máy khách HTTP mặc định ngầm định</h4>
+<p>Máy khách HTTP mặc định ngầm định sử dụng đầu ra mặc định cho bộ quy tắc từ xa đã ngừng hỗ trợ.
+Hãy cấu hình <code>http_clients</code> và <code>route.default_http_client</code> một cách tường minh.</p>
+<p>Hành vi cũ sẽ bị xóa trong sing-box 1.16.0.</p>
+<h4 id="tùy-chọn-acme-nội-tuyến-trong-tls">Tùy chọn ACME nội tuyến trong TLS</h4>
+<p>Tùy chọn ACME nội tuyến (<code>tls.acme</code>) đã ngừng hỗ trợ
+và có thể được thay thế bằng nhà cung cấp chứng chỉ ACME,
+xem <a href="/vi/docs/migration/#migrate-inline-acme-to-certificate-provider">Di chuyển</a>.</p>
+<p>Các trường cũ sẽ bị xóa trong sing-box 1.16.0.</p>
+<h4 id="tùy-chọn-hành-động-quy-tắc-dns-strategy-cũ">Tùy chọn hành động quy tắc DNS <code>strategy</code> cũ</h4>
+<p>Tùy chọn hành động quy tắc DNS <code>strategy</code> cũ đã ngừng hỗ trợ.</p>
+<p>Các trường cũ sẽ bị xóa trong sing-box 1.16.0.</p>
+<h4 id="mục-quy-tắc-dns-rule_set_ip_cidr_accept_empty-cũ">Mục quy tắc DNS <code>rule_set_ip_cidr_accept_empty</code> cũ</h4>
+<p>Mục quy tắc DNS <code>rule_set_ip_cidr_accept_empty</code> cũ đã ngừng hỗ trợ,
+xem <a href="/vi/docs/migration/#migrate-address-filter-fields-to-response-matching">Di chuyển</a>.</p>
+<p>Các trường cũ sẽ bị xóa trong sing-box 1.16.0.</p>
+<h4 id="tùy-chọn-dns-independent_cache">Tùy chọn DNS <code>independent_cache</code></h4>
+<p>Tùy chọn DNS <code>independent_cache</code> đã ngừng hỗ trợ,
+xem <a href="/vi/docs/migration/#migrate-independent-dns-cache">Di chuyển</a>.</p>
+<p>Các trường cũ sẽ bị xóa trong sing-box 1.16.0.</p>
+<h4 id="tùy-chọn-tệp-bộ-nhớ-đệm-store_rdrc">Tùy chọn tệp bộ nhớ đệm <code>store_rdrc</code></h4>
+<p>Tùy chọn tệp bộ nhớ đệm <code>store_rdrc</code> đã ngừng hỗ trợ,
+xem <a href="/vi/docs/migration/#migrate-store_rdrc">Di chuyển</a>.</p>
+<p>Các trường cũ sẽ bị xóa trong sing-box 1.16.0.</p>
+<h4 id="các-trường-bộ-lọc-địa-chỉ-cũ-trong-quy-tắc-dns">Các trường bộ lọc địa chỉ cũ trong quy tắc DNS</h4>
+<p>Các trường bộ lọc địa chỉ cũ (<code>ip_cidr</code>, <code>ip_is_private</code> khi không có <code>match_response</code>)
+trong quy tắc DNS đã ngừng hỗ trợ,
+xem <a href="/vi/docs/migration/#migrate-address-filter-fields-to-response-matching">Di chuyển</a>.</p>
+<p>Hành vi cũ sẽ bị xóa trong sing-box 1.16.0.</p>
+<h2 id="1120">1.12.0</h2>
+<h4 id="định-dạng-máy-chủ-dns-cũ">Định dạng máy chủ DNS cũ</h4>
+<p>Máy chủ DNS đã được tái cấu trúc,
+xem <a href="/vi/docs/migration/#migrate-to-new-dns-server-formats">Di chuyển</a>.</p>
+<p>Các định dạng cũ đã bị xóa trong sing-box 1.14.0.</p>
+<h4 id="mục-quy-tắc-dns-outbound">Mục quy tắc DNS <code>outbound</code></h4>
+<p>Các quy tắc DNS <code>outbound</code> cũ đã ngừng hỗ trợ
+và có thể được thay thế bằng các trường dial,
+xem <a href="/vi/docs/migration/#migrate-outbound-dns-rule-items-to-domain-resolver">Di chuyển</a>.</p>
+<h4 id="các-trường-ech-cũ">Các trường ECH cũ</h4>
+<p>Hỗ trợ ECH đã được chuyển sang sử dụng stdlib trong sing-box 1.12.0,
+vốn không hỗ trợ các lược đồ chữ ký PQ,
+vì vậy <code>pq_signature_schemes_enabled</code> đã ngừng hỗ trợ và không còn hoạt động.</p>
+<p>Ngoài ra, <code>dynamic_record_sizing_disabled</code> không liên quan gì đến ECH,
+được thêm vào do nhầm lẫn, đã ngừng hỗ trợ và không còn hoạt động.</p>
+<p>Các trường này đã bị xóa trong sing-box 1.13.0.</p>
+<h2 id="1110">1.11.0</h2>
+<h4 id="các-outbound-đặc-biệt-cũ">Các đầu ra đặc biệt cũ</h4>
+<p>Các đầu ra đặc biệt cũ (<code>block</code> / <code>dns</code>) đã ngừng hỗ trợ
+và có thể được thay thế bằng hành động quy tắc,
+xem <a href="/vi/docs/migration/#migrate-legacy-special-outbounds-to-rule-actions">Di chuyển</a>.</p>
+<p>Các trường cũ đã bị xóa trong sing-box 1.13.0.</p>
+<h4 id="các-trường-inbound-cũ">Các trường đầu vào cũ</h4>
+<p>Các trường đầu vào cũ (<code>inbound.&lt;sniff/domain_strategy/...&gt;</code>) đã ngừng hỗ trợ
+và có thể được thay thế bằng hành động quy tắc,
+xem <a href="/vi/docs/migration/#migrate-legacy-inbound-fields-to-rule-actions">Di chuyển</a>.</p>
+<p>Các trường cũ đã bị xóa trong sing-box 1.13.0.</p>
+<h4 id="các-trường-ghi-đè-đích-trong-outbound-direct">Các trường ghi đè đích trong đầu ra direct</h4>
+<p>Các trường ghi đè đích (<code>override_address</code> / <code>override_port</code>) trong đầu ra direct đã ngừng hỗ trợ
+và có thể được thay thế bằng hành động quy tắc,
+xem <a href="/vi/docs/migration/#migrate-destination-override-fields-to-route-options">Di chuyển</a>.</p>
+<p>Các trường cũ đã bị xóa trong sing-box 1.13.0.</p>
+<h4 id="outbound-wireguard">Đầu ra WireGuard</h4>
+<p>Đầu ra WireGuard đã ngừng hỗ trợ và có thể được thay thế bằng điểm cuối,
+xem <a href="/vi/docs/migration/#migrate-wireguard-outbound-to-endpoint">Di chuyển</a>.</p>
+<p>Đầu ra cũ đã bị xóa trong sing-box 1.13.0.</p>
+<h4 id="tùy-chọn-gso-trong-tun">Tùy chọn GSO trong TUN</h4>
+<p>GSO không mang lại lợi ích nào cho các kịch bản proxy trong suốt, đã ngừng hỗ trợ và không còn hoạt động trong TUN.</p>
+<p>Các trường cũ đã bị xóa trong sing-box 1.13.0.</p>
+<h2 id="1100">1.10.0</h2>
+<h4 id="các-trường-địa-chỉ-tun-được-hợp-nhất">Các trường địa chỉ TUN được hợp nhất</h4>
+<p><code>inet4_address</code> và <code>inet6_address</code> được hợp nhất thành <code>address</code>,
+<code>inet4_route_address</code> và <code>inet6_route_address</code> được hợp nhất thành <code>route_address</code>,
+<code>inet4_route_exclude_address</code> và <code>inet6_route_exclude_address</code> được hợp nhất thành <code>route_exclude_address</code>.</p>
+<p>Các trường cũ đã bị xóa trong sing-box 1.12.0.</p>
+<h4 id="các-mục-quy-tắc-khớp-nguồn-được-đổi-tên">Các mục quy tắc khớp nguồn được đổi tên</h4>
+<p>Các mục quy tắc định tuyến và DNS <code>rule_set_ipcidr_match_source</code> được đổi tên thành
+<code>rule_set_ip_cidr_match_source</code> và đã bị xóa trong sing-box 1.11.0.</p>
+<h4 id="ngừng-hỗ-trợ-go118-và-go119">Ngừng hỗ trợ go1.18 và go1.19</h4>
+<p>Do khó khăn trong việc bảo trì, sing-box 1.10.0 yêu cầu tối thiểu Go 1.20 để biên dịch.</p>
+<h2 id="180">1.8.0</h2>
+<h4 id="tệp-bộ-nhớ-đệm-và-các-tính-năng-liên-quan-trong-clash-api">Tệp bộ nhớ đệm và các tính năng liên quan trong Clash API</h4>
+<p><code>cache_file</code> và các tính năng liên quan trong Clash API được chuyển sang các tùy chọn <code>cache_file</code> độc lập,
+xem <a href="/vi/docs/migration/#migrate-cache-file-from-clash-api-to-independent-options">Di chuyển</a>.</p>
+<h4 id="geoip">GeoIP</h4>
+<p>GeoIP đã ngừng hỗ trợ và đã bị xóa trong sing-box 1.12.0.</p>
+<p>Cơ sở dữ liệu GeoIP National của maxmind, với vai trò là cơ sở dữ liệu phân loại IP,
+không hoàn toàn phù hợp cho việc bỏ qua lưu lượng,
+và tất cả các triển khai hiện có đều gặp vấn đề sử dụng nhiều bộ nhớ và khó quản lý.</p>
+<p>sing-box 1.8.0 giới thiệu <a href="/vi/docs/configuration/rule-set/">bộ quy tắc</a>, có thể thay thế hoàn toàn GeoIP,
+xem <a href="/vi/docs/migration/#migrate-geoip-to-rule-sets">Di chuyển</a>.</p>
+<h4 id="geosite">Geosite</h4>
+<p>Geosite đã ngừng hỗ trợ và đã bị xóa trong sing-box 1.12.0.</p>
+<p>Geosite, dự án <code>domain-list-community</code> do V2Ray duy trì như một giải pháp bỏ qua lưu lượng ban đầu,
+gặp nhiều vấn đề, bao gồm thiếu bảo trì, quy tắc không chính xác và khó quản lý.</p>
+<p>sing-box 1.8.0 giới thiệu <a href="/vi/docs/configuration/rule-set/">bộ quy tắc</a>, có thể thay thế hoàn toàn Geosite,
+xem <a href="/vi/docs/migration/#migrate-geosite-to-rule-sets">Di chuyển</a>.</p>
+<h2 id="160">1.6.0</h2>
+<p>Các tính năng sau sẽ bị đánh dấu ngừng hỗ trợ trong 1.5.0 và bị xóa hoàn toàn trong 1.6.0.</p>
+<h4 id="shadowsocksr">ShadowsocksR</h4>
+<p>Hỗ trợ ShadowsocksR chưa bao giờ được bật theo mặc định; vì bảng điều khiển bán proxy phổ biến nhất trong
+ngành công nghiệp bất hợp pháp đã ngừng sử dụng giao thức này, việc tiếp tục duy trì nó không còn ý nghĩa.</p>
+<h4 id="proxy-protocol">Proxy Protocol</h4>
+<p>Proxy Protocol được thêm vào qua Pull Request, có nhiều vấn đề, chỉ được dùng bởi backend của các bộ ghép kênh HTTP như nginx,
+mang tính can thiệp và vô nghĩa đối với mục đích proxy.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"vi","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Danh sách tính năng ngừng hỗ trợ","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"deprecated","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"vi","slug":["deprecated"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"vi","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"vi","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Danh sách tính năng ngừng hỗ trợ · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/vi/docs/deprecated/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

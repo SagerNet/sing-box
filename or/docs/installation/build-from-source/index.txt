@@ -1,0 +1,151 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"installation/build-from-source","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"or","slug":["installation","build-from-source"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"or","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","or","docs","installation","build-from-source",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"or","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T3276,<h2 id="ଆବଶ୍ୟକତା">ଆବଶ୍ୟକତା</h2>
+<h3 id="sing-box-115">sing-box 1.15</h3>
+<ul>
+<li>Go 1.26.11 - ~</li>
+</ul>
+<h3 id="sing-box-114">sing-box 1.14</h3>
+<ul>
+<li>Go 1.26.0 - ~</li>
+</ul>
+<h3 id="sing-box-111">sing-box 1.11</h3>
+<ul>
+<li>Go 1.23.1 - ~</li>
+</ul>
+<h3 id="sing-box-110">sing-box 1.10</h3>
+<ul>
+<li>Go 1.20.0 - ~</li>
+</ul>
+<h3 id="sing-box-19">sing-box 1.9</h3>
+<ul>
+<li>Go 1.18.5 - 1.22.x</li>
+<li><code>with_quic</code> କିମ୍ବା <code>with_utls</code> ଟ୍ୟାଗ୍ ସକ୍ଷମ ଥିଲେ Go 1.20.0 - 1.22.x</li>
+</ul>
+<h2 id="ସରଳ-ବିଲ୍ଡ">ସରଳ ବିଲ୍ଡ</h2>
+<pre><code class="language-bash">make
+</code></pre>
+<p>କିମ୍ବା ବାଇନାରୀ ବିଲ୍ଡ କରି <code>$GOBIN</code> ରେ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ:</p>
+<pre><code class="language-bash">make install
+</code></pre>
+<h2 id="କଷ୍ଟମ୍-ବିଲ୍ଡ">କଷ୍ଟମ୍ ବିଲ୍ଡ</h2>
+<pre><code class="language-bash">TAGS=&quot;tag_a tag_b&quot; make
+</code></pre>
+<p>କିମ୍ବା</p>
+<pre><code class="language-bash">go build -tags &quot;tag_a tag_b&quot; ./cmd/sing-box
+</code></pre>
+<h2 id="ବିଲ୍ଡ-ଟ୍ୟାଗ୍">ବିଲ୍ଡ ଟ୍ୟାଗ୍</h2>
+<table>
+<thead>
+<tr><th>ବିଲ୍ଡ ଟ୍ୟାଗ୍</th><th>ଡିଫଲ୍ଟ ଭାବରେ ସକ୍ଷମ</th><th>ବିବରଣୀ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>with_quic</code></td><td>✅</td><td>QUIC ସମର୍ଥନ ସହ ବିଲ୍ଡ କରନ୍ତୁ, <a href="/or/docs/configuration/dns/server/">QUIC ଏବଂ HTTP3 DNS ପରିବହନ</a>, <a href="/or/docs/configuration/inbound/naive/">Naive ଇନବାଉଣ୍ଡ</a>, <a href="/or/docs/configuration/inbound/hysteria/">Hysteria ଇନବାଉଣ୍ଡ</a>, <a href="/or/docs/configuration/outbound/hysteria/">Hysteria ଆଉଟବାଉଣ୍ଡ</a> ଏବଂ <a href="/or/docs/configuration/shared/v2ray-transport/#quic">V2Ray ପରିବହନ#QUIC</a> ଦେଖନ୍ତୁ।</td></tr>
+<tr><td><code>with_grpc</code></td><td>❌</td><td>ମାନକ gRPC ସମର୍ଥନ ସହ ବିଲ୍ଡ କରନ୍ତୁ, <a href="/or/docs/configuration/shared/v2ray-transport/#grpc">V2Ray ପରିବହନ#gRPC</a> ଦେଖନ୍ତୁ।</td></tr>
+<tr><td><code>with_dhcp</code></td><td>✅</td><td>DHCP ସମର୍ଥନ ସହ ବିଲ୍ଡ କରନ୍ତୁ, <a href="/or/docs/configuration/dns/server/">DHCP DNS ପରିବହନ</a> ଦେଖନ୍ତୁ।</td></tr>
+<tr><td><code>with_wireguard</code></td><td>✅</td><td>WireGuard ସମର୍ଥନ ସହ ବିଲ୍ଡ କରନ୍ତୁ, <a href="/or/docs/configuration/outbound/wireguard/">WireGuard ଆଉଟବାଉଣ୍ଡ</a> ଦେଖନ୍ତୁ।</td></tr>
+<tr><td><code>with_ikev2</code></td><td>✅</td><td>IKEv2 ସମର୍ଥନ ସହ ବିଲ୍ଡ କରନ୍ତୁ, <a href="/or/docs/configuration/endpoint/ikev2-client/">IKEv2 କ୍ଲାଏଣ୍ଟ ଏଣ୍ଡପଏଣ୍ଟ</a>, <a href="/or/docs/configuration/endpoint/ikev2-server/">IKEv2 ସର୍ଭର ଏଣ୍ଡପଏଣ୍ଟ</a> ଏବଂ <a href="/or/docs/configuration/dns/server/ikev2/">IKEv2 DNS ସର୍ଭର</a> ଦେଖନ୍ତୁ।</td></tr>
+<tr><td><code>with_utls</code></td><td>✅</td><td>TLS ଆଉଟବାଉଣ୍ଡ ପାଇଁ <a href="https://github.com/refraction-networking/utls">uTLS</a> ସମର୍ଥନ ସହ ବିଲ୍ଡ କରନ୍ତୁ, <a href="/or/docs/configuration/shared/tls/#utls">TLS</a> ଦେଖନ୍ତୁ।</td></tr>
+<tr><td><code>with_acme</code></td><td>✅</td><td>ACME TLS ସାର୍ଟିଫିକେଟ୍ ଜାରିକାରୀ ସମର୍ଥନ ସହ ବିଲ୍ଡ କରନ୍ତୁ, <a href="/or/docs/configuration/shared/tls/">TLS</a> ଦେଖନ୍ତୁ।</td></tr>
+<tr><td><code>with_clash_api</code></td><td>✅</td><td>Clash API ସମର୍ଥନ ସହ ବିଲ୍ଡ କରନ୍ତୁ, <a href="/or/docs/configuration/experimental/clash-api/">Clash API</a> ଦେଖନ୍ତୁ।</td></tr>
+<tr><td><code>with_v2ray_api</code></td><td>❌</td><td>V2Ray API ସମର୍ଥନ ସହ ବିଲ୍ଡ କରନ୍ତୁ, <a href="/or/docs/configuration/experimental/v2ray-api/">V2Ray API</a> ଦେଖନ୍ତୁ।</td></tr>
+<tr><td><code>with_gvisor</code></td><td>❌</td><td>gVisor ସମର୍ଥନ ସହ ବିଲ୍ଡ କରନ୍ତୁ, ଅପ୍ରଚଳିତ <code>gvisor</code> / <code>mixed</code> <a href="/or/docs/configuration/inbound/tun/#stack">Tun ଷ୍ଟାକ୍</a> ପାଇଁ ଆବଶ୍ୟକ।</td></tr>
+<tr><td><code>with_embedded_tor</code> (CGO ଆବଶ୍ୟକ)</td><td>❌</td><td>ଏମ୍ବେଡେଡ୍ Tor ସମର୍ଥନ ସହ ବିଲ୍ଡ କରନ୍ତୁ, <a href="/or/docs/configuration/outbound/tor/">Tor ଆଉଟବାଉଣ୍ଡ</a> ଦେଖନ୍ତୁ।</td></tr>
+<tr><td><code>with_tailscale</code></td><td>✅</td><td>Tailscale ସମର୍ଥନ ସହ ବିଲ୍ଡ କରନ୍ତୁ, <a href="/or/docs/configuration/endpoint/tailscale/">Tailscale ଏଣ୍ଡପଏଣ୍ଟ</a> ଦେଖନ୍ତୁ।</td></tr>
+<tr><td><code>with_naive_outbound</code></td><td>✅</td><td>NaiveProxy ଆଉଟବାଉଣ୍ଡ ସମର୍ଥନ ସହ ବିଲ୍ଡ କରନ୍ତୁ, <a href="/or/docs/configuration/outbound/naive/">NaiveProxy ଆଉଟବାଉଣ୍ଡ</a> ଦେଖନ୍ତୁ।</td></tr>
+<tr><td><code>with_cloudflared</code></td><td>✅</td><td>Cloudflare Tunnel ଇନବାଉଣ୍ଡ ସମର୍ଥନ ସହ ବିଲ୍ଡ କରନ୍ତୁ, <a href="/or/docs/configuration/inbound/cloudflared/">Cloudflared ଇନବାଉଣ୍ଡ</a> ଦେଖନ୍ତୁ।</td></tr>
+<tr><td><code>badlinkname</code></td><td>✅</td><td>ଆଭ୍ୟନ୍ତରୀଣ ମାନକ ଲାଇବ୍ରେରୀ ଫଙ୍କସନ୍‌ଗୁଡ଼ିକରେ <code>go:linkname</code> ଆକ୍ସେସ୍ ସକ୍ଷମ କରନ୍ତୁ।</td></tr>
+<tr><td><code>tfogo_checklinkname0</code></td><td>✅</td><td>ସୂଚାଏ ଯେ ବିଲ୍ଡ <code>-checklinkname=0</code> ଲିଙ୍କର୍ ଫ୍ଲାଗ୍ ବ୍ୟବହାର କରେ। <code>badlinkname</code> ସହିତ ମିଶି ଆବଶ୍ୟକ।</td></tr>
+</tbody>
+</table>
+<p>ଆପଣ ପ୍ରକୃତରେ କ'ଣ ଯୋଗ କରୁଛନ୍ତି ତାହା ନଜାଣି ଡିଫଲ୍ଟ ବିଲ୍ଡ ଟ୍ୟାଗ୍ ତାଲିକା ପରିବର୍ତ୍ତନ କରିବାକୁ ସୁପାରିଶ କରାଯାଏ ନାହିଁ।</p>
+<h2 id="ଲିଙ୍କର୍-ଫ୍ଲାଗ୍">ଲିଙ୍କର୍ ଫ୍ଲାଗ୍</h2>
+<p>ଆନୁଷ୍ଠାନିକ ବିଲ୍ଡ ପାଇଁ ଆବଶ୍ୟକ ଲିଙ୍କର୍ ଫ୍ଲାଗ୍‌ଗୁଡ଼ିକ <code>release/LDFLAGS</code> ରେ ରକ୍ଷଣାବେକ୍ଷଣ କରାଯାଏ। ଡାଉନଷ୍ଟ୍ରିମ୍ ବିଲ୍ଡଗୁଡ଼ିକ ସେହି ଫାଇଲ୍‌କୁ ଅପରିବର୍ତ୍ତିତ ଭାବରେ ବ୍ୟବହାର କରିବା ଉଚିତ।</p>
+<table>
+<thead>
+<tr><th>ଫ୍ଲାଗ୍</th><th>ବିବରଣୀ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>-checklinkname=0</code></td><td><code>badlinkname</code> ବିଲ୍ଡ ଟ୍ୟାଗ୍ ସହିତ ମିଶି ଆବଶ୍ୟକ।</td></tr>
+</tbody>
+</table>
+<h2 id="ଡାଉନଷ୍ଟ୍ରିମ୍-ପ୍ୟାକେଜର୍ମାନଙ୍କ-ପାଇଁ">ଡାଉନଷ୍ଟ୍ରିମ୍ ପ୍ୟାକେଜର୍‌ମାନଙ୍କ ପାଇଁ</h2>
+<p>ଡାଉନଷ୍ଟ୍ରିମ୍ ପ୍ୟାକେଜର୍‌ମାନେ ସିଧାସଳଖ ସନ୍ଦର୍ଭ କରିବା ପାଇଁ ଡିଫଲ୍ଟ ବିଲ୍ଡ ଟ୍ୟାଗ୍ ତାଲିକା ଏବଂ ଲିଙ୍କର୍ ଫ୍ଲାଗ୍‌ଗୁଡ଼ିକ ରିପୋଜିଟୋରୀରେ ଫାଇଲ୍ ଭାବରେ ଉପଲବ୍ଧ:</p>
+<table>
+<thead>
+<tr><th>ଫାଇଲ୍</th><th>ବିବରଣୀ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>release/DEFAULT_BUILD_TAGS</code></td><td>Linux (ସାଧାରଣ ଆର୍କିଟେକ୍ଚର୍), Darwin ଏବଂ Android ପାଇଁ ଡିଫଲ୍ଟ।</td></tr>
+<tr><td><code>release/DEFAULT_BUILD_TAGS_WINDOWS</code></td><td>Windows ପାଇଁ ଡିଫଲ୍ଟ (<code>with_purego</code> ଅନ୍ତର୍ଭୁକ୍ତ)।</td></tr>
+<tr><td><code>release/DEFAULT_BUILD_TAGS_OTHERS</code></td><td>ଅନ୍ୟ ପ୍ଲାଟଫର୍ମଗୁଡ଼ିକ ପାଇଁ ଡିଫଲ୍ଟ (<code>with_naive_outbound</code> ବିନା)।</td></tr>
+<tr><td><code>release/LDFLAGS</code></td><td>ଆବଶ୍ୟକ ଲିଙ୍କର୍ ଫ୍ଲାଗ୍ (ଉପରେ ଦେଖନ୍ତୁ)।</td></tr>
+</tbody>
+</table>
+<h2 id="with_naive_outbound">with_naive_outbound</h2>
+<p>NaiveProxy ଆଉଟବାଉଣ୍ଡ ପାଇଁ ଆପଣଙ୍କ ଲକ୍ଷ୍ୟ ପ୍ଲାଟଫର୍ମ ଉପରେ ନିର୍ଭର କରି ବିଶେଷ ବିଲ୍ଡ କନଫିଗରେସନ୍ ଆବଶ୍ୟକ।</p>
+<h3 id="ସମର୍ଥିତ-ପ୍ଲାଟଫର୍ମ">ସମର୍ଥିତ ପ୍ଲାଟଫର୍ମ</h3>
+<table>
+<thead>
+<tr><th>ପ୍ଲାଟଫର୍ମ</th><th>ଆର୍କିଟେକ୍ଚର୍</th><th>ମୋଡ୍</th><th>ଆବଶ୍ୟକତା</th></tr>
+</thead>
+<tbody>
+<tr><td>Linux</td><td>amd64, arm64</td><td>purego</td><td>କିଛି ନାହିଁ (ଆନୁଷ୍ଠାନିକ ରିଲିଜ୍‌ରେ ଲାଇବ୍ରେରୀ ଅନ୍ତର୍ଭୁକ୍ତ)</td></tr>
+<tr><td>Linux</td><td>386, amd64, arm, arm64, mipsle, mips64le, riscv64, loong64</td><td>CGO</td><td>Chromium ଟୁଲଚେନ୍, ରନଟାଇମ୍‌ରେ glibc &gt;= 2.31 (loong64: &gt;= 2.36)</td></tr>
+<tr><td>Linux (musl)</td><td>386, amd64, arm, arm64, mipsle, riscv64, loong64</td><td>CGO</td><td>Chromium ଟୁଲଚେନ୍</td></tr>
+<tr><td>Windows</td><td>amd64, arm64</td><td>purego</td><td>କିଛି ନାହିଁ (ଆନୁଷ୍ଠାନିକ ରିଲିଜ୍‌ରେ ଲାଇବ୍ରେରୀ ଅନ୍ତର୍ଭୁକ୍ତ)</td></tr>
+<tr><td>Apple ପ୍ଲାଟଫର୍ମ</td><td>*</td><td>CGO</td><td>Xcode</td></tr>
+<tr><td>Android</td><td>*</td><td>CGO</td><td>Android NDK</td></tr>
+</tbody>
+</table>
+<h3 id="windows">Windows</h3>
+<p><code>with_purego</code> ଟ୍ୟାଗ୍ ବ୍ୟବହାର କରନ୍ତୁ।</p>
+<p>ଆନୁଷ୍ଠାନିକ ରିଲିଜ୍ ପାଇଁ, ଆର୍କାଇଭ୍‌ରେ <code>libcronet.dll</code> ଅନ୍ତର୍ଭୁକ୍ତ ଥାଏ। ନିଜେ ବିଲ୍ଡ କରିଥିବା ବାଇନାରୀ ପାଇଁ, <a href="https://github.com/sagernet/cronet-go/releases">cronet-go ରିଲିଜ୍ ପୃଷ୍ଠା</a> ରୁ ଡାଉନଲୋଡ୍ କରନ୍ତୁ ଏବଂ <code>sing-box.exe</code> ସହିତ ସମାନ ଡିରେକ୍ଟୋରୀରେ କିମ୍ବା <code>PATH</code> ରେ ତାଲିକାଭୁକ୍ତ ଏକ ଡିରେକ୍ଟୋରୀରେ ରଖନ୍ତୁ।</p>
+<h3 id="linux-purego-କେବଳ-amd64arm64">Linux (purego, କେବଳ amd64/arm64)</h3>
+<p><code>with_purego</code> ଟ୍ୟାଗ୍ ବ୍ୟବହାର କରନ୍ତୁ।</p>
+<p>ଆନୁଷ୍ଠାନିକ ରିଲିଜ୍ ପାଇଁ, ଆର୍କାଇଭ୍‌ରେ <code>libcronet.so</code> ଅନ୍ତର୍ଭୁକ୍ତ ଥାଏ। ନିଜେ ବିଲ୍ଡ କରିଥିବା ବାଇନାରୀ ପାଇଁ, <a href="https://github.com/sagernet/cronet-go/releases">cronet-go ରିଲିଜ୍ ପୃଷ୍ଠା</a> ରୁ ଡାଉନଲୋଡ୍ କରନ୍ତୁ ଏବଂ sing-box ବାଇନାରୀ ସହିତ ସମାନ ଡିରେକ୍ଟୋରୀରେ କିମ୍ବା ସିଷ୍ଟମ୍ ଲାଇବ୍ରେରୀ ପାଥ୍‌ରେ ରଖନ୍ତୁ।</p>
+<h3 id="linux-cgo">Linux (CGO)</h3>
+<p><a href="https://github.com/sagernet/cronet-go#linux-build-instructions">cronet-go</a> ଦେଖନ୍ତୁ।</p>
+<ul>
+<li><strong>glibc ବିଲ୍ଡ</strong>: ରନଟାଇମ୍‌ରେ glibc &gt;= 2.31 ଆବଶ୍ୟକ</li>
+<li><strong>musl ବିଲ୍ଡ</strong>: <code>with_musl</code> ଟ୍ୟାଗ୍ ବ୍ୟବହାର କରନ୍ତୁ, ଷ୍ଟାଟିକାଲି ଲିଙ୍କ୍ ହୋଇଥିବା, କୌଣସି ରନଟାଇମ୍ ଆବଶ୍ୟକତା ନାହିଁ</li>
+</ul>
+<h3 id="apple-ପ୍ଲାଟଫର୍ମ--android">Apple ପ୍ଲାଟଫର୍ମ / Android</h3>
+<p><a href="https://github.com/sagernet/cronet-go">cronet-go</a> ଦେଖନ୍ତୁ।</p>
+14:["$","$L23",null,{"lang":"or","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"ସୋର୍ସରୁ ବିଲ୍ଡ କରନ୍ତୁ","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"ସୋର୍ସରୁ ବିଲ୍ଡ କରନ୍ତୁ · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/or/docs/installation/build-from-source/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

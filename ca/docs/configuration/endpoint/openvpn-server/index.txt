@@ -1,0 +1,397 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-server","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ca","slug":["configuration","endpoint","openvpn-server"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ca","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ca","docs","configuration","endpoint","openvpn-server",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ca","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T5ec9,<aside data-type="info" data-title="Des de sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Canvis a sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#usersaddress">users.address</a></li>
+</ul>
+</aside>
+<h2 id="structure">Estructura</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-server&quot;,
+  &quot;tag&quot;: &quot;ovpn-server&quot;,
+
+  ... // Camps d'escolta
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;remote&quot;: &quot;&quot;,
+  &quot;remote_port&quot;: 0,
+  &quot;max_clients&quot;: 1024,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;subnet&quot;,
+  &quot;duplicate_cn&quot;: false,
+  &quot;users&quot;: [
+    {
+      &quot;username&quot;: &quot;&quot;,
+      &quot;password&quot;: &quot;&quot;,
+      &quot;address&quot;: []
+    }
+  ],
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;key&quot;: [],
+    &quot;key_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;verify_client_certificate&quot;: &quot;require&quot;,
+    &quot;client_name&quot;: &quot;&quot;,
+    &quot;client_name_type&quot;: &quot;name&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;tls_crypt&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;,
+      &quot;force_cookie&quot;: false
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;push&quot;: {
+    &quot;routes&quot;: [],
+    &quot;dns&quot;: [],
+    &quot;dns_servers&quot;: [],
+    &quot;search_domains&quot;: [],
+    &quot;dhcp_options&quot;: [],
+    &quot;redirect_gateway&quot;: false,
+    &quot;redirect_gateway_flags&quot;: [],
+    &quot;block_outside_dns&quot;: false,
+    &quot;ping_interval&quot;: &quot;&quot;,
+    &quot;ping_restart&quot;: &quot;&quot;
+  },
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;handshake_window&quot;: &quot;1m&quot;,
+
+  ... // Camps de NAT UDP
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Pots ometre els claudàtors [] de la matriu JSON quan el contingut és un sol element</p>
+</aside>
+<h2 id="listen-fields">Camps d’escolta</h2>
+<p>Consulta <a href="/ca/docs/configuration/shared/listen/">Camps d’escolta</a> per a més detalls. <code>udp_timeout</code> forma part dels <a href="#udp-nat-fields">Camps de NAT UDP</a> que trobaràs més avall.</p>
+<h2 id="fields">Camps</h2>
+<h3 id="system">system</h3>
+<p>Utilitza una interfície del sistema.</p>
+<p>Requereix privilegis i no pot entrar en conflicte amb les interfícies del sistema existents.</p>
+<p>Si està desactivat, sing-box utilitza la pila de xarxa interna.</p>
+<h3 id="name">name</h3>
+<p>Nom personalitzat de la interfície del sistema.</p>
+<p>Per defecte s’utilitza un nom d’interfície <code>ovpn</code> generat automàticament.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU de la interfície OpenVPN.</p>
+<p>Per defecte s’utilitza <code>1500</code>.</p>
+<h3 id="mode">mode</h3>
+<p>Mode de sessió d’OpenVPN, un de <code>tls</code> o <code>static_key</code>.</p>
+<p>Per defecte s’utilitza <code>tls</code>.</p>
+<p><code>static_key</code> dona servei a un sol igual, sense canal de control TLS ni secret cap endavant.</p>
+<h3 id="network">network</h3>
+<p>Xarxa de transport d’OpenVPN, una de <code>udp</code> o <code>tcp</code>.</p>
+<p>Per defecte s’utilitza <code>udp</code>.</p>
+<p>Cada punt final només dona servei a una xarxa de transport; per donar servei tant a TCP com a UDP,
+configura dos punts finals amb subxarxes <code>address</code> separades.</p>
+<h3 id="remote">remote</h3>
+<p>Adreça fixa de l’igual remot per a un servidor UDP <code>static_key</code>.</p>
+<p>Obligatori juntament amb <code>remote_port</code> en mode UDP <code>static_key</code>.</p>
+<h3 id="remote_port">remote_port</h3>
+<p>Port fix de l’igual remot per a un servidor UDP <code>static_key</code>.</p>
+<p>Obligatori juntament amb <code>remote</code> en mode UDP <code>static_key</code>.</p>
+<h3 id="max_clients">max_clients</h3>
+<p>Nombre màxim de sessions de client TLS establertes i pendents.</p>
+<p>Per defecte s’utilitza <code>1024</code>. El valor màxim és <code>16777215</code>.</p>
+<p>En mode <code>static_key</code> ha de ser <code>0</code> o <code>1</code>.</p>
+<h3 id="address">address</h3>
+<p><strong>Obligatori</strong></p>
+<p>Llista de prefixos d’adreça del servidor OpenVPN.</p>
+<p>S’admeten com a màxim un prefix IPv4 i un prefix IPv6.</p>
+<p>L’adreça del prefix s’assigna a la interfície del servidor. El prefix emmascarat s’utilitza com a conjunt d’adreces dels clients i com a ruta.</p>
+<p>Les primeres adreces de prefix IPv4 i IPv6 s’utilitzen com a adreces locals del punt final.</p>
+<p>En mode <code>static_key</code> són els prefixos locals del túnel en lloc de conjunts d’adreces.</p>
+<h3 id="peer_address">peer_address</h3>
+<p>Adreça IPv4 de l’igual del túnel.</p>
+<p>Obligatori quan en mode <code>static_key</code> es configura un <code>address</code> IPv4.</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>Adreça IPv6 de l’igual del túnel.</p>
+<p>Obligatori quan en mode <code>static_key</code> es configura un <code>address</code> IPv6.</p>
+<h3 id="topology">topology</h3>
+<p>Topologia d’OpenVPN que s’envia als clients, una de <code>subnet</code>, <code>p2p</code> o <code>net30</code>.</p>
+<p>En mode TLS s’utilitza per defecte <code>subnet</code>. En mode <code>static_key</code> s’utilitza per defecte <code>p2p</code>.</p>
+<h3 id="duplicate_cn">duplicate_cn</h3>
+<p>Permet diversos clients actius amb el mateix nom comú de certificat autenticat o el mateix nom d’usuari.</p>
+<p>Si està desactivat, una sessió acabada d’autenticar substitueix la sessió existent amb la mateixa identitat i en reutilitza l’adreça del túnel, si està disponible.</p>
+<p>Desactivat per defecte.</p>
+<p>Només disponible en mode TLS.</p>
+<h3 id="users">users</h3>
+<p>Llista d’usuaris d’OpenVPN amb nom d’usuari i contrasenya.</p>
+<p>Si es defineix, els clients han de superar l’autenticació amb nom d’usuari i contrasenya, a més de qualsevol política de certificats configurada amb <code>tls.verify_client_certificate</code>.</p>
+<p>Només disponible en mode TLS.</p>
+<h3 id="usersusername">users.username</h3>
+<p>Nom d’usuari.</p>
+<h3 id="userspassword">users.password</h3>
+<p>Contrasenya.</p>
+<h3 id="usersaddress">users.address</h3>
+<aside data-type="info" data-title="Des de sing-box 1.15.0"></aside>
+<p>Llista de prefixos IP dins d’<a href="#address">address</a> reservats per a l’usuari.</p>
+<h3 id="static_key">static_key</h3>
+<p>Contingut de la clau estàtica d’OpenVPN.</p>
+<p>Obligatori en mode <code>static_key</code>.</p>
+<p>Entra en conflicte amb <code>static_key_path</code>.</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>Camí de la clau estàtica d’OpenVPN.</p>
+<p>Obligatori en mode <code>static_key</code> quan no es defineix <code>static_key</code>.</p>
+<p>Entra en conflicte amb <code>static_key</code>.</p>
+<h3 id="key_direction">key_direction</h3>
+<p>Direcció de la clau estàtica, una de <code>server</code> o <code>client</code>.</p>
+<p>Si és buit, la clau s’utilitza en les dues direccions. Per convenció, el servidor utilitza <code>server</code> i l’igual utilitza <code>client</code>.</p>
+<p>Només disponible en mode <code>static_key</code>.</p>
+<h3 id="tls">tls</h3>
+<p>Obligatori en mode TLS.</p>
+<p>Configuració TLS del canal de control d’OpenVPN.</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>Contingut del certificat del servidor TLS.</p>
+<p>Cal <code>tls.certificate</code> o <code>tls.certificate_path</code>.</p>
+<p>Entra en conflicte amb <code>tls.certificate_path</code>.</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>Camí del certificat del servidor TLS.</p>
+<p>Cal <code>tls.certificate</code> o <code>tls.certificate_path</code>.</p>
+<p>Entra en conflicte amb <code>tls.certificate</code>.</p>
+<h3 id="tlskey">tls.key</h3>
+<p>Contingut de la clau privada del servidor TLS.</p>
+<p>Cal <code>tls.key</code> o <code>tls.key_path</code>.</p>
+<p>Entra en conflicte amb <code>tls.key_path</code>.</p>
+<h3 id="tlskey_path">tls.key_path</h3>
+<p>Camí de la clau privada del servidor TLS.</p>
+<p>Cal <code>tls.key</code> o <code>tls.key_path</code>.</p>
+<p>Entra en conflicte amb <code>tls.key</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Contingut del certificat de CA TLS, utilitzat per verificar els certificats dels clients.</p>
+<p>Quan <code>tls.verify_client_certificate</code> és <code>require</code> o <code>optional</code>, cal un de <code>tls.client_certificate</code>, <code>tls.client_certificate_path</code> o <code>tls.peer_fingerprint</code>.</p>
+<p>Entra en conflicte amb <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Camí del certificat de CA TLS, utilitzat per verificar els certificats dels clients.</p>
+<p>Quan <code>tls.verify_client_certificate</code> és <code>require</code> o <code>optional</code>, cal un de <code>tls.client_certificate</code>, <code>tls.client_certificate_path</code> o <code>tls.peer_fingerprint</code>.</p>
+<p>Entra en conflicte amb <code>tls.client_certificate</code>.</p>
+<h3 id="tlsverify_client_certificate">tls.verify_client_certificate</h3>
+<p>Política d’OpenVPN per als certificats dels clients, una de <code>require</code>, <code>optional</code> o <code>none</code>.</p>
+<p>Per defecte s’utilitza <code>require</code>.</p>
+<p>Si es defineix com a <code>optional</code>, el certificat del client es verifica quan es proporciona, però es permeten clients sense certificat.</p>
+<p>Si es defineix com a <code>none</code>, no se sol·liciten certificats als clients.</p>
+<h3 id="tlsclient_name">tls.client_name</h3>
+<p>Nom esperat del certificat del client. Desactivat si és buit.</p>
+<h3 id="tlsclient_name_type">tls.client_name_type</h3>
+<p>Camp del certificat que es compara amb <code>tls.client_name</code>, un de <code>subject</code>, <code>name</code> o <code>name-prefix</code>.</p>
+<p>Quan es configura <code>tls.client_name</code>, per defecte s’utilitza <code>name</code>.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Empremtes SHA-256 permeses dels certificats finals dels clients. La verificació només per empremta es pot utilitzar sense una CA de clients.</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>Camí d’una llista de revocació de certificats que s’utilitza per rebutjar els certificats de client revocats.</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>Màscares d’ús de clau requerides per als certificats de client, en el format <code>remote-cert-ku</code> d’OpenVPN.</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>Ús estès de clau requerit per als certificats de client. Entra en conflicte amb un <code>tls.remote_certificate_tls</code> configurat explícitament.</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>Comprovació del propòsit del certificat del client, una de <code>server</code>, <code>client</code> o <code>none</code>. Per defecte s’utilitza <code>client</code>.</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>Perfil de certificats, un de <code>insecure</code>, <code>legacy</code>, <code>preferred</code> o <code>suiteb</code>.</p>
+<p>Per defecte s’utilitza <code>legacy</code>.</p>
+<p><code>insecure</code> accepta cadenes de certificats signades amb MD5 i SHA-1 i claus antigues més petites, per compatibilitat amb iguals que no es poden actualitzar. Utilitza’l només quan l’igual no es pugui actualitzar. <code>legacy</code> accepta SHA-1 però rebutja les signatures MD5; <code>preferred</code> requereix signatures i claus més robustes.</p>
+<p>Quan se selecciona <code>suiteb</code>, si <code>tls.cipher</code> és buit, la llista de xifratges de TLS 1.2 utilitza per defecte les suites Suite B ECDHE-ECDSA AES-GCM, i si <code>tls.groups</code> és buit, els grups TLS per defecte són <code>secp256r1</code> i <code>secp384r1</code>.</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>Comprovació obsoleta del tipus de certificat Netscape, una de <code>server</code> o <code>client</code>.</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>Versió mínima de TLS. Per defecte s’utilitza <code>1.2</code>.</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>Versió màxima de TLS. Per defecte s’utilitza la versió màxima admesa.</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>Noms de suites de xifratge d’OpenSSL o IANA permesos per a TLS 1.2 i versions anteriors, separats per dos punts, com ara <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> o <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>. L’ordre de la llista s’ignora.</p>
+<p>Si és buit, s’utilitzen les suites de xifratge TLS per defecte.</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>Grups d’intercanvi de claus TLS separats per dos punts. L’ordre de la llista s’ignora.</p>
+<p>Els grups admesos són <code>X25519</code>, <code>X25519MLKEM768</code>, <code>secp256r1</code>, <code>secp384r1</code> i <code>secp521r1</code>, inclosos els seus àlies habituals d’OpenSSL i NIST. Els noms no distingeixen majúscules i minúscules.</p>
+<p>Si és buit, s’utilitzen els grups TLS per defecte.</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>Embolcall del canal de control d’OpenVPN.</p>
+<p>Equivalent a <code>tls-auth</code>, <code>tls-crypt</code> i <code>tls-crypt-v2</code> d’OpenVPN.</p>
+<p>Desactivat per defecte.</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p><strong>Obligatori</strong></p>
+<p>Tipus d’embolcall del canal de control, un de <code>tls_auth</code>, <code>tls_crypt</code> o <code>tls_crypt_v2</code>.</p>
+<p>Per a <code>tls_crypt_v2</code>, la clau és la clau del servidor.</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>Contingut de la clau d’embolcall del canal de control.</p>
+<p>Cal <code>tls.control_wrap.key</code> o <code>tls.control_wrap.key_path</code>.</p>
+<p>Entra en conflicte amb <code>tls.control_wrap.key_path</code>.</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>Camí de la clau d’embolcall del canal de control.</p>
+<p>Cal <code>tls.control_wrap.key</code> o <code>tls.control_wrap.key_path</code>.</p>
+<p>Entra en conflicte amb <code>tls.control_wrap.key</code>.</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p>Direcció de la clau <code>tls-auth</code> d’OpenVPN, una de <code>server</code> o <code>client</code>.</p>
+<p>Només disponible quan <code>tls.control_wrap.type</code> és <code>tls_auth</code>.</p>
+<p><code>server</code> correspon a la direcció de clau d’OpenVPN <code>0</code> i <code>client</code> a <code>1</code>; per convenció, els servidors utilitzen <code>0</code> i els clients <code>1</code>.</p>
+<p>Si és buit, la clau s’utilitza en les dues direccions, igual que quan s’omet <code>key-direction</code> als dos iguals.</p>
+<h3 id="tlscontrol_wrapforce_cookie">tls.control_wrap.force_cookie</h3>
+<p>Requereix que els clients <code>tls-crypt-v2</code> sobre UDP admetin galetes de sessió sense estat.</p>
+<p>Només disponible quan <code>tls.control_wrap.type</code> és <code>tls_crypt_v2</code>. Si està desactivat,
+s’accepten els clients sense compatibilitat amb galetes mitjançant el comportament <code>allow-noncookie</code> de l’upstream.</p>
+<p>Desactivat per defecte.</p>
+<h3 id="cipher">cipher</h3>
+<p>Xifratge del canal de dades que s’utilitza en mode <code>static_key</code>.</p>
+<p>Si és buit, s’utilitza el valor per defecte de l’upstream per a claus estàtiques, <code>BF-CBC</code>. Els xifratges admesos per a claus estàtiques són les famílies AES-CBC, ARIA-CBC, Camellia-CBC, DES-CBC, Blowfish-CBC i CAST5-CBC, <code>SEED-CBC</code>, <code>SM4-CBC</code> i <code>NONE</code>.</p>
+<p>Només disponible en mode <code>static_key</code>.</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>Xifratges permesos per al canal de dades d’OpenVPN.</p>
+<p>Per defecte s’utilitzen <code>AES-256-GCM</code>, <code>AES-128-GCM</code> i <code>CHACHA20-POLY1305</code>.</p>
+<p>La família AES-GCM inclou <code>AES-192-GCM</code>. Els xifratges conservats inclouen les formes CBC, CFB i OFB d’AES, ARIA, Camellia, DES, Blowfish i CAST5, les formes CBC, CFB i OFB de SEED i SM4, i <code>NONE</code>. CFB i OFB només estan disponibles en mode TLS.</p>
+<p>Només disponible en mode TLS.</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>Xifratge del canal de dades d’OpenVPN per als clients antics que no admeten la negociació de xifratges.</p>
+<p>Equivalent a <code>data-ciphers-fallback</code> d’OpenVPN.</p>
+<p>Desactivat per defecte.</p>
+<p>Només disponible en mode TLS.</p>
+<h3 id="auth">auth</h3>
+<p>Resum d’autenticació del canal de dades d’OpenVPN.</p>
+<p>Per defecte s’utilitza <code>SHA1</code>. Només s’aplica als xifratges de dades no AEAD i a <code>tls_auth</code>.</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>Mida màxima dels paquets encapsulats que s’utilitza per limitar l’MSS de TCP. El càlcul per defecte de l’upstream utilitza <code>1492</code> amb l’MTU per defecte.</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>Desactiva la limitació de l’MSS, inclosa la limitació per defecte.</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>Mode de càlcul per a un <code>mss_fix</code> explícit, un de <code>mtu</code> o <code>fixed</code>. Requereix <code>mss_fix</code>.</p>
+<h3 id="replay_window">replay_window</h3>
+<p>Mida de la finestra antirepetició del canal de dades UDP. Per defecte s’utilitza <code>64</code>.</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>Durada de la finestra antirepetició UDP. Per defecte s’utilitza <code>15s</code>. El valor ha d’utilitzar segons sencers.</p>
+<h3 id="push">push</h3>
+<p>Opcions que s’envien als clients.</p>
+<h3 id="pushroutes">push.routes</h3>
+<p>Rutes que s’envien als clients.</p>
+<p>Es poden combinar prefixos IPv4 i IPv6.</p>
+<h3 id="pushdns">push.dns</h3>
+<p>Adreces de servidors DNS que s’envien als clients.</p>
+<p>Utilitza els antics <code>dhcp-option DNS</code>/<code>DNS6</code>. Un grup de servidors DNS modern enviat substitueix aquestes adreces als clients compatibles.</p>
+<h3 id="pushdns_servers">push.dns_servers</h3>
+<p>Grups de servidors DNS moderns d’OpenVPN que s’envien. Cada entrada conté <code>priority</code>, <code>addresses</code> i, opcionalment, <code>resolve_domains</code>, <code>dnssec</code>, <code>transport</code> i <code>sni</code>.</p>
+<p>Les adreces accepten una adreça IP o <code>IP:port</code> (els ports IPv6 utilitzen <code>[IPv6]:port</code>). <code>transport</code> és un de <code>plain</code>, <code>dot</code> o <code>doh</code>; <code>dnssec</code> és un de <code>yes</code>, <code>optional</code> o <code>no</code>. Els clients d’OpenVPN només apliquen el grup amb el número de prioritat més baix.</p>
+<h3 id="pushsearch_domains">push.search_domains</h3>
+<p>Dominis de cerca moderns d’OpenVPN que s’envien.</p>
+<h3 id="pushdhcp_options">push.dhcp_options</h3>
+<p>Valors <code>dhcp-option</code> antics addicionals que s’envien, sense el prefix <code>dhcp-option</code>.</p>
+<h3 id="pushredirect_gateway">push.redirect_gateway</h3>
+<p>Envia <code>redirect-gateway</code> als clients, que encamina el trànsit dels clients a través de la VPN segons <code>push.redirect_gateway_flags</code>.</p>
+<p>Quan <code>push.redirect_gateway_flags</code> és buit, per defecte s’utilitza <code>def1</code>.</p>
+<h3 id="pushredirect_gateway_flags">push.redirect_gateway_flags</h3>
+<p>Indicadors <code>redirect-gateway</code> d’OpenVPN que s’envien als clients.</p>
+<p>Només disponible quan <code>push.redirect_gateway</code> està activat.</p>
+<p>Per defecte s’utilitza <code>def1</code>.</p>
+<h3 id="pushblock_outside_dns">push.block_outside_dns</h3>
+<p>Envia <code>block-outside-dns</code> als clients, que als clients de Windows bloqueja les consultes DNS fora de la VPN.</p>
+<h3 id="pushping_interval">push.ping_interval</h3>
+<p>Interval <code>ping</code> d’OpenVPN que s’envia als clients.</p>
+<p>Quan passa l’interval sense enviar cap paquet, el client envia un ping pel canal de dades al servidor.</p>
+<p>El valor ha d’utilitzar segons sencers.</p>
+<p>Desactivat per defecte.</p>
+<h3 id="pushping_restart">push.ping_restart</h3>
+<p>Temps d’espera <code>ping-restart</code> d’OpenVPN que s’envia als clients.</p>
+<p>Quan passa el temps d’espera sense rebre cap paquet, el client es torna a connectar al servidor.</p>
+<p>El valor ha d’utilitzar segons sencers.</p>
+<p>Desactivat per defecte.</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>Interval després del qual el servidor envia un ping pel canal de dades si no s’ha enviat cap paquet a un client.</p>
+<p>Aquest valor s’aplica al servidor. Utilitza <code>push.ping_interval</code> per configurar els clients.</p>
+<p>El valor ha d’utilitzar segons sencers.</p>
+<p>Desactivat per defecte.</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>Temps sense rebre cap paquet després del qual el servidor tanca la sessió del client.</p>
+<p>Aquest valor s’aplica al servidor. Utilitza <code>push.ping_restart</code> per configurar els clients.</p>
+<p>El valor ha d’utilitzar segons sencers.</p>
+<p>Desactivat per defecte.</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>Interval de renegociació TLS d’OpenVPN.</p>
+<p>Si és buit, s’utilitza el valor per defecte d’OpenVPN, <code>1h</code>.</p>
+<p>Només disponible en mode TLS.</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>Desactiva la renegociació TLS basada en el temps, inclòs l’interval per defecte.</p>
+<p>Només disponible en mode TLS.</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>Renegocia les claus del canal de dades després d’aquest nombre de bytes. <code>0</code> utilitza el valor per defecte d’OpenVPN, que depèn del xifratge.</p>
+<p>Només disponible en mode TLS.</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>Renegocia les claus del canal de dades després d’aquest nombre de paquets. <code>0</code> utilitza el valor per defecte d’OpenVPN, que depèn del xifratge.</p>
+<p>Només disponible en mode TLS.</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>Temps màxim permès per a l’encaixada TLS inicial i cada renegociació TLS.</p>
+<p>Per defecte s’utilitza <code>1m</code>.</p>
+<p>Només disponible en mode TLS.</p>
+<h2 id="udp-nat-fields">Camps de NAT UDP</h2>
+<p>Aquests camps configuren les sessions UDP per al trànsit a través de la interfície OpenVPN.</p>
+<p>Consulta <a href="/ca/docs/configuration/shared/udp-nat/">Camps de NAT UDP</a> per a més detalls.</p>
+14:["$","$L23",null,{"lang":"ca","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Servidor OpenVPN","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Servidor OpenVPN · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ca/docs/configuration/endpoint/openvpn-server/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

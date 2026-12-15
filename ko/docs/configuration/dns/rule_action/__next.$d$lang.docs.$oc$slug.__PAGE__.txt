@@ -1,0 +1,274 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T32ff,<aside data-type="info" data-title="sing-box 1.14.0의 변경 사항">
+<ul>
+<li>⏳ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#evaluate">evaluate</a></li>
+<li>➕ <a href="#respond">respond</a></li>
+<li>➕ <a href="#disable_optimistic_cache">disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">timeout</a></li>
+<li>➕ <a href="#race">race</a></li>
+<li>➕ <a href="#speculative">speculative</a></li>
+<li>➕ <a href="#remove_client_subnet">remove_client_subnet</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0의 변경 사항">
+<ul>
+<li>➕ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#predefined">predefined</a></li>
+</ul>
+</aside>
+<h3 id="구조">구조</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;&quot;,
+  &quot;race&quot;: false,
+
+  ... // 동작 필드
+}
+</code></pre>
+<h4 id="action">action</h4>
+<p>수행할 동작입니다. 기본적으로 <code>route</code>가 사용됩니다.</p>
+<h4 id="race">race</h4>
+<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<p><code>route</code>, <code>respond</code>, <code>reject</code>, <code>predefined</code> 동작에서만 사용할 수 있습니다.</p>
+<p><a href="/ko/docs/configuration/dns/rule/#match_response"><code>match_response</code></a>가 필요합니다(논리 규칙의 경우 하위 규칙에서).
+<code>speculative</code>와 충돌합니다.</p>
+<p>기본적으로 규칙은 나열된 순서대로 하나씩 매칭됩니다. <code>match_response</code>가 있는 규칙은 참조하는 응답을 기다리며,
+해당 규칙의 판정이 끝날 때까지 이후 규칙은 매칭되지 않습니다.</p>
+<p><code>race</code>가 활성화된 규칙은 이 순서를 유지하지 않습니다. 참조하는 응답이 아직 대기 중이어도 규칙 매칭은 해당 규칙을 지나 계속되므로,
+race 규칙의 매칭은 다른 race 규칙 및 이후 규칙과 병렬로 실행됩니다. 각 race 규칙은 참조하는
+응답이 준비되면 판정되며, 처음으로 일치한 race 규칙이 즉시 규칙 평가를 종료하고
+나머지 쿼리는 취소됩니다.</p>
+<p><code>race</code>가 없는 규칙은 여전히 엄격하게 나열된 순서대로 적용됩니다. 앞선 race 규칙이 아직 판정되지 않은 동안에는
+일치한 다른 규칙의 동작이 어떤 race 규칙도 일치하지 않은 것으로 확정될 때까지 보류됩니다.</p>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;,  // 기본값
+  &quot;server&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route</code>는 DNS 요청을 지정된 서버로 라우팅하는 기존 규칙 동작을 이어받습니다.</p>
+<h4 id="server">server</h4>
+<p><strong>필수</strong></p>
+<p>대상 서버의 태그입니다.</p>
+<h4 id="speculative">speculative</h4>
+<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<p><code>race</code>와 충돌합니다. 앞선 <code>race</code> 규칙이 없으면 효과가 없습니다.</p>
+<p>기본적으로 대기 중인 race 규칙과 병렬로 쿼리가 전송되지 않습니다. 일치한 <code>route</code> 동작은
+어떤 race 규칙도 일치하지 않은 것으로 확정될 때까지 쿼리를 보류합니다.</p>
+<p><code>speculative</code>를 활성화하면 규칙이 일치하는 즉시 대기 중인 race 규칙과 병렬로 쿼리가 전송되며,
+그 응답은 어떤 race 규칙도 일치하지 않은 것으로 확정된 후에만 사용됩니다.</p>
+<h4 id="strategy">strategy</h4>
+<aside data-type="error" data-title="sing-box 1.14.0에서 더 이상 사용되지 않음">
+<p><code>strategy</code>는 sing-box 1.14.0에서 더 이상 사용되지 않으며 sing-box 1.16.0에서 제거될 예정입니다.</p>
+</aside>
+<p>이 쿼리의 도메인 전략을 설정합니다.</p>
+<p><code>prefer_ipv4</code> <code>prefer_ipv6</code> <code>ipv4_only</code> <code>ipv6_only</code> 중 하나입니다.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>이 쿼리에서 캐시 사용 및 저장을 비활성화합니다.</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<p>이 쿼리에서 낙관적 DNS 캐싱을 비활성화합니다.</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>DNS 응답의 TTL을 재작성합니다.</p>
+<h4 id="timeout">timeout</h4>
+<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<p>일치한 쿼리의 DNS 쿼리 타임아웃을 재정의합니다.</p>
+<p><code>dns.timeout</code>을 재정의합니다.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>기본적으로 지정된 IP 접두사를 포함한 <code>edns0-subnet</code> OPT 추가 레코드를 모든 쿼리에 덧붙입니다.</p>
+<p>값이 접두사가 아닌 IP 주소이면 <code>/32</code> 또는 <code>/128</code>이 자동으로 덧붙여집니다.</p>
+<p><code>dns.client_subnet</code>을 재정의합니다.</p>
+<h4 id="remove_client_subnet">remove_client_subnet</h4>
+<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<p>쿼리에서 <code>edns0-subnet</code> OPT 추가 레코드를 제거하고 <code>dns.client_subnet</code>을 억제합니다.</p>
+<p><code>client_subnet</code>과 충돌합니다.</p>
+<h3 id="evaluate">evaluate</h3>
+<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;evaluate&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;tag&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>evaluate</code>는 지정된 서버로 DNS 쿼리를 보내고 평가된 응답을 저장합니다. 이후 규칙은
+<a href="/ko/docs/configuration/dns/rule/#match_response"><code>match_response</code></a>와 응답 필드를 사용하여 이 응답에 대해 매칭할 수 있습니다.
+<code>route</code>와 달리 규칙 평가를 종료하지 <strong>않습니다</strong>.</p>
+<p>최상위 DNS 규칙에서만 사용할 수 있습니다(논리 규칙의 하위 규칙에서는 사용할 수 없음).
+<a href="/ko/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> 또는 응답 매칭 필드를 사용하는 규칙에는
+<code>evaluate</code> 동작을 가진 앞선 최상위 규칙이 필요합니다.</p>
+<h4 id="server-1">server</h4>
+<p><strong>필수</strong></p>
+<p>대상 서버의 태그입니다.</p>
+<h4 id="tag">tag</h4>
+<p>평가된 응답의 태그입니다.</p>
+<p>태그가 지정된 응답은 해당 태그를 지정한 <a href="/ko/docs/configuration/dns/rule/#match_response"><code>match_response</code></a>에서만 참조됩니다.
+<code>match_response: true</code>는 <code>tag</code>가 없는 가장 최근 <code>evaluate</code> 동작의 응답을 참조합니다.</p>
+<h4 id="speculative-1">speculative</h4>
+<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<p>앞선 <code>race</code> 규칙이 없으면 효과가 없습니다.</p>
+<p>기본적으로 대기 중인 race 규칙과 병렬로 쿼리가 전송되지 않습니다. 일치한 <code>evaluate</code> 동작은
+어떤 race 규칙도 일치하지 않은 것으로 확정될 때까지 쿼리를 보류하며, 규칙 매칭도 그 지점에서 멈춥니다.</p>
+<p><code>speculative</code>를 활성화하면 규칙이 일치하는 즉시 대기 중인 race 규칙과 병렬로 쿼리가 전송되며,
+규칙 매칭은 race 규칙을 기다리지 않고 계속됩니다.</p>
+<h4 id="disable_cache-1">disable_cache</h4>
+<p>이 쿼리에서 캐시 사용 및 저장을 비활성화합니다.</p>
+<h4 id="disable_optimistic_cache-1">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<p>이 쿼리에서 낙관적 DNS 캐싱을 비활성화합니다.</p>
+<h4 id="rewrite_ttl-1">rewrite_ttl</h4>
+<p>DNS 응답의 TTL을 재작성합니다.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<p>일치한 쿼리의 DNS 쿼리 타임아웃을 재정의합니다.</p>
+<p><code>dns.timeout</code>을 재정의합니다.</p>
+<h4 id="client_subnet-1">client_subnet</h4>
+<p>기본적으로 지정된 IP 접두사를 포함한 <code>edns0-subnet</code> OPT 추가 레코드를 모든 쿼리에 덧붙입니다.</p>
+<p>값이 접두사가 아닌 IP 주소이면 <code>/32</code> 또는 <code>/128</code>이 자동으로 덧붙여집니다.</p>
+<p><code>dns.client_subnet</code>을 재정의합니다.</p>
+<h4 id="remove_client_subnet-1">remove_client_subnet</h4>
+<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<p>쿼리에서 <code>edns0-subnet</code> OPT 추가 레코드를 제거하고 <code>dns.client_subnet</code>을 억제합니다.</p>
+<p><code>client_subnet</code>과 충돌합니다.</p>
+<h3 id="respond">respond</h3>
+<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;respond&quot;
+}
+</code></pre>
+<p><code>respond</code>는 규칙 평가를 종료하고 앞선 <a href="/ko/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> 동작에서 평가된 응답을 반환합니다.</p>
+<p>앞선 최상위 <code>evaluate</code> 규칙 다음에만 사용할 수 있습니다. 런타임에 평가된 응답 없이 이 동작에 도달하면 요청은 이후 규칙으로 넘어가지 않고 오류와 함께 실패합니다.</p>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route-options</code>는 라우팅 옵션을 설정합니다.</p>
+<h3 id="reject">reject</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;&quot;,
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code>는 DNS 요청을 거부합니다.</p>
+<h4 id="method">method</h4>
+<ul>
+<li><code>default</code>: REFUSED로 응답합니다.</li>
+<li><code>drop</code>: 요청을 삭제합니다.</li>
+</ul>
+<p>기본적으로 <code>default</code>가 사용됩니다.</p>
+<h4 id="no_drop">no_drop</h4>
+<p>활성화하지 않으면 30초 내에 50회 트리거된 후 <code>method</code>가 일시적으로 <code>drop</code>으로 덮어쓰여집니다.</p>
+<p><code>method</code>가 <code>drop</code>으로 설정된 경우에는 사용할 수 없습니다.</p>
+<h3 id="predefined">predefined</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;predefined&quot;,
+  &quot;rcode&quot;: &quot;&quot;,
+  &quot;answer&quot;: [],
+  &quot;ns&quot;: [],
+  &quot;extra&quot;: []
+}
+</code></pre>
+<p><code>predefined</code>는 사전 정의된 DNS 레코드로 응답합니다.</p>
+<h4 id="rcode">rcode</h4>
+<p>응답 코드입니다.</p>
+<table>
+<thead>
+<tr><th>값</th><th>레거시 rcode 서버의 값</th><th>설명</th></tr>
+</thead>
+<tbody>
+<tr><td><code>NOERROR</code></td><td><code>success</code></td><td>정상</td></tr>
+<tr><td><code>FORMERR</code></td><td><code>format_error</code></td><td>잘못된 요청</td></tr>
+<tr><td><code>SERVFAIL</code></td><td><code>server_failure</code></td><td>서버 오류</td></tr>
+<tr><td><code>NXDOMAIN</code></td><td><code>name_error</code></td><td>찾을 수 없음</td></tr>
+<tr><td><code>NOTIMP</code></td><td><code>not_implemented</code></td><td>구현되지 않음</td></tr>
+<tr><td><code>REFUSED</code></td><td><code>refused</code></td><td>거부됨</td></tr>
+</tbody>
+</table>
+<p>기본적으로 <code>NOERROR</code>가 사용됩니다.</p>
+<h4 id="answer">answer</h4>
+<p>응답(answer)으로 반환할 텍스트 형식 DNS 레코드 목록입니다.</p>
+<p>예시:</p>
+<table>
+<thead>
+<tr><th>레코드 유형</th><th>예시</th></tr>
+</thead>
+<tbody>
+<tr><td><code>A</code></td><td><code>localhost. IN A 127.0.0.1</code></td></tr>
+<tr><td><code>AAAA</code></td><td><code>localhost. IN AAAA ::1</code></td></tr>
+<tr><td><code>TXT</code></td><td><code>localhost. IN TXT \&quot;Hello\&quot;</code></td></tr>
+</tbody>
+</table>
+<h4 id="ns">ns</h4>
+<p>네임 서버로 반환할 텍스트 형식 DNS 레코드 목록입니다.</p>
+<h4 id="extra">extra</h4>
+<p>추가 레코드로 반환할 텍스트 형식 DNS 레코드 목록입니다.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ko","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"DNS 규칙 동작","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/rule_action","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ko","slug":["configuration","dns","rule_action"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ko","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"DNS 규칙 동작 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ko/docs/configuration/dns/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

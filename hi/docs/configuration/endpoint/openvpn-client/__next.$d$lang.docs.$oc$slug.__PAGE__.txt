@@ -1,0 +1,465 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T9e6e,<aside data-type="info" data-title="sing-box 1.14.0 से"></aside>
+<aside data-type="info" data-title="sing-box 1.15.0 में बदलाव">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<h2 id="structure">संरचना</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-client&quot;,
+  &quot;tag&quot;: &quot;ovpn-client&quot;,
+
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1194,
+  &quot;servers&quot;: [
+    {
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 1194,
+      &quot;network&quot;: &quot;udp&quot;
+    }
+  ],
+  &quot;remote_random&quot;: false,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_retry&quot;: &quot;none&quot;,
+  &quot;static_challenge&quot;: &quot;&quot;,
+  &quot;static_challenge_echo&quot;: false,
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;server_name_type&quot;: &quot;name&quot;,
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;fragment&quot;: 0,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;compression&quot;: &quot;&quot;,
+  &quot;compression_lzo&quot;: &quot;&quot;,
+  &quot;allow_compression&quot;: &quot;no&quot;,
+  &quot;route_no_pull&quot;: false,
+  &quot;pull_filters&quot;: [
+    {
+      &quot;action&quot;: &quot;ignore&quot;,
+      &quot;text&quot;: &quot;route &quot;
+    }
+  ],
+  &quot;routes&quot;: [],
+  &quot;route_gateway&quot;: &quot;&quot;,
+  &quot;route_metric&quot;: 0,
+  &quot;redirect_gateway&quot;: false,
+  &quot;redirect_gateway_flags&quot;: [],
+  &quot;redirect_private&quot;: false,
+  &quot;block_ipv6&quot;: false,
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;ping_restart_disabled&quot;: false,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;tls_timeout&quot;: &quot;&quot;,
+  &quot;handshake_window&quot;: &quot;&quot;,
+  &quot;explicit_exit_notify&quot;: 0,
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;on_demand&quot;: false,
+
+  ... // UDP NAT फ़ील्ड
+
+  ... // डायल फ़ील्ड
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>अगर सिर्फ़ एक आइटम है, तो आप JSON ऐरे के कोष्ठक <code>[]</code> छोड़ सकते हैं।</p>
+</aside>
+<h2 id="fields">फ़ील्ड</h2>
+<h3 id="mode">mode</h3>
+<p>OpenVPN सत्र मोड, <code>tls</code> या <code>static_key</code> में से कोई एक।</p>
+<p>डिफ़ॉल्ट रूप से <code>tls</code> इस्तेमाल होता है।</p>
+<p><code>static_key</code> एक अप्रचलित OpenVPN मोड है जिसमें न तो TLS कंट्रोल चैनल होता है और न ही
+फ़ॉरवर्ड सीक्रेसी।</p>
+<h3 id="server">server</h3>
+<p>OpenVPN सर्वर एड्रेस।</p>
+<p><code>server</code> या <code>servers</code> में से कोई एक ज़रूरी है।</p>
+<p><code>servers</code> के साथ असंगत।</p>
+<h3 id="server_port">server_port</h3>
+<p>OpenVPN सर्वर पोर्ट।</p>
+<p><code>server</code> सेट होने पर ज़रूरी।</p>
+<h3 id="servers">servers</h3>
+<p>OpenVPN सर्वरों की सूची।</p>
+<p>क्लाइंट सर्वरों को क्रम से आज़माता है और कनेक्शन विफल होने पर अगले सर्वर पर बढ़ जाता है।</p>
+<p><code>server</code> या <code>servers</code> में से कोई एक ज़रूरी है।</p>
+<p><code>server</code> के साथ असंगत।</p>
+<h3 id="serversserver">servers.server</h3>
+<p><strong>ज़रूरी</strong></p>
+<p>OpenVPN सर्वर एड्रेस।</p>
+<h3 id="serversserver_port">servers.server_port</h3>
+<p><strong>ज़रूरी</strong></p>
+<p>OpenVPN सर्वर पोर्ट।</p>
+<h3 id="serversnetwork">servers.network</h3>
+<p>इस सर्वर के लिए OpenVPN ट्रांसपोर्ट नेटवर्क, <code>udp</code> या <code>tcp</code> में से कोई एक।</p>
+<p>डिफ़ॉल्ट रूप से टॉप-लेवल <code>network</code> इस्तेमाल होता है।</p>
+<h3 id="remote_random">remote_random</h3>
+<p>कनेक्ट करने से पहले <code>servers</code> के क्रम को रैंडमाइज़ करें।</p>
+<p>डिफ़ॉल्ट रूप से बंद।</p>
+<h3 id="network">network</h3>
+<p>डिफ़ॉल्ट OpenVPN ट्रांसपोर्ट नेटवर्क, <code>udp</code> या <code>tcp</code> में से कोई एक।</p>
+<p>डिफ़ॉल्ट रूप से <code>udp</code> इस्तेमाल होता है।</p>
+<p>यह मान <code>server</code> पर और बिना अपने <code>network</code> वाली <code>servers</code> एंट्री पर लागू होता है।</p>
+<h3 id="address">address</h3>
+<p>लोकल IPv4 और IPv6 टनल प्रीफ़िक्स।</p>
+<p><code>static_key</code> मोड में कम से कम एक एड्रेस ज़रूरी है। TLS मोड में ये
+एड्रेस वैकल्पिक होते हैं और सर्वर से प्राप्त एड्रेस से बदले जा
+सकते हैं।</p>
+<h3 id="peer_address">peer_address</h3>
+<p>IPv4 टनल पीयर एड्रेस और VPN गेटवे।</p>
+<p><code>static_key</code> मोड में IPv4 <code>address</code> कॉन्फ़िगर होने पर ज़रूरी।</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>IPv6 टनल पीयर एड्रेस और VPN गेटवे।</p>
+<p><code>static_key</code> मोड में IPv6 <code>address</code> कॉन्फ़िगर होने पर ज़रूरी।</p>
+<h3 id="topology">topology</h3>
+<p>टनल टोपोलॉजी, <code>net30</code>, <code>p2p</code>, या <code>subnet</code> में से कोई एक।</p>
+<p>TLS मोड में खाली होने पर सर्वर से प्राप्त टोपोलॉजी इस्तेमाल होती है।</p>
+<h3 id="username">username</h3>
+<p>OpenVPN यूज़रनेम/पासवर्ड प्रमाणीकरण के लिए यूज़रनेम।</p>
+<p>केवल TLS मोड में उपलब्ध।</p>
+<h3 id="password">password</h3>
+<p>OpenVPN यूज़रनेम/पासवर्ड प्रमाणीकरण के लिए पासवर्ड।</p>
+<h3 id="auth_retry">auth_retry</h3>
+<p>यूज़रनेम/पासवर्ड प्रमाणीकरण विफल होने के बाद का व्यवहार, <code>none</code>, <code>nointeract</code>, या <code>interact</code> में से कोई एक।</p>
+<p>डिफ़ॉल्ट रूप से <code>none</code> इस्तेमाल होता है और स्थायी प्रमाणीकरण विफलता को अंतिम मानता है।</p>
+<p><code>nointeract</code> और <code>interact</code> प्रमाणीकरण के पुनः प्रयास की अनुमति देते हैं।</p>
+<h3 id="static_challenge">static_challenge</h3>
+<p>प्रमाणीकरण प्रतिक्रिया माँगते समय दिखाया जाने वाला स्टैटिक चैलेंज टेक्स्ट।</p>
+<h3 id="static_challenge_echo">static_challenge_echo</h3>
+<p>स्टैटिक चैलेंज प्रतिक्रिया को सादे टेक्स्ट के रूप में दिखाएँ।</p>
+<h3 id="static_key">static_key</h3>
+<p>OpenVPN स्टैटिक की कंटेंट।</p>
+<p><code>static_key</code> मोड में ज़रूरी।</p>
+<p><code>static_key_path</code> के साथ असंगत।</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>OpenVPN स्टैटिक की पाथ।</p>
+<p><code>static_key</code> मोड में जब <code>static_key</code> सेट न हो तब ज़रूरी।</p>
+<p><code>static_key</code> के साथ असंगत।</p>
+<h3 id="key_direction">key_direction</h3>
+<p>स्टैटिक की दिशा, <code>server</code> या <code>client</code> में से कोई एक।</p>
+<p>खाली होने पर की दोनों दिशाओं में इस्तेमाल होती है। केवल <code>static_key</code> मोड में उपलब्ध।</p>
+<h3 id="tls">tls</h3>
+<p>TLS मोड में ज़रूरी।</p>
+<p>OpenVPN कंट्रोल चैनल TLS कॉन्फ़िगरेशन।</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>अपेक्षित सर्वर सर्टिफ़िकेट नाम।</p>
+<p>खाली होने पर सर्टिफ़िकेट नाम सत्यापन बंद रहता है।</p>
+<h3 id="tlsserver_name_type">tls.server_name_type</h3>
+<p><code>tls.server_name</code> से मैच किया जाने वाला सर्टिफ़िकेट फ़ील्ड, <code>subject</code>, <code>name</code>, या <code>name-prefix</code> में से कोई एक।</p>
+<p><code>tls.server_name</code> सेट होने पर डिफ़ॉल्ट रूप से <code>name</code> इस्तेमाल होता है।</p>
+<p><code>subject</code> पूरे सर्टिफ़िकेट सब्जेक्ट से मैच करता है, <code>name</code> कॉमन नेम से सटीक मैच करता है, और <code>name-prefix</code> कॉमन नेम के प्रीफ़िक्स से मैच करता है।</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>विश्वसनीय CA सर्टिफ़िकेट कंटेंट।</p>
+<p><code>tls.certificate</code>, <code>tls.certificate_path</code>, या <code>tls.peer_fingerprint</code> में से कोई एक ज़रूरी है।</p>
+<p><code>tls.certificate_path</code> के साथ असंगत।</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>विश्वसनीय CA सर्टिफ़िकेट पाथ।</p>
+<p><code>tls.certificate</code>, <code>tls.certificate_path</code>, या <code>tls.peer_fingerprint</code> में से कोई एक ज़रूरी है।</p>
+<p><code>tls.certificate</code> के साथ असंगत।</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>क्लाइंट सर्टिफ़िकेट कंटेंट।</p>
+<p><code>tls.client_certificate_path</code> के साथ असंगत।</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>क्लाइंट सर्टिफ़िकेट पाथ।</p>
+<p><code>tls.client_certificate</code> के साथ असंगत।</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>क्लाइंट प्राइवेट की कंटेंट।</p>
+<p><code>tls.client_key_path</code> के साथ असंगत।</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>क्लाइंट प्राइवेट की पाथ।</p>
+<p><code>tls.client_key</code> के साथ असंगत।</p>
+<p>क्लाइंट सर्टिफ़िकेट और की दोनों सेट होने चाहिए या दोनों खाली होने चाहिए।</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>सर्वर लीफ़ सर्टिफ़िकेट के अनुमत SHA-256 फ़िंगरप्रिंट।</p>
+<p>हर फ़िंगरप्रिंट बिना किसी सेपरेटर के 64 लोअरकेस हेक्साडेसिमल अक्षरों का होना चाहिए।</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>रद्द किए गए सर्वर सर्टिफ़िकेट को अस्वीकार करने के लिए PEM या DER सर्टिफ़िकेट निरस्तीकरण सूची (CRL) का पाथ।</p>
+<p>डिफ़ॉल्ट रूप से बंद।</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>आवश्यक सर्वर सर्टिफ़िकेट की यूसेज मास्क, OpenVPN <code>remote-cert-ku</code> फ़ॉर्मैट में हेक्साडेसिमल मानों के रूप में।</p>
+<p>सर्टिफ़िकेट में कम से कम एक कॉन्फ़िगर किए गए मास्क के सभी बिट होने चाहिए।</p>
+<p>डिफ़ॉल्ट रूप से बंद।</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>आवश्यक सर्वर सर्टिफ़िकेट एक्सटेंडेड की यूसेज।</p>
+<p>OpenSSL नाम, ऑब्जेक्ट पहचानकर्ता, और <code>server</code> तथा <code>client</code> उपनाम स्वीकार किए जाते हैं।</p>
+<p>सेट होने पर, यह फ़ील्ड डिफ़ॉल्ट <code>tls.remote_certificate_tls</code> जाँच को बदल देता है।</p>
+<p>स्पष्ट रूप से कॉन्फ़िगर किए गए <code>tls.remote_certificate_tls</code> के साथ असंगत।</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>पीयर सर्टिफ़िकेट उद्देश्य जाँच, <code>server</code>, <code>client</code>, या <code>none</code> में से कोई एक।</p>
+<p>डिफ़ॉल्ट रूप से <code>server</code> इस्तेमाल होता है।</p>
+<p><code>none</code> सर्टिफ़िकेट उद्देश्य जाँच को बंद कर देता है।</p>
+<p><code>tls.remote_certificate_eku</code> के साथ असंगत।</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>सर्टिफ़िकेट प्रोफ़ाइल, <code>insecure</code>, <code>legacy</code>, <code>preferred</code>, या <code>suiteb</code> में से कोई एक।</p>
+<p>डिफ़ॉल्ट रूप से <code>legacy</code> इस्तेमाल होता है।</p>
+<p><code>insecure</code> अपरिवर्तनीय पीयर के साथ संगतता के लिए MD5- और SHA-1-हस्ताक्षरित सर्टिफ़िकेट चेन और छोटी लेगेसी
+की स्वीकार करता है। इसे तभी इस्तेमाल करें जब पीयर को अपग्रेड नहीं किया जा
+सकता। <code>legacy</code> SHA-1 स्वीकार करता है लेकिन MD5 हस्ताक्षर अस्वीकार करता है; <code>preferred</code>
+अधिक मज़बूत हस्ताक्षर और की की माँग करता है।</p>
+<p><code>suiteb</code> चुने जाने पर, <code>tls.cipher</code> खाली होने पर TLS 1.2 साइफ़र सूची डिफ़ॉल्ट रूप से Suite B ECDHE-ECDSA AES-GCM सुइट होती है, और <code>tls.groups</code> खाली होने पर TLS ग्रुप डिफ़ॉल्ट रूप से <code>secp256r1</code> और <code>secp384r1</code> होते हैं।</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>अप्रचलित Netscape सर्टिफ़िकेट प्रकार जाँच, <code>server</code> या <code>client</code> में से कोई एक।</p>
+<p>डिफ़ॉल्ट रूप से बंद। <code>tls.remote_certificate_tls</code> को प्राथमिकता दें।</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>न्यूनतम TLS वर्शन, <code>1.0</code>, <code>1.1</code>, <code>1.2</code>, या <code>1.3</code> में से कोई एक।</p>
+<p>डिफ़ॉल्ट रूप से <code>1.2</code> इस्तेमाल होता है।</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>अधिकतम TLS वर्शन, <code>1.0</code>, <code>1.1</code>, <code>1.2</code>, या <code>1.3</code> में से कोई एक।</p>
+<p>डिफ़ॉल्ट रूप से अधिकतम समर्थित वर्शन इस्तेमाल होता है।</p>
+<p>मान <code>tls.version_min</code> से कम नहीं हो सकता।</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>TLS 1.2 और उससे पुराने के लिए अनुमत कोलन से अलग किए गए OpenSSL या IANA साइफ़र सुइट नाम, जैसे <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> या <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>। सूची का क्रम अनदेखा किया जाता है।</p>
+<p>खाली होने पर डिफ़ॉल्ट TLS साइफ़र सुइट इस्तेमाल होते हैं।</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>कोलन से अलग किए गए TLS की एक्सचेंज ग्रुप। सूची का क्रम अनदेखा किया जाता है।</p>
+<p>समर्थित ग्रुप <code>X25519</code>, <code>X25519MLKEM768</code>, <code>secp256r1</code>, <code>secp384r1</code>, और <code>secp521r1</code> हैं, जिनमें उनके सामान्य OpenSSL और NIST उपनाम शामिल हैं। नाम केस-इनसेंसिटिव होते हैं।</p>
+<p>खाली होने पर डिफ़ॉल्ट TLS ग्रुप इस्तेमाल होते हैं।</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>OpenVPN कंट्रोल चैनल रैपिंग।</p>
+<p>OpenVPN के <code>tls-auth</code>, <code>tls-crypt</code>, और <code>tls-crypt-v2</code> के बराबर।</p>
+<p>खाली होने पर बंद।</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p>कंट्रोल चैनल रैपिंग प्रकार, <code>tls_auth</code>, <code>tls_crypt</code>, या <code>tls_crypt_v2</code> में से कोई एक।</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>कंट्रोल चैनल रैपिंग की कंटेंट।</p>
+<p><code>tls.control_wrap.key_path</code> के साथ असंगत।</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>कंट्रोल चैनल रैपिंग की पाथ।</p>
+<p><code>tls.control_wrap.key</code> के साथ असंगत।</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p><code>tls-auth</code> की दिशा, <code>server</code> या <code>client</code> में से कोई एक।</p>
+<p>केवल तब उपलब्ध जब <code>tls.control_wrap.type</code> <code>tls_auth</code> हो। खाली होने पर की दोनों दिशाओं में इस्तेमाल होती है।</p>
+<h3 id="cipher">cipher</h3>
+<p><code>static_key</code> मोड में इस्तेमाल होने वाला डेटा-चैनल साइफ़र।</p>
+<p>खाली होने पर अपस्ट्रीम स्टैटिक-की डिफ़ॉल्ट <code>BF-CBC</code> इस्तेमाल होता है। स्टैटिक-की साइफ़र में <code>BF-CBC</code>,
+<code>CAST5-CBC</code>, <code>DES-CBC</code>, <code>DES-EDE-CBC</code>, <code>DES-EDE3-CBC</code>, AES-CBC,
+ARIA-CBC और Camellia-CBC परिवार, <code>SEED-CBC</code>, <code>SM4-CBC</code>, और <code>NONE</code> शामिल हैं।</p>
+<p>केवल <code>static_key</code> मोड में उपलब्ध।</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>अनुमत OpenVPN डेटा चैनल साइफ़र।</p>
+<p>केवल TLS मोड में उपलब्ध।</p>
+<p>डिफ़ॉल्ट रूप से <code>AES-256-GCM</code>, <code>AES-128-GCM</code>, और <code>CHACHA20-POLY1305</code> इस्तेमाल होते हैं।</p>
+<p>AES-GCM परिवार में <code>AES-192-GCM</code> शामिल है। रखे गए साइफ़र में AES, ARIA, Camellia, DES, Blowfish और CAST5 के CBC,
+CFB और OFB रूप, SEED और SM4 के CBC,
+CFB और OFB रूप, और <code>NONE</code> शामिल हैं। CFB और OFB केवल
+TLS मोड में उपलब्ध हैं।</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>उन पीयर के लिए डेटा चैनल साइफ़र जो साइफ़र नेगोशिएशन का समर्थन नहीं करते।</p>
+<p>डिफ़ॉल्ट रूप से बंद।</p>
+<p>केवल TLS मोड में उपलब्ध।</p>
+<h3 id="auth">auth</h3>
+<p>OpenVPN डेटा चैनल प्रमाणीकरण डाइजेस्ट।</p>
+<p>डिफ़ॉल्ट रूप से <code>SHA1</code> इस्तेमाल होता है। यह केवल नॉन-AEAD डेटा साइफ़र और <code>tls_auth</code> पर लागू होता है।</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>टनल से भेजे जाने वाले TCP कनेक्शन के MSS को क्लैम्प करने के लिए अधिकतम OpenVPN UDP पैकेट आकार।</p>
+<p>खाली होने पर, अपस्ट्रीम OpenVPN डिफ़ॉल्ट इस्तेमाल होता है : कॉन्फ़िगर होने पर <code>fragment</code>,
+वरना डिफ़ॉल्ट टनल MTU के लिए <code>1492</code> या कॉन्फ़िगर किया गया टनल MTU।</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>डिफ़ॉल्ट क्लैम्प सहित MSS क्लैम्पिंग बंद करें।</p>
+<p><code>mss_fix</code> और <code>mss_fix_mode</code> के साथ असंगत।</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>स्पष्ट <code>mss_fix</code> के लिए OpenVPN MSS गणना मोड, <code>mtu</code> या <code>fixed</code> में से कोई एक।</p>
+<p>खाली मान सामान्य OpenVPN एनकैप्सुलेशन-अवेयर गणना इस्तेमाल करता है। <code>mtu</code> बाहरी IP और UDP/TCP ट्रांसपोर्ट हेडर को भी गिनता है। <code>fixed</code> <code>mss_fix</code> को आंतरिक IPv4 पैकेट आकार मानता है।</p>
+<p><code>mss_fix</code> आवश्यक है।</p>
+<h3 id="fragment">fragment</h3>
+<p>OpenVPN डेटा चैनल फ़्रैगमेंटेशन के लिए अधिकतम OpenVPN UDP पैकेट आकार।</p>
+<p><code>0</code> होने पर बंद। गैर-शून्य मान कम से कम <code>68</code> होना चाहिए।</p>
+<p>TCP ट्रांसपोर्ट के साथ असंगत।</p>
+<h3 id="replay_window">replay_window</h3>
+<p>UDP डेटा-चैनल रीप्ले विंडो का आकार। डिफ़ॉल्ट रूप से <code>64</code> इस्तेमाल होता है। अधिकतम <code>65536</code> है।</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>UDP डेटा-चैनल रीप्ले विंडो की अवधि। डिफ़ॉल्ट रूप से <code>15s</code> इस्तेमाल होता है और अधिकतम <code>10m</code> है।</p>
+<p>मान पूरे सेकंड में होना चाहिए।</p>
+<h3 id="compression">compression</h3>
+<p>OpenVPN <code>compress</code> फ़्रेमिंग मोड, <code>none</code>, <code>no</code>, <code>lz4</code>, <code>lz4-v2</code>, <code>stub</code>, <code>stub-v2</code>, <code>disabled</code>, या <code>off</code> में से कोई एक।</p>
+<p>डिफ़ॉल्ट रूप से बंद।</p>
+<h3 id="compression_lzo">compression_lzo</h3>
+<p>OpenVPN <code>comp-lzo</code> मोड, <code>none</code>, <code>no</code>, <code>yes</code>, <code>adaptive</code>, <code>asym</code>, <code>disabled</code>, या <code>off</code> में से कोई एक।</p>
+<p>डिफ़ॉल्ट रूप से बंद।</p>
+<h3 id="allow_compression">allow_compression</h3>
+<p>सर्वर द्वारा पुश किए गए कम्प्रेशन की नीति, <code>no</code>, <code>asym</code>, या <code>yes</code> में से कोई एक।</p>
+<p>डिफ़ॉल्ट रूप से <code>no</code> इस्तेमाल होता है और केवल कम्प्रेशन स्टब फ़्रेमिंग की अनुमति देता है। <code>asym</code> सर्वर से कम्प्रेस्ड पैकेट स्वीकार करता है लेकिन बाहर जाने वाले पैकेट कम्प्रेस नहीं करता। <code>yes</code> <code>asym</code> का लेगेसी उपनाम है।</p>
+<p><code>no</code> सेट होने पर <code>compression</code> या <code>compression_lzo</code> से चालू नॉन-स्टब कम्प्रेशन के साथ असंगत।</p>
+<h3 id="route_no_pull">route_no_pull</h3>
+<p>सर्वर द्वारा पुश किए गए रूट, DNS और DHCP सेटिंग्स, रूट मेट्रिक्स, <code>redirect-gateway</code>,
+<code>redirect-private</code>, <code>block-ipv6</code>, और <code>block-outside-dns</code> अनदेखा करें।</p>
+<p>डिफ़ॉल्ट रूप से बंद।</p>
+<h3 id="pull_filters">pull_filters</h3>
+<p>सर्वर द्वारा पुश किए गए विकल्पों के लिए क्रमबद्ध फ़िल्टर।</p>
+<p>पहला फ़िल्टर जिसका <code>text</code> पूरे पुश किए गए विकल्प का केस-सेंसिटिव प्रीफ़िक्स हो, लागू होता है। किसी भी फ़िल्टर से मैच न होने वाले विकल्प स्वीकार किए जाते हैं।</p>
+<h3 id="pull_filtersaction">pull_filters.action</h3>
+<p><strong>ज़रूरी</strong></p>
+<p>फ़िल्टर एक्शन, <code>accept</code>, <code>ignore</code>, या <code>reject</code> में से कोई एक।</p>
+<p><code>accept</code> विकल्प को लागू करता है, <code>ignore</code> उसे छोड़ देता है, और <code>reject</code> कनेक्शन समाप्त कर देता है।</p>
+<h3 id="pull_filterstext">pull_filters.text</h3>
+<p><strong>ज़रूरी</strong></p>
+<p>पुश किए गए विकल्प नाम और मान से मैच करने के लिए केस-सेंसिटिव प्रीफ़िक्स।</p>
+<p>उदाहरण के लिए, <code>route </code> पुश किए गए IPv4 रूट विकल्पों से मैच करता है बिना <code>route-gateway</code> से मैच किए।</p>
+<h3 id="routes">routes</h3>
+<p>इस OpenVPN एंडपॉइंट के लिए sing-box रूटिंग द्वारा पसंद किए जाने वाले IPv4 और IPv6 प्रीफ़िक्स।</p>
+<p>ये रूट सर्वर से स्वीकार किए गए रूट के अतिरिक्त इस्तेमाल होते हैं।</p>
+<h3 id="route_gateway">route_gateway</h3>
+<p>OpenVPN एंडपॉइंट से होकर जाने वाले रूट के लिए IPv4 गेटवे।</p>
+<p>खाली होने पर, सर्वर से मिला VPN गेटवे इस्तेमाल होता है।</p>
+<h3 id="route_metric">route_metric</h3>
+<p>OpenVPN एंडपॉइंट से होकर जाने वाले रूट के लिए डिफ़ॉल्ट मेट्रिक।</p>
+<p><code>0</code> होने पर प्लैटफ़ॉर्म डिफ़ॉल्ट इस्तेमाल होता है।</p>
+<h3 id="redirect_gateway">redirect_gateway</h3>
+<p>sing-box रूटिंग में सभी IPv4 गंतव्यों के लिए OpenVPN एंडपॉइंट को प्राथमिकता दें।</p>
+<p>डिफ़ॉल्ट रूप से बंद।</p>
+<h3 id="redirect_gateway_flags">redirect_gateway_flags</h3>
+<p>OpenVPN <code>redirect-gateway</code> फ़्लैग।</p>
+<p><code>!ipv4</code> IPv4 प्राथमिकता बंद करता है, <code>def1</code> इसे दो <code>/1</code>
+प्रीफ़िक्स से दर्शाता है, और <code>ipv6</code> अपस्ट्रीम-विशिष्ट IPv6 प्रीफ़िक्स को भी प्राथमिकता देता है।
+<code>local</code>, <code>autolocal</code>, <code>bypass-dhcp</code> और <code>bypass-dns</code> का कोई असर नहीं होता।
+<code>block-local</code> समर्थित नहीं है।</p>
+<p>डिफ़ॉल्ट रूप से खाली।</p>
+<h3 id="redirect_private">redirect_private</h3>
+<p>डिफ़ॉल्ट-रूट प्राथमिकता जोड़े बिना <code>redirect_gateway_flags</code> स्वीकार करें।</p>
+<p>डिफ़ॉल्ट रूप से बंद।</p>
+<h3 id="block_ipv6">block_ipv6</h3>
+<p>IPv6 ट्रैफ़िक को VPN से भेजने के बजाय लोकली अस्वीकार करें।</p>
+<p>डिफ़ॉल्ट रूप से बंद।</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>वह अंतराल जिसके बाद सर्वर को कोई पैकेट न भेजे जाने पर क्लाइंट डेटा-चैनल पिंग भेजता है।</p>
+<p>सर्वर द्वारा पुश किया गया OpenVPN <code>ping</code> मान इस मान को ओवरराइड करता है।</p>
+<p>मान पूरे सेकंड में होना चाहिए।</p>
+<p>डिफ़ॉल्ट रूप से बंद।</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>वह समय जिसके बाद कोई पैकेट न मिलने पर क्लाइंट सर्वर से फिर से कनेक्ट करता है।</p>
+<p>सर्वर द्वारा पुश किया गया OpenVPN <code>ping-restart</code> मान इस मान को ओवरराइड करता है।</p>
+<p>मान पूरे सेकंड में होना चाहिए।</p>
+<p>खाली होने पर, pull चालू वाले UDP कनेक्शन के लिए तब तक <code>120s</code> इस्तेमाल होता है जब तक
+सर्वर कोई अन्य मान पुश न करे। TCP के लिए कोई डिफ़ॉल्ट रिसीव टाइमआउट इस्तेमाल नहीं होता।</p>
+<h3 id="ping_restart_disabled">ping_restart_disabled</h3>
+<p>शुरुआती <code>120s</code> UDP pull टाइमआउट और किसी भी लोकली कॉन्फ़िगर पिंग रीस्टार्ट टाइमआउट को बंद करें।</p>
+<p><code>ping_restart</code> के साथ असंगत।</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>OpenVPN TLS रीनेगोशिएशन अंतराल।</p>
+<p>खाली होने पर, OpenVPN डिफ़ॉल्ट <code>1h</code> इस्तेमाल होता है।</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>डिफ़ॉल्ट अंतराल सहित समय-आधारित TLS रीनेगोशिएशन बंद करें।</p>
+<p><code>renegotiate_interval</code> के साथ असंगत।</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>इतने बाइट्स के बाद डेटा-चैनल की को फिर से नेगोशिएट करें। <code>0</code> साइफ़र-निर्भर OpenVPN डिफ़ॉल्ट इस्तेमाल करता है।</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>इतने पैकेट के बाद डेटा-चैनल की को फिर से नेगोशिएट करें। <code>0</code> साइफ़र-निर्भर OpenVPN डिफ़ॉल्ट इस्तेमाल करता है।</p>
+<h3 id="tls_timeout">tls_timeout</h3>
+<p>TLS कंट्रोल पैकेट के लिए शुरुआती रीट्रांसमिशन टाइमआउट। खाली होने पर OpenVPN डिफ़ॉल्ट <code>2s</code> इस्तेमाल होता है।</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>शुरुआती TLS हैंडशेक और हर रीनेगोशिएशन के लिए अनुमत अधिकतम समय। खाली होने पर OpenVPN डिफ़ॉल्ट <code>1m</code> इस्तेमाल होता है।</p>
+<h3 id="explicit_exit_notify">explicit_exit_notify</h3>
+<p>UDP कनेक्शन बंद करते समय भेजे जाने वाले OpenVPN एग्ज़िट नोटिफ़िकेशन की संख्या।</p>
+<p>नोटिफ़िकेशन एक सेकंड के अंतराल पर भेजे जाते हैं। <code>0</code> होने पर बंद।</p>
+<h3 id="system">system</h3>
+<p>सिस्टम इंटरफ़ेस इस्तेमाल करें।</p>
+<p>विशेषाधिकार आवश्यक है और मौजूदा सिस्टम इंटरफ़ेस के साथ टकराव नहीं हो सकता।</p>
+<p>बंद होने पर, sing-box आंतरिक नेटवर्क स्टैक इस्तेमाल करता है।</p>
+<h3 id="name">name</h3>
+<p>सिस्टम इंटरफ़ेस के लिए कस्टम इंटरफ़ेस नाम।</p>
+<p>डिफ़ॉल्ट रूप से अपने आप बना <code>ovpn</code> इंटरफ़ेस नाम इस्तेमाल होता है।</p>
+<h3 id="mtu">mtu</h3>
+<p>OpenVPN इंटरफ़ेस MTU।</p>
+<p>खाली होने पर, सर्वर द्वारा पुश किया गया MTU मिलने तक <code>1500</code> इस्तेमाल होता है।</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="sing-box 1.15.0 से"></aside>
+<p>आवश्यक होने पर एंडपॉइंट को डिस्कनेक्ट करने की अनुमति दें।</p>
+<h2 id="udp-nat-fields">UDP NAT फ़ील्ड</h2>
+<p>विवरण के लिए <a href="/hi/docs/configuration/shared/udp-nat/">UDP NAT फ़ील्ड</a> देखें।</p>
+<h2 id="dial-fields">डायल फ़ील्ड</h2>
+<p>विवरण के लिए <a href="/hi/docs/configuration/shared/dial/">डायल फ़ील्ड</a> देखें।</p>
+<h2 id="interactive-authentication">इंटरैक्टिव प्रमाणीकरण</h2>
+<p>एंडपॉइंट को प्रमाणित और प्रबंधित करने के लिए sing-box डैशबोर्ड या किसी भी sing-box ग्राफ़िकल क्लाइंट में <code>टूल</code> &gt; <code>एंडपॉइंट</code> इस्तेमाल करें।</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"hi","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenVPN क्लाइंट","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"hi","slug":["configuration","endpoint","openvpn-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"hi","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"hi","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OpenVPN क्लाइंट · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/hi/docs/configuration/endpoint/openvpn-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

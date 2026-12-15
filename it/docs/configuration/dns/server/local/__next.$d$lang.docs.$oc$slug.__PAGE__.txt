@@ -1,0 +1,112 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:Tbf7,<aside data-type="info" data-title="Modifiche in sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#neighbor_domain">neighbor_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Modifiche in sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#prefer_go">prefer_go</a></li>
+</ul>
+</aside>
+<h3 id="structure">Struttura</h3>
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;&quot;,
+        &quot;prefer_go&quot;: false,
+        &quot;neighbor_domain&quot;: []
+
+        // Campi di connessione
+      }
+    ]
+  }
+}
+</code></pre>
+<aside data-type="info" data-title="Differenze rispetto al server locale legacy">
+<ul>
+<li>Il vecchio server locale legacy gestisce solo richieste IP; il nuovo gestisce tutti i tipi di richieste e supporta la concorrenza per le richieste IP.</li>
+<li>Il vecchio server locale utilizza l’outbound predefinito a meno che non venga specificato <code>detour</code>; il nuovo utilizza il dialer esattamente come un outbound, il che equivale a usare per impostazione predefinita un outbound direct vuoto.</li>
+</ul>
+</aside>
+<h3 id="fields">Campi</h3>
+<h4 id="prefer_go">prefer_go</h4>
+<p>Quando è abilitato, il server DNS <code>local</code> risolve il DNS effettuando la connessione direttamente ogni volta che è possibile.</p>
+<p>In particolare, disabilita i seguenti comportamenti aggiunti come funzionalità in sing-box 1.13.0:</p>
+<ol>
+<li>Su piattaforme Apple: tentare di risolvere le richieste A/AAAA usando <code>getaddrinfo</code> in NetworkExtension.</li>
+<li>Su Linux: risolvere tramite l’interfaccia DBus di <code>systemd-resolved</code> quando disponibile.</li>
+</ol>
+<p>Come unica eccezione, non può disabilitare i seguenti comportamenti:</p>
+<ol>
+<li>
+<p>Nel client grafico Android,
+<code>local</code> risolve sempre il DNS tramite l’interfaccia della piattaforma,
+poiché non esiste altro modo per ottenere i server DNS a monte;
+sui dispositivi con versioni di Android inferiori alla 10, questa interfaccia può risolvere solo richieste A/AAAA.</p>
+</li>
+<li>
+<p>Su macOS, <code>local</code> prova prima DHCP nella Network Extension; poiché DHCP rispetta i campi di connessione,
+non viene disabilitato da <code>prefer_go</code>.</p>
+</li>
+</ol>
+<h4 id="neighbor_domain">neighbor_domain</h4>
+<aside data-type="info" data-title="Da sing-box 1.14.0"></aside>
+<p>Elenco di suffissi di dominio per i quali le query A/AAAA ricevono risposta dal
+<a href="/it/docs/configuration/shared/neighbor/">risolutore dei dispositivi vicini</a> anziché dal server a monte.</p>
+<p>Ogni voce deve iniziare con <code>.</code>. Corrispondono solo le query la cui parte host (la porzione
+prima del suffisso) non contiene punti; <code>.</code> corrisponde a qualsiasi
+nome a etichetta singola come <code>nas</code>.</p>
+<p>Esempio: <code>[&quot;.&quot;, &quot;.lan&quot;]</code>.</p>
+<h3 id="dial-fields">Campi di connessione</h3>
+<p>Vedi <a href="/it/docs/configuration/shared/dial/">Campi di connessione</a> per i dettagli.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"it","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Locale","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/server/local","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"it","slug":["configuration","dns","server","local"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"it","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"it","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Locale · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/it/docs/configuration/dns/server/local/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,577 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T8107,<aside data-type="info" data-title="sing-box 1.15.0 میں تبدیلیاں">
+<ul>
+<li>➕ <a href="#multi_queue">multi_queue</a></li>
+<li>⏳ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0 میں تبدیلیاں">
+<ul>
+<li>➕ <a href="#include_mac_address">include_mac_address</a></li>
+<li>➕ <a href="#exclude_mac_address">exclude_mac_address</a></li>
+<li>➕ <a href="#dns_mode">dns_mode</a></li>
+<li>➕ <a href="#dns_address">dns_address</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+<li>➕ <a href="/ur/docs/configuration/shared/udp-nat/#udp_mapping">udp_mapping</a></li>
+<li>➕ <a href="/ur/docs/configuration/shared/udp-nat/#udp_filtering">udp_filtering</a></li>
+<li>➕ <a href="/ur/docs/configuration/shared/udp-nat/#udp_nat_max">udp_nat_max</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.3 میں تبدیلیاں">
+<ul>
+<li>⚠️ <a href="#strict_route">strict_route</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0 میں تبدیلیاں">
+<ul>
+<li>➕ <a href="#auto_redirect_reset_mark">auto_redirect_reset_mark</a></li>
+<li>➕ <a href="#auto_redirect_nfqueue">auto_redirect_nfqueue</a></li>
+<li>➕ <a href="#exclude_mptcp">exclude_mptcp</a></li>
+<li>➕ <a href="#auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 میں تبدیلیاں">
+<ul>
+<li>➕ <a href="#loopback_address">loopback_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0 میں تبدیلیاں">
+<ul>
+<li>🗑️ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#route_address_set">route_address_set</a></li>
+<li>⚠️ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.10.0 میں تبدیلیاں">
+<ul>
+<li>➕ <a href="#address">address</a></li>
+<li>⏳ <a href="#inet4_address">inet4_address</a></li>
+<li>⏳ <a href="#inet6_address">inet6_address</a></li>
+<li>➕ <a href="#route_address">route_address</a></li>
+<li>⏳ <a href="#inet4_route_address">inet4_route_address</a></li>
+<li>⏳ <a href="#inet6_route_address">inet6_route_address</a></li>
+<li>➕ <a href="#route_exclude_address">route_exclude_address</a></li>
+<li>⏳ <a href="#inet4_route_exclude_address">inet4_route_exclude_address</a></li>
+<li>⏳ <a href="#inet6_route_exclude_address">inet6_route_exclude_address</a></li>
+<li>➕ <a href="#iproute2_table_index">iproute2_table_index</a></li>
+<li>➕ <a href="#iproute2_rule_index">iproute2_rule_index</a></li>
+<li>➕ <a href="#auto_redirect">auto_redirect</a></li>
+<li>➕ <a href="#auto_redirect_input_mark">auto_redirect_input_mark</a></li>
+<li>➕ <a href="#auto_redirect_output_mark">auto_redirect_output_mark</a></li>
+<li>➕ <a href="#route_address_set">route_address_set</a></li>
+<li>➕ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.9.0 میں تبدیلیاں">
+<ul>
+<li>➕ <a href="#platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</a></li>
+<li>➕ <a href="#platformhttp_proxymatch_domain">platform.http_proxy.match_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0 میں تبدیلیاں">
+<ul>
+<li>➕ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="">
+<p>صرف Linux، Windows اور macOS پر حمایت یافتہ۔</p>
+</aside>
+<h3 id="structure">ساخت</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;tun&quot;,
+  &quot;tag&quot;: &quot;tun-in&quot;,
+  &quot;interface_name&quot;: &quot;tun0&quot;,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;address&quot;: [
+    &quot;172.18.0.1/30&quot;,
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;mtu&quot;: 9000,
+  &quot;dns_mode&quot;: &quot;hijack&quot;,
+  &quot;dns_address&quot;: [
+    &quot;172.18.0.2&quot;,
+    &quot;fdfe:dcba:9876::2&quot;
+  ],
+  &quot;auto_route&quot;: true,
+  &quot;iproute2_table_index&quot;: 2022,
+  &quot;iproute2_rule_index&quot;: 9000,
+  &quot;auto_redirect&quot;: true,
+  &quot;auto_redirect_input_mark&quot;: &quot;0x2023&quot;,
+  &quot;auto_redirect_output_mark&quot;: &quot;0x2024&quot;,
+  &quot;auto_redirect_reset_mark&quot;: &quot;0x2025&quot;,
+  &quot;auto_redirect_nfqueue&quot;: 100,
+  &quot;auto_redirect_iproute2_fallback_rule_index&quot;: 32768,
+  &quot;exclude_mptcp&quot;: false,
+  &quot;loopback_address&quot;: [
+    &quot;10.7.0.1&quot;
+  ],
+  &quot;strict_route&quot;: true,
+  &quot;route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;,
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;,
+    &quot;fc00::/7&quot;
+  ],
+  &quot;route_address_set&quot;: [
+    &quot;geoip-cloudflare&quot;
+  ],
+  &quot;route_exclude_address_set&quot;: [
+    &quot;geoip-cn&quot;
+  ],
+  &quot;endpoint_independent_nat&quot;: false,
+
+  ... // UDP NAT فیلڈز
+
+  &quot;multi_queue&quot;: false,
+  &quot;include_interface&quot;: [
+    &quot;lan0&quot;
+  ],
+  &quot;exclude_interface&quot;: [
+    &quot;lan1&quot;
+  ],
+  &quot;include_uid&quot;: [
+    0
+  ],
+  &quot;include_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;exclude_uid&quot;: [
+    1000
+  ],
+  &quot;exclude_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;include_android_user&quot;: [
+    0,
+    10
+  ],
+  &quot;include_package&quot;: [
+    &quot;com.android.chrome&quot;
+  ],
+  &quot;exclude_package&quot;: [
+    &quot;com.android.captiveportallogin&quot;
+  ],
+  &quot;include_mac_address&quot;: [
+    &quot;00:11:22:33:44:55&quot;
+  ],
+  &quot;exclude_mac_address&quot;: [
+    &quot;66:77:88:99:aa:bb&quot;
+  ],
+  &quot;platform&quot;: {
+    &quot;http_proxy&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 8080,
+      &quot;bypass_domain&quot;: [],
+      &quot;match_domain&quot;: []
+    }
+  },
+  // متروک
+  &quot;stack&quot;: &quot;system&quot;,
+  &quot;gso&quot;: false,
+  &quot;inet4_address&quot;: [
+    &quot;172.19.0.1/30&quot;
+  ],
+  &quot;inet6_address&quot;: [
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;inet4_route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;
+  ],
+  &quot;inet6_route_address&quot;: [
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;inet4_route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;
+  ],
+  &quot;inet6_route_exclude_address&quot;: [
+    &quot;fc00::/7&quot;
+  ]
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>جب مواد صرف ایک آئٹم ہو تو آپ JSON Array [] ٹیگ کو نظر انداز کر سکتے ہیں</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>اگر tun غیر خصوصی اختیارات والے موڈ میں چل رہا ہو تو پتے اور MTU خودکار طور پر کنفیگر نہیں ہوں گے، یقینی بنائیں کہ سیٹنگز درست ہوں۔</p>
+</aside>
+<h3 id="fields">فیلڈز</h3>
+<h4 id="interface_name">interface_name</h4>
+<p>ورچوئل ڈیوائس کا نام، خالی ہونے پر خودکار طور پر منتخب ہوتا ہے۔</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 سے"></aside>
+<aside data-type="info" data-title="">
+<p>صرف Linux پر حمایت یافتہ۔</p>
+</aside>
+<p>متعین کردہ نیٹ ورک نیم اسپیس میں tun انٹرفیس بنائیں، نام، پاتھ، یا کسی
+<a href="/ur/docs/configuration/network-namespace/">نیٹ ورک نیم اسپیس</a> کا ٹیگ۔</p>
+<p>سیٹ ہونے پر <code>auto_route</code> اور <code>auto_redirect</code> نیم اسپیس کے اندر کام کرتے ہیں، اور اگر نیم اسپیس موجودہ صارف کی ملکیت ہو تو
+کسی root اختیار کی ضرورت نہیں ہوتی۔</p>
+<p><code>platform</code> کے ساتھ متصادم۔</p>
+<h4 id="address">address</h4>
+<p>tun انٹرفیس کے لیے IPv4 اور IPv6 پریفکس۔</p>
+<h4 id="inet4_address">inet4_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 میں فرسودہ">
+<p><code>inet4_address</code> کو <code>address</code> میں ضم کر دیا گیا ہے اور sing-box 1.12.0 میں ہٹا دیا جائے گا۔</p>
+</aside>
+<p>tun انٹرفیس کے لیے IPv4 پریفکس۔</p>
+<h4 id="inet6_address">inet6_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 میں فرسودہ">
+<p><code>inet6_address</code> کو <code>address</code> میں ضم کر دیا گیا ہے اور sing-box 1.12.0 میں ہٹا دیا جائے گا۔</p>
+</aside>
+<p>tun انٹرفیس کے لیے IPv6 پریفکس۔</p>
+<h4 id="mtu">mtu</h4>
+<p>زیادہ سے زیادہ ٹرانسمیشن یونٹ۔</p>
+<h4 id="dns_mode">dns_mode</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 سے"></aside>
+<p>TUN انٹرفیس پر DNS کو کیسے سنبھالا جاتا ہے۔</p>
+<table>
+<thead>
+<tr><th>موڈ</th><th>تفصیل</th></tr>
+</thead>
+<tbody>
+<tr><td><code>disabled</code></td><td>مقامی DNS کنفیگر نہ کریں اور DNS ٹریفک ہائی جیک نہ کریں۔</td></tr>
+<tr><td><code>native</code></td><td>جہاں ممکن ہو پلیٹ فارم کا مقامی انٹرفیس DNS سیٹ کریں: Windows اور Apple پلیٹ فارمز پر فی انٹرفیس DNS اور Linux پر <code>systemd-resolved</code> انٹرفیس DNS۔</td></tr>
+<tr><td><code>hijack</code></td><td><code>native</code> جیسا ہی، نیچے بیان کردہ اضافی پورٹ 53 ہائی جیکنگ کے ساتھ۔</td></tr>
+</tbody>
+</table>
+<p>جب <a href="#auto_route"><code>auto_route</code></a> فعال ہو تو ڈیفالٹ طور پر <code>hijack</code> استعمال ہوتا ہے، بصورت دیگر ڈیفالٹ طور پر <code>disabled</code> استعمال ہوتا ہے۔</p>
+<p><code>hijack</code> <code>native</code> پر درج ذیل کا اضافہ کرتا ہے:</p>
+<p><em>Linux پر</em>: خود ہوسٹ کی جانب سے اپنے انٹرفیسز کے پتوں (جیسے <code>127.0.0.53</code> یا ہوسٹ کا LAN سائیڈ IP)
+پر بھیجا گیا DNS ہائی جیک نہیں کیا جاتا۔</p>
+<ul>
+<li><code>auto_redirect</code> کے بغیر، براہ راست منسلک سب نیٹس کی طرف جانے والا پورٹ 53 ٹریفک بھی
+TUN کے ذریعے روٹ کیا جاتا ہے۔ دیگر آلات کی جانب سے ہوسٹ کے انٹرفیسز کے پتوں پر بھیجا گیا DNS
+(جیسے LAN کلائنٹس جو گیٹ وے کے LAN سائیڈ IP کو اپنے DNS سرور کے طور پر استعمال کرتے ہیں) ہائی جیک نہیں کیا جاتا۔</li>
+<li><code>auto_redirect</code> کے ساتھ، پورٹ 53 ٹریفک کو
+<a href="#dns_address"><code>dns_address</code></a> پر ری ڈائریکٹ کیا جاتا ہے، بشمول دیگر آلات کی جانب سے
+ہوسٹ کے انٹرفیسز کے پتوں پر بھیجا گیا DNS۔</li>
+</ul>
+<p><em><a href="#strict_route"><code>strict_route</code></a> کے ساتھ Windows پر</em>: TUN کے علاوہ دیگر انٹرفیسز
+سے گزرنے والا پورٹ 53 ٹریفک بلاک کر دیا جاتا ہے۔</p>
+<h4 id="dns_address">dns_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 سے"></aside>
+<p><a href="#dns_mode"><code>dns_mode</code></a> کے زیر استعمال DNS سرور پتوں کی فہرست۔</p>
+<p>غیر سیٹ ہونے پر <a href="#address"><code>address</code></a> میں پہلے IPv4 اور IPv6 اندراج کے بعد والا پتہ استعمال ہوتا ہے،
+اور اس کی طرف جانے والے کنکشنز کو <a href="/ur/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a> روٹ ایکشن کے طور پر سنبھالا جاتا ہے۔</p>
+<p>سیٹ ہونے پر ان پتوں کی طرف جانے والے DNS ٹریفک کو سنبھالنے کے لیے ایک <a href="/ur/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a>
+روٹ اصول کنفیگر کریں۔</p>
+<h4 id="gso">gso</h4>
+<aside data-type="error" data-title="sing-box 1.11.0 میں فرسودہ">
+<p>شفاف پراکسی منظرناموں کے لیے GSO کے کوئی فوائد نہیں ہیں، یہ فرسودہ ہو چکا ہے، اب کام نہیں کرتا اور sing-box 1.12.0 میں ہٹا دیا جائے گا۔</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>صرف <code>auto_route</code> فعال والے Linux پر حمایت یافتہ۔</p>
+</aside>
+<p>جینرک سیگمنٹیشن آف لوڈ فعال کریں۔</p>
+<h4 id="auto_route">auto_route</h4>
+<p>ڈیفالٹ روٹ کو Tun پر سیٹ کریں۔</p>
+<aside data-type="info" data-title="">
+<p>ٹریفک لوپ بیک سے بچنے کے لیے، <code>route.auto_detect_interface</code> یا <code>route.default_interface</code> یا <code>outbound.bind_interface</code> سیٹ کریں</p>
+</aside>
+<aside data-type="info" data-title="Android VPN کے ساتھ استعمال کریں">
+<p>ڈیفالٹ طور پر VPN کو tun پر ترجیح حاصل ہوتی ہے۔ tun کو VPN کے ذریعے گزارنے کے لیے <code>route.override_android_vpn</code> فعال کریں۔</p>
+</aside>
+<aside data-type="info" data-title="auto_redirect بھی فعال کریں">
+<p>Linux پر ہمیشہ <code>auto_redirect</code> کی سفارش کی جاتی ہے، یہ بہتر روٹنگ، اعلیٰ کارکردگی (tproxy سے بہتر) فراہم کرتا ہے، اور TUN اور Docker برج نیٹ ورکس کے درمیان تصادم سے بچتا ہے۔</p>
+</aside>
+<h4 id="iproute2_table_index">iproute2_table_index</h4>
+<p><code>auto_route</code> کی جانب سے تیار کردہ Linux iproute2 جدول انڈیکس۔</p>
+<p>ڈیفالٹ طور پر <code>2022</code> استعمال ہوتا ہے۔</p>
+<h4 id="iproute2_rule_index">iproute2_rule_index</h4>
+<p><code>auto_route</code> کی جانب سے تیار کردہ Linux iproute2 اصول ابتدائی انڈیکس۔</p>
+<p>ڈیفالٹ طور پر <code>9000</code> استعمال ہوتا ہے۔</p>
+<h4 id="auto_redirect">auto_redirect</h4>
+<aside data-type="info" data-title="">
+<p>صرف <code>auto_route</code> فعال والے Linux پر حمایت یافتہ۔</p>
+</aside>
+<p>nftables استعمال کر کے TUN روٹنگ اور کارکردگی کو بہتر بنائیں۔</p>
+<p>Linux پر ہمیشہ <code>auto_redirect</code> کی سفارش کی جاتی ہے، یہ بہتر روٹنگ،
+اعلیٰ کارکردگی (tproxy سے بہتر) فراہم کرتا ہے،
+اور TUN اور Docker برج نیٹ ورکس کے درمیان تصادم سے بچتا ہے۔</p>
+<p>پری میچنگ کے لیے کرنل میں nfqueue حمایت (<code>nfnetlink_queue</code>) درکار ہے۔</p>
+<p><code>auto_redirect</code> Android پر گرافیکل کلائنٹ کی root سروس یا root شیل کے ذریعے مکمل طور پر حمایت یافتہ ہے،
+بشمول فارورڈ شدہ ٹریفک (ہاٹ اسپاٹ، ریپیٹر)۔</p>
+<p><code>auto_redirect</code> OpenWrt fw4 جدول میں خودکار طور پر مطابقت کے اصول بھی شامل کرتا ہے،
+یعنی یہ بغیر کسی اضافی کنفیگریشن کے راؤٹرز پر کام کرے گا۔</p>
+<p><code>route.default_mark</code> اور <code>[dialOptions].routing_mark</code> کے ساتھ متصادم۔</p>
+<h4 id="auto_redirect_input_mark">auto_redirect_input_mark</h4>
+<p><code>auto_redirect</code> کے زیر استعمال کنکشن ان پٹ مارک۔</p>
+<p>ڈیفالٹ طور پر <code>0x2023</code> (Android پر <code>0x400000</code>) استعمال ہوتا ہے۔</p>
+<h4 id="auto_redirect_output_mark">auto_redirect_output_mark</h4>
+<p><code>auto_redirect</code> کے زیر استعمال کنکشن آؤٹ پٹ مارک۔</p>
+<p>ڈیفالٹ طور پر <code>0x2024</code> (Android پر <code>0x200000</code>) استعمال ہوتا ہے۔</p>
+<h4 id="auto_redirect_reset_mark">auto_redirect_reset_mark</h4>
+<p><code>auto_redirect</code> پری میچنگ کے زیر استعمال کنکشن ری سیٹ مارک۔</p>
+<p>ڈیفالٹ طور پر <code>0x2025</code> (Android پر <code>0x600000</code>) استعمال ہوتا ہے۔</p>
+<h4 id="auto_redirect_nfqueue">auto_redirect_nfqueue</h4>
+<p><code>auto_redirect</code> پری میچنگ کے زیر استعمال NFQueue نمبر۔</p>
+<p>ڈیفالٹ طور پر <code>100</code> استعمال ہوتا ہے۔</p>
+<h4 id="auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</h4>
+<p><code>auto_redirect</code> کی جانب سے تیار کردہ Linux iproute2 فال بیک اصول انڈیکس۔</p>
+<p>اس اصول کو سسٹم کے ڈیفالٹ اصولوں (32766: main، 32767: default) کے بعد جانچا جاتا ہے،
+اور صرف اس وقت ٹریفک کو sing-box جدول کی طرف روٹ کیا جاتا ہے جب سسٹم کے جداول میں کوئی روٹ نہ ملے۔</p>
+<p>ڈیفالٹ طور پر <code>32768</code> استعمال ہوتا ہے۔</p>
+<h4 id="exclude_mptcp">exclude_mptcp</h4>
+<aside data-type="info" data-title="">
+<p>صرف nftables والے Linux پر حمایت یافتہ اور <code>auto_route</code> اور <code>auto_redirect</code> کا فعال ہونا لازمی ہے۔</p>
+</aside>
+<p>پروٹوکول کی حدود کے باعث MPTCP کو شفاف طریقے سے پراکسی نہیں کیا جا سکتا۔</p>
+<p>ایسا ٹریفک عموماً Apple سسٹمز کی جانب سے بنایا جاتا ہے۔</p>
+<p>فعال ہونے پر MPTCP کنکشنز sing-box کو بائی پاس کر کے براہ راست منسلک ہوں گے، بصورت دیگر غلطیوں سے بچنے کے لیے ڈیفالٹ طور پر مسترد کر دیے جائیں گے۔</p>
+<h4 id="loopback_address">loopback_address</h4>
+<p>لوپ بیک پتے متعین کردہ پتے کی طرف جانے والے TCP کنکشنز کو ماخذ پتے سے منسلک کر دیتے ہیں۔</p>
+<p>اختیار کی قدر <code>10.7.0.1</code> سیٹ کرنے سے SideStore/StosVPN جیسا رویہ حاصل ہوتا ہے۔</p>
+<p><code>auto_redirect</code> فعال ہونے پر بطور گیٹ وے LAN آلات (صرف مقامی نہیں) کے لیے بھی یہی رویہ حاصل کیا جا سکتا ہے۔</p>
+<h4 id="strict_route">strict_route</h4>
+<p><code>auto_route</code> فعال ہونے پر سخت روٹنگ اصول نافذ کریں:</p>
+<p><em>Linux میں</em>:</p>
+<ul>
+<li>غیر حمایت یافتہ نیٹ ورک کو ناقابل رسائی رکھیں</li>
+<li>پرانے اسباب کی بنا پر، جب نہ <code>strict_route</code> اور نہ <code>auto_redirect</code> فعال ہوں تو تمام ICMP ٹریفک TUN سے نہیں گزرے گا۔</li>
+<li>جب <code>auto_redirect</code> فعال ہو تو <code>strict_route</code> <code>SO_BINDTODEVICE</code> ٹریفک کو بھی متاثر کرتا ہے:
+<ul>
+<li>فعال: <code>SO_BINDTODEVICE</code> ٹریفک کو sing-box کے ذریعے ری ڈائریکٹ کیا جاتا ہے۔</li>
+<li>غیر فعال: <code>SO_BINDTODEVICE</code> ٹریفک sing-box کو بائی پاس کرتا ہے۔</li>
+</ul>
+</li>
+</ul>
+<p><em>Windows میں</em>:</p>
+<ul>
+<li>غیر حمایت یافتہ نیٹ ورک کو ناقابل رسائی رکھیں</li>
+<li>Windows کے <a href="https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd197552%28v%3Dws.10%29">معمول کے ملٹی ہومڈ DNS حل رویے</a>
+کی وجہ سے ہونے والے DNS لیک کو روکیں</li>
+</ul>
+<p>یہ بعض صورتوں میں کچھ Windows ایپلیکیشنز (جیسے VirtualBox) کو درست طریقے سے کام کرنے سے روک سکتا ہے۔</p>
+<h4 id="route_address">route_address</h4>
+<p><code>auto_route</code> فعال ہونے پر ڈیفالٹ کے بجائے کسٹم روٹس استعمال کریں۔</p>
+<h4 id="inet4_route_address">inet4_route_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 میں فرسودہ">
+<p><code>inet4_route_address</code> فرسودہ ہو چکا ہے اور sing-box 1.12.0 میں ہٹا دیا جائے گا، اس کے بجائے <a href="#route_address">route_address</a>
+استعمال کریں۔</p>
+</aside>
+<p><code>auto_route</code> فعال ہونے پر ڈیفالٹ کے بجائے کسٹم روٹس استعمال کریں۔</p>
+<h4 id="inet6_route_address">inet6_route_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 میں فرسودہ">
+<p><code>inet6_route_address</code> فرسودہ ہو چکا ہے اور sing-box 1.12.0 میں ہٹا دیا جائے گا، اس کے بجائے <a href="#route_address">route_address</a>
+استعمال کریں۔</p>
+</aside>
+<p><code>auto_route</code> فعال ہونے پر ڈیفالٹ کے بجائے کسٹم روٹس استعمال کریں۔</p>
+<h4 id="route_exclude_address">route_exclude_address</h4>
+<p><code>auto_route</code> فعال ہونے پر کسٹم روٹس کو مستثنیٰ کریں۔</p>
+<h4 id="inet4_route_exclude_address">inet4_route_exclude_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 میں فرسودہ">
+<p><code>inet4_route_exclude_address</code> فرسودہ ہو چکا ہے اور sing-box 1.12.0 میں ہٹا دیا جائے گا،
+اس کے بجائے <a href="#route_exclude_address">route_exclude_address</a> استعمال کریں۔</p>
+</aside>
+<p><code>auto_route</code> فعال ہونے پر کسٹم روٹس کو مستثنیٰ کریں۔</p>
+<h4 id="inet6_route_exclude_address">inet6_route_exclude_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0 میں فرسودہ">
+<p><code>inet6_route_exclude_address</code> فرسودہ ہو چکا ہے اور sing-box 1.12.0 میں ہٹا دیا جائے گا،
+اس کے بجائے <a href="#route_exclude_address">route_exclude_address</a> استعمال کریں۔</p>
+</aside>
+<p><code>auto_route</code> فعال ہونے پر کسٹم روٹس کو مستثنیٰ کریں۔</p>
+<h4 id="route_address_set">route_address_set</h4>
+<section>
+<section data-tab="auto_redirect فعال ہونے کے ساتھ">
+<aside data-type="info" data-title="">
+<p>صرف Linux پر حمایت یافتہ اور <code>auto_route</code> اور <code>auto_redirect</code> کا فعال ہونا لازمی ہے۔</p>
+</aside>
+<p>پری میچنگ کے دوران متعین کردہ رول سیٹس میں منزل کے IP CIDR اصولوں سے میچ کریں۔
+غیر میچ شدہ ٹریفک sing-box روٹس کو بائی پاس کرے گا۔</p>
+<p><code>route.default_mark</code> اور <code>[dialOptions].routing_mark</code> کے ساتھ متصادم۔</p>
+</section>
+<section data-tab="auto_redirect غیر فعال ہونے کے ساتھ">
+<p>متعین کردہ رول سیٹس میں منزل کے IP CIDR اصولوں کو روٹس میں شامل کریں، جو <code>route_address</code> میں شامل کرنے کے برابر ہے۔
+غیر میچ شدہ ٹریفک sing-box روٹس کو بائی پاس کرے گا۔</p>
+<p>نوٹ کریں کہ یہ <strong>Android اور Apple گرافیکل کلائنٹس پر کام نہیں کرتا</strong>
+کیونکہ وہ بڑی تعداد میں روٹس کو سنبھال نہیں سکتے،
+لیکن بصورت دیگر یہ تمام کمانڈ لائن کلائنٹس اور Linux اور Windows گرافیکل کلائنٹس پر ٹھیک کام کرتا ہے۔</p>
+</section>
+</section>
+<h4 id="route_exclude_address_set">route_exclude_address_set</h4>
+<section>
+<section data-tab="auto_redirect فعال ہونے کے ساتھ">
+<aside data-type="info" data-title="">
+<p>صرف Linux پر حمایت یافتہ اور <code>auto_route</code> اور <code>auto_redirect</code> کا فعال ہونا لازمی ہے۔</p>
+</aside>
+<p>پری میچنگ کے دوران متعین کردہ رول سیٹس میں منزل کے IP CIDR اصولوں سے میچ کریں۔
+میچ شدہ ٹریفک sing-box روٹس کو بائی پاس کرے گا۔</p>
+</section>
+<section data-tab="auto_redirect غیر فعال ہونے کے ساتھ">
+<p>متعین کردہ رول سیٹس میں منزل کے IP CIDR اصولوں کو روٹس میں شامل کریں، جو <code>route_exclude_address</code> میں شامل کرنے کے برابر ہے۔
+میچ شدہ ٹریفک sing-box روٹس کو بائی پاس کرے گا۔</p>
+<p>نوٹ کریں کہ یہ <strong>Android اور Apple گرافیکل کلائنٹس پر کام نہیں کرتا</strong>
+کیونکہ وہ بڑی تعداد میں روٹس کو سنبھال نہیں سکتے،
+لیکن بصورت دیگر یہ تمام کمانڈ لائن کلائنٹس اور Linux اور Windows گرافیکل کلائنٹس پر ٹھیک کام کرتا ہے۔</p>
+</section>
+</section>
+<h4 id="endpoint_independent_nat">endpoint_independent_nat</h4>
+<p>اس اختیار کا کوئی اثر نہیں رہا اور اسے کنفیگریشن سے ہٹایا جا سکتا ہے۔</p>
+<p>sing-box 1.14.0 سے، میپنگ اور فلٹرنگ رویے کو حسب ضرورت بنانے کے لیے
+<a href="/ur/docs/configuration/shared/udp-nat/">UDP NAT فیلڈز</a> استعمال کریں۔</p>
+<h4 id="stack">stack</h4>
+<aside data-type="error" data-title="sing-box 1.15.0 میں فرسودہ">
+<p><code>stack</code> فرسودہ ہو چکا ہے اور sing-box 1.17.0 میں ہٹا دیا جائے گا۔
+sing-tun کا اپنا TCP/IP اسٹیک استعمال کرنے کے لیے <code>stack</code> اختیار ہٹائیں۔
+<a href="/ur/docs/migration/#migrate-tun-stack">منتقلی</a> دیکھیں۔</p>
+</aside>
+<aside data-type="info" data-title="sing-box 1.15.0 میں تبدیلیاں">
+<p>1.15.0 سے، sing-tun اپنا TCP/IP اسٹیک استعمال کرتا ہے، جس میں اعلیٰ ترین کارکردگی، توانائی کی بچت اور میموری کے استعمال میں
+پچھلے تمام نفاذات کے مقابلے میں نمایاں بہتری ہے۔</p>
+<p>⚠️ <code>with_gvisor</code> <a href="/ur/docs/installation/build-from-source/#build-tags">بلڈ ٹیگ</a> اب ڈیفالٹ طور پر شامل نہیں ہے؛
+اس کے بغیر <code>gvisor</code> یا <code>mixed</code> کنفیگر کرنے پر فرسودگی کا انتباہ آتا ہے اور sing-tun کے اپنے TCP/IP اسٹیک پر فال بیک ہو جاتا ہے۔</p>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0 میں تبدیلیاں">
+<p>🗑️ پرانا LWIP اسٹیک فرسودہ کر کے ہٹا دیا گیا ہے۔</p>
+</aside>
+<p>TCP/IP اسٹیک۔</p>
+<table>
+<thead>
+<tr><th>اسٹیک</th><th>تفصیل</th></tr>
+</thead>
+<tbody>
+<tr><td><code>system</code></td><td>سسٹم نیٹ ورک اسٹیک استعمال کرتے ہوئے L3 سے L4 ترجمہ انجام دیں</td></tr>
+<tr><td><code>gvisor</code></td><td><a href="https://github.com/google/gvisor">gVisor</a> کا ورچوئل نیٹ ورک اسٹیک استعمال کرتے ہوئے L3 سے L4 ترجمہ کریں</td></tr>
+<tr><td><code>mixed</code></td><td>مخلوط <code>system</code> TCP اسٹیک اور <code>gvisor</code> UDP اسٹیک</td></tr>
+</tbody>
+</table>
+<h4 id="multi_queue">multi_queue</h4>
+<aside data-type="info" data-title="">
+<p>صرف Linux پر حمایت یافتہ اور sing-tun کا اپنا TCP/IP اسٹیک درکار ہے۔</p>
+</aside>
+<p><code>IFF_MULTI_QUEUE</code> پر مبنی ملٹی کیو حمایت فعال کریں، جو CPU کورز کی تعداد کے ساتھ تھرو پٹ کو بڑھانے کی اجازت دیتا ہے۔</p>
+<h4 id="include_interface">include_interface</h4>
+<aside data-type="info" data-title="">
+<p>انٹرفیس اصول صرف Linux پر حمایت یافتہ ہیں اور auto_route درکار ہے۔</p>
+</aside>
+<p>روٹ میں انٹرفیسز کو محدود کریں۔ ڈیفالٹ طور پر محدود نہیں۔</p>
+<p><code>exclude_interface</code> کے ساتھ متصادم۔</p>
+<h4 id="exclude_interface">exclude_interface</h4>
+<aside data-type="warn" data-title="">
+<p>جب <code>strict_route</code> فعال ہو تو مستثنیٰ انٹرفیسز کی طرف واپسی کا ٹریفک خودکار طور پر مستثنیٰ نہیں ہوگا، اس لیے انہیں بھی شامل کریں (مثال: <code>br-lan</code> اور <code>pppoe-wan</code>)۔</p>
+</aside>
+<p>روٹ میں انٹرفیسز کو مستثنیٰ کریں۔</p>
+<p><code>include_interface</code> کے ساتھ متصادم۔</p>
+<h4 id="include_uid">include_uid</h4>
+<aside data-type="info" data-title="">
+<p>UID اصول صرف Linux پر حمایت یافتہ ہیں اور auto_route درکار ہے۔</p>
+</aside>
+<p>روٹ میں صارفین کو محدود کریں۔ ڈیفالٹ طور پر محدود نہیں۔</p>
+<h4 id="include_uid_range">include_uid_range</h4>
+<p>روٹ میں صارفین کو محدود کریں، لیکن رینج میں۔</p>
+<h4 id="exclude_uid">exclude_uid</h4>
+<p>روٹ میں صارفین کو مستثنیٰ کریں۔</p>
+<h4 id="exclude_uid_range">exclude_uid_range</h4>
+<p>روٹ میں صارفین کو مستثنیٰ کریں، لیکن رینج میں۔</p>
+<h4 id="include_android_user">include_android_user</h4>
+<aside data-type="info" data-title="">
+<p>Android صارف اور پیکیج اصول صرف Android پر حمایت یافتہ ہیں اور auto_route درکار ہے۔</p>
+</aside>
+<p>روٹ میں Android صارفین کو محدود کریں۔</p>
+<table>
+<thead>
+<tr><th>عام صارف</th><th>ID</th></tr>
+</thead>
+<tbody>
+<tr><td>مرکزی</td><td>0</td></tr>
+<tr><td>ورک پروفائل</td><td>10</td></tr>
+</tbody>
+</table>
+<h4 id="include_package">include_package</h4>
+<p>روٹ میں Android پیکیجز کو محدود کریں۔</p>
+<h4 id="exclude_package">exclude_package</h4>
+<p>روٹ میں Android پیکیجز کو مستثنیٰ کریں۔</p>
+<h4 id="include_mac_address">include_mac_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 سے"></aside>
+<aside data-type="info" data-title="">
+<p>صرف <code>auto_route</code> اور <code>auto_redirect</code> فعال والے Linux پر حمایت یافتہ۔</p>
+</aside>
+<p>روٹ میں MAC پتوں کو محدود کریں۔ ڈیفالٹ طور پر محدود نہیں۔</p>
+<p><code>exclude_mac_address</code> کے ساتھ متصادم۔</p>
+<h4 id="exclude_mac_address">exclude_mac_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 سے"></aside>
+<aside data-type="info" data-title="">
+<p>صرف <code>auto_route</code> اور <code>auto_redirect</code> فعال والے Linux پر حمایت یافتہ۔</p>
+</aside>
+<p>روٹ میں MAC پتوں کو مستثنیٰ کریں۔</p>
+<p><code>include_mac_address</code> کے ساتھ متصادم۔</p>
+<h4 id="platform">platform</h4>
+<p>پلیٹ فارم سے مخصوص سیٹنگز، جو کلائنٹ ایپلیکیشنز کی جانب سے فراہم کی جاتی ہیں۔</p>
+<h4 id="platformhttp_proxy">platform.http_proxy</h4>
+<p>سسٹم HTTP پراکسی سیٹنگز۔</p>
+<h4 id="platformhttp_proxyenabled">platform.http_proxy.enabled</h4>
+<p>سسٹم HTTP پراکسی فعال کریں۔</p>
+<h4 id="platformhttp_proxyserver">platform.http_proxy.server</h4>
+<p><strong>لازمی</strong></p>
+<p>HTTP پراکسی سرور کا پتہ۔</p>
+<h4 id="platformhttp_proxyserver_port">platform.http_proxy.server_port</h4>
+<p><strong>لازمی</strong></p>
+<p>HTTP پراکسی سرور کا پورٹ۔</p>
+<h4 id="platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</h4>
+<aside data-type="info" data-title="">
+<p>Apple پلیٹ فارمز پر، <code>bypass_domain</code> آئٹمز ہوسٹ نام کے <strong>لاحقوں</strong> سے میچ ہوتے ہیں۔</p>
+</aside>
+<p>وہ ہوسٹ نام جو HTTP پراکسی کو بائی پاس کرتے ہیں۔</p>
+<h4 id="platformhttp_proxymatch_domain">platform.http_proxy.match_domain</h4>
+<aside data-type="info" data-title="">
+<p>صرف Apple پلیٹ فارمز پر گرافیکل کلائنٹس میں حمایت یافتہ۔</p>
+</aside>
+<p>وہ ہوسٹ نام جو HTTP پراکسی استعمال کرتے ہیں۔</p>
+<h3 id="udp-nat-fields">UDP NAT فیلڈز</h3>
+<p>تفصیلات کے لیے <a href="/ur/docs/configuration/shared/udp-nat/">UDP NAT فیلڈز</a> دیکھیں۔</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ur","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Tun","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/tun","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ur","slug":["configuration","inbound","tun"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ur","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ur","dir":"rtl","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tun · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ur/docs/configuration/inbound/tun/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

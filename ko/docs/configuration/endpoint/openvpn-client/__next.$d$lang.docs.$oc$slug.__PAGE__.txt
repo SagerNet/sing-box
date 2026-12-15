@@ -1,0 +1,448 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T7072,<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<aside data-type="info" data-title="sing-box 1.15.0의 변경 사항">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<h2 id="구조">구조</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-client&quot;,
+  &quot;tag&quot;: &quot;ovpn-client&quot;,
+
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1194,
+  &quot;servers&quot;: [
+    {
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 1194,
+      &quot;network&quot;: &quot;udp&quot;
+    }
+  ],
+  &quot;remote_random&quot;: false,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_retry&quot;: &quot;none&quot;,
+  &quot;static_challenge&quot;: &quot;&quot;,
+  &quot;static_challenge_echo&quot;: false,
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;server_name_type&quot;: &quot;name&quot;,
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;fragment&quot;: 0,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;compression&quot;: &quot;&quot;,
+  &quot;compression_lzo&quot;: &quot;&quot;,
+  &quot;allow_compression&quot;: &quot;no&quot;,
+  &quot;route_no_pull&quot;: false,
+  &quot;pull_filters&quot;: [
+    {
+      &quot;action&quot;: &quot;ignore&quot;,
+      &quot;text&quot;: &quot;route &quot;
+    }
+  ],
+  &quot;routes&quot;: [],
+  &quot;route_gateway&quot;: &quot;&quot;,
+  &quot;route_metric&quot;: 0,
+  &quot;redirect_gateway&quot;: false,
+  &quot;redirect_gateway_flags&quot;: [],
+  &quot;redirect_private&quot;: false,
+  &quot;block_ipv6&quot;: false,
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;ping_restart_disabled&quot;: false,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;tls_timeout&quot;: &quot;&quot;,
+  &quot;handshake_window&quot;: &quot;&quot;,
+  &quot;explicit_exit_notify&quot;: 0,
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;on_demand&quot;: false,
+
+  ... // UDP NAT 필드
+
+  ... // 다이얼 필드
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>내용이 하나뿐인 경우 JSON 배열 []을 생략할 수 있습니다.</p>
+</aside>
+<h2 id="필드">필드</h2>
+<h3 id="mode">mode</h3>
+<p>OpenVPN 세션 모드로, <code>tls</code> 또는 <code>static_key</code> 중 하나입니다.</p>
+<p>기본적으로 <code>tls</code>가 사용됩니다.</p>
+<p><code>static_key</code>는 TLS 제어 채널과 순방향 보안(forward secrecy)이 없는, 더 이상 사용되지 않는 OpenVPN 모드입니다.</p>
+<h3 id="server">server</h3>
+<p>OpenVPN 서버 주소입니다.</p>
+<p><code>server</code> 또는 <code>servers</code> 중 하나는 필수입니다.</p>
+<p><code>servers</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="server_port">server_port</h3>
+<p>OpenVPN 서버 포트입니다.</p>
+<p><code>server</code>를 설정한 경우 필수입니다.</p>
+<h3 id="servers">servers</h3>
+<p>OpenVPN 서버 목록입니다.</p>
+<p>클라이언트는 서버를 순서대로 시도하며, 연결에 실패하면 다음 서버로 넘어갑니다.</p>
+<p><code>server</code> 또는 <code>servers</code> 중 하나는 필수입니다.</p>
+<p><code>server</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="serversserver">servers.server</h3>
+<p><strong>필수</strong></p>
+<p>OpenVPN 서버 주소입니다.</p>
+<h3 id="serversserver_port">servers.server_port</h3>
+<p><strong>필수</strong></p>
+<p>OpenVPN 서버 포트입니다.</p>
+<h3 id="serversnetwork">servers.network</h3>
+<p>이 서버에 사용할 OpenVPN 전송 네트워크로, <code>udp</code> 또는 <code>tcp</code> 중 하나입니다.</p>
+<p>기본적으로 최상위 <code>network</code>가 사용됩니다.</p>
+<h3 id="remote_random">remote_random</h3>
+<p>연결하기 전에 <code>servers</code>의 순서를 무작위로 섞습니다.</p>
+<p>기본적으로 비활성화되어 있습니다.</p>
+<h3 id="network">network</h3>
+<p>기본 OpenVPN 전송 네트워크로, <code>udp</code> 또는 <code>tcp</code> 중 하나입니다.</p>
+<p>기본적으로 <code>udp</code>가 사용됩니다.</p>
+<p>이 값은 <code>server</code>와, 자체 <code>network</code>가 없는 <code>servers</code> 항목에 적용됩니다.</p>
+<h3 id="address">address</h3>
+<p>로컬 IPv4 및 IPv6 터널 접두사입니다.</p>
+<p><code>static_key</code> 모드에서는 주소가 하나 이상 필요합니다. TLS 모드에서는 이 주소들이 선택 사항이며, 서버에서 가져온(pull) 주소로 대체될 수 있습니다.</p>
+<h3 id="peer_address">peer_address</h3>
+<p>IPv4 터널 피어 주소이자 VPN 게이트웨이입니다.</p>
+<p><code>static_key</code> 모드에서 IPv4 <code>address</code>를 구성한 경우 필수입니다.</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>IPv6 터널 피어 주소이자 VPN 게이트웨이입니다.</p>
+<p><code>static_key</code> 모드에서 IPv6 <code>address</code>를 구성한 경우 필수입니다.</p>
+<h3 id="topology">topology</h3>
+<p>터널 토폴로지로, <code>net30</code>, <code>p2p</code>, <code>subnet</code> 중 하나입니다.</p>
+<p>TLS 모드에서 비어 있으면 서버에서 가져온 토폴로지가 사용됩니다.</p>
+<h3 id="username">username</h3>
+<p>OpenVPN 사용자 이름/암호 인증에 사용할 사용자 이름입니다.</p>
+<p>TLS 모드에서만 사용할 수 있습니다.</p>
+<h3 id="password">password</h3>
+<p>OpenVPN 사용자 이름/암호 인증에 사용할 암호입니다.</p>
+<h3 id="auth_retry">auth_retry</h3>
+<p>사용자 이름/암호 인증에 실패한 후의 동작으로, <code>none</code>, <code>nointeract</code>, <code>interact</code> 중 하나입니다.</p>
+<p>기본적으로 <code>none</code>이 사용되며, 영구적인 인증 실패를 최종 실패로 처리합니다.</p>
+<p><code>nointeract</code>와 <code>interact</code>는 인증 재시도를 허용합니다.</p>
+<h3 id="static_challenge">static_challenge</h3>
+<p>인증 응답을 요청할 때 표시할 정적 챌린지 텍스트입니다.</p>
+<h3 id="static_challenge_echo">static_challenge_echo</h3>
+<p>정적 챌린지 응답을 일반 텍스트로 표시합니다.</p>
+<h3 id="static_key">static_key</h3>
+<p>OpenVPN 정적 키 내용입니다.</p>
+<p><code>static_key</code> 모드에서 필수입니다.</p>
+<p><code>static_key_path</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>OpenVPN 정적 키 경로입니다.</p>
+<p><code>static_key</code> 모드에서 <code>static_key</code>가 설정되지 않은 경우 필수입니다.</p>
+<p><code>static_key</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="key_direction">key_direction</h3>
+<p>정적 키 방향으로, <code>server</code> 또는 <code>client</code> 중 하나입니다.</p>
+<p>비어 있으면 키가 양방향으로 사용됩니다. <code>static_key</code> 모드에서만 사용할 수 있습니다.</p>
+<h3 id="tls">tls</h3>
+<p>TLS 모드에서 필수입니다.</p>
+<p>OpenVPN 제어 채널 TLS 구성입니다.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>예상되는 서버 인증서 이름입니다.</p>
+<p>비어 있으면 인증서 이름 검증이 비활성화됩니다.</p>
+<h3 id="tlsserver_name_type">tls.server_name_type</h3>
+<p><code>tls.server_name</code>과 대조할 인증서 필드로, <code>subject</code>, <code>name</code>, <code>name-prefix</code> 중 하나입니다.</p>
+<p><code>tls.server_name</code>을 설정한 경우 기본적으로 <code>name</code>이 사용됩니다.</p>
+<p><code>subject</code>는 인증서 주체(subject) 전체와 일치시키고, <code>name</code>은 일반 이름(common name)과 정확히 일치시키며, <code>name-prefix</code>는 일반 이름 접두사와 일치시킵니다.</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>신뢰할 CA 인증서 내용입니다.</p>
+<p><code>tls.certificate</code>, <code>tls.certificate_path</code>, <code>tls.peer_fingerprint</code> 중 하나는 필수입니다.</p>
+<p><code>tls.certificate_path</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>신뢰할 CA 인증서 경로입니다.</p>
+<p><code>tls.certificate</code>, <code>tls.certificate_path</code>, <code>tls.peer_fingerprint</code> 중 하나는 필수입니다.</p>
+<p><code>tls.certificate</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>클라이언트 인증서 내용입니다.</p>
+<p><code>tls.client_certificate_path</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>클라이언트 인증서 경로입니다.</p>
+<p><code>tls.client_certificate</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>클라이언트 개인 키 내용입니다.</p>
+<p><code>tls.client_key_path</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>클라이언트 개인 키 경로입니다.</p>
+<p><code>tls.client_key</code>와 함께 사용할 수 없습니다.</p>
+<p>클라이언트 인증서와 키는 둘 다 설정하거나 둘 다 비워 두어야 합니다.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>허용할 서버 리프 인증서의 SHA-256 지문입니다.</p>
+<p>각 지문은 구분자 없이 64자의 소문자 16진수여야 합니다.</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>폐기된 서버 인증서를 거부하는 데 사용할 PEM 또는 DER 형식 인증서 폐기 목록의 경로입니다.</p>
+<p>기본적으로 비활성화되어 있습니다.</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>서버 인증서에 요구할 키 용도(Key Usage) 마스크로, OpenVPN <code>remote-cert-ku</code> 형식의 16진수 값으로 작성합니다.</p>
+<p>인증서는 구성된 마스크 중 적어도 하나의 모든 비트를 포함해야 합니다.</p>
+<p>기본적으로 비활성화되어 있습니다.</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>서버 인증서에 요구할 확장 키 용도(Extended Key Usage)입니다.</p>
+<p>OpenSSL 이름, 객체 식별자(OID), 별칭 <code>server</code> 및 <code>client</code>를 사용할 수 있습니다.</p>
+<p>설정하면 이 필드가 기본 <code>tls.remote_certificate_tls</code> 검사를 대체합니다.</p>
+<p>명시적으로 구성한 <code>tls.remote_certificate_tls</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>피어 인증서 용도 검사로, <code>server</code>, <code>client</code>, <code>none</code> 중 하나입니다.</p>
+<p>기본적으로 <code>server</code>가 사용됩니다.</p>
+<p><code>none</code>은 인증서 용도 검사를 비활성화합니다.</p>
+<p><code>tls.remote_certificate_eku</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>인증서 프로필로, <code>insecure</code>, <code>legacy</code>, <code>preferred</code>, <code>suiteb</code> 중 하나입니다.</p>
+<p>기본적으로 <code>legacy</code>가 사용됩니다.</p>
+<p><code>insecure</code>는 업그레이드할 수 없는 피어와의 호환성을 위해 MD5 및 SHA-1로 서명된 인증서 체인과 더 작은 레거시 키를 허용합니다. 피어를 업그레이드할 수 없는 경우에만 사용하십시오. <code>legacy</code>는 SHA-1을 허용하지만 MD5 서명은 거부하며, <code>preferred</code>는 더 강력한 서명과 키를 요구합니다.</p>
+<p><code>suiteb</code>를 선택하면, <code>tls.cipher</code>가 비어 있을 때 TLS 1.2 암호 스위트 목록의 기본값이 Suite B ECDHE-ECDSA AES-GCM 스위트가 되고, <code>tls.groups</code>가 비어 있을 때 TLS 그룹의 기본값이 <code>secp256r1</code> 및 <code>secp384r1</code>이 됩니다.</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>더 이상 사용되지 않는 Netscape 인증서 유형 검사로, <code>server</code> 또는 <code>client</code> 중 하나입니다.</p>
+<p>기본적으로 비활성화되어 있습니다. <code>tls.remote_certificate_tls</code>를 사용하는 것이 좋습니다.</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>최소 TLS 버전으로, <code>1.0</code>, <code>1.1</code>, <code>1.2</code>, <code>1.3</code> 중 하나입니다.</p>
+<p>기본적으로 <code>1.2</code>가 사용됩니다.</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>최대 TLS 버전으로, <code>1.0</code>, <code>1.1</code>, <code>1.2</code>, <code>1.3</code> 중 하나입니다.</p>
+<p>기본적으로 지원되는 최대 버전이 사용됩니다.</p>
+<p>이 값은 <code>tls.version_min</code>보다 낮을 수 없습니다.</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>TLS 1.2 이하에서 허용할, 콜론으로 구분된 OpenSSL 또는 IANA 암호 스위트 이름입니다(예: <code>ECDHE-ECDSA-AES256-GCM-SHA384</code>, <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>). 목록의 순서는 무시됩니다.</p>
+<p>비어 있으면 기본 TLS 암호 스위트가 사용됩니다.</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>콜론으로 구분된 TLS 키 교환 그룹입니다. 목록의 순서는 무시됩니다.</p>
+<p>지원되는 그룹은 <code>X25519</code>, <code>X25519MLKEM768</code>, <code>secp256r1</code>, <code>secp384r1</code>, <code>secp521r1</code>이며, 일반적인 OpenSSL 및 NIST 별칭도 포함됩니다. 이름은 대소문자를 구분하지 않습니다.</p>
+<p>비어 있으면 기본 TLS 그룹이 사용됩니다.</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>OpenVPN 제어 채널 래핑입니다.</p>
+<p>OpenVPN의 <code>tls-auth</code>, <code>tls-crypt</code>, <code>tls-crypt-v2</code>에 해당합니다.</p>
+<p>비어 있으면 비활성화됩니다.</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p>제어 채널 래핑 유형으로, <code>tls_auth</code>, <code>tls_crypt</code>, <code>tls_crypt_v2</code> 중 하나입니다.</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>제어 채널 래핑 키 내용입니다.</p>
+<p><code>tls.control_wrap.key_path</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>제어 채널 래핑 키 경로입니다.</p>
+<p><code>tls.control_wrap.key</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p><code>tls-auth</code> 키 방향으로, <code>server</code> 또는 <code>client</code> 중 하나입니다.</p>
+<p><code>tls.control_wrap.type</code>이 <code>tls_auth</code>인 경우에만 사용할 수 있습니다. 비어 있으면 키가 양방향으로 사용됩니다.</p>
+<h3 id="cipher">cipher</h3>
+<p><code>static_key</code> 모드에서 사용할 데이터 채널 암호화 방식입니다.</p>
+<p>비어 있으면 업스트림 정적 키 모드의 기본값인 <code>BF-CBC</code>가 사용됩니다. 정적 키 모드의 암호화 방식에는 <code>BF-CBC</code>, <code>CAST5-CBC</code>, <code>DES-CBC</code>, <code>DES-EDE-CBC</code>, <code>DES-EDE3-CBC</code>, AES-CBC, ARIA-CBC, Camellia-CBC 계열, <code>SEED-CBC</code>, <code>SM4-CBC</code>, <code>NONE</code>이 있습니다.</p>
+<p><code>static_key</code> 모드에서만 사용할 수 있습니다.</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>허용할 OpenVPN 데이터 채널 암호화 방식입니다.</p>
+<p>TLS 모드에서만 사용할 수 있습니다.</p>
+<p>기본적으로 <code>AES-256-GCM</code>, <code>AES-128-GCM</code>, <code>CHACHA20-POLY1305</code>가 사용됩니다.</p>
+<p>AES-GCM 계열에는 <code>AES-192-GCM</code>이 포함됩니다. 계속 지원되는 암호화 방식에는 AES, ARIA, Camellia, DES, Blowfish, CAST5의 CBC, CFB, OFB 형식과 SEED 및 SM4의 CBC, CFB, OFB 형식, 그리고 <code>NONE</code>이 있습니다. CFB와 OFB는 TLS 모드에서만 사용할 수 있습니다.</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>암호화 방식 협상을 지원하지 않는 피어에 사용할 데이터 채널 암호화 방식입니다.</p>
+<p>기본적으로 비활성화되어 있습니다.</p>
+<p>TLS 모드에서만 사용할 수 있습니다.</p>
+<h3 id="auth">auth</h3>
+<p>OpenVPN 데이터 채널 인증 다이제스트입니다.</p>
+<p>기본적으로 <code>SHA1</code>이 사용됩니다. 비AEAD 데이터 암호화 방식과 <code>tls_auth</code>에만 적용됩니다.</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>터널을 통해 전송되는 TCP 연결의 MSS를 제한(clamp)하는 데 사용할 최대 OpenVPN UDP 패킷 크기입니다.</p>
+<p>비어 있으면 업스트림 OpenVPN 기본값이 사용됩니다. <code>fragment</code>가 구성된 경우 그 값을, 그렇지 않으면 기본 터널 MTU에서는 <code>1492</code>를, 또는 구성된 터널 MTU를 사용합니다.</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>기본 제한을 포함하여 MSS 제한을 비활성화합니다.</p>
+<p><code>mss_fix</code> 및 <code>mss_fix_mode</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>명시적인 <code>mss_fix</code>에 대한 OpenVPN MSS 계산 모드로, <code>mtu</code> 또는 <code>fixed</code> 중 하나입니다.</p>
+<p>비어 있으면 캡슐화를 고려한 일반적인 OpenVPN 계산이 사용됩니다. <code>mtu</code>는 외부 IP 헤더와 UDP/TCP 전송 헤더도 고려합니다. <code>fixed</code>는 <code>mss_fix</code>를 내부 IPv4 패킷 크기로 취급합니다.</p>
+<p><code>mss_fix</code>가 필요합니다.</p>
+<h3 id="fragment">fragment</h3>
+<p>OpenVPN 데이터 채널 단편화에 사용할 최대 OpenVPN UDP 패킷 크기입니다.</p>
+<p><code>0</code>이면 비활성화됩니다. 0이 아닌 값은 <code>68</code> 이상이어야 합니다.</p>
+<p>TCP 전송과 함께 사용할 수 없습니다.</p>
+<h3 id="replay_window">replay_window</h3>
+<p>UDP 데이터 채널 재전송 공격 방지 윈도(replay window) 크기입니다. 기본적으로 <code>64</code>가 사용됩니다. 최댓값은 <code>65536</code>입니다.</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>UDP 데이터 채널 재전송 공격 방지 윈도 기간입니다. 기본적으로 <code>15s</code>가 사용되며 최댓값은 <code>10m</code>입니다.</p>
+<p>값은 초 단위의 정수여야 합니다.</p>
+<h3 id="compression">compression</h3>
+<p>OpenVPN <code>compress</code> 프레이밍 모드로, <code>none</code>, <code>no</code>, <code>lz4</code>, <code>lz4-v2</code>, <code>stub</code>, <code>stub-v2</code>, <code>disabled</code>, <code>off</code> 중 하나입니다.</p>
+<p>기본적으로 비활성화되어 있습니다.</p>
+<h3 id="compression_lzo">compression_lzo</h3>
+<p>OpenVPN <code>comp-lzo</code> 모드로, <code>none</code>, <code>no</code>, <code>yes</code>, <code>adaptive</code>, <code>asym</code>, <code>disabled</code>, <code>off</code> 중 하나입니다.</p>
+<p>기본적으로 비활성화되어 있습니다.</p>
+<h3 id="allow_compression">allow_compression</h3>
+<p>서버가 푸시하는 압축에 대한 정책으로, <code>no</code>, <code>asym</code>, <code>yes</code> 중 하나입니다.</p>
+<p>기본적으로 <code>no</code>가 사용되며, 압축 스텁 프레이밍만 허용합니다. <code>asym</code>은 서버에서 받은 압축 패킷을 허용하지만 송신 패킷은 압축하지 않습니다. <code>yes</code>는 <code>asym</code>의 레거시 별칭입니다.</p>
+<p><code>no</code>로 설정한 경우, <code>compression</code> 또는 <code>compression_lzo</code>로 활성화한 스텁 이외의 압축과 함께 사용할 수 없습니다.</p>
+<h3 id="route_no_pull">route_no_pull</h3>
+<p>서버가 푸시하는 라우트, DNS 및 DHCP 설정, 라우트 메트릭, <code>redirect-gateway</code>, <code>redirect-private</code>, <code>block-ipv6</code>, <code>block-outside-dns</code>를 무시합니다.</p>
+<p>기본적으로 비활성화되어 있습니다.</p>
+<h3 id="pull_filters">pull_filters</h3>
+<p>서버가 푸시하는 옵션에 대한 순서가 있는 필터입니다.</p>
+<p><code>text</code>가 푸시된 전체 옵션의 대소문자를 구분하는 접두사와 일치하는 첫 번째 필터가 적용됩니다. 어떤 필터와도 일치하지 않는 옵션은 허용됩니다.</p>
+<h3 id="pull_filtersaction">pull_filters.action</h3>
+<p><strong>필수</strong></p>
+<p>필터 동작으로, <code>accept</code>, <code>ignore</code>, <code>reject</code> 중 하나입니다.</p>
+<p><code>accept</code>는 옵션을 적용하고, <code>ignore</code>는 옵션을 무시하며, <code>reject</code>는 연결을 종료합니다.</p>
+<h3 id="pull_filterstext">pull_filters.text</h3>
+<p><strong>필수</strong></p>
+<p>푸시된 옵션 이름 및 값과 대조할, 대소문자를 구분하는 접두사입니다.</p>
+<p>예를 들어 <code>route </code>는 푸시된 IPv4 라우트 옵션과 일치하지만 <code>route-gateway</code>와는 일치하지 않습니다.</p>
+<h3 id="routes">routes</h3>
+<p>sing-box 라우팅에서 이 OpenVPN 엔드포인트를 우선 사용할 IPv4 및 IPv6 접두사입니다.</p>
+<p>이 라우트는 서버에서 허용된 라우트에 추가로 사용됩니다.</p>
+<h3 id="route_gateway">route_gateway</h3>
+<p>OpenVPN 엔드포인트를 거치는 라우트의 IPv4 게이트웨이입니다.</p>
+<p>비어 있으면 서버에서 받은 VPN 게이트웨이가 사용됩니다.</p>
+<h3 id="route_metric">route_metric</h3>
+<p>OpenVPN 엔드포인트를 거치는 라우트의 기본 메트릭입니다.</p>
+<p><code>0</code>이면 플랫폼 기본값이 사용됩니다.</p>
+<h3 id="redirect_gateway">redirect_gateway</h3>
+<p>sing-box 라우팅에서 모든 IPv4 대상에 대해 OpenVPN 엔드포인트를 우선 사용합니다.</p>
+<p>기본적으로 비활성화되어 있습니다.</p>
+<h3 id="redirect_gateway_flags">redirect_gateway_flags</h3>
+<p>OpenVPN <code>redirect-gateway</code> 플래그입니다.</p>
+<p><code>!ipv4</code>는 IPv4 우선 사용을 비활성화하고, <code>def1</code>은 이를 두 개의 <code>/1</code> 접두사로 나타내며, <code>ipv6</code>은 업스트림별 IPv6 접두사도 우선 사용합니다. <code>local</code>, <code>autolocal</code>, <code>bypass-dhcp</code>, <code>bypass-dns</code>는 효과가 없습니다. <code>block-local</code>은 지원되지 않습니다.</p>
+<p>기본적으로 비어 있습니다.</p>
+<h3 id="redirect_private">redirect_private</h3>
+<p>기본 라우트 우선 사용을 추가하지 않고 <code>redirect_gateway_flags</code>를 허용합니다.</p>
+<p>기본적으로 비활성화되어 있습니다.</p>
+<h3 id="block_ipv6">block_ipv6</h3>
+<p>IPv6 트래픽을 VPN으로 보내지 않고 로컬에서 거부합니다.</p>
+<p>기본적으로 비활성화되어 있습니다.</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>서버로 패킷을 보내지 않은 상태에서 클라이언트가 데이터 채널 ping을 보내기까지의 간격입니다.</p>
+<p>서버가 푸시한 OpenVPN <code>ping</code> 값이 이 값을 재정의합니다.</p>
+<p>값은 초 단위의 정수여야 합니다.</p>
+<p>기본적으로 비활성화되어 있습니다.</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>패킷을 수신하지 못한 상태가 이 시간 동안 지속되면 클라이언트가 서버에 다시 연결합니다.</p>
+<p>서버가 푸시한 OpenVPN <code>ping-restart</code> 값이 이 값을 재정의합니다.</p>
+<p>값은 초 단위의 정수여야 합니다.</p>
+<p>비어 있으면 pull이 활성화된 UDP 연결에서는 서버가 다른 값을 푸시할 때까지 <code>120s</code>가 사용됩니다. TCP에서는 기본 수신 타임아웃이 사용되지 않습니다.</p>
+<h3 id="ping_restart_disabled">ping_restart_disabled</h3>
+<p>초기 <code>120s</code> UDP pull 타임아웃과 로컬에서 구성한 ping 재시작 타임아웃을 비활성화합니다.</p>
+<p><code>ping_restart</code>와 함께 사용할 수 없습니다.</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>OpenVPN TLS 재협상 간격입니다.</p>
+<p>비어 있으면 OpenVPN 기본값인 <code>1h</code>가 사용됩니다.</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>기본 간격을 포함하여 시간 기반 TLS 재협상을 비활성화합니다.</p>
+<p><code>renegotiate_interval</code>과 함께 사용할 수 없습니다.</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>이 바이트 수만큼 전송한 후 데이터 채널 키를 재협상합니다. <code>0</code>이면 암호화 방식에 따른 OpenVPN 기본값이 사용됩니다.</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>이 패킷 수만큼 전송한 후 데이터 채널 키를 재협상합니다. <code>0</code>이면 암호화 방식에 따른 OpenVPN 기본값이 사용됩니다.</p>
+<h3 id="tls_timeout">tls_timeout</h3>
+<p>TLS 제어 패킷의 초기 재전송 타임아웃입니다. 비어 있으면 OpenVPN 기본값인 <code>2s</code>가 사용됩니다.</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>초기 TLS 핸드셰이크와 각 재협상에 허용되는 최대 시간입니다. 비어 있으면 OpenVPN 기본값인 <code>1m</code>이 사용됩니다.</p>
+<h3 id="explicit_exit_notify">explicit_exit_notify</h3>
+<p>UDP 연결을 닫을 때 보내는 OpenVPN 종료 알림의 횟수입니다.</p>
+<p>알림은 1초 간격으로 전송됩니다. <code>0</code>이면 비활성화됩니다.</p>
+<h3 id="system">system</h3>
+<p>시스템 인터페이스를 사용합니다.</p>
+<p>권한이 필요하며 기존 시스템 인터페이스와 충돌하지 않아야 합니다.</p>
+<p>비활성화하면 sing-box는 내부 네트워크 스택을 사용합니다.</p>
+<h3 id="name">name</h3>
+<p>시스템 인터페이스의 사용자 지정 인터페이스 이름입니다.</p>
+<p>기본적으로 자동 생성된 <code>ovpn</code> 인터페이스 이름이 사용됩니다.</p>
+<h3 id="mtu">mtu</h3>
+<p>OpenVPN 인터페이스 MTU입니다.</p>
+<p>비어 있으면 서버가 푸시한 MTU를 받을 때까지 <code>1500</code>이 사용됩니다.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="sing-box 1.15.0부터"></aside>
+<p>필요할 때 엔드포인트의 연결 해제를 허용합니다.</p>
+<h2 id="udp-nat-필드">UDP NAT 필드</h2>
+<p>자세한 내용은 <a href="/ko/docs/configuration/shared/udp-nat/">UDP NAT 필드</a>를 참조하십시오.</p>
+<h2 id="다이얼-필드">다이얼 필드</h2>
+<p>자세한 내용은 <a href="/ko/docs/configuration/shared/dial/">다이얼 필드</a>를 참조하십시오.</p>
+<h2 id="대화형-인증">대화형 인증</h2>
+<p>sing-box 대시보드 또는 모든 sing-box GUI 클라이언트의 <code>도구</code> &gt; <code>엔드포인트</code>에서 엔드포인트를 인증하고 관리하십시오.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ko","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenVPN 클라이언트","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ko","slug":["configuration","endpoint","openvpn-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ko","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OpenVPN 클라이언트 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ko/docs/configuration/endpoint/openvpn-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

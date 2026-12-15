@@ -1,0 +1,266 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/rule_action","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"te","slug":["configuration","dns","rule_action"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"te","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","te","docs","configuration","dns","rule_action",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"te","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T4e9b,<aside data-type="info" data-title="sing-box 1.14.0 లో మార్పులు">
+<ul>
+<li>⏳ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#evaluate">evaluate</a></li>
+<li>➕ <a href="#respond">respond</a></li>
+<li>➕ <a href="#disable_optimistic_cache">disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">timeout</a></li>
+<li>➕ <a href="#race">race</a></li>
+<li>➕ <a href="#speculative">speculative</a></li>
+<li>➕ <a href="#remove_client_subnet">remove_client_subnet</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 లో మార్పులు">
+<ul>
+<li>➕ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#predefined">predefined</a></li>
+</ul>
+</aside>
+<h3 id="నిర్మాణం">నిర్మాణం</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;&quot;,
+  &quot;race&quot;: false,
+
+  ... // చర్య ఫీల్డ్‌లు
+}
+</code></pre>
+<h4 id="action">action</h4>
+<p>అమలు చేయాల్సిన చర్య. డిఫాల్ట్‌గా <code>route</code> ఉపయోగించబడుతుంది.</p>
+<h4 id="race">race</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 నుండి"></aside>
+<p><code>route</code>, <code>respond</code>, <code>reject</code> మరియు <code>predefined</code> చర్యలతో మాత్రమే అందుబాటులో ఉంటుంది.</p>
+<p><a href="/te/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> అవసరం (లాజికల్ నియమాల కోసం, ఉప-నియమాలలో).
+<code>speculative</code> తో విరుద్ధం.</p>
+<p>డిఫాల్ట్‌గా, నియమాలు జాబితా చేయబడిన క్రమంలో ఒకదాని తర్వాత ఒకటి సరిపోల్చబడతాయి: <code>match_response</code> ఉన్న నియమం
+అది సూచించే ప్రతిస్పందనల కోసం వేచి ఉంటుంది, మరియు అది నిర్ణయించబడే వరకు తదుపరి నియమం ఏదీ సరిపోల్చబడదు.</p>
+<p><code>race</code> ప్రారంభించబడిన నియమం ఈ క్రమాన్ని పట్టుకోదు: అది సూచించే ప్రతిస్పందనలు ఇంకా పెండింగ్‌లో ఉండగానే
+నియమ సరిపోలిక దానిని దాటి కొనసాగుతుంది, కాబట్టి race నియమాల సరిపోలిక సమాంతరంగా నడుస్తుంది — ఒకదానితో ఒకటి
+మరియు వాటి తర్వాత ఉన్న నియమాలతో. ప్రతి race నియమం అది సూచించే ప్రతిస్పందనలు అందుబాటులోకి వచ్చిన వెంటనే నిర్ణయించబడుతుంది,
+మరియు సరిపోలిన మొదటి race నియమం వెంటనే నియమ మూల్యాంకనాన్ని ముగిస్తుంది;
+మిగిలిన ప్రశ్నలు రద్దు చేయబడతాయి.</p>
+<p><code>race</code> లేని నియమాలు ఇప్పటికీ ఖచ్చితంగా జాబితా చేయబడిన క్రమంలోనే అమలులోకి వస్తాయి: ముందున్న race నియమం
+ఇంకా నిర్ణయించబడనప్పుడు, సరిపోలిన ఏ ఇతర నియమం యొక్క చర్య అయినా race నియమాలు ఏవీ
+సరిపోలలేదని తేలే వరకు నిలిపి ఉంచబడుతుంది.</p>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;,  // డిఫాల్ట్
+  &quot;server&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route</code> DNS అభ్యర్థనలను పేర్కొన్న సర్వర్‌కు రూట్ చేసే సాంప్రదాయ నియమ ప్రవర్తనను వారసత్వంగా పొందుతుంది.</p>
+<h4 id="server">server</h4>
+<p><strong>తప్పనిసరి</strong></p>
+<p>లక్ష్య సర్వర్ యొక్క ట్యాగ్.</p>
+<h4 id="speculative">speculative</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 నుండి"></aside>
+<p><code>race</code> తో విరుద్ధం. ముందున్న <code>race</code> నియమం లేకుండా ఎటువంటి ప్రభావం ఉండదు.</p>
+<p>డిఫాల్ట్‌గా, పెండింగ్‌లో ఉన్న race నియమాలతో సమాంతరంగా ఏ ప్రశ్నా పంపబడదు: సరిపోలిన <code>route</code> చర్య
+race నియమాలు ఏవీ సరిపోలలేదని తేలే వరకు దాని ప్రశ్నను నిలిపి ఉంచుతుంది.</p>
+<p><code>speculative</code> ప్రారంభించినప్పుడు, నియమం సరిపోలిన వెంటనే ప్రశ్న పంపబడుతుంది, పెండింగ్‌లో ఉన్న race నియమాలతో
+సమాంతరంగా; race నియమాలు ఏవీ సరిపోలలేదని తేలిన తర్వాత మాత్రమే దాని ప్రతిస్పందన ఉపయోగించబడుతుంది.</p>
+<h4 id="strategy">strategy</h4>
+<aside data-type="error" data-title="sing-box 1.14.0 లో నిలిపివేయబడింది">
+<p><code>strategy</code> sing-box 1.14.0 లో నిలిపివేయబడింది మరియు sing-box 1.16.0 లో తొలగించబడుతుంది.</p>
+</aside>
+<p>ఈ ప్రశ్న కోసం డొమైన్ వ్యూహాన్ని సెట్ చేయండి.</p>
+<p><code>prefer_ipv4</code> <code>prefer_ipv6</code> <code>ipv4_only</code> <code>ipv6_only</code> లో ఒకటి.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>ఈ ప్రశ్నలో కాష్ మరియు కాష్ సేవ్ చేయడాన్ని నిలిపివేయండి.</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 నుండి"></aside>
+<p>ఈ ప్రశ్నలో ఆశావాద DNS కాషింగ్‌ను నిలిపివేయండి.</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>DNS ప్రతిస్పందనలలో TTL ను తిరిగి వ్రాయండి.</p>
+<h4 id="timeout">timeout</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 నుండి"></aside>
+<p>సరిపోలిన ప్రశ్నల కోసం DNS ప్రశ్న timeout ను ఓవర్‌రైడ్ చేయండి.</p>
+<p><code>dns.timeout</code> ను ఓవర్‌రైడ్ చేస్తుంది.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>డిఫాల్ట్‌గా ప్రతి ప్రశ్నకు పేర్కొన్న IP ప్రిఫిక్స్‌తో <code>edns0-subnet</code> OPT అదనపు రికార్డ్‌ను జోడించండి.</p>
+<p>విలువ ప్రిఫిక్స్‌కు బదులుగా IP చిరునామా అయితే, <code>/32</code> లేదా <code>/128</code> స్వయంచాలకంగా జోడించబడుతుంది.</p>
+<p><code>dns.client_subnet</code> ను ఓవర్‌రైడ్ చేస్తుంది.</p>
+<h4 id="remove_client_subnet">remove_client_subnet</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 నుండి"></aside>
+<p>ప్రశ్న నుండి <code>edns0-subnet</code> OPT అదనపు రికార్డ్‌ను తొలగించండి, మరియు <code>dns.client_subnet</code> ను అణచివేయండి.</p>
+<p><code>client_subnet</code> తో విరుద్ధం.</p>
+<h3 id="evaluate">evaluate</h3>
+<aside data-type="info" data-title="sing-box 1.14.0 నుండి"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;evaluate&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;tag&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>evaluate</code> పేర్కొన్న సర్వర్‌కు DNS ప్రశ్నను పంపి, మూల్యాంకనం చేసిన ప్రతిస్పందనను సేవ్ చేస్తుంది; తదుపరి నియమాలు
+<a href="/te/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> మరియు ప్రతిస్పందన ఫీల్డ్‌లను ఉపయోగించి దానితో సరిపోల్చవచ్చు.
+<code>route</code> వలె కాకుండా, ఇది నియమ మూల్యాంకనాన్ని <strong>ముగించదు</strong>.</p>
+<p>అగ్ర-స్థాయి DNS నియమాలలో మాత్రమే అనుమతించబడుతుంది (లాజికల్ ఉప-నియమాల లోపల కాదు).
+<a href="/te/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> లేదా ప్రతిస్పందన సరిపోలిక ఫీల్డ్‌లను ఉపయోగించే నియమాలకు
+<code>evaluate</code> చర్యతో కూడిన ముందున్న అగ్ర-స్థాయి నియమం అవసరం.</p>
+<h4 id="server-1">server</h4>
+<p><strong>తప్పనిసరి</strong></p>
+<p>లక్ష్య సర్వర్ యొక్క ట్యాగ్.</p>
+<h4 id="tag">tag</h4>
+<p>మూల్యాంకనం చేసిన ప్రతిస్పందన యొక్క ట్యాగ్.</p>
+<p>ట్యాగ్ ఉన్న ప్రతిస్పందన ఆ ట్యాగ్‌తో <a href="/te/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> ద్వారా మాత్రమే సూచించబడుతుంది;
+<code>match_response: true</code> అనేది <code>tag</code> లేని తాజా <code>evaluate</code> చర్య యొక్క ప్రతిస్పందనను సూచిస్తుంది.</p>
+<h4 id="speculative-1">speculative</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 నుండి"></aside>
+<p>ముందున్న <code>race</code> నియమం లేకుండా ఎటువంటి ప్రభావం ఉండదు.</p>
+<p>డిఫాల్ట్‌గా, పెండింగ్‌లో ఉన్న race నియమాలతో సమాంతరంగా ఏ ప్రశ్నా పంపబడదు: సరిపోలిన <code>evaluate</code> చర్య
+race నియమాలు ఏవీ సరిపోలలేదని తేలే వరకు దాని ప్రశ్నను నిలిపి ఉంచుతుంది, మరియు నియమ సరిపోలిక అక్కడే ఆగుతుంది.</p>
+<p><code>speculative</code> ప్రారంభించినప్పుడు, నియమం సరిపోలిన వెంటనే ప్రశ్న పంపబడుతుంది, పెండింగ్‌లో ఉన్న race నియమాలతో
+సమాంతరంగా, మరియు నియమ సరిపోలిక వాటి కోసం వేచి ఉండకుండా కొనసాగుతుంది.</p>
+<h4 id="disable_cache-1">disable_cache</h4>
+<p>ఈ ప్రశ్నలో కాష్ మరియు కాష్ సేవ్ చేయడాన్ని నిలిపివేయండి.</p>
+<h4 id="disable_optimistic_cache-1">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 నుండి"></aside>
+<p>ఈ ప్రశ్నలో ఆశావాద DNS కాషింగ్‌ను నిలిపివేయండి.</p>
+<h4 id="rewrite_ttl-1">rewrite_ttl</h4>
+<p>DNS ప్రతిస్పందనలలో TTL ను తిరిగి వ్రాయండి.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 నుండి"></aside>
+<p>సరిపోలిన ప్రశ్నల కోసం DNS ప్రశ్న timeout ను ఓవర్‌రైడ్ చేయండి.</p>
+<p><code>dns.timeout</code> ను ఓవర్‌రైడ్ చేస్తుంది.</p>
+<h4 id="client_subnet-1">client_subnet</h4>
+<p>డిఫాల్ట్‌గా ప్రతి ప్రశ్నకు పేర్కొన్న IP ప్రిఫిక్స్‌తో <code>edns0-subnet</code> OPT అదనపు రికార్డ్‌ను జోడించండి.</p>
+<p>విలువ ప్రిఫిక్స్‌కు బదులుగా IP చిరునామా అయితే, <code>/32</code> లేదా <code>/128</code> స్వయంచాలకంగా జోడించబడుతుంది.</p>
+<p><code>dns.client_subnet</code> ను ఓవర్‌రైడ్ చేస్తుంది.</p>
+<h4 id="remove_client_subnet-1">remove_client_subnet</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 నుండి"></aside>
+<p>ప్రశ్న నుండి <code>edns0-subnet</code> OPT అదనపు రికార్డ్‌ను తొలగించండి, మరియు <code>dns.client_subnet</code> ను అణచివేయండి.</p>
+<p><code>client_subnet</code> తో విరుద్ధం.</p>
+<h3 id="respond">respond</h3>
+<aside data-type="info" data-title="sing-box 1.14.0 నుండి"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;respond&quot;
+}
+</code></pre>
+<p><code>respond</code> నియమ మూల్యాంకనాన్ని ముగించి, ముందున్న <a href="/te/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> చర్య నుండి మూల్యాంకనం చేసిన ప్రతిస్పందనను తిరిగి ఇస్తుంది.</p>
+<p>ముందున్న అగ్ర-స్థాయి <code>evaluate</code> నియమం తర్వాత మాత్రమే అనుమతించబడుతుంది. రన్‌టైమ్‌లో మూల్యాంకనం చేసిన ప్రతిస్పందన లేకుండా ఈ చర్యను చేరుకుంటే, అభ్యర్థన తదుపరి నియమాలకు వెళ్లకుండా లోపంతో విఫలమవుతుంది.</p>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route-options</code> రూటింగ్ కోసం ఎంపికలను సెట్ చేస్తుంది.</p>
+<h3 id="reject">reject</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;&quot;,
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code> DNS అభ్యర్థనలను తిరస్కరిస్తుంది.</p>
+<h4 id="method">method</h4>
+<ul>
+<li><code>default</code>: REFUSED తో ప్రత్యుత్తరం ఇవ్వండి.</li>
+<li><code>drop</code>: అభ్యర్థనను వదిలివేయండి.</li>
+</ul>
+<p>డిఫాల్ట్‌గా <code>default</code> ఉపయోగించబడుతుంది.</p>
+<h4 id="no_drop">no_drop</h4>
+<p>ప్రారంభించకపోతే, 30s లో 50 సార్లు ట్రిగ్గర్ అయిన తర్వాత <code>method</code> తాత్కాలికంగా <code>drop</code> కు ఓవర్‌రైట్ చేయబడుతుంది.</p>
+<p><code>method</code> drop కు సెట్ చేసినప్పుడు అందుబాటులో ఉండదు.</p>
+<h3 id="predefined">predefined</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;predefined&quot;,
+  &quot;rcode&quot;: &quot;&quot;,
+  &quot;answer&quot;: [],
+  &quot;ns&quot;: [],
+  &quot;extra&quot;: []
+}
+</code></pre>
+<p><code>predefined</code> ముందే నిర్వచించిన DNS రికార్డులతో ప్రతిస్పందిస్తుంది.</p>
+<h4 id="rcode">rcode</h4>
+<p>ప్రతిస్పందన కోడ్.</p>
+<table>
+<thead>
+<tr><th>విలువ</th><th>పాత rcode సర్వర్‌లో విలువ</th><th>వివరణ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>NOERROR</code></td><td><code>success</code></td><td>సరే</td></tr>
+<tr><td><code>FORMERR</code></td><td><code>format_error</code></td><td>చెడు అభ్యర్థన</td></tr>
+<tr><td><code>SERVFAIL</code></td><td><code>server_failure</code></td><td>సర్వర్ వైఫల్యం</td></tr>
+<tr><td><code>NXDOMAIN</code></td><td><code>name_error</code></td><td>కనుగొనబడలేదు</td></tr>
+<tr><td><code>NOTIMP</code></td><td><code>not_implemented</code></td><td>అమలు చేయబడలేదు</td></tr>
+<tr><td><code>REFUSED</code></td><td><code>refused</code></td><td>తిరస్కరించబడింది</td></tr>
+</tbody>
+</table>
+<p>డిఫాల్ట్‌గా <code>NOERROR</code> ఉపయోగించబడుతుంది.</p>
+<h4 id="answer">answer</h4>
+<p>సమాధానాలుగా పంపాల్సిన టెక్స్ట్ DNS రికార్డుల జాబితా.</p>
+<p>ఉదాహరణలు:</p>
+<table>
+<thead>
+<tr><th>రికార్డ్ రకం</th><th>ఉదాహరణ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>A</code></td><td><code>localhost. IN A 127.0.0.1</code></td></tr>
+<tr><td><code>AAAA</code></td><td><code>localhost. IN AAAA ::1</code></td></tr>
+<tr><td><code>TXT</code></td><td><code>localhost. IN TXT \&quot;Hello\&quot;</code></td></tr>
+</tbody>
+</table>
+<h4 id="ns">ns</h4>
+<p>నేమ్ సర్వర్‌లుగా పంపాల్సిన టెక్స్ట్ DNS రికార్డుల జాబితా.</p>
+<h4 id="extra">extra</h4>
+<p>అదనపు రికార్డులుగా పంపాల్సిన టెక్స్ట్ DNS రికార్డుల జాబితా.</p>
+14:["$","$L23",null,{"lang":"te","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"DNS నియమ చర్య","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"DNS నియమ చర్య · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/te/docs/configuration/dns/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

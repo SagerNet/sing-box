@@ -1,0 +1,262 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/rule-set/headless-rule","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"zh-HK","slug":["configuration","rule-set","headless-rule"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"zh-HK","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","zh-HK","docs","configuration","rule-set","headless-rule",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"zh-HK","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T1fa7,<aside data-type="info" data-title="sing-box 1.14.0 中的更改">
+<ul>
+<li>➕ <a href="#package_name_regex">package_name_regex</a></li>
+<li>⚠️ <a href="#query_type">query_type</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0 中的更改">
+<ul>
+<li>➕ <a href="#network_interface_address">network_interface_address</a></li>
+<li>➕ <a href="#default_interface_address">default_interface_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0 中的更改">
+<ul>
+<li>➕ <a href="#network_type">network_type</a></li>
+<li>➕ <a href="#network_is_expensive">network_is_expensive</a></li>
+<li>➕ <a href="#network_is_constrained">network_is_constrained</a></li>
+</ul>
+</aside>
+<h3 id="結構">結構</h3>
+<pre><code class="language-json">{
+  &quot;rules&quot;: [
+    {
+      &quot;query_type&quot;: [
+        &quot;A&quot;,
+        &quot;HTTPS&quot;,
+        32768
+      ],
+      &quot;network&quot;: [
+        &quot;tcp&quot;
+      ],
+      &quot;domain&quot;: [
+        &quot;test.com&quot;
+      ],
+      &quot;domain_suffix&quot;: [
+        &quot;.cn&quot;
+      ],
+      &quot;domain_keyword&quot;: [
+        &quot;test&quot;
+      ],
+      &quot;domain_regex&quot;: [
+        &quot;^stun\\..+&quot;
+      ],
+      &quot;source_ip_cidr&quot;: [
+        &quot;10.0.0.0/24&quot;,
+        &quot;192.168.0.1&quot;
+      ],
+      &quot;ip_cidr&quot;: [
+        &quot;10.0.0.0/24&quot;,
+        &quot;192.168.0.1&quot;
+      ],
+      &quot;source_port&quot;: [
+        12345
+      ],
+      &quot;source_port_range&quot;: [
+        &quot;1000:2000&quot;,
+        &quot;:3000&quot;,
+        &quot;4000:&quot;
+      ],
+      &quot;port&quot;: [
+        80,
+        443
+      ],
+      &quot;port_range&quot;: [
+        &quot;1000:2000&quot;,
+        &quot;:3000&quot;,
+        &quot;4000:&quot;
+      ],
+      &quot;process_name&quot;: [
+        &quot;curl&quot;
+      ],
+      &quot;process_path&quot;: [
+        &quot;/usr/bin/curl&quot;
+      ],
+      &quot;process_path_regex&quot;: [
+        &quot;^/usr/bin/.+&quot;
+      ],
+      &quot;package_name&quot;: [
+        &quot;com.termux&quot;
+      ],
+      &quot;package_name_regex&quot;: [
+        &quot;^com\\.termux.*&quot;
+      ],
+      &quot;network_type&quot;: [
+        &quot;wifi&quot;
+      ],
+      &quot;network_is_expensive&quot;: false,
+      &quot;network_is_constrained&quot;: false,
+      &quot;network_interface_address&quot;: {
+        &quot;wifi&quot;: [
+          &quot;2000::/3&quot;
+        ]
+      },
+      &quot;default_interface_address&quot;: [
+        &quot;2000::/3&quot;
+      ],
+      &quot;wifi_ssid&quot;: [
+        &quot;My WIFI&quot;
+      ],
+      &quot;wifi_bssid&quot;: [
+        &quot;00:00:00:00:00:00&quot;
+      ],
+      &quot;invert&quot;: false
+    },
+    {
+      &quot;type&quot;: &quot;logical&quot;,
+      &quot;mode&quot;: &quot;and&quot;,
+      &quot;rules&quot;: [],
+      &quot;invert&quot;: false
+    }
+  ]
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>當內容只有一項時，可以省略 JSON 陣列 [] 標記。</p>
+</aside>
+<h3 id="預設欄位">預設欄位</h3>
+<aside data-type="info" data-title="">
+<p>預設規則使用以下匹配邏輯：<br />
+(<code>domain</code> || <code>domain_suffix</code> || <code>domain_keyword</code> || <code>domain_regex</code> || <code>ip_cidr</code>) &amp;&amp;<br />
+(<code>port</code> || <code>port_range</code>) &amp;&amp;<br />
+<code>source_ip_cidr</code> &amp;&amp;<br />
+(<code>source_port</code> || <code>source_port_range</code>) &amp;&amp;<br />
+<code>其他欄位</code></p>
+</aside>
+<h4 id="query_type">query_type</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 中的更改">
+<p>當 DNS 規則引用此規則集時，如 DNS 規則是在不指定特定 DNS 伺服器的內部域名解析中被匹配，此欄位現在同樣適用。請參閱<a href="/zh-HK/docs/migration/#dns-%E8%A6%8F%E5%89%87%E4%B8%AD%E7%9A%84-ip_version-%E5%92%8C-query_type-%E8%A1%8C%E7%82%BA%E6%9B%B4%E6%94%B9">遷移指南</a>。</p>
+<p>當 DNS 規則引用包含此欄位的規則集時，該 DNS 規則無法在同一 DNS 設定中與 DNS 規則中的舊版地址篩選欄位、舊版 <code>strategy</code> DNS 規則動作選項，以及舊版 <code>rule_set_ip_cidr_accept_empty</code> DNS 規則項目並用。</p>
+</aside>
+<p>DNS 查詢類型。值可以是整數或類型名稱字串。</p>
+<h4 id="network">network</h4>
+<p><code>tcp</code> 或 <code>udp</code>。</p>
+<h4 id="domain">domain</h4>
+<p>匹配完整域名。</p>
+<h4 id="domain_suffix">domain_suffix</h4>
+<p>匹配域名後綴。</p>
+<h4 id="domain_keyword">domain_keyword</h4>
+<p>以關鍵字匹配域名。</p>
+<h4 id="domain_regex">domain_regex</h4>
+<p>以正規表達式匹配域名。</p>
+<h4 id="source_ip_cidr">source_ip_cidr</h4>
+<p>匹配來源 IP CIDR。</p>
+<h4 id="ip_cidr">ip_cidr</h4>
+<aside data-type="info" data-title="">
+<p>在路由/DNS 規則中啟用 <code>rule_set_ipcidr_match_source</code> 時，<code>ip_cidr</code> 為 <code>source_ip_cidr</code> 的別名。</p>
+</aside>
+<p>匹配 IP CIDR。</p>
+<h4 id="source_port">source_port</h4>
+<p>匹配來源埠。</p>
+<h4 id="source_port_range">source_port_range</h4>
+<p>匹配來源埠範圍。</p>
+<h4 id="port">port</h4>
+<p>匹配埠。</p>
+<h4 id="port_range">port_range</h4>
+<p>匹配埠範圍。</p>
+<h4 id="process_name">process_name</h4>
+<aside data-type="info" data-title="">
+<p>只支援 Linux、Windows 與 macOS。</p>
+</aside>
+<p>匹配程序名稱。</p>
+<h4 id="process_path">process_path</h4>
+<aside data-type="info" data-title="">
+<p>只支援 Linux、Windows 與 macOS。</p>
+</aside>
+<p>匹配程序路徑。</p>
+<h4 id="process_path_regex">process_path_regex</h4>
+<aside data-type="info" data-title="">
+<p>只支援 Linux、Windows 與 macOS。</p>
+</aside>
+<p>以正規表達式匹配程序路徑。</p>
+<h4 id="package_name">package_name</h4>
+<p>匹配 Android 套件名稱。</p>
+<h4 id="package_name_regex">package_name_regex</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>以正規表達式匹配 Android 套件名稱。</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p>只支援 Android 與 Apple 平台上的圖形用戶端。</p>
+</aside>
+<p>匹配網絡類型。</p>
+<p>可用值：<code>wifi</code>、<code>cellular</code>、<code>ethernet</code> 與 <code>other</code>。</p>
+<h4 id="network_is_expensive">network_is_expensive</h4>
+<aside data-type="info" data-title="">
+<p>只支援 Android 與 Apple 平台上的圖形用戶端。</p>
+</aside>
+<p>當網絡被視為按用量收費（Android）或被視為高成本，例如流動數據或個人熱點（Apple 平台）時匹配。</p>
+<h4 id="network_is_constrained">network_is_constrained</h4>
+<aside data-type="info" data-title="">
+<p>只支援 Apple 平台上的圖形用戶端。</p>
+</aside>
+<p>當網絡處於低數據模式時匹配。</p>
+<h4 id="network_interface_address">network_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>只支援 Android 與 Apple 平台上的圖形用戶端。</p>
+</aside>
+<p>匹配網絡介面（可用值與 <code>network_type</code> 相同）的地址。</p>
+<h4 id="default_interface_address">default_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>只支援 Linux、Windows 與 macOS。</p>
+</aside>
+<p>匹配預設介面的地址。</p>
+<h4 id="wifi_ssid">wifi_ssid</h4>
+<aside data-type="info" data-title="">
+<p>只支援 Android 與 Apple 平台上的圖形用戶端。</p>
+</aside>
+<p>匹配 Wi-Fi SSID。</p>
+<h4 id="wifi_bssid">wifi_bssid</h4>
+<aside data-type="info" data-title="">
+<p>只支援 Android 與 Apple 平台上的圖形用戶端。</p>
+</aside>
+<p>匹配 Wi-Fi BSSID。</p>
+<h4 id="invert">invert</h4>
+<p>反轉匹配結果。</p>
+<h3 id="邏輯欄位">邏輯欄位</h3>
+<h4 id="type">type</h4>
+<p><code>logical</code></p>
+<h4 id="mode">mode</h4>
+<p><strong>必填</strong></p>
+<p><code>and</code> 或 <code>or</code></p>
+<h4 id="rules">rules</h4>
+<p><strong>必填</strong></p>
+<p>包含的規則。</p>
+14:["$","$L23",null,{"lang":"zh-HK","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"無頭規則","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"無頭規則 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-HK/docs/configuration/rule-set/headless-rule/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

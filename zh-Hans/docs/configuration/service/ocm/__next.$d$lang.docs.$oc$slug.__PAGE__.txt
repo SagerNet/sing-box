@@ -1,0 +1,182 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T13a2,<aside data-type="error" data-title="已在 sing-box 1.14.10 移除">
+<p>OCM 服务已在 sing-box 1.14.10 中被移除。此类用法已无价值，应使用 ADE，且该服务已长期无法正常工作并存在风险。</p>
+</aside>
+<p>OCM（OpenAI Codex 多路复用器）服务是一个多路复用服务，允许您通过自定义令牌远程访问本地的 OpenAI Codex 订阅。</p>
+<p>它在本地机器上处理与 OpenAI API 的 OAuth 身份验证，同时允许远程客户端使用自定义令牌进行身份验证。</p>
+<h3 id="结构">结构</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ocm&quot;,
+
+  ... // 监听字段
+
+  &quot;credential_path&quot;: &quot;&quot;,
+  &quot;usages_path&quot;: &quot;&quot;,
+  &quot;users&quot;: [],
+  &quot;headers&quot;: {},
+  &quot;detour&quot;: &quot;&quot;,
+  &quot;tls&quot;: {}
+}
+</code></pre>
+<h3 id="监听字段">监听字段</h3>
+<p>参阅 <a href="/zh-Hans/docs/configuration/shared/listen/">监听字段</a> 了解详情。</p>
+<h3 id="字段">字段</h3>
+<h4 id="credential_path">credential_path</h4>
+<p>OpenAI OAuth 凭据文件的路径。</p>
+<p>如果未指定，默认值为：</p>
+<ul>
+<li>如果设置了 <code>CODEX_HOME</code> 环境变量，则使用 <code>$CODEX_HOME/auth.json</code></li>
+<li>否则使用 <code>~/.codex/auth.json</code></li>
+</ul>
+<p>刷新的令牌会自动写回相同位置。</p>
+<h4 id="usages_path">usages_path</h4>
+<p>用于存储聚合 API 使用统计信息的文件路径。</p>
+<p>如果未指定，使用跟踪将被禁用。</p>
+<p>启用后，服务会跟踪并保存全面的统计信息，包括：</p>
+<ul>
+<li>请求计数</li>
+<li>令牌使用量（输入、输出、缓存）</li>
+<li>基于 OpenAI API 定价计算的美元成本</li>
+</ul>
+<p>统计信息按模型以及可选的用户（启用身份验证时）进行组织。</p>
+<p>统计文件每分钟自动保存一次，并在服务关闭时保存。</p>
+<h4 id="users">users</h4>
+<p>用于令牌身份验证的授权用户列表。</p>
+<p>如果为空，则不需要身份验证。</p>
+<p>对象格式：</p>
+<pre><code class="language-json">{
+  &quot;name&quot;: &quot;&quot;,
+  &quot;token&quot;: &quot;&quot;
+}
+</code></pre>
+<p>对象字段：</p>
+<ul>
+<li><code>name</code>：用于跟踪的用户名标识符。</li>
+<li><code>token</code>：用于身份验证的 Bearer 令牌。客户端通过设置 <code>Authorization: Bearer &lt;token&gt;</code> 头进行身份验证。</li>
+</ul>
+<h4 id="headers">headers</h4>
+<p>发送到 OpenAI API 的自定义 HTTP 头。</p>
+<p>这些头会覆盖同名的现有头。</p>
+<h4 id="detour">detour</h4>
+<p>用于连接 OpenAI API 的出站标签。</p>
+<h4 id="tls">tls</h4>
+<p>TLS 配置，参阅 <a href="/zh-Hans/docs/configuration/shared/tls/#%E5%85%A5%E7%AB%99">TLS</a>。</p>
+<h3 id="示例">示例</h3>
+<h4 id="服务端">服务端</h4>
+<pre><code class="language-json">{
+  &quot;services&quot;: [
+    {
+      &quot;type&quot;: &quot;ocm&quot;,
+      &quot;listen&quot;: &quot;127.0.0.1&quot;,
+      &quot;listen_port&quot;: 8080
+    }
+  ]
+}
+</code></pre>
+<h4 id="客户端">客户端</h4>
+<p>在 <code>~/.codex/config.toml</code> 中添加：</p>
+<pre><code class="language-toml"># profile = &quot;ocm&quot;                # 设为默认配置
+
+
+[model_providers.ocm]
+name = &quot;OCM Proxy&quot;
+base_url = &quot;http://127.0.0.1:8080/v1&quot;
+supports_websockets = true
+
+[profiles.ocm]
+model_provider = &quot;ocm&quot;
+# model = &quot;gpt-5.4&quot;              # 如果最新模型尚未公开发布
+# model_reasoning_effort = &quot;xhigh&quot;
+</code></pre>
+<p>然后运行：</p>
+<pre><code class="language-bash">codex --profile ocm
+</code></pre>
+<h3 id="带身份验证的示例">带身份验证的示例</h3>
+<h4 id="服务端-1">服务端</h4>
+<pre><code class="language-json">{
+  &quot;services&quot;: [
+    {
+      &quot;type&quot;: &quot;ocm&quot;,
+      &quot;listen&quot;: &quot;0.0.0.0&quot;,
+      &quot;listen_port&quot;: 8080,
+      &quot;usages_path&quot;: &quot;./codex-usages.json&quot;,
+      &quot;users&quot;: [
+        {
+          &quot;name&quot;: &quot;alice&quot;,
+          &quot;token&quot;: &quot;sk-ocm-hello-world&quot;
+        },
+        {
+          &quot;name&quot;: &quot;bob&quot;,
+          &quot;token&quot;: &quot;sk-ocm-hello-bob&quot;
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+<h4 id="客户端-1">客户端</h4>
+<p>在 <code>~/.codex/config.toml</code> 中添加：</p>
+<pre><code class="language-toml"># profile = &quot;ocm&quot;                # 设为默认配置
+
+[model_providers.ocm]
+name = &quot;OCM Proxy&quot;
+base_url = &quot;http://127.0.0.1:8080/v1&quot;
+supports_websockets = true
+experimental_bearer_token = &quot;sk-ocm-hello-world&quot;
+
+[profiles.ocm]
+model_provider = &quot;ocm&quot;
+# model = &quot;gpt-5.4&quot;              # 如果最新模型尚未公开发布
+# model_reasoning_effort = &quot;xhigh&quot;
+</code></pre>
+<p>然后运行：</p>
+<pre><code class="language-bash">codex --profile ocm
+</code></pre>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"zh-Hans","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OCM","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/service/ocm","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"zh-Hans","slug":["configuration","service","ocm"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"zh-Hans","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"zh-Hans","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OCM · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-Hans/docs/configuration/service/ocm/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,146 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/rule-set","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"bn","slug":["configuration","rule-set"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"bn","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","bn","docs","configuration","rule-set",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"bn","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T1ae5,<aside data-type="info" data-title="sing-box 1.14.0-এ পরিবর্তন">
+<ul>
+<li>➕ <a href="#http_client">http_client</a></li>
+<li>⏳ <a href="#download_detour">download_detour</a></li>
+<li>⚠️ <a href="#tag">tag</a></li>
+<li>➕ <a href="#initial_path">initial_path</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.10.0-এ পরিবর্তন">
+<p>➕ <code>type: inline</code></p>
+</aside>
+<h3 id="structure">গঠন</h3>
+<section>
+<section data-tab="ইনলাইন">
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;inline&quot;, // ঐচ্ছিক
+  &quot;tag&quot;: &quot;&quot;,
+  &quot;rules&quot;: []
+}
+</code></pre>
+</section>
+<section data-tab="লোকাল ফাইল">
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;local&quot;,
+  &quot;tag&quot;: &quot;&quot;, // অথবা []
+  &quot;format&quot;: &quot;source&quot;, // অথবা binary
+  &quot;path&quot;: &quot;&quot;
+}
+</code></pre>
+</section>
+<section data-tab="রিমোট ফাইল">
+<aside data-type="info" data-title="">
+<p><code>experimental.cache_file.enabled</code> চালু থাকলে রিমোট রুল সেট ক্যাশ করা হবে।</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;remote&quot;,
+  &quot;tag&quot;: &quot;&quot;, // অথবা []
+  &quot;format&quot;: &quot;source&quot;, // অথবা binary
+  &quot;url&quot;: &quot;&quot;,
+  &quot;initial_path&quot;: &quot;&quot;,
+  &quot;http_client&quot;: &quot;&quot;, // অথবা {}
+  &quot;update_interval&quot;: &quot;&quot;,
+
+  // অপ্রচলিত
+
+  &quot;download_detour&quot;: &quot;&quot;
+}
+</code></pre>
+</section>
+</section>
+<h3 id="fields">ফিল্ড</h3>
+<h4 id="type">type</h4>
+<p><strong>আবশ্যক</strong></p>
+<p>রুল সেটের ধরন, <code>local</code> বা <code>remote</code>।</p>
+<h4 id="tag">tag</h4>
+<p><strong>আবশ্যক</strong></p>
+<p>রুল সেটের ট্যাগ।</p>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে">
+<p>একই সাথে অন্যান্য অপশন শেয়ার করে একাধিক রুল সেট নির্ধারণ করতে <code>tag</code>-এ ট্যাগের তালিকাও দেওয়া যায়।</p>
+<p><code>path</code>, <code>url</code> বা <code>initial_path</code>-এ থাকা <code>{tag}</code> প্লেসহোল্ডার প্রতিটি ট্যাগ দিয়ে প্রতিস্থাপিত হয়
+এবং একাধিক ট্যাগ সেট করলে এটি আবশ্যক।</p>
+<p>একাধিক ট্যাগ <code>type: inline</code>-এর সাথে সাংঘর্ষিক।</p>
+</aside>
+<h3 id="inline-fields">ইনলাইন ফিল্ড</h3>
+<h4 id="rules">rules</h4>
+<p><strong>আবশ্যক</strong></p>
+<p><a href="/bn/docs/configuration/rule-set/headless-rule/">হেডলেস রুল</a>-এর তালিকা।</p>
+<h3 id="local-or-remote-fields">লোকাল বা রিমোট ফিল্ড</h3>
+<h4 id="format">format</h4>
+<p><strong>আবশ্যক</strong></p>
+<p>রুল সেট ফাইলের ফরম্যাট, <code>source</code> বা <code>binary</code>।</p>
+<p><code>path</code> বা <code>url</code>-এ <code>json</code> বা <code>srs</code> এক্সটেনশন ব্যবহার করলে এটি ঐচ্ছিক।</p>
+<h3 id="local-fields">লোকাল ফিল্ড</h3>
+<h4 id="path">path</h4>
+<p><strong>আবশ্যক</strong></p>
+<aside data-type="info" data-title="">
+<p>ফাইল পরিবর্তিত হলে এটি স্বয়ংক্রিয়ভাবে রিলোড হয়।</p>
+</aside>
+<p>রুল সেটের ফাইল পাথ।</p>
+<h3 id="remote-fields">রিমোট ফিল্ড</h3>
+<h4 id="url">url</h4>
+<p><strong>আবশ্যক</strong></p>
+<p>রুল সেটের ডাউনলোড URL।</p>
+<h4 id="initial_path">initial_path</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p>প্রাথমিক রুল সেট বিষয়বস্তুর ফাইল পাথ।</p>
+<p>ক্যাশ করা কোনো রুল সেট উপলব্ধ না থাকলে শুরু হওয়ার সময় এটি ব্যবহৃত হয়।</p>
+<h4 id="http_client">http_client</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p>রুল সেট ডাউনলোড করার জন্য HTTP ক্লায়েন্ট।</p>
+<p>বিস্তারিত জানতে <a href="/bn/docs/configuration/shared/http-client/">HTTP ক্লায়েন্ট ফিল্ড</a> দেখুন।</p>
+<p>খালি থাকলে ডিফল্ট HTTP ক্লায়েন্ট ব্যবহৃত হয়: যা
+<a href="/bn/docs/configuration/route/#default_http_client"><code>default_http_client</code></a> দ্বারা নির্ধারিত, অথবা <code>default_http_client</code> খালি থাকলে
+প্রথম টপ-লেভেল <code>http_clients</code> এন্ট্রি।</p>
+<aside data-type="error" data-title="sing-box 1.14.0-এ পরোক্ষ ডিফল্ট অপ্রচলিত">
+<p><code>http_clients</code> বা <code>default_http_client</code> কোনোটিই কনফিগার না থাকলে, ডিফল্ট আউটবাউন্ডের মাধ্যমে সংযোগকারী
+একটি পরোক্ষ HTTP ক্লায়েন্ট ব্যবহৃত হয়। এই পরোক্ষ ডিফল্টটি sing-box 1.14.0-এ অপ্রচলিত এবং
+sing-box 1.16.0-এ সরানো হবে; এর পরিবর্তে <code>http_clients</code> নির্ধারণ করুন।</p>
+</aside>
+<h4 id="update_interval">update_interval</h4>
+<p>রুল সেট আপডেটের বিরতি।</p>
+<p>খালি থাকলে <code>1d</code> ব্যবহার করা হবে।</p>
+<h4 id="download_detour">download_detour</h4>
+<aside data-type="error" data-title="sing-box 1.14.0-এ অপ্রচলিত">
+<p><code>download_detour</code> sing-box 1.14.0-এ অপ্রচলিত এবং sing-box 1.16.0-এ সরানো হবে, এর পরিবর্তে <code>http_client</code> ব্যবহার করুন।</p>
+</aside>
+<p>রুল সেট ডাউনলোড করার জন্য আউটবাউন্ডের ট্যাগ।</p>
+14:["$","$L23",null,{"lang":"bn","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"রুল সেট","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"রুল সেট · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/bn/docs/configuration/rule-set/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

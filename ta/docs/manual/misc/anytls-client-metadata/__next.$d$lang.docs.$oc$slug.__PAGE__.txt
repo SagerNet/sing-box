@@ -1,0 +1,64 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2215,<p>AnyTLS நெறிமுறையில் ஒரு வடிவமைப்பு குறைபாடு உள்ளது: அதன் அமைப்புகள் ஃப்ரேம் கிளையன்ட் தனது மென்பொருள் பெயரையும் பதிப்பையும் சர்வருக்கு அனுப்ப வேண்டும் எனக் கோருகிறது, மேலும் கிளையன்ட்கள் இந்தத் தகவலை மறைக்கக் கூடாது என நெறிமுறை விவரக்குறிப்பு கோருகிறது.</p>
+<p>இந்தப் புலம் எந்த நெறிமுறை நோக்கத்தையும் நிறைவேற்றாது — இணக்கத்தன்மை பேச்சுவார்த்தைக்காக AnyTLS இல் ஏற்கனவே தனிப் பதிப்புப் புலம் உள்ளது, மேலும் திறந்த மூல சர்வர் செயலாக்கம் கிளையன்ட் மெட்டாடேட்டாவைப் பயன்படுத்துவதில்லை. இருப்பினும், இந்தப் புலம் விற்பனையாளர்கள் கிளையன்ட் வகைகளைச் சேகரித்து கண்காணிக்கவும், இயங்குதள-குறிப்பிட்ட கிளையன்ட்களுக்கு இயக்க முறைமை வகை மற்றும் பதிப்பு வரம்பு போன்ற தனிப்பட்ட தகவல்களை ஊகிக்கவும் அனுமதிக்கிறது — இது ஒரு தணிக்கை-எதிர்ப்பு நெறிமுறையில் இருக்கக் கூடாத மற்றும் பயனர்கள் எதிர்பார்க்காத ஒன்றாகும். sing-box ஒருங்கிணைப்புக்காக AnyTLS வழங்கிய அதிகாரப்பூர்வ நூலகத்திலிருந்து வரும் இணைப்புகளை அடையாளம் கண்டு தடுக்க வணிக ப்ராக்ஸி வழங்குநர்கள் இந்தத் தகவலைப் பயன்படுத்துவதாக எங்களுக்குப் புகார்கள் வந்துள்ளன; தவறாகப் பயன்படுத்தும் பயனர்கள் sing-box அல்லது அதே அதிகாரப்பூர்வ நூலகத்தைப் பயன்படுத்தும் கிளையன்ட்கள் மூலம் தங்கள் சர்வர்களுடன் இணைவதால் இவ்வாறு செய்யப்படுவதாகக் கூறப்படுகிறது. நடைமுறையில் கிளையன்ட் மெட்டாடேட்டா சேகரிக்கப்பட்டு பாகுபாட்டிற்குப் பயன்படுத்தப்படுகிறது என்பதை இது காட்டுகிறது.</p>
+<p>“அதை மறைப்பதில் எந்தப் பயனும் இல்லை” என்று நெறிமுறை விவரக்குறிப்பு கூறுகிறது. நாங்கள் இதனுடன் உடன்படவில்லை: இந்த நிலைமை உலாவிகள் TLS ECH GREASE ஐச் செயல்படுத்துவதற்கு ஒப்பானது — அது இல்லாமல், தனியுரிமையைப் பாதுகாக்கும் கிளையன்ட்கள் கைரேகை மூலம் அடையாளம் காணப்பட்டு வித்தியாசமாக நடத்தப்படலாம்.</p>
+<h2 id="status">நிலை</h2>
+<h3 id="2025-02-20">2025-02-20</h3>
+<p><a href="https://github.com/SagerNet/sing-box/pull/2615">இந்த நெறிமுறையைச் சேர்க்கும் pull request</a> ஐ நாங்கள் இணைத்தோம். எங்கள் பயன்பாட்டிற்காக வழங்கப்பட்ட செயலாக்கத்தில் மெட்டாடேட்டா <code>sing-anytls/&lt;library version&gt;</code> என நிலைப்படுத்தப்பட்டிருந்தாலும், நெறிமுறை விவரக்குறிப்பு மற்றும் பிற செயலாக்கங்களை நாங்கள் கவனமாக மதிப்பாய்வு செய்யாததாலும், அது தனிப்பட்ட தகவல் அல்ல என்று தவறாக நம்பினோம்.</p>
+<h3 id="2025-04-05">2025-04-05</h3>
+<p>நெறிமுறை ஆவணம் மூன்றாம் தரப்புச் செயலாக்கங்கள் உண்மையான மென்பொருள் பெயர் மற்றும் பதிப்பை நிரப்ப வேண்டும் என்ற தேவையை <a href="https://github.com/anytls/anytls-go/commit/8812aae7ab29dd88bb89067b9ca676e2e7e29171">சேர்த்தது</a>, மேலும் “அதை மறைப்பதில் எந்தப் பயனும் இல்லை” எனக் கூறியது.</p>
+<h3 id="2026-07-18">2026-07-18</h3>
+<p><a href="https://github.com/SagerNet/sing-box/pull/4311">sing-box இல் சமர்ப்பிக்கப்பட்ட ஒரு pull request</a> கூடுதலாக <code>sing-box</code> பெயரையும் உண்மையான பதிப்பையும் பதிவேற்றுவது கண்டறியப்பட்டது; பின்னர் அந்த மாற்றம் திரும்பப் பெறப்பட்டு ஒருபோதும் வெளியிடப்படவில்லை.</p>
+<h3 id="2026-08-03">2026-08-03</h3>
+<p>sing-box 1.13.16 மற்றும் 1.14.0-beta.5 வெளியிடப்பட்டுள்ளன; AnyTLS கோரிக்கைகளில் உள்ள கிளையன்ட் மெட்டாடேட்டா இப்போது இயல்புநிலையாக காலியாக உள்ளது. இணக்கத்தன்மைக்காக, <a href="/ta/docs/configuration/outbound/anytls/#client_metadata">client_metadata</a> வெளிச்செல்லும் விருப்பம் பயனர்கள் தனிப்பயன் மதிப்பை அமைக்க அனுமதிக்கிறது.</p>
+<p>திறந்த மூல சர்வர் செயலாக்கம் இந்தத் தகவலைப் பயன்படுத்தாததாலும் இதற்கு எந்த நியாயமான பயன்பாடும் இல்லாததாலும், இது ஒரு முறிவு மாற்றமாகக் (breaking change) கருதப்படவில்லை.</p>
+<h2 id="recommendations">பரிந்துரைகள்</h2>
+<p>AnyTLS நெறிமுறை கிளையன்ட் மெட்டாடேட்டாவை அகற்ற வேண்டும் அல்லது இயல்புநிலையாக அனுப்பப்படாமல் பயனரால் தனிப்பயனாக்கக்கூடிய விருப்பமாக அதை மாற்ற வேண்டும் என நாங்கள் பரிந்துரைக்கிறோம்; மேலும் கிளையன்ட் மெட்டாடேட்டா அடிப்படையிலான புள்ளிவிவர சேகரிப்பு மற்றும் பாகுபாட்டை கூட்டாக நிறுத்த பிற கிளையன்ட் செயலாக்கங்களும் நடவடிக்கை எடுக்க வேண்டும்.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ta","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"AnyTLS கிளையன்ட் மெட்டாடேட்டா","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"manual/misc/anytls-client-metadata","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ta","slug":["manual","misc","anytls-client-metadata"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ta","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ta","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"AnyTLS கிளையன்ட் மெட்டாடேட்டா · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ta/docs/manual/misc/anytls-client-metadata/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

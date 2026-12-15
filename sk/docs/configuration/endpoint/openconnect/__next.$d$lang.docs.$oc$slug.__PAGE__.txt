@@ -1,0 +1,442 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T5fdd,<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Zmeny v sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<p><strong>Iba klient</strong></p>
+<h2 id="structure">Štruktúra</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openconnect&quot;,
+  &quot;tag&quot;: &quot;oc-client&quot;,
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+
+  ... // Polia UDP NAT
+
+  &quot;server&quot;: &quot;vpn.example.com&quot;,
+  &quot;flavor&quot;: &quot;anyconnect&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_group&quot;: &quot;&quot;,
+  &quot;cookie&quot;: &quot;&quot;,
+  &quot;token&quot;: {
+    &quot;mode&quot;: &quot;&quot;,
+    &quot;secret&quot;: &quot;&quot;,
+    &quot;secret_path&quot;: &quot;&quot;,
+    &quot;pin&quot;: &quot;&quot;,
+    &quot;password&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;counter&quot;: 0
+  },
+  &quot;reported_os&quot;: &quot;&quot;,
+  &quot;user_agent&quot;: &quot;&quot;,
+  &quot;version&quot;: &quot;&quot;,
+  &quot;local_hostname&quot;: &quot;&quot;,
+  &quot;mobile&quot;: {
+    &quot;platform_version&quot;: &quot;&quot;,
+    &quot;device_type&quot;: &quot;&quot;,
+    &quot;device_unique_id&quot;: &quot;&quot;
+  },
+  &quot;csd&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;hip&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;tncc&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;user_agent&quot;: &quot;&quot;,
+    &quot;machine_identification_enabled&quot;: false,
+    &quot;certificates&quot;: [
+      {
+        &quot;certificate&quot;: [],
+        &quot;certificate_path&quot;: &quot;&quot;
+      }
+    ]
+  },
+  &quot;fortinet_host_check&quot;: {
+    &quot;hostcheck&quot;: &quot;&quot;,
+    &quot;check_virtual_desktop&quot;: &quot;&quot;
+  },
+  &quot;no_udp&quot;: false,
+  &quot;dtls_local_port&quot;: 0,
+  &quot;compression_disabled&quot;: false,
+  &quot;compression_mode&quot;: &quot;&quot;,
+  &quot;ipv6_disabled&quot;: false,
+  &quot;http_keepalive_disabled&quot;: false,
+  &quot;xml_post_disabled&quot;: false,
+  &quot;external_auth_disabled&quot;: false,
+  &quot;password_authentication_disabled&quot;: false,
+  &quot;tcp_keep_alive_enabled&quot;: false,
+  &quot;pfs&quot;: false,
+  &quot;mtu&quot;: 0,
+  &quot;base_mtu&quot;: 0,
+  &quot;dpd_interval&quot;: &quot;&quot;,
+  &quot;reconnect_timeout&quot;: &quot;&quot;,
+  &quot;trojan_interval&quot;: &quot;&quot;,
+  &quot;queue_length&quot;: 0,
+  &quot;allow_insecure_crypto&quot;: false,
+  &quot;tls&quot;: {
+    &quot;insecure&quot;: false,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;system_trust_disabled&quot;: false,
+    &quot;certificate_authority&quot;: [],
+    &quot;certificate_authority_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;client_key_password&quot;: &quot;&quot;,
+    &quot;mca_certificate&quot;: [],
+    &quot;mca_certificate_path&quot;: &quot;&quot;,
+    &quot;mca_key&quot;: [],
+    &quot;mca_key_path&quot;: &quot;&quot;,
+    &quot;mca_key_password&quot;: &quot;&quot;
+  },
+  &quot;form_entries&quot;: [
+    {
+      &quot;form_id&quot;: &quot;&quot;,
+      &quot;submission_key&quot;: &quot;&quot;,
+      &quot;name&quot;: &quot;&quot;,
+      &quot;value&quot;: &quot;&quot;,
+      &quot;promote&quot;: false
+    }
+  ],
+  &quot;on_demand&quot;: false,
+
+  ... // Polia vytáčania
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Zátvorky poľa JSON <code>[]</code> možno vynechať, ak obsah tvorí iba jedna položka.</p>
+</aside>
+<h2 id="fields">Polia</h2>
+<h3 id="system">system</h3>
+<p>Použije systémové rozhranie.</p>
+<p>Vyžaduje oprávnenia a nesmie kolidovať s existujúcimi systémovými rozhraniami.</p>
+<p>Ak je vypnuté, sing-box používa interný sieťový zásobník.</p>
+<h3 id="name">name</h3>
+<p>Vlastný názov rozhrania pre systémové rozhranie.</p>
+<p>Predvolene sa používa automaticky vygenerovaný názov rozhrania <code>oc</code>.</p>
+<h3 id="server">server</h3>
+<p><strong>Povinné</strong></p>
+<p>HTTPS URL adresa servera VPN OpenConnect.</p>
+<p>Ak chýba schéma <code>https://</code>, automaticky sa pridá. Používateľské údaje v URL, parametre dopytu ani fragmenty nie sú podporované.</p>
+<h3 id="flavor">flavor</h3>
+<p>Variant protokolu OpenConnect, jedna z hodnôt <code>anyconnect</code>, <code>gp</code>, <code>fortinet</code>, <code>f5</code>, <code>pulse</code> alebo <code>nc</code>.</p>
+<p>Predvolene sa používa <code>anyconnect</code>.</p>
+<h3 id="username">username</h3>
+<p>Používateľské meno použité na vyplnenie zodpovedajúcich polí overovacieho formulára.</p>
+<h3 id="password">password</h3>
+<p>Heslo použité na vyplnenie zodpovedajúcich polí overovacieho formulára.</p>
+<h3 id="auth_group">auth_group</h3>
+<p>Overovacia skupina použitá na predvybranie zodpovedajúcej skupiny, oblasti (realm), domény alebo brány, ak to zvolený variant podporuje.</p>
+<h3 id="cookie">cookie</h3>
+<p>Existujúca overovacia relácia použitá na pripojenie bez predchádzajúcej výzvy na zadanie prihlasovacích údajov.</p>
+<p>Prijímaný formát závisí od hodnoty <code>flavor</code>:</p>
+<ul>
+<li><code>anyconnect</code>: hodnota <code>webvpn</code> alebo zoznam cookies oddelený bodkočiarkami obsahujúci <code>webvpn</code>.</li>
+<li><code>gp</code>: úplný overený reťazec dopytu vrátený overením GlobalProtect.</li>
+<li><code>nc</code>: hodnota <code>DSID</code> alebo zoznam cookies oddelený bodkočiarkami obsahujúci <code>DSID</code>.</li>
+<li><code>pulse</code>: surová hodnota overovacieho cookie Pulse.</li>
+<li><code>f5</code>: hodnota <code>MRHSession</code> alebo zoznam cookies oddelený bodkočiarkami obsahujúci <code>MRHSession</code> a voliteľne <code>F5_ST</code>.</li>
+<li><code>fortinet</code>: hodnota <code>SVPNCOOKIE</code> alebo zoznam cookies oddelený bodkočiarkami obsahujúci <code>SVPNCOOKIE</code>.</li>
+</ul>
+<p>Ak server zadanú reláciu odmietne, vykoná sa bežné overenie.</p>
+<h3 id="token">token</h3>
+<p>Konfigurácia tokenu na automatické vypĺňanie zodpovedajúcich polí tokenu alebo overenie HTTP Bearer.</p>
+<p>Vyžaduje sa jedno z polí <code>token.secret</code> alebo <code>token.secret_path</code>.</p>
+<h3 id="tokenmode">token.mode</h3>
+<p><strong>Povinné</strong></p>
+<p>Režim tokenu, jedna z hodnôt:</p>
+<ul>
+<li><code>totp</code>: časové jednorazové heslo (Time-based One-Time Password).</li>
+<li><code>hotp</code>: jednorazové heslo založené na HMAC (HMAC-based One-Time Password).</li>
+<li><code>stoken</code>: softvérový token RSA SecurID.</li>
+<li><code>oidc</code>: prístupový token OIDC použitý na overenie HTTP Bearer.</li>
+</ul>
+<h3 id="tokensecret">token.secret</h3>
+<p>Tajomstvo softvérového tokenu.</p>
+<p>Pre <code>totp</code> a <code>hotp</code> to môže byť tajomstvo v Base32, tajomstvo s predponou <code>base32:</code> alebo URI <code>otpauth://</code> zodpovedajúceho typu.</p>
+<p>Pre <code>stoken</code> ide o zakódovaný obsah tokenu CTF RSA SecurID.</p>
+<p>Pre <code>oidc</code> ide o hodnotu prístupového tokenu.</p>
+<p>Koliduje s <code>token.secret_path</code>.</p>
+<h3 id="tokensecret_path">token.secret_path</h3>
+<p>Cesta k tajomstvu softvérového tokenu alebo prístupovému tokenu OIDC.</p>
+<p>Koliduje s <code>token.secret</code>.</p>
+<h3 id="tokenpin">token.pin</h3>
+<p>PIN RSA SecurID pre režim <code>stoken</code>.</p>
+<h3 id="tokenpassword">token.password</h3>
+<p>Heslo na dešifrovanie heslom chráneného tokenu RSA SecurID v režime <code>stoken</code>.</p>
+<h3 id="tokendevice_id">token.device_id</h3>
+<p>ID zariadenia na dešifrovanie tokenu RSA SecurID viazaného na zariadenie v režime <code>stoken</code>.</p>
+<h3 id="tokencounter">token.counter</h3>
+<p>Počiatočný čítač pre režim <code>hotp</code>.</p>
+<p>Ak je nula, použije sa čítač z URI <code>otpauth://</code>, ak je prítomný; inak čítač začína od nuly.</p>
+<h3 id="reported_os">reported_os</h3>
+<p>Identita operačného systému hlásená serveru VPN, ak to zvolený variant podporuje.</p>
+<p>Pre <code>anyconnect</code>, <code>gp</code> a <code>pulse</code> sú podporované hodnoty <code>linux</code>, <code>linux-64</code>, <code>win</code>, <code>mac-intel</code>, <code>android</code> a <code>apple-ios</code>.</p>
+<p>Predvolená hodnota sa zvolí podľa systémovej platformy: <code>win</code> vo Windows, <code>mac-intel</code> v macOS, <code>android</code> v Androide, <code>apple-ios</code> v iOS a <code>linux-64</code> alebo <code>linux</code> na ostatných 64-bitových či 32-bitových systémoch.</p>
+<h3 id="user_agent">user_agent</h3>
+<p>User agent hlásený serveru VPN, ak to zvolený variant podporuje.</p>
+<p>Predvolená hodnota závisí od variantu. AnyConnect, Network Connect, Pulse a F5 používajú <code>AnyConnect-compatible OpenConnect VPN Agent v9.21</code>; GlobalProtect používa <code>PAN GlobalProtect</code>; Fortinet používa <code>Mozilla/5.0 SV1</code>.</p>
+<h3 id="version">version</h3>
+<p>Verzia klienta hlásená oddelene od <code>user_agent</code>, ak to zvolený variant podporuje.</p>
+<p>Predvolene sa používa <code>v9.21</code>.</p>
+<h3 id="local_hostname">local_hostname</h3>
+<p>Lokálny názov hostiteľa hlásený serveru VPN, ak to zvolený variant podporuje.</p>
+<p>Predvolene sa použije systémový názov hostiteľa alebo <code>localhost</code>, ak nie je dostupný.</p>
+<h3 id="mobile">mobile</h3>
+<p>Identita mobilného klienta AnyConnect. Pri konfigurácii sú povinné všetky tri polia.</p>
+<h3 id="mobileplatform_version">mobile.platform_version</h3>
+<p>Verzia mobilného operačného systému hlásená serveru AnyConnect.</p>
+<h3 id="mobiledevice_type">mobile.device_type</h3>
+<p>Model alebo typ mobilného zariadenia hlásený serveru AnyConnect.</p>
+<h3 id="mobiledevice_unique_id">mobile.device_unique_id</h3>
+<p>Identifikátor mobilného zariadenia hlásený serveru AnyConnect.</p>
+<h3 id="csd">csd</h3>
+<p>Možnosti dodržiavania zásad CSD/kontroly hostiteľa AnyConnect.</p>
+<p>Predvolene sa na žiadosť servera používa vstavané spracovanie CSD.</p>
+<h3 id="csdwrapper_path">csd.wrapper_path</h3>
+<p>Cesta k externému spustiteľnému wrapperu CSD pre AnyConnect.</p>
+<p>Ak je prázdna, použije sa vstavané spracovanie CSD.</p>
+<h3 id="hip">hip</h3>
+<p>Možnosti kontroly a hlásenia HIP pre GlobalProtect.</p>
+<p>Predvolene sa na žiadosť servera používa vstavané hlásenie HIP.</p>
+<h3 id="hipwrapper_path">hip.wrapper_path</h3>
+<p>Cesta k externému spustiteľnému wrapperu hlásenia HIP pre GlobalProtect.</p>
+<p>Ak je prázdna, použije sa vstavané hlásenie HIP.</p>
+<h3 id="tncc">tncc</h3>
+<p>Možnosti dodržiavania zásad TNCC pre Network Connect.</p>
+<p>Predvolene sa na žiadosť servera používa vstavané spracovanie TNCC.</p>
+<h3 id="tnccwrapper_path">tncc.wrapper_path</h3>
+<p>Cesta k externému spustiteľnému wrapperu TNCC pre Network Connect.</p>
+<p>Ak je prázdna, použije sa vstavané spracovanie TNCC.</p>
+<p>Koliduje s <code>tncc.device_id</code>, <code>tncc.user_agent</code>, <code>tncc.machine_identification_enabled</code> a <code>tncc.certificates</code>.</p>
+<h3 id="tnccdevice_id">tncc.device_id</h3>
+<p>ID zariadenia hlásené vstavanou obsluhou TNCC.</p>
+<p>Koliduje s <code>tncc.wrapper_path</code>.</p>
+<h3 id="tnccuser_agent">tncc.user_agent</h3>
+<p>User agent používaný vstavanou obsluhou TNCC.</p>
+<p>Predvolene sa používa <code>Neoteris HC Http</code>.</p>
+<p>Koliduje s <code>tncc.wrapper_path</code>.</p>
+<h3 id="tnccmachine_identification_enabled">tncc.machine_identification_enabled</h3>
+<p>Zapne vstavanú identifikáciu stroja TNCC vrátane platformy, názvu hostiteľa a zistených MAC adries.</p>
+<p>Koliduje s <code>tncc.wrapper_path</code>.</p>
+<h3 id="tncccertificates">tncc.certificates</h3>
+<p>Certifikáty stroja používané vstavanou obsluhou TNCC na zodpovedanie požiadaviek na certifikáty.</p>
+<p>Vyžaduje <code>tncc.machine_identification_enabled</code>.</p>
+<p>Koliduje s <code>tncc.wrapper_path</code>.</p>
+<h3 id="tncccertificatescertificate">tncc.certificates.certificate</h3>
+<p>Obsah certifikátu stroja TNCC vo formáte PEM.</p>
+<p>Koliduje s <code>tncc.certificates.certificate_path</code>.</p>
+<h3 id="tncccertificatescertificate_path">tncc.certificates.certificate_path</h3>
+<p>Cesta k certifikátu stroja TNCC vo formáte PEM.</p>
+<p>Koliduje s <code>tncc.certificates.certificate</code>.</p>
+<h3 id="fortinet_host_check">fortinet_host_check</h3>
+<p>Prepísanie výsledku kontroly hostiteľa Fortinet odosielané na žiadosť servera.</p>
+<p>Vypnuté, ak je <code>fortinet_host_check.hostcheck</code> prázdne.</p>
+<p>Niektoré servery Fortinet vyžadujú kontrolu hostiteľa iba od rozpoznaných user agentov FortiClient. Ak to vyžaduje zásada servera, nakonfigurujte <code>user_agent</code>.</p>
+<h3 id="fortinet_host_checkhostcheck">fortinet_host_check.hostcheck</h3>
+<p>Reťazec výsledku kontroly hostiteľa Fortinet.</p>
+<p>Bežný formát je <code>&lt;security-status&gt;,&lt;os-version&gt;</code>, napríklad <code>0100,10.0.19042</code>. <code>security-status</code> obsahuje štyri znaky <code>0</code> alebo <code>1</code> predstavujúce postupne firewall tretej strany, antivírus tretej strany, firewall FortiClient a antivírus FortiClient.</p>
+<h3 id="fortinet_host_checkcheck_virtual_desktop">fortinet_host_check.check_virtual_desktop</h3>
+<p>Reťazec výsledku kontroly virtuálnej plochy Fortinet.</p>
+<p>FortiClient bežne odosiela MAC adresy oddelené dvojbodkami a spojené znakom <code>|</code>, napríklad <code>74:78:27:4d:81:93|84:1b:77:3a:95:84</code>.</p>
+<h3 id="no_udp">no_udp</h3>
+<p>Vypne sekundárny dátový kanál DTLS alebo ESP a použije iba dátový kanál TLS.</p>
+<h3 id="dtls_local_port">dtls_local_port</h3>
+<p>Lokálny UDP port používaný priamym sekundárnym dátovým kanálom DTLS alebo ESP.</p>
+<p>Predvolene sa použije automaticky vybraný dočasný port.</p>
+<h3 id="compression_disabled">compression_disabled</h3>
+<p>Vypne vyjednávanie kompresie AnyConnect.</p>
+<p>Predvolene sa pre CSTP a DTLS vyjednáva bezstavová kompresia <code>oc-lz4</code> a <code>lzs</code>, ak ju server podporuje.</p>
+<p>Koliduje s <code>compression_mode</code> nastaveným na <code>all</code>.</p>
+<h3 id="compression_mode">compression_mode</h3>
+<p>Režim kompresie AnyConnect, jedna z hodnôt:</p>
+<ul>
+<li><code>stateless</code>: oznamuje bezstavovú kompresiu <code>oc-lz4</code> a <code>lzs</code>.</li>
+<li><code>all</code>: navyše oznamuje stavovú kompresiu <code>deflate</code> pre CSTP.</li>
+</ul>
+<p>Predvolene sa používa <code>stateless</code>.</p>
+<h3 id="ipv6_disabled">ipv6_disabled</h3>
+<p>Vypne vyžadovanie a používanie konfigurácie tunela IPv6.</p>
+<h3 id="http_keepalive_disabled">http_keepalive_disabled</h3>
+<p>Vypne opakované používanie HTTP spojení počas požiadaviek na overenie a konfiguráciu.</p>
+<h3 id="xml_post_disabled">xml_post_disabled</h3>
+<p>Vypne overovanie AnyConnect XML POST a spustí overovanie starším postupom GET.</p>
+<h3 id="external_auth_disabled">external_auth_disabled</h3>
+<p>Vypne externé overovanie v prehliadači, ako je SSO a SAML, pre AnyConnect, GlobalProtect a Fortinet.</p>
+<h3 id="password_authentication_disabled">password_authentication_disabled</h3>
+<p>Preruší overovanie AnyConnect, ak server vráti neúspešný overovací formulár, čo zodpovedá správaniu parametra OpenConnect <code>--no-passwd</code>.</p>
+<h3 id="tcp_keep_alive_enabled">tcp_keep_alive_enabled</h3>
+<p>Zapne TCP keep-alive pre priame spojenia so serverom VPN.</p>
+<p>Nastavenie <code>tcp_keep_alive</code> alebo <code>tcp_keep_alive_interval</code> túto voľbu tiež zapne. Pri zapnutí bez zadania doby sa použijú predvolené hodnoty operačného systému.</p>
+<p>Koliduje s <code>disable_tcp_keep_alive</code>.</p>
+<h3 id="pfs">pfs</h3>
+<p>Vyžaduje šifrovacie sady TLS s dopredným utajením (forward secrecy) pre TLS 1.2 a staršie.</p>
+<h3 id="mtu">mtu</h3>
+<p>Preferované MTU tunela.</p>
+<p>Vyjednané MTU je obmedzené touto hodnotou.</p>
+<p>Nenulové hodnoty nižšie ako <code>576</code> sa považujú za <code>576</code>. Maximálna hodnota je <code>65535</code>.</p>
+<h3 id="base_mtu">base_mtu</h3>
+<p>Základné MTU cesty používané na výpočet MTU tunela pre AnyConnect, GlobalProtect, F5 a Fortinet po odpočítaní réžie vonkajšieho IP, prenosu a protokolu.</p>
+<p>Predvolene sa používa <code>1406</code>.</p>
+<p>Tieto varianty považujú hodnoty nižšie ako <code>1280</code> za <code>1280</code>. Maximálna hodnota je <code>65535</code>.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Prepíše interval detekcie neaktívneho partnera (Dead Peer Detection).</p>
+<p>Predvolene sa používa interval poskytnutý serverom alebo špecifický pre daný variant.</p>
+<p>Kladné hodnoty nižšie ako <code>2s</code> sa považujú za <code>2s</code>. Hodnota nesmie byť záporná.</p>
+<h3 id="reconnect_timeout">reconnect_timeout</h3>
+<p>Maximálna kumulovaná doba čakania (backoff) po neúspešných pokusoch o opätovné pripojenie.</p>
+<p>Predvolene sa používa <code>300s</code>.</p>
+<p>Hodnota nesmie byť záporná.</p>
+<h3 id="trojan_interval">trojan_interval</h3>
+<p>Prepíše interval medzi hláseniami HIP GlobalProtect alebo kontrolami TNCC Network Connect.</p>
+<p>Predvolene sa používa interval poskytnutý serverom. GlobalProtect používa <code>1h</code>, ak ho server neposkytne.</p>
+<p>Hodnota nesmie byť záporná.</p>
+<h3 id="queue_length">queue_length</h3>
+<p>Dĺžka frontu prichádzajúcich a odchádzajúcich paketov medzi prenosom VPN a rozhraním tunela.</p>
+<p>Predvolene sa používa <code>32</code>.</p>
+<h3 id="allow_insecure_crypto">allow_insecure_crypto</h3>
+<p>Zapne slabé šifrovacie sady TLS a DTLS a kompatibilitu s TLS 1.0 vyžadovanú staršími servermi VPN.</p>
+<p>Predvolene vypnuté; verzie TLS nižšie ako 1.2 sú inak odmietnuté.</p>
+<h3 id="tls">tls</h3>
+<p>Konfigurácia TLS pre OpenConnect.</p>
+<h3 id="tlsinsecure">tls.insecure</h3>
+<p>Vypne overenie certifikátu a názvu hostiteľa servera VPN.</p>
+<p>Predvolene vypnuté. Kedykoľvek je to možné, uprednostnite <code>tls.certificate_authority</code> alebo <code>tls.peer_fingerprint</code>.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>Názov servera použitý pre TLS SNI a overenie názvu hostiteľa v certifikáte.</p>
+<p>Predvolene sa použije názov hostiteľa z <code>server</code>.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Povolené odtlačky certifikátu servera. Možno zadať jeden reťazec alebo zoznam.</p>
+<p>Podporované formáty:</p>
+<ul>
+<li>Odtlačok certifikátu SHA-1 bez predpony kompatibilný s parametrom OpenConnect <code>--servercert</code>.</li>
+<li><code>sha1:&lt;hex&gt;</code>: odtlačok SPKI SHA-1.</li>
+<li><code>sha256:&lt;hex&gt;</code>: odtlačok SPKI SHA-256.</li>
+<li><code>pin-sha256:&lt;base64&gt;</code>: pin SPKI SHA-256 zakódovaný v Base64.</li>
+</ul>
+<p>Zakódovaný odtlačok v každom formáte možno skrátiť na predponu dlhú aspoň štyri znaky. Pri konfigurácii musí certifikát partnera zodpovedať jednému z týchto odtlačkov; zhoda môže schváliť certifikát, ktorý inak nie je dôveryhodný.</p>
+<h3 id="tlssystem_trust_disabled">tls.system_trust_disabled</h3>
+<p>Vypne systémovú sadu certifikátov CA.</p>
+<p>Pri zapnutí použite na nadviazanie dôvery <code>tls.certificate_authority</code> alebo <code>tls.peer_fingerprint</code>.</p>
+<h3 id="tlscertificate_authority">tls.certificate_authority</h3>
+<p>Obsah ďalších dôveryhodných certifikátov CA vo formáte PEM.</p>
+<p>Certifikáty sa pridajú do systémovej sady certifikátov.</p>
+<p>Koliduje s <code>tls.certificate_authority_path</code>.</p>
+<h3 id="tlscertificate_authority_path">tls.certificate_authority_path</h3>
+<p>Cesta k ďalším dôveryhodným certifikátom CA vo formáte PEM.</p>
+<p>Certifikáty sa pridajú do systémovej sady certifikátov.</p>
+<p>Koliduje s <code>tls.certificate_authority</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Obsah reťazca klientského certifikátu vo formáte PEM.</p>
+<p>Koliduje s <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Cesta k reťazcu klientského certifikátu vo formáte PEM.</p>
+<p>Koliduje s <code>tls.client_certificate</code>.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>Obsah súkromného kľúča klienta vo formáte PEM.</p>
+<p>Koliduje s <code>tls.client_key_path</code>.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>Cesta k súkromnému kľúču klienta vo formáte PEM.</p>
+<p>Koliduje s <code>tls.client_key</code>.</p>
+<p>Klientský certifikát aj kľúč musia byť buď oba nastavené, alebo oba prázdne.</p>
+<h3 id="tlsclient_key_password">tls.client_key_password</h3>
+<p>Heslo k zašifrovanému súkromnému kľúču klienta.</p>
+<h3 id="tlsmca_certificate">tls.mca_certificate</h3>
+<p>Obsah reťazca certifikátov pre viacnásobné certifikátové overovanie AnyConnect (MCA) vo formáte PEM.</p>
+<p>Koliduje s <code>tls.mca_certificate_path</code>.</p>
+<h3 id="tlsmca_certificate_path">tls.mca_certificate_path</h3>
+<p>Cesta k reťazcu certifikátov pre viacnásobné certifikátové overovanie AnyConnect (MCA) vo formáte PEM.</p>
+<p>Koliduje s <code>tls.mca_certificate</code>.</p>
+<h3 id="tlsmca_key">tls.mca_key</h3>
+<p>Obsah súkromného kľúča pre viacnásobné certifikátové overovanie AnyConnect (MCA) vo formáte PEM.</p>
+<p>Koliduje s <code>tls.mca_key_path</code>.</p>
+<h3 id="tlsmca_key_path">tls.mca_key_path</h3>
+<p>Cesta k súkromnému kľúču pre viacnásobné certifikátové overovanie AnyConnect (MCA) vo formáte PEM.</p>
+<p>Koliduje s <code>tls.mca_key</code>.</p>
+<p>Certifikát MCA aj kľúč musia byť buď oba nastavené, alebo oba prázdne.</p>
+<h3 id="tlsmca_key_password">tls.mca_key_password</h3>
+<p>Heslo k zašifrovanému súkromnému kľúču MCA.</p>
+<h3 id="form_entries">form_entries</h3>
+<p>Prepísanie polí overovacieho formulára.</p>
+<p>Položka sa priraďuje podľa <code>submission_key</code>, keď je nastavené, alebo podľa kombinácie <code>form_id</code> a <code>name</code>. Neskoršie zhodné položky majú prednosť.</p>
+<h3 id="form_entriesform_id">form_entries.form_id</h3>
+<p>Identifikátor overovacieho formulára použitý spoločne s <code>form_entries.name</code>, keď je <code>form_entries.submission_key</code> prázdne.</p>
+<h3 id="form_entriessubmission_key">form_entries.submission_key</h3>
+<p>Kľúč odoslania overovacieho poľa.</p>
+<p>Vyžaduje sa buď <code>form_entries.submission_key</code>, alebo súčasne <code>form_entries.form_id</code> a <code>form_entries.name</code>.</p>
+<h3 id="form_entriesname">form_entries.name</h3>
+<p>Názov overovacieho poľa použitý spoločne s <code>form_entries.form_id</code>, keď je <code>form_entries.submission_key</code> prázdne.</p>
+<h3 id="form_entriesvalue">form_entries.value</h3>
+<p>Hodnota automaticky dodaná pre zodpovedajúce overovacie pole.</p>
+<p>Koliduje s <code>form_entries.promote</code>.</p>
+<h3 id="form_entriespromote">form_entries.promote</h3>
+<p>Vyžiada si zodpovedajúce overovacie pole interaktívne namiesto automatického dodania hodnoty.</p>
+<p>Koliduje s <code>form_entries.value</code>.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="Od sing-box 1.15.0"></aside>
+<p>Umožňuje v prípade potreby koncový bod odpojiť.</p>
+<h2 id="udp-nat-fields">Polia UDP NAT</h2>
+<p>Podrobnosti pozrite v <a href="/sk/docs/configuration/shared/udp-nat/">Poliach UDP NAT</a>.</p>
+<h2 id="dial-fields">Polia vytáčania</h2>
+<p>Podrobnosti pozrite v <a href="/sk/docs/configuration/shared/dial/">Poliach vytáčania</a>.</p>
+<h2 id="interactive-authentication">Interaktívne overovanie</h2>
+<p>Na overenie a správu koncového bodu použite <code>Nástroje</code> &gt; <code>Koncové body</code> v paneli sing-box alebo v akomkoľvek grafickom klientovi sing-box.</p>
+<h2 id="dns">DNS</h2>
+<p>Ak chcete použiť poskytnuté nastavenia DNS, nakonfigurujte <a href="/sk/docs/configuration/dns/server/openconnect/">server DNS OpenConnect</a>.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"sk","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Klient OpenConnect","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openconnect","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"sk","slug":["configuration","endpoint","openconnect"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"sk","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"sk","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Klient OpenConnect · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/sk/docs/configuration/endpoint/openconnect/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

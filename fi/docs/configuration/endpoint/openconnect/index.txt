@@ -1,0 +1,432 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openconnect","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"fi","slug":["configuration","endpoint","openconnect"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"fi","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","fi","docs","configuration","endpoint","openconnect",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"fi","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T63d1,<aside data-type="info" data-title="sing-box 1.14.0:sta alkaen"></aside>
+<aside data-type="info" data-title="Muutokset sing-box 1.15.0:ssa">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<p><strong>Vain asiakas</strong></p>
+<h2 id="structure">Rakenne</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openconnect&quot;,
+  &quot;tag&quot;: &quot;oc-client&quot;,
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+
+  ... // UDP NAT -kentät
+
+  &quot;server&quot;: &quot;vpn.example.com&quot;,
+  &quot;flavor&quot;: &quot;anyconnect&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_group&quot;: &quot;&quot;,
+  &quot;cookie&quot;: &quot;&quot;,
+  &quot;token&quot;: {
+    &quot;mode&quot;: &quot;&quot;,
+    &quot;secret&quot;: &quot;&quot;,
+    &quot;secret_path&quot;: &quot;&quot;,
+    &quot;pin&quot;: &quot;&quot;,
+    &quot;password&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;counter&quot;: 0
+  },
+  &quot;reported_os&quot;: &quot;&quot;,
+  &quot;user_agent&quot;: &quot;&quot;,
+  &quot;version&quot;: &quot;&quot;,
+  &quot;local_hostname&quot;: &quot;&quot;,
+  &quot;mobile&quot;: {
+    &quot;platform_version&quot;: &quot;&quot;,
+    &quot;device_type&quot;: &quot;&quot;,
+    &quot;device_unique_id&quot;: &quot;&quot;
+  },
+  &quot;csd&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;hip&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;tncc&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;user_agent&quot;: &quot;&quot;,
+    &quot;machine_identification_enabled&quot;: false,
+    &quot;certificates&quot;: [
+      {
+        &quot;certificate&quot;: [],
+        &quot;certificate_path&quot;: &quot;&quot;
+      }
+    ]
+  },
+  &quot;fortinet_host_check&quot;: {
+    &quot;hostcheck&quot;: &quot;&quot;,
+    &quot;check_virtual_desktop&quot;: &quot;&quot;
+  },
+  &quot;no_udp&quot;: false,
+  &quot;dtls_local_port&quot;: 0,
+  &quot;compression_disabled&quot;: false,
+  &quot;compression_mode&quot;: &quot;&quot;,
+  &quot;ipv6_disabled&quot;: false,
+  &quot;http_keepalive_disabled&quot;: false,
+  &quot;xml_post_disabled&quot;: false,
+  &quot;external_auth_disabled&quot;: false,
+  &quot;password_authentication_disabled&quot;: false,
+  &quot;tcp_keep_alive_enabled&quot;: false,
+  &quot;pfs&quot;: false,
+  &quot;mtu&quot;: 0,
+  &quot;base_mtu&quot;: 0,
+  &quot;dpd_interval&quot;: &quot;&quot;,
+  &quot;reconnect_timeout&quot;: &quot;&quot;,
+  &quot;trojan_interval&quot;: &quot;&quot;,
+  &quot;queue_length&quot;: 0,
+  &quot;allow_insecure_crypto&quot;: false,
+  &quot;tls&quot;: {
+    &quot;insecure&quot;: false,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;system_trust_disabled&quot;: false,
+    &quot;certificate_authority&quot;: [],
+    &quot;certificate_authority_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;client_key_password&quot;: &quot;&quot;,
+    &quot;mca_certificate&quot;: [],
+    &quot;mca_certificate_path&quot;: &quot;&quot;,
+    &quot;mca_key&quot;: [],
+    &quot;mca_key_path&quot;: &quot;&quot;,
+    &quot;mca_key_password&quot;: &quot;&quot;
+  },
+  &quot;form_entries&quot;: [
+    {
+      &quot;form_id&quot;: &quot;&quot;,
+      &quot;submission_key&quot;: &quot;&quot;,
+      &quot;name&quot;: &quot;&quot;,
+      &quot;value&quot;: &quot;&quot;,
+      &quot;promote&quot;: false
+    }
+  ],
+  &quot;on_demand&quot;: false,
+
+  ... // Dial-kentät
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Voit jättää JSON-taulukon []-merkit pois, kun sisältönä on vain yksi kohde.</p>
+</aside>
+<h2 id="fields">Kentät</h2>
+<h3 id="system">system</h3>
+<p>Käytä järjestelmän liitäntää.</p>
+<p>Vaatii käyttöoikeudet, eikä se saa olla ristiriidassa olemassa olevien järjestelmäliitäntöjen kanssa.</p>
+<p>Jos tämä ei ole käytössä, sing-box käyttää sisäistä verkkopinoa.</p>
+<h3 id="name">name</h3>
+<p>Järjestelmäliitännän mukautettu nimi.</p>
+<p>Oletuksena käytetään automaattisesti luotua <code>oc</code>-liitännän nimeä.</p>
+<h3 id="server">server</h3>
+<p><strong>Pakollinen</strong></p>
+<p>OpenConnect-VPN-palvelimen HTTPS-URL-osoite.</p>
+<p><code>https://</code>-skeema lisätään, jos se puuttuu. URL-osoitteen käyttäjätietoja, kyselyjä ja fragmentteja ei tueta.</p>
+<h3 id="flavor">flavor</h3>
+<p>OpenConnect-protokollan muunnelma, jokin seuraavista: <code>anyconnect</code>, <code>gp</code>, <code>fortinet</code>, <code>f5</code>, <code>pulse</code> tai <code>nc</code>.</p>
+<p>Oletuksena käytetään arvoa <code>anyconnect</code>.</p>
+<h3 id="username">username</h3>
+<p>Käyttäjänimi, jolla täytetään vastaavat todennuslomakkeen kentät.</p>
+<h3 id="password">password</h3>
+<p>Salasana, jolla täytetään vastaavat todennuslomakkeen kentät.</p>
+<h3 id="auth_group">auth_group</h3>
+<p>Todennusryhmä, jolla valitaan valmiiksi vastaava ryhmä, alue, toimialue tai yhdyskäytävä, jos valittu muunnelma tukee sitä.</p>
+<h3 id="cookie">cookie</h3>
+<p>Olemassa oleva todennusistunto, jolla yhteys muodostetaan kysymättä ensin tunnistetietoja.</p>
+<p>Hyväksytty muoto riippuu kentästä <code>flavor</code>:</p>
+<ul>
+<li><code>anyconnect</code>: <code>webvpn</code>-arvo tai puolipisteillä eroteltu evästeluettelo, joka sisältää arvon <code>webvpn</code>.</li>
+<li><code>gp</code>: GlobalProtect-todennuksen palauttama täydellinen todennettu kyselymerkkijono.</li>
+<li><code>nc</code>: <code>DSID</code>-arvo tai puolipisteillä eroteltu evästeluettelo, joka sisältää arvon <code>DSID</code>.</li>
+<li><code>pulse</code>: Pulse-todennusevästeen raaka-arvo.</li>
+<li><code>f5</code>: <code>MRHSession</code>-arvo tai puolipisteillä eroteltu evästeluettelo, joka sisältää arvon <code>MRHSession</code> ja valinnaisesti <code>F5_ST</code>.</li>
+<li><code>fortinet</code>: <code>SVPNCOOKIE</code>-arvo tai puolipisteillä eroteltu evästeluettelo, joka sisältää arvon <code>SVPNCOOKIE</code>.</li>
+</ul>
+<p>Jos palvelin hylkää annetun istunnon, yritetään tavallista todennusta.</p>
+<h3 id="token">token</h3>
+<p>Tunnusmääritys, jolla vastataan automaattisesti vastaaviin tunnuskenttiin tai HTTP Bearer -todennukseen.</p>
+<p>Joko <code>token.secret</code> tai <code>token.secret_path</code> vaaditaan.</p>
+<h3 id="tokenmode">token.mode</h3>
+<p><strong>Pakollinen</strong></p>
+<p>Tunnuksen tila, jokin seuraavista:</p>
+<ul>
+<li><code>totp</code>: Aikaan perustuva kertakäyttösalasana.</li>
+<li><code>hotp</code>: HMAC-pohjainen kertakäyttösalasana.</li>
+<li><code>stoken</code>: RSA SecurID -ohjelmistotunnus.</li>
+<li><code>oidc</code>: OIDC-käyttötunnus, jota käytetään HTTP Bearer -todennukseen.</li>
+</ul>
+<h3 id="tokensecret">token.secret</h3>
+<p>Ohjelmistotunnuksen salaisuus.</p>
+<p>Tiloissa <code>totp</code> ja <code>hotp</code> tämä voi olla Base32-salaisuus, <code>base32:</code>-etuliitteellä varustettu salaisuus tai vastaavan tyypin <code>otpauth://</code>-URI.</p>
+<p>Tilassa <code>stoken</code> tämä on koodattu RSA SecurID CTF -tunnuksen sisältö.</p>
+<p>Tilassa <code>oidc</code> tämä on käyttötunnuksen arvo.</p>
+<p>Ei voi käyttää yhdessä kentän <code>token.secret_path</code> kanssa.</p>
+<h3 id="tokensecret_path">token.secret_path</h3>
+<p>Polku ohjelmistotunnuksen salaisuuteen tai OIDC-käyttötunnukseen.</p>
+<p>Ei voi käyttää yhdessä kentän <code>token.secret</code> kanssa.</p>
+<h3 id="tokenpin">token.pin</h3>
+<p>RSA SecurID -PIN-koodi tilaa <code>stoken</code> varten.</p>
+<h3 id="tokenpassword">token.password</h3>
+<p>Salasana salasanalla suojatun RSA SecurID -tunnuksen salauksen purkamiseen tilassa <code>stoken</code>.</p>
+<h3 id="tokendevice_id">token.device_id</h3>
+<p>Laitetunnus laitteeseen sidotun RSA SecurID -tunnuksen salauksen purkamiseen tilassa <code>stoken</code>.</p>
+<h3 id="tokencounter">token.counter</h3>
+<p>Laskurin alkuarvo tilassa <code>hotp</code>.</p>
+<p>Jos arvo on nolla, käytetään <code>otpauth://</code>-URI:n laskuria, jos sellainen on; muuten laskuri alkaa nollasta.</p>
+<h3 id="reported_os">reported_os</h3>
+<p>VPN-palvelimelle ilmoitettava käyttöjärjestelmän identiteetti, jos valittu muunnelma tukee sitä.</p>
+<p>Muunnelmissa <code>anyconnect</code>, <code>gp</code> ja <code>pulse</code> tuetut arvot ovat <code>linux</code>, <code>linux-64</code>, <code>win</code>, <code>mac-intel</code>, <code>android</code> ja <code>apple-ios</code>.</p>
+<p>Oletusarvo valitaan järjestelmäalustan mukaan: <code>win</code> Windowsissa, <code>mac-intel</code> macOS:ssä, <code>android</code> Androidissa, <code>apple-ios</code> iOS:ssä sekä <code>linux-64</code> tai <code>linux</code> muissa 64- tai 32-bittisissä järjestelmissä.</p>
+<h3 id="user_agent">user_agent</h3>
+<p>VPN-palvelimelle ilmoitettava käyttäjäagentti, jos valittu muunnelma tukee sitä.</p>
+<p>Oletusarvo riippuu muunnelmasta. AnyConnect, Network Connect, Pulse ja F5 käyttävät arvoa <code>AnyConnect-compatible OpenConnect VPN Agent v9.21</code>, GlobalProtect arvoa <code>PAN GlobalProtect</code> ja Fortinet arvoa <code>Mozilla/5.0 SV1</code>.</p>
+<h3 id="version">version</h3>
+<p>Asiakasversio, joka ilmoitetaan erikseen <code>user_agent</code>-arvosta, jos valittu muunnelma tukee sitä.</p>
+<p>Oletuksena käytetään arvoa <code>v9.21</code>.</p>
+<h3 id="local_hostname">local_hostname</h3>
+<p>VPN-palvelimelle ilmoitettava paikallinen isäntänimi, jos valittu muunnelma tukee sitä.</p>
+<p>Oletuksena käytetään järjestelmän isäntänimeä tai <code>localhost</code>, jos sitä ei ole saatavilla.</p>
+<h3 id="mobile">mobile</h3>
+<p>AnyConnect-mobiiliasiakkaan identiteetti. Kun se on määritetty, kaikki kolme kenttää ovat pakollisia.</p>
+<h3 id="mobileplatform_version">mobile.platform_version</h3>
+<p>AnyConnect-palvelimelle ilmoitettava mobiilikäyttöjärjestelmän versio.</p>
+<h3 id="mobiledevice_type">mobile.device_type</h3>
+<p>AnyConnect-palvelimelle ilmoitettava mobiililaitteen malli tai tyyppi.</p>
+<h3 id="mobiledevice_unique_id">mobile.device_unique_id</h3>
+<p>AnyConnect-palvelimelle ilmoitettava mobiililaitteen tunniste.</p>
+<h3 id="csd">csd</h3>
+<p>AnyConnectin CSD/host scan -vaatimustenmukaisuuden asetukset.</p>
+<p>Oletuksena käytetään sisäänrakennettua CSD-käsittelyä, kun palvelin pyytää sitä.</p>
+<h3 id="csdwrapper_path">csd.wrapper_path</h3>
+<p>Polku ulkoiseen suoritettavaan AnyConnect CSD -kääreeseen.</p>
+<p>Jos kenttä on tyhjä, käytetään sisäänrakennettua CSD-käsittelyä.</p>
+<h3 id="hip">hip</h3>
+<p>GlobalProtectin HIP-tarkistuksen ja -raportin asetukset.</p>
+<p>Oletuksena käytetään sisäänrakennettua HIP-raportointia, kun palvelin pyytää sitä.</p>
+<h3 id="hipwrapper_path">hip.wrapper_path</h3>
+<p>Polku ulkoiseen suoritettavaan GlobalProtect HIP -raporttikääreeseen.</p>
+<p>Jos kenttä on tyhjä, käytetään sisäänrakennettua HIP-raportointia.</p>
+<h3 id="tncc">tncc</h3>
+<p>Network Connectin TNCC-vaatimustenmukaisuuden asetukset.</p>
+<p>Oletuksena käytetään sisäänrakennettua TNCC-käsittelyä, kun palvelin pyytää sitä.</p>
+<h3 id="tnccwrapper_path">tncc.wrapper_path</h3>
+<p>Polku ulkoiseen suoritettavaan Network Connect TNCC -kääreeseen.</p>
+<p>Jos kenttä on tyhjä, käytetään sisäänrakennettua TNCC-käsittelyä.</p>
+<p>Ei voi käyttää yhdessä kenttien <code>tncc.device_id</code>, <code>tncc.user_agent</code>, <code>tncc.machine_identification_enabled</code> ja <code>tncc.certificates</code> kanssa.</p>
+<h3 id="tnccdevice_id">tncc.device_id</h3>
+<p>Sisäänrakennetun TNCC-käsittelijän ilmoittama laitetunnus.</p>
+<p>Ei voi käyttää yhdessä kentän <code>tncc.wrapper_path</code> kanssa.</p>
+<h3 id="tnccuser_agent">tncc.user_agent</h3>
+<p>Sisäänrakennetun TNCC-käsittelijän käyttämä käyttäjäagentti.</p>
+<p>Oletuksena käytetään arvoa <code>Neoteris HC Http</code>.</p>
+<p>Ei voi käyttää yhdessä kentän <code>tncc.wrapper_path</code> kanssa.</p>
+<h3 id="tnccmachine_identification_enabled">tncc.machine_identification_enabled</h3>
+<p>Ota käyttöön sisäänrakennettu TNCC-laitetunnistus, mukaan lukien alusta, isäntänimi ja havaitut MAC-osoitteet.</p>
+<p>Ei voi käyttää yhdessä kentän <code>tncc.wrapper_path</code> kanssa.</p>
+<h3 id="tncccertificates">tncc.certificates</h3>
+<p>Laitevarmenteet, joilla sisäänrakennettu TNCC-käsittelijä vastaa varmennepyyntöihin.</p>
+<p>Vaatii kentän <code>tncc.machine_identification_enabled</code>.</p>
+<p>Ei voi käyttää yhdessä kentän <code>tncc.wrapper_path</code> kanssa.</p>
+<h3 id="tncccertificatescertificate">tncc.certificates.certificate</h3>
+<p>TNCC-laitevarmenteen sisältö PEM-muodossa.</p>
+<p>Ei voi käyttää yhdessä kentän <code>tncc.certificates.certificate_path</code> kanssa.</p>
+<h3 id="tncccertificatescertificate_path">tncc.certificates.certificate_path</h3>
+<p>Polku TNCC-laitevarmenteeseen PEM-muodossa.</p>
+<p>Ei voi käyttää yhdessä kentän <code>tncc.certificates.certificate</code> kanssa.</p>
+<h3 id="fortinet_host_check">fortinet_host_check</h3>
+<p>Fortinetin hostcheck-tuloksen ohitus, joka lähetetään palvelimen pyynnöstä.</p>
+<p>Pois käytöstä, jos <code>fortinet_host_check.hostcheck</code> on tyhjä.</p>
+<p>Jotkin Fortinet-palvelimet pyytävät hostcheckiä vain tunnistetuilta FortiClient-käyttäjäagenteilta. Määritä <code>user_agent</code>, jos palvelimen käytäntö vaatii sitä.</p>
+<h3 id="fortinet_host_checkhostcheck">fortinet_host_check.hostcheck</h3>
+<p>Fortinetin hostcheck-tulosmerkkijono.</p>
+<p>Tavanomainen muoto on <code>&lt;security-status&gt;,&lt;os-version&gt;</code>, esimerkiksi <code>0100,10.0.19042</code>. <code>security-status</code> sisältää neljä <code>0</code>- tai <code>1</code>-merkkiä, jotka edustavat järjestyksessä kolmannen osapuolen palomuuria, kolmannen osapuolen virustorjuntaa, FortiClient-palomuuria ja FortiClient-virustorjuntaa.</p>
+<h3 id="fortinet_host_checkcheck_virtual_desktop">fortinet_host_check.check_virtual_desktop</h3>
+<p>Fortinetin virtuaalityöpöytätarkistuksen tulosmerkkijono.</p>
+<p>FortiClient lähettää tavallisesti kaksoispisteillä erotellut MAC-osoitteet <code>|</code>-merkillä yhdistettyinä, esimerkiksi <code>74:78:27:4d:81:93|84:1b:77:3a:95:84</code>.</p>
+<h3 id="no_udp">no_udp</h3>
+<p>Poista DTLS- tai ESP-toissijainen datakanava käytöstä ja käytä vain TLS-datakanavaa.</p>
+<h3 id="dtls_local_port">dtls_local_port</h3>
+<p>Suoran DTLS- tai ESP-toissijaisen datakanavan käyttämä paikallinen UDP-portti.</p>
+<p>Oletuksena käytetään automaattisesti valittua tilapäistä porttia.</p>
+<h3 id="compression_disabled">compression_disabled</h3>
+<p>Poista AnyConnectin pakkausneuvottelu käytöstä.</p>
+<p>Oletuksena CSTP:lle ja DTLS:lle neuvotellaan tilaton <code>oc-lz4</code>- ja <code>lzs</code>-pakkaus, jos palvelin tukee sitä.</p>
+<p>Ei voi käyttää yhdessä, kun <code>compression_mode</code> on <code>all</code>.</p>
+<h3 id="compression_mode">compression_mode</h3>
+<p>AnyConnectin pakkaustila, jokin seuraavista:</p>
+<ul>
+<li><code>stateless</code>: Mainosta tilatonta <code>oc-lz4</code>- ja <code>lzs</code>-pakkausta.</li>
+<li><code>all</code>: Mainosta lisäksi tilallista <code>deflate</code>-pakkausta CSTP:lle.</li>
+</ul>
+<p>Oletuksena käytetään arvoa <code>stateless</code>.</p>
+<h3 id="ipv6_disabled">ipv6_disabled</h3>
+<p>Poista käytöstä IPv6-tunnelimäärityksen pyytäminen ja käyttö.</p>
+<h3 id="http_keepalive_disabled">http_keepalive_disabled</h3>
+<p>Poista HTTP-yhteyksien uudelleenkäyttö käytöstä todennus- ja määrityspyyntöjen aikana.</p>
+<h3 id="xml_post_disabled">xml_post_disabled</h3>
+<p>Poista AnyConnectin XML POST -todennus käytöstä ja aloita todennus vanhalla GET-kululla.</p>
+<h3 id="external_auth_disabled">external_auth_disabled</h3>
+<p>Poista ulkoisen selaimen todennus, kuten SSO ja SAML, käytöstä AnyConnectille, GlobalProtectille ja Fortinetille.</p>
+<h3 id="password_authentication_disabled">password_authentication_disabled</h3>
+<p>Keskeytä AnyConnect-todennus, jos palvelin palauttaa muun kuin onnistumista ilmaisevan todennuslomakkeen, OpenConnectin <code>--no-passwd</code>-toiminnan mukaisesti.</p>
+<h3 id="tcp_keep_alive_enabled">tcp_keep_alive_enabled</h3>
+<p>Ota TCP keep alive käyttöön suorissa VPN-palvelinyhteyksissä.</p>
+<p>Myös <code>tcp_keep_alive</code>- tai <code>tcp_keep_alive_interval</code>-kentän asettaminen ottaa sen käyttöön. Jos se otetaan käyttöön ilman kumpaakaan kestoa, käytetään käyttöjärjestelmän oletusarvoja.</p>
+<p>Ei voi käyttää yhdessä kentän <code>disable_tcp_keep_alive</code> kanssa.</p>
+<h3 id="pfs">pfs</h3>
+<p>Vaadi eteenpäin salaavia (forward secrecy) TLS-salausalgoritmeja TLS 1.2:lle ja aiemmille.</p>
+<h3 id="mtu">mtu</h3>
+<p>Ensisijainen tunnelin MTU.</p>
+<p>Neuvoteltu MTU rajoitetaan tähän arvoon.</p>
+<p>Nollasta poikkeavia arvoja, jotka ovat alle <code>576</code>, käsitellään arvona <code>576</code>. Enimmäisarvo on <code>65535</code>.</p>
+<h3 id="base_mtu">base_mtu</h3>
+<p>Polun perus-MTU, jonka avulla lasketaan AnyConnectin, GlobalProtectin, F5:n ja Fortinetin tunnelin MTU ulomman IP:n, siirron ja protokollan yleiskustannusten jälkeen.</p>
+<p>Oletuksena käytetään arvoa <code>1406</code>.</p>
+<p>Nämä muunnelmat käsittelevät alle <code>1280</code>:n arvoja arvona <code>1280</code>. Enimmäisarvo on <code>65535</code>.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Ohita Dead Peer Detection -väli.</p>
+<p>Oletuksena käytetään palvelimen antamaa tai muunnelmakohtaista väliä.</p>
+<p>Alle <code>2s</code>:n positiivisia arvoja käsitellään arvona <code>2s</code>. Arvo ei saa olla negatiivinen.</p>
+<h3 id="reconnect_timeout">reconnect_timeout</h3>
+<p>Epäonnistuneiden uudelleenyhdistämisyritysten jälkeinen suurin kertynyt odotusaika.</p>
+<p>Oletuksena käytetään arvoa <code>300s</code>.</p>
+<p>Arvo ei saa olla negatiivinen.</p>
+<h3 id="trojan_interval">trojan_interval</h3>
+<p>Ohita GlobalProtect HIP -raporttien tai Network Connect TNCC -tarkistusten välinen aika.</p>
+<p>Oletuksena käytetään palvelimen antamaa väliä. GlobalProtect käyttää arvoa <code>1h</code>, jos palvelin ei anna väliä.</p>
+<p>Arvo ei saa olla negatiivinen.</p>
+<h3 id="queue_length">queue_length</h3>
+<p>Saapuvien ja lähtevien pakettien jonon pituus VPN-siirron ja tunneliliitännän välillä.</p>
+<p>Oletuksena käytetään arvoa <code>32</code>.</p>
+<h3 id="allow_insecure_crypto">allow_insecure_crypto</h3>
+<p>Ota käyttöön heikot TLS- ja DTLS-salausalgoritmit sekä vanhojen VPN-palvelimien vaatima TLS 1.0 -yhteensopivuus.</p>
+<p>Oletuksena pois käytöstä; muuten alle 1.2:n TLS-versiot hylätään.</p>
+<h3 id="tls">tls</h3>
+<p>OpenConnectin TLS-määritys.</p>
+<h3 id="tlsinsecure">tls.insecure</h3>
+<p>Poista VPN-palvelimen varmenteen ja isäntänimen tarkistus käytöstä.</p>
+<p>Oletuksena pois käytöstä. Käytä mieluummin kenttää <code>tls.certificate_authority</code> tai <code>tls.peer_fingerprint</code>, kun mahdollista.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>Palvelimen nimi, jota käytetään TLS SNI:ssä ja varmenteen isäntänimen tarkistuksessa.</p>
+<p>Oletuksena käytetään <code>server</code>-kentän isäntänimeä.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Sallitut palvelinvarmenteiden sormenjäljet. Voit määrittää yksittäisen merkkijonon tai luettelon.</p>
+<p>Tuetut muodot:</p>
+<ul>
+<li>Etuliitteetön SHA-1-varmennesormenjälki, joka on yhteensopiva OpenConnectin <code>--servercert</code>-valitsimen kanssa.</li>
+<li><code>sha1:&lt;hex&gt;</code>: SHA-1 SPKI -sormenjälki.</li>
+<li><code>sha256:&lt;hex&gt;</code>: SHA-256 SPKI -sormenjälki.</li>
+<li><code>pin-sha256:&lt;base64&gt;</code>: Base64-koodattu SHA-256 SPKI -kiinnitys.</li>
+</ul>
+<p>Koodatun sormenjäljen voi kaikissa muodoissa lyhentää vähintään neljän merkin etuliitteeksi. Kun tämä on määritetty, vastapuolen varmenteen on vastattava jotakin näistä sormenjäljistä; vastaavuus voi hyväksyä varmenteen, joka ei muuten ole luotettu.</p>
+<h3 id="tlssystem_trust_disabled">tls.system_trust_disabled</h3>
+<p>Poista järjestelmän CA-varmennevarasto käytöstä.</p>
+<p>Kun tämä on käytössä, muodosta luottamus kentällä <code>tls.certificate_authority</code> tai <code>tls.peer_fingerprint</code>.</p>
+<h3 id="tlscertificate_authority">tls.certificate_authority</h3>
+<p>Lisäluotettujen CA-varmenteiden sisältö PEM-muodossa.</p>
+<p>Varmenteet lisätään järjestelmän varmennevarastoon.</p>
+<p>Ei voi käyttää yhdessä kentän <code>tls.certificate_authority_path</code> kanssa.</p>
+<h3 id="tlscertificate_authority_path">tls.certificate_authority_path</h3>
+<p>Polku lisäluotettuihin CA-varmenteisiin PEM-muodossa.</p>
+<p>Varmenteet lisätään järjestelmän varmennevarastoon.</p>
+<p>Ei voi käyttää yhdessä kentän <code>tls.certificate_authority</code> kanssa.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Asiakasvarmenneketjun sisältö PEM-muodossa.</p>
+<p>Ei voi käyttää yhdessä kentän <code>tls.client_certificate_path</code> kanssa.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Polku asiakasvarmenneketjuun PEM-muodossa.</p>
+<p>Ei voi käyttää yhdessä kentän <code>tls.client_certificate</code> kanssa.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>Asiakkaan yksityisen avaimen sisältö PEM-muodossa.</p>
+<p>Ei voi käyttää yhdessä kentän <code>tls.client_key_path</code> kanssa.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>Polku asiakkaan yksityiseen avaimeen PEM-muodossa.</p>
+<p>Ei voi käyttää yhdessä kentän <code>tls.client_key</code> kanssa.</p>
+<p>Asiakasvarmenne ja avain on joko määritettävä molemmat tai jätettävä molemmat tyhjiksi.</p>
+<h3 id="tlsclient_key_password">tls.client_key_password</h3>
+<p>Salatun asiakkaan yksityisen avaimen salasana.</p>
+<h3 id="tlsmca_certificate">tls.mca_certificate</h3>
+<p>AnyConnectin monivarmennetodennuksen (MCA) varmenneketjun sisältö PEM-muodossa.</p>
+<p>Ei voi käyttää yhdessä kentän <code>tls.mca_certificate_path</code> kanssa.</p>
+<h3 id="tlsmca_certificate_path">tls.mca_certificate_path</h3>
+<p>Polku AnyConnectin monivarmennetodennuksen (MCA) varmenneketjuun PEM-muodossa.</p>
+<p>Ei voi käyttää yhdessä kentän <code>tls.mca_certificate</code> kanssa.</p>
+<h3 id="tlsmca_key">tls.mca_key</h3>
+<p>AnyConnectin monivarmennetodennuksen (MCA) yksityisen avaimen sisältö PEM-muodossa.</p>
+<p>Ei voi käyttää yhdessä kentän <code>tls.mca_key_path</code> kanssa.</p>
+<h3 id="tlsmca_key_path">tls.mca_key_path</h3>
+<p>Polku AnyConnectin monivarmennetodennuksen (MCA) yksityiseen avaimeen PEM-muodossa.</p>
+<p>Ei voi käyttää yhdessä kentän <code>tls.mca_key</code> kanssa.</p>
+<p>MCA-varmenne ja avain on joko määritettävä molemmat tai jätettävä molemmat tyhjiksi.</p>
+<h3 id="tlsmca_key_password">tls.mca_key_password</h3>
+<p>Salatun MCA-yksityisen avaimen salasana.</p>
+<h3 id="form_entries">form_entries</h3>
+<p>Todennuslomakkeen kenttien ohitukset.</p>
+<p>Merkintä täsmätään kentällä <code>submission_key</code>, jos se on määritetty, muuten kenttien <code>form_id</code> ja <code>name</code> yhdistelmällä. Myöhemmät täsmäävät merkinnät ovat etusijalla.</p>
+<h3 id="form_entriesform_id">form_entries.form_id</h3>
+<p>Todennuslomakkeen tunniste, jota käytetään kentän <code>form_entries.name</code> kanssa, kun <code>form_entries.submission_key</code> on tyhjä.</p>
+<h3 id="form_entriessubmission_key">form_entries.submission_key</h3>
+<p>Todennuskentän lähetysavain.</p>
+<p>Joko <code>form_entries.submission_key</code> tai sekä <code>form_entries.form_id</code> että <code>form_entries.name</code> vaaditaan.</p>
+<h3 id="form_entriesname">form_entries.name</h3>
+<p>Todennuskentän nimi, jota käytetään kentän <code>form_entries.form_id</code> kanssa, kun <code>form_entries.submission_key</code> on tyhjä.</p>
+<h3 id="form_entriesvalue">form_entries.value</h3>
+<p>Arvo, joka annetaan automaattisesti vastaavaan todennuskenttään.</p>
+<p>Ei voi käyttää yhdessä kentän <code>form_entries.promote</code> kanssa.</p>
+<h3 id="form_entriespromote">form_entries.promote</h3>
+<p>Kysy vastaavaa todennuskenttää vuorovaikutteisesti automaattisen arvon antamisen sijaan.</p>
+<p>Ei voi käyttää yhdessä kentän <code>form_entries.value</code> kanssa.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="sing-box 1.15.0:sta alkaen"></aside>
+<p>Salli päätepisteen yhteyden katkaiseminen tarvittaessa.</p>
+<h2 id="udp-nat-fields">UDP NAT -kentät</h2>
+<p>Katso lisätietoja kohdasta <a href="/fi/docs/configuration/shared/udp-nat/">UDP NAT -kentät</a>.</p>
+<h2 id="dial-fields">Dial-kentät</h2>
+<p>Katso lisätietoja kohdasta <a href="/fi/docs/configuration/shared/dial/">Dial-kentät</a>.</p>
+<h2 id="interactive-authentication">Vuorovaikutteinen todennus</h2>
+<p>Todenna ja hallitse päätepistettä sing-boxin hallintapaneelin tai minkä tahansa sing-boxin graafisen asiakkaan kohdassa <code>Työkalut</code> &gt; <code>Päätepisteet</code>.</p>
+<h2 id="dns">DNS</h2>
+<p>Määritä <a href="/fi/docs/configuration/dns/server/openconnect/">OpenConnect-DNS-palvelin</a>, jotta lähetettyjä DNS-asetuksia käytetään.</p>
+14:["$","$L23",null,{"lang":"fi","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenConnect-asiakas","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"OpenConnect-asiakas · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/fi/docs/configuration/endpoint/openconnect/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

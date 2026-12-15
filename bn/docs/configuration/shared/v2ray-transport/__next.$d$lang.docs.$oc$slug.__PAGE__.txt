@@ -1,0 +1,197 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2c47,<p>V2Ray ট্রান্সপোর্ট হলো v2ray কর্তৃক উদ্ভাবিত প্রাইভেট প্রোটোকলের একটি সেট, যা অন্যান্য প্রোটোকলের নামকেও দূষিত করেছে, যেমন
+clash-এ <code>trojan-grpc</code>।</p>
+<h3 id="structure">গঠন</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;&quot;
+}
+</code></pre>
+<p>উপলব্ধ ট্রান্সপোর্ট:</p>
+<ul>
+<li>HTTP</li>
+<li>WebSocket</li>
+<li>QUIC</li>
+<li>gRPC</li>
+<li>HTTPUpgrade</li>
+</ul>
+<aside data-type="warn" data-title="v2ray-core-এর সাথে পার্থক্য">
+<ul>
+<li>কোনো TCP ট্রান্সপোর্ট নেই; সাধারণ HTTP, HTTP ট্রান্সপোর্টে একীভূত করা হয়েছে।</li>
+<li>কোনো mKCP ট্রান্সপোর্ট নেই।</li>
+<li>কোনো DomainSocket ট্রান্সপোর্ট নেই।</li>
+</ul>
+</aside>
+<aside data-type="info" data-title="">
+<p>বিষয়বস্তুতে শুধুমাত্র একটি আইটেম থাকলে আপনি JSON অ্যারে <code>[]</code> ট্যাগ উপেক্ষা করতে পারেন।</p>
+</aside>
+<h3 id="http">HTTP</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;http&quot;,
+  &quot;host&quot;: [],
+  &quot;path&quot;: &quot;&quot;,
+  &quot;method&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;idle_timeout&quot;: &quot;15s&quot;,
+  &quot;ping_timeout&quot;: &quot;15s&quot;
+}
+</code></pre>
+<aside data-type="warn" data-title="v2ray-core-এর সাথে পার্থক্য">
+<p>TLS বাধ্যতামূলক নয়। TLS কনফিগার করা না থাকলে সাধারণ HTTP 1.1 ব্যবহৃত হয়।</p>
+</aside>
+<h4 id="host">host</h4>
+<p>হোস্ট ডোমেইনের তালিকা।</p>
+<p>ক্লায়েন্ট এলোমেলোভাবে বেছে নেবে এবং খালি না থাকলে সার্ভার যাচাই করবে।</p>
+<h4 id="path">path</h4>
+<aside data-type="warn" data-title="">
+<p>V2Ray-এর ডকুমেন্টেশনে বলা আছে যে সার্ভার ও ক্লায়েন্টের মধ্যে পাথ সামঞ্জস্যপূর্ণ হতে হবে,
+কিন্তু প্রকৃত কোড ক্লায়েন্টকে পাথে যেকোনো সাফিক্স যোগ করার অনুমতি দেয়।
+sing-box V2Ray-এর মতোই আচরণ ব্যবহার করে, তবে লক্ষ্য করুন যে <code>WebSocket</code> ও <code>HTTPUpgrade</code> ট্রান্সপোর্টে এই আচরণ নেই।</p>
+</aside>
+<p>HTTP রিকোয়েস্টের পাথ।</p>
+<p>সার্ভার যাচাই করবে।</p>
+<h4 id="method">method</h4>
+<p>HTTP রিকোয়েস্টের মেথড।</p>
+<p>খালি না থাকলে সার্ভার যাচাই করবে।</p>
+<h4 id="headers">headers</h4>
+<p>HTTP রিকোয়েস্টের অতিরিক্ত হেডার।</p>
+<p>খালি না থাকলে সার্ভার রেসপন্সে লিখবে।</p>
+<h4 id="idle_timeout">idle_timeout</h4>
+<p>HTTP2 সার্ভারে:</p>
+<p>নিষ্ক্রিয় ক্লায়েন্টদের কতক্ষণ পর একটি GOAWAY ফ্রেম দিয়ে বন্ধ করা হবে তা নির্দিষ্ট করে। PING ফ্রেমকে সক্রিয়তা হিসেবে গণ্য করা হয় না।</p>
+<p>HTTP2 ক্লায়েন্টে:</p>
+<p>সংযোগে কোনো ফ্রেম না এলে কত সময় পর একটি ping ফ্রেম ব্যবহার করে হেলথ চেক করা হবে তা নির্দিষ্ট করে।
+অনুগ্রহ করে লক্ষ্য করুন যে ping রেসপন্স একটি প্রাপ্ত ফ্রেম হিসেবে গণ্য হয়, তাই সংযোগে অন্য কোনো
+ট্র্যাফিক না থাকলে প্রতি বিরতিতে হেলথ চেক চালানো হবে। মান শূন্য হলে কোনো হেলথ চেক করা হবে না।</p>
+<p>ডিফল্টভাবে শূন্য ব্যবহৃত হয়।</p>
+<h4 id="ping_timeout">ping_timeout</h4>
+<p>HTTP2 ক্লায়েন্টে:</p>
+<p>একটি PING ফ্রেম পাঠানোর পর যে টাইমআউট সময়ের মধ্যে উত্তর পাওয়া আবশ্যক তা নির্দিষ্ট করে।
+নির্দিষ্ট টাইমআউট সময়ের মধ্যে PING ফ্রেমের উত্তর না পাওয়া গেলে সংযোগটি বন্ধ করে দেওয়া হবে।
+ডিফল্ট টাইমআউট সময়কাল 15 সেকেন্ড।</p>
+<h3 id="websocket">WebSocket</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ws&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;max_early_data&quot;: 0,
+  &quot;early_data_header_name&quot;: &quot;&quot;
+}
+</code></pre>
+<h4 id="path-1">path</h4>
+<p>HTTP রিকোয়েস্টের পাথ।</p>
+<p>সার্ভার যাচাই করবে।</p>
+<h4 id="headers-1">headers</h4>
+<p>HTTP রিকোয়েস্টের অতিরিক্ত হেডার।</p>
+<p>খালি না থাকলে সার্ভার রেসপন্সে লিখবে।</p>
+<h4 id="max_early_data">max_early_data</h4>
+<p>রিকোয়েস্টে অনুমোদিত পেলোডের আকার। শূন্য না হলে চালু থাকে।</p>
+<h4 id="early_data_header_name">early_data_header_name</h4>
+<p>আর্লি ডেটা ডিফল্টভাবে হেডারের পরিবর্তে পাথে পাঠানো হয়।</p>
+<p>Xray-core-এর সাথে সামঞ্জস্যপূর্ণ হতে এটি <code>Sec-WebSocket-Protocol</code>-এ সেট করুন।</p>
+<p>এটি সার্ভারের সাথে সামঞ্জস্যপূর্ণ হতে হবে।</p>
+<h3 id="quic">QUIC</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;quic&quot;
+}
+</code></pre>
+<aside data-type="warn" data-title="v2ray-core-এর সাথে পার্থক্য">
+<p>কোনো অতিরিক্ত এনক্রিপশন সমর্থন নেই:
+এটি মূলত দ্বৈত এনক্রিপশন। এবং এখানে Xray-core v2ray-core-এর সাথে সামঞ্জস্যপূর্ণ নয়।</p>
+</aside>
+<h3 id="grpc">gRPC</h3>
+<aside data-type="info" data-title="">
+<p>স্ট্যান্ডার্ড gRPC-এর সামঞ্জস্যতা ভালো হলেও পারফরম্যান্স দুর্বল এবং এটি ডিফল্টভাবে অন্তর্ভুক্ত নয়, দেখুন <a href="/bn/docs/installation/build-from-source/#build-tags">ইনস্টলেশন</a>।</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;grpc&quot;,
+  &quot;service_name&quot;: &quot;TunService&quot;,
+  &quot;idle_timeout&quot;: &quot;15s&quot;,
+  &quot;ping_timeout&quot;: &quot;15s&quot;,
+  &quot;permit_without_stream&quot;: false
+}
+</code></pre>
+<h4 id="service_name">service_name</h4>
+<p>gRPC-এর সার্ভিস নাম।</p>
+<h4 id="idle_timeout-1">idle_timeout</h4>
+<p>স্ট্যান্ডার্ড gRPC সার্ভার/ক্লায়েন্টে:</p>
+<p>এই সময়কালের পরেও ট্রান্সপোর্টে কোনো সক্রিয়তা দেখা না গেলে,
+সংযোগটি এখনও সক্রিয় আছে কি না তা যাচাই করতে এটি ক্লায়েন্টকে পিং করে।</p>
+<p>ডিফল্ট gRPC সার্ভার/ক্লায়েন্টে:</p>
+<p>HTTP ট্রান্সপোর্টের সংশ্লিষ্ট সেটিংয়ের মতোই আচরণ করে।</p>
+<h4 id="ping_timeout-1">ping_timeout</h4>
+<p>স্ট্যান্ডার্ড gRPC সার্ভার/ক্লায়েন্টে:</p>
+<p>কিপঅ্যালাইভ চেক করার পর ক্লায়েন্ট সক্রিয়তার জন্য যে টাইমআউট সময় অপেক্ষা করবে।
+কোনো সক্রিয়তা শনাক্ত না হলে সংযোগটি বন্ধ করে দেওয়া হবে।</p>
+<p>ডিফল্ট gRPC সার্ভার/ক্লায়েন্টে:</p>
+<p>HTTP ট্রান্সপোর্টের সংশ্লিষ্ট সেটিংয়ের মতোই আচরণ করে।</p>
+<h4 id="permit_without_stream">permit_without_stream</h4>
+<p>স্ট্যান্ডার্ড gRPC ক্লায়েন্টে:</p>
+<p>চালু থাকলে কোনো সক্রিয় সংযোগ না থাকলেও ক্লায়েন্ট ট্রান্সপোর্ট কিপঅ্যালাইভ পিং পাঠায়।
+বন্ধ থাকলে কোনো সক্রিয় সংযোগ না থাকলে <code>idle_timeout</code> ও <code>ping_timeout</code> উপেক্ষা করা হয় এবং কোনো কিপঅ্যালাইভ
+পিং পাঠানো হয় না।</p>
+<p>ডিফল্টভাবে বন্ধ থাকে।</p>
+<h3 id="httpupgrade">HTTPUpgrade</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;httpupgrade&quot;,
+  &quot;host&quot;: &quot;&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {}
+}
+</code></pre>
+<h4 id="host-1">host</h4>
+<p>হোস্ট ডোমেইন।</p>
+<p>খালি না থাকলে সার্ভার যাচাই করবে।</p>
+<h4 id="path-2">path</h4>
+<p>HTTP রিকোয়েস্টের পাথ।</p>
+<p>সার্ভার যাচাই করবে।</p>
+<h4 id="headers-2">headers</h4>
+<p>HTTP রিকোয়েস্টের অতিরিক্ত হেডার।</p>
+<p>খালি না থাকলে সার্ভার রেসপন্সে লিখবে।</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"bn","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"V2Ray ট্রান্সপোর্ট","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/v2ray-transport","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"bn","slug":["configuration","shared","v2ray-transport"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"bn","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"bn","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"V2Ray ট্রান্সপোর্ট · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/bn/docs/configuration/shared/v2ray-transport/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,271 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/route/rule_action","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"vi","slug":["configuration","route","rule_action"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"vi","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","vi","docs","configuration","route","rule_action",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"vi","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T3160,<aside data-type="info" data-title="Thay đổi trong sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+<li>⚠️ <a href="#reject">reject</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Thay đổi trong sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#disable_optimistic_cache">resolve.disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">resolve.timeout</a></li>
+<li>➕ <a href="#tls_spoof">tls_spoof</a></li>
+<li>➕ <a href="#tls_spoof_method">tls_spoof_method</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Thay đổi trong sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#tls_fragment">tls_fragment</a></li>
+<li>➕ <a href="#tls_fragment_fallback_delay">tls_fragment_fallback_delay</a></li>
+<li>➕ <a href="#tls_record_fragment">tls_record_fragment</a></li>
+<li>➕ <a href="#disable_cache">resolve.disable_cache</a></li>
+<li>➕ <a href="#rewrite_ttl">resolve.rewrite_ttl</a></li>
+<li>➕ <a href="#client_subnet">resolve.client_subnet</a></li>
+</ul>
+</aside>
+<h2 id="final-actions">Hành động cuối</h2>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;, // mặc định
+  &quot;outbound&quot;: &quot;&quot;,
+ 
+  ... // Các trường route-options
+}
+</code></pre>
+<p><code>route</code> kế thừa hành vi quy tắc cổ điển là định tuyến kết nối đến outbound đã chỉ định.</p>
+<h4 id="outbound">outbound</h4>
+<p><strong>Bắt buộc</strong></p>
+<p>Tag của outbound đích.</p>
+<h4 id="route-options-fields">Các trường route-options</h4>
+<p>Xem các trường <code>route-options</code> bên dưới.</p>
+<h3 id="bypass">bypass</h3>
+<aside data-type="info" data-title="">
+<p>Chỉ hỗ trợ trên Linux khi bật <code>auto_redirect</code>.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;bypass&quot;,
+  &quot;outbound&quot;: &quot;&quot;,
+
+  ... // Các trường route-options
+}
+</code></pre>
+<p><code>bypass</code> bỏ qua sing-box ở cấp nhân cho các kết nối tự động chuyển hướng trong giai đoạn khớp trước.</p>
+<p>Đối với các kết nối không tự động chuyển hướng và các kết nối đã thiết lập,
+nếu chỉ định <code>outbound</code>, hành vi giống như <code>route</code>;
+nếu không, quy tắc sẽ bị bỏ qua.</p>
+<h4 id="outbound-1">outbound</h4>
+<p>Tag của outbound đích.</p>
+<p>Nếu không được chỉ định, quy tắc chỉ khớp trong <a href="/vi/docs/configuration/shared/pre-match/">khớp trước</a>
+từ tự động chuyển hướng và sẽ bị bỏ qua trong các ngữ cảnh khác.</p>
+<h4 id="route-options-fields-1">Các trường route-options</h4>
+<p>Xem các trường <code>route-options</code> bên dưới.</p>
+<h3 id="reject">reject</h3>
+<aside data-type="info" data-title="Thay đổi trong sing-box 1.13.0">
+<p>Bạn có thể từ chối (hoặc trả lời trực tiếp) yêu cầu ICMP echo (ping) bằng hành động <code>reject</code>.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;default&quot;, // mặc định
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code> từ chối kết nối.</p>
+<p>Phương thức được chỉ định sẽ được dùng để từ chối kết nối tun nếu hành động <code>sniff</code> chưa được thực hiện.</p>
+<p>Đối với các kết nối không phải tun và các kết nối đã thiết lập, kết nối chỉ bị đóng.</p>
+<h4 id="method">method</h4>
+<p>Đối với kết nối TCP và UDP:</p>
+<ul>
+<li><code>default</code>: Trả lời bằng TCP RST cho kết nối TCP, và ICMP port unreachable cho gói UDP.</li>
+<li><code>drop</code>: Hủy gói tin.</li>
+</ul>
+<p>Đối với yêu cầu ICMP echo:</p>
+<ul>
+<li><code>default</code>: Trả lời bằng ICMP host unreachable.</li>
+<li><code>drop</code>: Hủy gói tin.</li>
+<li><code>reply</code>: Trả lời bằng ICMP echo reply.</li>
+</ul>
+<h4 id="no_drop">no_drop</h4>
+<p>Nếu không bật, <code>method</code> sẽ tạm thời bị ghi đè thành <code>drop</code> sau 50 lần kích hoạt trong 30 giây.</p>
+<p>Không khả dụng khi <code>method</code> được đặt thành drop.</p>
+<h3 id="hijack-dns">hijack-dns</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;hijack-dns&quot;
+}
+</code></pre>
+<p><code>hijack-dns</code> chặn chuyển hướng các yêu cầu DNS tới mô-đun DNS của sing-box.</p>
+<h2 id="non-final-actions">Hành động không cuối</h2>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;override_address&quot;: &quot;&quot;,
+  &quot;override_port&quot;: 0,
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;fallback_delay&quot;: &quot;&quot;,
+  &quot;udp_disable_domain_unmapping&quot;: false,
+  &quot;udp_connect&quot;: false,
+  &quot;udp_timeout&quot;: &quot;&quot;,
+  &quot;tls_fragment&quot;: false,
+  &quot;tls_fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;tls_record_fragment&quot;: false,
+  &quot;tls_spoof&quot;: &quot;&quot;,
+  &quot;tls_spoof_method&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>route-options</code> đặt các tùy chọn cho việc định tuyến.</p>
+<h4 id="override_address">override_address</h4>
+<p>Ghi đè địa chỉ đích của kết nối.</p>
+<h4 id="override_port">override_port</h4>
+<p>Ghi đè cổng đích của kết nối.</p>
+<h4 id="network_strategy">network_strategy</h4>
+<p>Xem <a href="/vi/docs/configuration/shared/dial/#network_strategy">Trường Dial</a> để biết chi tiết.</p>
+<p>Chỉ có hiệu lực nếu outbound là direct mà không đặt <code>outbound.bind_interface</code>,
+<code>outbound.inet4_bind_address</code> và <code>outbound.inet6_bind_address</code>.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<p>Xem <a href="/vi/docs/configuration/shared/dial/#fallback_delay">Trường Dial</a> để biết chi tiết.</p>
+<h4 id="udp_disable_domain_unmapping">udp_disable_domain_unmapping</h4>
+<p>Nếu bật, đối với các yêu cầu proxy UDP gửi đến một tên miền,
+địa chỉ gói gốc sẽ được gửi trong phản hồi thay vì tên miền đã ánh xạ.</p>
+<p>Tùy chọn này dùng để tương thích với các ứng dụng khách
+không hỗ trợ nhận gói UDP có địa chỉ tên miền, chẳng hạn như Surge.</p>
+<h4 id="udp_connect">udp_connect</h4>
+<p>Nếu bật, cố gắng kết nối trực tiếp kết nối UDP tới đích thay vì lắng nghe.</p>
+<h4 id="udp_timeout">udp_timeout</h4>
+<p>Thời gian chờ cho kết nối UDP.</p>
+<p>Đặt giá trị lớn hơn thời gian chờ UDP trong inbound sẽ không có tác dụng.</p>
+<p>Giá trị mặc định cho các kết nối đã nhận diện giao thức:</p>
+<table>
+<thead>
+<tr><th>Thời gian chờ</th><th>Giao thức</th></tr>
+</thead>
+<tbody>
+<tr><td><code>10s</code></td><td><code>dns</code>, <code>ntp</code>, <code>stun</code></td></tr>
+<tr><td><code>30s</code></td><td><code>quic</code>, <code>dtls</code></td></tr>
+</tbody>
+</table>
+<p>Nếu chưa nhận diện giao thức, các cổng sau sẽ mặc định được nhận dạng là giao thức tương ứng:</p>
+<table>
+<thead>
+<tr><th>Cổng</th><th>Giao thức</th></tr>
+</thead>
+<tbody>
+<tr><td>53</td><td><code>dns</code></td></tr>
+<tr><td>123</td><td><code>ntp</code></td></tr>
+<tr><td>443</td><td><code>quic</code></td></tr>
+<tr><td>3478</td><td><code>stun</code></td></tr>
+</tbody>
+</table>
+<h4 id="tls_fragment">tls_fragment</h4>
+<p>Phân mảnh quá trình bắt tay TLS để vượt tường lửa.</p>
+<p>Tính năng này nhằm vượt qua các tường lửa đơn giản dựa trên <strong>khớp gói tin văn bản thuần</strong>,
+và không nên dùng để vượt kiểm duyệt thực sự.</p>
+<p>Do hiệu năng kém, hãy thử <code>tls_record_fragment</code> trước và chỉ áp dụng cho các tên máy chủ đã biết bị chặn.</p>
+<p>Trên Linux, nền tảng Apple và Windows (yêu cầu quyền quản trị viên),
+thời gian chờ có thể được tự động phát hiện. Nếu không, sẽ chuyển sang
+chờ một khoảng thời gian cố định do <code>tls_fragment_fallback_delay</code> chỉ định.</p>
+<p>Ngoài ra, nếu thời gian chờ thực tế nhỏ hơn 20ms, cũng sẽ chuyển sang chờ thời gian cố định,
+vì đích được coi là cục bộ hoặc đứng sau proxy trong suốt.</p>
+<h4 id="tls_fragment_fallback_delay">tls_fragment_fallback_delay</h4>
+<p>Giá trị dự phòng được dùng khi phân đoạn TLS không thể tự động xác định thời gian chờ.</p>
+<p>Mặc định sử dụng <code>500ms</code>.</p>
+<h4 id="tls_record_fragment">tls_record_fragment</h4>
+<p>Phân mảnh quá trình bắt tay TLS thành nhiều bản ghi TLS để vượt tường lửa.</p>
+<h4 id="tls_spoof">tls_spoof</h4>
+<aside data-type="info" data-title="Kể từ sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>Chỉ hỗ trợ trên Linux, macOS và Windows, và yêu cầu quyền nâng cao.</p>
+</aside>
+<p>Chèn một TLS ClientHello giả mạo mang SNI này trước gói thật,
+để đánh lừa các hộp trung gian lọc SNI chỉ cho phép một số tên máy chủ cụ thể.</p>
+<p>Xem <a href="/vi/docs/configuration/shared/tls/#spoof"><code>spoof</code></a> trong TLS outbound để biết chi tiết
+và các quyền cần thiết.</p>
+<h4 id="tls_spoof_method">tls_spoof_method</h4>
+<aside data-type="info" data-title="Kể từ sing-box 1.14.0"></aside>
+<p>Cách phân đoạn giả mạo bị máy chủ thật từ chối. Xem
+<a href="/vi/docs/configuration/shared/tls/#spoof_method"><code>spoof_method</code></a> trong TLS outbound để biết bảng đầy đủ
+các giá trị được chấp nhận và ghi chú nền tảng.</p>
+<h3 id="sniff">sniff</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;sniff&quot;,
+  &quot;sniffer&quot;: [],
+  &quot;timeout&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>sniff</code> thực hiện nhận diện giao thức trên các kết nối.</p>
+<h4 id="sniffer">sniffer</h4>
+<p>Các bộ nhận diện được bật.</p>
+<p>Tất cả các bộ nhận diện đều được bật theo mặc định.</p>
+<p>Các giá trị giao thức khả dụng có thể xem tại <a href="/vi/docs/configuration/route/sniff/">Nhận diện giao thức</a>.</p>
+<h4 id="timeout">timeout</h4>
+<p>Thời gian chờ nhận diện giao thức.</p>
+<p>Mặc định sử dụng <code>300ms</code>.</p>
+<h3 id="resolve">resolve</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;resolve&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null
+}
+</code></pre>
+<p><code>resolve</code> phân giải đích của yêu cầu từ tên miền sang địa chỉ IP.</p>
+<h4 id="server">server</h4>
+<p>Chỉ định tag máy chủ DNS để sử dụng thay vì chọn thông qua định tuyến DNS.</p>
+<h4 id="strategy">strategy</h4>
+<p>Chiến lược phân giải DNS, các giá trị khả dụng là: <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>.</p>
+<p>Mặc định sử dụng <code>dns.strategy</code>.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>Tắt bộ nhớ đệm và không lưu bộ nhớ đệm trong truy vấn này.</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="Kể từ sing-box 1.14.0"></aside>
+<p>Tắt bộ nhớ đệm DNS lạc quan trong truy vấn này.</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>Ghi đè TTL trong phản hồi DNS.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="Kể từ sing-box 1.14.0"></aside>
+<p>Ghi đè thời gian chờ truy vấn DNS cho lần tra cứu này.</p>
+<p>Sẽ ghi đè <code>dns.timeout</code>.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>Mặc định thêm một bản ghi bổ sung OPT <code>edns0-subnet</code> với tiền tố IP được chỉ định vào mọi truy vấn.</p>
+<p>Nếu giá trị là địa chỉ IP thay vì tiền tố, <code>/32</code> hoặc <code>/128</code> sẽ được tự động thêm vào.</p>
+<p>Sẽ ghi đè <code>dns.client_subnet</code>.</p>
+14:["$","$L23",null,{"lang":"vi","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Hành động quy tắc","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Hành động quy tắc · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/vi/docs/configuration/route/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

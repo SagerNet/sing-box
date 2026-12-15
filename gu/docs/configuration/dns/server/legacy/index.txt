@@ -1,0 +1,125 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/server/legacy","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"gu","slug":["configuration","dns","server","legacy"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"gu","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","gu","docs","configuration","dns","server","legacy",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"gu","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T16cb,<aside data-type="error" data-title="sing-box 1.14.0 માં દૂર કરાયું">
+<p>લેગસી DNS સર્વર sing-box 1.12.0 માં અપ્રચલિત થયા અને sing-box 1.14.0 માં દૂર કરાયા, <a href="/gu/docs/migration/#migrate-to-new-dns-server-formats">સ્થાનાંતરણ</a> જુઓ.</p>
+</aside>
+<aside data-type="info" data-title="sing-box 1.9.0 માં ફેરફારો">
+<ul>
+<li>➕ <a href="#client_subnet">client_subnet</a></li>
+</ul>
+</aside>
+<h3 id="structure">માળખું</h3>
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;tag&quot;: &quot;&quot;,
+        &quot;address&quot;: &quot;&quot;,
+        &quot;address_resolver&quot;: &quot;&quot;,
+        &quot;address_strategy&quot;: &quot;&quot;,
+        &quot;strategy&quot;: &quot;&quot;,
+        &quot;detour&quot;: &quot;&quot;,
+        &quot;client_subnet&quot;: &quot;&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+<h3 id="fields">ફીલ્ડ</h3>
+<h4 id="tag">tag</h4>
+<p>DNS સર્વરનો ટૅગ.</p>
+<h4 id="address">address</h4>
+<p><strong>આવશ્યક</strong></p>
+<p>DNS સર્વરનું ઍડ્રેસ.</p>
+<table>
+<thead>
+<tr><th>પ્રોટોકૉલ</th><th>ફૉર્મેટ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>System</code></td><td><code>local</code></td></tr>
+<tr><td><code>TCP</code></td><td><code>tcp://1.0.0.1</code></td></tr>
+<tr><td><code>UDP</code></td><td><code>8.8.8.8</code> <code>udp://8.8.4.4</code></td></tr>
+<tr><td><code>TLS</code></td><td><code>tls://dns.google</code></td></tr>
+<tr><td><code>HTTPS</code></td><td><code>https://1.1.1.1/dns-query</code></td></tr>
+<tr><td><code>QUIC</code></td><td><code>quic://dns.adguard.com</code></td></tr>
+<tr><td><code>HTTP3</code></td><td><code>h3://8.8.8.8/dns-query</code></td></tr>
+<tr><td><code>RCode</code></td><td><code>rcode://refused</code></td></tr>
+<tr><td><code>DHCP</code></td><td><code>dhcp://auto</code> અથવા <code>dhcp://en0</code></td></tr>
+<tr><td><a href="/gu/docs/configuration/dns/fakeip/">FakeIP</a></td><td><code>fakeip</code></td></tr>
+</tbody>
+</table>
+<aside data-type="warn" data-title="">
+<p>Goના બિલ્ટ-ઇન ડિફૉલ્ટ રિઝૉલ્વરને બદલે Android સિસ્ટમ DNS અમલમાં રહે તેની ખાતરી કરવા કમ્પાઇલ સમયે CGO સક્ષમ કરો.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>RCode ટ્રાન્સપોર્ટનો ઉપયોગ ઘણીવાર ક્વેરી બ્લૉક કરવા માટે થાય છે. નિયમો અને <code>disable_cache</code> નિયમ વિકલ્પ સાથે વાપરો.</p>
+</aside>
+<table>
+<thead>
+<tr><th>RCode</th><th>વર્ણન</th></tr>
+</thead>
+<tbody>
+<tr><td><code>success</code></td><td><code>કોઈ ભૂલ નથી</code></td></tr>
+<tr><td><code>format_error</code></td><td><code>ફૉર્મેટ ભૂલ</code></td></tr>
+<tr><td><code>server_failure</code></td><td><code>સર્વર નિષ્ફળતા</code></td></tr>
+<tr><td><code>name_error</code></td><td><code>અસ્તિત્વમાં ન હોય તેવું ડોમેન</code></td></tr>
+<tr><td><code>not_implemented</code></td><td><code>અમલમાં નથી</code></td></tr>
+<tr><td><code>refused</code></td><td><code>ક્વેરી નકારવામાં આવી</code></td></tr>
+</tbody>
+</table>
+<h4 id="address_resolver">address_resolver</h4>
+<p><strong>જો ઍડ્રેસમાં ડોમેન હોય તો આવશ્યક</strong></p>
+<p>ઍડ્રેસમાંનું ડોમેન નામ રિઝૉલ્વ કરવા માટે બીજા સર્વરનો ટૅગ.</p>
+<h4 id="address_strategy">address_strategy</h4>
+<p>ઍડ્રેસમાંનું ડોમેન નામ રિઝૉલ્વ કરવા માટે ડોમેન વ્યૂહરચના.</p>
+<p><code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>માંથી કોઈ એક.</p>
+<p>ખાલી હોય તો <code>dns.strategy</code>નો ઉપયોગ થશે.</p>
+<h4 id="strategy">strategy</h4>
+<p>ડોમેન નામો રિઝૉલ્વ કરવા માટે ડિફૉલ્ટ ડોમેન વ્યૂહરચના.</p>
+<p><code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>માંથી કોઈ એક.</p>
+<p>અન્ય સેટિંગ્સ દ્વારા ઓવરરાઇડ કરાય તો અસર થતી નથી.</p>
+<h4 id="detour">detour</h4>
+<p>DNS સર્વર સાથે કનેક્ટ કરવા માટે આઉટબાઉન્ડનો ટૅગ.</p>
+<p>ખાલી હોય તો ડિફૉલ્ટ આઉટબાઉન્ડનો ઉપયોગ થશે.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>ડિફૉલ્ટ રૂપે દરેક ક્વેરીમાં સ્પષ્ટ કરાયેલા IP પ્રિફિક્સ સાથે <code>edns0-subnet</code> OPT વધારાનો રેકૉર્ડ ઉમેરો.</p>
+<p>જો મૂલ્ય પ્રિફિક્સને બદલે IP ઍડ્રેસ હોય, તો <code>/32</code> અથવા <code>/128</code> આપમેળે ઉમેરાઈ જશે.</p>
+<p><code>rules.[].client_subnet</code> દ્વારા ઓવરરાઇડ કરી શકાય છે.</p>
+<p><code>dns.client_subnet</code>ને ઓવરરાઇડ કરશે.</p>
+14:["$","$L23",null,{"lang":"gu","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"લેગસી","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"લેગસી · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/gu/docs/configuration/dns/server/legacy/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

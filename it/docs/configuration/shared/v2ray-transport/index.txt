@@ -1,0 +1,188 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/v2ray-transport","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"it","slug":["configuration","shared","v2ray-transport"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"it","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","it","docs","configuration","shared","v2ray-transport",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"it","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T1ac7,<p>Il trasporto V2Ray è un insieme di protocolli privati inventati da v2ray, che ha contaminato i nomi di altri protocolli, come
+<code>trojan-grpc</code> in clash.</p>
+<h3 id="structure">Struttura</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;&quot;
+}
+</code></pre>
+<p>Trasporti disponibili:</p>
+<ul>
+<li>HTTP</li>
+<li>WebSocket</li>
+<li>QUIC</li>
+<li>gRPC</li>
+<li>HTTPUpgrade</li>
+</ul>
+<aside data-type="warn" data-title="Differenze rispetto a v2ray-core">
+<ul>
+<li>Nessun trasporto TCP: l’HTTP semplice è stato unito al trasporto HTTP.</li>
+<li>Nessun trasporto mKCP.</li>
+<li>Nessun trasporto DomainSocket.</li>
+</ul>
+</aside>
+<aside data-type="info" data-title="">
+<p>Puoi omettere le parentesi dell’array JSON [] quando il contenuto è un solo elemento</p>
+</aside>
+<h3 id="http">HTTP</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;http&quot;,
+  &quot;host&quot;: [],
+  &quot;path&quot;: &quot;&quot;,
+  &quot;method&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;idle_timeout&quot;: &quot;15s&quot;,
+  &quot;ping_timeout&quot;: &quot;15s&quot;
+}
+</code></pre>
+<aside data-type="warn" data-title="Differenze rispetto a v2ray-core">
+<p>TLS non è obbligatorio. Se TLS non è configurato, viene usato HTTP 1.1 in chiaro.</p>
+</aside>
+<h4 id="host">host</h4>
+<p>Elenco dei domini host.</p>
+<p>Il client ne sceglie uno a caso e il server lo verifica, se non è vuoto.</p>
+<h4 id="path">path</h4>
+<aside data-type="warn" data-title="">
+<p>La documentazione di V2Ray afferma che il percorso tra server e client deve coincidere,
+ma il codice effettivo consente al client di aggiungere qualsiasi suffisso al percorso.
+sing-box adotta lo stesso comportamento di V2Ray, ma tieni presente che questo comportamento non esiste nei trasporti <code>WebSocket</code> e <code>HTTPUpgrade</code>.</p>
+</aside>
+<p>Percorso della richiesta HTTP.</p>
+<p>Il server lo verifica.</p>
+<h4 id="method">method</h4>
+<p>Metodo della richiesta HTTP.</p>
+<p>Il server lo verifica, se non è vuoto.</p>
+<h4 id="headers">headers</h4>
+<p>Intestazioni aggiuntive della richiesta HTTP.</p>
+<p>Se non è vuoto, il server le scrive nella risposta.</p>
+<h4 id="idle_timeout">idle_timeout</h4>
+<p>Nel server HTTP2:</p>
+<p>Specifica il tempo dopo il quale i client inattivi vengono chiusi con un frame GOAWAY. I frame PING non sono considerati attività.</p>
+<p>Nel client HTTP2:</p>
+<p>Specifica il periodo di tempo dopo il quale viene eseguito un controllo di integrità con un frame ping se non sono stati
+ricevuti frame sulla connessione. Tieni presente che una risposta al ping è considerata un frame ricevuto, quindi se non c’è altro
+traffico sulla connessione, il controllo di integrità viene eseguito a ogni intervallo. Se il valore è zero, non viene eseguito
+alcun controllo di integrità.</p>
+<p>Per impostazione predefinita è zero.</p>
+<h4 id="ping_timeout">ping_timeout</h4>
+<p>Nel client HTTP2:</p>
+<p>Specifica il timeout dopo l’invio di un frame PING, entro il quale deve essere ricevuta una risposta.
+Se la risposta al frame PING non viene ricevuta entro il timeout specificato, la connessione viene chiusa.
+Il timeout predefinito è di 15 secondi.</p>
+<h3 id="websocket">WebSocket</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ws&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;max_early_data&quot;: 0,
+  &quot;early_data_header_name&quot;: &quot;&quot;
+}
+</code></pre>
+<h4 id="path-1">path</h4>
+<p>Percorso della richiesta HTTP.</p>
+<p>Il server lo verifica.</p>
+<h4 id="headers-1">headers</h4>
+<p>Intestazioni aggiuntive della richiesta HTTP.</p>
+<p>Se non è vuoto, il server le scrive nella risposta.</p>
+<h4 id="max_early_data">max_early_data</h4>
+<p>Dimensione del payload consentita nella richiesta. Abilitato se diverso da zero.</p>
+<h4 id="early_data_header_name">early_data_header_name</h4>
+<p>Per impostazione predefinita, gli early data vengono inviati nel percorso anziché nell’intestazione.</p>
+<p>Per la compatibilità con Xray-core, impostalo su <code>Sec-WebSocket-Protocol</code>.</p>
+<p>Deve coincidere con il server.</p>
+<h3 id="quic">QUIC</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;quic&quot;
+}
+</code></pre>
+<aside data-type="warn" data-title="Differenze rispetto a v2ray-core">
+<p>Nessun supporto per la crittografia aggiuntiva:
+si tratta essenzialmente di una doppia crittografia. Inoltre, su questo punto Xray-core non è compatibile con v2ray-core.</p>
+</aside>
+<h3 id="grpc">gRPC</h3>
+<aside data-type="info" data-title="">
+<p>il gRPC standard ha una buona compatibilità ma prestazioni scarse e non è incluso per impostazione predefinita, vedi <a href="/it/docs/installation/build-from-source/#build-tags">Installazione</a>.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;grpc&quot;,
+  &quot;service_name&quot;: &quot;TunService&quot;,
+  &quot;idle_timeout&quot;: &quot;15s&quot;,
+  &quot;ping_timeout&quot;: &quot;15s&quot;,
+  &quot;permit_without_stream&quot;: false
+}
+</code></pre>
+<h4 id="service_name">service_name</h4>
+<p>Nome del servizio gRPC.</p>
+<h4 id="idle_timeout-1">idle_timeout</h4>
+<p>Nel server/client gRPC standard:</p>
+<p>Se il trasporto non rileva alcuna attività per questo periodo di tempo,
+invia un ping al client per verificare se la connessione è ancora attiva.</p>
+<p>Nel server/client gRPC predefinito:</p>
+<p>Ha lo stesso comportamento dell’impostazione corrispondente del trasporto HTTP.</p>
+<h4 id="ping_timeout-1">ping_timeout</h4>
+<p>Nel server/client gRPC standard:</p>
+<p>Il timeout durante il quale, dopo aver eseguito un controllo keepalive, il client attende attività.
+Se non viene rilevata alcuna attività, la connessione viene chiusa.</p>
+<p>Nel server/client gRPC predefinito:</p>
+<p>Ha lo stesso comportamento dell’impostazione corrispondente del trasporto HTTP.</p>
+<h4 id="permit_without_stream">permit_without_stream</h4>
+<p>Nel client gRPC standard:</p>
+<p>Se abilitato, il trasporto del client invia ping keepalive anche senza connessioni attive.
+Se disabilitato, in assenza di connessioni attive <code>idle_timeout</code> e <code>ping_timeout</code> vengono ignorati e non viene inviato
+alcun ping keepalive.</p>
+<p>Disabilitato per impostazione predefinita.</p>
+<h3 id="httpupgrade">HTTPUpgrade</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;httpupgrade&quot;,
+  &quot;host&quot;: &quot;&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {}
+}
+</code></pre>
+<h4 id="host-1">host</h4>
+<p>Dominio host.</p>
+<p>Il server lo verifica, se non è vuoto.</p>
+<h4 id="path-2">path</h4>
+<p>Percorso della richiesta HTTP.</p>
+<p>Il server lo verifica.</p>
+<h4 id="headers-2">headers</h4>
+<p>Intestazioni aggiuntive della richiesta HTTP.</p>
+<p>Se non è vuoto, il server le scrive nella risposta.</p>
+14:["$","$L23",null,{"lang":"it","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Trasporto V2Ray","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Trasporto V2Ray · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/it/docs/configuration/shared/v2ray-transport/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

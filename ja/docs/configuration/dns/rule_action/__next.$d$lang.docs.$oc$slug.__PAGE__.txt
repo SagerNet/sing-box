@@ -1,0 +1,274 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T360a,<aside data-type="info" data-title="sing-box 1.14.0での変更">
+<ul>
+<li>⏳ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#evaluate">evaluate</a></li>
+<li>➕ <a href="#respond">respond</a></li>
+<li>➕ <a href="#disable_optimistic_cache">disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">timeout</a></li>
+<li>➕ <a href="#race">race</a></li>
+<li>➕ <a href="#speculative">speculative</a></li>
+<li>➕ <a href="#remove_client_subnet">remove_client_subnet</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0での変更">
+<ul>
+<li>➕ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#predefined">predefined</a></li>
+</ul>
+</aside>
+<h3 id="構造">構造</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;&quot;,
+  &quot;race&quot;: false,
+
+  ... // アクションフィールド
+}
+</code></pre>
+<h4 id="action">action</h4>
+<p>実行するアクション。デフォルトでは<code>route</code>が使用されます。</p>
+<h4 id="race">race</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<p><code>route</code>、<code>respond</code>、<code>reject</code>、および<code>predefined</code>アクションでのみ使用できます。</p>
+<p><a href="/ja/docs/configuration/dns/rule/#match_response"><code>match_response</code></a>が必要です（論理ルールの場合はサブルール内）。
+<code>speculative</code>と競合します。</p>
+<p>デフォルトでは、ルールは記載順に1つずつマッチングされます。<code>match_response</code>を持つルールは参照する応答を待機し、
+そのルールの判定が完了するまで後続のルールはマッチングされません。</p>
+<p><code>race</code>を有効にしたルールはこの順序を保持しません。参照する応答がまだ保留中でもルールのマッチングはそのルールを越えて続行されるため、
+raceルールのマッチングは、ほかのraceルールおよび後続のルールと並行して実行されます。各raceルールは参照する
+応答が揃った時点で判定され、最初にマッチしたraceルールが直ちにルール評価を終了し、
+残りのクエリはキャンセルされます。</p>
+<p><code>race</code>を持たないルールは、引き続き厳密に記載順に適用されます。先行するraceルールがまだ判定されていない間は、
+ほかのマッチしたルールのアクションは、どのraceルールもマッチしなかったことが確定するまで保留されます。</p>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;,  // デフォルト
+  &quot;server&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route</code>は、DNSリクエストを指定したサーバにルーティングする従来のルールの動作を引き継ぎます。</p>
+<h4 id="server">server</h4>
+<p><strong>必須</strong></p>
+<p>ターゲットサーバのタグ。</p>
+<h4 id="speculative">speculative</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<p><code>race</code>と競合します。先行する<code>race</code>ルールがない場合は効果がありません。</p>
+<p>デフォルトでは、保留中のraceルールと並行してクエリが送信されることはありません。マッチした<code>route</code>アクションは、
+どのraceルールもマッチしなかったことが確定するまでクエリを保留します。</p>
+<p><code>speculative</code>を有効にすると、ルールがマッチした時点で保留中のraceルールと並行してクエリが送信されます。
+その応答は、どのraceルールもマッチしなかったことが確定した後にのみ使用されます。</p>
+<h4 id="strategy">strategy</h4>
+<aside data-type="error" data-title="sing-box 1.14.0で非推奨">
+<p><code>strategy</code>はsing-box 1.14.0で非推奨となり、sing-box 1.16.0で削除される予定です。</p>
+</aside>
+<p>このクエリのドメインストラテジを設定します。</p>
+<p><code>prefer_ipv4</code> <code>prefer_ipv6</code> <code>ipv4_only</code> <code>ipv6_only</code>のいずれか。</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>このクエリでキャッシュの使用と保存を無効にします。</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<p>このクエリで楽観的DNSキャッシュを無効にします。</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>DNS応答のTTLを書き換えます。</p>
+<h4 id="timeout">timeout</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<p>マッチしたクエリのDNSクエリタイムアウトを上書きします。</p>
+<p><code>dns.timeout</code>を上書きします。</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>デフォルトで、指定したIPプレフィックスを含む<code>edns0-subnet</code> OPT追加レコードをすべてのクエリに付加します。</p>
+<p>値がプレフィックスではなくIPアドレスの場合は、<code>/32</code>または<code>/128</code>が自動的に付加されます。</p>
+<p><code>dns.client_subnet</code>を上書きします。</p>
+<h4 id="remove_client_subnet">remove_client_subnet</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<p>クエリから<code>edns0-subnet</code> OPT追加レコードを削除し、<code>dns.client_subnet</code>を抑制します。</p>
+<p><code>client_subnet</code>と競合します。</p>
+<h3 id="evaluate">evaluate</h3>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;evaluate&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;tag&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>evaluate</code>は指定したサーバにDNSクエリを送信し、評価済みの応答を保存します。後続のルールは
+<a href="/ja/docs/configuration/dns/rule/#match_response"><code>match_response</code></a>とレスポンスフィールドを使用してこの応答に対してマッチングできます。
+<code>route</code>とは異なり、ルール評価を終了<strong>しません</strong>。</p>
+<p>トップレベルのDNSルールでのみ使用できます（論理ルールのサブルール内では使用できません）。
+<a href="/ja/docs/configuration/dns/rule/#match_response"><code>match_response</code></a>またはレスポンスマッチフィールドを使用するルールには、
+<code>evaluate</code>アクションを持つ先行するトップレベルのルールが必要です。</p>
+<h4 id="server-1">server</h4>
+<p><strong>必須</strong></p>
+<p>ターゲットサーバのタグ。</p>
+<h4 id="tag">tag</h4>
+<p>評価済みの応答のタグ。</p>
+<p>タグ付きの応答は、そのタグを指定した<a href="/ja/docs/configuration/dns/rule/#match_response"><code>match_response</code></a>からのみ参照されます。
+<code>match_response: true</code>は、<code>tag</code>を持たない直近の<code>evaluate</code>アクションの応答を参照します。</p>
+<h4 id="speculative-1">speculative</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<p>先行する<code>race</code>ルールがない場合は効果がありません。</p>
+<p>デフォルトでは、保留中のraceルールと並行してクエリが送信されることはありません。マッチした<code>evaluate</code>アクションは、
+どのraceルールもマッチしなかったことが確定するまでクエリを保留し、ルールのマッチングもそこで停止します。</p>
+<p><code>speculative</code>を有効にすると、ルールがマッチした時点で保留中のraceルールと並行してクエリが送信され、
+ルールのマッチングはraceルールを待たずに続行されます。</p>
+<h4 id="disable_cache-1">disable_cache</h4>
+<p>このクエリでキャッシュの使用と保存を無効にします。</p>
+<h4 id="disable_optimistic_cache-1">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<p>このクエリで楽観的DNSキャッシュを無効にします。</p>
+<h4 id="rewrite_ttl-1">rewrite_ttl</h4>
+<p>DNS応答のTTLを書き換えます。</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<p>マッチしたクエリのDNSクエリタイムアウトを上書きします。</p>
+<p><code>dns.timeout</code>を上書きします。</p>
+<h4 id="client_subnet-1">client_subnet</h4>
+<p>デフォルトで、指定したIPプレフィックスを含む<code>edns0-subnet</code> OPT追加レコードをすべてのクエリに付加します。</p>
+<p>値がプレフィックスではなくIPアドレスの場合は、<code>/32</code>または<code>/128</code>が自動的に付加されます。</p>
+<p><code>dns.client_subnet</code>を上書きします。</p>
+<h4 id="remove_client_subnet-1">remove_client_subnet</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<p>クエリから<code>edns0-subnet</code> OPT追加レコードを削除し、<code>dns.client_subnet</code>を抑制します。</p>
+<p><code>client_subnet</code>と競合します。</p>
+<h3 id="respond">respond</h3>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;respond&quot;
+}
+</code></pre>
+<p><code>respond</code>はルール評価を終了し、先行する<a href="/ja/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>アクションによる評価済みの応答を返します。</p>
+<p>先行するトップレベルの<code>evaluate</code>ルールの後でのみ使用できます。実行時に評価済みの応答がない状態でこのアクションに到達した場合、リクエストは後続のルールに進まずにエラーで失敗します。</p>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route-options</code>はルーティングのオプションを設定します。</p>
+<h3 id="reject">reject</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;&quot;,
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code>はDNSリクエストを拒否します。</p>
+<h4 id="method">method</h4>
+<ul>
+<li><code>default</code>: REFUSEDで応答します。</li>
+<li><code>drop</code>: リクエストを破棄します。</li>
+</ul>
+<p>デフォルトでは<code>default</code>が使用されます。</p>
+<h4 id="no_drop">no_drop</h4>
+<p>有効でない場合、30秒間に50回トリガーされると、<code>method</code>は一時的に<code>drop</code>に上書きされます。</p>
+<p><code>method</code>が<code>drop</code>に設定されている場合は使用できません。</p>
+<h3 id="predefined">predefined</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;predefined&quot;,
+  &quot;rcode&quot;: &quot;&quot;,
+  &quot;answer&quot;: [],
+  &quot;ns&quot;: [],
+  &quot;extra&quot;: []
+}
+</code></pre>
+<p><code>predefined</code>は事前定義されたDNSレコードで応答します。</p>
+<h4 id="rcode">rcode</h4>
+<p>応答コード。</p>
+<table>
+<thead>
+<tr><th>値</th><th>旧rcodeサーバでの値</th><th>説明</th></tr>
+</thead>
+<tbody>
+<tr><td><code>NOERROR</code></td><td><code>success</code></td><td>OK</td></tr>
+<tr><td><code>FORMERR</code></td><td><code>format_error</code></td><td>不正なリクエスト</td></tr>
+<tr><td><code>SERVFAIL</code></td><td><code>server_failure</code></td><td>サーバエラー</td></tr>
+<tr><td><code>NXDOMAIN</code></td><td><code>name_error</code></td><td>見つかりません</td></tr>
+<tr><td><code>NOTIMP</code></td><td><code>not_implemented</code></td><td>未実装</td></tr>
+<tr><td><code>REFUSED</code></td><td><code>refused</code></td><td>拒否</td></tr>
+</tbody>
+</table>
+<p>デフォルトでは<code>NOERROR</code>が使用されます。</p>
+<h4 id="answer">answer</h4>
+<p>アンサーとして応答するテキスト形式のDNSレコードのリスト。</p>
+<p>例:</p>
+<table>
+<thead>
+<tr><th>レコードタイプ</th><th>例</th></tr>
+</thead>
+<tbody>
+<tr><td><code>A</code></td><td><code>localhost. IN A 127.0.0.1</code></td></tr>
+<tr><td><code>AAAA</code></td><td><code>localhost. IN AAAA ::1</code></td></tr>
+<tr><td><code>TXT</code></td><td><code>localhost. IN TXT \&quot;Hello\&quot;</code></td></tr>
+</tbody>
+</table>
+<h4 id="ns">ns</h4>
+<p>ネームサーバとして応答するテキスト形式のDNSレコードのリスト。</p>
+<h4 id="extra">extra</h4>
+<p>追加レコードとして応答するテキスト形式のDNSレコードのリスト。</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ja","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"DNSルールアクション","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/rule_action","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ja","slug":["configuration","dns","rule_action"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ja","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ja","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"DNSルールアクション · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ja/docs/configuration/dns/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

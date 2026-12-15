@@ -1,0 +1,618 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/rule","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ja","slug":["configuration","dns","rule"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ja","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ja","docs","configuration","dns","rule",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ja","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T8427,<aside data-type="info" data-title="sing-box 1.15.0での変更">
+<ul>
+<li>➕ <a href="#dns_server_address">dns_server_address</a></li>
+<li>➕ <a href="#dns_search_domain">dns_search_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0での変更">
+<ul>
+<li>➕ <a href="#source_mac_address">source_mac_address</a></li>
+<li>➕ <a href="#source_hostname">source_hostname</a></li>
+<li>➕ <a href="#preferred_by">preferred_by</a></li>
+<li>➕ <a href="#match_response">match_response</a></li>
+<li>⏳ <a href="#rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</a></li>
+<li>➕ <a href="#response_rcode">response_rcode</a></li>
+<li>➕ <a href="#response_answer">response_answer</a></li>
+<li>➕ <a href="#response_ns">response_ns</a></li>
+<li>➕ <a href="#response_extra">response_extra</a></li>
+<li>➕ <a href="#package_name_regex">package_name_regex</a></li>
+<li>➕ <a href="#query_client_subnet">query_client_subnet</a></li>
+<li>➕ <a href="#query_dnssec">query_dnssec</a></li>
+<li>⚠️ <a href="#ip_version">ip_version</a></li>
+<li>⚠️ <a href="#query_type">query_type</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0での変更">
+<ul>
+<li>➕ <a href="#interface_address">interface_address</a></li>
+<li>➕ <a href="#network_interface_address">network_interface_address</a></li>
+<li>➕ <a href="#default_interface_address">default_interface_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0での変更">
+<ul>
+<li>➕ <a href="#ip_accept_any">ip_accept_any</a></li>
+<li>⏳ <a href="#outbound">outbound</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0での変更">
+<ul>
+<li>➕ <a href="#action">action</a></li>
+<li>⚠️ <a href="#server">server</a></li>
+<li>⚠️ <a href="#disable_cache">disable_cache</a></li>
+<li>⚠️ <a href="#rewrite_ttl">rewrite_ttl</a></li>
+<li>⚠️ <a href="#client_subnet">client_subnet</a></li>
+<li>➕ <a href="#network_type">network_type</a></li>
+<li>➕ <a href="#network_is_expensive">network_is_expensive</a></li>
+<li>➕ <a href="#network_is_constrained">network_is_constrained</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.10.0での変更">
+<ul>
+<li>⏳ <a href="#rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</a></li>
+<li>➕ <a href="#rule_set_ip_cidr_match_source">rule_set_ip_cidr_match_source</a></li>
+<li>➕ <a href="#rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</a></li>
+<li>➕ <a href="#process_path_regex">process_path_regex</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.9.0での変更">
+<ul>
+<li>➕ <a href="#geoip">geoip</a></li>
+<li>➕ <a href="#ip_cidr">ip_cidr</a></li>
+<li>➕ <a href="#ip_is_private">ip_is_private</a></li>
+<li>➕ <a href="#client_subnet">client_subnet</a></li>
+<li>➕ <a href="#rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0での変更">
+<ul>
+<li>➕ <a href="#rule_set">rule_set</a></li>
+<li>➕ <a href="#source_ip_is_private">source_ip_is_private</a></li>
+<li>⏳ <a href="#geoip">geoip</a></li>
+<li>⏳ <a href="#geosite">geosite</a></li>
+</ul>
+</aside>
+<h3 id="構造">構造</h3>
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;inbound&quot;: [
+          &quot;mixed-in&quot;
+        ],
+        &quot;ip_version&quot;: 6,
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;HTTPS&quot;,
+          32768
+        ],
+        &quot;query_client_subnet&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;query_dnssec&quot;: false,
+        &quot;network&quot;: &quot;tcp&quot;,
+        &quot;auth_user&quot;: [
+          &quot;usera&quot;,
+          &quot;userb&quot;
+        ],
+        &quot;protocol&quot;: [
+          &quot;tls&quot;,
+          &quot;http&quot;,
+          &quot;quic&quot;
+        ],
+        &quot;domain&quot;: [
+          &quot;test.com&quot;
+        ],
+        &quot;domain_suffix&quot;: [
+          &quot;.cn&quot;
+        ],
+        &quot;domain_keyword&quot;: [
+          &quot;test&quot;
+        ],
+        &quot;domain_regex&quot;: [
+          &quot;^stun\\..+&quot;
+        ],
+        &quot;source_ip_cidr&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;source_ip_is_private&quot;: false,
+        &quot;source_port&quot;: [
+          12345
+        ],
+        &quot;source_port_range&quot;: [
+          &quot;1000:2000&quot;,
+          &quot;:3000&quot;,
+          &quot;4000:&quot;
+        ],
+        &quot;port&quot;: [
+          80,
+          443
+        ],
+        &quot;port_range&quot;: [
+          &quot;1000:2000&quot;,
+          &quot;:3000&quot;,
+          &quot;4000:&quot;
+        ],
+        &quot;process_name&quot;: [
+          &quot;curl&quot;
+        ],
+        &quot;process_path&quot;: [
+          &quot;/usr/bin/curl&quot;
+        ],
+        &quot;process_path_regex&quot;: [
+          &quot;^/usr/bin/.+&quot;
+        ],
+        &quot;package_name&quot;: [
+          &quot;com.termux&quot;
+        ],
+        &quot;package_name_regex&quot;: [
+          &quot;^com\\.termux.*&quot;
+        ],
+        &quot;user&quot;: [
+          &quot;sekai&quot;
+        ],
+        &quot;user_id&quot;: [
+          1000
+        ],
+        &quot;clash_mode&quot;: &quot;direct&quot;,
+        &quot;network_type&quot;: [
+          &quot;wifi&quot;
+        ],
+        &quot;network_is_expensive&quot;: false,
+        &quot;network_is_constrained&quot;: false,
+        &quot;interface_address&quot;: {
+          &quot;en0&quot;: [
+            &quot;2000::/3&quot;
+          ]
+        },
+        &quot;network_interface_address&quot;: {
+          &quot;wifi&quot;: [
+            &quot;2000::/3&quot;
+          ]
+        },
+        &quot;default_interface_address&quot;: [
+          &quot;2000::/3&quot;
+        ],
+        &quot;source_mac_address&quot;: [
+          &quot;00:11:22:33:44:55&quot;
+        ],
+        &quot;source_hostname&quot;: [
+          &quot;my-device&quot;
+        ],
+        &quot;preferred_by&quot;: [
+          &quot;local&quot;,
+          &quot;ts-dns&quot;
+        ],
+        &quot;dns_server_address&quot;: {
+          &quot;local&quot;: [
+            &quot;192.168.1.1/32&quot;
+          ]
+        },
+        &quot;dns_search_domain&quot;: {
+          &quot;ts-dns&quot;: [
+            &quot;example.ts.net&quot;
+          ]
+        },
+        &quot;wifi_ssid&quot;: [
+          &quot;My WIFI&quot;
+        ],
+        &quot;wifi_bssid&quot;: [
+          &quot;00:00:00:00:00:00&quot;
+        ],
+        &quot;rule_set&quot;: [
+          &quot;geoip-cn&quot;,
+          &quot;geosite-cn&quot;
+        ],
+        &quot;rule_set_ip_cidr_match_source&quot;: false,
+        &quot;match_response&quot;: false,
+        &quot;ip_cidr&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;ip_is_private&quot;: false,
+        &quot;ip_accept_any&quot;: false,
+        &quot;response_rcode&quot;: &quot;&quot;,
+        &quot;response_answer&quot;: [],
+        &quot;response_ns&quot;: [],
+        &quot;response_extra&quot;: [],
+        &quot;invert&quot;: false,
+        &quot;outbound&quot;: [
+          &quot;direct&quot;
+        ],
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;,
+
+        // 非推奨
+
+        &quot;rule_set_ip_cidr_accept_empty&quot;: false,
+        &quot;rule_set_ipcidr_match_source&quot;: false,
+        &quot;geosite&quot;: [
+          &quot;cn&quot;
+        ],
+        &quot;source_geoip&quot;: [
+          &quot;private&quot;
+        ],
+        &quot;geoip&quot;: [
+          &quot;cn&quot;
+        ]
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;and&quot;,
+        &quot;rules&quot;: [],
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+
+</code></pre>
+<aside data-type="info" data-title="">
+<p>内容が1項目のみの場合は、JSON配列の[]を省略できます。</p>
+</aside>
+<h3 id="デフォルトフィールド">デフォルトフィールド</h3>
+<aside data-type="info" data-title="">
+<p>デフォルトルールは次のマッチングロジックを使用します:<br />
+(<code>domain</code> || <code>domain_suffix</code> || <code>domain_keyword</code> || <code>domain_regex</code> || <code>geosite</code> || <code>ip_cidr</code> || <code>ip_is_private</code> || <code>ip_accept_any</code>) &amp;&amp;<br />
+(<code>port</code> || <code>port_range</code>) &amp;&amp;<br />
+(<code>source_geoip</code> || <code>source_ip_cidr</code> || <code>source_ip_is_private</code>) &amp;&amp;<br />
+(<code>source_port</code> || <code>source_port_range</code>) &amp;&amp;<br />
+<code>その他のフィールド</code></p>
+<p>ルールセットに<code>invert</code>のないデフォルトルールが1つだけ含まれる場合、そのフィールドは上記のロジックに従って外側のルールにマージされたものとみなされます。それ以外の場合は<code>other field</code>としてマッチングされます。異なるルールセット同士は常にORのセマンティクスを維持します。</p>
+</aside>
+<h4 id="inbound">inbound</h4>
+<p><a href="/ja/docs/configuration/inbound/">インバウンド</a>のタグ。</p>
+<h4 id="ip_version">ip_version</h4>
+<aside data-type="info" data-title="sing-box 1.14.0での変更">
+<p>このフィールドは、特定のDNSサーバを対象としない内部のドメイン解決からDNSルールが
+マッチングされる場合にも適用されるようになりました。例えば、<code>server</code>が設定されていない
+<a href="/ja/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a>ルートルールアクションなどです。
+<a href="/ja/docs/migration/#dns%E3%83%AB%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8Bip_version%E3%81%A8query_type%E3%81%AE%E5%8B%95%E4%BD%9C%E5%A4%89%E6%9B%B4">移行</a>を参照してください。</p>
+<p>このフィールドを設定すると、同じDNS設定内で、DNSルールのレガシーアドレスフィルタフィールド、
+レガシーの<code>strategy</code> DNSルールアクションオプション、およびレガシーの
+<code>rule_set_ip_cidr_accept_empty</code> DNSルール項目と併用できなくなります。
+アドレスベースのフィルタリングと組み合わせるには、<a href="/ja/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>
+アクションと<a href="#match_response"><code>match_response</code></a>を使用してください。</p>
+</aside>
+<p>4（A DNSクエリ）または6（AAAA DNSクエリ）。</p>
+<p>空の場合は制限されません。</p>
+<h4 id="query_type">query_type</h4>
+<aside data-type="info" data-title="sing-box 1.14.0での変更">
+<p>このフィールドは、特定のDNSサーバを対象としない内部のドメイン解決からDNSルールが
+マッチングされる場合にも適用されるようになりました。例えば、<code>server</code>が設定されていない
+<a href="/ja/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a>ルートルールアクションなどです。
+<a href="/ja/docs/migration/#dns%E3%83%AB%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8Bip_version%E3%81%A8query_type%E3%81%AE%E5%8B%95%E4%BD%9C%E5%A4%89%E6%9B%B4">移行</a>を参照してください。</p>
+<p>このフィールドを設定すると、同じDNS設定内で、DNSルールのレガシーアドレスフィルタフィールド、
+レガシーの<code>strategy</code> DNSルールアクションオプション、およびレガシーの
+<code>rule_set_ip_cidr_accept_empty</code> DNSルール項目と併用できなくなります。
+アドレスベースのフィルタリングと組み合わせるには、<a href="/ja/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>
+アクションと<a href="#match_response"><code>match_response</code></a>を使用してください。</p>
+</aside>
+<p>DNSクエリタイプ。値には整数またはタイプ名の文字列を指定できます。</p>
+<h4 id="query_client_subnet">query_client_subnet</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<p>クエリ内の<code>edns0-subnet</code> OPT追加レコード（EDNS Client Subnet）にマッチします。</p>
+<p>リスト内のプレフィックスは、受信したクライアントサブネットより具体的でなく、かつそのアドレスを含む場合にマッチします。</p>
+<p>値がプレフィックスではなくIPアドレスの場合は、<code>/32</code>または<code>/128</code>が自動的に付加されます。</p>
+<h4 id="query_dnssec">query_dnssec</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<p>DNSSEC OK（<code>DO</code>）ビットが設定されたクエリにマッチします。</p>
+<h4 id="network">network</h4>
+<p><code>tcp</code>または<code>udp</code>。</p>
+<h4 id="auth_user">auth_user</h4>
+<p>ユーザ名。詳しくは各インバウンドを参照してください。</p>
+<h4 id="protocol">protocol</h4>
+<p>スニッフィングされたプロトコル。詳しくは<a href="/ja/docs/configuration/route/sniff/">スニッフィング</a>を参照してください。</p>
+<h4 id="domain">domain</h4>
+<p>ドメイン全体にマッチします。</p>
+<h4 id="domain_suffix">domain_suffix</h4>
+<p>ドメインサフィックスにマッチします。</p>
+<h4 id="domain_keyword">domain_keyword</h4>
+<p>キーワードを使用してドメインにマッチします。</p>
+<h4 id="domain_regex">domain_regex</h4>
+<p>正規表現を使用してドメインにマッチします。</p>
+<h4 id="geosite">geosite</h4>
+<aside data-type="error" data-title="sing-box 1.8.0で非推奨">
+<p>Geositeは非推奨であり、sing-box 1.12.0で削除される予定です。<a href="/ja/docs/migration/#geosite%E3%81%8B%E3%82%89%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%BB%E3%83%83%E3%83%88%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+</aside>
+<p>Geositeにマッチします。</p>
+<h4 id="source_geoip">source_geoip</h4>
+<aside data-type="error" data-title="sing-box 1.8.0で非推奨">
+<p>GeoIPは非推奨であり、sing-box 1.12.0で削除される予定です。<a href="/ja/docs/migration/#geoip%E3%81%8B%E3%82%89%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%BB%E3%83%83%E3%83%88%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+</aside>
+<p>送信元のGeoIPにマッチします。</p>
+<h4 id="source_ip_cidr">source_ip_cidr</h4>
+<p>送信元IP CIDRにマッチします。</p>
+<h4 id="source_ip_is_private">source_ip_is_private</h4>
+<p>非パブリックの送信元IPにマッチします。</p>
+<h4 id="source_port">source_port</h4>
+<p>送信元ポートにマッチします。</p>
+<h4 id="source_port_range">source_port_range</h4>
+<p>送信元ポート範囲にマッチします。</p>
+<h4 id="port">port</h4>
+<p>ポートにマッチします。</p>
+<h4 id="port_range">port_range</h4>
+<p>ポート範囲にマッチします。</p>
+<h4 id="process_name">process_name</h4>
+<aside data-type="info" data-title="">
+<p>Linux、Windows、およびmacOSでのみサポートされています。</p>
+</aside>
+<p>プロセス名にマッチします。</p>
+<h4 id="process_path">process_path</h4>
+<aside data-type="info" data-title="">
+<p>Linux、Windows、およびmacOSでのみサポートされています。</p>
+</aside>
+<p>プロセスパスにマッチします。</p>
+<h4 id="process_path_regex">process_path_regex</h4>
+<aside data-type="info" data-title="">
+<p>Linux、Windows、およびmacOSでのみサポートされています。</p>
+</aside>
+<p>正規表現を使用してプロセスパスにマッチします。</p>
+<h4 id="package_name">package_name</h4>
+<p>Androidのパッケージ名にマッチします。</p>
+<h4 id="package_name_regex">package_name_regex</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<p>正規表現を使用してAndroidのパッケージ名にマッチします。</p>
+<h4 id="user">user</h4>
+<aside data-type="info" data-title="">
+<p>Linuxでのみサポートされています。</p>
+</aside>
+<p>ユーザ名にマッチします。</p>
+<h4 id="user_id">user_id</h4>
+<aside data-type="info" data-title="">
+<p>Linuxでのみサポートされています。</p>
+</aside>
+<p>ユーザIDにマッチします。</p>
+<h4 id="clash_mode">clash_mode</h4>
+<p>Clashモードにマッチします。</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p>AndroidおよびAppleプラットフォームのグラフィカルクライアントでのみサポートされています。</p>
+</aside>
+<p>ネットワークタイプにマッチします。</p>
+<p>使用可能な値: <code>wifi</code>、<code>cellular</code>、<code>ethernet</code>、および<code>other</code>。</p>
+<h4 id="network_is_expensive">network_is_expensive</h4>
+<aside data-type="info" data-title="">
+<p>AndroidおよびAppleプラットフォームのグラフィカルクライアントでのみサポートされています。</p>
+</aside>
+<p>ネットワークが従量制（Android）とみなされる場合、またはモバイル通信やインターネット共有など
+高コスト（Appleプラットフォーム）とみなされる場合にマッチします。</p>
+<h4 id="network_is_constrained">network_is_constrained</h4>
+<aside data-type="info" data-title="">
+<p>Appleプラットフォームのグラフィカルクライアントでのみサポートされています。</p>
+</aside>
+<p>ネットワークが省データモードの場合にマッチします。</p>
+<h4 id="interface_address">interface_address</h4>
+<aside data-type="info" data-title="">
+<p>Linux、Windows、およびmacOSでのみサポートされています。</p>
+</aside>
+<p>インターフェイスアドレスにマッチします。</p>
+<h4 id="network_interface_address">network_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>AndroidおよびAppleプラットフォームのグラフィカルクライアントでのみサポートされています。</p>
+</aside>
+<p>ネットワークインターフェイス（値は<code>network_type</code>と同じ）のアドレスにマッチします。</p>
+<h4 id="default_interface_address">default_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>Linux、Windows、およびmacOSでのみサポートされています。</p>
+</aside>
+<p>デフォルトインターフェイスのアドレスにマッチします。</p>
+<h4 id="source_mac_address">source_mac_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<aside data-type="info" data-title="">
+<p>Linux、macOS、またはAndroidとmacOSのグラフィカルクライアントでのみサポートされています。設定については<a href="/ja/docs/configuration/shared/neighbor/">ネイバー解決</a>を参照してください。</p>
+</aside>
+<p>送信元デバイスのMACアドレスにマッチします。</p>
+<h4 id="source_hostname">source_hostname</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<aside data-type="info" data-title="">
+<p>Linux、macOS、またはAndroidとmacOSのグラフィカルクライアントでのみサポートされています。設定については<a href="/ja/docs/configuration/shared/neighbor/">ネイバー解決</a>を参照してください。</p>
+</aside>
+<p>DHCPリースから取得した送信元デバイスのホスト名にマッチします。</p>
+<h4 id="preferred_by">preferred_by</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<p>指定したDNSサーバの優先ドメインにマッチします。</p>
+<table>
+<thead>
+<tr><th>タイプ</th><th>マッチ対象</th></tr>
+</thead>
+<tbody>
+<tr><td><code>hosts</code></td><td>事前定義されたエントリおよびhostsファイル内のエントリにマッチ</td></tr>
+<tr><td><code>local</code></td><td>hostsエントリ、ネイバー解決されたホスト、およびmDNSローカルドメインにマッチ</td></tr>
+<tr><td><code>mdns</code></td><td>mDNSローカルドメイン（<code>*.local.</code>およびIPv4/IPv6リンクローカルの逆引きゾーン）にマッチ</td></tr>
+<tr><td><code>tailscale</code></td><td>MagicDNSホストおよびDNSルートサフィックスにマッチ</td></tr>
+<tr><td><code>openvpn</code></td><td>VPNサーバからプッシュされたスプリットDNSドメインおよび検索ドメインにマッチ</td></tr>
+<tr><td><code>openconnect</code></td><td>VPNサーバからプッシュされたスプリットDNSドメインおよび検索ドメインにマッチ</td></tr>
+<tr><td><code>ikev2</code></td><td>VPNサーバからプッシュされたスプリットDNSドメインにマッチ</td></tr>
+<tr><td><code>resolved</code></td><td>systemd-resolvedリンクのスプリットDNSドメインおよび検索ドメインにマッチ</td></tr>
+</tbody>
+</table>
+<h4 id="dns_server_address">dns_server_address</h4>
+<aside data-type="info" data-title="sing-box 1.15.0以降"></aside>
+<p>指定したDNSサーバのサーバアドレスにマッチします。</p>
+<table>
+<thead>
+<tr><th>タイプ</th><th>マッチ対象</th></tr>
+</thead>
+<tbody>
+<tr><td><code>local</code></td><td>システムのDNSサーバにマッチ</td></tr>
+<tr><td><code>dhcp</code></td><td>DHCPから取得したDNSサーバにマッチ</td></tr>
+<tr><td><code>resolved</code></td><td>systemd-resolvedリンクのDNSサーバにマッチ</td></tr>
+<tr><td><code>tailscale</code></td><td>tailnetのDNSリゾルバにマッチ</td></tr>
+<tr><td><code>openvpn</code></td><td>VPNサーバからプッシュされたDNSサーバにマッチ</td></tr>
+<tr><td><code>openconnect</code></td><td>VPNサーバからプッシュされたDNSサーバにマッチ</td></tr>
+<tr><td><code>ikev2</code></td><td>VPNサーバからプッシュされたDNSサーバにマッチ</td></tr>
+</tbody>
+</table>
+<h4 id="dns_search_domain">dns_search_domain</h4>
+<aside data-type="info" data-title="sing-box 1.15.0以降"></aside>
+<p>指定したDNSサーバの検索ドメインにマッチします。</p>
+<table>
+<thead>
+<tr><th>タイプ</th><th>マッチ対象</th></tr>
+</thead>
+<tbody>
+<tr><td><code>local</code></td><td>システムの検索ドメインにマッチ</td></tr>
+<tr><td><code>dhcp</code></td><td>DHCPから取得した検索ドメインにマッチ</td></tr>
+<tr><td><code>resolved</code></td><td>systemd-resolvedリンクの検索ドメインにマッチ</td></tr>
+<tr><td><code>tailscale</code></td><td>tailnetの検索ドメインにマッチ</td></tr>
+<tr><td><code>openvpn</code></td><td>VPNサーバからプッシュされた検索ドメインにマッチ</td></tr>
+<tr><td><code>openconnect</code></td><td>VPNサーバからプッシュされた検索ドメインにマッチ</td></tr>
+<tr><td><code>ikev2</code></td><td>VPNサーバからプッシュされたスプリットDNSドメインにマッチ</td></tr>
+</tbody>
+</table>
+<h4 id="wifi_ssid">wifi_ssid</h4>
+<aside data-type="info" data-title="">
+<p>AndroidおよびAppleプラットフォームのグラフィカルクライアント、またはLinuxでのみサポートされています。</p>
+</aside>
+<p>Wi-FiのSSIDにマッチします。</p>
+<h4 id="wifi_bssid">wifi_bssid</h4>
+<aside data-type="info" data-title="">
+<p>AndroidおよびAppleプラットフォームのグラフィカルクライアント、またはLinuxでのみサポートされています。</p>
+</aside>
+<p>Wi-FiのBSSIDにマッチします。</p>
+<h4 id="rule_set">rule_set</h4>
+<p><a href="/ja/docs/configuration/route/#rule_set">ルールセット</a>にマッチします。</p>
+<h4 id="rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</h4>
+<aside data-type="error" data-title="sing-box 1.10.0で非推奨">
+<p><code>rule_set_ipcidr_match_source</code>は<code>rule_set_ip_cidr_match_source</code>に名前が変更され、sing-box 1.11.0で削除される予定です。</p>
+</aside>
+<p>ルールセット内の<code>ip_cidr</code>ルール項目を送信元IPにマッチさせます。</p>
+<h4 id="rule_set_ip_cidr_match_source">rule_set_ip_cidr_match_source</h4>
+<p>ルールセット内の<code>ip_cidr</code>ルール項目を送信元IPにマッチさせます。</p>
+<h4 id="match_response">match_response</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<p>レスポンスベースのマッチングを有効にします。有効にすると、このルールは元のクエリだけでなく、
+（先行する<a href="/ja/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>アクションによって設定された）評価済みの応答に対してマッチングします。</p>
+<p><code>true</code>または<code>evaluate</code>アクションの<code>tag</code>を指定します。<code>true</code>は<code>tag</code>を持たない直近の
+<code>evaluate</code>アクションの応答に対してマッチングし、タグを指定するとそのタグを持つ<code>evaluate</code>アクションの応答に対してマッチングします。</p>
+<p>評価済みの応答は、後続の<a href="/ja/docs/configuration/dns/rule_action/#respond"><code>respond</code></a>アクションで直接返すこともできます。
+<code>match_response</code>にタグを指定したルールでは、<code>respond</code>はそのタグ付きの応答を返します。</p>
+<p>レスポンスマッチフィールド（<code>response_rcode</code>、<code>response_answer</code>、<code>response_ns</code>、<code>response_extra</code>）に必要です。
+<code>evaluate</code>またはレスポンスマッチフィールドと併用する場合は、<code>ip_cidr</code>、<code>ip_is_private</code>、および<code>ip_accept_any</code>にも必要です。</p>
+<h4 id="ip_accept_any">ip_accept_any</h4>
+<p>DNSクエリの応答に少なくとも1つのアドレスが含まれる場合にマッチします。</p>
+<h4 id="invert">invert</h4>
+<p>マッチ結果を反転します。</p>
+<h4 id="outbound">outbound</h4>
+<aside data-type="error" data-title="sing-box 1.12.0で非推奨">
+<p><code>outbound</code>ルール項目は非推奨であり、sing-box 1.14.0で削除される予定です。<a href="/ja/docs/migration/#outbound-dns%E3%83%AB%E3%83%BC%E3%83%AB%E9%A0%85%E7%9B%AE%E3%81%8B%E3%82%89%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%AA%E3%82%BE%E3%83%AB%E3%83%90%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+</aside>
+<p>アウトバウンドにマッチします。</p>
+<p>値に<code>any</code>を指定すると、任意のアウトバウンドにマッチします。</p>
+<h4 id="action">action</h4>
+<p><strong>必須</strong></p>
+<p>詳しくは<a href="/ja/docs/configuration/dns/rule_action/">DNSルールアクション</a>を参照してください。</p>
+<h4 id="server">server</h4>
+<aside data-type="error" data-title="sing-box 1.11.0で非推奨">
+<p><a href="/ja/docs/configuration/dns/rule_action/#route">DNSルールアクション</a>に移動しました。</p>
+</aside>
+<h4 id="disable_cache">disable_cache</h4>
+<aside data-type="error" data-title="sing-box 1.11.0で非推奨">
+<p><a href="/ja/docs/configuration/dns/rule_action/#route">DNSルールアクション</a>に移動しました。</p>
+</aside>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<aside data-type="error" data-title="sing-box 1.11.0で非推奨">
+<p><a href="/ja/docs/configuration/dns/rule_action/#route">DNSルールアクション</a>に移動しました。</p>
+</aside>
+<h4 id="client_subnet">client_subnet</h4>
+<aside data-type="error" data-title="sing-box 1.11.0で非推奨">
+<p><a href="/ja/docs/configuration/dns/rule_action/#route">DNSルールアクション</a>に移動しました。</p>
+</aside>
+<h3 id="レガシーアドレスフィルタフィールド">レガシーアドレスフィルタフィールド</h3>
+<aside data-type="error" data-title="sing-box 1.14.0で非推奨">
+<p>レガシーアドレスフィルタフィールドは非推奨であり、sing-box 1.16.0で削除される予定です。
+<a href="/ja/docs/migration/#%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%8B%E3%82%89%E3%83%AC%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B9%E3%83%9E%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+</aside>
+<p>アドレスリクエスト（A/AAAA/HTTPS）に対してのみ有効です。クエリ結果がアドレスフィルタリングのルール項目にマッチしない場合、現在のルールはスキップされます。</p>
+<aside data-type="info" data-title="">
+<p>含まれるルールセット内の<code>ip_cidr</code>項目も、アドレスフィルタリングフィールドとして有効です。</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>結果をキャッシュするには、<code>experimental.cache_file.store_rdrc</code>を有効にしてください。</p>
+</aside>
+<h4 id="geoip">geoip</h4>
+<aside data-type="error" data-title="sing-box 1.12.0で削除">
+<p>GeoIPはsing-box 1.8.0で非推奨となり、sing-box 1.12.0で削除されました。<a href="/ja/docs/migration/#geoip%E3%81%8B%E3%82%89%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%BB%E3%83%83%E3%83%88%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+</aside>
+<p>クエリの応答をGeoIPとマッチングします。</p>
+<h4 id="ip_cidr">ip_cidr</h4>
+<p>クエリの応答をIP CIDRとマッチングします。</p>
+<p>レガシーアドレスフィルタフィールドとしては非推奨です。代わりに<code>match_response</code>と組み合わせて使用してください。
+<a href="/ja/docs/migration/#%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%8B%E3%82%89%E3%83%AC%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B9%E3%83%9E%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+<h4 id="ip_is_private">ip_is_private</h4>
+<p>クエリの応答をプライベートIPとマッチングします。</p>
+<p>レガシーアドレスフィルタフィールドとしては非推奨です。代わりに<code>match_response</code>と組み合わせて使用してください。
+<a href="/ja/docs/migration/#%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%8B%E3%82%89%E3%83%AC%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B9%E3%83%9E%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+<h4 id="rule_set_ip_cidr_accept_empty">rule_set_ip_cidr_accept_empty</h4>
+<aside data-type="error" data-title="sing-box 1.14.0で非推奨">
+<p><code>rule_set_ip_cidr_accept_empty</code>は非推奨であり、sing-box 1.16.0で削除される予定です。
+<a href="/ja/docs/migration/#%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%8B%E3%82%89%E3%83%AC%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B9%E3%83%9E%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C">移行</a>を参照してください。</p>
+</aside>
+<p>ルールセット内の<code>ip_cidr</code>ルールが空のクエリ応答を受け入れるようにします。</p>
+<h3 id="レスポンスマッチフィールド">レスポンスマッチフィールド</h3>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<p>評価済みの応答に対するマッチフィールドです。<code>match_response</code>を<code>true</code>に設定し、
+応答を取得するための<a href="/ja/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a>アクションを持つ先行ルールが必要です。</p>
+<p>この評価済みの応答は、後続の<a href="/ja/docs/configuration/dns/rule_action/#respond"><code>respond</code></a>アクションで直接返すこともできます。</p>
+<h4 id="response_rcode">response_rcode</h4>
+<p>DNS応答コードにマッチします。</p>
+<p>使用できる値は<a href="/ja/docs/configuration/dns/rule_action/#rcode">predefinedアクションのrcode</a>と同じです。</p>
+<h4 id="response_answer">response_answer</h4>
+<p>DNSのアンサーレコードにマッチします。</p>
+<p>レコードの形式は<a href="/ja/docs/configuration/dns/rule_action/#answer">predefinedアクションのanswer</a>と同じです。</p>
+<h4 id="response_ns">response_ns</h4>
+<p>DNSのネームサーバレコードにマッチします。</p>
+<p>レコードの形式は<a href="/ja/docs/configuration/dns/rule_action/#ns">predefinedアクションのns</a>と同じです。</p>
+<h4 id="response_extra">response_extra</h4>
+<p>DNSの追加レコードにマッチします。</p>
+<p>レコードの形式は<a href="/ja/docs/configuration/dns/rule_action/#extra">predefinedアクションのextra</a>と同じです。</p>
+<h3 id="論理フィールド">論理フィールド</h3>
+<h4 id="type">type</h4>
+<p><code>logical</code></p>
+<h4 id="mode">mode</h4>
+<p><code>and</code>または<code>or</code></p>
+<h4 id="rules">rules</h4>
+<p>含まれるルール。</p>
+14:["$","$L23",null,{"lang":"ja","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"DNSルール","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"DNSルール · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ja/docs/configuration/dns/rule/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

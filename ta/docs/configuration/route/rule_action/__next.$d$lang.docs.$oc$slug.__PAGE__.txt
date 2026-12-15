@@ -1,0 +1,267 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T4f3f,<aside data-type="info" data-title="sing-box 1.13.0 இல் மாற்றங்கள்">
+<ul>
+<li>➕ <a href="#bypass">bypass</a></li>
+<li>⚠️ <a href="#reject">reject</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0 இல் மாற்றங்கள்">
+<ul>
+<li>➕ <a href="#disable_optimistic_cache">resolve.disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">resolve.timeout</a></li>
+<li>➕ <a href="#tls_spoof">tls_spoof</a></li>
+<li>➕ <a href="#tls_spoof_method">tls_spoof_method</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 இல் மாற்றங்கள்">
+<ul>
+<li>➕ <a href="#tls_fragment">tls_fragment</a></li>
+<li>➕ <a href="#tls_fragment_fallback_delay">tls_fragment_fallback_delay</a></li>
+<li>➕ <a href="#tls_record_fragment">tls_record_fragment</a></li>
+<li>➕ <a href="#disable_cache">resolve.disable_cache</a></li>
+<li>➕ <a href="#rewrite_ttl">resolve.rewrite_ttl</a></li>
+<li>➕ <a href="#client_subnet">resolve.client_subnet</a></li>
+</ul>
+</aside>
+<h2 id="final-actions">இறுதிச் செயல்கள்</h2>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;, // இயல்புநிலை
+  &quot;outbound&quot;: &quot;&quot;,
+ 
+  ... // route-options புலங்கள்
+}
+</code></pre>
+<p><code>route</code> என்பது குறிப்பிடப்பட்ட வெளிச்செல்லும் இணைப்பிற்கு இணைப்பை வழிநடத்தும் பாரம்பரிய விதி நடத்தையைப் பெறுகிறது.</p>
+<h4 id="outbound">outbound</h4>
+<p><strong>அவசியம்</strong></p>
+<p>இலக்கு வெளிச்செல்லும் குறிச்சொல்.</p>
+<h4 id="route-options-fields">route-options புலங்கள்</h4>
+<p>கீழே உள்ள <code>route-options</code> புலங்களைப் பார்க்கவும்.</p>
+<h3 id="bypass">bypass</h3>
+<aside data-type="info" data-title="">
+<p><code>auto_redirect</code> இயக்கப்பட்ட Linux இல் மட்டுமே ஆதரிக்கப்படுகிறது.</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;bypass&quot;,
+  &quot;outbound&quot;: &quot;&quot;,
+
+  ... // route-options புலங்கள்
+}
+</code></pre>
+<p><code>bypass</code> என்பது முன்-பொருத்தத்தில் auto redirect இணைப்புகளுக்கு கர்னல் மட்டத்தில் sing-box ஐத் தவிர்த்துச் செல்லும்.</p>
+<p>auto-redirect அல்லாத இணைப்புகள் மற்றும் ஏற்கனவே நிறுவப்பட்ட இணைப்புகளுக்கு, <code>outbound</code> குறிப்பிடப்பட்டிருந்தால் நடத்தை <code>route</code> போன்றே இருக்கும்; இல்லையெனில் விதி தவிர்க்கப்படும்.</p>
+<h4 id="outbound-1">outbound</h4>
+<p>இலக்கு வெளிச்செல்லும் குறிச்சொல்.</p>
+<p>குறிப்பிடப்படாவிட்டால், விதி auto redirect இலிருந்து வரும் <a href="/ta/docs/configuration/shared/pre-match/">முன்-பொருத்தம்</a> இல் மட்டுமே பொருந்தும், பிற சூழல்களில் தவிர்க்கப்படும்.</p>
+<h4 id="route-options-fields-1">route-options புலங்கள்</h4>
+<p>கீழே உள்ள <code>route-options</code> புலங்களைப் பார்க்கவும்.</p>
+<h3 id="reject">reject</h3>
+<aside data-type="info" data-title="sing-box 1.13.0 இல் மாற்றங்கள்">
+<p><code>reject</code> செயலைப் பயன்படுத்தி ICMP echo (ping) கோரிக்கைகளை நிராகரிக்கலாம் (அல்லது நேரடியாகப் பதிலளிக்கலாம்).</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;default&quot;, // இயல்புநிலை
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code> இணைப்புகளை நிராகரிக்கிறது.</p>
+<p><code>sniff</code> செயல் இன்னும் செய்யப்படவில்லை என்றால் tun இணைப்புகளை நிராகரிக்க குறிப்பிடப்பட்ட முறை பயன்படுத்தப்படும்.</p>
+<p>tun அல்லாத இணைப்புகள் மற்றும் ஏற்கனவே நிறுவப்பட்ட இணைப்புகளுக்கு, அவை வெறுமனே மூடப்படும்.</p>
+<h4 id="method">method</h4>
+<p>TCP மற்றும் UDP இணைப்புகளுக்கு:</p>
+<ul>
+<li><code>default</code>: TCP இணைப்புகளுக்கு TCP RST மற்றும் UDP பாக்கெட்டுகளுக்கு ICMP port unreachable உடன் பதிலளி.</li>
+<li><code>drop</code>: பாக்கெட்டுகளைக் கைவிடு.</li>
+</ul>
+<p>ICMP echo கோரிக்கைகளுக்கு:</p>
+<ul>
+<li><code>default</code>: ICMP host unreachable உடன் பதிலளி.</li>
+<li><code>drop</code>: பாக்கெட்டுகளைக் கைவிடு.</li>
+<li><code>reply</code>: ICMP echo reply உடன் பதிலளி.</li>
+</ul>
+<h4 id="no_drop">no_drop</h4>
+<p>இயக்கப்படாவிட்டால், 30 விநாடிகளில் 50 தூண்டுதல்களுக்குப் பிறகு <code>method</code> தற்காலிகமாக <code>drop</code> ஆக மேலெழுதப்படும்.</p>
+<p><code>method</code> மதிப்பு drop என அமைக்கப்பட்டிருக்கும்போது கிடைக்காது.</p>
+<h3 id="hijack-dns">hijack-dns</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;hijack-dns&quot;
+}
+</code></pre>
+<p><code>hijack-dns</code> DNS கோரிக்கைகளை sing-box DNS தொகுதிக்குக் கைப்பற்றுகிறது.</p>
+<h2 id="non-final-actions">இறுதியல்லாத செயல்கள்</h2>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;override_address&quot;: &quot;&quot;,
+  &quot;override_port&quot;: 0,
+  &quot;network_strategy&quot;: &quot;&quot;,
+  &quot;fallback_delay&quot;: &quot;&quot;,
+  &quot;udp_disable_domain_unmapping&quot;: false,
+  &quot;udp_connect&quot;: false,
+  &quot;udp_timeout&quot;: &quot;&quot;,
+  &quot;tls_fragment&quot;: false,
+  &quot;tls_fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;tls_record_fragment&quot;: false,
+  &quot;tls_spoof&quot;: &quot;&quot;,
+  &quot;tls_spoof_method&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>route-options</code> ரூட்டிங்கிற்கான விருப்பங்களை அமைக்கிறது.</p>
+<h4 id="override_address">override_address</h4>
+<p>இணைப்பின் இலக்கு முகவரியை மேலெழுது.</p>
+<h4 id="override_port">override_port</h4>
+<p>இணைப்பின் இலக்கு போர்ட்டை மேலெழுது.</p>
+<h4 id="network_strategy">network_strategy</h4>
+<p>விவரங்களுக்கு <a href="/ta/docs/configuration/shared/dial/#network_strategy">டயல் புலங்கள்</a> ஐப் பார்க்கவும்.</p>
+<p><code>outbound.bind_interface</code>, <code>outbound.inet4_bind_address</code> மற்றும் <code>outbound.inet6_bind_address</code> அமைக்கப்படாத direct வெளிச்செல்லும் அமைப்பாக இருந்தால் மட்டுமே செயல்படும்.</p>
+<h4 id="fallback_delay">fallback_delay</h4>
+<p>விவரங்களுக்கு <a href="/ta/docs/configuration/shared/dial/#fallback_delay">டயல் புலங்கள்</a> ஐப் பார்க்கவும்.</p>
+<h4 id="udp_disable_domain_unmapping">udp_disable_domain_unmapping</h4>
+<p>இயக்கப்பட்டால், டொமைனுக்கு அனுப்பப்படும் UDP ப்ராக்ஸி கோரிக்கைகளுக்கு, மேப் செய்யப்பட்ட டொமைனுக்குப் பதிலாக அசல் பாக்கெட் முகவரி பதிலில் அனுப்பப்படும்.</p>
+<p>Surge போன்ற டொமைன் முகவரிகளுடன் கூடிய UDP பாக்கெட்டுகளைப் பெறுவதை ஆதரிக்காத கிளையன்ட்களுடன் இணக்கத்தன்மைக்காக இந்த விருப்பம் பயன்படுத்தப்படுகிறது.</p>
+<h4 id="udp_connect">udp_connect</h4>
+<p>இயக்கப்பட்டால், கேட்பதற்குப் பதிலாக UDP இணைப்பை இலக்குடன் இணைக்க முயற்சிக்கும்.</p>
+<h4 id="udp_timeout">udp_timeout</h4>
+<p>UDP இணைப்புகளுக்கான காலாவதி.</p>
+<p>உள்வரும் அமைப்புகளில் உள்ள UDP காலாவதியை விடப் பெரிய மதிப்பை அமைப்பது எந்த விளைவையும் ஏற்படுத்தாது.</p>
+<p>நெறிமுறை கண்டறியப்பட்ட இணைப்புகளுக்கான இயல்புநிலை மதிப்பு:</p>
+<table>
+<thead>
+<tr><th>காலாவதி</th><th>நெறிமுறை</th></tr>
+</thead>
+<tbody>
+<tr><td><code>10s</code></td><td><code>dns</code>, <code>ntp</code>, <code>stun</code></td></tr>
+<tr><td><code>30s</code></td><td><code>quic</code>, <code>dtls</code></td></tr>
+</tbody>
+</table>
+<p>எந்த நெறிமுறையும் கண்டறியப்படாவிட்டால், பின்வரும் போர்ட்கள் இயல்புநிலையாக நெறிமுறைகளாக அடையாளம் காணப்படும்:</p>
+<table>
+<thead>
+<tr><th>போர்ட்</th><th>நெறிமுறை</th></tr>
+</thead>
+<tbody>
+<tr><td>53</td><td><code>dns</code></td></tr>
+<tr><td>123</td><td><code>ntp</code></td></tr>
+<tr><td>443</td><td><code>quic</code></td></tr>
+<tr><td>3478</td><td><code>stun</code></td></tr>
+</tbody>
+</table>
+<h4 id="tls_fragment">tls_fragment</h4>
+<p>ஃபயர்வால்களைத் தவிர்க்க TLS கைகுலுக்கல்களைத் துண்டாக்கு.</p>
+<p>இந்த அம்சம் <strong>எளிய உரை பாக்கெட் பொருத்தம்</strong> அடிப்படையிலான எளிய ஃபயர்வால்களைத் தவிர்ப்பதற்காக மட்டுமே உருவாக்கப்பட்டது; உண்மையான தணிக்கையைத் தவிர்க்க இதைப் பயன்படுத்தக் கூடாது.</p>
+<p>குறைந்த செயல்திறன் காரணமாக, முதலில் <code>tls_record_fragment</code> ஐ முயற்சிக்கவும், மேலும் தடுக்கப்பட்டதாக அறியப்பட்ட சர்வர் பெயர்களுக்கு மட்டுமே பயன்படுத்தவும்.</p>
+<p>Linux, Apple இயங்குதளங்கள், (நிர்வாகி சிறப்புரிமைகள் அவசியம்) Windows ஆகியவற்றில் காத்திருப்பு நேரம் தானாகவே கண்டறியப்படலாம். இல்லையெனில், <code>tls_fragment_fallback_delay</code> குறிப்பிட்ட நிலையான நேரத்திற்குக் காத்திருப்பதற்குத் திரும்பும்.</p>
+<p>மேலும், உண்மையான காத்திருப்பு நேரம் 20ms க்கும் குறைவாக இருந்தால், இலக்கு உள்ளூர் அல்லது வெளிப்படையான ப்ராக்ஸிக்குப் பின்னால் உள்ளதாகக் கருதப்படுவதால் அதுவும் நிலையான நேரத்திற்குக் காத்திருப்பதற்குத் திரும்பும்.</p>
+<h4 id="tls_fragment_fallback_delay">tls_fragment_fallback_delay</h4>
+<p>TLS பிரித்தல் தானாகக் காத்திருப்பு நேரத்தைத் தீர்மானிக்க முடியாதபோது பயன்படுத்தப்படும் மாற்று மதிப்பு.</p>
+<p>இயல்புநிலையாக <code>500ms</code> பயன்படுத்தப்படும்.</p>
+<h4 id="tls_record_fragment">tls_record_fragment</h4>
+<p>ஃபயர்வால்களைத் தவிர்க்க TLS கைகுலுக்கலைப் பல TLS பதிவுகளாகத் துண்டாக்கு.</p>
+<h4 id="tls_spoof">tls_spoof</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<aside data-type="info" data-title="">
+<p>Linux, macOS மற்றும் Windows இல் மட்டுமே ஆதரிக்கப்படுகிறது, மேலும் உயர்த்தப்பட்ட சிறப்புரிமைகள் தேவை.</p>
+</aside>
+<p>குறிப்பிட்ட ஹோஸ்ட்பெயர்களை அனுமதிக்கும் SNI-வடிகட்டல் இடைச்சாதனங்களை ஏமாற்ற, உண்மையான TLS ClientHello க்கு முன் இந்த SNI ஐக் கொண்ட போலி TLS ClientHello ஐ உட்செலுத்து.</p>
+<p>விவரங்கள் மற்றும் தேவையான சிறப்புரிமைகளுக்கு வெளிச்செல்லும் TLS <a href="/ta/docs/configuration/shared/tls/#spoof"><code>spoof</code></a> ஐப் பார்க்கவும்.</p>
+<h4 id="tls_spoof_method">tls_spoof_method</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<p>போலிப் பிரிவு உண்மையான சர்வரால் எவ்வாறு நிராகரிக்கப்படுகிறது. ஏற்றுக்கொள்ளப்படும் மதிப்புகளின் முழு அட்டவணை மற்றும் இயங்குதளக் குறிப்புகளுக்கு வெளிச்செல்லும் TLS <a href="/ta/docs/configuration/shared/tls/#spoof_method"><code>spoof_method</code></a> ஐப் பார்க்கவும்.</p>
+<h3 id="sniff">sniff</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;sniff&quot;,
+  &quot;sniffer&quot;: [],
+  &quot;timeout&quot;: &quot;&quot;
+}
+</code></pre>
+<p><code>sniff</code> இணைப்புகளில் நெறிமுறை கண்டறிதலைச் செய்கிறது.</p>
+<h4 id="sniffer">sniffer</h4>
+<p>இயக்கப்பட்ட கண்டறிவிகள் (sniffers).</p>
+<p>இயல்புநிலையாக அனைத்து கண்டறிவிகளும் இயக்கப்படும்.</p>
+<p>கிடைக்கும் நெறிமுறை மதிப்புகளை <a href="/ta/docs/configuration/route/sniff/">நெறிமுறை கண்டறிதல்</a> இல் காணலாம்.</p>
+<h4 id="timeout">timeout</h4>
+<p>கண்டறிதலுக்கான காலாவதி.</p>
+<p>இயல்புநிலையாக <code>300ms</code> பயன்படுத்தப்படும்.</p>
+<h3 id="resolve">resolve</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;resolve&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null
+}
+</code></pre>
+<p><code>resolve</code> கோரிக்கை இலக்கை டொமைனிலிருந்து IP முகவரிகளுக்குத் தீர்க்கிறது.</p>
+<h4 id="server">server</h4>
+<p>DNS ரூட்டிங் வழியாகத் தேர்ந்தெடுப்பதற்குப் பதிலாகப் பயன்படுத்த வேண்டிய DNS சர்வர் குறிச்சொல்லைக் குறிப்பிடுகிறது.</p>
+<h4 id="strategy">strategy</h4>
+<p>DNS தீர்வு உத்தி; கிடைக்கும் மதிப்புகள்: <code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code>.</p>
+<p>இயல்புநிலையாக <code>dns.strategy</code> பயன்படுத்தப்படும்.</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>இந்த வினவலில் தற்காலிகச் சேமிப்பையும் சேமிப்பதையும் முடக்கு.</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<p>இந்த வினவலில் நம்பிக்கை DNS தற்காலிகச் சேமிப்பை (optimistic DNS caching) முடக்கு.</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>DNS பதில்களில் TTL ஐ மாற்றி எழுது.</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 முதல்"></aside>
+<p>இந்தத் தேடலுக்கான DNS வினவல் காலாவதியை மேலெழுது.</p>
+<p><code>dns.timeout</code> ஐ மேலெழுதும்.</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>இயல்புநிலையாக ஒவ்வொரு வினவலிலும் குறிப்பிடப்பட்ட IP முன்னொட்டுடன் கூடிய <code>edns0-subnet</code> OPT கூடுதல் பதிவைச் சேர்.</p>
+<p>மதிப்பு முன்னொட்டிற்குப் பதிலாக IP முகவரியாக இருந்தால், <code>/32</code> அல்லது <code>/128</code> தானாகவே சேர்க்கப்படும்.</p>
+<p><code>dns.client_subnet</code> ஐ மேலெழுதும்.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ta","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"விதிச் செயல்","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/route/rule_action","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ta","slug":["configuration","route","rule_action"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ta","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ta","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"விதிச் செயல் · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ta/docs/configuration/route/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

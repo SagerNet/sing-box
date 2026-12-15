@@ -1,0 +1,140 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2747,<h2 id="1150">1.15.0</h2>
+<h4 id="tun-stack-選項">TUN <code>stack</code> 選項</h4>
+<p>TUN 的 <code>stack</code> 選項已棄用，並將在 sing-box 1.17.0 中移除。</p>
+<p>自 1.15.0 起，sing-tun 使用自有的 TCP/IP 堆疊，在極限性能、能源效益及記憶體用量上均大幅優於以往所有實現。移除 <code>stack</code> 選項即可使用，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-tun-stack">遷移指南</a>。</p>
+<p><code>with_gvisor</code> <a href="/zh-HK/docs/installation/build-from-source/#%E5%BB%BA%E6%A7%8B%E6%A8%99%E8%A8%98">建構標記</a>已不再預設包含；未包含該建構標記時設定 <code>gvisor</code> 或 <code>mixed</code> 會觸發棄用警告，並回退至 sing-tun 自有的 TCP/IP 堆疊。</p>
+<h4 id="路由規則動作中的數值-fallback_delay">路由規則動作中的數值 <code>fallback_delay</code></h4>
+<p>路由規則動作中的數值格式 <code>fallback_delay</code> 已棄用，請改用持續時間字串（例如 <code>&quot;300ms&quot;</code>）。</p>
+<p>舊格式將在 sing-box 1.17.0 中移除。</p>
+<h2 id="11410">1.14.10</h2>
+<h4 id="ccm-及-ocm-服務">CCM 及 OCM 服務</h4>
+<p>CCM 及 OCM 服務已在 sing-box 1.14.10 中移除。</p>
+<p>此類用法已無價值，請改用 ADE。兩項服務長期無法正常運作並存在風險。</p>
+<h2 id="1140">1.14.0</h2>
+<h4 id="舊版遠端規則集-download_detour-選項">舊版遠端規則集 <code>download_detour</code> 選項</h4>
+<p>舊版遠端規則集 <code>download_detour</code> 選項已棄用，請改用 <code>http_client</code>。</p>
+<p>舊欄位將在 sing-box 1.16.0 中移除。</p>
+<h4 id="隱含的預設-http-用戶端">隱含的預設 HTTP 用戶端</h4>
+<p>使用預設出站為遠端規則集隱含建立預設 HTTP 用戶端的行為已棄用。請明確設定 <code>http_clients</code> 及 <code>route.default_http_client</code>。</p>
+<p>舊行為將在 sing-box 1.16.0 中移除。</p>
+<h4 id="tls-中的內嵌-acme-選項">TLS 中的內嵌 ACME 選項</h4>
+<p>TLS 中的內嵌 ACME 選項（<code>tls.acme</code>）已棄用，並可由 ACME 證書提供者取代，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB%E5%85%A7%E5%B5%8C-acme-%E5%88%B0%E8%AD%89%E6%9B%B8%E6%8F%90%E4%BE%9B%E8%80%85">遷移指南</a>。</p>
+<p>舊欄位將在 sing-box 1.16.0 中移除。</p>
+<h4 id="舊版-dns-規則動作-strategy-選項">舊版 DNS 規則動作 <code>strategy</code> 選項</h4>
+<p>舊版 DNS 規則動作 <code>strategy</code> 選項已棄用。</p>
+<p>舊欄位將在 sing-box 1.16.0 中移除。</p>
+<h4 id="舊版-rule_set_ip_cidr_accept_empty-dns-規則項目">舊版 <code>rule_set_ip_cidr_accept_empty</code> DNS 規則項目</h4>
+<p>舊版 <code>rule_set_ip_cidr_accept_empty</code> DNS 規則項目已棄用，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB%E5%9C%B0%E5%9D%80%E7%AF%A9%E9%81%B8%E6%AC%84%E4%BD%8D%E5%88%B0%E5%9B%9E%E6%87%89%E5%8C%B9%E9%85%8D">遷移指南</a>。</p>
+<p>舊欄位將在 sing-box 1.16.0 中移除。</p>
+<h4 id="independent_cache-dns-選項"><code>independent_cache</code> DNS 選項</h4>
+<p><code>independent_cache</code> DNS 選項已棄用，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-independent-dns-cache">遷移指南</a>。</p>
+<p>舊欄位將在 sing-box 1.16.0 中移除。</p>
+<h4 id="store_rdrc-快取檔案選項"><code>store_rdrc</code> 快取檔案選項</h4>
+<p><code>store_rdrc</code> 快取檔案選項已棄用，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-store_rdrc">遷移指南</a>。</p>
+<p>舊欄位將在 sing-box 1.16.0 中移除。</p>
+<h4 id="dns-規則中的舊版地址篩選欄位">DNS 規則中的舊版地址篩選欄位</h4>
+<p>DNS 規則中的舊版地址篩選欄位（未配合 <code>match_response</code> 使用的 <code>ip_cidr</code>、<code>ip_is_private</code>）已棄用，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB%E5%9C%B0%E5%9D%80%E7%AF%A9%E9%81%B8%E6%AC%84%E4%BD%8D%E5%88%B0%E5%9B%9E%E6%87%89%E5%8C%B9%E9%85%8D">遷移指南</a>。</p>
+<p>舊行為將在 sing-box 1.16.0 中移除。</p>
+<h2 id="1120">1.12.0</h2>
+<h4 id="舊版-dns-伺服器格式">舊版 DNS 伺服器格式</h4>
+<p>DNS 伺服器已重構，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB%E5%88%B0%E6%96%B0%E7%9A%84-dns-%E4%BC%BA%E6%9C%8D%E5%99%A8%E6%A0%BC%E5%BC%8F">遷移指南</a>。</p>
+<p>舊格式已在 sing-box 1.14.0 中移除。</p>
+<h4 id="outbound-dns-規則項目"><code>outbound</code> DNS 規則項目</h4>
+<p>舊版 <code>outbound</code> DNS 規則已棄用，並可由撥號欄位取代，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-outbound-dns-%E8%A6%8F%E5%89%87%E9%A0%85%E7%9B%AE%E5%88%B0%E5%9F%9F%E5%90%8D%E8%A7%A3%E6%9E%90%E9%81%B8%E9%A0%85">遷移指南</a>。</p>
+<h4 id="舊版-ech-欄位">舊版 ECH 欄位</h4>
+<p>ECH 支援已在 sing-box 1.12.0 改為使用標準程式庫，而標準程式庫不支援後量子（PQ）簽署方案，因此 <code>pq_signature_schemes_enabled</code> 已棄用且不再生效。</p>
+<p>此外，<code>dynamic_record_sizing_disabled</code> 與 ECH 無關，是錯誤加入的欄位，現已棄用且不再生效。</p>
+<p>這些欄位已在 sing-box 1.13.0 中移除。</p>
+<h2 id="1110">1.11.0</h2>
+<h4 id="舊版特殊出站">舊版特殊出站</h4>
+<p>舊版特殊出站（<code>block</code> / <code>dns</code>）已棄用，並可由規則動作取代，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB%E8%88%8A%E7%89%88%E7%89%B9%E6%AE%8A%E5%87%BA%E7%AB%99%E5%88%B0%E8%A6%8F%E5%89%87%E5%8B%95%E4%BD%9C">遷移指南</a>。</p>
+<p>舊欄位已在 sing-box 1.13.0 中移除。</p>
+<h4 id="舊版入站欄位">舊版入站欄位</h4>
+<p>舊版入站欄位（<code>inbound.&lt;sniff/domain_strategy/...&gt;</code>）已棄用，並可由規則動作取代，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB%E8%88%8A%E7%89%88%E5%85%A5%E7%AB%99%E6%AC%84%E4%BD%8D%E5%88%B0%E8%A6%8F%E5%89%87%E5%8B%95%E4%BD%9C">遷移指南</a>。</p>
+<p>舊欄位已在 sing-box 1.13.0 中移除。</p>
+<h4 id="direct-出站中的目標地址覆寫欄位">direct 出站中的目標地址覆寫欄位</h4>
+<p>direct 出站中的目標地址覆寫欄位（<code>override_address</code> / <code>override_port</code>）已棄用，並可由規則動作取代，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-direct-%E5%87%BA%E7%AB%99%E4%B8%AD%E7%9A%84%E7%9B%AE%E6%A8%99%E5%9C%B0%E5%9D%80%E8%A6%86%E5%AF%AB%E6%AC%84%E4%BD%8D%E5%88%B0%E8%B7%AF%E7%94%B1%E6%AC%84%E4%BD%8D">遷移指南</a>。</p>
+<p>舊欄位已在 sing-box 1.13.0 中移除。</p>
+<h4 id="wireguard-出站">WireGuard 出站</h4>
+<p>WireGuard 出站已棄用，並可由端點取代，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-wireguard-%E5%87%BA%E7%AB%99%E5%88%B0%E7%AB%AF%E9%BB%9E">遷移指南</a>。</p>
+<p>舊出站已在 sing-box 1.13.0 中移除。</p>
+<h4 id="tun-中的-gso-選項">TUN 中的 GSO 選項</h4>
+<p>GSO 對透明代理情境沒有優勢，已棄用且在 TUN 中不再生效。</p>
+<p>舊欄位已在 sing-box 1.13.0 中移除。</p>
+<h2 id="1100">1.10.0</h2>
+<h4 id="tun-地址欄位已合併">TUN 地址欄位已合併</h4>
+<p><code>inet4_address</code> 及 <code>inet6_address</code> 已合併為 <code>address</code>，
+<code>inet4_route_address</code> 及 <code>inet6_route_address</code> 已合併為 <code>route_address</code>，
+<code>inet4_route_exclude_address</code> 及 <code>inet6_route_exclude_address</code> 已合併為 <code>route_exclude_address</code>。</p>
+<p>舊欄位已在 sing-box 1.12.0 中移除。</p>
+<h4 id="match-source-規則項目已重新命名">比對來源地址的規則項目已重新命名</h4>
+<p><code>rule_set_ipcidr_match_source</code> 路由及 DNS 規則項目已重新命名為
+<code>rule_set_ip_cidr_match_source</code>，並已在 sing-box 1.11.0 中移除。</p>
+<h4 id="停止支援-go118-及-go119">停止支援 go1.18 及 go1.19</h4>
+<p>由於維護困難，sing-box 1.10.0 需要最少 Go 1.20 才能編譯。</p>
+<h2 id="180">1.8.0</h2>
+<h4 id="clash-api-中的快取檔案及相關功能">Clash API 中的快取檔案及相關功能</h4>
+<p>Clash API 中的 <code>cache_file</code> 及相關功能已遷移至獨立的 <code>cache_file</code> 選項，參閱<a href="/zh-HK/docs/migration/#%E5%B0%87%E5%BF%AB%E5%8F%96%E6%AA%94%E6%A1%88%E5%BE%9E-clash-api-%E9%81%B7%E7%A7%BB%E5%88%B0%E7%8D%A8%E7%AB%8B%E9%81%B8%E9%A0%85">遷移指南</a>。</p>
+<h4 id="geoip">GeoIP</h4>
+<p>GeoIP 已棄用，並已在 sing-box 1.12.0 中移除。</p>
+<p>maxmind GeoIP 國家數據庫作為 IP 分類數據庫，並不完全適合用於流量分流，而現有的實現均有記憶體用量高及管理困難的問題。</p>
+<p>sing-box 1.8.0 引入了<a href="/zh-HK/docs/configuration/rule-set/">規則集</a>，可完全取代 GeoIP，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-geoip-%E5%88%B0%E8%A6%8F%E5%89%87%E9%9B%86">遷移指南</a>。</p>
+<h4 id="geosite">Geosite</h4>
+<p>Geosite 已棄用，並已在 sing-box 1.12.0 中移除。</p>
+<p>Geosite，即由 V2Ray 維護的 <code>domain-list-community</code> 項目，作為早期的流量分流解決方案，存在缺乏維護、規則不準確及管理困難等大量問題。</p>
+<p>sing-box 1.8.0 引入了<a href="/zh-HK/docs/configuration/rule-set/">規則集</a>，可完全取代 Geosite，參閱<a href="/zh-HK/docs/migration/#%E9%81%B7%E7%A7%BB-geosite-%E5%88%B0%E8%A6%8F%E5%89%87%E9%9B%86">遷移指南</a>。</p>
+<h2 id="160">1.6.0</h2>
+<p>下列功能已在 1.5.0 中標記為棄用，並在 1.6.0 中完全移除。</p>
+<h4 id="shadowsocksr">ShadowsocksR</h4>
+<p>ShadowsocksR 支援從未預設啟用；由於非法行業中最常用的代理銷售面板已停止使用此協定，繼續維護它已沒有意義。</p>
+<h4 id="proxy-protocol">Proxy Protocol</h4>
+<p>Proxy Protocol 是透過 Pull Request 加入的，存在問題，只由 HTTP 多工器（例如 nginx）的後端使用，具侵入性，而且對代理用途毫無意義。</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"zh-HK","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"已棄用功能列表","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"deprecated","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"zh-HK","slug":["deprecated"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"zh-HK","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"zh-HK","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"已棄用功能列表 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-HK/docs/deprecated/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,442 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T61ee,<aside data-type="info" data-title="Sinds sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Wijzigingen in sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<p><strong>Alleen client</strong></p>
+<h2 id="structure">Structuur</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openconnect&quot;,
+  &quot;tag&quot;: &quot;oc-client&quot;,
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+
+  ... // UDP-NAT-velden
+
+  &quot;server&quot;: &quot;vpn.example.com&quot;,
+  &quot;flavor&quot;: &quot;anyconnect&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_group&quot;: &quot;&quot;,
+  &quot;cookie&quot;: &quot;&quot;,
+  &quot;token&quot;: {
+    &quot;mode&quot;: &quot;&quot;,
+    &quot;secret&quot;: &quot;&quot;,
+    &quot;secret_path&quot;: &quot;&quot;,
+    &quot;pin&quot;: &quot;&quot;,
+    &quot;password&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;counter&quot;: 0
+  },
+  &quot;reported_os&quot;: &quot;&quot;,
+  &quot;user_agent&quot;: &quot;&quot;,
+  &quot;version&quot;: &quot;&quot;,
+  &quot;local_hostname&quot;: &quot;&quot;,
+  &quot;mobile&quot;: {
+    &quot;platform_version&quot;: &quot;&quot;,
+    &quot;device_type&quot;: &quot;&quot;,
+    &quot;device_unique_id&quot;: &quot;&quot;
+  },
+  &quot;csd&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;hip&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;tncc&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;user_agent&quot;: &quot;&quot;,
+    &quot;machine_identification_enabled&quot;: false,
+    &quot;certificates&quot;: [
+      {
+        &quot;certificate&quot;: [],
+        &quot;certificate_path&quot;: &quot;&quot;
+      }
+    ]
+  },
+  &quot;fortinet_host_check&quot;: {
+    &quot;hostcheck&quot;: &quot;&quot;,
+    &quot;check_virtual_desktop&quot;: &quot;&quot;
+  },
+  &quot;no_udp&quot;: false,
+  &quot;dtls_local_port&quot;: 0,
+  &quot;compression_disabled&quot;: false,
+  &quot;compression_mode&quot;: &quot;&quot;,
+  &quot;ipv6_disabled&quot;: false,
+  &quot;http_keepalive_disabled&quot;: false,
+  &quot;xml_post_disabled&quot;: false,
+  &quot;external_auth_disabled&quot;: false,
+  &quot;password_authentication_disabled&quot;: false,
+  &quot;tcp_keep_alive_enabled&quot;: false,
+  &quot;pfs&quot;: false,
+  &quot;mtu&quot;: 0,
+  &quot;base_mtu&quot;: 0,
+  &quot;dpd_interval&quot;: &quot;&quot;,
+  &quot;reconnect_timeout&quot;: &quot;&quot;,
+  &quot;trojan_interval&quot;: &quot;&quot;,
+  &quot;queue_length&quot;: 0,
+  &quot;allow_insecure_crypto&quot;: false,
+  &quot;tls&quot;: {
+    &quot;insecure&quot;: false,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;system_trust_disabled&quot;: false,
+    &quot;certificate_authority&quot;: [],
+    &quot;certificate_authority_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;client_key_password&quot;: &quot;&quot;,
+    &quot;mca_certificate&quot;: [],
+    &quot;mca_certificate_path&quot;: &quot;&quot;,
+    &quot;mca_key&quot;: [],
+    &quot;mca_key_path&quot;: &quot;&quot;,
+    &quot;mca_key_password&quot;: &quot;&quot;
+  },
+  &quot;form_entries&quot;: [
+    {
+      &quot;form_id&quot;: &quot;&quot;,
+      &quot;submission_key&quot;: &quot;&quot;,
+      &quot;name&quot;: &quot;&quot;,
+      &quot;value&quot;: &quot;&quot;,
+      &quot;promote&quot;: false
+    }
+  ],
+  &quot;on_demand&quot;: false,
+
+  ... // Verbindingsvelden
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Je kunt de haken [] van de JSON-array weglaten als de inhoud uit één item bestaat.</p>
+</aside>
+<h2 id="fields">Velden</h2>
+<h3 id="system">system</h3>
+<p>Gebruik een systeeminterface.</p>
+<p>Vereist rechten en mag niet conflicteren met bestaande systeeminterfaces.</p>
+<p>Als dit is uitgeschakeld, gebruikt sing-box de interne netwerkstack.</p>
+<h3 id="name">name</h3>
+<p>Aangepaste naam voor de systeeminterface.</p>
+<p>Standaard wordt een automatisch gegenereerde <code>oc</code>-interfacenaam gebruikt.</p>
+<h3 id="server">server</h3>
+<p><strong>Vereist</strong></p>
+<p>HTTPS-URL van de OpenConnect-VPN-server.</p>
+<p>Het schema <code>https://</code> wordt toegevoegd als het ontbreekt. Gebruikersinformatie, query's en fragmenten in de URL worden niet ondersteund.</p>
+<h3 id="flavor">flavor</h3>
+<p>Variant van het OpenConnect-protocol, een van <code>anyconnect</code>, <code>gp</code>, <code>fortinet</code>, <code>f5</code>, <code>pulse</code> of <code>nc</code>.</p>
+<p>Standaard wordt <code>anyconnect</code> gebruikt.</p>
+<h3 id="username">username</h3>
+<p>Gebruikersnaam waarmee overeenkomende velden van het verificatieformulier worden ingevuld.</p>
+<h3 id="password">password</h3>
+<p>Wachtwoord waarmee overeenkomende velden van het verificatieformulier worden ingevuld.</p>
+<h3 id="auth_group">auth_group</h3>
+<p>Verificatiegroep waarmee een overeenkomende groep, realm, domein of gateway vooraf wordt geselecteerd, als de gekozen variant dit ondersteunt.</p>
+<h3 id="cookie">cookie</h3>
+<p>Bestaande verificatiesessie om verbinding te maken zonder eerst om inloggegevens te vragen.</p>
+<p>De geaccepteerde indeling hangt af van <code>flavor</code>:</p>
+<ul>
+<li><code>anyconnect</code>: een <code>webvpn</code>-waarde, of een door puntkomma's gescheiden cookielijst met <code>webvpn</code>.</li>
+<li><code>gp</code>: de volledige geverifieerde querystring die door de GlobalProtect-verificatie wordt teruggegeven.</li>
+<li><code>nc</code>: een <code>DSID</code>-waarde, of een door puntkomma's gescheiden cookielijst met <code>DSID</code>.</li>
+<li><code>pulse</code>: de onbewerkte waarde van de Pulse-verificatiecookie.</li>
+<li><code>f5</code>: een <code>MRHSession</code>-waarde, of een door puntkomma's gescheiden cookielijst met <code>MRHSession</code> en optioneel <code>F5_ST</code>.</li>
+<li><code>fortinet</code>: een <code>SVPNCOOKIE</code>-waarde, of een door puntkomma's gescheiden cookielijst met <code>SVPNCOOKIE</code>.</li>
+</ul>
+<p>Als de server de opgegeven sessie weigert, wordt de normale verificatie geprobeerd.</p>
+<h3 id="token">token</h3>
+<p>Tokenconfiguratie om overeenkomende tokenvelden of HTTP Bearer-verificatie automatisch te beantwoorden.</p>
+<p>Een van <code>token.secret</code> of <code>token.secret_path</code> is vereist.</p>
+<h3 id="tokenmode">token.mode</h3>
+<p><strong>Vereist</strong></p>
+<p>Tokenmodus, een van:</p>
+<ul>
+<li><code>totp</code>: op tijd gebaseerd eenmalig wachtwoord (TOTP).</li>
+<li><code>hotp</code>: op HMAC gebaseerd eenmalig wachtwoord (HOTP).</li>
+<li><code>stoken</code>: RSA SecurID-softwaretoken.</li>
+<li><code>oidc</code>: OIDC-toegangstoken voor HTTP Bearer-verificatie.</li>
+</ul>
+<h3 id="tokensecret">token.secret</h3>
+<p>Geheim van het softwaretoken.</p>
+<p>Voor <code>totp</code> en <code>hotp</code> kan dit een Base32-geheim zijn, een geheim met het voorvoegsel <code>base32:</code>, of een <code>otpauth://</code>-URI van het overeenkomende type.</p>
+<p>Voor <code>stoken</code> is dit de gecodeerde inhoud van het RSA SecurID CTF-token.</p>
+<p>Voor <code>oidc</code> is dit de waarde van het toegangstoken.</p>
+<p>Conflicteert met <code>token.secret_path</code>.</p>
+<h3 id="tokensecret_path">token.secret_path</h3>
+<p>Pad naar het geheim van het softwaretoken of het OIDC-toegangstoken.</p>
+<p>Conflicteert met <code>token.secret</code>.</p>
+<h3 id="tokenpin">token.pin</h3>
+<p>RSA SecurID-pincode voor de modus <code>stoken</code>.</p>
+<h3 id="tokenpassword">token.password</h3>
+<p>Wachtwoord om een met een wachtwoord beveiligd RSA SecurID-token te ontsleutelen in de modus <code>stoken</code>.</p>
+<h3 id="tokendevice_id">token.device_id</h3>
+<p>Apparaat-ID om een aan een apparaat gebonden RSA SecurID-token te ontsleutelen in de modus <code>stoken</code>.</p>
+<h3 id="tokencounter">token.counter</h3>
+<p>Beginteller voor de modus <code>hotp</code>.</p>
+<p>Als dit nul is, wordt de teller uit een <code>otpauth://</code>-URI gebruikt als die aanwezig is; anders begint de teller bij nul.</p>
+<h3 id="reported_os">reported_os</h3>
+<p>Identiteit van het besturingssysteem die aan de VPN-server wordt gemeld, als de gekozen variant dit ondersteunt.</p>
+<p>Voor <code>anyconnect</code>, <code>gp</code> en <code>pulse</code> zijn de ondersteunde waarden <code>linux</code>, <code>linux-64</code>, <code>win</code>, <code>mac-intel</code>, <code>android</code> en <code>apple-ios</code>.</p>
+<p>De standaardwaarde hangt af van het platform: <code>win</code> op Windows, <code>mac-intel</code> op macOS, <code>android</code> op Android, <code>apple-ios</code> op iOS en <code>linux-64</code> of <code>linux</code> op andere 64-bits- of 32-bitssystemen.</p>
+<h3 id="user_agent">user_agent</h3>
+<p>User-agent die aan de VPN-server wordt gemeld, als de gekozen variant dit ondersteunt.</p>
+<p>De standaardwaarde hangt af van de variant. AnyConnect, Network Connect, Pulse en F5 gebruiken <code>AnyConnect-compatible OpenConnect VPN Agent v9.21</code>; GlobalProtect gebruikt <code>PAN GlobalProtect</code>; Fortinet gebruikt <code>Mozilla/5.0 SV1</code>.</p>
+<h3 id="version">version</h3>
+<p>Clientversie die los van <code>user_agent</code> wordt gemeld, als de gekozen variant dit ondersteunt.</p>
+<p>Standaard wordt <code>v9.21</code> gebruikt.</p>
+<h3 id="local_hostname">local_hostname</h3>
+<p>Lokale hostnaam die aan de VPN-server wordt gemeld, als de gekozen variant dit ondersteunt.</p>
+<p>Standaard wordt de hostnaam van het systeem gebruikt, of <code>localhost</code> als die niet beschikbaar is.</p>
+<h3 id="mobile">mobile</h3>
+<p>Identiteit van de mobiele AnyConnect-client. Als dit is geconfigureerd, zijn alle drie de velden vereist.</p>
+<h3 id="mobileplatform_version">mobile.platform_version</h3>
+<p>Versie van het mobiele besturingssysteem die aan de AnyConnect-server wordt gemeld.</p>
+<h3 id="mobiledevice_type">mobile.device_type</h3>
+<p>Model of type van het mobiele apparaat dat aan de AnyConnect-server wordt gemeld.</p>
+<h3 id="mobiledevice_unique_id">mobile.device_unique_id</h3>
+<p>ID van het mobiele apparaat dat aan de AnyConnect-server wordt gemeld.</p>
+<h3 id="csd">csd</h3>
+<p>Nalevingsopties voor AnyConnect CSD/host scan.</p>
+<p>Standaard wordt de ingebouwde CSD-afhandeling gebruikt als de server daarom vraagt.</p>
+<h3 id="csdwrapper_path">csd.wrapper_path</h3>
+<p>Pad naar een extern uitvoerbaar AnyConnect CSD-wrapperbestand.</p>
+<p>Als dit leeg is, wordt de ingebouwde CSD-afhandeling gebruikt.</p>
+<h3 id="hip">hip</h3>
+<p>Opties voor HIP-controle en -rapportage van GlobalProtect.</p>
+<p>Standaard wordt de ingebouwde HIP-rapportage gebruikt als de server daarom vraagt.</p>
+<h3 id="hipwrapper_path">hip.wrapper_path</h3>
+<p>Pad naar een extern uitvoerbaar wrapperbestand voor GlobalProtect HIP-rapporten.</p>
+<p>Als dit leeg is, wordt de ingebouwde HIP-rapportage gebruikt.</p>
+<h3 id="tncc">tncc</h3>
+<p>Nalevingsopties voor Network Connect TNCC.</p>
+<p>Standaard wordt de ingebouwde TNCC-afhandeling gebruikt als de server daarom vraagt.</p>
+<h3 id="tnccwrapper_path">tncc.wrapper_path</h3>
+<p>Pad naar een extern uitvoerbaar Network Connect TNCC-wrapperbestand.</p>
+<p>Als dit leeg is, wordt de ingebouwde TNCC-afhandeling gebruikt.</p>
+<p>Conflicteert met <code>tncc.device_id</code>, <code>tncc.user_agent</code>, <code>tncc.machine_identification_enabled</code> en <code>tncc.certificates</code>.</p>
+<h3 id="tnccdevice_id">tncc.device_id</h3>
+<p>Apparaat-ID dat door de ingebouwde TNCC-handler wordt gemeld.</p>
+<p>Conflicteert met <code>tncc.wrapper_path</code>.</p>
+<h3 id="tnccuser_agent">tncc.user_agent</h3>
+<p>User-agent die door de ingebouwde TNCC-handler wordt gebruikt.</p>
+<p>Standaard wordt <code>Neoteris HC Http</code> gebruikt.</p>
+<p>Conflicteert met <code>tncc.wrapper_path</code>.</p>
+<h3 id="tnccmachine_identification_enabled">tncc.machine_identification_enabled</h3>
+<p>Schakel machine-identificatie van de ingebouwde TNCC in, inclusief het platform, de hostnaam en de waargenomen MAC-adressen.</p>
+<p>Conflicteert met <code>tncc.wrapper_path</code>.</p>
+<h3 id="tncccertificates">tncc.certificates</h3>
+<p>Machinecertificaten waarmee de ingebouwde TNCC-handler certificaatverzoeken beantwoordt.</p>
+<p>Vereist <code>tncc.machine_identification_enabled</code>.</p>
+<p>Conflicteert met <code>tncc.wrapper_path</code>.</p>
+<h3 id="tncccertificatescertificate">tncc.certificates.certificate</h3>
+<p>Inhoud van het TNCC-machinecertificaat in PEM-indeling.</p>
+<p>Conflicteert met <code>tncc.certificates.certificate_path</code>.</p>
+<h3 id="tncccertificatescertificate_path">tncc.certificates.certificate_path</h3>
+<p>Pad naar het TNCC-machinecertificaat in PEM-indeling.</p>
+<p>Conflicteert met <code>tncc.certificates.certificate</code>.</p>
+<h3 id="fortinet_host_check">fortinet_host_check</h3>
+<p>Overschrijving van het Fortinet-hostcheckresultaat, verzonden als de server daarom vraagt.</p>
+<p>Uitgeschakeld als <code>fortinet_host_check.hostcheck</code> leeg is.</p>
+<p>Sommige Fortinet-servers vragen alleen om een hostcheck bij herkende FortiClient-user-agents. Configureer <code>user_agent</code> als het serverbeleid dat vereist.</p>
+<h3 id="fortinet_host_checkhostcheck">fortinet_host_check.hostcheck</h3>
+<p>Resultaatstring van de Fortinet-hostcheck.</p>
+<p>De gebruikelijke indeling is <code>&lt;security-status&gt;,&lt;os-version&gt;</code>, bijvoorbeeld <code>0100,10.0.19042</code>. <code>security-status</code> bevat vier tekens <code>0</code> of <code>1</code> die achtereenvolgens staan voor firewall van derden, antivirus van derden, FortiClient-firewall en FortiClient-antivirus.</p>
+<h3 id="fortinet_host_checkcheck_virtual_desktop">fortinet_host_check.check_virtual_desktop</h3>
+<p>Resultaatstring van de Fortinet-controle op virtuele desktops.</p>
+<p>FortiClient verstuurt gewoonlijk door dubbele punten gescheiden MAC-adressen, samengevoegd met <code>|</code>, bijvoorbeeld <code>74:78:27:4d:81:93|84:1b:77:3a:95:84</code>.</p>
+<h3 id="no_udp">no_udp</h3>
+<p>Schakel het secundaire DTLS- of ESP-datakanaal uit en gebruik alleen het TLS-datakanaal.</p>
+<h3 id="dtls_local_port">dtls_local_port</h3>
+<p>Lokale UDP-poort voor het directe secundaire DTLS- of ESP-datakanaal.</p>
+<p>Standaard wordt een automatisch gekozen tijdelijke poort gebruikt.</p>
+<h3 id="compression_disabled">compression_disabled</h3>
+<p>Schakel de onderhandeling over AnyConnect-compressie uit.</p>
+<p>Standaard wordt stateless <code>oc-lz4</code>- en <code>lzs</code>-compressie onderhandeld voor CSTP en DTLS als de server dit ondersteunt.</p>
+<p>Conflicteert met <code>compression_mode</code> ingesteld op <code>all</code>.</p>
+<h3 id="compression_mode">compression_mode</h3>
+<p>AnyConnect-compressiemodus, een van:</p>
+<ul>
+<li><code>stateless</code>: adverteer stateless <code>oc-lz4</code>- en <code>lzs</code>-compressie.</li>
+<li><code>all</code>: adverteer daarnaast stateful <code>deflate</code>-compressie voor CSTP.</li>
+</ul>
+<p>Standaard wordt <code>stateless</code> gebruikt.</p>
+<h3 id="ipv6_disabled">ipv6_disabled</h3>
+<p>Schakel het aanvragen en gebruiken van IPv6-tunnelconfiguratie uit.</p>
+<h3 id="http_keepalive_disabled">http_keepalive_disabled</h3>
+<p>Schakel hergebruik van HTTP-verbindingen uit tijdens verificatie- en configuratieverzoeken.</p>
+<h3 id="xml_post_disabled">xml_post_disabled</h3>
+<p>Schakel AnyConnect XML POST-verificatie uit en start de verificatie met de verouderde GET-flow.</p>
+<h3 id="external_auth_disabled">external_auth_disabled</h3>
+<p>Schakel verificatie via een externe browser, zoals SSO en SAML, uit voor AnyConnect, GlobalProtect en Fortinet.</p>
+<h3 id="password_authentication_disabled">password_authentication_disabled</h3>
+<p>Breek de AnyConnect-verificatie af als de server een niet-geslaagd verificatieformulier teruggeeft, net als het gedrag van <code>--no-passwd</code> in OpenConnect.</p>
+<h3 id="tcp_keep_alive_enabled">tcp_keep_alive_enabled</h3>
+<p>Schakel TCP-keepalive in voor directe verbindingen met de VPN-server.</p>
+<p>Het wordt ook ingeschakeld door <code>tcp_keep_alive</code> of <code>tcp_keep_alive_interval</code> in te stellen. Als het zonder een van beide duren is ingeschakeld, worden de standaardwaarden van het besturingssysteem gebruikt.</p>
+<p>Conflicteert met <code>disable_tcp_keep_alive</code>.</p>
+<h3 id="pfs">pfs</h3>
+<p>Vereis TLS-cipher suites met forward secrecy voor TLS 1.2 en eerder.</p>
+<h3 id="mtu">mtu</h3>
+<p>Voorkeurs-MTU van de tunnel.</p>
+<p>De onderhandelde MTU wordt tot deze waarde beperkt.</p>
+<p>Waarden ongelijk aan nul onder <code>576</code> worden als <code>576</code> behandeld. De maximale waarde is <code>65535</code>.</p>
+<h3 id="base_mtu">base_mtu</h3>
+<p>Basis-pad-MTU waarmee de tunnel-MTU van AnyConnect, GlobalProtect, F5 en Fortinet wordt berekend na aftrek van de overhead van buitenste IP, transport en protocol.</p>
+<p>Standaard wordt <code>1406</code> gebruikt.</p>
+<p>Deze varianten behandelen waarden onder <code>1280</code> als <code>1280</code>. De maximale waarde is <code>65535</code>.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Overschrijf het interval voor Dead Peer Detection.</p>
+<p>Standaard wordt het door de server opgegeven of variantspecifieke interval gebruikt.</p>
+<p>Positieve waarden onder <code>2s</code> worden als <code>2s</code> behandeld. De waarde mag niet negatief zijn.</p>
+<h3 id="reconnect_timeout">reconnect_timeout</h3>
+<p>Maximale opgebouwde backofftijd na mislukte pogingen om opnieuw verbinding te maken.</p>
+<p>Standaard wordt <code>300s</code> gebruikt.</p>
+<p>De waarde mag niet negatief zijn.</p>
+<h3 id="trojan_interval">trojan_interval</h3>
+<p>Overschrijf het interval tussen GlobalProtect HIP-rapporten of Network Connect TNCC-controles.</p>
+<p>Standaard wordt het door de server opgegeven interval gebruikt. GlobalProtect gebruikt <code>1h</code> als de server er geen opgeeft.</p>
+<p>De waarde mag niet negatief zijn.</p>
+<h3 id="queue_length">queue_length</h3>
+<p>Lengte van de wachtrij voor inkomende en uitgaande pakketten tussen het VPN-transport en de tunnelinterface.</p>
+<p>Standaard wordt <code>32</code> gebruikt.</p>
+<h3 id="allow_insecure_crypto">allow_insecure_crypto</h3>
+<p>Schakel zwakke TLS- en DTLS-cipher suites en TLS 1.0-compatibiliteit in die verouderde VPN-servers vereisen.</p>
+<p>Standaard uitgeschakeld; anders worden TLS-versies lager dan 1.2 geweigerd.</p>
+<h3 id="tls">tls</h3>
+<p>TLS-configuratie van OpenConnect.</p>
+<h3 id="tlsinsecure">tls.insecure</h3>
+<p>Schakel de controle van het certificaat en de hostnaam van de VPN-server uit.</p>
+<p>Standaard uitgeschakeld. Gebruik waar mogelijk liever <code>tls.certificate_authority</code> of <code>tls.peer_fingerprint</code>.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>Servernaam voor TLS-SNI en de controle van de hostnaam in het certificaat.</p>
+<p>Standaard wordt de hostnaam uit <code>server</code> gebruikt.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Toegestane vingerafdrukken van het servercertificaat. Je kunt één tekenreeks of een lijst opgeven.</p>
+<p>Ondersteunde indelingen:</p>
+<ul>
+<li>Een SHA-1-certificaatvingerafdruk zonder voorvoegsel, compatibel met <code>--servercert</code> van OpenConnect.</li>
+<li><code>sha1:&lt;hex&gt;</code>: SHA-1-SPKI-vingerafdruk.</li>
+<li><code>sha256:&lt;hex&gt;</code>: SHA-256-SPKI-vingerafdruk.</li>
+<li><code>pin-sha256:&lt;base64&gt;</code>: Base64-gecodeerde SHA-256-SPKI-pin.</li>
+</ul>
+<p>De gecodeerde vingerafdruk kan in elke indeling worden ingekort tot een voorvoegsel van ten minste vier tekens. Als dit is geconfigureerd, moet het certificaat van de peer overeenkomen met een van deze vingerafdrukken; een overeenkomst kan een certificaat toestaan dat anders niet vertrouwd zou worden.</p>
+<h3 id="tlssystem_trust_disabled">tls.system_trust_disabled</h3>
+<p>Schakel de CA-certificaatpool van het systeem uit.</p>
+<p>Gebruik als dit is ingeschakeld <code>tls.certificate_authority</code> of <code>tls.peer_fingerprint</code> om vertrouwen op te bouwen.</p>
+<h3 id="tlscertificate_authority">tls.certificate_authority</h3>
+<p>Inhoud van extra vertrouwde CA-certificaten in PEM-indeling.</p>
+<p>De certificaten worden aan de certificaatpool van het systeem toegevoegd.</p>
+<p>Conflicteert met <code>tls.certificate_authority_path</code>.</p>
+<h3 id="tlscertificate_authority_path">tls.certificate_authority_path</h3>
+<p>Pad naar extra vertrouwde CA-certificaten in PEM-indeling.</p>
+<p>De certificaten worden aan de certificaatpool van het systeem toegevoegd.</p>
+<p>Conflicteert met <code>tls.certificate_authority</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Inhoud van de clientcertificaatketen in PEM-indeling.</p>
+<p>Conflicteert met <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Pad naar de clientcertificaatketen in PEM-indeling.</p>
+<p>Conflicteert met <code>tls.client_certificate</code>.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>Inhoud van de privésleutel van de client in PEM-indeling.</p>
+<p>Conflicteert met <code>tls.client_key_path</code>.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>Pad naar de privésleutel van de client in PEM-indeling.</p>
+<p>Conflicteert met <code>tls.client_key</code>.</p>
+<p>Het clientcertificaat en de sleutel moeten allebei zijn ingesteld of allebei leeg zijn.</p>
+<h3 id="tlsclient_key_password">tls.client_key_password</h3>
+<p>Wachtwoord voor de versleutelde privésleutel van de client.</p>
+<h3 id="tlsmca_certificate">tls.mca_certificate</h3>
+<p>Inhoud van de certificaatketen voor AnyConnect-verificatie met meerdere certificaten (MCA) in PEM-indeling.</p>
+<p>Conflicteert met <code>tls.mca_certificate_path</code>.</p>
+<h3 id="tlsmca_certificate_path">tls.mca_certificate_path</h3>
+<p>Pad naar de certificaatketen voor AnyConnect-verificatie met meerdere certificaten (MCA) in PEM-indeling.</p>
+<p>Conflicteert met <code>tls.mca_certificate</code>.</p>
+<h3 id="tlsmca_key">tls.mca_key</h3>
+<p>Inhoud van de privésleutel voor AnyConnect-verificatie met meerdere certificaten (MCA) in PEM-indeling.</p>
+<p>Conflicteert met <code>tls.mca_key_path</code>.</p>
+<h3 id="tlsmca_key_path">tls.mca_key_path</h3>
+<p>Pad naar de privésleutel voor AnyConnect-verificatie met meerdere certificaten (MCA) in PEM-indeling.</p>
+<p>Conflicteert met <code>tls.mca_key</code>.</p>
+<p>Het MCA-certificaat en de sleutel moeten allebei zijn ingesteld of allebei leeg zijn.</p>
+<h3 id="tlsmca_key_password">tls.mca_key_password</h3>
+<p>Wachtwoord voor de versleutelde MCA-privésleutel.</p>
+<h3 id="form_entries">form_entries</h3>
+<p>Overschrijvingen voor velden van het verificatieformulier.</p>
+<p>Een item komt overeen via <code>submission_key</code> als dat is ingesteld, of via de combinatie van <code>form_id</code> en <code>name</code>. Latere overeenkomende items hebben voorrang.</p>
+<h3 id="form_entriesform_id">form_entries.form_id</h3>
+<p>ID van het verificatieformulier dat met <code>form_entries.name</code> wordt gebruikt als <code>form_entries.submission_key</code> leeg is.</p>
+<h3 id="form_entriessubmission_key">form_entries.submission_key</h3>
+<p>Verzendsleutel van het verificatieveld.</p>
+<p>Ofwel <code>form_entries.submission_key</code>, ofwel zowel <code>form_entries.form_id</code> als <code>form_entries.name</code> is vereist.</p>
+<h3 id="form_entriesname">form_entries.name</h3>
+<p>Naam van het verificatieveld die met <code>form_entries.form_id</code> wordt gebruikt als <code>form_entries.submission_key</code> leeg is.</p>
+<h3 id="form_entriesvalue">form_entries.value</h3>
+<p>Waarde die automatisch voor het overeenkomende verificatieveld wordt ingevuld.</p>
+<p>Conflicteert met <code>form_entries.promote</code>.</p>
+<h3 id="form_entriespromote">form_entries.promote</h3>
+<p>Vraag interactief om het overeenkomende verificatieveld in plaats van automatisch een waarde in te vullen.</p>
+<p>Conflicteert met <code>form_entries.value</code>.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="Sinds sing-box 1.15.0"></aside>
+<p>Sta toe dat het eindpunt wordt losgekoppeld als dat nodig is.</p>
+<h2 id="udp-nat-fields">UDP-NAT-velden</h2>
+<p>Zie <a href="/nl/docs/configuration/shared/udp-nat/">UDP-NAT-velden</a> voor meer informatie.</p>
+<h2 id="dial-fields">Verbindingsvelden</h2>
+<p>Zie <a href="/nl/docs/configuration/shared/dial/">Verbindingsvelden</a> voor meer informatie.</p>
+<h2 id="interactive-authentication">Interactieve verificatie</h2>
+<p>Gebruik <code>Hulpmiddelen</code> &gt; <code>Eindpunten</code> in het sing-box-dashboard of een grafische sing-box-client om het eindpunt te verifiëren en te beheren.</p>
+<h2 id="dns">DNS</h2>
+<p>Configureer een <a href="/nl/docs/configuration/dns/server/openconnect/">OpenConnect-DNS-server</a> om de gepushte DNS-instellingen te gebruiken.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"nl","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenConnect-client","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openconnect","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"nl","slug":["configuration","endpoint","openconnect"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"nl","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"nl","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OpenConnect-client · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/nl/docs/configuration/endpoint/openconnect/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

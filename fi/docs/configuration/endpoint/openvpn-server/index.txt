@@ -1,0 +1,407 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-server","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"fi","slug":["configuration","endpoint","openvpn-server"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"fi","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","fi","docs","configuration","endpoint","openvpn-server",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"fi","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T6026,<aside data-type="info" data-title="sing-box 1.14.0:sta alkaen"></aside>
+<aside data-type="info" data-title="Muutokset sing-box 1.15.0:ssa">
+<ul>
+<li>➕ <a href="#usersaddress">users.address</a></li>
+</ul>
+</aside>
+<h2 id="structure">Rakenne</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-server&quot;,
+  &quot;tag&quot;: &quot;ovpn-server&quot;,
+
+  ... // Listen-kentät
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;remote&quot;: &quot;&quot;,
+  &quot;remote_port&quot;: 0,
+  &quot;max_clients&quot;: 1024,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;subnet&quot;,
+  &quot;duplicate_cn&quot;: false,
+  &quot;users&quot;: [
+    {
+      &quot;username&quot;: &quot;&quot;,
+      &quot;password&quot;: &quot;&quot;,
+      &quot;address&quot;: []
+    }
+  ],
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;key&quot;: [],
+    &quot;key_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;verify_client_certificate&quot;: &quot;require&quot;,
+    &quot;client_name&quot;: &quot;&quot;,
+    &quot;client_name_type&quot;: &quot;name&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;tls_crypt&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;,
+      &quot;force_cookie&quot;: false
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;push&quot;: {
+    &quot;routes&quot;: [],
+    &quot;dns&quot;: [],
+    &quot;dns_servers&quot;: [],
+    &quot;search_domains&quot;: [],
+    &quot;dhcp_options&quot;: [],
+    &quot;redirect_gateway&quot;: false,
+    &quot;redirect_gateway_flags&quot;: [],
+    &quot;block_outside_dns&quot;: false,
+    &quot;ping_interval&quot;: &quot;&quot;,
+    &quot;ping_restart&quot;: &quot;&quot;
+  },
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;handshake_window&quot;: &quot;1m&quot;,
+
+  ... // UDP NAT -kentät
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Voit jättää JSON-taulukon <code>[]</code>-hakasulkeet pois, kun sisältö koostuu vain yhdestä kohteesta.</p>
+</aside>
+<h2 id="listen-fields">Listen-kentät</h2>
+<p>Katso lisätietoja kohdasta <a href="/fi/docs/configuration/shared/listen/">Listen-kentät</a>. <code>udp_timeout</code> on osa alla olevia <a href="#udp-nat-fields">UDP NAT -kenttiä</a>.</p>
+<h2 id="fields">Kentät</h2>
+<h3 id="system">system</h3>
+<p>Käytä järjestelmän verkkoliitäntää.</p>
+<p>Vaatii pääkäyttäjän oikeudet eikä saa olla ristiriidassa olemassa olevien järjestelmäliitäntöjen kanssa.</p>
+<p>Jos valinta on poissa käytöstä, sing-box käyttää sisäistä verkkopinoa.</p>
+<h3 id="name">name</h3>
+<p>Mukautettu nimi järjestelmän verkkoliitännälle.</p>
+<p>Oletuksena käytetään automaattisesti luotua <code>ovpn</code>-liitännän nimeä.</p>
+<h3 id="mtu">mtu</h3>
+<p>OpenVPN-liitännän MTU.</p>
+<p>Oletuksena käytetään arvoa <code>1500</code>.</p>
+<h3 id="mode">mode</h3>
+<p>OpenVPN-istuntotila, joko <code>tls</code> tai <code>static_key</code>.</p>
+<p>Oletuksena käytetään arvoa <code>tls</code>.</p>
+<p><code>static_key</code> palvelee yhtä vertaista ilman TLS-ohjauskanavaa tai tulevaisuudensuojausta (forward secrecy).</p>
+<h3 id="network">network</h3>
+<p>OpenVPN-siirtoverkko, joko <code>udp</code> tai <code>tcp</code>.</p>
+<p>Oletuksena käytetään arvoa <code>udp</code>.</p>
+<p>Yhtä päätepistettä kohden palvellaan vain yhtä siirtoverkkoa; sekä TCP:n että UDP:n palvelemiseksi
+määritä kaksi päätepistettä erillisillä <code>address</code>-aliverkoilla.</p>
+<h3 id="remote">remote</h3>
+<p>Kiinteä etävertaisen osoite UDP <code>static_key</code> -palvelimelle.</p>
+<p>Pakollinen yhdessä kentän <code>remote_port</code> kanssa UDP <code>static_key</code> -tilassa.</p>
+<h3 id="remote_port">remote_port</h3>
+<p>Kiinteä etävertaisen portti UDP <code>static_key</code> -palvelimelle.</p>
+<p>Pakollinen yhdessä kentän <code>remote</code> kanssa UDP <code>static_key</code> -tilassa.</p>
+<h3 id="max_clients">max_clients</h3>
+<p>Muodostettujen ja odottavien TLS-asiakasistuntojen enimmäismäärä.</p>
+<p>Oletuksena käytetään arvoa <code>1024</code>. Enimmäisarvo on <code>16777215</code>.</p>
+<p>Arvon on oltava <code>0</code> tai <code>1</code> <code>static_key</code>-tilassa.</p>
+<h3 id="address">address</h3>
+<p><strong>Pakollinen</strong></p>
+<p>Luettelo OpenVPN-palvelimen osoiteetuliitteistä.</p>
+<p>Enintään yhtä IPv4-etuliitettä ja yhtä IPv6-etuliitettä tuetaan.</p>
+<p>Etuliiteosoite määritetään palvelinliitännälle. Peitettyä etuliitettä käytetään asiakkaiden osoitejoukkona ja reittinä.</p>
+<p>Ensimmäisiä IPv4- ja IPv6-etuliiteosoitteita käytetään päätepisteen paikallisina osoitteina.</p>
+<p><code>static_key</code>-tilassa nämä ovat paikallisia tunnelietuliitteitä osoitejoukkojen sijaan.</p>
+<h3 id="peer_address">peer_address</h3>
+<p>IPv4-tunnelivertaisen osoite.</p>
+<p>Pakollinen, kun IPv4-<code>address</code> on määritetty <code>static_key</code>-tilassa.</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>IPv6-tunnelivertaisen osoite.</p>
+<p>Pakollinen, kun IPv6-<code>address</code> on määritetty <code>static_key</code>-tilassa.</p>
+<h3 id="topology">topology</h3>
+<p>Asiakkaille välitettävä OpenVPN-topologia, jokin arvoista <code>subnet</code>, <code>p2p</code> tai <code>net30</code>.</p>
+<p>Oletuksena käytetään arvoa <code>subnet</code> TLS-tilassa ja arvoa <code>p2p</code>
+<code>static_key</code>-tilassa.</p>
+<h3 id="duplicate_cn">duplicate_cn</h3>
+<p>Salli useat aktiiviset asiakkaat, joilla on sama todennetun varmenteen yleinen nimi (common name) tai käyttäjänimi.</p>
+<p>Kun valinta on poissa käytöstä, uusi todennettu istunto korvaa saman identiteetin aiemman istunnon ja käyttää uudelleen sen tunneliosoitetta, jos se on saatavilla.</p>
+<p>Poissa käytöstä oletuksena.</p>
+<p>Käytettävissä vain TLS-tilassa.</p>
+<h3 id="users">users</h3>
+<p>Luettelo OpenVPN:n käyttäjänimi/salasana-käyttäjistä.</p>
+<p>Jos asetettu, asiakkaiden on läpäistävä käyttäjänimi/salasana-todennus kentässä <code>tls.verify_client_certificate</code> määritetyn varmennekäytännön lisäksi.</p>
+<p>Käytettävissä vain TLS-tilassa.</p>
+<h3 id="usersusername">users.username</h3>
+<p>Käyttäjänimi.</p>
+<h3 id="userspassword">users.password</h3>
+<p>Salasana.</p>
+<h3 id="usersaddress">users.address</h3>
+<aside data-type="info" data-title="sing-box 1.15.0:sta alkaen"></aside>
+<p>Luettelo <a href="#address">address</a>-alueeseen kuuluvista IP-etuliitteistä, jotka on varattu käyttäjälle.</p>
+<h3 id="static_key">static_key</h3>
+<p>OpenVPN:n staattisen avaimen sisältö.</p>
+<p>Pakollinen <code>static_key</code>-tilassa.</p>
+<p>Ristiriidassa kentän <code>static_key_path</code> kanssa.</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>OpenVPN:n staattisen avaimen polku.</p>
+<p>Pakollinen <code>static_key</code>-tilassa, kun <code>static_key</code> ei ole asetettu.</p>
+<p>Ristiriidassa kentän <code>static_key</code> kanssa.</p>
+<h3 id="key_direction">key_direction</h3>
+<p>Staattisen avaimen suunta, joko <code>server</code> tai <code>client</code>.</p>
+<p>Jos kenttä on tyhjä, avainta käytetään kaksisuuntaisesti. Käytännön mukaisesti palvelin käyttää arvoa
+<code>server</code> ja vertainen arvoa <code>client</code>.</p>
+<p>Käytettävissä vain <code>static_key</code>-tilassa.</p>
+<h3 id="tls">tls</h3>
+<p>Pakollinen TLS-tilassa.</p>
+<p>OpenVPN-ohjauskanavan TLS-määritys.</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>TLS-palvelinvarmenteen sisältö.</p>
+<p>Joko <code>tls.certificate</code> tai <code>tls.certificate_path</code> on pakollinen.</p>
+<p>Ristiriidassa kentän <code>tls.certificate_path</code> kanssa.</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>TLS-palvelinvarmenteen polku.</p>
+<p>Joko <code>tls.certificate</code> tai <code>tls.certificate_path</code> on pakollinen.</p>
+<p>Ristiriidassa kentän <code>tls.certificate</code> kanssa.</p>
+<h3 id="tlskey">tls.key</h3>
+<p>TLS-palvelimen yksityisen avaimen sisältö.</p>
+<p>Joko <code>tls.key</code> tai <code>tls.key_path</code> on pakollinen.</p>
+<p>Ristiriidassa kentän <code>tls.key_path</code> kanssa.</p>
+<h3 id="tlskey_path">tls.key_path</h3>
+<p>TLS-palvelimen yksityisen avaimen polku.</p>
+<p>Joko <code>tls.key</code> tai <code>tls.key_path</code> on pakollinen.</p>
+<p>Ristiriidassa kentän <code>tls.key</code> kanssa.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>TLS CA -varmenteen sisältö asiakasvarmenteiden tarkistamiseen.</p>
+<p>Jokin kentistä <code>tls.client_certificate</code>, <code>tls.client_certificate_path</code> tai <code>tls.peer_fingerprint</code> on pakollinen, kun <code>tls.verify_client_certificate</code> on <code>require</code> tai <code>optional</code>.</p>
+<p>Ristiriidassa kentän <code>tls.client_certificate_path</code> kanssa.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>TLS CA -varmenteen polku asiakasvarmenteiden tarkistamiseen.</p>
+<p>Jokin kentistä <code>tls.client_certificate</code>, <code>tls.client_certificate_path</code> tai <code>tls.peer_fingerprint</code> on pakollinen, kun <code>tls.verify_client_certificate</code> on <code>require</code> tai <code>optional</code>.</p>
+<p>Ristiriidassa kentän <code>tls.client_certificate</code> kanssa.</p>
+<h3 id="tlsverify_client_certificate">tls.verify_client_certificate</h3>
+<p>OpenVPN-asiakasvarmenteen käytäntö, jokin arvoista <code>require</code>, <code>optional</code> tai <code>none</code>.</p>
+<p>Oletuksena käytetään arvoa <code>require</code>.</p>
+<p>Jos arvo on <code>optional</code>, asiakasvarmenne tarkistetaan, kun sellainen toimitetaan, mutta myös asiakkaat ilman varmennetta sallitaan.</p>
+<p>Jos arvo on <code>none</code>, asiakasvarmenteita ei pyydetä.</p>
+<h3 id="tlsclient_name">tls.client_name</h3>
+<p>Odotettu asiakasvarmenteen nimi. Poissa käytöstä, kun kenttä on tyhjä.</p>
+<h3 id="tlsclient_name_type">tls.client_name_type</h3>
+<p>Varmennekenttä, johon <code>tls.client_name</code> täsmätään, jokin arvoista <code>subject</code>, <code>name</code> tai <code>name-prefix</code>.</p>
+<p>Oletuksena käytetään arvoa <code>name</code>, kun <code>tls.client_name</code> on määritetty.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Asiakkaiden lehtivarmenteiden sallitut SHA-256-sormenjäljet. Pelkkään sormenjälkeen perustuvaa tarkistusta voidaan käyttää ilman asiakas-CA:ta.</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>Polku varmenteiden sulkulistaan (CRL), jolla hylätään kumotut asiakasvarmenteet.</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>Asiakasvarmenteelta vaaditut avaimenkäyttömaskit OpenVPN:n <code>remote-cert-ku</code>-muodossa.</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>Asiakasvarmenteelta vaadittu laajennettu avaimenkäyttö (EKU). Ristiriidassa erikseen määritetyn <code>tls.remote_certificate_tls</code>-kentän kanssa.</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>Asiakasvarmenteen käyttötarkoituksen tarkistus, jokin arvoista <code>server</code>, <code>client</code> tai <code>none</code>. Oletuksena käytetään arvoa <code>client</code>.</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>Varmenneprofiili, jokin arvoista <code>insecure</code>, <code>legacy</code>, <code>preferred</code> tai <code>suiteb</code>.</p>
+<p>Oletuksena käytetään arvoa <code>legacy</code>.</p>
+<p><code>insecure</code> hyväksyy MD5- ja SHA-1-allekirjoitetut varmenneketjut sekä pienemmät vanhat
+avaimet yhteensopivuuden vuoksi muuttumattomien vertaisten kanssa. Käytä sitä vain, jos vertaista ei voi
+päivittää. <code>legacy</code> hyväksyy SHA-1-allekirjoitukset mutta hylkää MD5-allekirjoitukset; <code>preferred</code>
+vaatii vahvemmat allekirjoitukset ja avaimet.</p>
+<p>Kun <code>suiteb</code> on valittu, TLS 1.2 -salausmenetelmäluettelo käyttää oletuksena Suite B ECDHE-ECDSA AES-GCM -menetelmiä kentän <code>tls.cipher</code> ollessa tyhjä, ja TLS-ryhmät käyttävät oletuksena ryhmiä <code>secp256r1</code> ja <code>secp384r1</code> kentän <code>tls.groups</code> ollessa tyhjä.</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>Vanhentunut Netscape-varmennetyypin tarkistus, joko <code>server</code> tai <code>client</code>.</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>Vähimmäis-TLS-versio. Oletuksena käytetään arvoa <code>1.2</code>.</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>Enimmäis-TLS-versio. Oletuksena käytetään korkeinta tuettua versiota.</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>Kaksoispisteellä erotetut OpenSSL- tai IANA-salausmenetelmien nimet, jotka sallitaan TLS 1.2:lle ja sitä aiemmille versioille, kuten <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> tai <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>. Luettelon järjestyksellä ei ole merkitystä.</p>
+<p>Kun kenttä on tyhjä, käytetään TLS:n oletussalausmenetelmiä.</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>Kaksoispisteellä erotetut TLS-avaimenvaihtoryhmät. Luettelon järjestyksellä ei ole merkitystä.</p>
+<p>Tuetut ryhmät ovat <code>X25519</code>, <code>X25519MLKEM768</code>, <code>secp256r1</code>, <code>secp384r1</code> ja <code>secp521r1</code>, mukaan lukien niiden yleiset OpenSSL- ja NIST-aliakset. Nimissä ei erotella isoja ja pieniä kirjaimia.</p>
+<p>Kun kenttä on tyhjä, käytetään TLS:n oletusryhmiä.</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>OpenVPN-ohjauskanavan käärintä (wrapping).</p>
+<p>Vastaa OpenVPN:n valintoja <code>tls-auth</code>, <code>tls-crypt</code> ja <code>tls-crypt-v2</code>.</p>
+<p>Poissa käytöstä oletuksena.</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p><strong>Pakollinen</strong></p>
+<p>Ohjauskanavan käärintätyyppi, jokin arvoista <code>tls_auth</code>, <code>tls_crypt</code> tai <code>tls_crypt_v2</code>.</p>
+<p>Tyypille <code>tls_crypt_v2</code> avain on palvelinavain.</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>Ohjauskanavan käärintäavaimen sisältö.</p>
+<p>Joko <code>tls.control_wrap.key</code> tai <code>tls.control_wrap.key_path</code> on pakollinen.</p>
+<p>Ristiriidassa kentän <code>tls.control_wrap.key_path</code> kanssa.</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>Ohjauskanavan käärintäavaimen polku.</p>
+<p>Joko <code>tls.control_wrap.key</code> tai <code>tls.control_wrap.key_path</code> on pakollinen.</p>
+<p>Ristiriidassa kentän <code>tls.control_wrap.key</code> kanssa.</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p>OpenVPN <code>tls-auth</code> -avaimen suunta, joko <code>server</code> tai <code>client</code>.</p>
+<p>Käytettävissä vain, kun <code>tls.control_wrap.type</code> on <code>tls_auth</code>.</p>
+<p><code>server</code> vastaa OpenVPN:n avainsuuntaa <code>0</code> ja <code>client</code> arvoa <code>1</code>; käytännön mukaisesti palvelimet käyttävät arvoa <code>0</code> ja asiakkaat arvoa <code>1</code>.</p>
+<p>Jos kenttä on tyhjä, avainta käytetään kaksisuuntaisesti, mikä vastaa pois jätettyä <code>key-direction</code>-valintaa kummallakin vertaisella.</p>
+<h3 id="tlscontrol_wrapforce_cookie">tls.control_wrap.force_cookie</h3>
+<p>Vaadi UDP:n yli toimivilta <code>tls-crypt-v2</code>-asiakkailta tilattomien istuntoevästeiden tukea.</p>
+<p>Käytettävissä vain, kun <code>tls.control_wrap.type</code> on <code>tls_crypt_v2</code>. Kun valinta on poissa käytöstä,
+evästeitä tukemattomat asiakkaat hyväksytään ylävirran <code>allow-noncookie</code>-toimintatavan mukaisesti.</p>
+<p>Poissa käytöstä oletuksena.</p>
+<h3 id="cipher">cipher</h3>
+<p>Datakanavan salausmenetelmä <code>static_key</code>-tilassa.</p>
+<p>Kun kenttä on tyhjä, käytetään OpenVPN:n staattisen avaimen oletusarvoa <code>BF-CBC</code>. Tuetut
+staattisen avaimen salausmenetelmät ovat AES-CBC-, ARIA-CBC-, Camellia-CBC-, DES-CBC-,
+Blowfish-CBC- ja CAST5-CBC-perheet, <code>SEED-CBC</code>, <code>SM4-CBC</code> sekä <code>NONE</code>.</p>
+<p>Käytettävissä vain <code>static_key</code>-tilassa.</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>Sallitut OpenVPN-datakanavan salausmenetelmät.</p>
+<p>Oletuksena käytetään menetelmiä <code>AES-256-GCM</code>, <code>AES-128-GCM</code> ja <code>CHACHA20-POLY1305</code>.</p>
+<p>AES-GCM-perheeseen kuuluu <code>AES-192-GCM</code>. Säilytettyihin salausmenetelmiin kuuluvat AES-, ARIA-, Camellia-, DES-, Blowfish- ja CAST5-menetelmien CBC-,
+CFB- ja OFB-muodot, SEED- ja SM4-menetelmien CBC-,
+CFB- ja OFB-muodot sekä <code>NONE</code>. CFB ja OFB ovat käytettävissä vain
+TLS-tilassa.</p>
+<p>Käytettävissä vain TLS-tilassa.</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>OpenVPN-datakanavan salausmenetelmä vanhoille asiakkaille, jotka eivät tue salausmenetelmän neuvottelua.</p>
+<p>Vastaa OpenVPN:n valintaa <code>data-ciphers-fallback</code>.</p>
+<p>Poissa käytöstä oletuksena.</p>
+<p>Käytettävissä vain TLS-tilassa.</p>
+<h3 id="auth">auth</h3>
+<p>OpenVPN-datakanavan todennustiiviste.</p>
+<p>Oletuksena käytetään arvoa <code>SHA1</code>. Koskee vain ei-AEAD-datasalausmenetelmiä ja <code>tls_auth</code>-käärintää.</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>Kapseloidun paketin enimmäiskoko, jota käytetään TCP MSS -arvon rajaamiseen. Ylävirran oletuslaskenta käyttää arvoa <code>1492</code> oletus-MTU:lla.</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>Poista MSS-rajaus käytöstä, mukaan lukien oletusrajaus.</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>Laskentatila erikseen määritetylle <code>mss_fix</code>-arvolle, joko <code>mtu</code> tai <code>fixed</code>. Vaatii kentän <code>mss_fix</code>.</p>
+<h3 id="replay_window">replay_window</h3>
+<p>UDP-datakanavan toistoikkunan (replay window) koko. Oletuksena käytetään arvoa <code>64</code>.</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>UDP-toistoikkunan kesto. Oletuksena käytetään arvoa <code>15s</code>. Arvon on oltava kokonaisia sekunteja.</p>
+<h3 id="push">push</h3>
+<p>Asiakkaille välitettävät valinnat.</p>
+<h3 id="pushroutes">push.routes</h3>
+<p>Asiakkaille välitettävät reitit.</p>
+<p>IPv4- ja IPv6-etuliitteitä voidaan sekoittaa.</p>
+<h3 id="pushdns">push.dns</h3>
+<p>Asiakkaille välitettävät DNS-palvelinosoitteet.</p>
+<p>Käyttää vanhaa <code>dhcp-option DNS</code>/<code>DNS6</code>-muotoa. Välitetty moderni DNS-palvelinryhmä ohittaa nämä osoitteet yhteensopivilla asiakkailla.</p>
+<h3 id="pushdns_servers">push.dns_servers</h3>
+<p>Välitettävät modernit OpenVPN DNS -palvelinryhmät. Kukin merkintä sisältää kentät <code>priority</code>, <code>addresses</code> sekä valinnaiset <code>resolve_domains</code>, <code>dnssec</code>, <code>transport</code> ja <code>sni</code>.</p>
+<p>Osoitteiksi hyväksytään IP-osoite tai <code>IP:port</code> (IPv6-portit muodossa <code>[IPv6]:port</code>). <code>transport</code> on <code>plain</code>, <code>dot</code> tai <code>doh</code>; <code>dnssec</code> on <code>yes</code>, <code>optional</code> tai <code>no</code>. OpenVPN-asiakkaat käyttävät vain ryhmää, jolla on pienin prioriteettinumero.</p>
+<h3 id="pushsearch_domains">push.search_domains</h3>
+<p>Välitettävät modernit OpenVPN-hakudomainit.</p>
+<h3 id="pushdhcp_options">push.dhcp_options</h3>
+<p>Lisäksi välitettävät vanhat <code>dhcp-option</code>-arvot ilman <code>dhcp-option</code>-etuliitettä.</p>
+<h3 id="pushredirect_gateway">push.redirect_gateway</h3>
+<p>Välitä <code>redirect-gateway</code> asiakkaille, mikä reitittää asiakasliikenteen VPN:n kautta kentän <code>push.redirect_gateway_flags</code> mukaisesti.</p>
+<p>Kun <code>push.redirect_gateway_flags</code> on tyhjä, oletuksena käytetään arvoa <code>def1</code>.</p>
+<h3 id="pushredirect_gateway_flags">push.redirect_gateway_flags</h3>
+<p>Asiakkaille välitettävät OpenVPN <code>redirect-gateway</code> -liput.</p>
+<p>Käytettävissä vain, kun <code>push.redirect_gateway</code> on käytössä.</p>
+<p>Oletuksena käytetään arvoa <code>def1</code>.</p>
+<h3 id="pushblock_outside_dns">push.block_outside_dns</h3>
+<p>Välitä <code>block-outside-dns</code> asiakkaille, mikä estää DNS-kyselyt VPN:n ulkopuolella Windows-asiakkaissa.</p>
+<h3 id="pushping_interval">push.ping_interval</h3>
+<p>Asiakkaille välitettävä OpenVPN <code>ping</code> -aikaväli.</p>
+<p>Kun aikaväli kuluu ilman paketin lähettämistä, asiakas lähettää datakanavan ping-viestin palvelimelle.</p>
+<p>Arvon on oltava kokonaisia sekunteja.</p>
+<p>Poissa käytöstä oletuksena.</p>
+<h3 id="pushping_restart">push.ping_restart</h3>
+<p>Asiakkaille välitettävä OpenVPN <code>ping-restart</code> -aikakatkaisu.</p>
+<p>Kun aikakatkaisu kuluu ilman paketin vastaanottamista, asiakas muodostaa yhteyden palvelimeen uudelleen.</p>
+<p>Arvon on oltava kokonaisia sekunteja.</p>
+<p>Poissa käytöstä oletuksena.</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>Aikaväli, jonka jälkeen palvelin lähettää datakanavan ping-viestin, jos asiakkaalle ei ole lähetetty pakettia.</p>
+<p>Tämä arvo koskee palvelinta. Käytä kenttää <code>push.ping_interval</code> asiakkaiden määrittämiseen.</p>
+<p>Arvon on oltava kokonaisia sekunteja.</p>
+<p>Poissa käytöstä oletuksena.</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>Aika ilman vastaanotettua pakettia, jonka jälkeen palvelin sulkee asiakasistunnon.</p>
+<p>Tämä arvo koskee palvelinta. Käytä kenttää <code>push.ping_restart</code> asiakkaiden määrittämiseen.</p>
+<p>Arvon on oltava kokonaisia sekunteja.</p>
+<p>Poissa käytöstä oletuksena.</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>OpenVPN TLS -uudelleenneuvotteluväli.</p>
+<p>Kun kenttä on tyhjä, käytetään OpenVPN:n oletusarvoa <code>1h</code>.</p>
+<p>Käytettävissä vain TLS-tilassa.</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>Poista aikapohjainen TLS-uudelleenneuvottelu käytöstä, mukaan lukien oletusväli.</p>
+<p>Käytettävissä vain TLS-tilassa.</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>Neuvottele datakanavan avaimet uudelleen tämän tavumäärän jälkeen. <code>0</code> käyttää salausmenetelmästä riippuvaa OpenVPN:n oletusarvoa.</p>
+<p>Käytettävissä vain TLS-tilassa.</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>Neuvottele datakanavan avaimet uudelleen tämän pakettimäärän jälkeen. <code>0</code> käyttää salausmenetelmästä riippuvaa OpenVPN:n oletusarvoa.</p>
+<p>Käytettävissä vain TLS-tilassa.</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>Enimmäisaika alustavalle TLS-kättelylle ja kullekin TLS-uudelleenneuvottelulle.</p>
+<p>Oletuksena käytetään arvoa <code>1m</code>.</p>
+<p>Käytettävissä vain TLS-tilassa.</p>
+<h2 id="udp-nat-fields">UDP NAT -kentät</h2>
+<p>Nämä kentät määrittävät UDP-istunnot OpenVPN-liitännän läpi kulkevalle liikenteelle.</p>
+<p>Katso lisätietoja kohdasta <a href="/fi/docs/configuration/shared/udp-nat/">UDP NAT -kentät</a>.</p>
+14:["$","$L23",null,{"lang":"fi","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenVPN-palvelin","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"OpenVPN-palvelin · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/fi/docs/configuration/endpoint/openvpn-server/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

@@ -1,0 +1,171 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/service/ocm","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"fr-CA","slug":["configuration","service","ocm"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"fr-CA","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","fr-CA","docs","configuration","service","ocm",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"fr-CA","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T1626,<aside data-type="error" data-title="Supprimé dans sing-box 1.14.10">
+<p>Le service OCM a été supprimé dans sing-box 1.14.10. Cet usage n’a aucune valeur; utilisez plutôt ADE. Le service ne peut plus fonctionner correctement depuis longtemps et comporte des risques.</p>
+</aside>
+<p>Le service OCM (OpenAI Codex Multiplexer) est un service de multiplexage qui vous permet d’accéder à distance à votre abonnement OpenAI Codex local au moyen de jetons personnalisés.</p>
+<p>Il gère l’authentification OAuth auprès de l’API d’OpenAI sur votre machine locale, tout en permettant aux clients distants de s’authentifier avec des jetons personnalisés.</p>
+<h3 id="structure">Structure</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ocm&quot;,
+
+  ... // Champs d’écoute
+
+  &quot;credential_path&quot;: &quot;&quot;,
+  &quot;usages_path&quot;: &quot;&quot;,
+  &quot;users&quot;: [],
+  &quot;headers&quot;: {},
+  &quot;detour&quot;: &quot;&quot;,
+  &quot;tls&quot;: {}
+}
+</code></pre>
+<h3 id="listen-fields">Champs d’écoute</h3>
+<p>Voir <a href="/fr-CA/docs/configuration/shared/listen/">Champs d’écoute</a> pour plus de détails.</p>
+<h3 id="fields">Champs</h3>
+<h4 id="credential_path">credential_path</h4>
+<p>Chemin du fichier d’identifiants OAuth d’OpenAI.</p>
+<p>S’il n’est pas indiqué, la valeur par défaut est :</p>
+<ul>
+<li><code>$CODEX_HOME/auth.json</code> si la variable d’environnement <code>CODEX_HOME</code> est définie;</li>
+<li><code>~/.codex/auth.json</code> sinon.</li>
+</ul>
+<p>Les jetons actualisés sont automatiquement réécrits au même emplacement.</p>
+<h4 id="usages_path">usages_path</h4>
+<p>Chemin du fichier où sont stockées les statistiques agrégées d’utilisation de l’API.</p>
+<p>Le suivi de l’utilisation est désactivé si ce champ n’est pas indiqué.</p>
+<p>Si cette option est activée, le service suit et enregistre des statistiques complètes, notamment :</p>
+<ul>
+<li>Nombre de requêtes</li>
+<li>Utilisation des jetons (entrée, sortie, en cache)</li>
+<li>Coûts calculés en USD d’après la tarification de l’API OpenAI</li>
+</ul>
+<p>Les statistiques sont organisées par modèle et, si l’authentification est activée, éventuellement par utilisateur.</p>
+<p>Le fichier de statistiques est enregistré automatiquement chaque minute et à l’arrêt du service.</p>
+<h4 id="users">users</h4>
+<p>Liste des utilisateurs autorisés pour l’authentification par jeton.</p>
+<p>Si ce champ est vide, aucune authentification n’est requise.</p>
+<p>Format objet :</p>
+<pre><code class="language-json">{
+  &quot;name&quot;: &quot;&quot;,
+  &quot;token&quot;: &quot;&quot;
+}
+</code></pre>
+<p>Champs de l’objet :</p>
+<ul>
+<li><code>name</code> : identifiant du nom d’utilisateur, à des fins de suivi.</li>
+<li><code>token</code> : jeton Bearer pour l’authentification. Les clients s’authentifient en définissant l’en-tête <code>Authorization: Bearer &lt;token&gt;</code>.</li>
+</ul>
+<h4 id="headers">headers</h4>
+<p>En-têtes HTTP personnalisés à envoyer à l’API OpenAI.</p>
+<p>Ces en-têtes remplacent les en-têtes existants portant le même nom.</p>
+<h4 id="detour">detour</h4>
+<p>Étiquette du sortant utilisé pour se connecter à l’API OpenAI.</p>
+<h4 id="tls">tls</h4>
+<p>Configuration TLS; voir <a href="/fr-CA/docs/configuration/shared/tls/#inbound">TLS</a>.</p>
+<h3 id="example">Exemple</h3>
+<h4 id="server">Serveur</h4>
+<pre><code class="language-json">{
+  &quot;services&quot;: [
+    {
+      &quot;type&quot;: &quot;ocm&quot;,
+      &quot;listen&quot;: &quot;127.0.0.1&quot;,
+      &quot;listen_port&quot;: 8080
+    }
+  ]
+}
+</code></pre>
+<h4 id="client">Client</h4>
+<p>Ajoutez à <code>~/.codex/config.toml</code> :</p>
+<pre><code class="language-toml"># profile = &quot;ocm&quot;                # définir comme profil par défaut
+
+[model_providers.ocm]
+name = &quot;OCM Proxy&quot;
+base_url = &quot;http://127.0.0.1:8080/v1&quot;
+supports_websockets = true
+
+[profiles.ocm]
+model_provider = &quot;ocm&quot;
+# model = &quot;gpt-5.4&quot;              # si le dernier modèle n’est pas encore accessible au public
+# model_reasoning_effort = &quot;xhigh&quot;
+</code></pre>
+<p>Puis exécutez :</p>
+<pre><code class="language-bash">codex --profile ocm
+</code></pre>
+<h3 id="example-with-authentication">Exemple avec authentification</h3>
+<h4 id="server-1">Serveur</h4>
+<pre><code class="language-json">{
+  &quot;services&quot;: [
+    {
+      &quot;type&quot;: &quot;ocm&quot;,
+      &quot;listen&quot;: &quot;0.0.0.0&quot;,
+      &quot;listen_port&quot;: 8080,
+      &quot;usages_path&quot;: &quot;./codex-usages.json&quot;,
+      &quot;users&quot;: [
+        {
+          &quot;name&quot;: &quot;alice&quot;,
+          &quot;token&quot;: &quot;sk-ocm-hello-world&quot;
+        },
+        {
+          &quot;name&quot;: &quot;bob&quot;,
+          &quot;token&quot;: &quot;sk-ocm-hello-bob&quot;
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+<h4 id="client-1">Client</h4>
+<p>Ajoutez à <code>~/.codex/config.toml</code> :</p>
+<pre><code class="language-toml"># profile = &quot;ocm&quot;                # définir comme profil par défaut
+
+[model_providers.ocm]
+name = &quot;OCM Proxy&quot;
+base_url = &quot;http://127.0.0.1:8080/v1&quot;
+supports_websockets = true
+experimental_bearer_token = &quot;sk-ocm-hello-world&quot;
+
+[profiles.ocm]
+model_provider = &quot;ocm&quot;
+# model = &quot;gpt-5.4&quot;              # si le dernier modèle n’est pas encore accessible au public
+# model_reasoning_effort = &quot;xhigh&quot;
+</code></pre>
+<p>Puis exécutez :</p>
+<pre><code class="language-bash">codex --profile ocm
+</code></pre>
+14:["$","$L23",null,{"lang":"fr-CA","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OCM","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"OCM · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/fr-CA/docs/configuration/service/ocm/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

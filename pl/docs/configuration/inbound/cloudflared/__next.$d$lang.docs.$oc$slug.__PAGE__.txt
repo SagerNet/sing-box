@@ -1,0 +1,103 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:Ta2b,<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<p>Połączenie przychodzące <code>cloudflared</code> uruchamia wbudowanego klienta Cloudflare Tunnel i kieruje cały
+przychodzący ruch tunelu (TCP, UDP, ICMP) przez silnik routingu sing-box.</p>
+<h3 id="structure">Struktura</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;cloudflared&quot;,
+  &quot;tag&quot;: &quot;&quot;,
+
+  &quot;token&quot;: &quot;&quot;,
+  &quot;ha_connections&quot;: 0,
+  &quot;protocol&quot;: &quot;&quot;,
+  &quot;post_quantum&quot;: false,
+  &quot;edge_ip_version&quot;: 0,
+  &quot;datagram_version&quot;: &quot;&quot;,
+  &quot;grace_period&quot;: &quot;&quot;,
+  &quot;region&quot;: &quot;&quot;,
+  &quot;control_dialer&quot;: {
+    ... // Pola wybierania
+  },
+  &quot;tunnel_dialer&quot;: {
+    ... // Pola wybierania
+  }
+}
+</code></pre>
+<h3 id="fields">Pola</h3>
+<h4 id="token">token</h4>
+<p><strong>Wymagane</strong></p>
+<p>Token tunelu zakodowany w Base64 z panelu Cloudflare Zero Trust
+(<code>Networks → Tunnels → Install connector</code>).</p>
+<h4 id="ha_connections">ha_connections</h4>
+<p>Liczba połączeń wysokiej dostępności z brzegiem sieci Cloudflare.</p>
+<p>Ograniczona liczbą wykrytych adresów brzegowych.</p>
+<h4 id="protocol">protocol</h4>
+<p>Protokół transportowy połączeń brzegowych.</p>
+<p>Jeden z <code>quic</code> <code>http2</code>.</p>
+<h4 id="post_quantum">post_quantum</h4>
+<p>Włącza postkwantową wymianę kluczy w połączeniu sterującym.</p>
+<h4 id="edge_ip_version">edge_ip_version</h4>
+<p>Wersja IP używana przy łączeniu z brzegiem sieci Cloudflare.</p>
+<p>Jedna z <code>0</code> (automatycznie) <code>4</code> <code>6</code>.</p>
+<h4 id="datagram_version">datagram_version</h4>
+<p>Wersja protokołu datagramów używana do proxy UDP przez QUIC.</p>
+<p>Jedna z <code>v2</code> <code>v3</code>. Ma znaczenie tylko wtedy, gdy <code>protocol</code> ma wartość <code>quic</code>.</p>
+<h4 id="grace_period">grace_period</h4>
+<p>Okno łagodnego zamykania dla trwających połączeń brzegowych.</p>
+<h4 id="region">region</h4>
+<p>Selektor regionu brzegowego Cloudflare.</p>
+<p>Koliduje z punktami końcowymi osadzonymi w <code>token</code>.</p>
+<h4 id="control_dialer">control_dialer</h4>
+<p><a href="/pl/docs/configuration/shared/dial/">Pola wybierania</a> używane, gdy klient tunelu łączy się
+z płaszczyzną sterowania Cloudflare.</p>
+<h4 id="tunnel_dialer">tunnel_dialer</h4>
+<p><a href="/pl/docs/configuration/shared/dial/">Pola wybierania</a> używane, gdy klient tunelu łączy się
+z brzegową płaszczyzną danych Cloudflare.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"pl","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Cloudflared","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/cloudflared","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"pl","slug":["configuration","inbound","cloudflared"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"pl","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"pl","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Cloudflared · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/pl/docs/configuration/inbound/cloudflared/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+23:"$undefined"
+16:"$undefined"

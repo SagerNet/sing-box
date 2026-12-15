@@ -1,0 +1,174 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T272f,<h2 id="1150">1.15.0</h2>
+<h4 id="tun-stack-option">TUN-Option <code>stack</code></h4>
+<p>Die TUN-Option <code>stack</code> ist veraltet und wird in sing-box 1.17.0 entfernt.</p>
+<p>Seit 1.15.0 verwendet sing-tun einen eigenen TCP/IP-Stack, der gegenüber allen bisherigen
+Implementierungen erhebliche Verbesserungen bei Spitzenleistung, Energieeffizienz und Speicherverbrauch bietet.
+Entferne die Option <code>stack</code>, um ihn zu verwenden; siehe <a href="/de/docs/migration/#migrate-tun-stack">Migration</a>.</p>
+<p>Das <a href="/de/docs/installation/build-from-source/#build-tags">Build-Tag</a> <code>with_gvisor</code> ist nicht mehr standardmäßig enthalten;
+wird <code>gvisor</code> oder <code>mixed</code> ohne es konfiguriert, wird eine Veraltungswarnung ausgegeben und auf den eigenen TCP/IP-Stack von sing-tun ausgewichen.</p>
+<h4 id="numeric-fallback_delay-in-route-rule-actions">Numerisches <code>fallback_delay</code> in Routing-Regelaktionen</h4>
+<p>Numerisches <code>fallback_delay</code> in Routing-Regelaktionen ist veraltet;
+verwende stattdessen eine Dauerangabe (etwa <code>&quot;300ms&quot;</code>).</p>
+<p>Das alte Format wird in sing-box 1.17.0 entfernt.</p>
+<h2 id="11410">1.14.10</h2>
+<h4 id="ccm--und-ocm-dienste">CCM- und OCM-Dienste</h4>
+<p>Die CCM- und OCM-Dienste wurden in sing-box 1.14.10 entfernt.</p>
+<p>Diese Nutzung hat keinen Mehrwert; verwende stattdessen ADE. Beide Dienste funktionieren seit Langem nicht mehr ordnungsgemäß und bergen Risiken.</p>
+<h2 id="1140">1.14.0</h2>
+<h4 id="legacy-download_detour-remote-rule-set-option">Alte Remote-Regelsatz-Option <code>download_detour</code></h4>
+<p>Die alte Remote-Regelsatz-Option <code>download_detour</code> ist veraltet;
+verwende stattdessen <code>http_client</code>.</p>
+<p>Das alte Feld wird in sing-box 1.16.0 entfernt.</p>
+<h4 id="implicit-default-http-client">Impliziter Standard-HTTP-Client</h4>
+<p>Der implizite Standard-HTTP-Client, der für Remote-Regelsätze das Standard-Outbound verwendet, ist veraltet.
+Konfiguriere <code>http_clients</code> und <code>route.default_http_client</code> explizit.</p>
+<p>Das alte Verhalten wird in sing-box 1.16.0 entfernt.</p>
+<h4 id="inline-acme-options-in-tls">Inline-ACME-Optionen in TLS</h4>
+<p>Inline-ACME-Optionen (<code>tls.acme</code>) sind veraltet
+und können durch den ACME-Zertifikatsanbieter ersetzt werden;
+siehe <a href="/de/docs/migration/#migrate-inline-acme-to-certificate-provider">Migration</a>.</p>
+<p>Die alten Felder werden in sing-box 1.16.0 entfernt.</p>
+<h4 id="legacy-strategy-dns-rule-action-option">Alte DNS-Regelaktionsoption <code>strategy</code></h4>
+<p>Die alte DNS-Regelaktionsoption <code>strategy</code> ist veraltet.</p>
+<p>Die alten Felder werden in sing-box 1.16.0 entfernt.</p>
+<h4 id="legacy-rulesetipcidraccept_empty-dns-rule-item">Altes DNS-Regelelement <code>rule_set_ip_cidr_accept_empty</code></h4>
+<p>Das alte DNS-Regelelement <code>rule_set_ip_cidr_accept_empty</code> ist veraltet;
+siehe <a href="/de/docs/migration/#migrate-address-filter-fields-to-response-matching">Migration</a>.</p>
+<p>Die alten Felder werden in sing-box 1.16.0 entfernt.</p>
+<h4 id="independent_cache-dns-option">DNS-Option <code>independent_cache</code></h4>
+<p>Die DNS-Option <code>independent_cache</code> ist veraltet;
+siehe <a href="/de/docs/migration/#migrate-independent-dns-cache">Migration</a>.</p>
+<p>Die alten Felder werden in sing-box 1.16.0 entfernt.</p>
+<h4 id="store_rdrc-cache-file-option">Cache-Datei-Option <code>store_rdrc</code></h4>
+<p>Die Cache-Datei-Option <code>store_rdrc</code> ist veraltet;
+siehe <a href="/de/docs/migration/#migrate-store_rdrc">Migration</a>.</p>
+<p>Die alten Felder werden in sing-box 1.16.0 entfernt.</p>
+<h4 id="legacy-address-filter-fields-in-dns-rules">Alte Adressfilterfelder in DNS-Regeln</h4>
+<p>Die alten Adressfilterfelder (<code>ip_cidr</code>, <code>ip_is_private</code> ohne <code>match_response</code>)
+in DNS-Regeln sind veraltet;
+siehe <a href="/de/docs/migration/#migrate-address-filter-fields-to-response-matching">Migration</a>.</p>
+<p>Das alte Verhalten wird in sing-box 1.16.0 entfernt.</p>
+<h2 id="1120">1.12.0</h2>
+<h4 id="legacy-dns-server-formats">Alte DNS-Server-Formate</h4>
+<p>DNS-Server wurden überarbeitet;
+siehe <a href="/de/docs/migration/#migrate-to-new-dns-server-formats">Migration</a>.</p>
+<p>Die alten Formate wurden in sing-box 1.14.0 entfernt.</p>
+<h4 id="outbound-dns-rule-item">DNS-Regelelement <code>outbound</code></h4>
+<p>Alte <code>outbound</code>-DNS-Regeln sind veraltet
+und können durch Dial-Felder ersetzt werden;
+siehe <a href="/de/docs/migration/#migrate-outbound-dns-rule-items-to-domain-resolver">Migration</a>.</p>
+<h4 id="legacy-ech-fields">Alte ECH-Felder</h4>
+<p>In sing-box 1.12.0 wurde die ECH-Unterstützung auf die Standardbibliothek umgestellt,
+die keine PQ-Signaturverfahren unterstützt;
+daher ist <code>pq_signature_schemes_enabled</code> veraltet und funktioniert nicht mehr.</p>
+<p>Außerdem hat <code>dynamic_record_sizing_disabled</code> nichts mit ECH zu tun,
+wurde versehentlich hinzugefügt, ist veraltet und funktioniert nicht mehr.</p>
+<p>Diese Felder wurden in sing-box 1.13.0 entfernt.</p>
+<h2 id="1110">1.11.0</h2>
+<h4 id="legacy-special-outbounds">Alte spezielle Outbounds</h4>
+<p>Alte spezielle Outbounds (<code>block</code> / <code>dns</code>) sind veraltet
+und können durch Regelaktionen ersetzt werden;
+siehe <a href="/de/docs/migration/#migrate-legacy-special-outbounds-to-rule-actions">Migration</a>.</p>
+<p>Die alten Felder wurden in sing-box 1.13.0 entfernt.</p>
+<h4 id="legacy-inbound-fields">Alte Inbound-Felder</h4>
+<p>Alte Inbound-Felder (<code>inbound.&lt;sniff/domain_strategy/...&gt;</code>) sind veraltet
+und können durch Regelaktionen ersetzt werden;
+siehe <a href="/de/docs/migration/#migrate-legacy-inbound-fields-to-rule-actions">Migration</a>.</p>
+<p>Die alten Felder wurden in sing-box 1.13.0 entfernt.</p>
+<h4 id="destination-override-fields-in-direct-outbound">Felder zum Überschreiben des Ziels im Direct-Outbound</h4>
+<p>Die Felder zum Überschreiben des Ziels (<code>override_address</code> / <code>override_port</code>) im Direct-Outbound sind veraltet
+und können durch Regelaktionen ersetzt werden;
+siehe <a href="/de/docs/migration/#migrate-destination-override-fields-to-route-options">Migration</a>.</p>
+<p>Die alten Felder wurden in sing-box 1.13.0 entfernt.</p>
+<h4 id="wireguard-outbound">WireGuard-Outbound</h4>
+<p>Das WireGuard-Outbound ist veraltet und kann durch einen Endpunkt ersetzt werden;
+siehe <a href="/de/docs/migration/#migrate-wireguard-outbound-to-endpoint">Migration</a>.</p>
+<p>Das alte Outbound wurde in sing-box 1.13.0 entfernt.</p>
+<h4 id="gso-option-in-tun">GSO-Option in TUN</h4>
+<p>GSO bietet in Szenarien mit transparentem Proxy keine Vorteile, ist veraltet und funktioniert in TUN nicht mehr.</p>
+<p>Die alten Felder wurden in sing-box 1.13.0 entfernt.</p>
+<h2 id="1100">1.10.0</h2>
+<h4 id="tun-address-fields-are-merged">TUN-Adressfelder zusammengeführt</h4>
+<p><code>inet4_address</code> und <code>inet6_address</code> wurden zu <code>address</code> zusammengeführt,
+<code>inet4_route_address</code> und <code>inet6_route_address</code> zu <code>route_address</code>,
+<code>inet4_route_exclude_address</code> und <code>inet6_route_exclude_address</code> zu <code>route_exclude_address</code>.</p>
+<p>Die alten Felder wurden in sing-box 1.12.0 entfernt.</p>
+<h4 id="match-source-rule-items-are-renamed">Regelelemente für den Quellabgleich umbenannt</h4>
+<p>Die Routing- und DNS-Regelelemente <code>rule_set_ipcidr_match_source</code> wurden in
+<code>rule_set_ip_cidr_match_source</code> umbenannt und in sing-box 1.11.0 entfernt.</p>
+<h4 id="drop-support-for-go118-and-go119">Keine Unterstützung mehr für go1.18 und go1.19</h4>
+<p>Wegen des Wartungsaufwands erfordert sing-box 1.10.0 zum Kompilieren mindestens Go 1.20.</p>
+<h2 id="180">1.8.0</h2>
+<h4 id="cache-file-and-related-features-in-clash-api">Cache-Datei und zugehörige Funktionen in der Clash-API</h4>
+<p><code>cache_file</code> und die zugehörigen Funktionen der Clash-API wurden in eigenständige <code>cache_file</code>-Optionen überführt;
+siehe <a href="/de/docs/migration/#migrate-cache-file-from-clash-api-to-independent-options">Migration</a>.</p>
+<h4 id="geoip">GeoIP</h4>
+<p>GeoIP ist veraltet und wurde in sing-box 1.12.0 entfernt.</p>
+<p>Die nationale GeoIP-Datenbank von MaxMind ist als IP-Klassifizierungsdatenbank
+für die Umgehung von Datenverkehr nicht vollständig geeignet,
+und alle bestehenden Implementierungen leiden unter hohem Speicherverbrauch und schwieriger Verwaltung.</p>
+<p>sing-box 1.8.0 führt <a href="/de/docs/configuration/rule-set/">Regelsätze</a> ein, die GeoIP vollständig ersetzen können;
+siehe <a href="/de/docs/migration/#migrate-geoip-to-rule-sets">Migration</a>.</p>
+<h4 id="geosite">Geosite</h4>
+<p>Geosite ist veraltet und wurde in sing-box 1.12.0 entfernt.</p>
+<p>Geosite, das von V2Ray als frühe Lösung zur Umgehung von Datenverkehr gepflegte Projekt <code>domain-list-community</code>,
+leidet unter einer Reihe von Problemen, darunter mangelnde Pflege, ungenaue Regeln und schwierige Verwaltung.</p>
+<p>sing-box 1.8.0 führt <a href="/de/docs/configuration/rule-set/">Regelsätze</a> ein, die Geosite vollständig ersetzen können;
+siehe <a href="/de/docs/migration/#migrate-geosite-to-rule-sets">Migration</a>.</p>
+<h2 id="160">1.6.0</h2>
+<p>Die folgenden Funktionen werden in 1.5.0 als veraltet markiert und in 1.6.0 vollständig entfernt.</p>
+<h4 id="shadowsocksr">ShadowsocksR</h4>
+<p>Die Unterstützung für ShadowsocksR war nie standardmäßig aktiviert. Da das in der
+illegalen Branche am häufigsten verwendete Proxy-Verkaufspanel dieses Protokoll nicht mehr verwendet, ist eine weitere Pflege nicht sinnvoll.</p>
+<h4 id="proxy-protocol">Proxy Protocol</h4>
+<p>Proxy Protocol wurde per Pull Request hinzugefügt, ist problematisch, wird nur vom Backend von HTTP-Multiplexern wie nginx verwendet,
+ist invasiv und für Proxy-Zwecke bedeutungslos.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"de","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Liste veralteter Funktionen","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"deprecated","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"de","slug":["deprecated"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"de","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"de","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Liste veralteter Funktionen · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/de/docs/deprecated/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

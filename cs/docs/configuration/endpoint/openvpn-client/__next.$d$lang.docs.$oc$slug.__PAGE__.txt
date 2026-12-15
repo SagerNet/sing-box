@@ -1,0 +1,465 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T6815,<aside data-type="info" data-title="Od sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Změny v sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<h2 id="structure">Struktura</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openvpn-client&quot;,
+  &quot;tag&quot;: &quot;ovpn-client&quot;,
+
+  &quot;mode&quot;: &quot;tls&quot;,
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1194,
+  &quot;servers&quot;: [
+    {
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 1194,
+      &quot;network&quot;: &quot;udp&quot;
+    }
+  ],
+  &quot;remote_random&quot;: false,
+  &quot;network&quot;: &quot;udp&quot;,
+  &quot;address&quot;: [],
+  &quot;peer_address&quot;: &quot;&quot;,
+  &quot;peer_address_ipv6&quot;: &quot;&quot;,
+  &quot;topology&quot;: &quot;&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_retry&quot;: &quot;none&quot;,
+  &quot;static_challenge&quot;: &quot;&quot;,
+  &quot;static_challenge_echo&quot;: false,
+  &quot;static_key&quot;: [],
+  &quot;static_key_path&quot;: &quot;&quot;,
+  &quot;key_direction&quot;: &quot;&quot;,
+  &quot;tls&quot;: {
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;server_name_type&quot;: &quot;name&quot;,
+    &quot;certificate&quot;: [],
+    &quot;certificate_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;crl_path&quot;: &quot;&quot;,
+    &quot;remote_certificate_ku&quot;: [],
+    &quot;remote_certificate_eku&quot;: &quot;&quot;,
+    &quot;remote_certificate_tls&quot;: &quot;&quot;,
+    &quot;certificate_profile&quot;: &quot;&quot;,
+    &quot;ns_certificate_type&quot;: &quot;&quot;,
+    &quot;version_min&quot;: &quot;1.2&quot;,
+    &quot;version_max&quot;: &quot;&quot;,
+    &quot;cipher&quot;: &quot;&quot;,
+    &quot;groups&quot;: &quot;&quot;,
+    &quot;control_wrap&quot;: {
+      &quot;type&quot;: &quot;&quot;,
+      &quot;key&quot;: [],
+      &quot;key_path&quot;: &quot;&quot;,
+      &quot;direction&quot;: &quot;&quot;
+    }
+  },
+  &quot;cipher&quot;: &quot;&quot;,
+  &quot;data_ciphers&quot;: [],
+  &quot;data_ciphers_fallback&quot;: &quot;&quot;,
+  &quot;auth&quot;: &quot;&quot;,
+  &quot;mss_fix&quot;: 0,
+  &quot;mss_fix_disabled&quot;: false,
+  &quot;mss_fix_mode&quot;: &quot;&quot;,
+  &quot;fragment&quot;: 0,
+  &quot;replay_window&quot;: 0,
+  &quot;replay_window_time&quot;: &quot;&quot;,
+  &quot;compression&quot;: &quot;&quot;,
+  &quot;compression_lzo&quot;: &quot;&quot;,
+  &quot;allow_compression&quot;: &quot;no&quot;,
+  &quot;route_no_pull&quot;: false,
+  &quot;pull_filters&quot;: [
+    {
+      &quot;action&quot;: &quot;ignore&quot;,
+      &quot;text&quot;: &quot;route &quot;
+    }
+  ],
+  &quot;routes&quot;: [],
+  &quot;route_gateway&quot;: &quot;&quot;,
+  &quot;route_metric&quot;: 0,
+  &quot;redirect_gateway&quot;: false,
+  &quot;redirect_gateway_flags&quot;: [],
+  &quot;redirect_private&quot;: false,
+  &quot;block_ipv6&quot;: false,
+  &quot;ping_interval&quot;: &quot;&quot;,
+  &quot;ping_restart&quot;: &quot;&quot;,
+  &quot;ping_restart_disabled&quot;: false,
+  &quot;renegotiate_interval&quot;: &quot;&quot;,
+  &quot;renegotiate_disabled&quot;: false,
+  &quot;renegotiate_bytes&quot;: 0,
+  &quot;renegotiate_packets&quot;: 0,
+  &quot;tls_timeout&quot;: &quot;&quot;,
+  &quot;handshake_window&quot;: &quot;&quot;,
+  &quot;explicit_exit_notify&quot;: 0,
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1500,
+  &quot;on_demand&quot;: false,
+
+  ... // Pole UDP NAT
+
+  ... // Pole vytáčení
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Závorky pole JSON <code>[]</code> lze vynechat, pokud obsah tvoří pouze jedna položka.</p>
+</aside>
+<h2 id="fields">Pole</h2>
+<h3 id="mode">mode</h3>
+<p>Režim relace OpenVPN, jedna z hodnot <code>tls</code> nebo <code>static_key</code>.</p>
+<p>Ve výchozím stavu se používá <code>tls</code>.</p>
+<p><code>static_key</code> je zastaralý režim OpenVPN bez řídicího kanálu TLS a bez
+dopředného utajení (forward secrecy).</p>
+<h3 id="server">server</h3>
+<p>Adresa serveru OpenVPN.</p>
+<p>Je vyžadováno buď <code>server</code>, nebo <code>servers</code>.</p>
+<p>Koliduje se <code>servers</code>.</p>
+<h3 id="server_port">server_port</h3>
+<p>Port serveru OpenVPN.</p>
+<p>Vyžadováno, pokud je nastaveno <code>server</code>.</p>
+<h3 id="servers">servers</h3>
+<p>Seznam serverů OpenVPN.</p>
+<p>Klient zkouší servery v uvedeném pořadí a při selhání spojení přejde na další server.</p>
+<p>Je vyžadováno buď <code>server</code>, nebo <code>servers</code>.</p>
+<p>Koliduje se <code>server</code>.</p>
+<h3 id="serversserver">servers.server</h3>
+<p><strong>Povinné</strong></p>
+<p>Adresa serveru OpenVPN.</p>
+<h3 id="serversserver_port">servers.server_port</h3>
+<p><strong>Povinné</strong></p>
+<p>Port serveru OpenVPN.</p>
+<h3 id="serversnetwork">servers.network</h3>
+<p>Přenosová síť OpenVPN pro tento server, jedna z hodnot <code>udp</code> nebo <code>tcp</code>.</p>
+<p>Ve výchozím stavu se použije nejvyšší úroveň <code>network</code>.</p>
+<h3 id="remote_random">remote_random</h3>
+<p>Před připojením náhodně promíchá pořadí <code>servers</code>.</p>
+<p>Ve výchozím stavu je zakázáno.</p>
+<h3 id="network">network</h3>
+<p>Výchozí přenosová síť OpenVPN, jedna z hodnot <code>udp</code> nebo <code>tcp</code>.</p>
+<p>Ve výchozím stavu se používá <code>udp</code>.</p>
+<p>Tato hodnota platí pro <code>server</code> a pro položky <code>servers</code> bez vlastního <code>network</code>.</p>
+<h3 id="address">address</h3>
+<p>Místní IPv4 a IPv6 prefixy tunelu.</p>
+<p>V režimu <code>static_key</code> je vyžadována alespoň jedna adresa. V režimu TLS jsou tyto
+adresy volitelné a mohou být nahrazeny adresami staženými ze
+serveru.</p>
+<h3 id="peer_address">peer_address</h3>
+<p>IPv4 adresa protějšku tunelu a VPN brána.</p>
+<p>Vyžadováno, pokud je v režimu <code>static_key</code> nakonfigurována IPv4 hodnota <code>address</code>.</p>
+<h3 id="peer_address_ipv6">peer_address_ipv6</h3>
+<p>IPv6 adresa protějšku tunelu a VPN brána.</p>
+<p>Vyžadováno, pokud je v režimu <code>static_key</code> nakonfigurována IPv6 hodnota <code>address</code>.</p>
+<h3 id="topology">topology</h3>
+<p>Topologie tunelu, jedna z hodnot <code>net30</code>, <code>p2p</code> nebo <code>subnet</code>.</p>
+<p>V režimu TLS se při prázdné hodnotě použije topologie stažená ze serveru.</p>
+<h3 id="username">username</h3>
+<p>Uživatelské jméno pro ověřování OpenVPN jménem a heslem.</p>
+<p>Dostupné pouze v režimu TLS.</p>
+<h3 id="password">password</h3>
+<p>Heslo pro ověřování OpenVPN jménem a heslem.</p>
+<h3 id="auth_retry">auth_retry</h3>
+<p>Chování po selhání ověření jménem a heslem, jedna z hodnot <code>none</code>, <code>nointeract</code> nebo <code>interact</code>.</p>
+<p>Ve výchozím stavu se používá <code>none</code>, které považuje trvalé selhání ověření za konečné.</p>
+<p><code>nointeract</code> a <code>interact</code> umožňují opakování pokusů o ověření.</p>
+<h3 id="static_challenge">static_challenge</h3>
+<p>Text statické výzvy zobrazovaný při vyžádání ověřovací odpovědi.</p>
+<h3 id="static_challenge_echo">static_challenge_echo</h3>
+<p>Zobrazí odpověď na statickou výzvu jako prostý text.</p>
+<h3 id="static_key">static_key</h3>
+<p>Obsah statického klíče OpenVPN.</p>
+<p>Vyžadováno v režimu <code>static_key</code>.</p>
+<p>Koliduje se <code>static_key_path</code>.</p>
+<h3 id="static_key_path">static_key_path</h3>
+<p>Cesta ke statickému klíči OpenVPN.</p>
+<p>Vyžadováno v režimu <code>static_key</code>, pokud není nastaveno <code>static_key</code>.</p>
+<p>Koliduje se <code>static_key</code>.</p>
+<h3 id="key_direction">key_direction</h3>
+<p>Směr statického klíče, jedna z hodnot <code>server</code> nebo <code>client</code>.</p>
+<p>Pokud je prázdná, klíč se používá obousměrně. Dostupné pouze v režimu <code>static_key</code>.</p>
+<h3 id="tls">tls</h3>
+<p>Vyžadováno v režimu TLS.</p>
+<p>Konfigurace TLS řídicího kanálu OpenVPN.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>Očekávaný název certifikátu serveru.</p>
+<p>Pokud je prázdný, ověření názvu certifikátu je zakázáno.</p>
+<h3 id="tlsserver_name_type">tls.server_name_type</h3>
+<p>Pole certifikátu porovnávané pomocí <code>tls.server_name</code>, jedna z hodnot <code>subject</code>, <code>name</code> nebo <code>name-prefix</code>.</p>
+<p>Pokud je nastaveno <code>tls.server_name</code>, ve výchozím stavu se používá <code>name</code>.</p>
+<p><code>subject</code> porovnává celý subjekt certifikátu, <code>name</code> porovnává přesný běžný název (common name) a <code>name-prefix</code> porovnává předponu běžného názvu.</p>
+<h3 id="tlscertificate">tls.certificate</h3>
+<p>Obsah důvěryhodného certifikátu CA.</p>
+<p>Je vyžadováno jedno z polí <code>tls.certificate</code>, <code>tls.certificate_path</code> nebo <code>tls.peer_fingerprint</code>.</p>
+<p>Koliduje s <code>tls.certificate_path</code>.</p>
+<h3 id="tlscertificate_path">tls.certificate_path</h3>
+<p>Cesta k důvěryhodnému certifikátu CA.</p>
+<p>Je vyžadováno jedno z polí <code>tls.certificate</code>, <code>tls.certificate_path</code> nebo <code>tls.peer_fingerprint</code>.</p>
+<p>Koliduje s <code>tls.certificate</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Obsah klientského certifikátu.</p>
+<p>Koliduje s <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Cesta ke klientskému certifikátu.</p>
+<p>Koliduje s <code>tls.client_certificate</code>.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>Obsah soukromého klíče klienta.</p>
+<p>Koliduje s <code>tls.client_key_path</code>.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>Cesta k soukromému klíči klienta.</p>
+<p>Koliduje s <code>tls.client_key</code>.</p>
+<p>Klientský certifikát i klíč musí být buď oba nastaveny, nebo oba prázdné.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Povolené otisky SHA-256 koncového (leaf) certifikátu serveru.</p>
+<p>Každý otisk musí obsahovat 64 malých hexadecimálních znaků bez oddělovačů.</p>
+<h3 id="tlscrl_path">tls.crl_path</h3>
+<p>Cesta k seznamu zneplatněných certifikátů (CRL) ve formátu PEM nebo DER použitému k odmítnutí zneplatněných certifikátů serveru.</p>
+<p>Ve výchozím stavu je zakázáno.</p>
+<h3 id="tlsremote_certificate_ku">tls.remote_certificate_ku</h3>
+<p>Požadované masky použití klíče (key usage) certifikátu serveru zapsané jako hexadecimální hodnoty ve formátu <code>remote-cert-ku</code> OpenVPN.</p>
+<p>Certifikát musí obsahovat všechny bity alespoň z jedné nakonfigurované masky.</p>
+<p>Ve výchozím stavu je zakázáno.</p>
+<h3 id="tlsremote_certificate_eku">tls.remote_certificate_eku</h3>
+<p>Požadované rozšířené použití klíče (extended key usage) certifikátu serveru.</p>
+<p>Přijímány jsou názvy OpenSSL, identifikátory objektů (OID) a aliasy <code>server</code> a <code>client</code>.</p>
+<p>Při nastavení toto pole nahrazuje výchozí kontrolu <code>tls.remote_certificate_tls</code>.</p>
+<p>Koliduje s explicitně nakonfigurovaným <code>tls.remote_certificate_tls</code>.</p>
+<h3 id="tlsremote_certificate_tls">tls.remote_certificate_tls</h3>
+<p>Kontrola účelu certifikátu protějšku, jedna z hodnot <code>server</code>, <code>client</code> nebo <code>none</code>.</p>
+<p>Ve výchozím stavu se používá <code>server</code>.</p>
+<p><code>none</code> kontrolu účelu certifikátu zakáže.</p>
+<p>Koliduje s <code>tls.remote_certificate_eku</code>.</p>
+<h3 id="tlscertificate_profile">tls.certificate_profile</h3>
+<p>Profil certifikátu, jedna z hodnot <code>insecure</code>, <code>legacy</code>, <code>preferred</code> nebo <code>suiteb</code>.</p>
+<p>Ve výchozím stavu se používá <code>legacy</code>.</p>
+<p><code>insecure</code> přijímá řetězce certifikátů podepsané pomocí MD5 a SHA-1 a menší starší
+klíče pro kompatibilitu s neměnitelnými protějšky. Používejte jej pouze tehdy, když protějšek nelze
+aktualizovat. <code>legacy</code> přijímá SHA-1, ale odmítá podpisy MD5; <code>preferred</code>
+vyžaduje silnější podpisy a klíče.</p>
+<p>Při volbě <code>suiteb</code> se seznam šifer TLS 1.2 ve výchozím stavu nastaví na sady Suite B ECDHE-ECDSA AES-GCM, pokud je <code>tls.cipher</code> prázdné, a skupiny TLS se ve výchozím stavu nastaví na <code>secp256r1</code> a <code>secp384r1</code>, pokud je <code>tls.groups</code> prázdné.</p>
+<h3 id="tlsns_certificate_type">tls.ns_certificate_type</h3>
+<p>Zastaralá kontrola typu certifikátu Netscape, jedna z hodnot <code>server</code> nebo <code>client</code>.</p>
+<p>Ve výchozím stavu zakázáno. Upřednostněte <code>tls.remote_certificate_tls</code>.</p>
+<h3 id="tlsversion_min">tls.version_min</h3>
+<p>Minimální verze TLS, jedna z hodnot <code>1.0</code>, <code>1.1</code>, <code>1.2</code> nebo <code>1.3</code>.</p>
+<p>Ve výchozím stavu se používá <code>1.2</code>.</p>
+<h3 id="tlsversion_max">tls.version_max</h3>
+<p>Maximální verze TLS, jedna z hodnot <code>1.0</code>, <code>1.1</code>, <code>1.2</code> nebo <code>1.3</code>.</p>
+<p>Ve výchozím stavu se používá nejvyšší podporovaná verze.</p>
+<p>Hodnota nesmí být nižší než <code>tls.version_min</code>.</p>
+<h3 id="tlscipher">tls.cipher</h3>
+<p>Dvojtečkou oddělené názvy šifrovacích sad OpenSSL nebo IANA povolené pro TLS 1.2 a starší, například <code>ECDHE-ECDSA-AES256-GCM-SHA384</code> nebo <code>TLS-ECDHE-ECDSA-WITH-AES-256-GCM-SHA384</code>. Pořadí v seznamu se ignoruje.</p>
+<p>Pokud je prázdné, použijí se výchozí šifrovací sady TLS.</p>
+<h3 id="tlsgroups">tls.groups</h3>
+<p>Dvojtečkou oddělené skupiny pro výměnu klíčů TLS. Pořadí v seznamu se ignoruje.</p>
+<p>Podporované skupiny jsou <code>X25519</code>, <code>X25519MLKEM768</code>, <code>secp256r1</code>, <code>secp384r1</code> a <code>secp521r1</code>, včetně jejich běžných aliasů OpenSSL a NIST. Na velikosti písmen nezáleží.</p>
+<p>Pokud je prázdné, použijí se výchozí skupiny TLS.</p>
+<h3 id="tlscontrol_wrap">tls.control_wrap</h3>
+<p>Obalení řídicího kanálu OpenVPN.</p>
+<p>Ekvivalent voleb OpenVPN <code>tls-auth</code>, <code>tls-crypt</code> a <code>tls-crypt-v2</code>.</p>
+<p>Zakázáno, pokud je prázdné.</p>
+<h3 id="tlscontrol_wraptype">tls.control_wrap.type</h3>
+<p>Typ obalení řídicího kanálu, jedna z hodnot <code>tls_auth</code>, <code>tls_crypt</code> nebo <code>tls_crypt_v2</code>.</p>
+<h3 id="tlscontrol_wrapkey">tls.control_wrap.key</h3>
+<p>Obsah klíče obalení řídicího kanálu.</p>
+<p>Koliduje s <code>tls.control_wrap.key_path</code>.</p>
+<h3 id="tlscontrol_wrapkey_path">tls.control_wrap.key_path</h3>
+<p>Cesta ke klíči obalení řídicího kanálu.</p>
+<p>Koliduje s <code>tls.control_wrap.key</code>.</p>
+<h3 id="tlscontrol_wrapdirection">tls.control_wrap.direction</h3>
+<p>Směr klíče <code>tls-auth</code>, jedna z hodnot <code>server</code> nebo <code>client</code>.</p>
+<p>Dostupné pouze tehdy, když <code>tls.control_wrap.type</code> je <code>tls_auth</code>. Pokud je prázdný, klíč se používá obousměrně.</p>
+<h3 id="cipher">cipher</h3>
+<p>Šifra datového kanálu použitá v režimu <code>static_key</code>.</p>
+<p>Pokud je prázdná, použije se výchozí hodnota OpenVPN pro statický klíč <code>BF-CBC</code>. Šifry pro statický klíč zahrnují <code>BF-CBC</code>,
+<code>CAST5-CBC</code>, <code>DES-CBC</code>, <code>DES-EDE-CBC</code>, <code>DES-EDE3-CBC</code>, rodiny AES-CBC,
+ARIA-CBC a Camellia-CBC, <code>SEED-CBC</code>, <code>SM4-CBC</code> a <code>NONE</code>.</p>
+<p>Dostupné pouze v režimu <code>static_key</code>.</p>
+<h3 id="data_ciphers">data_ciphers</h3>
+<p>Povolené šifry datového kanálu OpenVPN.</p>
+<p>Dostupné pouze v režimu TLS.</p>
+<p>Ve výchozím stavu se používají <code>AES-256-GCM</code>, <code>AES-128-GCM</code> a <code>CHACHA20-POLY1305</code>.</p>
+<p>Rodina AES-GCM zahrnuje <code>AES-192-GCM</code>. Zachované šifry zahrnují varianty CBC,
+CFB a OFB pro AES, ARIA, Camellia, DES, Blowfish a CAST5, varianty CBC,
+CFB a OFB pro SEED a SM4 a <code>NONE</code>. CFB a OFB jsou dostupné pouze
+v režimu TLS.</p>
+<h3 id="data_ciphers_fallback">data_ciphers_fallback</h3>
+<p>Šifra datového kanálu pro protějšky, které nepodporují vyjednávání šifer.</p>
+<p>Ve výchozím stavu je zakázáno.</p>
+<p>Dostupné pouze v režimu TLS.</p>
+<h3 id="auth">auth</h3>
+<p>Ověřovací hash datového kanálu OpenVPN.</p>
+<p>Ve výchozím stavu se používá <code>SHA1</code>. Platí pouze pro ne-AEAD datové šifry a <code>tls_auth</code>.</p>
+<h3 id="mss_fix">mss_fix</h3>
+<p>Maximální velikost UDP paketu OpenVPN použitá pro omezení (clamping) MSS u TCP spojení procházejících tunelem.</p>
+<p>Pokud je prázdné, použije se výchozí hodnota OpenVPN: <code>fragment</code>, pokud je nakonfigurováno,
+jinak <code>1492</code> pro výchozí MTU tunelu nebo nakonfigurované MTU tunelu.</p>
+<h3 id="mss_fix_disabled">mss_fix_disabled</h3>
+<p>Zakáže omezování MSS, včetně výchozího omezení.</p>
+<p>Koliduje s <code>mss_fix</code> a <code>mss_fix_mode</code>.</p>
+<h3 id="mss_fix_mode">mss_fix_mode</h3>
+<p>Režim výpočtu MSS OpenVPN pro explicitně zadané <code>mss_fix</code>, jedna z hodnot <code>mtu</code> nebo <code>fixed</code>.</p>
+<p>Prázdná hodnota používá běžný výpočet OpenVPN zohledňující zapouzdření. <code>mtu</code> navíc zohledňuje vnější hlavičky IP a přenosu UDP/TCP. <code>fixed</code> považuje <code>mss_fix</code> za velikost vnitřního IPv4 paketu.</p>
+<p>Vyžaduje <code>mss_fix</code>.</p>
+<h3 id="fragment">fragment</h3>
+<p>Maximální velikost UDP paketu OpenVPN použitá pro fragmentaci datového kanálu OpenVPN.</p>
+<p>Zakázáno při hodnotě <code>0</code>. Nenulová hodnota musí být alespoň <code>68</code>.</p>
+<p>Koliduje s přenosem TCP.</p>
+<h3 id="replay_window">replay_window</h3>
+<p>Velikost okna ochrany proti přehrání (replay window) datového kanálu UDP. Ve výchozím stavu se používá <code>64</code>. Maximum je <code>65536</code>.</p>
+<h3 id="replay_window_time">replay_window_time</h3>
+<p>Doba trvání okna ochrany proti přehrání datového kanálu UDP. Ve výchozím stavu se používá <code>15s</code> a maximum je <code>10m</code>.</p>
+<p>Hodnota musí být v celých sekundách.</p>
+<h3 id="compression">compression</h3>
+<p>Režim rámcování <code>compress</code> OpenVPN, jedna z hodnot <code>none</code>, <code>no</code>, <code>lz4</code>, <code>lz4-v2</code>, <code>stub</code>, <code>stub-v2</code>, <code>disabled</code> nebo <code>off</code>.</p>
+<p>Ve výchozím stavu je zakázáno.</p>
+<h3 id="compression_lzo">compression_lzo</h3>
+<p>Režim <code>comp-lzo</code> OpenVPN, jedna z hodnot <code>none</code>, <code>no</code>, <code>yes</code>, <code>adaptive</code>, <code>asym</code>, <code>disabled</code> nebo <code>off</code>.</p>
+<p>Ve výchozím stavu je zakázáno.</p>
+<h3 id="allow_compression">allow_compression</h3>
+<p>Zásada pro kompresi předávanou serverem, jedna z hodnot <code>no</code>, <code>asym</code> nebo <code>yes</code>.</p>
+<p>Ve výchozím stavu se používá <code>no</code> a povoluje pouze stub rámcování komprese. <code>asym</code> přijímá komprimované pakety ze serveru, ale odchozí pakety nekomprimuje. <code>yes</code> je starší alias pro <code>asym</code>.</p>
+<p>Při nastavení na <code>no</code> koliduje s jinou než stub kompresí povolenou pomocí <code>compression</code> nebo <code>compression_lzo</code>.</p>
+<h3 id="route_no_pull">route_no_pull</h3>
+<p>Ignoruje trasy, nastavení DNS a DHCP, metriky tras, <code>redirect-gateway</code>,
+<code>redirect-private</code>, <code>block-ipv6</code> a <code>block-outside-dns</code> předané serverem.</p>
+<p>Ve výchozím stavu je zakázáno.</p>
+<h3 id="pull_filters">pull_filters</h3>
+<p>Seřazené filtry pro volby předané serverem.</p>
+<p>Uplatní se první filtr, jehož <code>text</code> je předponou (s rozlišením velikosti písmen) celé předané volby. Volby neodpovídající žádnému filtru jsou přijaty.</p>
+<h3 id="pull_filtersaction">pull_filters.action</h3>
+<p><strong>Povinné</strong></p>
+<p>Akce filtru, jedna z hodnot <code>accept</code>, <code>ignore</code> nebo <code>reject</code>.</p>
+<p><code>accept</code> volbu použije, <code>ignore</code> ji zahodí a <code>reject</code> ukončí spojení.</p>
+<h3 id="pull_filterstext">pull_filters.text</h3>
+<p><strong>Povinné</strong></p>
+<p>Předpona (s rozlišením velikosti písmen) porovnávaná s názvem a hodnotou předané volby.</p>
+<p>Například <code>route </code> odpovídá předaným volbám tras IPv4, aniž by odpovídalo <code>route-gateway</code>.</p>
+<h3 id="routes">routes</h3>
+<p>IPv4 a IPv6 prefixy upřednostňované směrováním sing-box pro tento koncový bod OpenVPN.</p>
+<p>Tyto trasy se používají navíc k trasám přijatým ze serveru.</p>
+<h3 id="route_gateway">route_gateway</h3>
+<p>IPv4 brána pro trasy vedoucí přes koncový bod OpenVPN.</p>
+<p>Pokud je prázdná, použije se VPN brána přijatá ze serveru.</p>
+<h3 id="route_metric">route_metric</h3>
+<p>Výchozí metrika pro trasy vedoucí přes koncový bod OpenVPN.</p>
+<p>Při hodnotě <code>0</code> se použije výchozí hodnota platformy.</p>
+<h3 id="redirect_gateway">redirect_gateway</h3>
+<p>Upřednostní koncový bod OpenVPN pro všechny cíle IPv4 ve směrování sing-box.</p>
+<p>Ve výchozím stavu je zakázáno.</p>
+<h3 id="redirect_gateway_flags">redirect_gateway_flags</h3>
+<p>Příznaky <code>redirect-gateway</code> OpenVPN.</p>
+<p><code>!ipv4</code> zakáže upřednostnění IPv4, <code>def1</code> jej reprezentuje dvěma prefixy <code>/1</code>
+a <code>ipv6</code> rovněž upřednostní specifické prefixy IPv6.
+<code>local</code>, <code>autolocal</code>, <code>bypass-dhcp</code> a <code>bypass-dns</code> nemají žádný účinek.
+<code>block-local</code> není podporováno.</p>
+<p>Ve výchozím stavu je prázdné.</p>
+<h3 id="redirect_private">redirect_private</h3>
+<p>Přijme <code>redirect_gateway_flags</code> bez přidání preference výchozí trasy.</p>
+<p>Ve výchozím stavu je zakázáno.</p>
+<h3 id="block_ipv6">block_ipv6</h3>
+<p>Odmítne provoz IPv6 lokálně namísto jeho odesílání přes VPN.</p>
+<p>Ve výchozím stavu je zakázáno.</p>
+<h3 id="ping_interval">ping_interval</h3>
+<p>Interval, po kterém klient odešle ping v datovém kanálu, pokud serveru nebyl odeslán žádný paket.</p>
+<p>Hodnota <code>ping</code> OpenVPN předaná serverem tuto hodnotu přepíše.</p>
+<p>Hodnota musí být v celých sekundách.</p>
+<p>Ve výchozím stavu je zakázáno.</p>
+<h3 id="ping_restart">ping_restart</h3>
+<p>Doba bez přijatého paketu, po které se klient znovu připojí k serveru.</p>
+<p>Hodnota <code>ping-restart</code> OpenVPN předaná serverem tuto hodnotu přepíše.</p>
+<p>Hodnota musí být v celých sekundách.</p>
+<p>Pokud je prázdná, pro UDP spojení s povoleným pull se používá <code>120s</code>, dokud
+server nepředá jinou hodnotu. Pro TCP se žádný výchozí časový limit příjmu nepoužívá.</p>
+<h3 id="ping_restart_disabled">ping_restart_disabled</h3>
+<p>Zakáže počáteční časový limit pull UDP <code>120s</code> a jakýkoli lokálně nakonfigurovaný časový limit ping restart.</p>
+<p>Koliduje s <code>ping_restart</code>.</p>
+<h3 id="renegotiate_interval">renegotiate_interval</h3>
+<p>Interval opětovného vyjednávání TLS OpenVPN.</p>
+<p>Pokud je prázdný, použije se výchozí hodnota OpenVPN <code>1h</code>.</p>
+<h3 id="renegotiate_disabled">renegotiate_disabled</h3>
+<p>Zakáže časově řízené opětovné vyjednávání TLS, včetně výchozího intervalu.</p>
+<p>Koliduje s <code>renegotiate_interval</code>.</p>
+<h3 id="renegotiate_bytes">renegotiate_bytes</h3>
+<p>Znovu vyjedná klíče datového kanálu po přenosu tohoto počtu bajtů. <code>0</code> používá výchozí hodnotu OpenVPN závislou na šifře.</p>
+<h3 id="renegotiate_packets">renegotiate_packets</h3>
+<p>Znovu vyjedná klíče datového kanálu po přenosu tohoto počtu paketů. <code>0</code> používá výchozí hodnotu OpenVPN závislou na šifře.</p>
+<h3 id="tls_timeout">tls_timeout</h3>
+<p>Počáteční časový limit opakovaného odeslání pro řídicí pakety TLS. Pokud je prázdný, použije se výchozí hodnota OpenVPN <code>2s</code>.</p>
+<h3 id="handshake_window">handshake_window</h3>
+<p>Maximální doba povolená pro počáteční TLS handshake a každé opětovné vyjednávání. Pokud je prázdná, použije se výchozí hodnota OpenVPN <code>1m</code>.</p>
+<h3 id="explicit_exit_notify">explicit_exit_notify</h3>
+<p>Počet oznámení o ukončení OpenVPN odeslaných při zavírání spojení UDP.</p>
+<p>Oznámení jsou odesílána s rozestupem jedné sekundy. Zakázáno při hodnotě <code>0</code>.</p>
+<h3 id="system">system</h3>
+<p>Použije systémové rozhraní.</p>
+<p>Vyžaduje oprávnění a nesmí kolidovat s existujícími systémovými rozhraními.</p>
+<p>Pokud je zakázáno, sing-box používá interní síťový zásobník.</p>
+<h3 id="name">name</h3>
+<p>Vlastní název rozhraní pro systémové rozhraní.</p>
+<p>Ve výchozím stavu se používá automaticky vygenerovaný název rozhraní <code>ovpn</code>.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU rozhraní OpenVPN.</p>
+<p>Pokud je prázdné, používá se <code>1500</code>, dokud není přijato MTU předané serverem.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="Od sing-box 1.15.0"></aside>
+<p>Umožňuje v případě potřeby koncový bod odpojit.</p>
+<h2 id="udp-nat-fields">Pole UDP NAT</h2>
+<p>Podrobnosti viz <a href="/cs/docs/configuration/shared/udp-nat/">Pole UDP NAT</a>.</p>
+<h2 id="dial-fields">Pole vytáčení</h2>
+<p>Podrobnosti viz <a href="/cs/docs/configuration/shared/dial/">Pole vytáčení</a>.</p>
+<h2 id="interactive-authentication">Interaktivní ověřování</h2>
+<p>K ověření a správě koncového bodu použijte <code>Nástroje</code> &gt; <code>Koncové body</code> v panelu sing-box nebo v jakémkoli grafickém klientu sing-box.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"cs","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Klient OpenVPN","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openvpn-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"cs","slug":["configuration","endpoint","openvpn-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"cs","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"cs","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Klient OpenVPN · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/cs/docs/configuration/endpoint/openvpn-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

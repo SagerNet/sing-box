@@ -1,0 +1,24 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>sing-box</title>
+<link rel="canonical" href="https://sing-box.sagernet.org/en/docs/changelog/">
+<script>
+let target = "/en/docs/changelog/";
+let hash = location.hash;
+const aliases = {"11214_1":"11214-1","160-beta3_1":"160-beta3-1","160-beta2_1":"160-beta2-1"};
+try {
+  const key = decodeURIComponent(hash.slice(1));
+  if (Object.hasOwn(aliases, key)) {
+    const alias = aliases[key];
+    if (alias.startsWith("/")) {
+      target = alias;
+      hash = "";
+    } else {
+      hash = "#" + alias;
+    }
+  }
+} catch {}
+location.replace(target + location.search + hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=/en/docs/changelog/"></noscript>
+<a href="/en/docs/changelog/">sing-box</a>

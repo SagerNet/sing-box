@@ -1,0 +1,1376 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"migration","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"or","slug":["migration"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"or","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","or","docs","migration",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"or","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:Tc48e,<h2 id="1150">1.15.0</h2>
+<h3 id="migrate-tun-stack">TUN ଷ୍ଟ୍ୟାକ୍ ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ</h3>
+<p>1.15.0 ଠାରୁ, sing-tun ଏହାର ନିଜସ୍ୱ TCP/IP ଷ୍ଟ୍ୟାକ୍ ବ୍ୟବହାର କରେ, ଯାହା ଶୀର୍ଷ କାର୍ଯ୍ୟଦକ୍ଷତା, ଶକ୍ତି ଦକ୍ଷତା ଓ ମେମୋରି ବ୍ୟବହାରରେ
+ପୂର୍ବବର୍ତ୍ତୀ ସମସ୍ତ କାର୍ଯ୍ୟାନ୍ୱୟନ ତୁଳନାରେ ଯଥେଷ୍ଟ ଉନ୍ନତି ଆଣିଛି।
+ଏହାକୁ ବ୍ୟବହାର କରିବା ପାଇଁ <code>stack</code> ବିକଳ୍ପ ହଟାନ୍ତୁ।</p>
+<p><code>stack</code> ବିକଳ୍ପ sing-box 1.15.0 ରେ ଅପ୍ରଚଳିତ ଏବଂ sing-box 1.17.0 ରେ ହଟାଯିବ।</p>
+<p><code>with_gvisor</code> <a href="/or/docs/installation/build-from-source/#%E0%AC%AC%E0%AC%BF%E0%AC%B2%E0%AD%8D%E0%AC%A1-%E0%AC%9F%E0%AD%8D%E0%AD%9F%E0%AC%BE%E0%AC%97%E0%AD%8D">ବିଲ୍ଡ ଟ୍ୟାଗ୍</a> ଆଉ ଡିଫଲ୍ଟ ଭାବରେ ଅନ୍ତର୍ଭୁକ୍ତ ନୁହେଁ;
+ଏହା ବିନା <code>gvisor</code> କିମ୍ବା <code>mixed</code> କନଫିଗର୍ କଲେ ଏକ ଅପ୍ରଚଳନ ଚେତାବନୀ ଦେଖାଯାଏ ଏବଂ sing-tun ର ନିଜସ୍ୱ TCP/IP ଷ୍ଟ୍ୟାକ୍‌କୁ ଫଲ୍‌ବ୍ୟାକ୍ ହୁଏ।</p>
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.18.0.1/30&quot;],
+      &quot;stack&quot;: &quot;system&quot;
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="ମାଇଗ୍ରେଟ୍ ହୋଇଥିବା">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [&quot;172.18.0.1/30&quot;]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1140">1.14.0</h2>
+<h3 id="migrate-the-macos-standalone-client-data">macOS ସ୍ୱତନ୍ତ୍ର କ୍ଲାଏଣ୍ଟ ଡାଟା ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ</h3>
+<p>Apple ପ୍ଲାଟଫର୍ମ କ୍ଲାଏଣ୍ଟଗୁଡ଼ିକ ଏକ ନୂତନ Apple ଡେଭଲପର୍ ଆକାଉଣ୍ଟକୁ ସ୍ଥାନାନ୍ତରିତ ହୋଇଛି, ତେଣୁ macOS ସ୍ୱତନ୍ତ୍ର କ୍ଲାଏଣ୍ଟ
+ଏକ ନୂତନ ଆପ୍ଲିକେସନ୍, ଏବଂ ପ୍ରୋଫାଇଲ୍ ଓ ସେଟିଂସ୍ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଆସିବ ନାହିଁ।</p>
+<p>sing-box 1.14.0-rc.2 କିମ୍ବା ପରବର୍ତ୍ତୀ ସଂସ୍କରଣ ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ, ନିମ୍ନଲିଖିତ କମାଣ୍ଡ ବ୍ୟବହାର କରି ସେଗୁଡ଼ିକୁ ମାଇଗ୍ରେଟ୍ କରାଯାଇପାରିବ:</p>
+<pre><code class="language-bash">mv ~/Library/Group\ Containers/287TTNZF8L.io.nekohasekai.sfavt \
+  ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+xattr -c ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+rm ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt/.com.apple.containermanagerd.metadata.plist
+</code></pre>
+<p>ଯଦି ଆପଣ ପୂର୍ବରୁ ଏହି କମାଣ୍ଡର ପୁରୁଣା ସଂସ୍କରଣ ବ୍ୟବହାର କରି ମାଇଗ୍ରେଟ୍ କରିସାରିଛନ୍ତି ଏବଂ ଆରମ୍ଭରେ ଏକ ଅନୁମତି ପ୍ରମ୍ପ୍ଟ
+ଦେଖାଯାଏ, ତେବେ ନିମ୍ନଲିଖିତ କମାଣ୍ଡ ଚଲାନ୍ତୁ ଏବଂ ଆପ୍ଲିକେସନ୍ ପୁନଃଆରମ୍ଭ କରନ୍ତୁ:</p>
+<pre><code class="language-bash">xattr -c ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt
+rm ~/Library/Group\ Containers/P8XK3KHB48.io.nekohasekai.sfamt/.com.apple.containermanagerd.metadata.plist
+tccutil reset All io.nekohasekai.sfamt.standalone
+</code></pre>
+<h3 id="migrate-inline-acme-to-certificate-provider">ଇନଲାଇନ୍ ACME କୁ ସାର୍ଟିଫିକେଟ୍ ପ୍ରଦାନକାରୀକୁ ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ</h3>
+<p>TLS ରେ ଥିବା ଇନଲାଇନ୍ ACME ବିକଳ୍ପଗୁଡ଼ିକ ଅପ୍ରଚଳିତ ଏବଂ ସେଗୁଡ଼ିକୁ ସାର୍ଟିଫିକେଟ୍ ପ୍ରଦାନକାରୀ ଦ୍ୱାରା ବଦଳାଯାଇପାରିବ।</p>
+<p>ଅଧିକାଂଶ <code>tls.acme</code> ଫିଲ୍ଡଗୁଡ଼ିକୁ ଅପରିବର୍ତ୍ତିତ ଭାବରେ ACME ସାର୍ଟିଫିକେଟ୍ ପ୍ରଦାନକାରୀକୁ ନିଆଯାଇପାରିବ।
+sing-box 1.14.0 ରେ ନୂତନ ଭାବରେ ଯୋଗ ହୋଇଥିବା ଫିଲ୍ଡଗୁଡ଼ିକ ପାଇଁ <a href="/or/docs/configuration/shared/certificate-provider/acme/">ACME</a> ଦେଖନ୍ତୁ।</p>
+<aside data-type="info" data-title="ସନ୍ଦର୍ଭ">
+<p><a href="/or/docs/configuration/shared/tls/#certificate_provider">TLS</a> /
+<a href="/or/docs/configuration/shared/certificate-provider/">ସାର୍ଟିଫିକେଟ୍ ପ୍ରଦାନକାରୀ</a></p>
+</aside>
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;acme&quot;: {
+          &quot;domain&quot;: [&quot;example.com&quot;],
+          &quot;email&quot;: &quot;admin@example.com&quot;
+        }
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="ଇନଲାଇନ୍">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;certificate_provider&quot;: {
+          &quot;type&quot;: &quot;acme&quot;,
+          &quot;domain&quot;: [&quot;example.com&quot;],
+          &quot;email&quot;: &quot;admin@example.com&quot;
+        }
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="ସହଭାଗୀ">
+<pre><code class="language-json">{
+  &quot;certificate_providers&quot;: [
+    {
+      &quot;type&quot;: &quot;acme&quot;,
+      &quot;tag&quot;: &quot;my-cert&quot;,
+      &quot;domain&quot;: [&quot;example.com&quot;],
+      &quot;email&quot;: &quot;admin@example.com&quot;
+    }
+  ],
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;trojan&quot;,
+      &quot;tls&quot;: {
+        &quot;enabled&quot;: true,
+        &quot;certificate_provider&quot;: &quot;my-cert&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-address-filter-fields-to-response-matching">ଠିକଣା ଫିଲ୍ଟର୍ ଫିଲ୍ଡଗୁଡ଼ିକୁ ଉତ୍ତର ମ୍ୟାଚିଂକୁ ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ</h3>
+<p>DNS ନିୟମରେ ଥିବା ପୁରୁଣା ଠିକଣା ଫିଲ୍ଟର୍ ଫିଲ୍ଡଗୁଡ଼ିକ (<code>match_response</code> ବିନା <code>ip_cidr</code>, <code>ip_is_private</code>) ଏବଂ
+ପୁରୁଣା <code>rule_set_ip_cidr_accept_empty</code> DNS ନିୟମ ଆଇଟମ୍ ଅପ୍ରଚଳିତ। ଯେତେବେଳେ DNS ନିୟମଗୁଡ଼ିକ
+sing-box 1.14.0 ରେ ଯୋଗ ହୋଇଥିବା ବୈଶିଷ୍ଟ୍ୟ ଯେପରିକି <code>evaluate</code>, <code>match_response</code> କିମ୍ବା <code>ip_version</code> ବ୍ୟବହାର କରନ୍ତି,
+ସେତେବେଳେ <code>match_response</code> ବିନା କେବଳ <code>ip_cidr</code> ଆଇଟମ୍ ଥିବା ନିୟମ ସେଟ୍ (ଉଦାହରଣ ସ୍ୱରୂପ, GeoIP ନିୟମ ସେଟ୍) କୁ
+ସୂଚିତ କରୁଥିବା ଏକ DNS ନିୟମ ଆରମ୍ଭରେ ପ୍ରତ୍ୟାଖ୍ୟାନ କରାଯାଏ।</p>
+<p>sing-box 1.14.0 ରେ, DNS ଉତ୍ତର ଆଣିବା ପାଇଁ <a href="/or/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> କାର୍ଯ୍ୟ ବ୍ୟବହାର କରନ୍ତୁ,
+ତାପରେ <code>match_response</code> ସହ ସ୍ପଷ୍ଟ ଭାବରେ ଏହା ବିପକ୍ଷରେ ମ୍ୟାଚ୍ କରନ୍ତୁ।</p>
+<aside data-type="info" data-title="ସନ୍ଦର୍ଭ">
+<p><a href="/or/docs/configuration/dns/rule/">DNS ନିୟମ</a> /
+<a href="/or/docs/configuration/dns/rule_action/#evaluate">DNS ନିୟମ କାର୍ଯ୍ୟ</a></p>
+</aside>
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      },
+      {
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;evaluate&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      },
+      {
+        &quot;match_response&quot;: true,
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      },
+      {
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;server&quot;: &quot;remote&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-independent-dns-cache">ସ୍ୱାଧୀନ DNS କ୍ୟାଶ୍ ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ</h3>
+<p><code>independent_cache</code> ଅପ୍ରଚଳିତ, ଏହି ଫିଲ୍ଡଟି ହଟାନ୍ତୁ।</p>
+<aside data-type="info" data-title="ସନ୍ଦର୍ଭ">
+<p><a href="/or/docs/configuration/dns/">DNS</a></p>
+</aside>
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;independent_cache&quot;: true
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {}
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-store_rdrc">store_rdrc ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ</h3>
+<p><code>store_rdrc</code> ଅପ୍ରଚଳିତ ଏବଂ ଏହାକୁ <code>store_dns</code> ଦ୍ୱାରା ବଦଳାଯାଇପାରିବ,
+ଯାହା ସମ୍ପୂର୍ଣ୍ଣ DNS କ୍ୟାଶ୍‌କୁ କ୍ୟାଶ୍ ଫାଇଲ୍‌ରେ ସଞ୍ଚୟ କରି ରଖେ।</p>
+<aside data-type="info" data-title="ସନ୍ଦର୍ଭ">
+<p><a href="/or/docs/configuration/experimental/cache-file/">କ୍ୟାଶ୍ ଫାଇଲ୍</a></p>
+</aside>
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;store_rdrc&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;store_dns&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="ip_version-and-query_type-behavior-changes-in-dns-rules">DNS ନିୟମରେ ip_version ଓ query_type ଆଚରଣ ପରିବର୍ତ୍ତନ</h3>
+<p>sing-box 1.14.0 ରେ, DNS ନିୟମରେ ଥିବା
+<a href="/or/docs/configuration/dns/rule/#ip_version"><code>ip_version</code></a> ଓ
+<a href="/or/docs/configuration/dns/rule/#query_type"><code>query_type</code></a> ଏବଂ ସୂଚିତ ନିୟମ ସେଟ୍‌ରେ ଥିବା
+<a href="/or/docs/configuration/rule-set/headless-rule/#query_type"><code>query_type</code></a> ର ଆଚରଣ ଦୁଇଟି ଉପାୟରେ ପରିବର୍ତ୍ତନ ହୁଏ।</p>
+<p>ପ୍ରଥମତଃ, ଏହି ଫିଲ୍ଡଗୁଡ଼ିକ ବର୍ତ୍ତମାନ ସେତେବେଳେ ମଧ୍ୟ ପ୍ରଭାବ ପକାନ୍ତି ଯେତେବେଳେ କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ DNS ସର୍ଭରକୁ ଲକ୍ଷ୍ୟ କରୁ ନ ଥିବା
+ଆଭ୍ୟନ୍ତରୀଣ ଡୋମେନ୍ ସମାଧାନରୁ ଏକ DNS ନିୟମ ମ୍ୟାଚ୍ ହୁଏ, ଯେପରିକି <code>server</code> ସେଟ୍ ନ ଥିବା
+<a href="/or/docs/configuration/route/rule_action/#resolve"><code>resolve</code></a> ରୁଟ୍ ନିୟମ କାର୍ଯ୍ୟ।</p>
+<p>ଦ୍ୱିତୀୟତଃ, ଏକ DNS ନିୟମରେ <code>ip_version</code> କିମ୍ବା <code>query_type</code> ସେଟ୍ କରିବା, କିମ୍ବା <code>query_type</code> ଥିବା
+ନିୟମ ସେଟ୍‌କୁ ସୂଚିତ କରିବା, ସମାନ DNS କନଫିଗରେସନ୍‌ରେ DNS ନିୟମର ପୁରୁଣା ଠିକଣା ଫିଲ୍ଟର୍ ଫିଲ୍ଡଗୁଡ଼ିକ,
+ପୁରୁଣା <code>strategy</code> DNS ନିୟମ କାର୍ଯ୍ୟ ବିକଳ୍ପ, କିମ୍ବା ପୁରୁଣା <code>rule_set_ip_cidr_accept_empty</code>
+DNS ନିୟମ ଆଇଟମ୍ ସହ ଆଉ ସୁସଙ୍ଗତ ନୁହେଁ। ଏପରି କନଫିଗରେସନ୍ ଆରମ୍ଭରେ ପ୍ରତ୍ୟାଖ୍ୟାନ କରାଯିବ।
+ଏହି ଫିଲ୍ଡଗୁଡ଼ିକୁ ଠିକଣା-ଆଧାରିତ ଫିଲ୍ଟରିଂ ସହ ମିଶାଇବା ପାଇଁ, <a href="/or/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> କାର୍ଯ୍ୟ
+ଓ <a href="/or/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> ମାଧ୍ୟମରେ ଉତ୍ତର ମ୍ୟାଚିଂକୁ ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ,
+<a href="#migrate-address-filter-fields-to-response-matching">ଠିକଣା ଫିଲ୍ଟର୍ ଫିଲ୍ଡଗୁଡ଼ିକୁ ଉତ୍ତର ମ୍ୟାଚିଂକୁ ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ</a> ଦେଖନ୍ତୁ।</p>
+<aside data-type="info" data-title="ସନ୍ଦର୍ଭ">
+<p><a href="/or/docs/configuration/dns/rule/">DNS ନିୟମ</a> /
+<a href="/or/docs/configuration/rule-set/headless-rule/">ହେଡଲେସ୍ ନିୟମ</a> /
+<a href="/or/docs/configuration/route/rule_action/#resolve">ରୁଟ୍ ନିୟମ କାର୍ଯ୍ୟ</a></p>
+</aside>
+<h2 id="1120">1.12.0</h2>
+<h3 id="migrate-to-new-dns-server-formats">ନୂତନ DNS ସର୍ଭର ଫର୍ମାଟ୍‌କୁ ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ</h3>
+<p>ଉନ୍ନତ କାର୍ଯ୍ୟଦକ୍ଷତା ଓ ସ୍କେଲେବିଲିଟି ପାଇଁ DNS ସର୍ଭରଗୁଡ଼ିକୁ ପୁନର୍ଗଠନ କରାଯାଇଛି।</p>
+<aside data-type="info" data-title="ସନ୍ଦର୍ଭ">
+<p><a href="/or/docs/configuration/dns/server/">DNS ସର୍ଭର</a> /
+<a href="/or/docs/configuration/dns/server/legacy/">ପୁରୁଣା DNS ସର୍ଭର</a></p>
+</aside>
+<section>
+<section data-tab="ସ୍ଥାନୀୟ">
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="TCP">
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;tcp://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;tcp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="UDP">
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="TLS">
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;tls://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;tls&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="HTTPS">
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;https://1.1.1.1/dns-query&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;https&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="QUIC">
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;quic://1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;quic&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="HTTP3">
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;h3://1.1.1.1/dns-query&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;h3&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="DHCP">
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;dhcp://auto&quot;
+      },
+      {
+        &quot;address&quot;: &quot;dhcp://en0&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;dhcp&quot;,
+      },
+      {
+        &quot;type&quot;: &quot;dhcp&quot;,
+        &quot;interface&quot;: &quot;en0&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="FakeIP">
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;address&quot;: &quot;fakeip&quot;,
+        &quot;tag&quot;: &quot;fakeip&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;AAAA&quot;
+        ],
+        &quot;server&quot;: &quot;fakeip&quot;
+      }
+    ],
+    &quot;fakeip&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;inet4_range&quot;: &quot;198.18.0.0/15&quot;,
+      &quot;inet6_range&quot;: &quot;2001:2::/48&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;fakeip&quot;,
+        &quot;tag&quot;: &quot;fakeip&quot;,
+        &quot;inet4_range&quot;: &quot;198.18.0.0/15&quot;,
+        &quot;inet6_range&quot;: &quot;2001:2::/48&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;query_type&quot;: [
+          &quot;A&quot;,
+          &quot;AAAA&quot;
+        ],
+        &quot;server&quot;: &quot;fakeip&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="RCode">
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;rcode://refused&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: [
+          &quot;example.com&quot;
+        ],
+        // ଅନ୍ୟ ନିୟମଗୁଡ଼ିକ
+
+        &quot;action&quot;: &quot;predefined&quot;,
+        &quot;rcode&quot;: &quot;REFUSED&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="ଡୋମେନ୍ ଠିକଣା ଥିବା ସର୍ଭର">
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;https://dns.google/dns-query&quot;,
+        &quot;address_resolver&quot;: &quot;google&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;https&quot;,
+        &quot;server&quot;: &quot;dns.google&quot;,
+        &quot;domain_resolver&quot;: &quot;google&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="ରଣନୀତି ଥିବା ସର୍ଭର">
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;,
+        &quot;strategy&quot;: &quot;ipv4_only&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;8.8.8.8&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv6&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv6&quot;
+      }
+    ],
+    &quot;strategy&quot;: &quot;ipv4_only&quot;
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="କ୍ଲାଏଣ୍ଟ ସବ୍‌ନେଟ୍ ଥିବା ସର୍ଭର">
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;address&quot;: &quot;8.8.8.8&quot;,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;server&quot;: &quot;1.1.1.1&quot;
+      },
+      {
+        &quot;type&quot;: &quot;udp&quot;,
+        &quot;tag&quot;: &quot;google&quot;,
+        &quot;server&quot;: &quot;8.8.8.8&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;domain&quot;: &quot;google.com&quot;,
+        &quot;server&quot;: &quot;google&quot;,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+</section>
+<h3 id="migrate-outbound-dns-rule-items-to-domain-resolver">ଆଉଟବାଉଣ୍ଡ DNS ନିୟମ ଆଇଟମ୍‌ଗୁଡ଼ିକୁ ଡୋମେନ୍ ରିଜଲ୍ଭର୍‌କୁ ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ</h3>
+<p>ପୁରୁଣା ଆଉଟବାଉଣ୍ଡ DNS ନିୟମଗୁଡ଼ିକ ଅପ୍ରଚଳିତ ଏବଂ ସେଗୁଡ଼ିକୁ ନୂତନ ଡୋମେନ୍ ରିଜଲ୍ଭର୍ ବିକଳ୍ପ ଦ୍ୱାରା ବଦଳାଯାଇପାରିବ।</p>
+<aside data-type="info" data-title="ସନ୍ଦର୍ଭ">
+<p><a href="/or/docs/configuration/dns/rule/#outbound">DNS ନିୟମ</a> /
+<a href="/or/docs/configuration/shared/dial/#domain_resolver">ଡାଏଲ୍ ଫିଲ୍ଡଗୁଡ଼ିକ</a> /
+<a href="/or/docs/configuration/route/#default_domain_resolver">ରୁଟ୍</a></p>
+</aside>
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;address&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ],
+    &quot;rules&quot;: [
+      {
+        &quot;outbound&quot;: &quot;any&quot;,
+        &quot;server&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_resolver&quot;: {
+        &quot;server&quot;: &quot;local&quot;,
+        &quot;rewrite_ttl&quot;: 60,
+        &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+      },
+      // କିମ୍ବା &quot;domain_resolver&quot;: &quot;local&quot;,
+    }
+  ],
+
+  // କିମ୍ବା
+
+  &quot;route&quot;: {
+    &quot;default_domain_resolver&quot;: {
+      &quot;server&quot;: &quot;local&quot;,
+      &quot;rewrite_ttl&quot;: 60,
+      &quot;client_subnet&quot;: &quot;1.1.1.1&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-outbound-domain-strategy-option-to-domain-resolver">ଆଉଟବାଉଣ୍ଡ ଡୋମେନ୍ ରଣନୀତି ବିକଳ୍ପକୁ ଡୋମେନ୍ ରିଜଲ୍ଭର୍‌କୁ ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ</h3>
+<aside data-type="info" data-title="ସନ୍ଦର୍ଭ">
+<p><a href="/or/docs/configuration/shared/dial/#domain_strategy">ଡାଏଲ୍ ଫିଲ୍ଡଗୁଡ଼ିକ</a></p>
+</aside>
+<p>ଡାଏଲ୍ ଫିଲ୍ଡରେ ଥିବା <code>domain_strategy</code> ବିକଳ୍ପ ଅପ୍ରଚଳିତ ହୋଇଛି ଏବଂ ଏହାକୁ ନୂତନ ଡୋମେନ୍ ରିଜଲ୍ଭର୍ ବିକଳ୍ପ ସହ ବଦଳାଯାଇପାରିବ।</p>
+<p>ଧ୍ୟାନ ଦିଅନ୍ତୁ ଯେ sing-box 1.12 ରେ ପ୍ରଚଳିତ କିଛି ନୂତନ DNS ସର୍ଭର ଦ୍ୱାରା ଡାଏଲ୍ ଫିଲ୍ଡ ବ୍ୟବହାର ହେତୁ,
+କିଛି ଲୋକ ଭୁଲ୍‌ରେ ବିଶ୍ୱାସ କରନ୍ତି ଯେ <code>domain_strategy</code> ପୁରୁଣା DNS ସର୍ଭରର ସେହି ସମାନ ବୈଶିଷ୍ଟ୍ୟ ଅଟେ।</p>
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_strategy&quot;: &quot;prefer_ipv4&quot;,
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json"> {
+  &quot;dns&quot;: {
+    &quot;servers&quot;: [
+      {
+        &quot;type&quot;: &quot;local&quot;,
+        &quot;tag&quot;: &quot;local&quot;
+      }
+    ]
+  },
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;socks&quot;,
+      &quot;server&quot;: &quot;example.org&quot;,
+      &quot;server_port&quot;: 2080,
+      &quot;domain_resolver&quot;: {
+        &quot;server&quot;: &quot;local&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv4&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1110">1.11.0</h2>
+<h3 id="migrate-legacy-special-outbounds-to-rule-actions">ପୁରୁଣା ବିଶେଷ ଆଉଟବାଉଣ୍ଡଗୁଡ଼ିକୁ ନିୟମ କାର୍ଯ୍ୟକୁ ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ</h3>
+<p>ପୁରୁଣା ବିଶେଷ ଆଉଟବାଉଣ୍ଡଗୁଡ଼ିକ ଅପ୍ରଚଳିତ ଏବଂ ସେଗୁଡ଼ିକୁ ନିୟମ କାର୍ଯ୍ୟ ଦ୍ୱାରା ବଦଳାଯାଇପାରିବ।</p>
+<aside data-type="info" data-title="ସନ୍ଦର୍ଭ">
+<p><a href="/or/docs/configuration/route/rule_action/">ନିୟମ କାର୍ଯ୍ୟ</a> / 
+<a href="/or/docs/configuration/outbound/block/">Block</a> / 
+<a href="/or/docs/configuration/outbound/dns/">DNS</a></p>
+</aside>
+<section>
+<section data-tab="Block">
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;block&quot;,
+      &quot;tag&quot;: &quot;block&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        ...,
+
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        ...,
+
+        &quot;action&quot;: &quot;reject&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+<section data-tab="DNS">
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;inbound&quot;: [
+    {
+      ...,
+
+      &quot;sniff&quot;: true
+    }
+  ],
+  &quot;outbounds&quot;: [
+    {
+      &quot;tag&quot;: &quot;dns&quot;,
+      &quot;type&quot;: &quot;dns&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;outbound&quot;: &quot;dns&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;sniff&quot;
+      },
+      {
+        &quot;protocol&quot;: &quot;dns&quot;,
+        &quot;action&quot;: &quot;hijack-dns&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+</section>
+</section>
+<h3 id="migrate-legacy-inbound-fields-to-rule-actions">ପୁରୁଣା ଇନବାଉଣ୍ଡ ଫିଲ୍ଡଗୁଡ଼ିକୁ ନିୟମ କାର୍ଯ୍ୟକୁ ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ</h3>
+<p>ଇନବାଉଣ୍ଡ ଫିଲ୍ଡଗୁଡ଼ିକ ଅପ୍ରଚଳିତ ଏବଂ ସେଗୁଡ଼ିକୁ ନିୟମ କାର୍ଯ୍ୟ ଦ୍ୱାରା ବଦଳାଯାଇପାରିବ।</p>
+<aside data-type="info" data-title="ସନ୍ଦର୍ଭ">
+<p><a href="/or/docs/configuration/shared/listen/">ଲିସେନ୍ ଫିଲ୍ଡଗୁଡ଼ିକ</a> /
+<a href="/or/docs/configuration/route/rule/">ନିୟମ</a> / 
+<a href="/or/docs/configuration/route/rule_action/">ନିୟମ କାର୍ଯ୍ୟ</a> / 
+<a href="/or/docs/configuration/dns/rule/">DNS ନିୟମ</a> / 
+<a href="/or/docs/configuration/dns/rule_action/">DNS ନିୟମ କାର୍ଯ୍ୟ</a></p>
+</aside>
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;mixed&quot;,
+      &quot;sniff&quot;: true,
+      &quot;sniff_timeout&quot;: &quot;1s&quot;,
+      &quot;domain_strategy&quot;: &quot;prefer_ipv4&quot;
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;mixed&quot;,
+      &quot;tag&quot;: &quot;in&quot;
+    }
+  ],
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;inbound&quot;: &quot;in&quot;,
+        &quot;action&quot;: &quot;resolve&quot;,
+        &quot;strategy&quot;: &quot;prefer_ipv4&quot;
+      },
+      {
+        &quot;inbound&quot;: &quot;in&quot;,
+        &quot;action&quot;: &quot;sniff&quot;,
+        &quot;timeout&quot;: &quot;1s&quot;
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-destination-override-fields-to-route-options">ଗନ୍ତବ୍ୟ ଓଭରରାଇଡ୍ ଫିଲ୍ଡଗୁଡ଼ିକୁ ରୁଟ୍ ବିକଳ୍ପକୁ ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ</h3>
+<p>ଡାଇରେକ୍ଟ ଆଉଟବାଉଣ୍ଡରେ ଥିବା ଗନ୍ତବ୍ୟ ଓଭରରାଇଡ୍ ଫିଲ୍ଡଗୁଡ଼ିକ ଅପ୍ରଚଳିତ ଏବଂ ସେଗୁଡ଼ିକୁ ରୁଟ୍ ବିକଳ୍ପ ଦ୍ୱାରା ବଦଳାଯାଇପାରିବ।</p>
+<aside data-type="info" data-title="ସନ୍ଦର୍ଭ">
+<p><a href="/or/docs/configuration/route/rule_action/">ନିୟମ କାର୍ଯ୍ୟ</a> /
+<a href="/or/docs/configuration/outbound/direct/">Direct</a></p>
+</aside>
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;direct&quot;,
+      &quot;override_address&quot;: &quot;1.1.1.1&quot;,
+      &quot;override_port&quot;: 443
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;action&quot;: &quot;route-options&quot;, // କିମ୍ବା route
+        &quot;override_address&quot;: &quot;1.1.1.1&quot;,
+        &quot;override_port&quot;: 443
+      }
+    ]
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-wireguard-outbound-to-endpoint">WireGuard ଆଉଟବାଉଣ୍ଡକୁ ଏଣ୍ଡପଏଣ୍ଟକୁ ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ</h3>
+<p>WireGuard ଆଉଟବାଉଣ୍ଡ ଅପ୍ରଚଳିତ ଏବଂ ଏହାକୁ ଏଣ୍ଡପଏଣ୍ଟ ଦ୍ୱାରା ବଦଳାଯାଇପାରିବ।</p>
+<aside data-type="info" data-title="ସନ୍ଦର୍ଭ">
+<p><a href="/or/docs/configuration/endpoint/">ଏଣ୍ଡପଏଣ୍ଟ</a> /
+<a href="/or/docs/configuration/endpoint/wireguard/">WireGuard ଏଣ୍ଡପଏଣ୍ଟ</a> /
+<a href="/or/docs/configuration/outbound/wireguard/">WireGuard ଆଉଟବାଉଣ୍ଡ</a></p>
+</aside>
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;outbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;wireguard&quot;,
+      &quot;tag&quot;: &quot;wg-out&quot;,
+
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 10001,
+      &quot;system_interface&quot;: true,
+      &quot;gso&quot;: true,
+      &quot;interface_name&quot;: &quot;wg0&quot;,
+      &quot;local_address&quot;: [
+        &quot;10.0.0.1/32&quot;
+      ],
+      &quot;private_key&quot;: &quot;&lt;private_key&gt;&quot;,
+      &quot;peer_public_key&quot;: &quot;&lt;peer_public_key&gt;&quot;,
+      &quot;pre_shared_key&quot;: &quot;&lt;pre_shared_key&gt;&quot;,
+      &quot;reserved&quot;: [0, 0, 0],
+      &quot;mtu&quot;: 1408
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;endpoints&quot;: [
+    {
+      &quot;type&quot;: &quot;wireguard&quot;,
+      &quot;tag&quot;: &quot;wg-ep&quot;,
+      &quot;system&quot;: true,
+      &quot;name&quot;: &quot;wg0&quot;,
+      &quot;mtu&quot;: 1408,
+      &quot;address&quot;: [
+        &quot;10.0.0.2/32&quot;
+      ],
+      &quot;private_key&quot;: &quot;&lt;private_key&gt;&quot;,
+      &quot;listen_port&quot;: 10000,
+      &quot;peers&quot;: [
+        {
+          &quot;address&quot;: &quot;127.0.0.1&quot;,
+          &quot;port&quot;: 10001,
+          &quot;public_key&quot;: &quot;&lt;peer_public_key&gt;&quot;,
+          &quot;pre_shared_key&quot;: &quot;&lt;pre_shared_key&gt;&quot;,
+          &quot;allowed_ips&quot;: [
+            &quot;0.0.0.0/0&quot;
+          ],
+          &quot;persistent_keepalive_interval&quot;: 30,
+          &quot;reserved&quot;: [0, 0, 0]
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="1100">1.10.0</h2>
+<h3 id="tun-address-fields-are-merged">TUN ଠିକଣା ଫିଲ୍ଡଗୁଡ଼ିକ ମିଶ୍ରିତ ହୋଇଛି</h3>
+<p><code>inet4_address</code> ଓ <code>inet6_address</code> କୁ <code>address</code> ରେ ମିଶ୍ରିତ କରାଯାଇଛି,
+<code>inet4_route_address</code> ଓ <code>inet6_route_address</code> କୁ <code>route_address</code> ରେ ମିଶ୍ରିତ କରାଯାଇଛି,
+<code>inet4_route_exclude_address</code> ଓ <code>inet6_route_exclude_address</code> କୁ <code>route_exclude_address</code> ରେ ମିଶ୍ରିତ କରାଯାଇଛି।</p>
+<aside data-type="info" data-title="ସନ୍ଦର୍ଭ">
+<p><a href="/or/docs/configuration/inbound/tun/">TUN</a></p>
+</aside>
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;inet4_address&quot;: &quot;172.19.0.1/30&quot;,
+      &quot;inet6_address&quot;: &quot;fdfe:dcba:9876::1/126&quot;,
+      &quot;inet4_route_address&quot;: [
+        &quot;0.0.0.0/1&quot;,
+        &quot;128.0.0.0/1&quot;
+      ],
+      &quot;inet6_route_address&quot;: [
+        &quot;::/1&quot;,
+        &quot;8000::/1&quot;
+      ],
+      &quot;inet4_route_exclude_address&quot;: [
+        &quot;192.168.0.0/16&quot;
+      ],
+      &quot;inet6_route_exclude_address&quot;: [
+        &quot;fc00::/7&quot;
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;inbounds&quot;: [
+    {
+      &quot;type&quot;: &quot;tun&quot;,
+      &quot;address&quot;: [
+        &quot;172.19.0.1/30&quot;,
+        &quot;fdfe:dcba:9876::1/126&quot;
+      ],
+      &quot;route_address&quot;: [
+        &quot;0.0.0.0/1&quot;,
+        &quot;128.0.0.0/1&quot;,
+        &quot;::/1&quot;,
+        &quot;8000::/1&quot;
+      ],
+      &quot;route_exclude_address&quot;: [
+        &quot;192.168.0.0/16&quot;,
+        &quot;fc00::/7&quot;
+      ]
+    }
+  ]
+}
+</code></pre>
+</section>
+</section>
+<h2 id="195">1.9.5</h2>
+<h3 id="bundle-identifier-updates-in-apple-platform-clients">Apple ପ୍ଲାଟଫର୍ମ କ୍ଲାଏଣ୍ଟରେ Bundle Identifier ଅପ୍‌ଡେଟ୍</h3>
+<p>ଆମର ପୁରୁଣା Apple ଡେଭଲପର୍ ଆକାଉଣ୍ଟରେ ସମସ୍ୟା ହେତୁ,
+sing-box ଆପ୍‌ଗୁଡ଼ିକୁ ପୁନଃ ତାଲିକାଭୁକ୍ତ କରିବା ପାଇଁ ଆମେ କେବଳ Bundle Identifier ପରିବର୍ତ୍ତନ କରିପାରିବୁ,
+ଯାହାର ଅର୍ଥ ଡାଟା ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଆସିବ ନାହିଁ।</p>
+<p>iOS ପାଇଁ, ଆପଣଙ୍କୁ ନିଜେ ଆପଣଙ୍କ ପୁରୁଣା ଡାଟା ବ୍ୟାକଅପ୍ କରିବାକୁ ପଡ଼ିବ (ଯଦି ଆପଣଙ୍କର ଏପର୍ଯ୍ୟନ୍ତ ଏହାକୁ ପ୍ରବେଶ ଅଛି);<br />
+tvOS ପାଇଁ, ଆପଣଙ୍କୁ ଆପଣଙ୍କ iPhone କିମ୍ବା iPad ରୁ ପ୍ରୋଫାଇଲ୍ ପୁନଃ ଆମଦାନୀ କରିବାକୁ କିମ୍ବା ମାନୁଆଲ୍ ଭାବରେ ତିଆରି କରିବାକୁ ପଡ଼ିବ;<br />
+macOS ପାଇଁ, ଆପଣ ନିମ୍ନଲିଖିତ କମାଣ୍ଡ ବ୍ୟବହାର କରି ଡାଟା ଫୋଲ୍ଡର୍ ମାଇଗ୍ରେଟ୍ କରିପାରିବେ:</p>
+<pre><code class="language-bash">cd ~/Library/Group\ Containers &amp;&amp; \ 
+  mv group.io.nekohasekai.sfa group.io.nekohasekai.sfavt
+</code></pre>
+<h2 id="190">1.9.0</h2>
+<h3 id="domain_suffix-behavior-update"><code>domain_suffix</code> ଆଚରଣ ଅପ୍‌ଡେଟ୍</h3>
+<p>sing-box 1.9.0 ପୂର୍ବରୁ, <code>domain_suffix</code> ଆକ୍ଷରିକ ପ୍ରତ୍ୟୟ ମ୍ୟାଚ୍ କରୁଥିଲା।</p>
+<p>sing-box 1.9.0 <code>domain_suffix</code> ର ଆଚରଣ ପରିବର୍ତ୍ତନ କରେ: ଯଦି ନିୟମ ମୂଲ୍ୟର ଆରମ୍ଭରେ <code>.</code> ଥାଏ,
+ତେବେ ଆଚରଣ ଅପରିବର୍ତ୍ତିତ ରହେ, ଅନ୍ୟଥା ଏହା <code>(domain|.+\.domain)</code> ମ୍ୟାଚ୍ କରେ।</p>
+<h3 id="process_path-format-update-on-windows">Windows ରେ <code>process_path</code> ଫର୍ମାଟ୍ ଅପ୍‌ଡେଟ୍</h3>
+<p>sing-box ର <code>process_path</code> ନିୟମ Clash ରୁ ଗୃହୀତ,
+ମୂଳ କୋଡ୍ ସ୍ଥାନୀୟ ସିଷ୍ଟମ୍‌ର ପଥ ଫର୍ମାଟ୍ (ଯେପରିକି <code>\Device\HarddiskVolume1\folder\program.exe</code>) ବ୍ୟବହାର କରେ,
+କିନ୍ତୁ ଡିଭାଇସ୍‌ରେ ଏକାଧିକ ଡିସ୍କ ଥିବାବେଳେ HarddiskVolume କ୍ରମିକ ସଂଖ୍ୟା ସ୍ଥିର ରହେ ନାହିଁ।</p>
+<p>sing-box 1.9.0 QueryFullProcessImageNameW କୁ ଏକ Win32 ପଥ (ଯେପରିକି <code>C:\folder\program.exe</code>) ଆଉଟପୁଟ୍ କରାଏ,
+ଯାହା Windows ରେ ବିଦ୍ୟମାନ <code>process_path</code> ବ୍ୟବହାର କ୍ଷେତ୍ରଗୁଡ଼ିକୁ ପ୍ରଭାବିତ କରିବ।</p>
+<h2 id="180">1.8.0</h2>
+<h3 id="migrate-cache-file-from-clash-api-to-independent-options">Clash API ରୁ କ୍ୟାଶ୍ ଫାଇଲ୍‌କୁ ସ୍ୱାଧୀନ ବିକଳ୍ପକୁ ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ</h3>
+<aside data-type="info" data-title="ସନ୍ଦର୍ଭ">
+<p><a href="/or/docs/configuration/experimental/clash-api/">Clash API</a> / 
+<a href="/or/docs/configuration/experimental/cache-file/">କ୍ୟାଶ୍ ଫାଇଲ୍</a></p>
+</aside>
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;experimental&quot;: {
+    &quot;clash_api&quot;: {
+      &quot;cache_file&quot;: &quot;cache.db&quot;, // ଡିଫଲ୍ଟ ମୂଲ୍ୟ
+      &quot;cahce_id&quot;: &quot;my_profile2&quot;,
+      &quot;store_mode&quot;: true,
+      &quot;store_selected&quot;: true,
+      &quot;store_fakeip&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;experimental&quot;  : {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;path&quot;: &quot;cache.db&quot;, // ଡିଫଲ୍ଟ ମୂଲ୍ୟ
+      &quot;cache_id&quot;: &quot;my_profile2&quot;,
+      &quot;store_fakeip&quot;: true
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-geoip-to-rule-sets">GeoIP କୁ ନିୟମ ସେଟ୍‌କୁ ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ</h3>
+<aside data-type="info" data-title="ସନ୍ଦର୍ଭ">
+<p><a href="/or/docs/configuration/route/geoip/">GeoIP</a> / 
+<a href="/or/docs/configuration/route/">ରୁଟ୍</a> / 
+<a href="/or/docs/configuration/route/rule/">ରୁଟ୍ ନିୟମ</a> / 
+<a href="/or/docs/configuration/dns/rule/">DNS ନିୟମ</a> / 
+<a href="/or/docs/configuration/rule-set/">ନିୟମ ସେଟ୍</a></p>
+</aside>
+<aside data-type="idea" data-title="">
+<p><code>sing-box geoip</code> କମାଣ୍ଡଗୁଡ଼ିକ ଆପଣଙ୍କୁ କଷ୍ଟମ୍ GeoIP କୁ ନିୟମ ସେଟ୍‌ରେ ରୂପାନ୍ତର କରିବାରେ ସାହାଯ୍ୟ କରିପାରିବ।</p>
+</aside>
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;geoip&quot;: &quot;private&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;geoip&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;source_geoip&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ],
+    &quot;geoip&quot;: {
+      &quot;download_detour&quot;: &quot;proxy&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;ip_is_private&quot;: true,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;rule_set&quot;: &quot;geoip-cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;rule_set&quot;: &quot;geoip-us&quot;,
+        &quot;rule_set_ipcidr_match_source&quot;: true,
+        &quot;outbound&quot;: &quot;block&quot;
+      }
+    ],
+    &quot;rule_set&quot;: [
+      {
+        &quot;tag&quot;: &quot;geoip-cn&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      },
+      {
+        &quot;tag&quot;: &quot;geoip-us&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-us.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      }
+    ]
+  },
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true // ନିୟମ ସେଟ୍‌ର କ୍ୟାଶ୍ ସେଭ୍ କରିବା ପାଇଁ ଆବଶ୍ୟକ
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+<h3 id="migrate-geosite-to-rule-sets">Geosite କୁ ନିୟମ ସେଟ୍‌କୁ ମାଇଗ୍ରେଟ୍ କରନ୍ତୁ</h3>
+<aside data-type="info" data-title="ସନ୍ଦର୍ଭ">
+<p><a href="/or/docs/configuration/route/geosite/">Geosite</a> / 
+<a href="/or/docs/configuration/route/">ରୁଟ୍</a> / 
+<a href="/or/docs/configuration/route/rule/">ରୁଟ୍ ନିୟମ</a> / 
+<a href="/or/docs/configuration/dns/rule/">DNS ନିୟମ</a> / 
+<a href="/or/docs/configuration/rule-set/">ନିୟମ ସେଟ୍</a></p>
+</aside>
+<aside data-type="idea" data-title="">
+<p><code>sing-box geosite</code> କମାଣ୍ଡଗୁଡ଼ିକ ଆପଣଙ୍କୁ କଷ୍ଟମ୍ Geosite କୁ ନିୟମ ସେଟ୍‌ରେ ରୂପାନ୍ତର କରିବାରେ ସାହାଯ୍ୟ କରିପାରିବ।</p>
+</aside>
+<section>
+<section data-tab="ଅପ୍ରଚଳିତ">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;geosite&quot;: &quot;cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;geosite&quot;: {
+      &quot;download_detour&quot;: &quot;proxy&quot;
+    }
+  }
+}
+</code></pre>
+</section>
+<section data-tab="ନୂତନ">
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;rule_set&quot;: &quot;geosite-cn&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ],
+    &quot;rule_set&quot;: [
+      {
+        &quot;tag&quot;: &quot;geosite-cn&quot;,
+        &quot;type&quot;: &quot;remote&quot;,
+        &quot;format&quot;: &quot;binary&quot;,
+        &quot;url&quot;: &quot;https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs&quot;,
+        &quot;download_detour&quot;: &quot;proxy&quot;
+      }
+    ]
+  },
+  &quot;experimental&quot;: {
+    &quot;cache_file&quot;: {
+      &quot;enabled&quot;: true // ନିୟମ ସେଟ୍‌ର କ୍ୟାଶ୍ ସେଭ୍ କରିବା ପାଇଁ ଆବଶ୍ୟକ
+    }
+  }
+}
+</code></pre>
+</section>
+</section>
+14:["$","$L23",null,{"lang":"or","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"ମାଇଗ୍ରେସନ୍","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"ମାଇଗ୍ରେସନ୍ · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/or/docs/migration/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

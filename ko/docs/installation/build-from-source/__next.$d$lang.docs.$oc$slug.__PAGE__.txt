@@ -1,0 +1,161 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T23c7,<h2 id="요구-사항">요구 사항</h2>
+<h3 id="sing-box-115">sing-box 1.15</h3>
+<ul>
+<li>Go 1.26.11 - ~</li>
+</ul>
+<h3 id="sing-box-114">sing-box 1.14</h3>
+<ul>
+<li>Go 1.26.0 - ~</li>
+</ul>
+<h3 id="sing-box-111">sing-box 1.11</h3>
+<ul>
+<li>Go 1.23.1 - ~</li>
+</ul>
+<h3 id="sing-box-110">sing-box 1.10</h3>
+<ul>
+<li>Go 1.20.0 - ~</li>
+</ul>
+<h3 id="sing-box-19">sing-box 1.9</h3>
+<ul>
+<li>Go 1.18.5 - 1.22.x</li>
+<li><code>with_quic</code> 또는 <code>with_utls</code> 태그를 활성화한 경우 Go 1.20.0 - 1.22.x</li>
+</ul>
+<h2 id="간단한-빌드">간단한 빌드</h2>
+<pre><code class="language-bash">make
+</code></pre>
+<p>또는 빌드한 바이너리를 <code>$GOBIN</code>에 설치합니다:</p>
+<pre><code class="language-bash">make install
+</code></pre>
+<h2 id="사용자-정의-빌드">사용자 정의 빌드</h2>
+<pre><code class="language-bash">TAGS=&quot;tag_a tag_b&quot; make
+</code></pre>
+<p>또는</p>
+<pre><code class="language-bash">go build -tags &quot;tag_a tag_b&quot; ./cmd/sing-box
+</code></pre>
+<h2 id="빌드-태그">빌드 태그</h2>
+<table>
+<thead>
+<tr><th>빌드 태그</th><th>기본 활성화</th><th>설명</th></tr>
+</thead>
+<tbody>
+<tr><td><code>with_quic</code></td><td>✅</td><td>QUIC 지원을 포함하여 빌드합니다. <a href="/ko/docs/configuration/dns/server/">QUIC 및 HTTP3 DNS 전송</a>, <a href="/ko/docs/configuration/inbound/naive/">Naive 인바운드</a>, <a href="/ko/docs/configuration/inbound/hysteria/">Hysteria 인바운드</a>, <a href="/ko/docs/configuration/outbound/hysteria/">Hysteria 아웃바운드</a> 및 <a href="/ko/docs/configuration/shared/v2ray-transport/#quic">V2Ray 전송#QUIC</a>을 참조하세요.</td></tr>
+<tr><td><code>with_grpc</code></td><td>❌</td><td>표준 gRPC 지원을 포함하여 빌드합니다. <a href="/ko/docs/configuration/shared/v2ray-transport/#grpc">V2Ray 전송#gRPC</a>를 참조하세요.</td></tr>
+<tr><td><code>with_dhcp</code></td><td>✅</td><td>DHCP 지원을 포함하여 빌드합니다. <a href="/ko/docs/configuration/dns/server/">DHCP DNS 전송</a>을 참조하세요.</td></tr>
+<tr><td><code>with_wireguard</code></td><td>✅</td><td>WireGuard 지원을 포함하여 빌드합니다. <a href="/ko/docs/configuration/outbound/wireguard/">WireGuard 아웃바운드</a>를 참조하세요.</td></tr>
+<tr><td><code>with_ikev2</code></td><td>✅</td><td>IKEv2 지원을 포함하여 빌드합니다. <a href="/ko/docs/configuration/endpoint/ikev2-client/">IKEv2 클라이언트 엔드포인트</a>, <a href="/ko/docs/configuration/endpoint/ikev2-server/">IKEv2 서버 엔드포인트</a> 및 <a href="/ko/docs/configuration/dns/server/ikev2/">IKEv2 DNS 서버</a>를 참조하세요.</td></tr>
+<tr><td><code>with_utls</code></td><td>✅</td><td>TLS 아웃바운드용 <a href="https://github.com/refraction-networking/utls">uTLS</a> 지원을 포함하여 빌드합니다. <a href="/ko/docs/configuration/shared/tls/#utls">TLS</a>를 참조하세요.</td></tr>
+<tr><td><code>with_acme</code></td><td>✅</td><td>ACME TLS 인증서 발급 지원을 포함하여 빌드합니다. <a href="/ko/docs/configuration/shared/tls/">TLS</a>를 참조하세요.</td></tr>
+<tr><td><code>with_clash_api</code></td><td>✅</td><td>Clash API 지원을 포함하여 빌드합니다. <a href="/ko/docs/configuration/experimental/clash-api/">Clash API</a>를 참조하세요.</td></tr>
+<tr><td><code>with_v2ray_api</code></td><td>❌</td><td>V2Ray API 지원을 포함하여 빌드합니다. <a href="/ko/docs/configuration/experimental/v2ray-api/">V2Ray API</a>를 참조하세요.</td></tr>
+<tr><td><code>with_gvisor</code></td><td>❌</td><td>gVisor 지원을 포함하여 빌드합니다. 지원 중단된 <code>gvisor</code> / <code>mixed</code> <a href="/ko/docs/configuration/inbound/tun/#stack">Tun 스택</a>에 필요합니다.</td></tr>
+<tr><td><code>with_embedded_tor</code> (CGO 필요)</td><td>❌</td><td>내장 Tor 지원을 포함하여 빌드합니다. <a href="/ko/docs/configuration/outbound/tor/">Tor 아웃바운드</a>를 참조하세요.</td></tr>
+<tr><td><code>with_tailscale</code></td><td>✅</td><td>Tailscale 지원을 포함하여 빌드합니다. <a href="/ko/docs/configuration/endpoint/tailscale/">Tailscale 엔드포인트</a>를 참조하세요.</td></tr>
+<tr><td><code>with_naive_outbound</code></td><td>✅</td><td>NaiveProxy 아웃바운드 지원을 포함하여 빌드합니다. <a href="/ko/docs/configuration/outbound/naive/">NaiveProxy 아웃바운드</a>를 참조하세요.</td></tr>
+<tr><td><code>with_cloudflared</code></td><td>✅</td><td>Cloudflare Tunnel 인바운드 지원을 포함하여 빌드합니다. <a href="/ko/docs/configuration/inbound/cloudflared/">Cloudflared 인바운드</a>를 참조하세요.</td></tr>
+<tr><td><code>badlinkname</code></td><td>✅</td><td><code>go:linkname</code>을 통한 표준 라이브러리 내부 함수 접근을 활성화합니다.</td></tr>
+<tr><td><code>tfogo_checklinkname0</code></td><td>✅</td><td>빌드에서 <code>-checklinkname=0</code> 링커 플래그를 사용함을 나타냅니다. <code>badlinkname</code>과 함께 사용해야 합니다.</td></tr>
+</tbody>
+</table>
+<p>추가하려는 항목을 정확히 이해하지 않는 한 기본 빌드 태그 목록을 변경하지 않는 것이 좋습니다.</p>
+<h2 id="링커-플래그">링커 플래그</h2>
+<p>공식 빌드에 필요한 링커 플래그는 <code>release/LDFLAGS</code>에서 관리됩니다. 다운스트림 빌드는 이 파일을 수정하지 않고 그대로 사용해야 합니다.</p>
+<table>
+<thead>
+<tr><th>플래그</th><th>설명</th></tr>
+</thead>
+<tbody>
+<tr><td><code>-checklinkname=0</code></td><td><code>badlinkname</code> 빌드 태그와 함께 사용해야 합니다.</td></tr>
+</tbody>
+</table>
+<h2 id="다운스트림-패키저용">다운스트림 패키저용</h2>
+<p>기본 빌드 태그 목록과 링커 플래그는 다운스트림 패키저가 직접 참조할 수 있도록 저장소에 파일로 제공됩니다:</p>
+<table>
+<thead>
+<tr><th>파일</th><th>설명</th></tr>
+</thead>
+<tbody>
+<tr><td><code>release/DEFAULT_BUILD_TAGS</code></td><td>Linux(일반적인 아키텍처), Darwin 및 Android의 기본값.</td></tr>
+<tr><td><code>release/DEFAULT_BUILD_TAGS_WINDOWS</code></td><td>Windows의 기본값(<code>with_purego</code> 포함).</td></tr>
+<tr><td><code>release/DEFAULT_BUILD_TAGS_OTHERS</code></td><td>기타 플랫폼의 기본값(<code>with_naive_outbound</code> 미포함).</td></tr>
+<tr><td><code>release/LDFLAGS</code></td><td>필수 링커 플래그(위 참조).</td></tr>
+</tbody>
+</table>
+<h2 id="with_naive_outbound">with_naive_outbound</h2>
+<p>NaiveProxy 아웃바운드는 대상 플랫폼에 따라 특별한 빌드 구성이 필요합니다.</p>
+<h3 id="지원-플랫폼">지원 플랫폼</h3>
+<table>
+<thead>
+<tr><th>플랫폼</th><th>아키텍처</th><th>모드</th><th>요구 사항</th></tr>
+</thead>
+<tbody>
+<tr><td>Linux</td><td>amd64, arm64</td><td>purego</td><td>없음(공식 릴리스에 라이브러리 포함)</td></tr>
+<tr><td>Linux</td><td>386, amd64, arm, arm64, mipsle, mips64le, riscv64, loong64</td><td>CGO</td><td>Chromium 툴체인, 런타임에 glibc &gt;= 2.31(loong64: &gt;= 2.36)</td></tr>
+<tr><td>Linux (musl)</td><td>386, amd64, arm, arm64, mipsle, riscv64, loong64</td><td>CGO</td><td>Chromium 툴체인</td></tr>
+<tr><td>Windows</td><td>amd64, arm64</td><td>purego</td><td>없음(공식 릴리스에 라이브러리 포함)</td></tr>
+<tr><td>Apple 플랫폼</td><td>*</td><td>CGO</td><td>Xcode</td></tr>
+<tr><td>Android</td><td>*</td><td>CGO</td><td>Android NDK</td></tr>
+</tbody>
+</table>
+<h3 id="windows">Windows</h3>
+<p><code>with_purego</code> 태그를 사용합니다.</p>
+<p>공식 릴리스에는 <code>libcronet.dll</code>이 아카이브에 포함되어 있습니다. 직접 빌드한 바이너리의 경우 <a href="https://github.com/sagernet/cronet-go/releases">cronet-go 릴리스</a>에서 다운로드하여 <code>sing-box.exe</code>와 같은 디렉터리 또는 <code>PATH</code>에 포함된 디렉터리에 배치하세요.</p>
+<h3 id="linux-purego-amd64arm64-전용">Linux (purego, amd64/arm64 전용)</h3>
+<p><code>with_purego</code> 태그를 사용합니다.</p>
+<p>공식 릴리스에는 <code>libcronet.so</code>가 아카이브에 포함되어 있습니다. 직접 빌드한 바이너리의 경우 <a href="https://github.com/sagernet/cronet-go/releases">cronet-go 릴리스</a>에서 다운로드하여 sing-box 바이너리와 같은 디렉터리 또는 시스템 라이브러리 경로에 배치하세요.</p>
+<h3 id="linux-cgo">Linux (CGO)</h3>
+<p><a href="https://github.com/sagernet/cronet-go#linux-build-instructions">cronet-go</a>를 참조하세요.</p>
+<ul>
+<li><strong>glibc 빌드</strong>: 런타임에 glibc &gt;= 2.31이 필요합니다</li>
+<li><strong>musl 빌드</strong>: <code>with_musl</code> 태그를 사용합니다. 정적으로 링크되며 런타임 요구 사항이 없습니다</li>
+</ul>
+<h3 id="apple-플랫폼--android">Apple 플랫폼 / Android</h3>
+<p><a href="https://github.com/sagernet/cronet-go">cronet-go</a>를 참조하세요.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ko","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"소스에서 빌드","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"installation/build-from-source","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ko","slug":["installation","build-from-source"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ko","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"소스에서 빌드 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ko/docs/installation/build-from-source/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,176 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1bc7,<aside data-type="info" data-title="sing-box 1.14.0 sürümündeki değişiklikler">
+<ul>
+<li>➕ <a href="#default_http_client">default_http_client</a></li>
+<li>➕ <a href="#find_neighbor">find_neighbor</a></li>
+<li>➕ <a href="#dhcp_lease_files">dhcp_lease_files</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 sürümündeki değişiklikler">
+<ul>
+<li>➕ <a href="#default_domain_resolver">default_domain_resolver</a></li>
+<li>🗑️ <a href="/tr/docs/configuration/route/geoip/">geoip</a></li>
+<li>🗑️ <a href="/tr/docs/configuration/route/geosite/">geosite</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0 sürümündeki değişiklikler">
+<ul>
+<li>➕ <a href="#default_network_strategy">default_network_strategy</a></li>
+<li>➕ <a href="#default_network_type">default_network_type</a></li>
+<li>➕ <a href="#default_fallback_network_type">default_fallback_network_type</a></li>
+<li>➕ <a href="#default_fallback_delay">default_fallback_delay</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0 sürümündeki değişiklikler">
+<ul>
+<li>➕ <a href="#rule_set">rule_set</a></li>
+<li>⏳ <a href="/tr/docs/configuration/route/geoip/">geoip</a></li>
+<li>⏳ <a href="/tr/docs/configuration/route/geosite/">geosite</a></li>
+</ul>
+</aside>
+<h3 id="structure">Yapı</h3>
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [],
+    &quot;rule_set&quot;: [],
+    &quot;final&quot;: &quot;&quot;,
+    &quot;auto_detect_interface&quot;: false,
+    &quot;override_android_vpn&quot;: false,
+    &quot;default_interface&quot;: &quot;&quot;,
+    &quot;default_mark&quot;: 0,
+    &quot;find_process&quot;: false,
+    &quot;find_neighbor&quot;: false,
+    &quot;dhcp_lease_files&quot;: [],
+    &quot;default_http_client&quot;: &quot;&quot;,
+    &quot;default_domain_resolver&quot;: &quot;&quot;, // veya {}
+    &quot;default_network_strategy&quot;: &quot;&quot;,
+    &quot;default_network_type&quot;: [],
+    &quot;default_fallback_network_type&quot;: [],
+    &quot;default_fallback_delay&quot;: &quot;&quot;,
+    
+    // Kaldırıldı
+
+    &quot;geoip&quot;: {},
+    &quot;geosite&quot;: {}
+  }
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>İçerik yalnızca tek bir öğeden oluşuyorsa JSON dizisi <code>[]</code> sözdizimini atlayabilirsiniz.</p>
+</aside>
+<h3 id="fields">Alanlar</h3>
+<h4 id="rules">rules</h4>
+<p><a href="/tr/docs/configuration/route/rule/">Yönlendirme Kuralı</a> listesi.</p>
+<h4 id="rule_set">rule_set</h4>
+<p><a href="/tr/docs/configuration/rule-set/">Kural seti</a> listesi.</p>
+<h4 id="final">final</h4>
+<p>Varsayılan giden bağlantı etiketi. Boş bırakılırsa ilk giden bağlantı kullanılır.</p>
+<h4 id="auto_detect_interface">auto_detect_interface</h4>
+<aside data-type="info" data-title="">
+<p>Yalnızca Linux, Windows ve macOS’te desteklenir.</p>
+</aside>
+<p>tun altında yönlendirme döngülerini önlemek için giden bağlantıları varsayılan olarak varsayılan ağ arabirimine (NIC) bağlar.</p>
+<p><code>outbound.bind_interface</code> ayarlanırsa etkisi olmaz.</p>
+<h4 id="override_android_vpn">override_android_vpn</h4>
+<aside data-type="info" data-title="">
+<p>Yalnızca Android’de desteklenir.</p>
+</aside>
+<p><code>auto_detect_interface</code> etkinleştirildiğinde Android VPN’i üst akış ağ arabirimi (NIC) olarak kabul eder.</p>
+<h4 id="default_interface">default_interface</h4>
+<aside data-type="info" data-title="">
+<p>Yalnızca Linux, Windows ve macOS’te desteklenir.</p>
+</aside>
+<p>tun altında yönlendirme döngülerini önlemek için giden bağlantıları varsayılan olarak belirtilen ağ arabirimine (NIC) bağlar.</p>
+<p><code>auto_detect_interface</code> ayarlanırsa etkisi olmaz.</p>
+<h4 id="default_mark">default_mark</h4>
+<aside data-type="info" data-title="">
+<p>Yalnızca Linux’ta desteklenir.</p>
+</aside>
+<p>Varsayılan olarak yönlendirme işaretini ayarlar.</p>
+<p><code>outbound.routing_mark</code> ayarlanırsa etkisi olmaz.</p>
+<h4 id="find_process">find_process</h4>
+<aside data-type="info" data-title="">
+<p>Yalnızca Linux, Windows ve macOS’te desteklenir.</p>
+</aside>
+<p>Günlük kaydı için işlem yolu aramasını etkinleştirir.</p>
+<p><code>process_name</code>, <code>process_path</code> veya <code>process_path_regex</code> kuralları bulunduğunda işlem yolu araması otomatik olarak etkinleştirilir.</p>
+<h4 id="find_neighbor">find_neighbor</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 sürümünden itibaren"></aside>
+<aside data-type="info" data-title="">
+<p>Yalnızca Linux ve macOS’te desteklenir.</p>
+</aside>
+<p><code>source_mac_address</code> veya <code>source_hostname</code> kuralları bulunmadığında günlük kaydı için komşu çözümlemesini etkinleştirir.</p>
+<p>Kurulum için <a href="/tr/docs/configuration/shared/neighbor/">Komşu Çözümlemesi</a> bölümüne bakın.</p>
+<h4 id="dhcp_lease_files">dhcp_lease_files</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 sürümünden itibaren"></aside>
+<aside data-type="info" data-title="">
+<p>Yalnızca Linux ve macOS’te desteklenir.</p>
+</aside>
+<p>Ana bilgisayar adı ve MAC adresi çözümlemesi için özel DHCP kira dosyası yolları.</p>
+<p>Boş bırakılırsa yaygın DHCP sunucularından (dnsmasq, odhcpd, ISC dhcpd, Kea) otomatik olarak algılanır.</p>
+<h4 id="default_http_client">default_http_client</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 sürümünden itibaren"></aside>
+<p>Uzak kural setleri tarafından kullanılan varsayılan <a href="/tr/docs/configuration/shared/http-client/">HTTP İstemcisi</a> etiketi.</p>
+<p>Boş bırakılırsa ve <code>http_clients</code> tanımlanmışsa ilk HTTP istemcisi kullanılır.</p>
+<h4 id="default_domain_resolver">default_domain_resolver</h4>
+<p>Ayrıntılar için <a href="/tr/docs/configuration/shared/dial/#domain_resolver">Dial alanları</a> bölümüne bakın.</p>
+<p><code>outbound.domain_resolver</code> tarafından geçersiz kılınabilir.</p>
+<h4 id="default_network_strategy">default_network_strategy</h4>
+<p>Ayrıntılar için <a href="/tr/docs/configuration/shared/dial/#network_strategy">Dial alanları</a> bölümüne bakın.</p>
+<p><code>outbound.bind_interface</code>, <code>outbound.inet4_bind_address</code> veya <code>outbound.inet6_bind_address</code> ayarlanırsa etkisi olmaz.</p>
+<p><code>outbound.network_strategy</code> tarafından geçersiz kılınabilir.</p>
+<p><code>default_interface</code> ile çakışır.</p>
+<h4 id="default_network_type">default_network_type</h4>
+<p>Ayrıntılar için <a href="/tr/docs/configuration/shared/dial/#network_type">Dial alanları</a> bölümüne bakın.</p>
+<h4 id="default_fallback_network_type">default_fallback_network_type</h4>
+<p>Ayrıntılar için <a href="/tr/docs/configuration/shared/dial/#fallback_network_type">Dial alanları</a> bölümüne bakın.</p>
+<h4 id="default_fallback_delay">default_fallback_delay</h4>
+<p>Ayrıntılar için <a href="/tr/docs/configuration/shared/dial/#fallback_delay">Dial alanları</a> bölümüne bakın.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"tr","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Yönlendirme","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/route","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"tr","slug":["configuration","route"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"tr","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"tr","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Yönlendirme · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/tr/docs/configuration/route/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

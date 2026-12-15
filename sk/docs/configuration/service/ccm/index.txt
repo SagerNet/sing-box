@@ -1,0 +1,131 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/service/ccm","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"sk","slug":["configuration","service","ccm"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"sk","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","sk","docs","configuration","service","ccm",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"sk","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T1112,<aside data-type="error" data-title="Odstránené v sing-box 1.14.10">
+<p>Služba CCM bola odstránená v sing-box 1.14.10. Toto použitie nemá žiadnu hodnotu; namiesto neho použite ADE. Služba už dlhší čas nedokáže správne fungovať a prináša riziká.</p>
+</aside>
+<p>Služba CCM (Claude Code Multiplexer) je multiplexovacia služba, ktorá umožňuje vzdialene pristupovať k lokálnemu predplatnému Claude Code pomocou vlastných tokenov.</p>
+<p>Zabezpečuje OAuth overovanie voči rozhraniu Claude API na lokálnom počítači, zatiaľ čo vzdialenej inštancii Claude Code umožňuje overovať sa pomocou Auth tokenov cez premennú prostredia <code>ANTHROPIC_AUTH_TOKEN</code>.</p>
+<h3 id="structure">Štruktúra</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;ccm&quot;,
+
+  ... // Polia počúvania
+
+  &quot;credential_path&quot;: &quot;&quot;,
+  &quot;usages_path&quot;: &quot;&quot;,
+  &quot;users&quot;: [],
+  &quot;headers&quot;: {},
+  &quot;detour&quot;: &quot;&quot;,
+  &quot;tls&quot;: {}
+}
+</code></pre>
+<h3 id="listen-fields">Polia počúvania</h3>
+<p>Podrobnosti pozrite v <a href="/sk/docs/configuration/shared/listen/">Poliach počúvania</a>.</p>
+<h3 id="fields">Polia</h3>
+<h4 id="credential_path">credential_path</h4>
+<p>Cesta k súboru s prihlasovacími údajmi OAuth pre Claude Code.</p>
+<p>Ak nie je zadaná, použije sa predvolená cesta:</p>
+<ul>
+<li><code>$CLAUDE_CONFIG_DIR/.credentials.json</code>, ak je nastavená premenná prostredia <code>CLAUDE_CONFIG_DIR</code></li>
+<li><code>~/.claude/.credentials.json</code> v ostatných prípadoch</li>
+</ul>
+<p>V macOS sa prihlasovacie údaje najprv čítajú zo systémovej kľúčenky a až ak nie sú dostupné, použije sa súbor.</p>
+<p>Obnovené tokeny sa automaticky zapisujú späť na to isté miesto.</p>
+<h4 id="usages_path">usages_path</h4>
+<p>Cesta k súboru na ukladanie agregovaných štatistík využitia API.</p>
+<p>Ak nie je zadaná, sledovanie využitia je vypnuté.</p>
+<p>Keď je zapnuté, služba sleduje a ukladá podrobné štatistiky vrátane:</p>
+<ul>
+<li>Počtov požiadaviek</li>
+<li>Spotreby tokenov (vstupné, výstupné, čítanie z vyrovnávacej pamäte, zápis do vyrovnávacej pamäte)</li>
+<li>Vypočítaných nákladov v USD na základe cenníka Claude API</li>
+</ul>
+<p>Štatistiky sú členené podľa modelu, kontextového okna (štandardné 200k vs. prémiové 1M) a voliteľne podľa používateľa, keď je zapnuté overovanie.</p>
+<p>Súbor so štatistikami sa automaticky ukladá každú minútu a pri ukončení služby.</p>
+<h4 id="users">users</h4>
+<p>Zoznam oprávnených používateľov na overovanie tokenom.</p>
+<p>Ak je prázdny, overovanie sa nevyžaduje.</p>
+<p>Formát objektu:</p>
+<pre><code class="language-json">{
+  &quot;name&quot;: &quot;&quot;,
+  &quot;token&quot;: &quot;&quot;
+}
+</code></pre>
+<p>Polia objektu:</p>
+<ul>
+<li><code>name</code>: Identifikátor používateľského mena na účely sledovania.</li>
+<li><code>token</code>: Bearer token na overovanie. Claude Code sa overuje nastavením premennej prostredia <code>ANTHROPIC_AUTH_TOKEN</code> na hodnotu tokenu.</li>
+</ul>
+<h4 id="headers">headers</h4>
+<p>Vlastné hlavičky HTTP odosielané do Claude API.</p>
+<p>Tieto hlavičky prepíšu všetky existujúce hlavičky s rovnakým názvom.</p>
+<h4 id="detour">detour</h4>
+<p>Značka odchádzajúceho spojenia na pripojenie ku Claude API.</p>
+<h4 id="tls">tls</h4>
+<p>Konfigurácia TLS, pozrite <a href="/sk/docs/configuration/shared/tls/#inbound">TLS</a>.</p>
+<h3 id="example">Príklad</h3>
+<h4 id="server">Server</h4>
+<pre><code class="language-json">{
+  &quot;services&quot;: [
+    {
+      &quot;type&quot;: &quot;ccm&quot;,
+      &quot;listen&quot;: &quot;0.0.0.0&quot;,
+      &quot;listen_port&quot;: 8080,
+      &quot;usages_path&quot;: &quot;./claude-usages.json&quot;,
+      &quot;users&quot;: [
+        {
+          &quot;name&quot;: &quot;alice&quot;,
+          &quot;token&quot;: &quot;ak-ccm-hello-world&quot;
+        },
+        {
+          &quot;name&quot;: &quot;bob&quot;,
+          &quot;token&quot;: &quot;ak-ccm-hello-bob&quot;
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+<h4 id="client">Klient</h4>
+<pre><code class="language-bash">export ANTHROPIC_BASE_URL=&quot;http://127.0.0.1:8080&quot;
+export ANTHROPIC_AUTH_TOKEN=&quot;ak-ccm-hello-world&quot;
+
+claude
+</code></pre>
+14:["$","$L23",null,{"lang":"sk","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"CCM","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"CCM · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/sk/docs/configuration/service/ccm/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

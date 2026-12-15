@@ -1,0 +1,164 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"deprecated","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"hr","slug":["deprecated"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"hr","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","hr","docs","deprecated",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"hr","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T27ce,<h2 id="1150">1.15.0</h2>
+<h4 id="tun-stack-option">Opcija <code>stack</code> za TUN</h4>
+<p>Opcija <code>stack</code> za TUN zastarjela je i bit će uklonjena u verziji sing-box 1.17.0.</p>
+<p>Od verzije 1.15.0 sing-tun koristi vlastiti TCP/IP stog sa značajnim poboljšanjima u odnosu na sve prethodne
+implementacije u vršnim performansama, energetskoj učinkovitosti i potrošnji memorije.
+Uklonite opciju <code>stack</code> kako biste ga koristili; pogledajte <a href="/hr/docs/migration/#migrate-tun-stack">Migracija</a>.</p>
+<p><a href="/hr/docs/installation/build-from-source/#build-tags">Oznaka izgradnje</a> <code>with_gvisor</code> više nije uključena po zadanim postavkama;
+konfiguriranje vrijednosti <code>gvisor</code> ili <code>mixed</code> bez nje pokreće upozorenje o zastarjelosti i prebacuje se na vlastiti TCP/IP stog biblioteke sing-tun.</p>
+<h4 id="numeric-fallback_delay-in-route-rule-actions">Numerički <code>fallback_delay</code> u radnjama pravila usmjeravanja</h4>
+<p>Numerički <code>fallback_delay</code> u radnjama pravila usmjeravanja zastario je;
+umjesto toga upotrijebite znakovni niz trajanja (kao što je <code>&quot;300ms&quot;</code>).</p>
+<p>Stari format bit će uklonjen u verziji sing-box 1.17.0.</p>
+<h2 id="11410">1.14.10</h2>
+<h4 id="usluge-ccm-i-ocm">Usluge CCM i OCM</h4>
+<p>Usluge CCM i OCM uklonjene su u verziji sing-box 1.14.10.</p>
+<p>Ova upotreba nema vrijednost; umjesto toga koristite ADE. Obje usluge već dugo ne mogu ispravno raditi i nose rizike.</p>
+<h2 id="1140">1.14.0</h2>
+<h4 id="legacy-download_detour-remote-rule-set-option">Naslijeđena opcija <code>download_detour</code> udaljenog skupa pravila</h4>
+<p>Naslijeđena opcija <code>download_detour</code> za udaljeni skup pravila zastarjela je;
+umjesto toga koristite <code>http_client</code>.</p>
+<p>Staro polje bit će uklonjeno u verziji sing-box 1.16.0.</p>
+<h4 id="implicit-default-http-client">Implicitni zadani HTTP klijent</h4>
+<p>Implicitni zadani HTTP klijent koji koristi zadanu odlaznu vezu za udaljene skupove pravila zastario je.
+Eksplicitno konfigurirajte <code>http_clients</code> i <code>route.default_http_client</code>.</p>
+<p>Staro ponašanje bit će uklonjeno u verziji sing-box 1.16.0.</p>
+<h4 id="inline-acme-options-in-tls">Umetnute ACME opcije u TLS-u</h4>
+<p>Umetnute ACME opcije (<code>tls.acme</code>) zastarjele su
+i mogu se zamijeniti ACME pružateljem certifikata;
+pogledajte <a href="/hr/docs/migration/#migrate-inline-acme-to-certificate-provider">Migracija</a>.</p>
+<p>Stara polja bit će uklonjena u verziji sing-box 1.16.0.</p>
+<h4 id="legacy-strategy-dns-rule-action-option">Naslijeđena opcija <code>strategy</code> u radnji DNS pravila</h4>
+<p>Naslijeđena opcija <code>strategy</code> u radnji DNS pravila zastarjela je.</p>
+<p>Stara polja bit će uklonjena u verziji sing-box 1.16.0.</p>
+<h4 id="legacy-rule_set_ip_cidr_accept_empty-dns-rule-item">Naslijeđena stavka DNS pravila <code>rule_set_ip_cidr_accept_empty</code></h4>
+<p>Naslijeđena stavka DNS pravila <code>rule_set_ip_cidr_accept_empty</code> zastarjela je;
+pogledajte <a href="/hr/docs/migration/#migrate-address-filter-fields-to-response-matching">Migracija</a>.</p>
+<p>Stara polja bit će uklonjena u verziji sing-box 1.16.0.</p>
+<h4 id="independent_cache-dns-option">DNS opcija <code>independent_cache</code></h4>
+<p>DNS opcija <code>independent_cache</code> zastarjela je;
+pogledajte <a href="/hr/docs/migration/#migrate-independent-dns-cache">Migracija</a>.</p>
+<p>Stara polja bit će uklonjena u verziji sing-box 1.16.0.</p>
+<h4 id="store_rdrc-cache-file-option">Opcija datoteke predmemorije <code>store_rdrc</code></h4>
+<p>Opcija datoteke predmemorije <code>store_rdrc</code> zastarjela je;
+pogledajte <a href="/hr/docs/migration/#migrate-store_rdrc">Migracija</a>.</p>
+<p>Stara polja bit će uklonjena u verziji sing-box 1.16.0.</p>
+<h4 id="legacy-address-filter-fields-in-dns-rules">Naslijeđena polja filtra adresa u DNS pravilima</h4>
+<p>Naslijeđena polja filtra adresa (<code>ip_cidr</code>, <code>ip_is_private</code> bez <code>match_response</code>)
+u DNS pravilima zastarjela su;
+pogledajte <a href="/hr/docs/migration/#migrate-address-filter-fields-to-response-matching">Migracija</a>.</p>
+<p>Staro ponašanje bit će uklonjeno u verziji sing-box 1.16.0.</p>
+<h2 id="1120">1.12.0</h2>
+<h4 id="legacy-dns-server-formats">Naslijeđeni formati DNS poslužitelja</h4>
+<p>DNS poslužitelji su refaktorirani;
+pogledajte <a href="/hr/docs/migration/#migrate-to-new-dns-server-formats">Migracija</a>.</p>
+<p>Stari formati uklonjeni su u verziji sing-box 1.14.0.</p>
+<h4 id="outbound-dns-rule-item">Stavka DNS pravila <code>outbound</code></h4>
+<p>Naslijeđena DNS pravila s poljem <code>outbound</code> zastarjela su
+i mogu se zamijeniti poljima za povezivanje;
+pogledajte <a href="/hr/docs/migration/#migrate-outbound-dns-rule-items-to-domain-resolver">Migracija</a>.</p>
+<h4 id="legacy-ech-fields">Naslijeđena polja za ECH</h4>
+<p>Podrška za ECH premještena je na standardnu biblioteku u verziji sing-box 1.12.0,
+koja ne dolazi s podrškom za PQ sheme potpisa,
+pa je <code>pq_signature_schemes_enabled</code> zastarjelo i više ne radi.</p>
+<p>Također, <code>dynamic_record_sizing_disabled</code> nema nikakve veze s ECH-om,
+dodano je pogreškom, zastarjelo je i više ne radi.</p>
+<p>Ta su polja uklonjena u verziji sing-box 1.13.0.</p>
+<h2 id="1110">1.11.0</h2>
+<h4 id="legacy-special-outbounds">Naslijeđene posebne odlazne veze</h4>
+<p>Naslijeđene posebne odlazne veze (<code>block</code> / <code>dns</code>) zastarjele su
+i mogu se zamijeniti radnjama pravila;
+pogledajte <a href="/hr/docs/migration/#migrate-legacy-special-outbounds-to-rule-actions">Migracija</a>.</p>
+<p>Stara polja uklonjena su u verziji sing-box 1.13.0.</p>
+<h4 id="legacy-inbound-fields">Naslijeđena polja dolaznih veza</h4>
+<p>Naslijeđena polja dolaznih veza (<code>inbound.&lt;sniff/domain_strategy/...&gt;</code>) zastarjela su
+i mogu se zamijeniti radnjama pravila;
+pogledajte <a href="/hr/docs/migration/#migrate-legacy-inbound-fields-to-rule-actions">Migracija</a>.</p>
+<p>Stara polja uklonjena su u verziji sing-box 1.13.0.</p>
+<h4 id="destination-override-fields-in-direct-outbound">Polja nadjačavanja odredišta u izravnoj odlaznoj vezi</h4>
+<p>Polja nadjačavanja odredišta (<code>override_address</code> / <code>override_port</code>) u izravnoj odlaznoj vezi zastarjela su
+i mogu se zamijeniti radnjama pravila;
+pogledajte <a href="/hr/docs/migration/#migrate-destination-override-fields-to-route-options">Migracija</a>.</p>
+<p>Stara polja uklonjena su u verziji sing-box 1.13.0.</p>
+<h4 id="wireguard-outbound">Odlazna veza WireGuard</h4>
+<p>Odlazna veza WireGuard zastarjela je i može se zamijeniti krajnjom točkom;
+pogledajte <a href="/hr/docs/migration/#migrate-wireguard-outbound-to-endpoint">Migracija</a>.</p>
+<p>Stara odlazna veza uklonjena je u verziji sing-box 1.13.0.</p>
+<h4 id="gso-option-in-tun">Opcija GSO u TUN-u</h4>
+<p>GSO nema prednosti u scenarijima transparentnog proxyja, zastario je i više ne radi u TUN-u.</p>
+<p>Stara polja uklonjena su u verziji sing-box 1.13.0.</p>
+<h2 id="1100">1.10.0</h2>
+<h4 id="tun-address-fields-are-merged">Polja adresa za TUN spojena su</h4>
+<p><code>inet4_address</code> i <code>inet6_address</code> spojeni su u <code>address</code>,
+<code>inet4_route_address</code> i <code>inet6_route_address</code> spojeni su u <code>route_address</code>,
+<code>inet4_route_exclude_address</code> i <code>inet6_route_exclude_address</code> spojeni su u <code>route_exclude_address</code>.</p>
+<p>Stara polja uklonjena su u verziji sing-box 1.12.0.</p>
+<h4 id="match-source-rule-items-are-renamed">Stavke pravila za podudaranje izvora preimenovane su</h4>
+<p>Stavke pravila usmjeravanja i DNS pravila <code>rule_set_ipcidr_match_source</code> preimenovane su u
+<code>rule_set_ip_cidr_match_source</code> i uklonjene u verziji sing-box 1.11.0.</p>
+<h4 id="drop-support-for-go118-and-go119">Ukinuta podrška za go1.18 i go1.19</h4>
+<p>Zbog poteškoća u održavanju, sing-box 1.10.0 za kompilaciju zahtijeva najmanje Go 1.20.</p>
+<h2 id="180">1.8.0</h2>
+<h4 id="cache-file-and-related-features-in-clash-api">Datoteka predmemorije i povezane značajke u Clash API-ju</h4>
+<p><code>cache_file</code> i povezane značajke u Clash API-ju premještene su u neovisne opcije <code>cache_file</code>;
+pogledajte <a href="/hr/docs/migration/#migrate-cache-file-from-clash-api-to-independent-options">Migracija</a>.</p>
+<h4 id="geoip">GeoIP</h4>
+<p>GeoIP je zastario i uklonjen je u verziji sing-box 1.12.0.</p>
+<p>Nacionalna baza podataka MaxMind GeoIP, kao baza za klasifikaciju IP adresa,
+nije u potpunosti prikladna za zaobilaženje prometa,
+a sve postojeće implementacije imaju veliku potrošnju memorije i teško se održavaju.</p>
+<p>sing-box 1.8.0 uvodi <a href="/hr/docs/configuration/rule-set/">skup pravila</a>, koji može u potpunosti zamijeniti GeoIP;
+pogledajte <a href="/hr/docs/migration/#migrate-geoip-to-rule-sets">Migracija</a>.</p>
+<h4 id="geosite">Geosite</h4>
+<p>Geosite je zastario i uklonjen je u verziji sing-box 1.12.0.</p>
+<p>Geosite, projekt <code>domain-list-community</code> koji je V2Ray održavao kao rano rješenje za zaobilaženje prometa,
+ima niz problema, uključujući nedostatak održavanja, netočna pravila i teško upravljanje.</p>
+<p>sing-box 1.8.0 uvodi <a href="/hr/docs/configuration/rule-set/">skup pravila</a>, koji može u potpunosti zamijeniti Geosite;
+pogledajte <a href="/hr/docs/migration/#migrate-geosite-to-rule-sets">Migracija</a>.</p>
+<h2 id="160">1.6.0</h2>
+<p>Sljedeće značajke bit će označene kao zastarjele u verziji 1.5.0 i potpuno uklonjene u verziji 1.6.0.</p>
+<h4 id="shadowsocksr">ShadowsocksR</h4>
+<p>Podrška za ShadowsocksR nikada nije bila omogućena po zadanim postavkama; budući da je najčešće korištena ploča za prodaju proxyja u
+ilegalnoj industriji prestala koristiti ovaj protokol, više nema smisla održavati ga.</p>
+<h4 id="proxy-protocol">Proxy Protocol</h4>
+<p>Proxy Protocol dodan je putem pull zahtjeva, ima problema, koristi se samo na pozadinskoj strani HTTP multipleksera poput nginxa,
+nametljiv je i besmislen za proxy svrhe.</p>
+14:["$","$L23",null,{"lang":"hr","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Popis zastarjelih značajki","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Popis zastarjelih značajki · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/hr/docs/deprecated/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

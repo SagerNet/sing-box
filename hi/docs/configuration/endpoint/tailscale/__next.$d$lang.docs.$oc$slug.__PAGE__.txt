@@ -1,0 +1,202 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T3886,<aside data-type="info" data-title="sing-box 1.15.0 में बदलाव">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0 में बदलाव">
+<ul>
+<li>➕ <a href="#listen_port">listen_port</a></li>
+<li>➕ <a href="#ssh_server">ssh_server</a></li>
+<li>➕ <a href="#taildrop_directory">taildrop_directory</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0 में बदलाव">
+<ul>
+<li>➕ <a href="#relay_server_port">relay_server_port</a></li>
+<li>➕ <a href="#relay_server_static_endpoints">relay_server_static_endpoints</a></li>
+<li>➕ <a href="#system_interface">system_interface</a></li>
+<li>➕ <a href="#system_interface_name">system_interface_name</a></li>
+<li>➕ <a href="#system_interface_mtu">system_interface_mtu</a></li>
+<li>➕ <a href="#advertise_tags">advertise_tags</a></li>
+</ul>
+</aside>
+<h3 id="structure">संरचना</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;tailscale&quot;,
+  &quot;tag&quot;: &quot;ts-ep&quot;,
+  &quot;state_directory&quot;: &quot;&quot;,
+  &quot;auth_key&quot;: &quot;&quot;,
+  &quot;control_url&quot;: &quot;&quot;,
+  &quot;ephemeral&quot;: false,
+  &quot;hostname&quot;: &quot;&quot;,
+  &quot;accept_routes&quot;: false,
+  &quot;exit_node&quot;: &quot;&quot;,
+  &quot;exit_node_allow_lan_access&quot;: false,
+  &quot;advertise_routes&quot;: [],
+  &quot;advertise_exit_node&quot;: false,
+  &quot;advertise_tags&quot;: [],
+  &quot;listen_port&quot;: 0,
+  &quot;relay_server_port&quot;: 0,
+  &quot;relay_server_static_endpoints&quot;: [],
+  &quot;system_interface&quot;: false,
+  &quot;system_interface_name&quot;: &quot;&quot;,
+  &quot;system_interface_mtu&quot;: 0,
+  &quot;udp_timeout&quot;: &quot;5m&quot;,
+  &quot;ssh_server&quot;: false, // या {}
+  &quot;taildrop_directory&quot;: &quot;&quot;,
+  &quot;on_demand&quot;: false,
+
+  ... // डायल फ़ील्ड
+}
+</code></pre>
+<h3 id="fields">फ़ील्ड</h3>
+<h4 id="state_directory">state_directory</h4>
+<p>वह डायरेक्टरी जहाँ Tailscale की स्थिति सहेजी जाती है।</p>
+<p>डिफ़ॉल्ट रूप से <code>tailscale</code> इस्तेमाल होता है।</p>
+<p>उदाहरण : <code>$HOME/.tailscale</code></p>
+<h4 id="auth_key">auth_key</h4>
+<aside data-type="info" data-title="">
+<p>पुष्टि करने वाली कुंजी ज़रूरी नहीं है। डिफ़ॉल्ट रूप से, sing-box लॉगिन URL को लॉग करेगा।</p>
+</aside>
+<p>नोड बनाने के लिए पुष्टि करने वाली कुंजी। अगर नोड पहले से बना हुआ है (पहले से सहेजी गई स्थिति से), तो यह फ़ील्ड
+इस्तेमाल नहीं होता।</p>
+<h4 id="control_url">control_url</h4>
+<p>कोऑर्डिनेशन सर्वर URL।</p>
+<p>डिफ़ॉल्ट रूप से <code>https://controlplane.tailscale.com</code> इस्तेमाल होता है।</p>
+<h4 id="ephemeral">ephemeral</h4>
+<p>बताता है कि इंस्टेंस को Ephemeral नोड (<a href="https://tailscale.com/s/ephemeral-nodes">https://tailscale.com/s/ephemeral-nodes</a>) के रूप में पंजीकृत होना चाहिए या नहीं।</p>
+<h4 id="hostname">hostname</h4>
+<p>नोड का होस्टनेम।</p>
+<p>डिफ़ॉल्ट रूप से सिस्टम होस्टनेम इस्तेमाल होता है।</p>
+<aside data-type="info" data-title="sing-box 1.14.0 से">
+<p>iOS, tvOS और Android पर, डिफ़ॉल्ट रूप से डिवाइस का नाम इस्तेमाल होता है।</p>
+</aside>
+<p>उदाहरण : <code>localhost</code></p>
+<h4 id="accept_routes">accept_routes</h4>
+<p>बताता है कि नोड को अन्य नोड द्वारा विज्ञापित रूट स्वीकार करने चाहिए या नहीं।</p>
+<h4 id="exit_node">exit_node</h4>
+<p>इस्तेमाल करने के लिए एग्ज़िट नोड का नाम या IP एड्रेस।</p>
+<h4 id="exit_node_allow_lan_access">exit_node_allow_lan_access</h4>
+<aside data-type="info" data-title="">
+<p>जब एग्ज़िट नोड के पास संबंधित विज्ञापित रूट न हो, तो <code>exit_node_allow_lan_access</code> सेट होने पर भी प्राइवेट ट्रैफ़िक को एग्ज़िट नोड पर रूट नहीं किया जा सकता।</p>
+</aside>
+<p>बताता है कि लोकली एक्सेसिबल सबनेट सीधे रूट किए जाने चाहिए या एग्ज़िट नोड के ज़रिए।</p>
+<h4 id="advertise_routes">advertise_routes</h4>
+<p>Tailscale नेटवर्क में मौजूदा नोड से पहुँचने योग्य के रूप में विज्ञापित किए जाने वाले CIDR प्रीफ़िक्स।</p>
+<p>उदाहरण : <code>[&quot;192.168.1.1/24&quot;]</code></p>
+<h4 id="advertise_exit_node">advertise_exit_node</h4>
+<p>बताता है कि नोड को स्वयं को एग्ज़िट नोड के रूप में विज्ञापित करना चाहिए या नहीं।</p>
+<h4 id="advertise_tags">advertise_tags</h4>
+<p>ACL लागू करने के उद्देश्य से इस नोड के लिए विज्ञापित किए जाने वाले टैग।</p>
+<p>उदाहरण : <code>[&quot;tag:server&quot;]</code></p>
+<h4 id="listen_port">listen_port</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 से"></aside>
+<p>WireGuard और पीयर-टू-पीयर ट्रैफ़िक के लिए लिसन करने वाला UDP पोर्ट।</p>
+<p>डिफ़ॉल्ट रूप से एक पोर्ट अपने आप चुना जाता है।</p>
+<h4 id="relay_server_port">relay_server_port</h4>
+<p>अन्य Tailscale नोड से आने वाले रिले कनेक्शन के लिए लिसन करने वाला पोर्ट।</p>
+<h4 id="relay_server_static_endpoints">relay_server_static_endpoints</h4>
+<p>रिले सर्वर के लिए विज्ञापित किए जाने वाले स्टैटिक एंडपॉइंट।</p>
+<h4 id="system_interface">system_interface</h4>
+<p>Tailscale के लिए सिस्टम TUN इंटरफ़ेस बनाएँ।</p>
+<h4 id="system_interface_name">system_interface_name</h4>
+<p>कस्टम TUN इंटरफ़ेस नाम। डिफ़ॉल्ट रूप से <code>tailscale</code> (या macOS पर <code>utun</code>) इस्तेमाल होगा।</p>
+<h4 id="system_interface_mtu">system_interface_mtu</h4>
+<p>TUN MTU को ओवरराइड करें। डिफ़ॉल्ट रूप से Tailscale का अपना MTU इस्तेमाल होता है।</p>
+<h4 id="udp_timeout">udp_timeout</h4>
+<p>UDP NAT समाप्ति समय।</p>
+<p>डिफ़ॉल्ट रूप से <code>5m</code> इस्तेमाल होगा।</p>
+<h4 id="ssh_server">ssh_server</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 से"></aside>
+<p>tailnet पोर्ट 22 पर Tailscale SSH सर्वर चलाएँ।</p>
+<p>एक्सेस Tailscale एडमिन कंसोल के SSH ACL से नियंत्रित होता है, जो हर कनेक्शन को लोकल यूज़र से मैप करता है। वह यूज़र कैसे रिज़ॉल्व होता है और कौन से यूज़र अनुमत हैं, यह प्लैटफ़ॉर्म पर निर्भर करता है :</p>
+<ul>
+<li><strong>Linux</strong> और <strong>macOS</strong>: sing-box जिस यूज़र के रूप में चल रहा है उसके अलावा किसी अन्य यूज़र पर स्विच करने के लिए root के रूप में चलना ज़रूरी है।</li>
+<li><strong>Windows</strong>: कमांड लाइन क्लाइंट में, sing-box जिस लोकल अकाउंट के रूप में चल रहा है उसके अलावा किसी अन्य अकाउंट से मैप किए गए सत्र अस्वीकार कर दिए जाते हैं। ग्राफ़िकल क्लाइंट में ऐसी कोई सीमा नहीं है।</li>
+<li><strong>Android</strong>: <code>root</code> सुपरयूज़र (UID 0) है और <code>shell</code> ADB शेल यूज़र (UID 2000) है; हर अन्य नाम को इंस्टॉल किए गए एप्लिकेशन के पैकेज नाम के रूप में रिज़ॉल्व किया जाता है, जो उस एप्लिकेशन के UID और उसकी डेटा डायरेक्टरी को होम डायरेक्टरी मानकर चलता है। <code>termux</code> <code>com.termux</code> का शॉर्टकट है और <code>sing-box</code> ऐप के अपने पैकेज नाम का; Termux इंस्टॉल होने पर <code>root</code> और <code>termux</code> यूज़र Termux एनवायरनमेंट लोड करते हैं। sing-box एप्लिकेशन के रूप में चलने के लिए root ज़रूरी नहीं है, जबकि किसी भी दूसरे यूज़र के लिए root ऐक्सेस की अनुमति मिलना ज़रूरी है।</li>
+<li><strong>macOS</strong>: SSH सर्वर केवल स्टैंडअलोन वर्शन में उपलब्ध है और इसके लिए Helper Service ज़रूरी है; App Store वर्शन समर्थित नहीं है।</li>
+<li><strong>iOS</strong>: SSH सर्वर केवल जेलब्रेक बिल्ड में उपलब्ध है; App Store और TestFlight वर्शन समर्थित नहीं हैं।</li>
+<li><strong>tvOS</strong>: अभी समर्थित नहीं है।</li>
+</ul>
+<p>ऑब्जेक्ट फ़ॉर्मैट :</p>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;disable_pty&quot;: false,
+  &quot;disable_sftp&quot;: false,
+  &quot;disable_forwarding&quot;: false
+}
+</code></pre>
+<p><code>ssh_server</code> का मान <code>true</code> सेट करना <code>{ &quot;enabled&quot;: true }</code> के बराबर है।</p>
+<h4 id="ssh_serverenabled">ssh_server.enabled</h4>
+<p>SSH सर्वर चालू करें।</p>
+<h4 id="ssh_serverdisable_pty">ssh_server.disable_pty</h4>
+<p>PTY आवंटन अनुरोध अस्वीकार करें।</p>
+<h4 id="ssh_serverdisable_sftp">ssh_server.disable_sftp</h4>
+<p>SFTP सबसिस्टम अस्वीकार करें।</p>
+<h4 id="ssh_serverdisable_forwarding">ssh_server.disable_forwarding</h4>
+<p>SSH एजेंट फ़ॉरवर्डिंग सहित लोकल और रिमोट TCP तथा Unix-सॉकेट फ़ॉरवर्डिंग अस्वीकार करें।</p>
+<h4 id="taildrop_directory">taildrop_directory</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 से"></aside>
+<p>वह डायरेक्टरी जहाँ tailnet पीयर से प्राप्त फ़ाइलें सहेजी जाती हैं।</p>
+<p>रिलेटिव पाथ को <a href="#state_directory">state_directory</a> की तरह वर्किंग डायरेक्टरी के सापेक्ष रिज़ॉल्व किया जाता
+है।</p>
+<p>डिफ़ॉल्ट रूप से <code>Taildrop</code> इस्तेमाल होता है।</p>
+<h4 id="on_demand">on_demand</h4>
+<aside data-type="info" data-title="sing-box 1.15.0 से"></aside>
+<p>आवश्यक होने पर एंडपॉइंट को डिस्कनेक्ट करने की अनुमति दें।</p>
+<h3 id="dial-fields">डायल फ़ील्ड</h3>
+<aside data-type="info" data-title="">
+<p>Tailscale एंडपॉइंट में डायल फ़ील्ड केवल यह नियंत्रित करते हैं कि वह कंट्रोल प्लेन से कैसे कनेक्ट होता है और वास्तविक कनेक्शन से इनका कोई लेना-देना नहीं है।</p>
+</aside>
+<p>विवरण के लिए <a href="/hi/docs/configuration/shared/dial/">डायल फ़ील्ड</a> देखें।</p>
+<h3 id="interactive-authentication">इंटरैक्टिव प्रमाणीकरण</h3>
+<p>एंडपॉइंट को प्रमाणित और प्रबंधित करने के लिए sing-box डैशबोर्ड या किसी भी sing-box ग्राफ़िकल क्लाइंट में <code>टूल</code> &gt; <code>एंडपॉइंट</code> इस्तेमाल करें।</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"hi","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Tailscale","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/tailscale","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"hi","slug":["configuration","endpoint","tailscale"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"hi","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"hi","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tailscale · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/hi/docs/configuration/endpoint/tailscale/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

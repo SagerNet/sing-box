@@ -1,0 +1,151 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"installation/build-from-source","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ta","slug":["installation","build-from-source"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ta","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ta","docs","installation","build-from-source",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ta","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T37da,<h2 id="requirements">தேவைகள்</h2>
+<h3 id="sing-box-115">sing-box 1.15</h3>
+<ul>
+<li>Go 1.26.11 - ~</li>
+</ul>
+<h3 id="sing-box-114">sing-box 1.14</h3>
+<ul>
+<li>Go 1.26.0 - ~</li>
+</ul>
+<h3 id="sing-box-111">sing-box 1.11</h3>
+<ul>
+<li>Go 1.23.1 - ~</li>
+</ul>
+<h3 id="sing-box-110">sing-box 1.10</h3>
+<ul>
+<li>Go 1.20.0 - ~</li>
+</ul>
+<h3 id="sing-box-19">sing-box 1.9</h3>
+<ul>
+<li>Go 1.18.5 - 1.22.x</li>
+<li><code>with_quic</code> அல்லது <code>with_utls</code> குறிச்சொல் இயக்கப்பட்டதுடன் Go 1.20.0 - 1.22.x</li>
+</ul>
+<h2 id="simple-build">எளிய உருவாக்கம்</h2>
+<pre><code class="language-bash">make
+</code></pre>
+<p>அல்லது இயங்கக்கூடிய கோப்பை உருவாக்கி <code>$GOBIN</code> இல் நிறுவவும்:</p>
+<pre><code class="language-bash">make install
+</code></pre>
+<h2 id="custom-build">தனிப்பயன் உருவாக்கம்</h2>
+<pre><code class="language-bash">TAGS=&quot;tag_a tag_b&quot; make
+</code></pre>
+<p>அல்லது</p>
+<pre><code class="language-bash">go build -tags &quot;tag_a tag_b&quot; ./cmd/sing-box
+</code></pre>
+<h2 id="build-tags">உருவாக்கக் குறிச்சொற்கள்</h2>
+<table>
+<thead>
+<tr><th>உருவாக்கக் குறிச்சொல்</th><th>இயல்புநிலையாக இயக்கம்</th><th>விளக்கம்</th></tr>
+</thead>
+<tbody>
+<tr><td><code>with_quic</code></td><td>✅</td><td>QUIC ஆதரவுடன் உருவாக்கு; <a href="/ta/docs/configuration/dns/server/">QUIC மற்றும் HTTP3 DNS போக்குவரத்துகள்</a>, <a href="/ta/docs/configuration/inbound/naive/">Naive உள்வரும்</a>, <a href="/ta/docs/configuration/inbound/hysteria/">Hysteria உள்வரும்</a>, <a href="/ta/docs/configuration/outbound/hysteria/">Hysteria வெளிச்செல்லும்</a> மற்றும் <a href="/ta/docs/configuration/shared/v2ray-transport/#quic">V2Ray போக்குவரத்து#QUIC</a> ஐப் பார்க்கவும்.</td></tr>
+<tr><td><code>with_grpc</code></td><td>❌</td><td>நிலையான gRPC ஆதரவுடன் உருவாக்கு; <a href="/ta/docs/configuration/shared/v2ray-transport/#grpc">V2Ray போக்குவரத்து#gRPC</a> ஐப் பார்க்கவும்.</td></tr>
+<tr><td><code>with_dhcp</code></td><td>✅</td><td>DHCP ஆதரவுடன் உருவாக்கு; <a href="/ta/docs/configuration/dns/server/">DHCP DNS போக்குவரத்து</a> ஐப் பார்க்கவும்.</td></tr>
+<tr><td><code>with_wireguard</code></td><td>✅</td><td>WireGuard ஆதரவுடன் உருவாக்கு; <a href="/ta/docs/configuration/outbound/wireguard/">WireGuard வெளிச்செல்லும்</a> ஐப் பார்க்கவும்.</td></tr>
+<tr><td><code>with_ikev2</code></td><td>✅</td><td>IKEv2 ஆதரவுடன் உருவாக்கு; <a href="/ta/docs/configuration/endpoint/ikev2-client/">IKEv2 கிளையன்ட் எண்ட்பாயின்ட்</a>, <a href="/ta/docs/configuration/endpoint/ikev2-server/">IKEv2 சர்வர் எண்ட்பாயின்ட்</a> மற்றும் <a href="/ta/docs/configuration/dns/server/ikev2/">IKEv2 DNS சர்வர்</a> ஐப் பார்க்கவும்.</td></tr>
+<tr><td><code>with_utls</code></td><td>✅</td><td>TLS வெளிச்செல்லும் அமைப்பிற்கு <a href="https://github.com/refraction-networking/utls">uTLS</a> ஆதரவுடன் உருவாக்கு; <a href="/ta/docs/configuration/shared/tls/#utls">TLS</a> ஐப் பார்க்கவும்.</td></tr>
+<tr><td><code>with_acme</code></td><td>✅</td><td>ACME TLS சான்றிதழ் வழங்கி ஆதரவுடன் உருவாக்கு; <a href="/ta/docs/configuration/shared/tls/">TLS</a> ஐப் பார்க்கவும்.</td></tr>
+<tr><td><code>with_clash_api</code></td><td>✅</td><td>Clash API ஆதரவுடன் உருவாக்கு; <a href="/ta/docs/configuration/experimental/clash-api/">Clash API</a> ஐப் பார்க்கவும்.</td></tr>
+<tr><td><code>with_v2ray_api</code></td><td>❌</td><td>V2Ray API ஆதரவுடன் உருவாக்கு; <a href="/ta/docs/configuration/experimental/v2ray-api/">V2Ray API</a> ஐப் பார்க்கவும்.</td></tr>
+<tr><td><code>with_gvisor</code></td><td>❌</td><td>gVisor ஆதரவுடன் உருவாக்கு; வழக்கொழிந்த <code>gvisor</code> / <code>mixed</code> <a href="/ta/docs/configuration/inbound/tun/#stack">Tun அடுக்குகளுக்கு</a> அவசியம்.</td></tr>
+<tr><td><code>with_embedded_tor</code> (CGO அவசியம்)</td><td>❌</td><td>உட்பொதிக்கப்பட்ட Tor ஆதரவுடன் உருவாக்கு; <a href="/ta/docs/configuration/outbound/tor/">Tor வெளிச்செல்லும்</a> ஐப் பார்க்கவும்.</td></tr>
+<tr><td><code>with_tailscale</code></td><td>✅</td><td>Tailscale ஆதரவுடன் உருவாக்கு; <a href="/ta/docs/configuration/endpoint/tailscale/">Tailscale எண்ட்பாயின்ட்</a> ஐப் பார்க்கவும்.</td></tr>
+<tr><td><code>with_naive_outbound</code></td><td>✅</td><td>NaiveProxy வெளிச்செல்லும் ஆதரவுடன் உருவாக்கு; <a href="/ta/docs/configuration/outbound/naive/">NaiveProxy வெளிச்செல்லும்</a> ஐப் பார்க்கவும்.</td></tr>
+<tr><td><code>with_cloudflared</code></td><td>✅</td><td>Cloudflare Tunnel உள்வரும் ஆதரவுடன் உருவாக்கு; <a href="/ta/docs/configuration/inbound/cloudflared/">Cloudflared உள்வரும்</a> ஐப் பார்க்கவும்.</td></tr>
+<tr><td><code>badlinkname</code></td><td>✅</td><td>உள்ளக நிலையான நூலகச் செயல்பாடுகளுக்கான <code>go:linkname</code> அணுகலை இயக்கு.</td></tr>
+<tr><td><code>tfogo_checklinkname0</code></td><td>✅</td><td>உருவாக்கம் <code>-checklinkname=0</code> இணைப்பி கொடியைப் பயன்படுத்துகிறது என்பதைக் குறிக்கிறது. <code>badlinkname</code> உடன் சேர்த்து அவசியம்.</td></tr>
+</tbody>
+</table>
+<p>நீங்கள் எதைச் சேர்க்கிறீர்கள் என்பதை முழுமையாக அறியாதவரை இயல்புநிலை உருவாக்கக் குறிச்சொல் பட்டியலை மாற்றுவது பரிந்துரைக்கப்படவில்லை.</p>
+<h2 id="linker-flags">இணைப்பி கொடிகள் (Linker Flags)</h2>
+<p>அதிகாரப்பூர்வ உருவாக்கங்களுக்குத் தேவையான இணைப்பி கொடிகள் <code>release/LDFLAGS</code> இல் பராமரிக்கப்படுகின்றன. கீழ்நிலை உருவாக்கங்கள் அந்தக் கோப்பை மாற்றாமல் பயன்படுத்த வேண்டும்.</p>
+<table>
+<thead>
+<tr><th>கொடி</th><th>விளக்கம்</th></tr>
+</thead>
+<tbody>
+<tr><td><code>-checklinkname=0</code></td><td><code>badlinkname</code> உருவாக்கக் குறிச்சொல்லுடன் சேர்த்து அவசியம்.</td></tr>
+</tbody>
+</table>
+<h2 id="for-downstream-packagers">கீழ்நிலை தொகுப்பாளர்களுக்கு</h2>
+<p>கீழ்நிலை தொகுப்பாளர்கள் நேரடியாகக் குறிப்பிட இயல்புநிலை உருவாக்கக் குறிச்சொல் பட்டியல்களும் இணைப்பி கொடிகளும் களஞ்சியத்தில் கோப்புகளாகக் கிடைக்கின்றன:</p>
+<table>
+<thead>
+<tr><th>கோப்பு</th><th>விளக்கம்</th></tr>
+</thead>
+<tbody>
+<tr><td><code>release/DEFAULT_BUILD_TAGS</code></td><td>Linux (பொது கட்டமைப்புகள்), Darwin மற்றும் Android க்கான இயல்புநிலை.</td></tr>
+<tr><td><code>release/DEFAULT_BUILD_TAGS_WINDOWS</code></td><td>Windows க்கான இயல்புநிலை (<code>with_purego</code> உள்ளடக்கப்பட்டுள்ளது).</td></tr>
+<tr><td><code>release/DEFAULT_BUILD_TAGS_OTHERS</code></td><td>பிற இயங்குதளங்களுக்கான இயல்புநிலை (<code>with_naive_outbound</code> இல்லை).</td></tr>
+<tr><td><code>release/LDFLAGS</code></td><td>தேவையான இணைப்பி கொடிகள் (மேலே பார்க்கவும்).</td></tr>
+</tbody>
+</table>
+<h2 id="with_naive_outbound">with_naive_outbound</h2>
+<p>NaiveProxy வெளிச்செல்லும் அமைப்பிற்கு உங்கள் இலக்கு இயங்குதளத்தைப் பொறுத்து சிறப்பு உருவாக்க உள்ளமைவுகள் தேவை.</p>
+<h3 id="supported-platforms">ஆதரிக்கப்படும் இயங்குதளங்கள்</h3>
+<table>
+<thead>
+<tr><th>இயங்குதளம்</th><th>கட்டமைப்புகள்</th><th>பயன்முறை</th><th>தேவைகள்</th></tr>
+</thead>
+<tbody>
+<tr><td>Linux</td><td>amd64, arm64</td><td>purego</td><td>எதுவுமில்லை (அதிகாரப்பூர்வ வெளியீடுகளில் நூலகம் உள்ளடக்கப்பட்டுள்ளது)</td></tr>
+<tr><td>Linux</td><td>386, amd64, arm, arm64, mipsle, mips64le, riscv64, loong64</td><td>CGO</td><td>Chromium கருவித்தொகுப்பு, இயக்கநேரத்தில் glibc &gt;= 2.31 (loong64: &gt;= 2.36)</td></tr>
+<tr><td>Linux (musl)</td><td>386, amd64, arm, arm64, mipsle, riscv64, loong64</td><td>CGO</td><td>Chromium கருவித்தொகுப்பு</td></tr>
+<tr><td>Windows</td><td>amd64, arm64</td><td>purego</td><td>எதுவுமில்லை (அதிகாரப்பூர்வ வெளியீடுகளில் நூலகம் உள்ளடக்கப்பட்டுள்ளது)</td></tr>
+<tr><td>Apple இயங்குதளங்கள்</td><td>*</td><td>CGO</td><td>Xcode</td></tr>
+<tr><td>Android</td><td>*</td><td>CGO</td><td>Android NDK</td></tr>
+</tbody>
+</table>
+<h3 id="windows">Windows</h3>
+<p><code>with_purego</code> குறிச்சொல்லைப் பயன்படுத்தவும்.</p>
+<p>அதிகாரப்பூர்வ வெளியீடுகளுக்கு, <code>libcronet.dll</code> காப்பகத்தில் உள்ளடக்கப்பட்டுள்ளது. சுயமாக உருவாக்கப்பட்ட இயங்கக்கூடிய கோப்புகளுக்கு, <a href="https://github.com/sagernet/cronet-go/releases">cronet-go வெளியீட்டுப் பக்கம்</a> இலிருந்து பதிவிறக்கி <code>sing-box.exe</code> உள்ள அதே கோப்பகத்தில் அல்லது <code>PATH</code> இல் பட்டியலிடப்பட்ட கோப்பகத்தில் வைக்கவும்.</p>
+<h3 id="linux-purego-amd64arm64-only">Linux (purego, amd64/arm64 மட்டும்)</h3>
+<p><code>with_purego</code> குறிச்சொல்லைப் பயன்படுத்தவும்.</p>
+<p>அதிகாரப்பூர்வ வெளியீடுகளுக்கு, <code>libcronet.so</code> காப்பகத்தில் உள்ளடக்கப்பட்டுள்ளது. சுயமாக உருவாக்கப்பட்ட இயங்கக்கூடிய கோப்புகளுக்கு, <a href="https://github.com/sagernet/cronet-go/releases">cronet-go வெளியீட்டுப் பக்கம்</a> இலிருந்து பதிவிறக்கி sing-box இயங்கக்கூடிய கோப்பு உள்ள அதே கோப்பகத்தில் அல்லது கணினி நூலகப் பாதையில் வைக்கவும்.</p>
+<h3 id="linux-cgo">Linux (CGO)</h3>
+<p><a href="https://github.com/sagernet/cronet-go#linux-build-instructions">cronet-go</a> ஐப் பார்க்கவும்.</p>
+<ul>
+<li><strong>glibc உருவாக்கம்</strong>: இயக்கநேரத்தில் glibc &gt;= 2.31 தேவை</li>
+<li><strong>musl உருவாக்கம்</strong>: <code>with_musl</code> குறிச்சொல்லைப் பயன்படுத்தவும், நிலையாக இணைக்கப்பட்டது, இயக்கநேரத் தேவைகள் இல்லை</li>
+</ul>
+<h3 id="apple-platforms--android">Apple இயங்குதளங்கள் / Android</h3>
+<p><a href="https://github.com/sagernet/cronet-go">cronet-go</a> ஐப் பார்க்கவும்.</p>
+14:["$","$L23",null,{"lang":"ta","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"மூலத்திலிருந்து உருவாக்குதல்","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"மூலத்திலிருந்து உருவாக்குதல் · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ta/docs/installation/build-from-source/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

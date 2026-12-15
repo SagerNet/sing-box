@@ -1,0 +1,222 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2a94,<aside data-type="info" data-title="تغییرات در sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#hop_interval_max">hop_interval_max</a></li>
+<li>➕ <a href="#bbr_profile">bbr_profile</a></li>
+<li>➕ <a href="#disable_chrome_parrot">disable_chrome_parrot</a></li>
+<li>➕ <a href="#realm">realm</a></li>
+<li>⚠️ <a href="#obfstype">obfs</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="تغییرات در sing-box 1.11.0">
+<ul>
+<li>➕ <a href="#server_ports">server_ports</a></li>
+<li>➕ <a href="#hop_interval">hop_interval</a></li>
+</ul>
+</aside>
+<h3 id="structure">ساختار</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;hysteria2&quot;,
+  &quot;tag&quot;: &quot;hy2-out&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 1080,
+  &quot;server_ports&quot;: [
+    &quot;2080:3000&quot;
+  ],
+  &quot;hop_interval&quot;: &quot;&quot;,
+  &quot;hop_interval_max&quot;: &quot;&quot;,
+  &quot;up_mbps&quot;: 100,
+  &quot;down_mbps&quot;: 100,
+  &quot;obfs&quot;: {
+    &quot;type&quot;: &quot;salamander&quot;,
+    &quot;password&quot;: &quot;cry_me_a_r1ver&quot;
+  },
+  &quot;password&quot;: &quot;goofy_ahh_password&quot;,
+  &quot;network&quot;: &quot;tcp&quot;,
+  &quot;tls&quot;: {},
+
+  ... // فیلدهای QUIC
+
+  &quot;bbr_profile&quot;: &quot;&quot;,
+  &quot;brutal_debug&quot;: false,
+  &quot;disable_chrome_parrot&quot;: false,
+  &quot;realm&quot;: {
+    &quot;server_url&quot;: &quot;https://realm.example.com&quot;,
+    &quot;token&quot;: &quot;&quot;,
+    &quot;realm_id&quot;: &quot;&quot;,
+    &quot;stun_servers&quot;: [],
+    &quot;ip_version&quot;: 0,
+    &quot;port_mapping&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;timeout&quot;: &quot;&quot;,
+      &quot;lifetime&quot;: &quot;&quot;
+    },
+    &quot;http_client&quot;: {}
+  },
+
+  ... // فیلدهای Dial
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>وقتی محتوا فقط یک آیتم است، می‌توانید نشانهٔ آرایهٔ JSON یعنی [] را حذف کنید</p>
+</aside>
+<aside data-type="warn" data-title="تفاوت با Hysteria2 رسمی">
+<p>Hysteria2 رسمی از روش احراز هویتی به نام <strong>userpass</strong> پشتیبانی می‌کند
+که در اصل ترکیب <code>&lt;username&gt;:&lt;password&gt;</code> را به‌عنوان گذرواژهٔ واقعی به کار می‌برد،
+در حالی که sing-box این نام مستعار را ارائه نمی‌کند.
+اگر قصد دارید از sing-box همراه با برنامهٔ رسمی استفاده کنید،
+توجه داشته باشید که باید همان ترکیب را به‌عنوان گذرواژه وارد کنید.</p>
+</aside>
+<h3 id="fields">فیلدها</h3>
+<h4 id="server">server</h4>
+<p><strong>الزامی</strong></p>
+<p>آدرس سرور.</p>
+<p>با <code>realm</code> تداخل دارد.</p>
+<h4 id="server_port">server_port</h4>
+<p><strong>الزامی</strong></p>
+<p>پورت سرور.</p>
+<p>اگر <code>server_ports</code> تنظیم شده باشد، نادیده گرفته می‌شود.</p>
+<p>با <code>realm</code> تداخل دارد.</p>
+<h4 id="server_ports">server_ports</h4>
+<p>فهرست بازه‌های پورت سرور.</p>
+<p>با <code>server_port</code> و <code>realm</code> تداخل دارد.</p>
+<h4 id="hop_interval">hop_interval</h4>
+<p>فاصلهٔ زمانی پرش پورت.</p>
+<p>به‌طور پیش‌فرض از <code>30s</code> استفاده می‌شود.</p>
+<h4 id="hop_interval_max">hop_interval_max</h4>
+<aside data-type="info" data-title="از sing-box 1.14.0"></aside>
+<p>بیشینهٔ فاصلهٔ زمانی پرش پورت، برای تصادفی‌سازی.</p>
+<p>در صورت تنظیم، فاصلهٔ واقعی پرش به‌صورت تصادفی بین <code>hop_interval</code> و <code>hop_interval_max</code> انتخاب می‌شود.</p>
+<h4 id="up_mbps-down_mbps">up_mbps, down_mbps</h4>
+<p>بیشینهٔ پهنای باند، بر حسب Mbps.</p>
+<p>اگر خالی باشد، به‌جای Hysteria CC از الگوریتم کنترل ازدحام BBR استفاده می‌شود.</p>
+<h4 id="obfstype">obfs.type</h4>
+<p>نوع مبهم‌ساز ترافیک QUIC، یکی از <code>salamander</code>، <code>gecko</code>.</p>
+<p>اگر خالی باشد، غیرفعال است.</p>
+<h4 id="obfspassword">obfs.password</h4>
+<p>گذرواژهٔ مبهم‌ساز ترافیک QUIC.</p>
+<h4 id="obfsmin_packet_size">obfs.min_packet_size</h4>
+<aside data-type="info" data-title="از sing-box 1.14.0"></aside>
+<p>کمینهٔ اندازهٔ بسته روی سیم بر حسب بایت. فقط Gecko.</p>
+<p>به‌طور پیش‌فرض از <code>512</code> استفاده می‌شود.</p>
+<h4 id="obfsmax_packet_size">obfs.max_packet_size</h4>
+<aside data-type="info" data-title="از sing-box 1.14.0"></aside>
+<p>بیشینهٔ اندازهٔ بسته روی سیم بر حسب بایت. فقط Gecko.</p>
+<p>به‌طور پیش‌فرض از <code>1200</code> استفاده می‌شود.</p>
+<h4 id="password">password</h4>
+<p>گذرواژهٔ احراز هویت.</p>
+<h4 id="network">network</h4>
+<p>شبکهٔ فعال</p>
+<p>یکی از <code>tcp</code> <code>udp</code>.</p>
+<p>به‌طور پیش‌فرض هر دو فعال‌اند.</p>
+<h4 id="tls">tls</h4>
+<p><strong>الزامی</strong></p>
+<p>پیکربندی TLS؛ <a href="/fa/docs/configuration/shared/tls/#outbound">TLS</a> را ببینید.</p>
+<h3 id="quic-fields">فیلدهای QUIC</h3>
+<p>برای جزئیات، <a href="/fa/docs/configuration/shared/quic/">فیلدهای QUIC</a> را ببینید.</p>
+<h4 id="bbr_profile">bbr_profile</h4>
+<aside data-type="info" data-title="از sing-box 1.14.0"></aside>
+<p>نمایهٔ الگوریتم کنترل ازدحام BBR، یکی از <code>conservative</code>، <code>standard</code>، <code>aggressive</code>.</p>
+<p>به‌طور پیش‌فرض از <code>standard</code> استفاده می‌شود.</p>
+<h4 id="brutal_debug">brutal_debug</h4>
+<p>فعال کردن ثبت اطلاعات اشکال‌زدایی برای Hysteria Brutal CC.</p>
+<h4 id="disable_chrome_parrot">disable_chrome_parrot</h4>
+<aside data-type="info" data-title="از sing-box 1.14.0"></aside>
+<p>غیرفعال کردن تقلید اثرانگشت QUIC مرورگر Chrome.</p>
+<p>اگر غیرفعال نشود، handshake کلاینت QUIC از handshake مرورگر Chrome تقلید می‌کند تا ترافیک Hysteria
+با اثرانگشت‌گیری handshake سخت‌تر شناسایی شود.</p>
+<p>برای همسانی با Chrome، کلاینت از پارامترهای QUIC خود Chrome استفاده می‌کند که برخی تنظیمات را بازنویسی می‌کنند:
+<code>idle_timeout</code> روی 30 ثانیه ثابت می‌شود، <code>max_concurrent_streams</code> و <code>initial_packet_size</code> با
+مقادیر Chrome جایگزین می‌شوند، و پنجره‌های دریافت از مقادیر اولیهٔ Chrome شروع می‌شوند و سپس تا بیشینه‌های
+پیکربندی‌شده رشد می‌کنند.</p>
+<aside data-type="warn" data-title="">
+<p>Chrome پشتیبانی از Ed25519 را اعلام نمی‌کند؛ بنابراین handshake با سروری که از گواهی Ed25519 استفاده می‌کند
+شکست می‌خورد. به‌جای آن از گواهی ECDSA یا RSA استفاده کنید.</p>
+</aside>
+<h4 id="realm">realm</h4>
+<aside data-type="info" data-title="از sing-box 1.14.0"></aside>
+<p>اتصال به یک سرور Hysteria2 از طریق سرویس rendezvous از نوع Hysteria Realm.</p>
+<p>با <code>server</code>، <code>server_port</code> و <code>server_ports</code> تداخل دارد.</p>
+<p>SNI در TLS به‌طور پیش‌فرض بخش میزبان <code>server_url</code> است. <code>tls.server_name</code> را مطابق گواهی‌ای که سرور Hysteria2 ارائه می‌کند تنظیم کنید.</p>
+<p>برای سرویس rendezvous، <a href="/fa/docs/configuration/service/hysteria-realm/">Hysteria Realm</a> را ببینید.</p>
+<h4 id="realmserver_url">realm.server_url</h4>
+<p><strong>الزامی</strong></p>
+<p>نشانی URL سرویس rendezvous مربوط به Realm.</p>
+<h4 id="realmtoken">realm.token</h4>
+<p>توکن Bearer برای realm. باید با یکی از <code>users[].token</code>های پیکربندی‌شده روی realm مطابقت داشته باشد.</p>
+<h4 id="realmrealm_id">realm.realm_id</h4>
+<p><strong>الزامی</strong></p>
+<p>همان شناسهٔ اسلاتی که سرور Hysteria2 مقصد ثبت کرده است.</p>
+<h4 id="realmstun_servers">realm.stun_servers</h4>
+<p><strong>الزامی</strong></p>
+<p>فهرست سرورهای STUN ‏(<code>host</code> یا <code>host:port</code>) برای کشف نشانی‌های عمومی این کلاینت.</p>
+<p>نام‌های دامنه با استفاده از <a href="/fa/docs/configuration/shared/dial/#domain_resolver"><code>domain_resolver</code></a> در فیلدهای Dial تفکیک می‌شوند.</p>
+<h4 id="realmip_version">realm.ip_version</h4>
+<p>محدود کردن اتصال‌های realm ‏(STUN، hole punching و مسیر QUIC حاصل) به یک نسخهٔ IP.</p>
+<p><code>4</code> یا <code>6</code>. اگر خالی باشد، هر دو استفاده می‌شوند.</p>
+<h4 id="realmport_mapping">realm.port_mapping</h4>
+<p>نگهداری یک نگاشت پورت UDP روی دروازهٔ محلی از طریق UPnP یا NAT-PMP.</p>
+<p>قابلیت اطمینان hole punching را پشت دروازه‌هایی که از آن پشتیبانی می‌کنند بهبود می‌دهد.</p>
+<p>به IPv4 نیاز دارد: با <code>&quot;ip_version&quot;: 6</code> تداخل دارد.</p>
+<h4 id="realmport_mappingenabled">realm.port_mapping.enabled</h4>
+<p>فعال کردن نگاشت پورت.</p>
+<h4 id="realmport_mappingtimeout">realm.port_mapping.timeout</h4>
+<p>مهلت برای کشف دروازه و عملیات نگاشت.</p>
+<p>به‌طور پیش‌فرض از <code>10s</code> استفاده می‌شود.</p>
+<h4 id="realmport_mappinglifetime">realm.port_mapping.lifetime</h4>
+<p>طول عمر اجارهٔ نگاشت.</p>
+<p>به‌طور پیش‌فرض از <code>10m</code> استفاده می‌شود.</p>
+<h4 id="realmhttp_client">realm.http_client</h4>
+<p>کلاینت HTTP مورد استفاده برای ارتباط با realm.</p>
+<p>برای جزئیات، <a href="/fa/docs/configuration/shared/http-client/">کلاینت HTTP</a> را ببینید.</p>
+<h3 id="dial-fields">فیلدهای Dial</h3>
+<p>برای جزئیات، <a href="/fa/docs/configuration/shared/dial/">فیلدهای Dial</a> را ببینید.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"fa","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Hysteria2","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/outbound/hysteria2","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"fa","slug":["configuration","outbound","hysteria2"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"fa","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"fa","dir":"rtl","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hysteria2 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/fa/docs/configuration/outbound/hysteria2/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

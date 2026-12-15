@@ -1,0 +1,495 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T51c5,<aside data-type="info" data-title="التغييرات في sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#dns_server_address">dns_server_address</a></li>
+<li>➕ <a href="#dns_search_domain">dns_search_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="التغييرات في sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#source_mac_address">source_mac_address</a></li>
+<li>➕ <a href="#source_hostname">source_hostname</a></li>
+<li>➕ <a href="#package_name_regex">package_name_regex</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="التغييرات في sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#interface_address">interface_address</a></li>
+<li>➕ <a href="#network_interface_address">network_interface_address</a></li>
+<li>➕ <a href="#default_interface_address">default_interface_address</a></li>
+<li>➕ <a href="#preferred_by">preferred_by</a></li>
+<li>⚠️ <a href="#network">network</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="التغييرات في sing-box 1.11.0">
+<ul>
+<li>➕ <a href="#action">action</a></li>
+<li>⚠️ <a href="#outbound">outbound</a></li>
+<li>➕ <a href="#network_type">network_type</a></li>
+<li>➕ <a href="#network_is_expensive">network_is_expensive</a></li>
+<li>➕ <a href="#network_is_constrained">network_is_constrained</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="التغييرات في sing-box 1.10.0">
+<ul>
+<li>➕ <a href="#client">client</a></li>
+<li>⏳ <a href="#rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</a></li>
+<li>➕ <a href="#rule_set_ip_cidr_match_source">rule_set_ip_cidr_match_source</a></li>
+<li>➕ <a href="#process_path_regex">process_path_regex</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="التغييرات في sing-box 1.8.0">
+<ul>
+<li>➕ <a href="#rule_set">rule_set</a></li>
+<li>➕ <a href="#rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</a></li>
+<li>➕ <a href="#source_ip_is_private">source_ip_is_private</a></li>
+<li>➕ <a href="#ip_is_private">ip_is_private</a></li>
+<li>⏳ <a href="#source_geoip">source_geoip</a></li>
+<li>⏳ <a href="#geoip">geoip</a></li>
+<li>⏳ <a href="#geosite">geosite</a></li>
+</ul>
+</aside>
+<h3 id="structure">الهيكل</h3>
+<pre><code class="language-json">{
+  &quot;route&quot;: {
+    &quot;rules&quot;: [
+      {
+        &quot;inbound&quot;: [
+          &quot;mixed-in&quot;
+        ],
+        &quot;ip_version&quot;: 6,
+        &quot;network&quot;: [
+          &quot;tcp&quot;
+        ],
+        &quot;auth_user&quot;: [
+          &quot;usera&quot;,
+          &quot;userb&quot;
+        ],
+        &quot;protocol&quot;: [
+          &quot;tls&quot;,
+          &quot;http&quot;,
+          &quot;quic&quot;
+        ],
+        &quot;client&quot;: [
+          &quot;chromium&quot;,
+          &quot;safari&quot;,
+          &quot;firefox&quot;,
+          &quot;quic-go&quot;
+        ],
+        &quot;domain&quot;: [
+          &quot;test.com&quot;
+        ],
+        &quot;domain_suffix&quot;: [
+          &quot;.cn&quot;
+        ],
+        &quot;domain_keyword&quot;: [
+          &quot;test&quot;
+        ],
+        &quot;domain_regex&quot;: [
+          &quot;^stun\\..+&quot;
+        ],
+        &quot;geosite&quot;: [
+          &quot;cn&quot;
+        ],
+        &quot;source_geoip&quot;: [
+          &quot;private&quot;
+        ],
+        &quot;geoip&quot;: [
+          &quot;cn&quot;
+        ],
+        &quot;source_ip_cidr&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;source_ip_is_private&quot;: false,
+        &quot;ip_cidr&quot;: [
+          &quot;10.0.0.0/24&quot;,
+          &quot;192.168.0.1&quot;
+        ],
+        &quot;ip_is_private&quot;: false,
+        &quot;source_port&quot;: [
+          12345
+        ],
+        &quot;source_port_range&quot;: [
+          &quot;1000:2000&quot;,
+          &quot;:3000&quot;,
+          &quot;4000:&quot;
+        ],
+        &quot;port&quot;: [
+          80,
+          443
+        ],
+        &quot;port_range&quot;: [
+          &quot;1000:2000&quot;,
+          &quot;:3000&quot;,
+          &quot;4000:&quot;
+        ],
+        &quot;process_name&quot;: [
+          &quot;curl&quot;
+        ],
+        &quot;process_path&quot;: [
+          &quot;/usr/bin/curl&quot;
+        ],
+        &quot;process_path_regex&quot;: [
+          &quot;^/usr/bin/.+&quot;
+        ],
+        &quot;package_name&quot;: [
+          &quot;com.termux&quot;
+        ],
+        &quot;package_name_regex&quot;: [
+          &quot;^com\\.termux.*&quot;
+        ],
+        &quot;user&quot;: [
+          &quot;sekai&quot;
+        ],
+        &quot;user_id&quot;: [
+          1000
+        ],
+        &quot;clash_mode&quot;: &quot;direct&quot;,
+        &quot;network_type&quot;: [
+          &quot;wifi&quot;
+        ],
+        &quot;network_is_expensive&quot;: false,
+        &quot;network_is_constrained&quot;: false,
+        &quot;interface_address&quot;: {
+          &quot;en0&quot;: [
+            &quot;2000::/3&quot;
+          ]
+        },
+        &quot;network_interface_address&quot;: {
+          &quot;wifi&quot;: [
+            &quot;2000::/3&quot;
+          ]
+        },
+        &quot;default_interface_address&quot;: [
+          &quot;2000::/3&quot;
+        ],
+        &quot;wifi_ssid&quot;: [
+          &quot;My WIFI&quot;
+        ],
+        &quot;wifi_bssid&quot;: [
+          &quot;00:00:00:00:00:00&quot;
+        ],
+        &quot;preferred_by&quot;: [
+          &quot;tailscale&quot;,
+          &quot;wireguard&quot;
+        ],
+        &quot;dns_server_address&quot;: {
+          &quot;local&quot;: [
+            &quot;192.168.1.1/32&quot;
+          ]
+        },
+        &quot;dns_search_domain&quot;: {
+          &quot;ts-dns&quot;: [
+            &quot;example.ts.net&quot;
+          ]
+        },
+        &quot;source_mac_address&quot;: [
+          &quot;00:11:22:33:44:55&quot;
+        ],
+        &quot;source_hostname&quot;: [
+          &quot;my-device&quot;
+        ],
+        &quot;rule_set&quot;: [
+          &quot;geoip-cn&quot;,
+          &quot;geosite-cn&quot;
+        ],
+        // مهمل
+        &quot;rule_set_ipcidr_match_source&quot;: false,
+        &quot;rule_set_ip_cidr_match_source&quot;: false,
+        &quot;invert&quot;: false,
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      },
+      {
+        &quot;type&quot;: &quot;logical&quot;,
+        &quot;mode&quot;: &quot;and&quot;,
+        &quot;rules&quot;: [],
+        &quot;invert&quot;: false,
+        &quot;action&quot;: &quot;route&quot;,
+        &quot;outbound&quot;: &quot;direct&quot;
+      }
+    ]
+  }
+}
+
+</code></pre>
+<aside data-type="info" data-title="">
+<p>يمكنك حذف وسم مصفوفة JSON ‏[] عندما يحتوي المحتوى على عنصر واحد فقط</p>
+</aside>
+<h3 id="default-fields">الحقول الافتراضية</h3>
+<aside data-type="info" data-title="">
+<p>تستخدم القاعدة الافتراضية منطق المطابقة التالي:<br />
+(<code>domain</code> || <code>domain_suffix</code> || <code>domain_keyword</code> || <code>domain_regex</code> || <code>geosite</code> || <code>geoip</code> || <code>ip_cidr</code> || <code>ip_is_private</code>) &amp;&amp;<br />
+(<code>port</code> || <code>port_range</code>) &amp;&amp;<br />
+(<code>source_geoip</code> || <code>source_ip_cidr</code> || <code>source_ip_is_private</code>) &amp;&amp;<br />
+(<code>source_port</code> || <code>source_port_range</code>) &amp;&amp;<br />
+<code>الحقول الأخرى</code></p>
+<p>عندما تحتوي مجموعة قواعد على قاعدة افتراضية واحدة فقط دون <code>invert</code>، تُعتبَر حقولها مدمجة في القاعدة الخارجية وفق المنطق أعلاه؛ وإلا فتُطابَق بوصفها <code>other field</code>؛ وتحتفظ مجموعات القواعد المختلفة دائمًا بدلالة OR.</p>
+</aside>
+<h4 id="inbound">inbound</h4>
+<p>وسوم <a href="/ar/docs/configuration/inbound/">الوارد</a>.</p>
+<h4 id="ip_version">ip_version</h4>
+<p>4 أو 6.</p>
+<p>غير مقيد إذا كان فارغًا.</p>
+<h4 id="auth_user">auth_user</h4>
+<p>مطابقة اسم المستخدم الذي تمت مصادقته. راجع كل وارد للتفاصيل.</p>
+<h4 id="protocol">protocol</h4>
+<p>البروتوكول المُستكشَف، راجع <a href="/ar/docs/configuration/route/sniff/">استكشاف البروتوكول</a> للتفاصيل.</p>
+<h4 id="client">client</h4>
+<p>نوع العميل المُستكشَف، راجع <a href="/ar/docs/configuration/route/sniff/">استكشاف البروتوكول</a> للتفاصيل.</p>
+<h4 id="network">network</h4>
+<aside data-type="info" data-title="التغييرات في sing-box 1.13.0">
+<p>يمكنك مطابقة طلبات ICMP echo ‏(ping) عبر الشبكة الجديدة <code>icmp</code>.</p>
+<p>تنشأ هذه الحركة من الواردات <code>TUN</code> و<code>WireGuard</code> و<code>Tailscale</code>، ويمكن توجيهها إلى الصادرات <code>Direct</code> و<code>WireGuard</code> و<code>Tailscale</code>.</p>
+</aside>
+<p>مطابقة نوع الشبكة.</p>
+<p><code>tcp</code> أو <code>udp</code> أو <code>icmp</code>.</p>
+<h4 id="domain">domain</h4>
+<p>مطابقة النطاق الكامل.</p>
+<h4 id="domain_suffix">domain_suffix</h4>
+<p>مطابقة لاحقة النطاق.</p>
+<h4 id="domain_keyword">domain_keyword</h4>
+<p>مطابقة النطاق باستخدام كلمة مفتاحية.</p>
+<h4 id="domain_regex">domain_regex</h4>
+<p>مطابقة النطاق باستخدام تعبير نمطي.</p>
+<h4 id="geosite">geosite</h4>
+<aside data-type="error" data-title="مُهمَل في sing-box 1.8.0">
+<p>Geosite مُهمَل وستتم إزالته في sing-box 1.12.0، راجع <a href="/ar/docs/migration/#migrate-geosite-to-rule-sets">الترحيل</a>.</p>
+</aside>
+<p>مطابقة geosite.</p>
+<h4 id="source_geoip">source_geoip</h4>
+<aside data-type="error" data-title="مُهمَل في sing-box 1.8.0">
+<p>GeoIP مُهمَل وستتم إزالته في sing-box 1.12.0، راجع <a href="/ar/docs/migration/#migrate-geoip-to-rule-sets">الترحيل</a>.</p>
+</aside>
+<p>مطابقة geoip للمصدر.</p>
+<h4 id="geoip">geoip</h4>
+<aside data-type="error" data-title="مُهمَل في sing-box 1.8.0">
+<p>GeoIP مُهمَل وستتم إزالته في sing-box 1.12.0، راجع <a href="/ar/docs/migration/#migrate-geoip-to-rule-sets">الترحيل</a>.</p>
+</aside>
+<p>مطابقة geoip.</p>
+<h4 id="source_ip_cidr">source_ip_cidr</h4>
+<p>مطابقة IP CIDR للمصدر.</p>
+<h4 id="ip_is_private">ip_is_private</h4>
+<p>مطابقة عناوين IP غير العامة.</p>
+<h4 id="ip_cidr">ip_cidr</h4>
+<p>مطابقة IP CIDR.</p>
+<h4 id="source_ip_is_private">source_ip_is_private</h4>
+<p>مطابقة عناوين IP المصدر غير العامة.</p>
+<h4 id="source_port">source_port</h4>
+<p>مطابقة منفذ المصدر.</p>
+<h4 id="source_port_range">source_port_range</h4>
+<p>مطابقة نطاق منافذ المصدر.</p>
+<h4 id="port">port</h4>
+<p>مطابقة المنفذ.</p>
+<h4 id="port_range">port_range</h4>
+<p>مطابقة نطاق المنافذ.</p>
+<h4 id="process_name">process_name</h4>
+<aside data-type="info" data-title="">
+<p>مدعوم على Linux وWindows وmacOS فقط.</p>
+</aside>
+<p>مطابقة اسم العملية.</p>
+<h4 id="process_path">process_path</h4>
+<aside data-type="info" data-title="">
+<p>مدعوم على Linux وWindows وmacOS فقط.</p>
+</aside>
+<p>مطابقة مسار العملية.</p>
+<h4 id="process_path_regex">process_path_regex</h4>
+<aside data-type="info" data-title="">
+<p>مدعوم على Linux وWindows وmacOS فقط.</p>
+</aside>
+<p>مطابقة مسار العملية باستخدام تعبير نمطي.</p>
+<h4 id="package_name">package_name</h4>
+<p>مطابقة اسم حزمة Android.</p>
+<h4 id="package_name_regex">package_name_regex</h4>
+<aside data-type="info" data-title="منذ sing-box 1.14.0"></aside>
+<p>مطابقة اسم حزمة Android باستخدام تعبير نمطي.</p>
+<h4 id="user">user</h4>
+<aside data-type="info" data-title="">
+<p>مدعوم على Linux فقط.</p>
+</aside>
+<p>مطابقة اسم المستخدم.</p>
+<h4 id="user_id">user_id</h4>
+<aside data-type="info" data-title="">
+<p>مدعوم على Linux فقط.</p>
+</aside>
+<p>مطابقة معرّف المستخدم.</p>
+<h4 id="clash_mode">clash_mode</h4>
+<p>مطابقة وضع Clash.</p>
+<h4 id="network_type">network_type</h4>
+<aside data-type="info" data-title="">
+<p>مدعوم فقط في العملاء الرسومية على Android ومنصات Apple.</p>
+</aside>
+<p>مطابقة نوع الشبكة.</p>
+<p>القيم المتاحة: <code>wifi</code> و<code>cellular</code> و<code>ethernet</code> و<code>other</code>.</p>
+<h4 id="network_is_expensive">network_is_expensive</h4>
+<aside data-type="info" data-title="">
+<p>مدعوم فقط في العملاء الرسومية على Android ومنصات Apple.</p>
+</aside>
+<p>المطابقة إذا اعتُبرت الشبكة محدودة الاستخدام (Metered، على Android) أو مكلفة،
+مثل الشبكة الخلوية أو نقطة الاتصال الشخصية (على منصات Apple).</p>
+<h4 id="network_is_constrained">network_is_constrained</h4>
+<aside data-type="info" data-title="">
+<p>مدعوم فقط في العملاء الرسومية على منصات Apple.</p>
+</aside>
+<p>المطابقة إذا كانت الشبكة في وضع البيانات المنخفضة (Low Data Mode).</p>
+<h4 id="interface_address">interface_address</h4>
+<aside data-type="info" data-title="">
+<p>مدعوم على Linux وWindows وmacOS فقط.</p>
+</aside>
+<p>مطابقة عنوان الواجهة.</p>
+<h4 id="network_interface_address">network_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>مدعوم فقط في العملاء الرسومية على Android ومنصات Apple.</p>
+</aside>
+<p>مطابقة عنوان واجهة الشبكة (بالقيم نفسها المستخدمة في <code>network_type</code>).</p>
+<h4 id="default_interface_address">default_interface_address</h4>
+<aside data-type="info" data-title="">
+<p>مدعوم على Linux وWindows وmacOS فقط.</p>
+</aside>
+<p>مطابقة عنوان الواجهة الافتراضية.</p>
+<h4 id="wifi_ssid">wifi_ssid</h4>
+<p>مطابقة SSID لشبكة WiFi.</p>
+<p>راجع <a href="/ar/docs/configuration/shared/wifi-state/">حالة Wi-Fi</a> للتفاصيل.</p>
+<h4 id="wifi_bssid">wifi_bssid</h4>
+<p>مطابقة BSSID لشبكة WiFi.</p>
+<p>راجع <a href="/ar/docs/configuration/shared/wifi-state/">حالة Wi-Fi</a> للتفاصيل.</p>
+<h4 id="preferred_by">preferred_by</h4>
+<p>مطابقة المسارات المفضلة للصادرات المحددة.</p>
+<table>
+<thead>
+<tr><th>النوع</th><th>المطابقة</th></tr>
+</thead>
+<tbody>
+<tr><td><code>tailscale</code></td><td>مطابقة نطاقات MagicDNS وعناوين IP المسموح بها للأقران</td></tr>
+<tr><td><code>wireguard</code></td><td>مطابقة عناوين IP المسموح بها للأقران</td></tr>
+<tr><td><code>openvpn-client</code></td><td>مطابقة مسارات النفق ونطاقات split DNS ونطاقات البحث</td></tr>
+<tr><td><code>openconnect</code></td><td>مطابقة مسارات النفق ونطاقات split DNS ونطاقات البحث</td></tr>
+<tr><td><code>masque-client</code></td><td>مطابقة المسارات التي يعلن عنها الخادم</td></tr>
+<tr><td><code>masque-server</code></td><td>مطابقة العناوين المخصصة للعملاء والمسارات التي يعلن عنها العملاء</td></tr>
+<tr><td><code>ikev2-client</code></td><td>مطابقة المسارات المتفاوض عليها ونطاقات split DNS</td></tr>
+<tr><td><code>ikev2-server</code></td><td>مطابقة العناوين المخصصة للعملاء</td></tr>
+<tr><td><code>bridge</code></td><td>مطابقة جميع العناوين باستثناء العناوين المحلية للجهاز، فقط في <a href="/ar/docs/configuration/shared/pre-match/">pre-match</a></td></tr>
+</tbody>
+</table>
+<h4 id="dns_server_address">dns_server_address</h4>
+<aside data-type="info" data-title="منذ sing-box 1.15.0"></aside>
+<p>مطابقة عناوين الخوادم الخاصة بخوادم DNS المحددة.</p>
+<table>
+<thead>
+<tr><th>النوع</th><th>المطابقة</th></tr>
+</thead>
+<tbody>
+<tr><td><code>local</code></td><td>مطابقة خوادم DNS للنظام</td></tr>
+<tr><td><code>dhcp</code></td><td>مطابقة خوادم DNS من DHCP</td></tr>
+<tr><td><code>resolved</code></td><td>مطابقة خوادم DNS من روابط systemd-resolved</td></tr>
+<tr><td><code>tailscale</code></td><td>مطابقة محلّلات DNS في tailnet</td></tr>
+<tr><td><code>openvpn</code></td><td>مطابقة خوادم DNS التي يدفعها خادم VPN</td></tr>
+<tr><td><code>openconnect</code></td><td>مطابقة خوادم DNS التي يدفعها خادم VPN</td></tr>
+<tr><td><code>ikev2</code></td><td>مطابقة خوادم DNS التي يدفعها خادم VPN</td></tr>
+</tbody>
+</table>
+<h4 id="dns_search_domain">dns_search_domain</h4>
+<aside data-type="info" data-title="منذ sing-box 1.15.0"></aside>
+<p>مطابقة نطاقات البحث الخاصة بخوادم DNS المحددة.</p>
+<table>
+<thead>
+<tr><th>النوع</th><th>المطابقة</th></tr>
+</thead>
+<tbody>
+<tr><td><code>local</code></td><td>مطابقة نطاقات البحث للنظام</td></tr>
+<tr><td><code>dhcp</code></td><td>مطابقة نطاقات البحث من DHCP</td></tr>
+<tr><td><code>resolved</code></td><td>مطابقة نطاقات البحث من روابط systemd-resolved</td></tr>
+<tr><td><code>tailscale</code></td><td>مطابقة نطاقات البحث في tailnet</td></tr>
+<tr><td><code>openvpn</code></td><td>مطابقة نطاقات البحث التي يدفعها خادم VPN</td></tr>
+<tr><td><code>openconnect</code></td><td>مطابقة نطاقات البحث التي يدفعها خادم VPN</td></tr>
+<tr><td><code>ikev2</code></td><td>مطابقة نطاقات split DNS التي يدفعها خادم VPN</td></tr>
+</tbody>
+</table>
+<h4 id="source_mac_address">source_mac_address</h4>
+<aside data-type="info" data-title="منذ sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>مدعوم فقط على Linux وmacOS، أو في العملاء الرسومية على Android وmacOS. راجع <a href="/ar/docs/configuration/shared/neighbor/">تحليل الجيران</a> للإعداد.</p>
+</aside>
+<p>مطابقة عنوان MAC لجهاز المصدر.</p>
+<h4 id="source_hostname">source_hostname</h4>
+<aside data-type="info" data-title="منذ sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="">
+<p>مدعوم فقط على Linux وmacOS، أو في العملاء الرسومية على Android وmacOS. راجع <a href="/ar/docs/configuration/shared/neighbor/">تحليل الجيران</a> للإعداد.</p>
+</aside>
+<p>مطابقة اسم مضيف جهاز المصدر من عقود DHCP.</p>
+<h4 id="rule_set">rule_set</h4>
+<p>مطابقة <a href="/ar/docs/configuration/route/#rule_set">مجموعة القواعد</a>.</p>
+<h4 id="rule_set_ipcidr_match_source">rule_set_ipcidr_match_source</h4>
+<aside data-type="error" data-title="مُهمَل في sing-box 1.10.0">
+<p>أُعيدت تسمية <code>rule_set_ipcidr_match_source</code> إلى <code>rule_set_ip_cidr_match_source</code> وستتم إزالته في sing-box 1.11.0.</p>
+</aside>
+<p>جعل <code>ip_cidr</code> في مجموعات القواعد يطابق عنوان IP المصدر.</p>
+<h4 id="rule_set_ip_cidr_match_source">rule_set_ip_cidr_match_source</h4>
+<p>جعل <code>ip_cidr</code> في مجموعات القواعد يطابق عنوان IP المصدر.</p>
+<h4 id="invert">invert</h4>
+<p>عكس نتيجة المطابقة.</p>
+<h4 id="action">action</h4>
+<p><strong>مطلوب</strong></p>
+<p>راجع <a href="/ar/docs/configuration/route/rule_action/">إجراءات القواعد</a> للتفاصيل.</p>
+<h4 id="outbound">outbound</h4>
+<aside data-type="error" data-title="مُهمَل في sing-box 1.11.0">
+<p>نُقل إلى <a href="/ar/docs/configuration/route/rule_action/#route">إجراء القاعدة</a>.</p>
+</aside>
+<h3 id="logical-fields">الحقول المنطقية</h3>
+<h4 id="type">type</h4>
+<p><code>logical</code></p>
+<h4 id="mode">mode</h4>
+<p><strong>مطلوب</strong></p>
+<p><code>and</code> أو <code>or</code></p>
+<h4 id="rules">rules</h4>
+<p><strong>مطلوب</strong></p>
+<p>القواعد المُضمَّنة.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ar","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"قاعدة التوجيه","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/route/rule","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ar","slug":["configuration","route","rule"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ar","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ar","dir":"rtl","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"قاعدة التوجيه · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ar/docs/configuration/route/rule/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

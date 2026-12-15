@@ -1,0 +1,193 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T2113,<h2 id="instalasi-dari-repositori">Instalasi dari Repositori</h2>
+<section>
+<section data-tab="Debian / APT">
+<pre><code class="language-bash">sudo mkdir -p /etc/apt/keyrings &amp;&amp;
+   sudo curl -fsSL https://sing-box.app/gpg.key -o /etc/apt/keyrings/sagernet.asc &amp;&amp;
+   sudo chmod a+r /etc/apt/keyrings/sagernet.asc &amp;&amp;
+   echo '
+Types: deb
+URIs: https://deb.sagernet.org/
+Suites: *
+Components: *
+Enabled: yes
+Signed-By: /etc/apt/keyrings/sagernet.asc
+' | sudo tee /etc/apt/sources.list.d/sagernet.sources &amp;&amp;
+   sudo apt-get update &amp;&amp;
+   sudo apt-get install sing-box # or sing-box-testing
+</code></pre>
+</section>
+<section data-tab="Redhat / DNF 5">
+<pre><code class="language-bash">sudo dnf config-manager addrepo --from-repofile=https://sing-box.app/sing-box.repo &amp;&amp;
+sudo dnf install sing-box # or sing-box-testing
+</code></pre>
+</section>
+<section data-tab="Redhat / DNF 4">
+<pre><code class="language-bash">sudo dnf -y install dnf-plugins-core &amp;&amp;
+sudo dnf config-manager --add-repo https://sing-box.app/sing-box.repo &amp;&amp;
+sudo dnf install sing-box # or sing-box-testing
+</code></pre>
+</section>
+</section>
+<aside data-type="info" data-title="">
+<p>Jika Anda sudah menginstal <code>sing-box-beta</code>, beralihlah ke <code>sing-box-testing</code> tanpa kehilangan <code>/etc/sing-box/config.json</code>:</p>
+<ul>
+<li>Debian / APT: <code>sudo apt-get update &amp;&amp; sudo apt-get remove sing-box-beta &amp;&amp; sudo apt-get install sing-box-testing</code> (jangan gunakan <code>purge</code>; pertahankan file konfigurasi yang ada jika diminta)</li>
+<li>Redhat / DNF: <code>sudo dnf swap sing-box-beta sing-box-testing</code></li>
+</ul>
+<p>Jika layanan <code>sing-box</code> sebelumnya sudah berjalan, jalankan <code>sudo systemctl restart sing-box</code> setelah beralih.</p>
+</aside>
+<h2 id="instalasi-manual">Instalasi Manual</h2>
+<p>Skrip ini mengunduh dan menginstal paket terbaru dari GitHub releases
+untuk distribusi Linux berbasis deb atau rpm, ArchLinux, dan OpenWrt.</p>
+<pre><code class="language-shell">curl -fsSL https://sing-box.app/install.sh | sh
+</code></pre>
+<p>atau versi beta terbaru:</p>
+<pre><code class="language-shell">curl -fsSL https://sing-box.app/install.sh | sh -s -- --beta
+</code></pre>
+<p>atau versi tertentu:</p>
+<pre><code class="language-shell">curl -fsSL https://sing-box.app/install.sh | sh -s -- --version &lt;version&gt;
+</code></pre>
+<h2 id="instalasi-terkelola">Instalasi Terkelola</h2>
+<section>
+<section data-tab="Linux">
+<table>
+<thead>
+<tr><th>Jenis</th><th>Platform</th><th>Perintah</th><th>Tautan</th></tr>
+</thead>
+<tbody>
+<tr><td>pacman</td><td>Arch Linux</td><td><code>pacman -S sing-box</code></td><td><a href="https://archlinux.org/packages/extra/x86_64/sing-box/"><img src="https://repology.org/badge/version-for-repo/arch/sing-box.svg" alt="Arch Linux package" /></a></td></tr>
+<tr><td>nixpkgs</td><td>NixOS</td><td><code>nix-env -iA nixos.sing-box</code></td><td><a href="https://github.com/NixOS/nixpkgs/blob/nixos-unstable/pkgs/by-name/si/sing-box/package.nix"><img src="https://repology.org/badge/version-for-repo/nix_unstable/sing-box.svg" alt="nixpkgs unstable package" /></a></td></tr>
+<tr><td>Homebrew</td><td>macOS / Linux</td><td><code>brew install sing-box</code></td><td><a href="https://formulae.brew.sh/formula/sing-box"><img src="https://repology.org/badge/version-for-repo/homebrew/sing-box.svg" alt="Homebrew package" /></a></td></tr>
+<tr><td>APK</td><td>Alpine</td><td><code>apk add sing-box</code></td><td><a href="https://pkgs.alpinelinux.org/packages?name=sing-box"><img src="https://repology.org/badge/version-for-repo/alpine_edge/sing-box.svg" alt="Alpine Linux Edge package" /></a></td></tr>
+<tr><td>DEB</td><td>AOSC</td><td><code>oma install sing-box</code></td><td><a href="https://packages.aosc.io/packages/sing-box"><img src="https://repology.org/badge/version-for-repo/aosc/sing-box.svg" alt="AOSC package" /></a></td></tr>
+</tbody>
+</table>
+</section>
+<section data-tab="macOS">
+<table>
+<thead>
+<tr><th>Jenis</th><th>Platform</th><th>Perintah</th><th>Tautan</th></tr>
+</thead>
+<tbody>
+<tr><td>Homebrew</td><td>macOS</td><td><code>brew install sing-box</code></td><td><a href="https://formulae.brew.sh/formula/sing-box"><img src="https://repology.org/badge/version-for-repo/homebrew/sing-box.svg" alt="Homebrew package" /></a></td></tr>
+</tbody>
+</table>
+</section>
+<section data-tab="Windows">
+<table>
+<thead>
+<tr><th>Jenis</th><th>Platform</th><th>Perintah</th><th>Tautan</th></tr>
+</thead>
+<tbody>
+<tr><td>Scoop</td><td>Windows</td><td><code>scoop install sing-box</code></td><td><a href="https://github.com/ScoopInstaller/Main/blob/master/bucket/sing-box.json"><img src="https://repology.org/badge/version-for-repo/scoop/sing-box.svg" alt="Scoop package" /></a></td></tr>
+<tr><td>Chocolatey</td><td>Windows</td><td><code>choco install sing-box</code></td><td><a href="https://chocolatey.org/packages/sing-box"><img src="https://repology.org/badge/version-for-repo/chocolatey/sing-box.svg" alt="Chocolatey package" /></a></td></tr>
+<tr><td>winget</td><td>Windows</td><td><code>winget install --id SagerNet.sing-box --exact</code></td><td><a href="https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SagerNet/sing-box"><img src="https://img.shields.io/winget/v/SagerNet.sing-box.svg" alt="winget package" /></a></td></tr>
+</tbody>
+</table>
+</section>
+<section data-tab="Android">
+<table>
+<thead>
+<tr><th>Jenis</th><th>Platform</th><th>Perintah</th><th>Tautan</th></tr>
+</thead>
+<tbody>
+<tr><td>Termux</td><td>Android</td><td><code>pkg install sing-box</code></td><td><a href="https://github.com/termux/termux-packages/tree/master/packages/sing-box"><img src="https://repology.org/badge/version-for-repo/termux/sing-box.svg" alt="Termux package" /></a></td></tr>
+</tbody>
+</table>
+</section>
+<section data-tab="FreeBSD">
+<table>
+<thead>
+<tr><th>Jenis</th><th>Platform</th><th>Perintah</th><th>Tautan</th></tr>
+</thead>
+<tbody>
+<tr><td>FreshPorts</td><td>FreeBSD</td><td><code>pkg install sing-box</code></td><td><a href="https://www.freshports.org/net/sing-box"><img src="https://repology.org/badge/version-for-repo/freebsd/sing-box.svg" alt="FreeBSD port" /></a></td></tr>
+</tbody>
+</table>
+</section>
+</section>
+<h2 id="sumber-bermasalah">Sumber Bermasalah</h2>
+<table>
+<thead>
+<tr><th>Jenis</th><th>Platform</th><th>Tautan</th><th>Masalah</th></tr>
+</thead>
+<tbody>
+<tr><td>APK</td><td>Alpine</td><td><a href="https://gitlab.alpinelinux.org/alpine/aports/-/tree/master/community/sing-box">aports</a></td><td>Modifikasi daftar build tag yang bermasalah</td></tr>
+<tr><td>Termux</td><td>Android</td><td><a href="https://github.com/termux/termux-packages/tree/master/packages/sing-box">termux-packages</a></td><td>Modifikasi daftar build tag yang bermasalah</td></tr>
+<tr><td>FreshPorts</td><td>FreeBSD</td><td><a href="https://www.freshports.org/net/sing-box">FreeBSD ports</a></td><td>Modifikasi daftar build tag yang bermasalah</td></tr>
+</tbody>
+</table>
+<p>Jika Anda pengguna sumber tersebut, silakan laporkan masalah kepada mereka:</p>
+<ol>
+<li>Jangan mengubah build tag rilis tanpa memahami sepenuhnya fungsionalitas terkait: mengaktifkan tag non-default
+dapat menurunkan performa; tidak adanya tag default dapat membingungkan pengguna.</li>
+<li>sing-box mendukung kompilasi dengan beberapa versi Go yang lebih lama, tetapi tidak disarankan (terutama versi yang
+sudah tidak didukung oleh Go).</li>
+</ol>
+<h2 id="manajemen-layanan">Manajemen Layanan</h2>
+<p>Untuk sistem Linux dengan <a href="https://systemd.io/">systemd</a>, biasanya instalasi sudah menyertakan layanan sing-box,
+Anda dapat mengelola layanan tersebut dengan perintah berikut:</p>
+<table>
+<thead>
+<tr><th>Operasi</th><th>Perintah</th></tr>
+</thead>
+<tbody>
+<tr><td>Aktifkan</td><td><code>sudo systemctl enable sing-box</code></td></tr>
+<tr><td>Nonaktifkan</td><td><code>sudo systemctl disable sing-box</code></td></tr>
+<tr><td>Mulai</td><td><code>sudo systemctl start sing-box</code></td></tr>
+<tr><td>Hentikan</td><td><code>sudo systemctl stop sing-box</code></td></tr>
+<tr><td>Matikan paksa</td><td><code>sudo systemctl kill sing-box</code></td></tr>
+<tr><td>Mulai ulang</td><td><code>sudo systemctl restart sing-box</code></td></tr>
+<tr><td>Log</td><td><code>sudo journalctl -u sing-box --output cat -e</code></td></tr>
+<tr><td>Log baru</td><td><code>sudo journalctl -u sing-box --output cat -f</code></td></tr>
+</tbody>
+</table>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"id","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Manajer Paket","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"installation/package-manager","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"id","slug":["installation","package-manager"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"id","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"id","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Manajer Paket · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/id/docs/installation/package-manager/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

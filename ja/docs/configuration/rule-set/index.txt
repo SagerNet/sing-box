@@ -1,0 +1,142 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/rule-set","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ja","slug":["configuration","rule-set"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ja","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ja","docs","configuration","rule-set",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ja","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T15f0,<aside data-type="info" data-title="sing-box 1.14.0での変更">
+<ul>
+<li>➕ <a href="#http_client">http_client</a></li>
+<li>⏳ <a href="#download_detour">download_detour</a></li>
+<li>⚠️ <a href="#tag">tag</a></li>
+<li>➕ <a href="#initial_path">initial_path</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.10.0での変更">
+<p>➕ <code>type: inline</code></p>
+</aside>
+<h3 id="構造">構造</h3>
+<section>
+<section data-tab="インライン">
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;inline&quot;, // 省略可能
+  &quot;tag&quot;: &quot;&quot;,
+  &quot;rules&quot;: []
+}
+</code></pre>
+</section>
+<section data-tab="ローカルファイル">
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;local&quot;,
+  &quot;tag&quot;: &quot;&quot;, // または []
+  &quot;format&quot;: &quot;source&quot;, // または binary
+  &quot;path&quot;: &quot;&quot;
+}
+</code></pre>
+</section>
+<section data-tab="リモートファイル">
+<aside data-type="info" data-title="">
+<p><code>experimental.cache_file.enabled</code>が有効な場合、リモートルールセットはキャッシュされます。</p>
+</aside>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;remote&quot;,
+  &quot;tag&quot;: &quot;&quot;, // または []
+  &quot;format&quot;: &quot;source&quot;, // または binary
+  &quot;url&quot;: &quot;&quot;,
+  &quot;initial_path&quot;: &quot;&quot;,
+  &quot;http_client&quot;: &quot;&quot;, // または {}
+  &quot;update_interval&quot;: &quot;&quot;,
+
+  // 非推奨
+
+  &quot;download_detour&quot;: &quot;&quot;
+}
+</code></pre>
+</section>
+</section>
+<h3 id="フィールド">フィールド</h3>
+<h4 id="type">type</h4>
+<p><strong>必須</strong></p>
+<p>ルールセットの種類。<code>local</code>または<code>remote</code>。</p>
+<h4 id="tag">tag</h4>
+<p><strong>必須</strong></p>
+<p>ルールセットのタグ。</p>
+<aside data-type="info" data-title="sing-box 1.14.0以降">
+<p><code>tag</code>にはタグのリストも指定でき、その他のオプションを共有する複数のルールセットを一度に定義できます。</p>
+<p><code>path</code>、<code>url</code>、または<code>initial_path</code>内の<code>{tag}</code>プレースホルダは各タグに置き換えられます。複数のタグを設定する場合は必須です。</p>
+<p>複数のタグは<code>type: inline</code>と競合します。</p>
+</aside>
+<h3 id="インラインフィールド">インラインフィールド</h3>
+<h4 id="rules">rules</h4>
+<p><strong>必須</strong></p>
+<p><a href="/ja/docs/configuration/rule-set/headless-rule/">ヘッドレスルール</a>のリスト。</p>
+<h3 id="ローカルまたはリモートフィールド">ローカルまたはリモートフィールド</h3>
+<h4 id="format">format</h4>
+<p><strong>必須</strong></p>
+<p>ルールセットファイルの形式。<code>source</code>または<code>binary</code>。</p>
+<p><code>path</code>または<code>url</code>の拡張子が<code>json</code>または<code>srs</code>の場合は省略可能です。</p>
+<h3 id="ローカルフィールド">ローカルフィールド</h3>
+<h4 id="path">path</h4>
+<p><strong>必須</strong></p>
+<aside data-type="info" data-title="">
+<p>ファイルが変更されると自動的に再読み込みされます。</p>
+</aside>
+<p>ルールセットのファイルパス。</p>
+<h3 id="リモートフィールド">リモートフィールド</h3>
+<h4 id="url">url</h4>
+<p><strong>必須</strong></p>
+<p>ルールセットのダウンロードURL。</p>
+<h4 id="initial_path">initial_path</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<p>ルールセットの初期内容のファイルパス。</p>
+<p>キャッシュされたルールセットがない場合に、起動時に使用されます。</p>
+<h4 id="http_client">http_client</h4>
+<aside data-type="info" data-title="sing-box 1.14.0以降"></aside>
+<p>ルールセットのダウンロードに使用するHTTPクライアント。</p>
+<p>詳細は<a href="/ja/docs/configuration/shared/http-client/">HTTPクライアントフィールド</a>を参照してください。</p>
+<p>空の場合はデフォルトのHTTPクライアントが使用されます。これは<a href="/ja/docs/configuration/route/#default_http_client"><code>default_http_client</code></a>で指定されたもの、または<code>default_http_client</code>が空の場合はトップレベルの<code>http_clients</code>の最初のエントリです。</p>
+<aside data-type="error" data-title="暗黙のデフォルトはsing-box 1.14.0で非推奨">
+<p><code>http_clients</code>と<code>default_http_client</code>のどちらも設定されていない場合、デフォルトアウトバウンドを経由して接続する暗黙のHTTPクライアントが使用されます。
+この暗黙のデフォルトはsing-box 1.14.0で非推奨となり、sing-box 1.16.0で削除されます。代わりに<code>http_clients</code>を定義してください。</p>
+</aside>
+<h4 id="update_interval">update_interval</h4>
+<p>ルールセットの更新間隔。</p>
+<p>空の場合は<code>1d</code>が使用されます。</p>
+<h4 id="download_detour">download_detour</h4>
+<aside data-type="error" data-title="sing-box 1.14.0で非推奨">
+<p><code>download_detour</code>はsing-box 1.14.0で非推奨となり、sing-box 1.16.0で削除されます。代わりに<code>http_client</code>を使用してください。</p>
+</aside>
+<p>ルールセットのダウンロードに使用するアウトバウンドのタグ。</p>
+14:["$","$L23",null,{"lang":"ja","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"ルールセット","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"ルールセット · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ja/docs/configuration/rule-set/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

@@ -1,0 +1,442 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T5fb4,<aside data-type="info" data-title="Siden sing-box 1.14.0"></aside>
+<aside data-type="info" data-title="Ændringer i sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#on_demand">on_demand</a></li>
+</ul>
+</aside>
+<p><strong>Kun klient</strong></p>
+<h2 id="structure">Struktur</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;openconnect&quot;,
+  &quot;tag&quot;: &quot;oc-client&quot;,
+
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+
+  ... // UDP NAT-felter
+
+  &quot;server&quot;: &quot;vpn.example.com&quot;,
+  &quot;flavor&quot;: &quot;anyconnect&quot;,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;auth_group&quot;: &quot;&quot;,
+  &quot;cookie&quot;: &quot;&quot;,
+  &quot;token&quot;: {
+    &quot;mode&quot;: &quot;&quot;,
+    &quot;secret&quot;: &quot;&quot;,
+    &quot;secret_path&quot;: &quot;&quot;,
+    &quot;pin&quot;: &quot;&quot;,
+    &quot;password&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;counter&quot;: 0
+  },
+  &quot;reported_os&quot;: &quot;&quot;,
+  &quot;user_agent&quot;: &quot;&quot;,
+  &quot;version&quot;: &quot;&quot;,
+  &quot;local_hostname&quot;: &quot;&quot;,
+  &quot;mobile&quot;: {
+    &quot;platform_version&quot;: &quot;&quot;,
+    &quot;device_type&quot;: &quot;&quot;,
+    &quot;device_unique_id&quot;: &quot;&quot;
+  },
+  &quot;csd&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;hip&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;
+  },
+  &quot;tncc&quot;: {
+    &quot;wrapper_path&quot;: &quot;&quot;,
+    &quot;device_id&quot;: &quot;&quot;,
+    &quot;user_agent&quot;: &quot;&quot;,
+    &quot;machine_identification_enabled&quot;: false,
+    &quot;certificates&quot;: [
+      {
+        &quot;certificate&quot;: [],
+        &quot;certificate_path&quot;: &quot;&quot;
+      }
+    ]
+  },
+  &quot;fortinet_host_check&quot;: {
+    &quot;hostcheck&quot;: &quot;&quot;,
+    &quot;check_virtual_desktop&quot;: &quot;&quot;
+  },
+  &quot;no_udp&quot;: false,
+  &quot;dtls_local_port&quot;: 0,
+  &quot;compression_disabled&quot;: false,
+  &quot;compression_mode&quot;: &quot;&quot;,
+  &quot;ipv6_disabled&quot;: false,
+  &quot;http_keepalive_disabled&quot;: false,
+  &quot;xml_post_disabled&quot;: false,
+  &quot;external_auth_disabled&quot;: false,
+  &quot;password_authentication_disabled&quot;: false,
+  &quot;tcp_keep_alive_enabled&quot;: false,
+  &quot;pfs&quot;: false,
+  &quot;mtu&quot;: 0,
+  &quot;base_mtu&quot;: 0,
+  &quot;dpd_interval&quot;: &quot;&quot;,
+  &quot;reconnect_timeout&quot;: &quot;&quot;,
+  &quot;trojan_interval&quot;: &quot;&quot;,
+  &quot;queue_length&quot;: 0,
+  &quot;allow_insecure_crypto&quot;: false,
+  &quot;tls&quot;: {
+    &quot;insecure&quot;: false,
+    &quot;server_name&quot;: &quot;&quot;,
+    &quot;peer_fingerprint&quot;: [],
+    &quot;system_trust_disabled&quot;: false,
+    &quot;certificate_authority&quot;: [],
+    &quot;certificate_authority_path&quot;: &quot;&quot;,
+    &quot;client_certificate&quot;: [],
+    &quot;client_certificate_path&quot;: &quot;&quot;,
+    &quot;client_key&quot;: [],
+    &quot;client_key_path&quot;: &quot;&quot;,
+    &quot;client_key_password&quot;: &quot;&quot;,
+    &quot;mca_certificate&quot;: [],
+    &quot;mca_certificate_path&quot;: &quot;&quot;,
+    &quot;mca_key&quot;: [],
+    &quot;mca_key_path&quot;: &quot;&quot;,
+    &quot;mca_key_password&quot;: &quot;&quot;
+  },
+  &quot;form_entries&quot;: [
+    {
+      &quot;form_id&quot;: &quot;&quot;,
+      &quot;submission_key&quot;: &quot;&quot;,
+      &quot;name&quot;: &quot;&quot;,
+      &quot;value&quot;: &quot;&quot;,
+      &quot;promote&quot;: false
+    }
+  ],
+  &quot;on_demand&quot;: false,
+
+  ... // Dial-felter
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Du kan udelade JSON-arrayens [] når indholdet kun består af ét element.</p>
+</aside>
+<h2 id="fields">Felter</h2>
+<h3 id="system">system</h3>
+<p>Brug en systemgrænseflade.</p>
+<p>Kræver rettigheder og må ikke være i konflikt med eksisterende systemgrænseflader.</p>
+<p>Hvis det er deaktiveret, bruger sing-box den interne netværksstak.</p>
+<h3 id="name">name</h3>
+<p>Brugerdefineret navn på systemgrænsefladen.</p>
+<p>Som standard bruges et automatisk genereret grænsefladenavn til <code>oc</code>.</p>
+<h3 id="server">server</h3>
+<p><strong>Påkrævet</strong></p>
+<p>HTTPS-URL til OpenConnect-VPN-serveren.</p>
+<p>Skemaet <code>https://</code> tilføjes, hvis det udelades. Brugeroplysninger, forespørgsler og fragmenter i URL'en understøttes ikke.</p>
+<h3 id="flavor">flavor</h3>
+<p>OpenConnect-protokolvariant, en af <code>anyconnect</code>, <code>gp</code>, <code>fortinet</code>, <code>f5</code>, <code>pulse</code> eller <code>nc</code>.</p>
+<p><code>anyconnect</code> bruges som standard.</p>
+<h3 id="username">username</h3>
+<p>Brugernavn, der bruges til at udfylde matchende felter i godkendelsesformularer.</p>
+<h3 id="password">password</h3>
+<p>Adgangskode, der bruges til at udfylde matchende felter i godkendelsesformularer.</p>
+<h3 id="auth_group">auth_group</h3>
+<p>Godkendelsesgruppe, der bruges til på forhånd at vælge en matchende gruppe, realm, domæne eller gateway, når den valgte variant understøtter det.</p>
+<h3 id="cookie">cookie</h3>
+<p>Eksisterende godkendelsessession, der bruges til at oprette forbindelse uden først at bede om loginoplysninger.</p>
+<p>Det accepterede format afhænger af <code>flavor</code>:</p>
+<ul>
+<li><code>anyconnect</code>: En <code>webvpn</code>-værdi eller en semikolonsepareret cookieliste, der indeholder <code>webvpn</code>.</li>
+<li><code>gp</code>: Hele den godkendte forespørgselsstreng, der returneres af GlobalProtect-godkendelsen.</li>
+<li><code>nc</code>: En <code>DSID</code>-værdi eller en semikolonsepareret cookieliste, der indeholder <code>DSID</code>.</li>
+<li><code>pulse</code>: Den rå værdi af Pulse-godkendelsescookien.</li>
+<li><code>f5</code>: En <code>MRHSession</code>-værdi eller en semikolonsepareret cookieliste, der indeholder <code>MRHSession</code> og eventuelt <code>F5_ST</code>.</li>
+<li><code>fortinet</code>: En <code>SVPNCOOKIE</code>-værdi eller en semikolonsepareret cookieliste, der indeholder <code>SVPNCOOKIE</code>.</li>
+</ul>
+<p>Hvis serveren afviser den angivne session, forsøges almindelig godkendelse.</p>
+<h3 id="token">token</h3>
+<p>Tokenkonfiguration til automatisk at besvare matchende tokenfelter eller HTTP Bearer-godkendelse.</p>
+<p>Et af <code>token.secret</code> eller <code>token.secret_path</code> er påkrævet.</p>
+<h3 id="tokenmode">token.mode</h3>
+<p><strong>Påkrævet</strong></p>
+<p>Tokentilstand, en af:</p>
+<ul>
+<li><code>totp</code>: Tidsbaseret engangsadgangskode.</li>
+<li><code>hotp</code>: HMAC-baseret engangsadgangskode.</li>
+<li><code>stoken</code>: RSA SecurID-softwaretoken.</li>
+<li><code>oidc</code>: OIDC-adgangstoken, der bruges til HTTP Bearer-godkendelse.</li>
+</ul>
+<h3 id="tokensecret">token.secret</h3>
+<p>Hemmelighed for softwaretoken.</p>
+<p>For <code>totp</code> og <code>hotp</code> kan dette være en Base32-hemmelighed, en hemmelighed med præfikset <code>base32:</code> eller en <code>otpauth://</code>-URI af den matchende type.</p>
+<p>For <code>stoken</code> er dette det kodede indhold af RSA SecurID CTF-tokenet.</p>
+<p>For <code>oidc</code> er dette adgangstokenets værdi.</p>
+<p>Kan ikke kombineres med <code>token.secret_path</code>.</p>
+<h3 id="tokensecret_path">token.secret_path</h3>
+<p>Sti til hemmeligheden for softwaretoken eller OIDC-adgangstoken.</p>
+<p>Kan ikke kombineres med <code>token.secret</code>.</p>
+<h3 id="tokenpin">token.pin</h3>
+<p>RSA SecurID-pinkode til tilstanden <code>stoken</code>.</p>
+<h3 id="tokenpassword">token.password</h3>
+<p>Adgangskode til at dekryptere et adgangskodebeskyttet RSA SecurID-token i tilstanden <code>stoken</code>.</p>
+<h3 id="tokendevice_id">token.device_id</h3>
+<p>Enheds-id til at dekryptere et enhedsbundet RSA SecurID-token i tilstanden <code>stoken</code>.</p>
+<h3 id="tokencounter">token.counter</h3>
+<p>Startværdi for tælleren i tilstanden <code>hotp</code>.</p>
+<p>Hvis værdien er nul, bruges tælleren fra en <code>otpauth://</code>-URI, hvis den findes; ellers starter tælleren ved nul.</p>
+<h3 id="reported_os">reported_os</h3>
+<p>Styresystemidentitet, der rapporteres til VPN-serveren, når den valgte variant understøtter det.</p>
+<p>For <code>anyconnect</code>, <code>gp</code> og <code>pulse</code> understøttes værdierne <code>linux</code>, <code>linux-64</code>, <code>win</code>, <code>mac-intel</code>, <code>android</code> og <code>apple-ios</code>.</p>
+<p>Standardværdien vælges ud fra systemplatformen: <code>win</code> på Windows, <code>mac-intel</code> på macOS, <code>android</code> på Android, <code>apple-ios</code> på iOS og <code>linux-64</code> eller <code>linux</code> på andre 64- eller 32-bit-systemer.</p>
+<h3 id="user_agent">user_agent</h3>
+<p>Brugeragent, der rapporteres til VPN-serveren, når den valgte variant understøtter det.</p>
+<p>Standardværdien afhænger af varianten. AnyConnect, Network Connect, Pulse og F5 bruger <code>AnyConnect-compatible OpenConnect VPN Agent v9.21</code>; GlobalProtect bruger <code>PAN GlobalProtect</code>; Fortinet bruger <code>Mozilla/5.0 SV1</code>.</p>
+<h3 id="version">version</h3>
+<p>Klientversion, der rapporteres separat fra <code>user_agent</code>, når den valgte variant understøtter det.</p>
+<p><code>v9.21</code> bruges som standard.</p>
+<h3 id="local_hostname">local_hostname</h3>
+<p>Lokalt værtsnavn, der rapporteres til VPN-serveren, når den valgte variant understøtter det.</p>
+<p>Som standard bruges systemets værtsnavn eller <code>localhost</code>, hvis det ikke er tilgængeligt.</p>
+<h3 id="mobile">mobile</h3>
+<p>Identitet for AnyConnect-mobilklient. Når den er konfigureret, er alle tre felter påkrævet.</p>
+<h3 id="mobileplatform_version">mobile.platform_version</h3>
+<p>Version af mobilstyresystemet, der rapporteres til AnyConnect-serveren.</p>
+<h3 id="mobiledevice_type">mobile.device_type</h3>
+<p>Mobilenhedens model eller type, der rapporteres til AnyConnect-serveren.</p>
+<h3 id="mobiledevice_unique_id">mobile.device_unique_id</h3>
+<p>Mobilenhedens id, der rapporteres til AnyConnect-serveren.</p>
+<h3 id="csd">csd</h3>
+<p>Indstillinger for AnyConnect CSD/host scan-overholdelse.</p>
+<p>Indbygget CSD-håndtering bruges som standard, når serveren anmoder om det.</p>
+<h3 id="csdwrapper_path">csd.wrapper_path</h3>
+<p>Sti til en ekstern eksekverbar AnyConnect CSD-wrapper.</p>
+<p>Hvis feltet er tomt, bruges indbygget CSD-håndtering.</p>
+<h3 id="hip">hip</h3>
+<p>Indstillinger for GlobalProtect HIP-tjek og -rapport.</p>
+<p>Indbygget HIP-rapportering bruges som standard, når serveren anmoder om det.</p>
+<h3 id="hipwrapper_path">hip.wrapper_path</h3>
+<p>Sti til en ekstern eksekverbar wrapper til GlobalProtect HIP-rapporter.</p>
+<p>Hvis feltet er tomt, bruges indbygget HIP-rapportering.</p>
+<h3 id="tncc">tncc</h3>
+<p>Indstillinger for Network Connect TNCC-overholdelse.</p>
+<p>Indbygget TNCC-håndtering bruges som standard, når serveren anmoder om det.</p>
+<h3 id="tnccwrapper_path">tncc.wrapper_path</h3>
+<p>Sti til en ekstern eksekverbar Network Connect TNCC-wrapper.</p>
+<p>Hvis feltet er tomt, bruges indbygget TNCC-håndtering.</p>
+<p>Kan ikke kombineres med <code>tncc.device_id</code>, <code>tncc.user_agent</code>, <code>tncc.machine_identification_enabled</code> og <code>tncc.certificates</code>.</p>
+<h3 id="tnccdevice_id">tncc.device_id</h3>
+<p>Enheds-id, der rapporteres af den indbyggede TNCC-handler.</p>
+<p>Kan ikke kombineres med <code>tncc.wrapper_path</code>.</p>
+<h3 id="tnccuser_agent">tncc.user_agent</h3>
+<p>Brugeragent, der bruges af den indbyggede TNCC-handler.</p>
+<p><code>Neoteris HC Http</code> bruges som standard.</p>
+<p>Kan ikke kombineres med <code>tncc.wrapper_path</code>.</p>
+<h3 id="tnccmachine_identification_enabled">tncc.machine_identification_enabled</h3>
+<p>Aktivér indbygget TNCC-maskinidentifikation, herunder platform, værtsnavn og observerede MAC-adresser.</p>
+<p>Kan ikke kombineres med <code>tncc.wrapper_path</code>.</p>
+<h3 id="tncccertificates">tncc.certificates</h3>
+<p>Maskincertifikater, som den indbyggede TNCC-handler bruger til at besvare certifikatanmodninger.</p>
+<p>Kræver <code>tncc.machine_identification_enabled</code>.</p>
+<p>Kan ikke kombineres med <code>tncc.wrapper_path</code>.</p>
+<h3 id="tncccertificatescertificate">tncc.certificates.certificate</h3>
+<p>Indhold af TNCC-maskincertifikat i PEM-format.</p>
+<p>Kan ikke kombineres med <code>tncc.certificates.certificate_path</code>.</p>
+<h3 id="tncccertificatescertificate_path">tncc.certificates.certificate_path</h3>
+<p>Sti til TNCC-maskincertifikat i PEM-format.</p>
+<p>Kan ikke kombineres med <code>tncc.certificates.certificate</code>.</p>
+<h3 id="fortinet_host_check">fortinet_host_check</h3>
+<p>Tilsidesættelse af Fortinet hostcheck-resultat, sendes, når serveren anmoder om det.</p>
+<p>Deaktiveret, hvis <code>fortinet_host_check.hostcheck</code> er tom.</p>
+<p>Nogle Fortinet-servere anmoder kun om hostcheck fra kendte FortiClient-brugeragenter. Konfigurer <code>user_agent</code>, når serverens politik kræver det.</p>
+<h3 id="fortinet_host_checkhostcheck">fortinet_host_check.hostcheck</h3>
+<p>Resultatstreng for Fortinet hostcheck.</p>
+<p>Det sædvanlige format er <code>&lt;security-status&gt;,&lt;os-version&gt;</code>, f.eks. <code>0100,10.0.19042</code>. <code>security-status</code> indeholder fire tegn, <code>0</code> eller <code>1</code>, der i rækkefølge repræsenterer tredjepartsfirewall, tredjepartsantivirus, FortiClient-firewall og FortiClient-antivirus.</p>
+<h3 id="fortinet_host_checkcheck_virtual_desktop">fortinet_host_check.check_virtual_desktop</h3>
+<p>Resultatstreng for Fortinets kontrol af virtuelt skrivebord.</p>
+<p>FortiClient sender normalt kolonseparerede MAC-adresser sammenføjet med <code>|</code>, f.eks. <code>74:78:27:4d:81:93|84:1b:77:3a:95:84</code>.</p>
+<h3 id="no_udp">no_udp</h3>
+<p>Deaktiver den sekundære datakanal til DTLS eller ESP, og brug kun TLS-datakanalen.</p>
+<h3 id="dtls_local_port">dtls_local_port</h3>
+<p>Lokal UDP-port, der bruges af den direkte sekundære datakanal til DTLS eller ESP.</p>
+<p>Som standard bruges en automatisk valgt midlertidig port.</p>
+<h3 id="compression_disabled">compression_disabled</h3>
+<p>Deaktiver forhandling af AnyConnect-komprimering.</p>
+<p>Som standard forhandles tilstandsløs <code>oc-lz4</code>- og <code>lzs</code>-komprimering for CSTP og DTLS, når serveren understøtter det.</p>
+<p>Kan ikke kombineres med, at <code>compression_mode</code> er sat til <code>all</code>.</p>
+<h3 id="compression_mode">compression_mode</h3>
+<p>AnyConnect-komprimeringstilstand, en af:</p>
+<ul>
+<li><code>stateless</code>: Annoncér tilstandsløs <code>oc-lz4</code>- og <code>lzs</code>-komprimering.</li>
+<li><code>all</code>: Annoncér desuden tilstandsbaseret <code>deflate</code>-komprimering for CSTP.</li>
+</ul>
+<p><code>stateless</code> bruges som standard.</p>
+<h3 id="ipv6_disabled">ipv6_disabled</h3>
+<p>Deaktiver anmodning om og brug af IPv6-tunnelkonfiguration.</p>
+<h3 id="http_keepalive_disabled">http_keepalive_disabled</h3>
+<p>Deaktiver genbrug af HTTP-forbindelser under godkendelses- og konfigurationsanmodninger.</p>
+<h3 id="xml_post_disabled">xml_post_disabled</h3>
+<p>Deaktiver AnyConnect XML POST-godkendelse, og start godkendelsen med det ældre GET-flow.</p>
+<h3 id="external_auth_disabled">external_auth_disabled</h3>
+<p>Deaktiver godkendelse via ekstern browser, f.eks. SSO og SAML, for AnyConnect, GlobalProtect og Fortinet.</p>
+<h3 id="password_authentication_disabled">password_authentication_disabled</h3>
+<p>Afbryd AnyConnect-godkendelsen, hvis serveren returnerer en godkendelsesformular, der ikke angiver succes, svarende til OpenConnects <code>--no-passwd</code>-adfærd.</p>
+<h3 id="tcp_keep_alive_enabled">tcp_keep_alive_enabled</h3>
+<p>Aktivér TCP keep alive for direkte forbindelser til VPN-serveren.</p>
+<p>Hvis <code>tcp_keep_alive</code> eller <code>tcp_keep_alive_interval</code> angives, aktiveres det også. Når det aktiveres uden nogen af varighederne, bruges styresystemets standardværdier.</p>
+<p>Kan ikke kombineres med <code>disable_tcp_keep_alive</code>.</p>
+<h3 id="pfs">pfs</h3>
+<p>Kræv chifferpakker med forward secrecy for TLS 1.2 og tidligere.</p>
+<h3 id="mtu">mtu</h3>
+<p>Foretrukken tunnel-MTU.</p>
+<p>Den forhandlede MTU begrænses til denne værdi.</p>
+<p>Værdier, der ikke er nul, og som er under <code>576</code>, behandles som <code>576</code>. Den højeste værdi er <code>65535</code>.</p>
+<h3 id="base_mtu">base_mtu</h3>
+<p>Grundlæggende sti-MTU, der bruges til at beregne tunnel-MTU for AnyConnect, GlobalProtect, F5 og Fortinet efter ydre IP-, transport- og protokoloverhead.</p>
+<p><code>1406</code> bruges som standard.</p>
+<p>Disse varianter behandler værdier under <code>1280</code> som <code>1280</code>. Den højeste værdi er <code>65535</code>.</p>
+<h3 id="dpd_interval">dpd_interval</h3>
+<p>Tilsidesæt intervallet for Dead Peer Detection.</p>
+<p>Som standard bruges serverens eller variantens interval.</p>
+<p>Positive værdier under <code>2s</code> behandles som <code>2s</code>. Værdien må ikke være negativ.</p>
+<h3 id="reconnect_timeout">reconnect_timeout</h3>
+<p>Maksimal akkumuleret ventetid efter mislykkede genforbindelsesforsøg.</p>
+<p><code>300s</code> bruges som standard.</p>
+<p>Værdien må ikke være negativ.</p>
+<h3 id="trojan_interval">trojan_interval</h3>
+<p>Tilsidesæt intervallet mellem GlobalProtect HIP-rapporter eller Network Connect TNCC-tjek.</p>
+<p>Som standard bruges serverens interval. GlobalProtect bruger <code>1h</code>, når serveren ikke angiver et.</p>
+<p>Værdien må ikke være negativ.</p>
+<h3 id="queue_length">queue_length</h3>
+<p>Længde på køen for indgående og udgående pakker mellem VPN-transporten og tunnelgrænsefladen.</p>
+<p><code>32</code> bruges som standard.</p>
+<h3 id="allow_insecure_crypto">allow_insecure_crypto</h3>
+<p>Aktivér svage chifferpakker til TLS og DTLS samt TLS 1.0-kompatibilitet, som kræves af ældre VPN-servere.</p>
+<p>Deaktiveret som standard; ellers afvises TLS-versioner under 1.2.</p>
+<h3 id="tls">tls</h3>
+<p>TLS-konfiguration til OpenConnect.</p>
+<h3 id="tlsinsecure">tls.insecure</h3>
+<p>Deaktiver verificering af VPN-serverens certifikat og værtsnavn.</p>
+<p>Deaktiveret som standard. Brug hellere <code>tls.certificate_authority</code> eller <code>tls.peer_fingerprint</code>, når det er muligt.</p>
+<h3 id="tlsserver_name">tls.server_name</h3>
+<p>Servernavn, der bruges til TLS SNI og verificering af certifikatets værtsnavn.</p>
+<p>Som standard bruges værtsnavnet fra <code>server</code>.</p>
+<h3 id="tlspeer_fingerprint">tls.peer_fingerprint</h3>
+<p>Tilladte fingeraftryk for servercertifikater. En enkelt streng eller en liste kan angives.</p>
+<p>Understøttede formater:</p>
+<ul>
+<li>Et SHA-1-certifikatfingeraftryk uden præfiks, der er kompatibelt med OpenConnect <code>--servercert</code>.</li>
+<li><code>sha1:&lt;hex&gt;</code>: SHA-1 SPKI-fingeraftryk.</li>
+<li><code>sha256:&lt;hex&gt;</code>: SHA-256 SPKI-fingeraftryk.</li>
+<li><code>pin-sha256:&lt;base64&gt;</code>: Base64-kodet SHA-256 SPKI-pin.</li>
+</ul>
+<p>Det kodede fingeraftryk kan i alle formater forkortes til et præfiks på mindst fire tegn. Når dette er konfigureret, skal modpartens certifikat matche et af disse fingeraftryk; et match kan godkende et certifikat, der ellers ikke er betroet.</p>
+<h3 id="tlssystem_trust_disabled">tls.system_trust_disabled</h3>
+<p>Deaktiver systemets pulje af CA-certifikater.</p>
+<p>Når dette er aktiveret, skal du bruge <code>tls.certificate_authority</code> eller <code>tls.peer_fingerprint</code> til at etablere tillid.</p>
+<h3 id="tlscertificate_authority">tls.certificate_authority</h3>
+<p>Indhold af yderligere betroede CA-certifikater i PEM-format.</p>
+<p>Certifikaterne føjes til systemets certifikatpulje.</p>
+<p>Kan ikke kombineres med <code>tls.certificate_authority_path</code>.</p>
+<h3 id="tlscertificate_authority_path">tls.certificate_authority_path</h3>
+<p>Sti til yderligere betroede CA-certifikater i PEM-format.</p>
+<p>Certifikaterne føjes til systemets certifikatpulje.</p>
+<p>Kan ikke kombineres med <code>tls.certificate_authority</code>.</p>
+<h3 id="tlsclient_certificate">tls.client_certificate</h3>
+<p>Indhold af klientcertifikatkæden i PEM-format.</p>
+<p>Kan ikke kombineres med <code>tls.client_certificate_path</code>.</p>
+<h3 id="tlsclient_certificate_path">tls.client_certificate_path</h3>
+<p>Sti til klientcertifikatkæden i PEM-format.</p>
+<p>Kan ikke kombineres med <code>tls.client_certificate</code>.</p>
+<h3 id="tlsclient_key">tls.client_key</h3>
+<p>Indhold af klientens private nøgle i PEM-format.</p>
+<p>Kan ikke kombineres med <code>tls.client_key_path</code>.</p>
+<h3 id="tlsclient_key_path">tls.client_key_path</h3>
+<p>Sti til klientens private nøgle i PEM-format.</p>
+<p>Kan ikke kombineres med <code>tls.client_key</code>.</p>
+<p>Klientcertifikatet og nøglen skal enten begge angives eller begge være tomme.</p>
+<h3 id="tlsclient_key_password">tls.client_key_password</h3>
+<p>Adgangskode til den krypterede private klientnøgle.</p>
+<h3 id="tlsmca_certificate">tls.mca_certificate</h3>
+<p>Indhold af certifikatkæden til AnyConnect-godkendelse med flere certifikater (MCA) i PEM-format.</p>
+<p>Kan ikke kombineres med <code>tls.mca_certificate_path</code>.</p>
+<h3 id="tlsmca_certificate_path">tls.mca_certificate_path</h3>
+<p>Sti til certifikatkæden til AnyConnect-godkendelse med flere certifikater (MCA) i PEM-format.</p>
+<p>Kan ikke kombineres med <code>tls.mca_certificate</code>.</p>
+<h3 id="tlsmca_key">tls.mca_key</h3>
+<p>Indhold af den private nøgle til AnyConnect-godkendelse med flere certifikater (MCA) i PEM-format.</p>
+<p>Kan ikke kombineres med <code>tls.mca_key_path</code>.</p>
+<h3 id="tlsmca_key_path">tls.mca_key_path</h3>
+<p>Sti til den private nøgle til AnyConnect-godkendelse med flere certifikater (MCA) i PEM-format.</p>
+<p>Kan ikke kombineres med <code>tls.mca_key</code>.</p>
+<p>MCA-certifikatet og nøglen skal enten begge angives eller begge være tomme.</p>
+<h3 id="tlsmca_key_password">tls.mca_key_password</h3>
+<p>Adgangskode til den krypterede private MCA-nøgle.</p>
+<h3 id="form_entries">form_entries</h3>
+<p>Tilsidesættelser af felter i godkendelsesformularer.</p>
+<p>En post matcher via <code>submission_key</code>, hvis den er angivet, ellers via kombinationen af <code>form_id</code> og <code>name</code>. Senere matchende poster har forrang.</p>
+<h3 id="form_entriesform_id">form_entries.form_id</h3>
+<p>Id for godkendelsesformular, der bruges med <code>form_entries.name</code>, når <code>form_entries.submission_key</code> er tom.</p>
+<h3 id="form_entriessubmission_key">form_entries.submission_key</h3>
+<p>Indsendelsesnøgle for godkendelsesfelt.</p>
+<p>Enten <code>form_entries.submission_key</code> eller både <code>form_entries.form_id</code> og <code>form_entries.name</code> er påkrævet.</p>
+<h3 id="form_entriesname">form_entries.name</h3>
+<p>Navn på godkendelsesfelt, der bruges med <code>form_entries.form_id</code>, når <code>form_entries.submission_key</code> er tom.</p>
+<h3 id="form_entriesvalue">form_entries.value</h3>
+<p>Værdi, der angives automatisk for det matchende godkendelsesfelt.</p>
+<p>Kan ikke kombineres med <code>form_entries.promote</code>.</p>
+<h3 id="form_entriespromote">form_entries.promote</h3>
+<p>Spørg interaktivt efter det matchende godkendelsesfelt i stedet for at angive en automatisk værdi.</p>
+<p>Kan ikke kombineres med <code>form_entries.value</code>.</p>
+<h3 id="on_demand">on_demand</h3>
+<aside data-type="info" data-title="Siden sing-box 1.15.0"></aside>
+<p>Tillad, at slutpunktet afbrydes, når det er nødvendigt.</p>
+<h2 id="udp-nat-fields">UDP NAT-felter</h2>
+<p>Se <a href="/da/docs/configuration/shared/udp-nat/">UDP NAT-felter</a> for flere oplysninger.</p>
+<h2 id="dial-fields">Dial-felter</h2>
+<p>Se <a href="/da/docs/configuration/shared/dial/">Dial-felter</a> for flere oplysninger.</p>
+<h2 id="interactive-authentication">Interaktiv godkendelse</h2>
+<p>Brug <code>Værktøjer</code> &gt; <code>Slutpunkter</code> i sing-box-dashboardet eller en hvilken som helst grafisk sing-box-klient til at godkende og administrere slutpunktet.</p>
+<h2 id="dns">DNS</h2>
+<p>Konfigurer en <a href="/da/docs/configuration/dns/server/openconnect/">OpenConnect-DNS-server</a> for at bruge de sendte DNS-indstillinger.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"da","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"OpenConnect-klient","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/openconnect","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"da","slug":["configuration","endpoint","openconnect"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"da","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"da","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OpenConnect-klient · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/da/docs/configuration/endpoint/openconnect/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

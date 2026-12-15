@@ -1,0 +1,161 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T20a4,<h2 id="requirements">Keperluan</h2>
+<h3 id="sing-box-115">sing-box 1.15</h3>
+<ul>
+<li>Go 1.26.11 - ~</li>
+</ul>
+<h3 id="sing-box-114">sing-box 1.14</h3>
+<ul>
+<li>Go 1.26.0 - ~</li>
+</ul>
+<h3 id="sing-box-111">sing-box 1.11</h3>
+<ul>
+<li>Go 1.23.1 - ~</li>
+</ul>
+<h3 id="sing-box-110">sing-box 1.10</h3>
+<ul>
+<li>Go 1.20.0 - ~</li>
+</ul>
+<h3 id="sing-box-19">sing-box 1.9</h3>
+<ul>
+<li>Go 1.18.5 - 1.22.x</li>
+<li>Go 1.20.0 - 1.22.x apabila tag <code>with_quic</code> atau <code>with_utls</code> didayakan</li>
+</ul>
+<h2 id="simple-build">Binaan Mudah</h2>
+<pre><code class="language-bash">make
+</code></pre>
+<p>Atau bina dan pasang binari ke <code>$GOBIN</code>:</p>
+<pre><code class="language-bash">make install
+</code></pre>
+<h2 id="custom-build">Binaan Tersuai</h2>
+<pre><code class="language-bash">TAGS=&quot;tag_a tag_b&quot; make
+</code></pre>
+<p>atau</p>
+<pre><code class="language-bash">go build -tags &quot;tag_a tag_b&quot; ./cmd/sing-box
+</code></pre>
+<h2 id="build-tags">Tag binaan</h2>
+<table>
+<thead>
+<tr><th>Tag binaan</th><th>Didayakan secara lalai</th><th>Penerangan</th></tr>
+</thead>
+<tbody>
+<tr><td><code>with_quic</code></td><td>✅</td><td>Bina dengan sokongan QUIC, lihat <a href="/ms/docs/configuration/dns/server/">pengangkutan DNS QUIC dan HTTP3</a>, <a href="/ms/docs/configuration/inbound/naive/">Inbound Naive</a>, <a href="/ms/docs/configuration/inbound/hysteria/">Inbound Hysteria</a>, <a href="/ms/docs/configuration/outbound/hysteria/">Outbound Hysteria</a> dan <a href="/ms/docs/configuration/shared/v2ray-transport/#quic">Lapisan pengangkutan V2Ray#QUIC</a>.</td></tr>
+<tr><td><code>with_grpc</code></td><td>❌</td><td>Bina dengan sokongan gRPC standard, lihat <a href="/ms/docs/configuration/shared/v2ray-transport/#grpc">Lapisan pengangkutan V2Ray#gRPC</a>.</td></tr>
+<tr><td><code>with_dhcp</code></td><td>✅</td><td>Bina dengan sokongan DHCP, lihat <a href="/ms/docs/configuration/dns/server/">pengangkutan DNS DHCP</a>.</td></tr>
+<tr><td><code>with_wireguard</code></td><td>✅</td><td>Bina dengan sokongan WireGuard, lihat <a href="/ms/docs/configuration/outbound/wireguard/">outbound WireGuard</a>.</td></tr>
+<tr><td><code>with_ikev2</code></td><td>✅</td><td>Bina dengan sokongan IKEv2, lihat <a href="/ms/docs/configuration/endpoint/ikev2-client/">Titik Akhir Klien IKEv2</a>, <a href="/ms/docs/configuration/endpoint/ikev2-server/">Titik Akhir Pelayan IKEv2</a> dan <a href="/ms/docs/configuration/dns/server/ikev2/">Pelayan DNS IKEv2</a>.</td></tr>
+<tr><td><code>with_utls</code></td><td>✅</td><td>Bina dengan sokongan <a href="https://github.com/refraction-networking/utls">uTLS</a> untuk TLS outbound, lihat <a href="/ms/docs/configuration/shared/tls/#utls">TLS</a>.</td></tr>
+<tr><td><code>with_acme</code></td><td>✅</td><td>Bina dengan sokongan pengeluar sijil TLS ACME, lihat <a href="/ms/docs/configuration/shared/tls/">TLS</a>.</td></tr>
+<tr><td><code>with_clash_api</code></td><td>✅</td><td>Bina dengan sokongan Clash API, lihat <a href="/ms/docs/configuration/experimental/clash-api/">Clash API</a>.</td></tr>
+<tr><td><code>with_v2ray_api</code></td><td>❌</td><td>Bina dengan sokongan V2Ray API, lihat <a href="/ms/docs/configuration/experimental/v2ray-api/">V2Ray API</a>.</td></tr>
+<tr><td><code>with_gvisor</code></td><td>❌</td><td>Bina dengan sokongan gVisor, diperlukan oleh <a href="/ms/docs/configuration/inbound/tun/#stack">tindanan Tun</a> <code>gvisor</code> / <code>mixed</code> yang telah ditamatkan.</td></tr>
+<tr><td><code>with_embedded_tor</code> (memerlukan CGO)</td><td>❌</td><td>Bina dengan sokongan Tor terbenam, lihat <a href="/ms/docs/configuration/outbound/tor/">outbound Tor</a>.</td></tr>
+<tr><td><code>with_tailscale</code></td><td>✅</td><td>Bina dengan sokongan Tailscale, lihat <a href="/ms/docs/configuration/endpoint/tailscale/">titik akhir Tailscale</a>.</td></tr>
+<tr><td><code>with_naive_outbound</code></td><td>✅</td><td>Bina dengan sokongan outbound NaiveProxy, lihat <a href="/ms/docs/configuration/outbound/naive/">outbound NaiveProxy</a>.</td></tr>
+<tr><td><code>with_cloudflared</code></td><td>✅</td><td>Bina dengan sokongan inbound Cloudflare Tunnel, lihat <a href="/ms/docs/configuration/inbound/cloudflared/">inbound Cloudflared</a>.</td></tr>
+<tr><td><code>badlinkname</code></td><td>✅</td><td>Mendayakan akses <code>go:linkname</code> kepada fungsi dalaman pustaka standard.</td></tr>
+<tr><td><code>tfogo_checklinkname0</code></td><td>✅</td><td>Menandakan binaan menggunakan bendera linker <code>-checklinkname=0</code>. Diperlukan bersama <code>badlinkname</code>.</td></tr>
+</tbody>
+</table>
+<p>Tidak disyorkan untuk menukar senarai tag binaan lalai melainkan anda benar-benar tahu apa yang anda tambah.</p>
+<h2 id="linker-flags">Bendera Linker</h2>
+<p>Bendera linker yang diperlukan untuk binaan rasmi diselenggara dalam <code>release/LDFLAGS</code>. Binaan hiliran harus menggunakan fail tersebut tanpa sebarang perubahan.</p>
+<table>
+<thead>
+<tr><th>Bendera</th><th>Penerangan</th></tr>
+</thead>
+<tbody>
+<tr><td><code>-checklinkname=0</code></td><td>Diperlukan bersama tag binaan <code>badlinkname</code>.</td></tr>
+</tbody>
+</table>
+<h2 id="for-downstream-packagers">Untuk Pembungkus Hiliran</h2>
+<p>Senarai tag binaan lalai dan bendera linker tersedia sebagai fail dalam repositori untuk dirujuk terus oleh pembungkus hiliran:</p>
+<table>
+<thead>
+<tr><th>Fail</th><th>Penerangan</th></tr>
+</thead>
+<tbody>
+<tr><td><code>release/DEFAULT_BUILD_TAGS</code></td><td>Lalai untuk Linux (seni bina biasa), Darwin dan Android.</td></tr>
+<tr><td><code>release/DEFAULT_BUILD_TAGS_WINDOWS</code></td><td>Lalai untuk Windows (termasuk <code>with_purego</code>).</td></tr>
+<tr><td><code>release/DEFAULT_BUILD_TAGS_OTHERS</code></td><td>Lalai untuk platform lain (tanpa <code>with_naive_outbound</code>).</td></tr>
+<tr><td><code>release/LDFLAGS</code></td><td>Bendera linker yang diperlukan (lihat di atas).</td></tr>
+</tbody>
+</table>
+<h2 id="with_naive_outbound">with_naive_outbound</h2>
+<p>Outbound NaiveProxy memerlukan konfigurasi binaan khas bergantung pada platform sasaran anda.</p>
+<h3 id="supported-platforms">Platform yang Disokong</h3>
+<table>
+<thead>
+<tr><th>Platform</th><th>Seni bina</th><th>Mod</th><th>Keperluan</th></tr>
+</thead>
+<tbody>
+<tr><td>Linux</td><td>amd64, arm64</td><td>purego</td><td>Tiada (pustaka disertakan dalam keluaran rasmi)</td></tr>
+<tr><td>Linux</td><td>386, amd64, arm, arm64, mipsle, mips64le, riscv64, loong64</td><td>CGO</td><td>Rantaian alat Chromium, glibc &gt;= 2.31 (loong64: &gt;= 2.36) semasa masa jalan</td></tr>
+<tr><td>Linux (musl)</td><td>386, amd64, arm, arm64, mipsle, riscv64, loong64</td><td>CGO</td><td>Rantaian alat Chromium</td></tr>
+<tr><td>Windows</td><td>amd64, arm64</td><td>purego</td><td>Tiada (pustaka disertakan dalam keluaran rasmi)</td></tr>
+<tr><td>Platform Apple</td><td>*</td><td>CGO</td><td>Xcode</td></tr>
+<tr><td>Android</td><td>*</td><td>CGO</td><td>Android NDK</td></tr>
+</tbody>
+</table>
+<h3 id="windows">Windows</h3>
+<p>Gunakan tag <code>with_purego</code>.</p>
+<p>Untuk keluaran rasmi, <code>libcronet.dll</code> disertakan dalam arkib. Untuk binari yang dibina sendiri, muat turun daripada <a href="https://github.com/sagernet/cronet-go/releases">halaman keluaran cronet-go</a> dan letakkan dalam direktori yang sama dengan <code>sing-box.exe</code> atau dalam direktori yang disenaraikan dalam <code>PATH</code>.</p>
+<h3 id="linux-purego-amd64arm64-only">Linux (purego, amd64/arm64 sahaja)</h3>
+<p>Gunakan tag <code>with_purego</code>.</p>
+<p>Untuk keluaran rasmi, <code>libcronet.so</code> disertakan dalam arkib. Untuk binari yang dibina sendiri, muat turun daripada <a href="https://github.com/sagernet/cronet-go/releases">halaman keluaran cronet-go</a> dan letakkan dalam direktori yang sama dengan binari sing-box atau dalam laluan pustaka sistem.</p>
+<h3 id="linux-cgo">Linux (CGO)</h3>
+<p>Lihat <a href="https://github.com/sagernet/cronet-go#linux-build-instructions">cronet-go</a>.</p>
+<ul>
+<li><strong>Binaan glibc</strong>: Memerlukan glibc &gt;= 2.31 semasa masa jalan</li>
+<li><strong>Binaan musl</strong>: Gunakan tag <code>with_musl</code>, dipaut secara statik, tiada keperluan masa jalan</li>
+</ul>
+<h3 id="apple-platforms--android">Platform Apple / Android</h3>
+<p>Lihat <a href="https://github.com/sagernet/cronet-go">cronet-go</a>.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ms","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Bina daripada sumber","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"installation/build-from-source","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ms","slug":["installation","build-from-source"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ms","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ms","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Bina daripada sumber · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ms/docs/installation/build-from-source/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

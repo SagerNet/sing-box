@@ -1,0 +1,629 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T6d93,<aside data-type="info" data-title="Perubahan di sing-box 1.15.0">
+<ul>
+<li>➕ <a href="#certificate_sha256">certificate_sha256</a></li>
+<li>➕ <a href="#client_certificate_sha256">client_certificate_sha256</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Perubahan di sing-box 1.14.0">
+<ul>
+<li>➕ <a href="#certificate_provider">certificate_provider</a></li>
+<li>➕ <a href="#handshake_timeout">handshake_timeout</a></li>
+<li>➕ <a href="#spoof">spoof</a></li>
+<li>➕ <a href="#spoof_method">spoof_method</a></li>
+<li>➕ <a href="#engine">engine</a></li>
+<li>⏳ <a href="#acme-fields">acme</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Perubahan di sing-box 1.13.0">
+<ul>
+<li>➕ <a href="#kernel_tx">kernel_tx</a></li>
+<li>➕ <a href="#kernel_rx">kernel_rx</a></li>
+<li>➕ <a href="#curve_preferences">curve_preferences</a></li>
+<li>➕ <a href="#certificate_public_key_sha256">certificate_public_key_sha256</a></li>
+<li>➕ <a href="#client_certificate">client_certificate</a></li>
+<li>➕ <a href="#client_certificate_path">client_certificate_path</a></li>
+<li>➕ <a href="#client_key">client_key</a></li>
+<li>➕ <a href="#client_key_path">client_key_path</a></li>
+<li>➕ <a href="#client_authentication">client_authentication</a></li>
+<li>➕ <a href="#client_certificate_public_key_sha256">client_certificate_public_key_sha256</a></li>
+<li>➕ <a href="#query_server_name">ech.query_server_name</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Perubahan di sing-box 1.12.0">
+<ul>
+<li>➕ <a href="#fragment">fragment</a></li>
+<li>➕ <a href="#fragment_fallback_delay">fragment_fallback_delay</a></li>
+<li>➕ <a href="#record_fragment">record_fragment</a></li>
+<li>⏳ <a href="#pq_signature_schemes_enabled">ech.pq_signature_schemes_enabled</a></li>
+<li>⏳ <a href="#dynamic_record_sizing_disabled">ech.dynamic_record_sizing_disabled</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="Perubahan di sing-box 1.10.0">
+<ul>
+<li>⚠️ <a href="#utls">utls</a></li>
+</ul>
+</aside>
+<h3 id="inbound">Masuk</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: [],
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;client_authentication&quot;: &quot;&quot;,
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: [],
+  &quot;client_certificate_sha256&quot;: [],
+  &quot;client_certificate_public_key_sha256&quot;: [],
+  &quot;key&quot;: [],
+  &quot;key_path&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;certificate_provider&quot;: &quot;&quot;,
+
+  // Usang
+
+  &quot;acme&quot;: {
+    &quot;domain&quot;: [],
+    &quot;data_directory&quot;: &quot;&quot;,
+    &quot;default_server_name&quot;: &quot;&quot;,
+    &quot;email&quot;: &quot;&quot;,
+    &quot;provider&quot;: &quot;&quot;,
+    &quot;disable_http_challenge&quot;: false,
+    &quot;disable_tls_alpn_challenge&quot;: false,
+    &quot;alternative_http_port&quot;: 0,
+    &quot;alternative_tls_port&quot;: 0,
+    &quot;external_account&quot;: {
+      &quot;key_id&quot;: &quot;&quot;,
+      &quot;mac_key&quot;: &quot;&quot;
+    },
+    &quot;dns01_challenge&quot;: {}
+  },
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;key&quot;: [],
+    &quot;key_path&quot;: &quot;&quot;,
+
+    // Usang
+    
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;handshake&quot;: {
+      &quot;server&quot;: &quot;google.com&quot;,
+      &quot;server_port&quot;: 443,
+
+      ... // Field Dial
+    },
+    &quot;private_key&quot;: &quot;UuMBgl7MXTPx9inmQp2UC7Jcnwc6XYbwDNebonM-FCc&quot;,
+    &quot;short_id&quot;: [
+      &quot;0123456789abcdef&quot;
+    ],
+    &quot;max_time_difference&quot;: &quot;1m&quot;
+  }
+}
+</code></pre>
+<h3 id="outbound">Keluar</h3>
+<pre><code class="language-json">{
+  &quot;enabled&quot;: true,
+  &quot;engine&quot;: &quot;&quot;,
+  &quot;disable_sni&quot;: false,
+  &quot;server_name&quot;: &quot;&quot;,
+  &quot;insecure&quot;: false,
+  &quot;alpn&quot;: [],
+  &quot;min_version&quot;: &quot;&quot;,
+  &quot;max_version&quot;: &quot;&quot;,
+  &quot;cipher_suites&quot;: [],
+  &quot;curve_preferences&quot;: [],
+  &quot;certificate&quot;: &quot;&quot;,
+  &quot;certificate_path&quot;: &quot;&quot;,
+  &quot;certificate_sha256&quot;: [],
+  &quot;certificate_public_key_sha256&quot;: [],
+  &quot;client_certificate&quot;: [],
+  &quot;client_certificate_path&quot;: &quot;&quot;,
+  &quot;client_key&quot;: [],
+  &quot;client_key_path&quot;: &quot;&quot;,
+  &quot;fragment&quot;: false,
+  &quot;fragment_fallback_delay&quot;: &quot;&quot;,
+  &quot;record_fragment&quot;: false,
+  &quot;spoof&quot;: &quot;&quot;,
+  &quot;spoof_method&quot;: &quot;&quot;,
+  &quot;kernel_tx&quot;: false,
+  &quot;kernel_rx&quot;: false,
+  &quot;handshake_timeout&quot;: &quot;&quot;,
+  &quot;ech&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;config&quot;: [],
+    &quot;config_path&quot;: &quot;&quot;,
+    &quot;query_server_name&quot;: &quot;&quot;,
+
+    // Usang
+    &quot;pq_signature_schemes_enabled&quot;: false,
+    &quot;dynamic_record_sizing_disabled&quot;: false
+  },
+  &quot;utls&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;fingerprint&quot;: &quot;&quot;
+  },
+  &quot;reality&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;public_key&quot;: &quot;jNXHt1yRo0vDuchQlIP6Z0ZvjT3KtzVI-T4E7RoLJS0&quot;,
+    &quot;short_id&quot;: &quot;0123456789abcdef&quot;
+  }
+}
+</code></pre>
+<p>Nilai versi TLS:</p>
+<ul>
+<li><code>1.0</code></li>
+<li><code>1.1</code></li>
+<li><code>1.2</code></li>
+<li><code>1.3</code></li>
+</ul>
+<p>Nilai cipher suite:</p>
+<ul>
+<li><code>TLS_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384</code></li>
+<li><code>TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+<li><code>TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p>Anda dapat mengabaikan tanda JSON Array <code>[]</code> apabila isinya hanya satu item.</p>
+</aside>
+<h3 id="fields">Field</h3>
+<h4 id="enabled">enabled</h4>
+<p>Mengaktifkan TLS.</p>
+<h4 id="engine">engine</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<p><strong>Khusus klien</strong></p>
+<p>Mesin TLS yang digunakan.</p>
+<p>Nilai:</p>
+<ul>
+<li><code>go</code> (bawaan)</li>
+<li><code>apple</code></li>
+<li><code>windows</code></li>
+</ul>
+<p>Field yang didukung:</p>
+<ul>
+<li><code>server_name</code></li>
+<li><code>insecure</code></li>
+<li><code>alpn</code></li>
+<li><code>min_version</code></li>
+<li><code>max_version</code></li>
+<li><code>certificate</code> / <code>certificate_path</code></li>
+<li><code>certificate_sha256</code></li>
+<li><code>certificate_public_key_sha256</code></li>
+<li><code>handshake_timeout</code></li>
+</ul>
+<p>Field yang tidak didukung:</p>
+<ul>
+<li><code>disable_sni</code></li>
+<li><code>cipher_suites</code></li>
+<li><code>curve_preferences</code></li>
+<li><code>client_certificate</code> / <code>client_certificate_path</code> / <code>client_key</code> / <code>client_key_path</code></li>
+<li><code>fragment</code> / <code>record_fragment</code></li>
+<li><code>kernel_tx</code> / <code>kernel_rx</code></li>
+<li><code>ech</code></li>
+<li><code>utls</code></li>
+<li><code>reality</code></li>
+</ul>
+<aside data-type="info" data-title="">
+<p><code>windows</code> menggunakan Schannel melalui SSPI. Hanya tersedia di Windows build 17763 atau lebih baru (Windows 10 versi 1809, Windows Server 2019, atau lebih baru).</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>TLS 1.3 hanya dinegosiasikan di Windows 11 atau Windows Server 2022 dan yang lebih baru.</p>
+</aside>
+<p>Rentang versi default adalah TLS 1.2 hingga TLS 1.3, sesuai dengan mesin <code>go</code>.</p>
+<h4 id="disable_sni">disable_sni</h4>
+<p><strong>Khusus klien</strong></p>
+<p>Tidak mengirim nama server dalam ClientHello.</p>
+<h4 id="server_name">server_name</h4>
+<p>Digunakan untuk memverifikasi nama host pada sertifikat yang dikembalikan kecuali <code>insecure</code> diatur.</p>
+<p>Nilai ini juga disertakan dalam jabat tangan klien untuk mendukung virtual hosting kecuali berupa alamat IP.</p>
+<h4 id="insecure">insecure</h4>
+<p><strong>Khusus klien</strong></p>
+<p>Menerima sertifikat server apa pun.</p>
+<h4 id="alpn">alpn</h4>
+<p>Daftar protokol tingkat aplikasi yang didukung, berdasarkan urutan preferensi.</p>
+<p>Jika kedua peer mendukung ALPN, protokol yang dipilih akan diambil dari daftar ini, dan koneksi akan gagal jika tidak ada
+protokol yang didukung bersama.</p>
+<p>Lihat <a href="https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation">Application-Layer Protocol Negotiation</a>.</p>
+<h4 id="min_version">min_version</h4>
+<p>Versi TLS minimum yang dapat diterima.</p>
+<p>TLS 1.2 digunakan secara default.</p>
+<h4 id="max_version">max_version</h4>
+<p>Versi TLS maksimum yang dapat diterima.</p>
+<p>Secara default, versi maksimum saat ini adalah TLS 1.3.</p>
+<h4 id="cipher_suites">cipher_suites</h4>
+<p>Daftar cipher suite TLS 1.0–1.2 yang diaktifkan. Urutan daftar diabaikan.
+Harap dicatat bahwa cipher suite TLS 1.3 tidak dapat dikonfigurasi.</p>
+<p>Jika kosong, daftar default yang aman akan digunakan. Cipher suite default dapat berubah dari waktu ke waktu.</p>
+<h4 id="curve_preferences">curve_preferences</h4>
+<p>Kumpulan mekanisme pertukaran kunci yang didukung. Urutan daftar diabaikan, dan mekanisme pertukaran kunci dipilih
+dari daftar ini menggunakan urutan preferensi internal Go.</p>
+<p>Nilai yang tersedia, sekaligus daftar default:</p>
+<ul>
+<li><code>P256</code></li>
+<li><code>P384</code></li>
+<li><code>P521</code></li>
+<li><code>X25519</code></li>
+<li><code>X25519MLKEM768</code></li>
+</ul>
+<h4 id="certificate">certificate</h4>
+<p>Array baris rantai sertifikat server, dalam format PEM.</p>
+<h4 id="certificate_path">certificate_path</h4>
+<aside data-type="info" data-title="">
+<p>Akan dimuat ulang secara otomatis jika berkas dimodifikasi.</p>
+</aside>
+<p>Jalur ke rantai sertifikat server, dalam format PEM.</p>
+<h4 id="certificate_sha256">certificate_sha256</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.15.0"></aside>
+<p><strong>Khusus klien</strong></p>
+<p>Daftar hash SHA-256 sertifikat server, dalam format base64.</p>
+<p>Hash dihitung terhadap keseluruhan sertifikat berenkode DER. Gunakan <code>certificate_public_key_sha256</code> untuk menyematkan hanya kunci publiknya.</p>
+<p>Untuk menghasilkan hash SHA-256 bagi sebuah sertifikat, gunakan perintah berikut:</p>
+<pre><code class="language-bash"># Untuk berkas sertifikat
+openssl x509 -in certificate.pem -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# Untuk sertifikat dari server jarak jauh
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="certificate_public_key_sha256">certificate_public_key_sha256</h4>
+<p><strong>Khusus klien</strong></p>
+<p>Daftar hash SHA-256 kunci publik sertifikat server, dalam format base64.</p>
+<p>Untuk menghasilkan hash SHA-256 bagi kunci publik sertifikat, gunakan perintah berikut:</p>
+<pre><code class="language-bash"># Untuk berkas sertifikat
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# Untuk sertifikat dari server jarak jauh
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="client_certificate">client_certificate</h4>
+<p><strong>Khusus klien</strong></p>
+<p>Array baris rantai sertifikat klien, dalam format PEM.</p>
+<h4 id="client_certificate_path">client_certificate_path</h4>
+<p><strong>Khusus klien</strong></p>
+<p>Jalur ke rantai sertifikat klien, dalam format PEM.</p>
+<h4 id="client_key">client_key</h4>
+<p><strong>Khusus klien</strong></p>
+<p>Array baris kunci privat klien, dalam format PEM.</p>
+<h4 id="client_key_path">client_key_path</h4>
+<p><strong>Khusus klien</strong></p>
+<p>Jalur ke kunci privat klien, dalam format PEM.</p>
+<h4 id="key">key</h4>
+<p><strong>Khusus server</strong></p>
+<p>Array baris kunci privat server, dalam format PEM.</p>
+<h4 id="key_path">key_path</h4>
+<p><strong>Khusus server</strong></p>
+<aside data-type="info" data-title="">
+<p>Akan dimuat ulang secara otomatis jika berkas dimodifikasi.</p>
+</aside>
+<p>Jalur ke kunci privat server, dalam format PEM.</p>
+<h4 id="client_authentication">client_authentication</h4>
+<p><strong>Khusus server</strong></p>
+<p>Jenis autentikasi klien yang digunakan.</p>
+<p>Nilai yang tersedia:</p>
+<ul>
+<li><code>no</code> (bawaan)</li>
+<li><code>request</code></li>
+<li><code>require-any</code></li>
+<li><code>verify-if-given</code></li>
+<li><code>require-and-verify</code></li>
+</ul>
+<p>Salah satu dari <code>client_certificate</code>, <code>client_certificate_path</code>, <code>client_certificate_sha256</code>, atau <code>client_certificate_public_key_sha256</code> wajib diisi
+jika opsi ini diatur ke <code>verify-if-given</code> atau <code>require-and-verify</code>.</p>
+<h4 id="client_certificate-1">client_certificate</h4>
+<p><strong>Khusus server</strong></p>
+<p>Array baris rantai sertifikat klien, dalam format PEM.</p>
+<h4 id="client_certificate_path-1">client_certificate_path</h4>
+<p><strong>Khusus server</strong></p>
+<aside data-type="info" data-title="">
+<p>Akan dimuat ulang secara otomatis jika berkas dimodifikasi.</p>
+</aside>
+<p>Daftar jalur ke rantai sertifikat klien, dalam format PEM.</p>
+<h4 id="client_certificate_sha256">client_certificate_sha256</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.15.0"></aside>
+<p><strong>Khusus server</strong></p>
+<p>Daftar hash SHA-256 sertifikat klien, dalam format base64.</p>
+<p>Hash dihitung terhadap keseluruhan sertifikat berenkode DER, lihat <a href="#certificate_sha256">certificate_sha256</a>.</p>
+<h4 id="client_certificate_public_key_sha256">client_certificate_public_key_sha256</h4>
+<p><strong>Khusus server</strong></p>
+<p>Daftar hash SHA-256 kunci publik sertifikat klien, dalam format base64.</p>
+<p>Untuk menghasilkan hash SHA-256 bagi kunci publik sertifikat, gunakan perintah berikut:</p>
+<pre><code class="language-bash"># Untuk berkas sertifikat
+openssl x509 -in certificate.pem -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+
+# Untuk sertifikat dari server jarak jauh
+echo | openssl s_client -servername example.com -connect example.com:443 2&gt;/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | openssl enc -base64
+</code></pre>
+<h4 id="kernel_tx">kernel_tx</h4>
+<aside data-type="info" data-title="">
+<p>Hanya didukung di Linux 5.1+; gunakan kernel yang lebih baru jika memungkinkan.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Hanya TLS 1.3 yang didukung.</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>kTLS TX hanya dapat meningkatkan performa apabila <code>splice(2)</code> tersedia (kedua ujung harus berupa TCP atau TLS tanpa protokol tambahan setelah jabat tangan); jika tidak, performanya pasti akan menurun.</p>
+</aside>
+<p>Mengaktifkan dukungan transmisi kernel TLS.</p>
+<h4 id="kernel_rx">kernel_rx</h4>
+<aside data-type="info" data-title="">
+<p>Hanya didukung di Linux 5.1+; gunakan kernel yang lebih baru jika memungkinkan.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p>Hanya TLS 1.3 yang didukung.</p>
+</aside>
+<aside data-type="error" data-title="">
+<p>kTLS RX pasti akan menurunkan performa meskipun <code>splice(2)</code> digunakan, sehingga mengaktifkannya tidak disarankan.</p>
+</aside>
+<p>Mengaktifkan dukungan penerimaan kernel TLS.</p>
+<h4 id="handshake_timeout">handshake_timeout</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<p>Batas waktu jabat tangan TLS, dalam format Duration Go.</p>
+<p><code>15s</code> digunakan secara default.</p>
+<h4 id="certificate_provider">certificate_provider</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<p><strong>Khusus server</strong></p>
+<p>Berupa string atau objek.</p>
+<p>Jika string, merupakan tag dari <a href="/id/docs/configuration/shared/certificate-provider/">Penyedia Sertifikat</a> bersama.</p>
+<p>Jika objek, merupakan penyedia sertifikat inline. Lihat <a href="/id/docs/configuration/shared/certificate-provider/">Penyedia Sertifikat</a> untuk jenis dan field yang tersedia.</p>
+<h2 id="custom-tls-support">Dukungan TLS kustom</h2>
+<aside data-type="info" data-title="Dukungan QUIC">
+<p>Hanya ECH yang didukung di QUIC.</p>
+</aside>
+<h4 id="utls">utls</h4>
+<p><strong>Khusus klien</strong></p>
+<aside data-type="error" data-title="Tidak Disarankan">
+<p>uTLS telah berulang kali ditemukan memiliki kerentanan sidik jari (fingerprinting) oleh para peneliti.</p>
+<p>uTLS adalah pustaka Go yang mencoba meniru sidik jari TLS browser dengan menyalin
+struktur ClientHello. Namun, browser menggunakan stack TLS yang sama sekali berbeda
+(Chrome menggunakan BoringSSL, Firefox menggunakan NSS) dengan perilaku implementasi yang khas
+yang tidak dapat ditiru hanya dengan menyalin format jabat tangan, sehingga mudah dideteksi.
+Selain itu, pustaka ini kurang pemeliharaan aktif dan memiliki kualitas kode yang buruk,
+sehingga tidak cocok untuk menghindari sensor.</p>
+<p>Untuk ketahanan terhadap sidik jari TLS, gunakan <a href="/id/docs/configuration/inbound/naive/">NaiveProxy</a> sebagai gantinya.</p>
+</aside>
+<p>uTLS adalah fork dari &quot;crypto/tls&quot; yang menyediakan ketahanan terhadap sidik jari ClientHello.</p>
+<p>Nilai sidik jari yang tersedia:</p>
+<aside data-type="warn" data-title="Dihapus sejak sing-box 1.10.0">
+<p>Beberapa sidik jari Chrome lama telah dihapus dan akan dialihkan kembali ke <code>chrome</code>:</p>
+<ul>
+<li>❌ chrome_psk</li>
+<li>❌ chrome_psk_shuffle</li>
+<li>❌ chrome_padding_psk_shuffle</li>
+<li>❌ chrome_pq</li>
+<li>❌ chrome_pq_psk</li>
+</ul>
+</aside>
+<ul>
+<li>chrome</li>
+<li>firefox</li>
+<li>edge</li>
+<li>safari</li>
+<li>360</li>
+<li>qq</li>
+<li>ios</li>
+<li>android</li>
+<li>random</li>
+<li>randomized</li>
+</ul>
+<p>Sidik jari Chrome akan digunakan jika kosong.</p>
+<h3 id="ech-fields">Field ECH</h3>
+<p>ECH (Encrypted Client Hello) adalah ekstensi TLS yang memungkinkan klien mengenkripsi bagian pertama pesan ClientHello miliknya.</p>
+<p>Kunci dan konfigurasi ECH dapat dihasilkan dengan <code>sing-box generate ech-keypair</code>.</p>
+<h4 id="pq_signature_schemes_enabled">pq_signature_schemes_enabled</h4>
+<aside data-type="error" data-title="Tidak lagi digunakan di sing-box 1.12.0">
+<p><code>pq_signature_schemes_enabled</code> sudah tidak lagi digunakan di sing-box 1.12.0 dan dihapus di sing-box 1.13.0.</p>
+</aside>
+<p>Mengaktifkan dukungan skema tanda tangan sertifikat peer pascakuantum.</p>
+<h4 id="dynamic_record_sizing_disabled">dynamic_record_sizing_disabled</h4>
+<aside data-type="error" data-title="Tidak lagi digunakan di sing-box 1.12.0">
+<p><code>dynamic_record_sizing_disabled</code> sudah tidak lagi digunakan di sing-box 1.12.0 dan dihapus di sing-box 1.13.0.</p>
+</aside>
+<p>Menonaktifkan penyesuaian ukuran adaptif untuk catatan TLS.</p>
+<p>Jika true, ukuran catatan TLS terbesar yang memungkinkan selalu digunakan.<br />
+Jika false, ukuran catatan TLS dapat disesuaikan untuk meningkatkan latensi.</p>
+<h4 id="key-1">key</h4>
+<p><strong>Khusus server</strong></p>
+<p>Array baris kunci ECH, dalam format PEM.</p>
+<h4 id="key_path-1">key_path</h4>
+<p><strong>Khusus server</strong></p>
+<aside data-type="info" data-title="">
+<p>Akan dimuat ulang secara otomatis jika berkas dimodifikasi.</p>
+</aside>
+<p>Jalur ke kunci ECH, dalam format PEM.</p>
+<h4 id="config">config</h4>
+<p><strong>Khusus klien</strong></p>
+<p>Array baris konfigurasi ECH, dalam format PEM.</p>
+<p>Jika kosong, pemuatan dari DNS akan dicoba.</p>
+<h4 id="config_path">config_path</h4>
+<p><strong>Khusus klien</strong></p>
+<p>Jalur ke konfigurasi ECH, dalam format PEM.</p>
+<p>Jika kosong, pemuatan dari DNS akan dicoba.</p>
+<h4 id="query_server_name">query_server_name</h4>
+<p><strong>Khusus klien</strong></p>
+<p>Menimpa nama domain yang digunakan untuk kueri catatan HTTPS ECH.</p>
+<p>Jika kosong, <code>server_name</code> digunakan untuk kueri.</p>
+<h4 id="fragment">fragment</h4>
+<p><strong>Khusus klien</strong></p>
+<p>Memecah jabat tangan TLS untuk melewati firewall.</p>
+<p>Fitur ini ditujukan untuk melewati firewall sederhana berbasis <strong>pencocokan paket teks biasa</strong>,
+dan tidak boleh digunakan untuk melewati sensor yang sesungguhnya.</p>
+<p>Karena performanya rendah, coba <code>record_fragment</code> terlebih dahulu, dan hanya terapkan pada nama server yang diketahui diblokir.</p>
+<p>Di Linux, platform Apple, dan Windows (memerlukan hak administrator),
+waktu tunggu dapat dideteksi secara otomatis. Jika tidak, sistem akan beralih ke
+menunggu selama waktu tetap yang ditentukan oleh <code>fragment_fallback_delay</code>.</p>
+<p>Selain itu, jika waktu tunggu sebenarnya kurang dari 20ms, sistem juga akan beralih ke menunggu selama waktu tetap,
+karena target dianggap lokal atau berada di balik proxy transparan.</p>
+<h4 id="fragment_fallback_delay">fragment_fallback_delay</h4>
+<p><strong>Khusus klien</strong></p>
+<p>Nilai cadangan yang digunakan saat segmentasi TLS tidak dapat menentukan waktu tunggu secara otomatis.</p>
+<p><code>500ms</code> digunakan secara default.</p>
+<h4 id="record_fragment">record_fragment</h4>
+<p><strong>Khusus klien</strong></p>
+<p>Memecah jabat tangan TLS menjadi beberapa catatan TLS untuk melewati firewall.</p>
+<h4 id="spoof">spoof</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<p><strong>Khusus klien</strong></p>
+<aside data-type="info" data-title="">
+<p>Hanya didukung di Linux, macOS, dan Windows, serta memerlukan hak akses tinggi.</p>
+</aside>
+<p>Menyuntikkan TLS ClientHello palsu yang membawa SNI yang diizinkan sebelum yang asli,
+untuk mengecoh middlebox pemfilter SNI yang mengizinkan nama host tertentu.</p>
+<p>Memerlukan <code>CAP_NET_RAW</code> dan <code>CAP_NET_ADMIN</code> di Linux, root di macOS, dan
+Administrator di Windows. Windows pada ARM64 tidak didukung.</p>
+<h4 id="spoof_method">spoof_method</h4>
+<aside data-type="info" data-title="Sejak sing-box 1.14.0"></aside>
+<p><strong>Khusus klien</strong></p>
+<p>Cara segmen palsu ditolak oleh server asli.</p>
+<table>
+<thead>
+<tr><th>Nilai</th><th>Perilaku</th></tr>
+</thead>
+<tbody>
+<tr><td><code>wrong-sequence</code> (bawaan)</td><td>Nomor urut TCP segmen palsu ditempatkan sebelum jendela terima server.</td></tr>
+<tr><td><code>wrong-checksum</code></td><td>Checksum TCP segmen palsu dibuat sengaja tidak valid.</td></tr>
+<tr><td><code>wrong-ack</code></td><td>Nomor pengakuan (ACK) TCP segmen palsu ditempatkan sebelum jendela kirim server.</td></tr>
+<tr><td><code>wrong-md5</code></td><td>Segmen palsu membawa opsi tanda tangan TCP-MD5.</td></tr>
+<tr><td><code>wrong-timestamp</code></td><td>Segmen palsu membawa stempel waktu TCP mundur. Hanya Linux/Windows; tidak didukung di macOS.</td></tr>
+</tbody>
+</table>
+<h3 id="acme-fields">Field ACME</h3>
+<aside data-type="error" data-title="Tidak lagi digunakan di sing-box 1.14.0">
+<p>Opsi ACME inline sudah tidak lagi digunakan di sing-box 1.14.0 dan akan dihapus di sing-box 1.16.0, lihat <a href="/id/docs/migration/#migrate-inline-acme-to-certificate-provider">Migrasi</a>.</p>
+</aside>
+<h4 id="domain">domain</h4>
+<p>Daftar domain.</p>
+<p>ACME akan dinonaktifkan jika kosong.</p>
+<h4 id="data_directory">data_directory</h4>
+<p>Direktori untuk menyimpan data ACME.</p>
+<p><code>$XDG_DATA_HOME/certmagic|$HOME/.local/share/certmagic</code> akan digunakan jika kosong.</p>
+<h4 id="default_server_name">default_server_name</h4>
+<p>Nama server yang digunakan saat memilih sertifikat jika field ServerName pada ClientHello kosong.</p>
+<h4 id="email">email</h4>
+<p>Alamat email yang digunakan saat membuat atau memilih akun server ACME yang sudah ada.</p>
+<h4 id="provider">provider</h4>
+<p>Penyedia CA ACME yang digunakan.</p>
+<table>
+<thead>
+<tr><th>Nilai</th><th>Penyedia</th></tr>
+</thead>
+<tbody>
+<tr><td><code>letsencrypt</code> (bawaan)</td><td>Let's Encrypt</td></tr>
+<tr><td><code>zerossl</code></td><td>ZeroSSL</td></tr>
+<tr><td><code>https://...</code></td><td>Kustom</td></tr>
+</tbody>
+</table>
+<h4 id="disable_http_challenge">disable_http_challenge</h4>
+<p>Menonaktifkan semua tantangan HTTP.</p>
+<h4 id="disable_tls_alpn_challenge">disable_tls_alpn_challenge</h4>
+<p>Menonaktifkan semua tantangan TLS-ALPN.</p>
+<h4 id="alternative_http_port">alternative_http_port</h4>
+<p>Port alternatif untuk tantangan HTTP ACME; jika tidak kosong, port ini akan digunakan sebagai pengganti 80 untuk menjalankan
+listener bagi tantangan HTTP.</p>
+<h4 id="alternative_tls_port">alternative_tls_port</h4>
+<p>Port alternatif untuk tantangan TLS-ALPN ACME; sistem harus meneruskan port 443 ke port ini agar tantangan dapat
+berhasil.</p>
+<h4 id="external_account">external_account</h4>
+<p>EAB (External Account Binding) berisi informasi yang diperlukan untuk mengikat atau memetakan akun ACME ke akun lain yang dikenal
+oleh CA.</p>
+<p>Pengikatan akun eksternal digunakan untuk mengaitkan akun ACME dengan akun yang sudah ada di sistem non-ACME, seperti
+basis data pelanggan CA.</p>
+<p>Untuk mengaktifkan pengikatan akun ACME, CA yang mengoperasikan server ACME perlu memberikan kunci MAC dan
+pengenal kunci kepada klien ACME melalui mekanisme di luar ACME. §7.3.4</p>
+<h4 id="external_accountkey_id">external_account.key_id</h4>
+<p>Pengenal kunci.</p>
+<h4 id="external_accountmac_key">external_account.mac_key</h4>
+<p>Kunci MAC.</p>
+<h4 id="dns01_challenge">dns01_challenge</h4>
+<p>Field tantangan DNS01 ACME. Jika dikonfigurasi, metode tantangan lainnya akan dinonaktifkan.</p>
+<p>Lihat <a href="/id/docs/configuration/shared/dns01_challenge/">Field Tantangan DNS01</a> untuk detailnya.</p>
+<h3 id="reality-fields">Field Reality</h3>
+<h4 id="handshake">handshake</h4>
+<p><strong>Khusus server</strong></p>
+<p><strong>Wajib</strong></p>
+<p>Alamat server jabat tangan dan <a href="/id/docs/configuration/shared/dial/">Field Dial</a>.</p>
+<h4 id="private_key">private_key</h4>
+<p><strong>Khusus server</strong></p>
+<p><strong>Wajib</strong></p>
+<p>Kunci privat, dihasilkan dengan <code>sing-box generate reality-keypair</code>.</p>
+<h4 id="public_key">public_key</h4>
+<p><strong>Khusus klien</strong></p>
+<p><strong>Wajib</strong></p>
+<p>Kunci publik, dihasilkan dengan <code>sing-box generate reality-keypair</code>.</p>
+<h4 id="short_id">short_id</h4>
+<p><strong>Wajib</strong></p>
+<p>String heksadesimal dengan nol hingga delapan digit.</p>
+<h4 id="max_time_difference">max_time_difference</h4>
+<p><strong>Khusus server</strong></p>
+<p>Selisih waktu maksimum antara server dan klien.</p>
+<p>Pemeriksaan dinonaktifkan jika kosong.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"id","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"TLS","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/tls","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"id","slug":["configuration","shared","tls"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"id","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"id","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"TLS · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/id/docs/configuration/shared/tls/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

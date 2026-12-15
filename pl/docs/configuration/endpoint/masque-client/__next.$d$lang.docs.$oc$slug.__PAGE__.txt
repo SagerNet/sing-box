@@ -1,0 +1,153 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1668,<aside data-type="info" data-title="Od sing-box 1.15.0"></aside>
+<p>Punkt końcowy <code>masque-client</code> to klient proxy IP przez HTTP (<a href="https://datatracker.ietf.org/doc/html/rfc9484">RFC 9484</a>, CONNECT-IP).</p>
+<h2 id="structure">Struktura</h2>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;masque-client&quot;,
+  &quot;tag&quot;: &quot;masque-client&quot;,
+
+  &quot;server&quot;: &quot;127.0.0.1&quot;,
+  &quot;server_port&quot;: 443,
+  &quot;username&quot;: &quot;&quot;,
+  &quot;password&quot;: &quot;&quot;,
+  &quot;protocol&quot;: &quot;connect-ip&quot;,
+  &quot;path&quot;: &quot;&quot;,
+  &quot;headers&quot;: {},
+  &quot;version&quot;: 0,
+  &quot;disable_version_fallback&quot;: false,
+  &quot;http2_connect_mode&quot;: &quot;extended&quot;,
+  &quot;capsule_include_context_id&quot;: true,
+  &quot;tls&quot;: {},
+  &quot;address&quot;: [],
+  &quot;advertise_routes&quot;: [],
+  &quot;system&quot;: false,
+  &quot;name&quot;: &quot;&quot;,
+  &quot;mtu&quot;: 1280,
+  &quot;on_demand&quot;: false,
+
+  ... // Pola HTTP2 / Pola QUIC
+  ... // Pola UDP NAT
+  ... // Pola wybierania
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>Można pominąć nawiasy tablicy JSON <code>[]</code>, gdy zawiera ona tylko jeden element</p>
+</aside>
+<h2 id="fields">Pola</h2>
+<h3 id="server">server</h3>
+<p><strong>Wymagane</strong></p>
+<p>Adres serwera.</p>
+<h3 id="server_port">server_port</h3>
+<p><strong>Wymagane</strong></p>
+<p>Port serwera.</p>
+<h3 id="username">username</h3>
+<p>Nazwa użytkownika dla uwierzytelniania Basic.</p>
+<h3 id="password">password</h3>
+<p>Hasło dla uwierzytelniania Basic.</p>
+<h3 id="protocol">protocol</h3>
+<p>Token protokołu wysyłany w nagłówku HTTP/1.1 <code>Upgrade</code> lub w pseudonagłówku <code>:protocol</code> żądania Extended CONNECT w HTTP/2 i HTTP/3.</p>
+<p>Domyślnie <code>connect-ip</code>.</p>
+<h3 id="path">path</h3>
+<p>Ścieżka szablonu URI zasobu proxy IP; może zawierać zmienne <code>target</code> oraz <code>ipproto</code>.</p>
+<p>Domyślnie używana jest ścieżka <code>/.well-known/masque/ip/{target}/{ipproto}/</code>.</p>
+<h3 id="headers">headers</h3>
+<p>Dodatkowe nagłówki żądania HTTP.</p>
+<h3 id="version">version</h3>
+<p>Wersja HTTP.</p>
+<p>Dostępne wartości: <code>1</code>, <code>2</code>, <code>3</code>.</p>
+<p>Domyślnie używana jest wartość <code>3</code>.</p>
+<p>Gdy ustawiono <code>2</code>, <a href="#quic-fields">Pola QUIC</a> są zastępowane przez <a href="#http2-fields">Pola HTTP2</a>.</p>
+<h3 id="disable_version_fallback">disable_version_fallback</h3>
+<p>Wyłącza automatyczne przełączanie na niższą wersję HTTP.</p>
+<h3 id="http2_connect_mode">http2_connect_mode</h3>
+<p>Wybiera format żądania CONNECT dla HTTP/2, w tym przy przełączeniu z HTTP/3.</p>
+<ul>
+<li><code>extended</code> (domyślne) używa Extended CONNECT z polami <a href="#protocol">protocol</a> i <a href="#path">path</a>.</li>
+<li><code>plain</code> wysyła zwykłe żądanie CONNECT do hosta i portu. Pomija <code>:protocol</code>, <code>:scheme</code> oraz <code>:path</code> i nie dodaje nagłówka <code>Capsule-Protocol</code>.
+Użyj <a href="#headers">headers</a> dla dowolnych nagłówków wymaganych przez serwer.</li>
+</ul>
+<h3 id="capsule_include_context_id">capsule_include_context_id</h3>
+<p>Dołącza Context ID 0 przed każdym pakietem IP w kapsułach DATAGRAM. Domyślnie włączone.</p>
+<p>Wyłącz tę opcję dla serwerów, które wysyłają i odbierają surowe pakiety IP w kapsułach DATAGRAM.
+Natywne datagramy HTTP/3 zawsze zawierają Context ID.</p>
+<h3 id="tls">tls</h3>
+<p>Konfiguracja TLS, zobacz <a href="/pl/docs/configuration/shared/tls/#outbound">TLS</a>.</p>
+<p>Wymagane dla HTTP/3.</p>
+<h3 id="address">address</h3>
+<p>Statyczne lokalne adresy tunelu w notacji CIDR, na przykład <code>192.0.2.2/32</code> i <code>2001:db8::2/128</code>.</p>
+<p>Jeśli puste, klient żąda adresów od serwera.
+Po skonfigurowaniu klient używa tych adresów przy każdym połączeniu i ignoruje przypisania adresów z serwera.
+Klient akceptuje pakiety kierowane do tych prefiksów dodatkowo oprócz <a href="#advertise_routes">advertise_routes</a>.</p>
+<h3 id="advertise_routes">advertise_routes</h3>
+<p>Lista prefiksów IP rozgłaszanych do serwera.</p>
+<p>Serwer będzie kierować ruch dla tych prefiksów do tego punktu końcowego, gdzie jest obsługiwany jako ruch przychodzący.</p>
+<h3 id="system">system</h3>
+<p>Używa interfejsu systemowego.</p>
+<p>Wymaga uprawnień administratora i nie może kolidować z istniejącymi interfejsami systemowymi.</p>
+<p>Jeśli wyłączone, sing-box używa wewnętrznego stosu sieciowego.</p>
+<h3 id="name">name</h3>
+<p>Niestandardowa nazwa interfejsu dla interfejsu systemowego.</p>
+<p>Domyślnie używana jest automatycznie wygenerowana nazwa interfejsu <code>masque</code>.</p>
+<h3 id="mtu">mtu</h3>
+<p>MTU tunelu.</p>
+<p>Domyślnie używana jest wartość <code>1280</code>.</p>
+<h3 id="on_demand">on_demand</h3>
+<p>Pozwala na rozłączenie punktu końcowego w razie potrzeby.</p>
+<h2 id="http2-fields">Pola HTTP2</h2>
+<p>Gdy <code>version</code> ma wartość <code>2</code>.</p>
+<p>Szczegóły znajdziesz w <a href="/pl/docs/configuration/shared/http2/">Polach HTTP2</a>.</p>
+<h2 id="quic-fields">Pola QUIC</h2>
+<p>Gdy <code>version</code> ma wartość <code>3</code> (domyślnie).</p>
+<p>Szczegóły znajdziesz w <a href="/pl/docs/configuration/shared/quic/">Polach QUIC</a>.</p>
+<h2 id="udp-nat-fields">Pola UDP NAT</h2>
+<p>Szczegóły znajdziesz w <a href="/pl/docs/configuration/shared/udp-nat/">Polach UDP NAT</a>.</p>
+<h2 id="dial-fields">Pola wybierania</h2>
+<p>Szczegóły znajdziesz w <a href="/pl/docs/configuration/shared/dial/">Polach wybierania</a>.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"pl","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Klient MASQUE","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/endpoint/masque-client","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"pl","slug":["configuration","endpoint","masque-client"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"pl","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"pl","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Klient MASQUE · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/pl/docs/configuration/endpoint/masque-client/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

@@ -1,0 +1,24 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>sing-box</title>
+<link rel="canonical" href="https://sing-box.sagernet.org/en/docs/configuration/endpoint/ikev2-server/">
+<script>
+let target = "/en/docs/configuration/endpoint/ikev2-server/";
+let hash = location.hash;
+const aliases = {"client_certificate_1":"client_certificate-1","client_certificate_path_1":"client_certificate_path-1"};
+try {
+  const key = decodeURIComponent(hash.slice(1));
+  if (Object.hasOwn(aliases, key)) {
+    const alias = aliases[key];
+    if (alias.startsWith("/")) {
+      target = alias;
+      hash = "";
+    } else {
+      hash = "#" + alias;
+    }
+  }
+} catch {}
+location.replace(target + location.search + hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=/en/docs/configuration/endpoint/ikev2-server/"></noscript>
+<a href="/en/docs/configuration/endpoint/ikev2-server/">sing-box</a>

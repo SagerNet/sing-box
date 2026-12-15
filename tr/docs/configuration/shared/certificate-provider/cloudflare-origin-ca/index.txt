@@ -1,0 +1,89 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/certificate-provider/cloudflare-origin-ca","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"tr","slug":["configuration","shared","certificate-provider","cloudflare-origin-ca"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"tr","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","tr","docs","configuration","shared","certificate-provider","cloudflare-origin-ca",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"tr","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:Ta92,<aside data-type="info" data-title="sing-box 1.14.0 sürümünden itibaren"></aside>
+<h3 id="structure">Yapı</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;cloudflare-origin-ca&quot;,
+  &quot;tag&quot;: &quot;&quot;,
+
+  &quot;domain&quot;: [],
+  &quot;data_directory&quot;: &quot;&quot;,
+  &quot;api_token&quot;: &quot;&quot;,
+  &quot;origin_ca_key&quot;: &quot;&quot;,
+  &quot;request_type&quot;: &quot;&quot;,
+  &quot;requested_validity&quot;: 0,
+  &quot;http_client&quot;: &quot;&quot; // veya {}
+}
+</code></pre>
+<h3 id="fields">Alanlar</h3>
+<h4 id="domain">domain</h4>
+<p><strong>Zorunlu</strong></p>
+<p>Sertifikaya dâhil edilecek alan adları veya joker karakterli alan adları listesi.</p>
+<h4 id="data_directory">data_directory</h4>
+<p>Düzenlenen sertifikayı, özel anahtarı ve üst verileri saklamak için kullanılan kök dizin.</p>
+<p>Boş bırakılırsa sing-box, ACME sertifika sağlayıcısıyla aynı varsayılan veri dizinini kullanır: <code>$XDG_DATA_HOME/certmagic</code> veya <code>$HOME/.local/share/certmagic</code>.</p>
+<h4 id="api_token">api_token</h4>
+<p>Sertifikayı oluşturmak için kullanılan Cloudflare API belirteci.</p>
+<p><a href="https://dash.cloudflare.com/profile/api-tokens">Cloudflare Dashboard &gt; My Profile &gt; API Tokens</a> sayfasından edinin veya oluşturun.</p>
+<p><code>Zone / SSL and Certificates / Edit</code> iznini gerektirir.</p>
+<p><code>origin_ca_key</code> ile çakışır.</p>
+<h4 id="origin_ca_key">origin_ca_key</h4>
+<p>Cloudflare Origin CA Anahtarı.</p>
+<p><a href="https://dash.cloudflare.com/profile/api-tokens">Cloudflare Dashboard &gt; My Profile &gt; API Tokens &gt; API Keys &gt; Origin CA Key</a> sayfasından edinin.</p>
+<p><code>api_token</code> ile çakışır.</p>
+<h4 id="request_type">request_type</h4>
+<p>Cloudflare’den istenecek imza türü.</p>
+<table>
+<thead>
+<tr><th>Değer</th><th>Tür</th></tr>
+</thead>
+<tbody>
+<tr><td><code>origin-rsa</code></td><td>RSA</td></tr>
+<tr><td><code>origin-ecc</code></td><td>ECDSA P-256</td></tr>
+</tbody>
+</table>
+<p>Boş bırakılırsa <code>origin-rsa</code> kullanılır.</p>
+<h4 id="requested_validity">requested_validity</h4>
+<p>Gün cinsinden istenen sertifika geçerlilik süresi.</p>
+<p>Kullanılabilir değerler: <code>7</code>, <code>30</code>, <code>90</code>, <code>365</code>, <code>730</code>, <code>1095</code>, <code>5475</code>.</p>
+<p>Boş bırakılırsa <code>5475</code> gün (15 yıl) kullanılır.</p>
+<h4 id="http_client">http_client</h4>
+<p>Tüm sağlayıcı HTTP istekleri için kullanılan HTTP İstemcisi.</p>
+<p>Ayrıntılar için <a href="/tr/docs/configuration/shared/http-client/">HTTP İstemcisi Alanları</a> bölümüne bakın.</p>
+14:["$","$L23",null,{"lang":"tr","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Cloudflare Origin CA","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Cloudflare Origin CA · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/tr/docs/configuration/shared/certificate-provider/cloudflare-origin-ca/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

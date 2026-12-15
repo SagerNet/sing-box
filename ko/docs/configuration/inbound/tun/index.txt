@@ -1,0 +1,565 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/inbound/tun","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"ko","slug":["configuration","inbound","tun"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","ko","docs","configuration","inbound","tun",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"ko","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T7203,<aside data-type="info" data-title="sing-box 1.15.0의 변경 사항">
+<ul>
+<li>➕ <a href="#multi_queue">multi_queue</a></li>
+<li>⏳ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.14.0의 변경 사항">
+<ul>
+<li>➕ <a href="#include_mac_address">include_mac_address</a></li>
+<li>➕ <a href="#exclude_mac_address">exclude_mac_address</a></li>
+<li>➕ <a href="#dns_mode">dns_mode</a></li>
+<li>➕ <a href="#dns_address">dns_address</a></li>
+<li>➕ <a href="#netns">netns</a></li>
+<li>➕ <a href="/ko/docs/configuration/shared/udp-nat/#udp_mapping">udp_mapping</a></li>
+<li>➕ <a href="/ko/docs/configuration/shared/udp-nat/#udp_filtering">udp_filtering</a></li>
+<li>➕ <a href="/ko/docs/configuration/shared/udp-nat/#udp_nat_max">udp_nat_max</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.3의 변경 사항">
+<ul>
+<li>⚠️ <a href="#strict_route">strict_route</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0의 변경 사항">
+<ul>
+<li>➕ <a href="#auto_redirect_reset_mark">auto_redirect_reset_mark</a></li>
+<li>➕ <a href="#auto_redirect_nfqueue">auto_redirect_nfqueue</a></li>
+<li>➕ <a href="#exclude_mptcp">exclude_mptcp</a></li>
+<li>➕ <a href="#auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0의 변경 사항">
+<ul>
+<li>➕ <a href="#loopback_address">loopback_address</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0의 변경 사항">
+<ul>
+<li>🗑️ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#route_address_set">route_address_set</a></li>
+<li>⚠️ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.10.0의 변경 사항">
+<ul>
+<li>➕ <a href="#address">address</a></li>
+<li>⏳ <a href="#inet4_address">inet4_address</a></li>
+<li>⏳ <a href="#inet6_address">inet6_address</a></li>
+<li>➕ <a href="#route_address">route_address</a></li>
+<li>⏳ <a href="#inet4_route_address">inet4_route_address</a></li>
+<li>⏳ <a href="#inet6_route_address">inet6_route_address</a></li>
+<li>➕ <a href="#route_exclude_address">route_exclude_address</a></li>
+<li>⏳ <a href="#inet4_route_exclude_address">inet4_route_exclude_address</a></li>
+<li>⏳ <a href="#inet6_route_exclude_address">inet6_route_exclude_address</a></li>
+<li>➕ <a href="#iproute2_table_index">iproute2_table_index</a></li>
+<li>➕ <a href="#iproute2_rule_index">iproute2_rule_index</a></li>
+<li>➕ <a href="#auto_redirect">auto_redirect</a></li>
+<li>➕ <a href="#auto_redirect_input_mark">auto_redirect_input_mark</a></li>
+<li>➕ <a href="#auto_redirect_output_mark">auto_redirect_output_mark</a></li>
+<li>➕ <a href="#route_address_set">route_address_set</a></li>
+<li>➕ <a href="#route_exclude_address_set">route_exclude_address_set</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.9.0의 변경 사항">
+<ul>
+<li>➕ <a href="#platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</a></li>
+<li>➕ <a href="#platformhttp_proxymatch_domain">platform.http_proxy.match_domain</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0의 변경 사항">
+<ul>
+<li>➕ <a href="#gso">gso</a></li>
+<li>⚠️ <a href="#stack">stack</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="">
+<p>Linux, Windows 및 macOS에서만 지원됩니다.</p>
+</aside>
+<h3 id="구조">구조</h3>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;tun&quot;,
+  &quot;tag&quot;: &quot;tun-in&quot;,
+  &quot;interface_name&quot;: &quot;tun0&quot;,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;address&quot;: [
+    &quot;172.18.0.1/30&quot;,
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;mtu&quot;: 9000,
+  &quot;dns_mode&quot;: &quot;hijack&quot;,
+  &quot;dns_address&quot;: [
+    &quot;172.18.0.2&quot;,
+    &quot;fdfe:dcba:9876::2&quot;
+  ],
+  &quot;auto_route&quot;: true,
+  &quot;iproute2_table_index&quot;: 2022,
+  &quot;iproute2_rule_index&quot;: 9000,
+  &quot;auto_redirect&quot;: true,
+  &quot;auto_redirect_input_mark&quot;: &quot;0x2023&quot;,
+  &quot;auto_redirect_output_mark&quot;: &quot;0x2024&quot;,
+  &quot;auto_redirect_reset_mark&quot;: &quot;0x2025&quot;,
+  &quot;auto_redirect_nfqueue&quot;: 100,
+  &quot;auto_redirect_iproute2_fallback_rule_index&quot;: 32768,
+  &quot;exclude_mptcp&quot;: false,
+  &quot;loopback_address&quot;: [
+    &quot;10.7.0.1&quot;
+  ],
+  &quot;strict_route&quot;: true,
+  &quot;route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;,
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;,
+    &quot;fc00::/7&quot;
+  ],
+  &quot;route_address_set&quot;: [
+    &quot;geoip-cloudflare&quot;
+  ],
+  &quot;route_exclude_address_set&quot;: [
+    &quot;geoip-cn&quot;
+  ],
+  &quot;endpoint_independent_nat&quot;: false,
+
+  ... // UDP NAT 필드
+
+  &quot;multi_queue&quot;: false,
+  &quot;include_interface&quot;: [
+    &quot;lan0&quot;
+  ],
+  &quot;exclude_interface&quot;: [
+    &quot;lan1&quot;
+  ],
+  &quot;include_uid&quot;: [
+    0
+  ],
+  &quot;include_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;exclude_uid&quot;: [
+    1000
+  ],
+  &quot;exclude_uid_range&quot;: [
+    &quot;1000:99999&quot;
+  ],
+  &quot;include_android_user&quot;: [
+    0,
+    10
+  ],
+  &quot;include_package&quot;: [
+    &quot;com.android.chrome&quot;
+  ],
+  &quot;exclude_package&quot;: [
+    &quot;com.android.captiveportallogin&quot;
+  ],
+  &quot;include_mac_address&quot;: [
+    &quot;00:11:22:33:44:55&quot;
+  ],
+  &quot;exclude_mac_address&quot;: [
+    &quot;66:77:88:99:aa:bb&quot;
+  ],
+  &quot;platform&quot;: {
+    &quot;http_proxy&quot;: {
+      &quot;enabled&quot;: false,
+      &quot;server&quot;: &quot;127.0.0.1&quot;,
+      &quot;server_port&quot;: 8080,
+      &quot;bypass_domain&quot;: [],
+      &quot;match_domain&quot;: []
+    }
+  },
+  // 사용 중단됨
+  &quot;stack&quot;: &quot;system&quot;,
+  &quot;gso&quot;: false,
+  &quot;inet4_address&quot;: [
+    &quot;172.19.0.1/30&quot;
+  ],
+  &quot;inet6_address&quot;: [
+    &quot;fdfe:dcba:9876::1/126&quot;
+  ],
+  &quot;inet4_route_address&quot;: [
+    &quot;0.0.0.0/1&quot;,
+    &quot;128.0.0.0/1&quot;
+  ],
+  &quot;inet6_route_address&quot;: [
+    &quot;::/1&quot;,
+    &quot;8000::/1&quot;
+  ],
+  &quot;inet4_route_exclude_address&quot;: [
+    &quot;192.168.0.0/16&quot;
+  ],
+  &quot;inet6_route_exclude_address&quot;: [
+    &quot;fc00::/7&quot;
+  ]
+}
+</code></pre>
+<aside data-type="info" data-title="">
+<p>내용이 항목 하나뿐인 경우 JSON 배열 []을 생략할 수 있습니다.</p>
+</aside>
+<aside data-type="warn" data-title="">
+<p>tun이 비특권 모드로 실행 중인 경우 주소와 MTU가 자동으로 구성되지 않으므로, 설정이 정확한지 확인하세요.</p>
+</aside>
+<h3 id="필드">필드</h3>
+<h4 id="interface_name">interface_name</h4>
+<p>가상 장치 이름입니다. 비어 있으면 자동으로 선택됩니다.</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<aside data-type="info" data-title="">
+<p>Linux에서만 지원됩니다.</p>
+</aside>
+<p>지정한 네트워크 네임스페이스(이름, 경로 또는 <a href="/ko/docs/configuration/network-namespace/">네트워크 네임스페이스</a>의 태그)에 tun 인터페이스를 생성합니다.</p>
+<p>설정하면 <code>auto_route</code>와 <code>auto_redirect</code>가 네임스페이스 안에서 동작하며, 네임스페이스를 현재 사용자가 소유한 경우 root 권한이
+필요하지 않습니다.</p>
+<p><code>platform</code>과 충돌합니다.</p>
+<h4 id="address">address</h4>
+<p>tun 인터페이스의 IPv4 및 IPv6 프리픽스입니다.</p>
+<h4 id="inet4_address">inet4_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0에서 사용 중단됨">
+<p><code>inet4_address</code>는 <code>address</code>로 통합되었으며 sing-box 1.12.0에서 제거될 예정입니다.</p>
+</aside>
+<p>tun 인터페이스의 IPv4 프리픽스입니다.</p>
+<h4 id="inet6_address">inet6_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0에서 사용 중단됨">
+<p><code>inet6_address</code>는 <code>address</code>로 통합되었으며 sing-box 1.12.0에서 제거될 예정입니다.</p>
+</aside>
+<p>tun 인터페이스의 IPv6 프리픽스입니다.</p>
+<h4 id="mtu">mtu</h4>
+<p>최대 전송 단위(MTU)입니다.</p>
+<h4 id="dns_mode">dns_mode</h4>
+<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<p>TUN 인터페이스에서 DNS를 처리하는 방식입니다.</p>
+<table>
+<thead>
+<tr><th>모드</th><th>설명</th></tr>
+</thead>
+<tbody>
+<tr><td><code>disabled</code></td><td>네이티브 DNS를 구성하지 않으며 DNS 트래픽도 하이재킹하지 않습니다.</td></tr>
+<tr><td><code>native</code></td><td>가능한 경우 플랫폼의 네이티브 인터페이스 DNS를 설정합니다. Windows 및 Apple 플랫폼에서는 인터페이스별 DNS, Linux에서는 <code>systemd-resolved</code> 인터페이스 DNS입니다.</td></tr>
+<tr><td><code>hijack</code></td><td><code>native</code>와 같으며, 아래에 설명된 포트 53 하이재킹이 추가됩니다.</td></tr>
+</tbody>
+</table>
+<p><a href="#auto_route"><code>auto_route</code></a>가 활성화된 경우 기본값은 <code>hijack</code>이고, 그렇지 않으면 기본값은 <code>disabled</code>입니다.</p>
+<p><code>hijack</code>은 <code>native</code>에 더해 다음을 수행합니다.</p>
+<p><em>Linux의 경우</em>: 호스트 자신이 자체 인터페이스의 주소(<code>127.0.0.53</code> 또는 호스트의 LAN 측 IP 등)로
+보낸 DNS는 하이재킹되지 않습니다.</p>
+<ul>
+<li><code>auto_redirect</code>가 없으면 직접 연결된 서브넷으로 향하는 포트 53 트래픽도
+TUN을 통해 라우팅됩니다. 다른 장치가 호스트 인터페이스의 주소로 보낸 DNS
+(게이트웨이의 LAN 측 IP를 DNS 서버로 사용하는 LAN 클라이언트 등)는
+하이재킹되지 않습니다.</li>
+<li><code>auto_redirect</code>가 있으면 포트 53 트래픽이
+<a href="#dns_address"><code>dns_address</code></a>로 리디렉션되며, 다른 장치가 호스트 인터페이스의
+주소로 보낸 DNS도 포함됩니다.</li>
+</ul>
+<p><em>Windows에서 <a href="#strict_route"><code>strict_route</code></a>를 사용하는 경우</em>: TUN 이외의 인터페이스를
+통과하는 포트 53 트래픽이 차단됩니다.</p>
+<h4 id="dns_address">dns_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<p><a href="#dns_mode"><code>dns_mode</code></a>에서 사용하는 DNS 서버 주소 목록입니다.</p>
+<p>설정하지 않으면 <a href="#address"><code>address</code></a>의 첫 번째 IPv4 및 IPv6 항목 다음 주소가 사용되며,
+해당 주소로의 연결은 <a href="/ko/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a> 라우트 동작으로 처리됩니다.</p>
+<p>설정한 경우 이 주소로 향하는 DNS 트래픽을 처리하도록 <a href="/ko/docs/configuration/route/rule_action/#hijack-dns"><code>hijack-dns</code></a>
+라우트 규칙을 구성하세요.</p>
+<h4 id="gso">gso</h4>
+<aside data-type="error" data-title="sing-box 1.11.0에서 사용 중단됨">
+<p>GSO는 투명 프록시 시나리오에서 이점이 없어 사용 중단되었고 더 이상 작동하지 않으며, sing-box 1.12.0에서 제거될 예정입니다.</p>
+</aside>
+<aside data-type="info" data-title="">
+<p><code>auto_route</code>가 활성화된 Linux에서만 지원됩니다.</p>
+</aside>
+<p>GSO(Generic Segmentation Offload)를 활성화합니다.</p>
+<h4 id="auto_route">auto_route</h4>
+<p>기본 라우트를 Tun으로 설정합니다.</p>
+<aside data-type="info" data-title="">
+<p>트래픽 루프를 방지하려면 <code>route.auto_detect_interface</code>, <code>route.default_interface</code> 또는 <code>outbound.bind_interface</code>를 설정하세요.</p>
+</aside>
+<aside data-type="info" data-title="Android VPN과 함께 사용">
+<p>기본적으로 VPN이 tun보다 우선합니다. tun이 VPN을 거치도록 하려면 <code>route.override_android_vpn</code>을 활성화하세요.</p>
+</aside>
+<aside data-type="info" data-title="auto_redirect도 활성화">
+<p>Linux에서는 항상 <code>auto_redirect</code> 사용을 권장합니다. 더 나은 라우팅과 더 높은 성능(tproxy보다 우수)을 제공하며, TUN과 Docker 브리지 네트워크 간의 충돌을 방지합니다.</p>
+</aside>
+<h4 id="iproute2_table_index">iproute2_table_index</h4>
+<p><code>auto_route</code>가 생성하는 Linux iproute2 테이블 인덱스입니다.</p>
+<p>기본값은 <code>2022</code>입니다.</p>
+<h4 id="iproute2_rule_index">iproute2_rule_index</h4>
+<p><code>auto_route</code>가 생성하는 Linux iproute2 규칙 시작 인덱스입니다.</p>
+<p>기본값은 <code>9000</code>입니다.</p>
+<h4 id="auto_redirect">auto_redirect</h4>
+<aside data-type="info" data-title="">
+<p><code>auto_route</code>가 활성화된 Linux에서만 지원됩니다.</p>
+</aside>
+<p>nftables를 사용하여 TUN 라우팅과 성능을 개선합니다.</p>
+<p>Linux에서는 항상 <code>auto_redirect</code> 사용을 권장합니다. 더 나은 라우팅과
+더 높은 성능(tproxy보다 우수)을 제공하며,
+TUN과 Docker 브리지 네트워크 간의 충돌을 방지합니다.</p>
+<p>사전 매칭을 사용하려면 커널의 nfqueue 지원(<code>nfnetlink_queue</code>)이 필요합니다.</p>
+<p>Android에서는 그래픽 클라이언트의 root 서비스 또는 root 셸을 통해 <code>auto_redirect</code>를 완전히 지원하며,
+전달되는 트래픽(핫스팟, 리피터)도 포함됩니다.</p>
+<p><code>auto_redirect</code>는 OpenWrt fw4 테이블에 호환성 규칙도 자동으로 삽입하므로,
+추가 구성 없이 라우터에서 작동합니다.</p>
+<p><code>route.default_mark</code> 및 <code>[dialOptions].routing_mark</code>와 충돌합니다.</p>
+<h4 id="auto_redirect_input_mark">auto_redirect_input_mark</h4>
+<p><code>auto_redirect</code>가 사용하는 연결 입력 마크입니다.</p>
+<p>기본값은 <code>0x2023</code>입니다(Android에서는 <code>0x400000</code>).</p>
+<h4 id="auto_redirect_output_mark">auto_redirect_output_mark</h4>
+<p><code>auto_redirect</code>가 사용하는 연결 출력 마크입니다.</p>
+<p>기본값은 <code>0x2024</code>입니다(Android에서는 <code>0x200000</code>).</p>
+<h4 id="auto_redirect_reset_mark">auto_redirect_reset_mark</h4>
+<p><code>auto_redirect</code> 사전 매칭에서 사용하는 연결 재설정 마크입니다.</p>
+<p>기본값은 <code>0x2025</code>입니다(Android에서는 <code>0x600000</code>).</p>
+<h4 id="auto_redirect_nfqueue">auto_redirect_nfqueue</h4>
+<p><code>auto_redirect</code> 사전 매칭에서 사용하는 NFQueue 번호입니다.</p>
+<p>기본값은 <code>100</code>입니다.</p>
+<h4 id="auto_redirect_iproute2_fallback_rule_index">auto_redirect_iproute2_fallback_rule_index</h4>
+<p><code>auto_redirect</code>가 생성하는 Linux iproute2 폴백 규칙 인덱스입니다.</p>
+<p>이 규칙은 시스템 기본 규칙(32766: main, 32767: default) 다음에 검사되며,
+시스템 테이블에서 라우트를 찾지 못한 경우에만 트래픽을 sing-box 테이블로 라우팅합니다.</p>
+<p>기본값은 <code>32768</code>입니다.</p>
+<h4 id="exclude_mptcp">exclude_mptcp</h4>
+<aside data-type="info" data-title="">
+<p>nftables를 사용하는 Linux에서만 지원되며, <code>auto_route</code>와 <code>auto_redirect</code>가 활성화되어 있어야 합니다.</p>
+</aside>
+<p>MPTCP는 프로토콜의 제약으로 인해 투명하게 프록시할 수 없습니다.</p>
+<p>이러한 트래픽은 주로 Apple 시스템에서 생성됩니다.</p>
+<p>활성화하면 MPTCP 연결이 sing-box를 우회하여 직접 연결되며, 그렇지 않으면 오류를 방지하기 위해 기본적으로 거부됩니다.</p>
+<h4 id="loopback_address">loopback_address</h4>
+<p>루프백 주소는 지정한 주소로의 TCP 연결을 소스 주소로 연결합니다.</p>
+<p>옵션 값을 <code>10.7.0.1</code>로 설정하면 SideStore/StosVPN과 동일한 동작을 구현할 수 있습니다.</p>
+<p><code>auto_redirect</code>가 활성화된 경우 게이트웨이로서 (로컬뿐만 아니라) LAN 장치에도 동일한 동작을 구현할 수 있습니다.</p>
+<h4 id="strict_route">strict_route</h4>
+<p><code>auto_route</code>가 활성화된 경우 엄격한 라우팅 규칙을 적용합니다.</p>
+<p><em>Linux의 경우</em>:</p>
+<ul>
+<li>지원되지 않는 네트워크를 도달 불가능하게 합니다</li>
+<li>레거시 호환성을 위해 <code>strict_route</code>와 <code>auto_redirect</code>가 모두 활성화되지 않은 경우 모든 ICMP 트래픽은 TUN을 거치지 않습니다.</li>
+<li><code>auto_redirect</code>가 활성화된 경우 <code>strict_route</code>는 <code>SO_BINDTODEVICE</code> 트래픽에도 영향을 줍니다.
+<ul>
+<li>활성화: <code>SO_BINDTODEVICE</code> 트래픽이 sing-box를 거치도록 리디렉션됩니다.</li>
+<li>비활성화: <code>SO_BINDTODEVICE</code> 트래픽이 sing-box를 우회합니다.</li>
+</ul>
+</li>
+</ul>
+<p><em>Windows의 경우</em>:</p>
+<ul>
+<li>지원되지 않는 네트워크를 도달 불가능하게 합니다</li>
+<li>Windows의 <a href="https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd197552%28v%3Dws.10%29">일반적인 멀티홈 DNS 확인 동작</a>으로
+인한 DNS 누출을 방지합니다</li>
+</ul>
+<p>특정 상황에서 일부 Windows 응용 프로그램(VirtualBox 등)이 정상적으로 작동하지 않을 수 있습니다.</p>
+<h4 id="route_address">route_address</h4>
+<p><code>auto_route</code>가 활성화된 경우 기본값 대신 사용자 지정 라우트를 사용합니다.</p>
+<h4 id="inet4_route_address">inet4_route_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0에서 사용 중단됨">
+<p><code>inet4_route_address</code>는 사용 중단되었으며 sing-box 1.12.0에서 제거될 예정입니다. 대신 <a href="#route_address">route_address</a>를
+사용하세요.</p>
+</aside>
+<p><code>auto_route</code>가 활성화된 경우 기본값 대신 사용자 지정 라우트를 사용합니다.</p>
+<h4 id="inet6_route_address">inet6_route_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0에서 사용 중단됨">
+<p><code>inet6_route_address</code>는 사용 중단되었으며 sing-box 1.12.0에서 제거될 예정입니다. 대신 <a href="#route_address">route_address</a>를
+사용하세요.</p>
+</aside>
+<p><code>auto_route</code>가 활성화된 경우 기본값 대신 사용자 지정 라우트를 사용합니다.</p>
+<h4 id="route_exclude_address">route_exclude_address</h4>
+<p><code>auto_route</code>가 활성화된 경우 사용자 지정 라우트를 제외합니다.</p>
+<h4 id="inet4_route_exclude_address">inet4_route_exclude_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0에서 사용 중단됨">
+<p><code>inet4_route_exclude_address</code>는 사용 중단되었으며 sing-box 1.12.0에서 제거될 예정입니다. 대신
+<a href="#route_exclude_address">route_exclude_address</a>를 사용하세요.</p>
+</aside>
+<p><code>auto_route</code>가 활성화된 경우 사용자 지정 라우트를 제외합니다.</p>
+<h4 id="inet6_route_exclude_address">inet6_route_exclude_address</h4>
+<aside data-type="error" data-title="sing-box 1.10.0에서 사용 중단됨">
+<p><code>inet6_route_exclude_address</code>는 사용 중단되었으며 sing-box 1.12.0에서 제거될 예정입니다. 대신
+<a href="#route_exclude_address">route_exclude_address</a>를 사용하세요.</p>
+</aside>
+<p><code>auto_route</code>가 활성화된 경우 사용자 지정 라우트를 제외합니다.</p>
+<h4 id="route_address_set">route_address_set</h4>
+<section>
+<section data-tab="auto_redirect 활성화 시">
+<aside data-type="info" data-title="">
+<p>Linux에서만 지원되며, <code>auto_route</code>와 <code>auto_redirect</code>가 활성화되어 있어야 합니다.</p>
+</aside>
+<p>사전 매칭 중에 지정한 규칙 집합의 대상 IP CIDR 규칙과 매칭합니다.
+일치하지 않는 트래픽은 sing-box 라우트를 우회합니다.</p>
+<p><code>route.default_mark</code> 및 <code>[dialOptions].routing_mark</code>와 충돌합니다.</p>
+</section>
+<section data-tab="auto_redirect 비활성화 시">
+<p>지정한 규칙 집합의 대상 IP CIDR 규칙을 라우트에 추가하며, 이는 <code>route_address</code>에 추가하는 것과 같습니다.
+일치하지 않는 트래픽은 sing-box 라우트를 우회합니다.</p>
+<p>단, Android 및 Apple 그래픽 클라이언트는 많은 수의 라우트를 처리할 수 없으므로 <strong>이들 클라이언트에서는 작동하지 않습니다</strong>.
+그 외의 모든 명령줄 클라이언트와 Linux 및 Windows 그래픽 클라이언트에서는 정상적으로 작동합니다.</p>
+</section>
+</section>
+<h4 id="route_exclude_address_set">route_exclude_address_set</h4>
+<section>
+<section data-tab="auto_redirect 활성화 시">
+<aside data-type="info" data-title="">
+<p>Linux에서만 지원되며, <code>auto_route</code>와 <code>auto_redirect</code>가 활성화되어 있어야 합니다.</p>
+</aside>
+<p>사전 매칭 중에 지정한 규칙 집합의 대상 IP CIDR 규칙과 매칭합니다.
+일치하는 트래픽은 sing-box 라우트를 우회합니다.</p>
+</section>
+<section data-tab="auto_redirect 비활성화 시">
+<p>지정한 규칙 집합의 대상 IP CIDR 규칙을 라우트에 추가하며, 이는 <code>route_exclude_address</code>에 추가하는 것과 같습니다.
+일치하는 트래픽은 sing-box 라우트를 우회합니다.</p>
+<p>단, Android 및 Apple 그래픽 클라이언트는 많은 수의 라우트를 처리할 수 없으므로 <strong>이들 클라이언트에서는 작동하지 않습니다</strong>.
+그 외의 모든 명령줄 클라이언트와 Linux 및 Windows 그래픽 클라이언트에서는 정상적으로 작동합니다.</p>
+</section>
+</section>
+<h4 id="endpoint_independent_nat">endpoint_independent_nat</h4>
+<p>이 옵션은 효과가 없으므로 구성에서 제거해도 됩니다.</p>
+<p>sing-box 1.14.0부터는 <a href="/ko/docs/configuration/shared/udp-nat/">UDP NAT 필드</a>를 사용하여
+매핑 및 필터링 동작을 사용자 지정하세요.</p>
+<h4 id="stack">stack</h4>
+<aside data-type="error" data-title="sing-box 1.15.0에서 사용 중단됨">
+<p><code>stack</code>은 사용 중단되었으며 sing-box 1.17.0에서 제거될 예정입니다.
+<code>stack</code> 옵션을 제거하면 sing-tun 자체 TCP/IP 스택을 사용합니다.
+<a href="/ko/docs/migration/#tun-%EC%8A%A4%ED%83%9D-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98">마이그레이션</a>을 참조하세요.</p>
+</aside>
+<aside data-type="info" data-title="sing-box 1.15.0의 변경 사항">
+<p>1.15.0부터 sing-tun은 자체 TCP/IP 스택을 사용하며, 최대 성능, 에너지 효율 및 메모리 사용량 모두에서
+이전의 모든 구현보다 크게 개선되었습니다.</p>
+<p>⚠️ <code>with_gvisor</code> <a href="/ko/docs/installation/build-from-source/#%EB%B9%8C%EB%93%9C-%ED%83%9C%EA%B7%B8">빌드 태그</a>는 더 이상 기본적으로 포함되지 않습니다.
+이 태그 없이 <code>gvisor</code> 또는 <code>mixed</code>를 구성하면 사용 중단 경고가 발생하고 sing-tun 자체 TCP/IP 스택으로 폴백됩니다.</p>
+</aside>
+<aside data-type="info" data-title="sing-box 1.8.0의 변경 사항">
+<p>🗑️ 레거시 LWIP 스택은 사용 중단되어 제거되었습니다.</p>
+</aside>
+<p>TCP/IP 스택입니다.</p>
+<table>
+<thead>
+<tr><th>스택</th><th>설명</th></tr>
+</thead>
+<tbody>
+<tr><td><code>system</code></td><td>시스템 네트워크 스택을 사용하여 L3에서 L4로 변환합니다</td></tr>
+<tr><td><code>gvisor</code></td><td><a href="https://github.com/google/gvisor">gVisor</a>의 가상 네트워크 스택을 사용하여 L3에서 L4로 변환합니다</td></tr>
+<tr><td><code>mixed</code></td><td><code>system</code> TCP 스택과 <code>gvisor</code> UDP 스택을 혼합하여 사용합니다</td></tr>
+</tbody>
+</table>
+<h4 id="multi_queue">multi_queue</h4>
+<aside data-type="info" data-title="">
+<p>Linux에서만 지원되며, sing-tun 자체 TCP/IP 스택이 필요합니다.</p>
+</aside>
+<p><code>IFF_MULTI_QUEUE</code> 기반의 멀티 큐 지원을 활성화하여 처리량이 CPU 코어 수에 따라 확장되도록 합니다.</p>
+<h4 id="include_interface">include_interface</h4>
+<aside data-type="info" data-title="">
+<p>인터페이스 규칙은 Linux에서만 지원되며 auto_route가 필요합니다.</p>
+</aside>
+<p>라우팅 대상 인터페이스를 제한합니다. 기본적으로 제한하지 않습니다.</p>
+<p><code>exclude_interface</code>와 충돌합니다.</p>
+<h4 id="exclude_interface">exclude_interface</h4>
+<aside data-type="warn" data-title="">
+<p><code>strict_route</code>가 활성화된 경우 제외된 인터페이스로 돌아가는 트래픽은 자동으로 제외되지 않으므로, 해당 인터페이스도 함께 추가하세요(예: <code>br-lan</code> 및 <code>pppoe-wan</code>).</p>
+</aside>
+<p>라우팅 대상에서 인터페이스를 제외합니다.</p>
+<p><code>include_interface</code>와 충돌합니다.</p>
+<h4 id="include_uid">include_uid</h4>
+<aside data-type="info" data-title="">
+<p>UID 규칙은 Linux에서만 지원되며 auto_route가 필요합니다.</p>
+</aside>
+<p>라우팅 대상 사용자를 제한합니다. 기본적으로 제한하지 않습니다.</p>
+<h4 id="include_uid_range">include_uid_range</h4>
+<p>라우팅 대상 사용자를 범위로 제한합니다.</p>
+<h4 id="exclude_uid">exclude_uid</h4>
+<p>라우팅 대상에서 사용자를 제외합니다.</p>
+<h4 id="exclude_uid_range">exclude_uid_range</h4>
+<p>라우팅 대상에서 사용자를 범위로 제외합니다.</p>
+<h4 id="include_android_user">include_android_user</h4>
+<aside data-type="info" data-title="">
+<p>Android 사용자 및 패키지 규칙은 Android에서만 지원되며 auto_route가 필요합니다.</p>
+</aside>
+<p>라우팅 대상 Android 사용자를 제한합니다.</p>
+<table>
+<thead>
+<tr><th>일반 사용자</th><th>ID</th></tr>
+</thead>
+<tbody>
+<tr><td>기본</td><td>0</td></tr>
+<tr><td>업무용 프로필</td><td>10</td></tr>
+</tbody>
+</table>
+<h4 id="include_package">include_package</h4>
+<p>라우팅 대상 Android 패키지를 제한합니다.</p>
+<h4 id="exclude_package">exclude_package</h4>
+<p>라우팅 대상에서 Android 패키지를 제외합니다.</p>
+<h4 id="include_mac_address">include_mac_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<aside data-type="info" data-title="">
+<p><code>auto_route</code>와 <code>auto_redirect</code>가 활성화된 Linux에서만 지원됩니다.</p>
+</aside>
+<p>라우팅 대상 MAC 주소를 제한합니다. 기본적으로 제한하지 않습니다.</p>
+<p><code>exclude_mac_address</code>와 충돌합니다.</p>
+<h4 id="exclude_mac_address">exclude_mac_address</h4>
+<aside data-type="info" data-title="sing-box 1.14.0부터"></aside>
+<aside data-type="info" data-title="">
+<p><code>auto_route</code>와 <code>auto_redirect</code>가 활성화된 Linux에서만 지원됩니다.</p>
+</aside>
+<p>라우팅 대상에서 MAC 주소를 제외합니다.</p>
+<p><code>include_mac_address</code>와 충돌합니다.</p>
+<h4 id="platform">platform</h4>
+<p>클라이언트 응용 프로그램에서 제공하는 플랫폼별 설정입니다.</p>
+<h4 id="platformhttp_proxy">platform.http_proxy</h4>
+<p>시스템 HTTP 프록시 설정입니다.</p>
+<h4 id="platformhttp_proxyenabled">platform.http_proxy.enabled</h4>
+<p>시스템 HTTP 프록시를 활성화합니다.</p>
+<h4 id="platformhttp_proxyserver">platform.http_proxy.server</h4>
+<p><strong>필수</strong></p>
+<p>HTTP 프록시 서버 주소입니다.</p>
+<h4 id="platformhttp_proxyserver_port">platform.http_proxy.server_port</h4>
+<p><strong>필수</strong></p>
+<p>HTTP 프록시 서버 포트입니다.</p>
+<h4 id="platformhttp_proxybypass_domain">platform.http_proxy.bypass_domain</h4>
+<aside data-type="info" data-title="">
+<p>Apple 플랫폼에서 <code>bypass_domain</code> 항목은 호스트 이름 <strong>접미사</strong>와 일치합니다.</p>
+</aside>
+<p>HTTP 프록시를 우회하는 호스트 이름입니다.</p>
+<h4 id="platformhttp_proxymatch_domain">platform.http_proxy.match_domain</h4>
+<aside data-type="info" data-title="">
+<p>Apple 플랫폼의 그래픽 클라이언트에서만 지원됩니다.</p>
+</aside>
+<p>HTTP 프록시를 사용하는 호스트 이름입니다.</p>
+<h3 id="udp-nat-필드">UDP NAT 필드</h3>
+<p>자세한 내용은 <a href="/ko/docs/configuration/shared/udp-nat/">UDP NAT 필드</a>를 참조하세요.</p>
+14:["$","$L23",null,{"lang":"ko","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"Tun","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Tun · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ko/docs/configuration/inbound/tun/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

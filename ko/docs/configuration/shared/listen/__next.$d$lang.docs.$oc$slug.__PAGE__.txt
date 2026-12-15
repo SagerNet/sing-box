@@ -1,0 +1,184 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"ClientSegmentRoot"
+e:I[92825,["$2"],"$d"]
+f:"/_next/static/chunks/05kaudz7aw0m8.js"
+10:"/_next/static/chunks/26l326l76kqf9.js"
+11:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+12:"/_next/static/chunks/0wn7m2yuwil5b.js"
+13:"/_next/static/chunks/169y75x-ucclx.js"
+14:I[11951,["$f","$10","$11","$12","$13"],"default"]
+18:"/_next/static/chunks/3_vh8g633fn2k.js"
+19:"/_next/static/chunks/1en27y5a60uvu.js"
+1a:"/_next/static/chunks/0cp-n50mj8fc-.js"
+1b:"/_next/static/chunks/3m_q6bu_-ljig.js"
+1c:I[48396,["$f","$10","$11","$12","$13","$18","$19","$1a","$1b"],"Article"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+6:X
+6:C
+7:X
+1d:T1db0,<aside data-type="info" data-title="sing-box 1.14.0의 변경 사항">
+<ul>
+<li>⚠️ <a href="#netns">netns</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.13.0의 변경 사항">
+<ul>
+<li>➕ <a href="#disable_tcp_keep_alive">disable_tcp_keep_alive</a></li>
+<li>⚠️ <a href="#tcp_keep_alive">tcp_keep_alive</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0의 변경 사항">
+<ul>
+<li>➕ <a href="#netns">netns</a></li>
+<li>➕ <a href="#bind_interface">bind_interface</a></li>
+<li>➕ <a href="#routing_mark">routing_mark</a></li>
+<li>➕ <a href="#reuse_addr">reuse_addr</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.11.0의 변경 사항">
+<ul>
+<li>⏳ <a href="#sniff">sniff</a></li>
+<li>⏳ <a href="#sniff_override_destination">sniff_override_destination</a></li>
+<li>⏳ <a href="#sniff_timeout">sniff_timeout</a></li>
+<li>⏳ <a href="#domain_strategy">domain_strategy</a></li>
+<li>⏳ <a href="#udp_disable_domain_unmapping">udp_disable_domain_unmapping</a></li>
+</ul>
+</aside>
+<h3 id="구조">구조</h3>
+<pre><code class="language-json">{
+  &quot;listen&quot;: &quot;&quot;,
+  &quot;listen_port&quot;: 0,
+  &quot;bind_interface&quot;: &quot;&quot;,
+  &quot;routing_mark&quot;: 0,
+  &quot;reuse_addr&quot;: false,
+  &quot;netns&quot;: &quot;&quot;,
+  &quot;tcp_fast_open&quot;: false,
+  &quot;tcp_multi_path&quot;: false,
+  &quot;disable_tcp_keep_alive&quot;: false,
+  &quot;tcp_keep_alive&quot;: &quot;&quot;,
+  &quot;tcp_keep_alive_interval&quot;: &quot;&quot;,
+  &quot;udp_fragment&quot;: false,
+  &quot;udp_timeout&quot;: &quot;&quot;,
+  &quot;detour&quot;: &quot;&quot;,
+
+  // 사용 중단 예정
+  
+  &quot;sniff&quot;: false,
+  &quot;sniff_override_destination&quot;: false,
+  &quot;sniff_timeout&quot;: &quot;&quot;,
+  &quot;domain_strategy&quot;: &quot;&quot;,
+  &quot;udp_disable_domain_unmapping&quot;: false
+}
+</code></pre>
+<h3 id="필드">필드</h3>
+<h4 id="listen">listen</h4>
+<p><strong>필수</strong></p>
+<p>리슨 주소입니다.</p>
+<h4 id="listen_port">listen_port</h4>
+<p>리슨 포트입니다.</p>
+<h4 id="bind_interface">bind_interface</h4>
+<p>바인딩할 네트워크 인터페이스입니다.</p>
+<h4 id="routing_mark">routing_mark</h4>
+<aside data-type="info" data-title="">
+<p>Linux에서만 지원됩니다.</p>
+</aside>
+<p>netfilter 라우팅 마크를 설정합니다.</p>
+<p>정수(예: <code>1234</code>)와 16진수 문자열(예: <code>&quot;0x1234&quot;</code>)이 지원됩니다.</p>
+<h4 id="reuse_addr">reuse_addr</h4>
+<p>리스너 주소를 재사용합니다.</p>
+<h4 id="netns">netns</h4>
+<aside data-type="info" data-title="">
+<p>Linux에서만 지원됩니다.</p>
+</aside>
+<p>네트워크 네임스페이스를 이름 또는 경로로 설정합니다.</p>
+<p>sing-box 1.14.0부터 <a href="/ko/docs/configuration/network-namespace/">네트워크 네임스페이스</a>의 태그도 사용할 수 있습니다.</p>
+<h4 id="tcp_fast_open">tcp_fast_open</h4>
+<p>TCP Fast Open을 활성화합니다.</p>
+<h4 id="tcp_multi_path">tcp_multi_path</h4>
+<aside data-type="warn" data-title="">
+<p>Go 1.21이 필요합니다.</p>
+</aside>
+<p>TCP Multi Path를 활성화합니다.</p>
+<h4 id="disable_tcp_keep_alive">disable_tcp_keep_alive</h4>
+<p>TCP keep alive를 비활성화합니다.</p>
+<h4 id="tcp_keep_alive">tcp_keep_alive</h4>
+<aside data-type="info" data-title="">
+<p>기본값이 <code>10m</code>에서 <code>5m</code>로 변경되었습니다.</p>
+</aside>
+<p>TCP keep alive 초기 주기입니다.</p>
+<p>기본값은 <code>5m</code>입니다.</p>
+<h4 id="tcp_keep_alive_interval">tcp_keep_alive_interval</h4>
+<p>TCP keep alive 간격입니다.</p>
+<p>기본값은 <code>75s</code>입니다.</p>
+<h4 id="udp_fragment">udp_fragment</h4>
+<p>UDP 조각화를 활성화합니다.</p>
+<h4 id="udp_timeout">udp_timeout</h4>
+<p>UDP NAT 만료 시간입니다.</p>
+<p>기본값은 <code>5m</code>입니다.</p>
+<h4 id="detour">detour</h4>
+<p>설정하면 연결이 지정된 인바운드로 전달됩니다.</p>
+<p>대상 인바운드의 지원이 필요합니다. <a href="/ko/docs/configuration/inbound/#%ED%95%84%EB%93%9C">주입 가능</a>을 참조하세요.</p>
+<h4 id="sniff">sniff</h4>
+<aside data-type="error" data-title="sing-box 1.11.0에서 사용 중단됨">
+<p>인바운드 필드는 사용 중단되었으며 sing-box 1.13.0에서 제거될 예정입니다. <a href="/ko/docs/migration/#%EB%A0%88%EA%B1%B0%EC%8B%9C-%EC%9D%B8%EB%B0%94%EC%9A%B4%EB%93%9C-%ED%95%84%EB%93%9C%EB%A5%BC-%EA%B7%9C%EC%B9%99-%EC%95%A1%EC%85%98%EC%9C%BC%EB%A1%9C-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98">마이그레이션</a>을 확인하세요.</p>
+</aside>
+<p>스니핑을 활성화합니다.</p>
+<p>자세한 내용은 <a href="/ko/docs/configuration/route/sniff/">프로토콜 스니핑</a>을 참조하세요.</p>
+<h4 id="sniff_override_destination">sniff_override_destination</h4>
+<aside data-type="error" data-title="sing-box 1.11.0에서 사용 중단됨">
+<p>인바운드 필드는 사용 중단되었으며 sing-box 1.13.0에서 제거될 예정입니다.</p>
+</aside>
+<p>스니핑된 도메인으로 연결 대상 주소를 재정의합니다.</p>
+<p>도메인 이름이 유효하지 않으면(예: tor) 작동하지 않습니다.</p>
+<h4 id="sniff_timeout">sniff_timeout</h4>
+<aside data-type="error" data-title="sing-box 1.11.0에서 사용 중단됨">
+<p>인바운드 필드는 사용 중단되었으며 sing-box 1.13.0에서 제거될 예정입니다. <a href="/ko/docs/migration/#%EB%A0%88%EA%B1%B0%EC%8B%9C-%EC%9D%B8%EB%B0%94%EC%9A%B4%EB%93%9C-%ED%95%84%EB%93%9C%EB%A5%BC-%EA%B7%9C%EC%B9%99-%EC%95%A1%EC%85%98%EC%9C%BC%EB%A1%9C-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98">마이그레이션</a>을 확인하세요.</p>
+</aside>
+<p>스니핑 시간 제한입니다.</p>
+<p>기본값은 <code>300ms</code>입니다.</p>
+<h4 id="domain_strategy">domain_strategy</h4>
+<aside data-type="error" data-title="sing-box 1.11.0에서 사용 중단됨">
+<p>인바운드 필드는 사용 중단되었으며 sing-box 1.13.0에서 제거될 예정입니다. <a href="/ko/docs/migration/#%EB%A0%88%EA%B1%B0%EC%8B%9C-%EC%9D%B8%EB%B0%94%EC%9A%B4%EB%93%9C-%ED%95%84%EB%93%9C%EB%A5%BC-%EA%B7%9C%EC%B9%99-%EC%95%A1%EC%85%98%EC%9C%BC%EB%A1%9C-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98">마이그레이션</a>을 확인하세요.</p>
+</aside>
+<p><code>prefer_ipv4</code>, <code>prefer_ipv6</code>, <code>ipv4_only</code>, <code>ipv6_only</code> 중 하나입니다.</p>
+<p>설정하면 요청된 도메인 이름을 라우팅 전에 IP로 확인합니다.</p>
+<p><code>sniff_override_destination</code>이 적용되는 경우 그 값이 폴백으로 사용됩니다.</p>
+<h4 id="udp_disable_domain_unmapping">udp_disable_domain_unmapping</h4>
+<aside data-type="error" data-title="sing-box 1.11.0에서 사용 중단됨">
+<p>인바운드 필드는 사용 중단되었으며 sing-box 1.13.0에서 제거될 예정입니다. <a href="/ko/docs/migration/#%EB%A0%88%EA%B1%B0%EC%8B%9C-%EC%9D%B8%EB%B0%94%EC%9A%B4%EB%93%9C-%ED%95%84%EB%93%9C%EB%A5%BC-%EA%B7%9C%EC%B9%99-%EC%95%A1%EC%85%98%EC%9C%BC%EB%A1%9C-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98">마이그레이션</a>을 확인하세요.</p>
+</aside>
+<p>활성화하면 도메인으로 주소가 지정된 UDP 프록시 요청에 대해,
+매핑된 도메인 대신 원래 패킷 주소가 응답으로 전송됩니다.</p>
+<p>이 옵션은 Surge처럼 도메인 주소가 있는 UDP 패킷 수신을 지원하지 않는
+클라이언트와의 호환성을 위해 사용됩니다.</p>
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"lang":"ko","slug":"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"리슨 필드","html":"$1d"}}],["$L1e","$L1f","$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+c:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/shared/listen","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true}]],["$","$Le",null,{"Component":"$14","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]},"serverProvidedParams":{"params":{"lang":"ko","slug":["configuration","shared","listen"]},"promises":["$@15"]}}]]}],"p":"$@16","v":null,"s":"$7"},"c":"$Q17"}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":{"n":"lang","t":"d","k":"ko","s":["api","llms-full.txt","llms.txt"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next"}]],["$","html",null,{"lang":"ko","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]}]]}],"p":"$@9","v":null,"s":"$7"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"리슨 필드 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/ko/docs/configuration/shared/listen/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"E8mZqbem-TQUzHwZQ08do"}
+2c:I[97367,["$2"],"OutletBoundary"]
+15:"$c:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true}]
+1f:["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true}]
+20:["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true}]
+21:["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+7:300
+2d:null
+2b:true
+7:C
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+16:"$undefined"
+23:"$undefined"

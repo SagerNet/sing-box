@@ -1,0 +1,264 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/rule_action","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"bn","slug":["configuration","dns","rule_action"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"bn","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","bn","docs","configuration","dns","rule_action",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"bn","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T4b01,<aside data-type="info" data-title="sing-box 1.14.0-এ পরিবর্তন">
+<ul>
+<li>⏳ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#evaluate">evaluate</a></li>
+<li>➕ <a href="#respond">respond</a></li>
+<li>➕ <a href="#disable_optimistic_cache">disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">timeout</a></li>
+<li>➕ <a href="#race">race</a></li>
+<li>➕ <a href="#speculative">speculative</a></li>
+<li>➕ <a href="#remove_client_subnet">remove_client_subnet</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0-এ পরিবর্তন">
+<ul>
+<li>➕ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#predefined">predefined</a></li>
+</ul>
+</aside>
+<h3 id="structure">গঠন</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;&quot;,
+  &quot;race&quot;: false,
+
+  ... // অ্যাকশন ফিল্ড
+}
+</code></pre>
+<h4 id="action">action</h4>
+<p>যে অ্যাকশনটি সম্পাদন করা হবে। ডিফল্টভাবে <code>route</code> ব্যবহার করা হয়।</p>
+<h4 id="race">race</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p>শুধুমাত্র <code>route</code>, <code>respond</code>, <code>reject</code> ও <code>predefined</code> অ্যাকশনের সাথে উপলব্ধ।</p>
+<p><a href="/bn/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> প্রয়োজন (লজিক্যাল রুলের ক্ষেত্রে, সাব-রুলে)।
+<code>speculative</code>-এর সাথে সাংঘর্ষিক।</p>
+<p>ডিফল্টভাবে, রুলগুলি তালিকাভুক্ত ক্রমে একের পর এক ম্যাচ করা হয়: <code>match_response</code> সহ একটি রুল
+তার উল্লেখিত রেসপন্সগুলির জন্য অপেক্ষা করে, এবং সেটির বিচার না হওয়া পর্যন্ত পরবর্তী কোনো রুল ম্যাচ করা হয় না।</p>
+<p><code>race</code> চালু থাকা রুল এই ক্রম ধরে রাখে না: এর উল্লেখিত রেসপন্সগুলি অপেক্ষমাণ থাকা অবস্থাতেই রুল ম্যাচিং
+এটি পেরিয়ে চলতে থাকে, তাই race রুলগুলির ম্যাচিং সমান্তরালে চলে — একে অপরের সাথে এবং তাদের পরের রুলগুলির সাথে।
+প্রতিটি race রুলের বিচার হয় তার উল্লেখিত রেসপন্সগুলি পাওয়া গেলে, এবং যে race রুলটি প্রথম ম্যাচ করে তা
+সঙ্গে সঙ্গে রুল মূল্যায়ন শেষ করে দেয়; বাকি কোয়েরিগুলি বাতিল করা হয়।</p>
+<p><code>race</code> ছাড়া রুলগুলি এখনও কঠোরভাবে তালিকাভুক্ত ক্রমে কার্যকর হয়: কোনো পূর্ববর্তী race রুলের বিচার না হওয়া পর্যন্ত,
+অন্য যেকোনো ম্যাচ করা রুলের অ্যাকশন আটকে রাখা হয় যতক্ষণ না নিশ্চিত হয় যে কোনো race রুল ম্যাচ করেনি।</p>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;,  // ডিফল্ট
+  &quot;server&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route</code> নির্দিষ্ট সার্ভারে DNS রিকোয়েস্ট রাউট করার ক্লাসিক রুল আচরণ উত্তরাধিকারসূত্রে পায়।</p>
+<h4 id="server">server</h4>
+<p><strong>আবশ্যক</strong></p>
+<p>টার্গেট সার্ভারের ট্যাগ।</p>
+<h4 id="speculative">speculative</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p><code>race</code>-এর সাথে সাংঘর্ষিক। পূর্ববর্তী কোনো <code>race</code> রুল না থাকলে এর কোনো প্রভাব নেই।</p>
+<p>ডিফল্টভাবে, অপেক্ষমাণ race রুলগুলির সাথে সমান্তরালে কোনো কোয়েরি পাঠানো হয় না: একটি ম্যাচ করা <code>route</code> অ্যাকশন
+তার কোয়েরি আটকে রাখে যতক্ষণ না নিশ্চিত হয় যে কোনো race রুল ম্যাচ করেনি।</p>
+<p><code>speculative</code> চালু থাকলে, রুল ম্যাচ করার সাথে সাথেই অপেক্ষমাণ race রুলগুলির সাথে সমান্তরালে কোয়েরি পাঠানো হয়;
+এর রেসপন্স ব্যবহার করা হয় শুধুমাত্র তখনই যখন কোনো race রুল ম্যাচ করেনি।</p>
+<h4 id="strategy">strategy</h4>
+<aside data-type="error" data-title="sing-box 1.14.0-এ অপ্রচলিত">
+<p><code>strategy</code> sing-box 1.14.0-এ অপ্রচলিত এবং sing-box 1.16.0-এ সরানো হবে।</p>
+</aside>
+<p>এই কোয়েরির জন্য ডোমেইন স্ট্র্যাটেজি সেট করে।</p>
+<p><code>prefer_ipv4</code> <code>prefer_ipv6</code> <code>ipv4_only</code> <code>ipv6_only</code>-এর মধ্যে একটি।</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>এই কোয়েরিতে ক্যাশ ব্যবহার ও ক্যাশ সংরক্ষণ বন্ধ করে।</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p>এই কোয়েরিতে অপটিমিস্টিক DNS ক্যাশিং বন্ধ করে।</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>DNS রেসপন্সে TTL পুনর্লিখন করে।</p>
+<h4 id="timeout">timeout</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p>ম্যাচ করা কোয়েরিগুলির DNS কোয়েরি টাইমআউট ওভাররাইড করে।</p>
+<p><code>dns.timeout</code> ওভাররাইড করবে।</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>ডিফল্টভাবে প্রতিটি কোয়েরিতে নির্দিষ্ট IP প্রিফিক্সসহ একটি <code>edns0-subnet</code> OPT অতিরিক্ত রেকর্ড যোগ করে।</p>
+<p>মানটি প্রিফিক্সের বদলে একটি IP অ্যাড্রেস হলে, স্বয়ংক্রিয়ভাবে <code>/32</code> বা <code>/128</code> যোগ করা হবে।</p>
+<p><code>dns.client_subnet</code> ওভাররাইড করবে।</p>
+<h4 id="remove_client_subnet">remove_client_subnet</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p>কোয়েরি থেকে <code>edns0-subnet</code> OPT অতিরিক্ত রেকর্ড সরিয়ে দেয় এবং <code>dns.client_subnet</code> দমন করে।</p>
+<p><code>client_subnet</code>-এর সাথে সাংঘর্ষিক।</p>
+<h3 id="evaluate">evaluate</h3>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;evaluate&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;tag&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>evaluate</code> নির্দিষ্ট সার্ভারে একটি DNS কোয়েরি পাঠায় এবং মূল্যায়িত রেসপন্সটি সংরক্ষণ করে, যাতে পরবর্তী রুলগুলি
+<a href="/bn/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> ও রেসপন্স ফিল্ড ব্যবহার করে এর সাথে ম্যাচ করতে পারে।
+<code>route</code>-এর মতো নয়, এটি রুল মূল্যায়ন <strong>শেষ করে না</strong>।</p>
+<p>শুধুমাত্র টপ-লেভেল DNS রুলে অনুমোদিত (লজিক্যাল সাব-রুলের ভিতরে নয়)।
+<a href="/bn/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> বা রেসপন্স ম্যাচ ফিল্ড ব্যবহারকারী রুলগুলির জন্য
+<code>evaluate</code> অ্যাকশনসহ একটি পূর্ববর্তী টপ-লেভেল রুল প্রয়োজন।</p>
+<h4 id="server-1">server</h4>
+<p><strong>আবশ্যক</strong></p>
+<p>টার্গেট সার্ভারের ট্যাগ।</p>
+<h4 id="tag">tag</h4>
+<p>মূল্যায়িত রেসপন্সের ট্যাগ।</p>
+<p>একটি ট্যাগযুক্ত রেসপন্স শুধুমাত্র সেই ট্যাগসহ <a href="/bn/docs/configuration/dns/rule/#match_response"><code>match_response</code></a>-এর মাধ্যমে উল্লেখ করা যায়;
+<code>match_response: true</code> হলে <code>tag</code> ছাড়া সর্বশেষ <code>evaluate</code> অ্যাকশনের রেসপন্স উল্লেখ করা হয়।</p>
+<h4 id="speculative-1">speculative</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p>পূর্ববর্তী কোনো <code>race</code> রুল না থাকলে এর কোনো প্রভাব নেই।</p>
+<p>ডিফল্টভাবে, অপেক্ষমাণ race রুলগুলির সাথে সমান্তরালে কোনো কোয়েরি পাঠানো হয় না: একটি ম্যাচ করা <code>evaluate</code> অ্যাকশন
+তার কোয়েরি আটকে রাখে, এবং রুল ম্যাচিং সেখানেই থেমে থাকে, যতক্ষণ না নিশ্চিত হয় যে কোনো race রুল ম্যাচ করেনি।</p>
+<p><code>speculative</code> চালু থাকলে, রুল ম্যাচ করার সাথে সাথেই অপেক্ষমাণ race রুলগুলির সাথে সমান্তরালে কোয়েরি পাঠানো হয়,
+এবং সেগুলির জন্য অপেক্ষা না করে রুল ম্যাচিং চলতে থাকে।</p>
+<h4 id="disable_cache-1">disable_cache</h4>
+<p>এই কোয়েরিতে ক্যাশ ব্যবহার ও ক্যাশ সংরক্ষণ বন্ধ করে।</p>
+<h4 id="disable_optimistic_cache-1">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p>এই কোয়েরিতে অপটিমিস্টিক DNS ক্যাশিং বন্ধ করে।</p>
+<h4 id="rewrite_ttl-1">rewrite_ttl</h4>
+<p>DNS রেসপন্সে TTL পুনর্লিখন করে।</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p>ম্যাচ করা কোয়েরিগুলির DNS কোয়েরি টাইমআউট ওভাররাইড করে।</p>
+<p><code>dns.timeout</code> ওভাররাইড করবে।</p>
+<h4 id="client_subnet-1">client_subnet</h4>
+<p>ডিফল্টভাবে প্রতিটি কোয়েরিতে নির্দিষ্ট IP প্রিফিক্সসহ একটি <code>edns0-subnet</code> OPT অতিরিক্ত রেকর্ড যোগ করে।</p>
+<p>মানটি প্রিফিক্সের বদলে একটি IP অ্যাড্রেস হলে, স্বয়ংক্রিয়ভাবে <code>/32</code> বা <code>/128</code> যোগ করা হবে।</p>
+<p><code>dns.client_subnet</code> ওভাররাইড করবে।</p>
+<h4 id="remove_client_subnet-1">remove_client_subnet</h4>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<p>কোয়েরি থেকে <code>edns0-subnet</code> OPT অতিরিক্ত রেকর্ড সরিয়ে দেয় এবং <code>dns.client_subnet</code> দমন করে।</p>
+<p><code>client_subnet</code>-এর সাথে সাংঘর্ষিক।</p>
+<h3 id="respond">respond</h3>
+<aside data-type="info" data-title="sing-box 1.14.0 থেকে"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;respond&quot;
+}
+</code></pre>
+<p><code>respond</code> রুল মূল্যায়ন শেষ করে এবং পূর্ববর্তী একটি <a href="/bn/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> অ্যাকশনের মূল্যায়িত রেসপন্স ফেরত দেয়।</p>
+<p>শুধুমাত্র পূর্ববর্তী একটি টপ-লেভেল <code>evaluate</code> রুলের পরে অনুমোদিত। রানটাইমে মূল্যায়িত রেসপন্স ছাড়া এই অ্যাকশনে পৌঁছালে, পরবর্তী রুলগুলিতে না গিয়ে রিকোয়েস্টটি একটি ত্রুটিসহ ব্যর্থ হয়।</p>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route-options</code> রাউটিংয়ের অপশন সেট করে।</p>
+<h3 id="reject">reject</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;&quot;,
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code> DNS রিকোয়েস্ট প্রত্যাখ্যান করে।</p>
+<h4 id="method">method</h4>
+<ul>
+<li><code>default</code>: REFUSED দিয়ে উত্তর দেয়।</li>
+<li><code>drop</code>: রিকোয়েস্টটি ড্রপ করে।</li>
+</ul>
+<p>ডিফল্টভাবে <code>default</code> ব্যবহার করা হয়।</p>
+<h4 id="no_drop">no_drop</h4>
+<p>চালু না থাকলে, 30 সেকেন্ডে 50 বার ট্রিগার হওয়ার পর <code>method</code> সাময়িকভাবে <code>drop</code>-এ পরিবর্তিত হবে।</p>
+<p><code>method</code> drop-এ সেট থাকলে উপলব্ধ নয়।</p>
+<h3 id="predefined">predefined</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;predefined&quot;,
+  &quot;rcode&quot;: &quot;&quot;,
+  &quot;answer&quot;: [],
+  &quot;ns&quot;: [],
+  &quot;extra&quot;: []
+}
+</code></pre>
+<p><code>predefined</code> পূর্বনির্ধারিত DNS রেকর্ড দিয়ে উত্তর দেয়।</p>
+<h4 id="rcode">rcode</h4>
+<p>রেসপন্স কোড।</p>
+<table>
+<thead>
+<tr><th>মান</th><th>লিগ্যাসি rcode সার্ভারে মান</th><th>বিবরণ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>NOERROR</code></td><td><code>success</code></td><td>ঠিক আছে</td></tr>
+<tr><td><code>FORMERR</code></td><td><code>format_error</code></td><td>ভুল রিকোয়েস্ট</td></tr>
+<tr><td><code>SERVFAIL</code></td><td><code>server_failure</code></td><td>সার্ভার ব্যর্থতা</td></tr>
+<tr><td><code>NXDOMAIN</code></td><td><code>name_error</code></td><td>পাওয়া যায়নি</td></tr>
+<tr><td><code>NOTIMP</code></td><td><code>not_implemented</code></td><td>ইমপ্লিমেন্ট করা হয়নি</td></tr>
+<tr><td><code>REFUSED</code></td><td><code>refused</code></td><td>প্রত্যাখ্যাত</td></tr>
+</tbody>
+</table>
+<p>ডিফল্টভাবে <code>NOERROR</code> ব্যবহার করা হয়।</p>
+<h4 id="answer">answer</h4>
+<p>উত্তর হিসেবে পাঠানোর জন্য টেক্সট DNS রেকর্ডের তালিকা।</p>
+<p>উদাহরণ:</p>
+<table>
+<thead>
+<tr><th>রেকর্ডের ধরন</th><th>উদাহরণ</th></tr>
+</thead>
+<tbody>
+<tr><td><code>A</code></td><td><code>localhost. IN A 127.0.0.1</code></td></tr>
+<tr><td><code>AAAA</code></td><td><code>localhost. IN AAAA ::1</code></td></tr>
+<tr><td><code>TXT</code></td><td><code>localhost. IN TXT \&quot;Hello\&quot;</code></td></tr>
+</tbody>
+</table>
+<h4 id="ns">ns</h4>
+<p>নেম সার্ভার হিসেবে পাঠানোর জন্য টেক্সট DNS রেকর্ডের তালিকা।</p>
+<h4 id="extra">extra</h4>
+<p>অতিরিক্ত রেকর্ড হিসেবে পাঠানোর জন্য টেক্সট DNS রেকর্ডের তালিকা।</p>
+14:["$","$L23",null,{"lang":"bn","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"DNS রুল অ্যাকশন","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"DNS রুল অ্যাকশন · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/bn/docs/configuration/dns/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]

@@ -1,0 +1,251 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0a4b92i8jmkt_.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:"ClientSegmentRoot"
+b:I[92825,["$2"],"$a"]
+c:"/_next/static/chunks/05kaudz7aw0m8.js"
+d:"/_next/static/chunks/26l326l76kqf9.js"
+e:"/_next/static/chunks/3ry2jnp0gt3cy.js"
+f:"/_next/static/chunks/0wn7m2yuwil5b.js"
+10:"/_next/static/chunks/169y75x-ucclx.js"
+11:I[11951,["$c","$d","$e","$f","$10"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/2kio3uzn7rvh5.css","style"]
+5:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/_next/static/chunks/3_vh8g633fn2k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1en27y5a60uvu.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0cp-n50mj8fc-.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3m_q6bu_-ljig.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"oc","k":"configuration/dns/rule_action","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/05kaudz7aw0m8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/26l326l76kqf9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3ry2jnp0gt3cy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0wn7m2yuwil5b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/169y75x-ucclx.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"Component":"$11","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{"lang":"zh-Hant","slug":["configuration","dns","rule_action"]},"promises":["$@12"]}}]]}],"p":false,"v":null},"c":"$Q13"}]]
+8:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"zh-Hant","s":["api","llms-full.txt","llms.txt"]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kio3uzn7rvh5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","zh-Hant","docs","configuration","dns","rule_action",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E8mZqbem-TQUzHwZQ08do"}
+5:C
+12:"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+7:["$","html",null,{"lang":"zh-Hant","dir":"ltr","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex flex-col min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+1f:"/_next/static/chunks/3_vh8g633fn2k.js"
+20:"/_next/static/chunks/1en27y5a60uvu.js"
+21:"/_next/static/chunks/0cp-n50mj8fc-.js"
+22:"/_next/static/chunks/3m_q6bu_-ljig.js"
+23:I[48396,["$c","$d","$e","$f","$10","$1f","$20","$21","$22"],"Article"]
+24:T2d52,<aside data-type="info" data-title="sing-box 1.14.0 中的變更">
+<ul>
+<li>⏳ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#evaluate">evaluate</a></li>
+<li>➕ <a href="#respond">respond</a></li>
+<li>➕ <a href="#disable_optimistic_cache">disable_optimistic_cache</a></li>
+<li>➕ <a href="#timeout">timeout</a></li>
+<li>➕ <a href="#race">race</a></li>
+<li>➕ <a href="#speculative">speculative</a></li>
+<li>➕ <a href="#remove_client_subnet">remove_client_subnet</a></li>
+</ul>
+</aside>
+<aside data-type="info" data-title="sing-box 1.12.0 中的變更">
+<ul>
+<li>➕ <a href="#strategy">strategy</a></li>
+<li>➕ <a href="#predefined">predefined</a></li>
+</ul>
+</aside>
+<h3 id="結構">結構</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;&quot;,
+  &quot;race&quot;: false,
+
+  ... // 動作欄位
+}
+</code></pre>
+<h4 id="action">action</h4>
+<p>要執行的動作。預設使用 <code>route</code>。</p>
+<h4 id="race">race</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>僅適用於 <code>route</code>、<code>respond</code>、<code>reject</code> 和 <code>predefined</code> 動作。</p>
+<p>需要 <a href="/zh-Hant/docs/configuration/dns/rule/#match_response"><code>match_response</code></a>（邏輯規則則需設定在子規則中）。與 <code>speculative</code> 衝突。</p>
+<p>預設情況下，規則會依列出的順序逐一比對：設定了 <code>match_response</code> 的規則會等待其參照的回應，在該規則判定完成前，不會比對任何後續規則。</p>
+<p>啟用 <code>race</code> 的規則（競速規則）不遵守此順序：在其參照的回應仍待處理時，規則比對會越過它繼續進行，因此競速規則的比對會平行執行，彼此之間以及與其後的規則之間皆然。每條競速規則會在其參照的回應可用時進行判定，第一條符合的競速規則會立即終止規則評估；其餘查詢則會取消。</p>
+<p>未啟用 <code>race</code> 的規則仍嚴格依列出的順序生效：只要前面還有尚未判定的競速規則，其他已符合規則的動作就會暫緩，直到確定沒有任何競速規則符合。</p>
+<h3 id="route">route</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route&quot;,  // 預設
+  &quot;server&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;strategy&quot;: &quot;&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route</code> 沿用傳統規則的行為，將 DNS 請求路由至指定的伺服器。</p>
+<h4 id="server">server</h4>
+<p><strong>必填</strong></p>
+<p>目標伺服器的標籤。</p>
+<h4 id="speculative">speculative</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>與 <code>race</code> 衝突。前面沒有 <code>race</code> 規則時無作用。</p>
+<p>預設情況下，不會與待判定的競速規則平行傳送查詢：已符合的 <code>route</code> 動作會暫緩其查詢，直到確定沒有任何競速規則符合。</p>
+<p>啟用 <code>speculative</code> 後，查詢會在規則符合時立即傳送，與待判定的競速規則平行進行；其回應只會在確定沒有任何競速規則符合後才使用。</p>
+<h4 id="strategy">strategy</h4>
+<aside data-type="error" data-title="已在 sing-box 1.14.0 中棄用">
+<p><code>strategy</code> 已在 sing-box 1.14.0 棄用，並將在 sing-box 1.16.0 移除。</p>
+</aside>
+<p>為此查詢設定網域策略。</p>
+<p>可為 <code>prefer_ipv4</code> <code>prefer_ipv6</code> <code>ipv4_only</code> <code>ipv6_only</code> 其中之一。</p>
+<h4 id="disable_cache">disable_cache</h4>
+<p>在此查詢中停用快取讀取與快取儲存。</p>
+<h4 id="disable_optimistic_cache">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>在此查詢中停用樂觀 DNS 快取。</p>
+<h4 id="rewrite_ttl">rewrite_ttl</h4>
+<p>改寫 DNS 回應中的 TTL。</p>
+<h4 id="timeout">timeout</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>覆寫符合查詢的 DNS 查詢逾時。</p>
+<p>會覆寫 <code>dns.timeout</code>。</p>
+<h4 id="client_subnet">client_subnet</h4>
+<p>預設為每個查詢附加含有指定 IP 前綴的 <code>edns0-subnet</code> OPT 額外記錄。</p>
+<p>若值為 IP 位址而非前綴，會自動附加 <code>/32</code> 或 <code>/128</code>。</p>
+<p>會覆寫 <code>dns.client_subnet</code>。</p>
+<h4 id="remove_client_subnet">remove_client_subnet</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>從查詢中移除 <code>edns0-subnet</code> OPT 額外記錄，並抑制 <code>dns.client_subnet</code>。</p>
+<p>與 <code>client_subnet</code> 衝突。</p>
+<h3 id="evaluate">evaluate</h3>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;evaluate&quot;,
+  &quot;server&quot;: &quot;&quot;,
+  &quot;tag&quot;: &quot;&quot;,
+  &quot;speculative&quot;: false,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>evaluate</code> 會向指定的伺服器傳送 DNS 查詢並儲存已評估的回應，供後續規則透過
+<a href="/zh-Hant/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> 和回應欄位進行比對。與 <code>route</code> 不同，此動作<strong>不會</strong>終止規則評估。</p>
+<p>僅允許用於頂層 DNS 規則（不可用於邏輯子規則中）。使用 <a href="/zh-Hant/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> 或回應比對欄位的規則，前面必須有使用 <code>evaluate</code> 動作的頂層規則。</p>
+<h4 id="server-1">server</h4>
+<p><strong>必填</strong></p>
+<p>目標伺服器的標籤。</p>
+<h4 id="tag">tag</h4>
+<p>已評估回應的標籤。</p>
+<p>帶標籤的回應只能透過設為該標籤的 <a href="/zh-Hant/docs/configuration/dns/rule/#match_response"><code>match_response</code></a> 參照；
+<code>match_response: true</code> 參照的是最近一個未設定 <code>tag</code> 的 <code>evaluate</code> 動作的回應。</p>
+<h4 id="speculative-1">speculative</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>前面沒有 <code>race</code> 規則時無作用。</p>
+<p>預設情況下，不會與待判定的競速規則平行傳送查詢：已符合的 <code>evaluate</code> 動作會暫緩其查詢，規則比對也會在此停止，直到確定沒有任何競速規則符合。</p>
+<p>啟用 <code>speculative</code> 後，查詢會在規則符合時立即傳送，與待判定的競速規則平行進行，規則比對也會繼續進行，不等待競速規則。</p>
+<h4 id="disable_cache-1">disable_cache</h4>
+<p>在此查詢中停用快取讀取與快取儲存。</p>
+<h4 id="disable_optimistic_cache-1">disable_optimistic_cache</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>在此查詢中停用樂觀 DNS 快取。</p>
+<h4 id="rewrite_ttl-1">rewrite_ttl</h4>
+<p>改寫 DNS 回應中的 TTL。</p>
+<h4 id="timeout-1">timeout</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>覆寫符合查詢的 DNS 查詢逾時。</p>
+<p>會覆寫 <code>dns.timeout</code>。</p>
+<h4 id="client_subnet-1">client_subnet</h4>
+<p>預設為每個查詢附加含有指定 IP 前綴的 <code>edns0-subnet</code> OPT 額外記錄。</p>
+<p>若值為 IP 位址而非前綴，會自動附加 <code>/32</code> 或 <code>/128</code>。</p>
+<p>會覆寫 <code>dns.client_subnet</code>。</p>
+<h4 id="remove_client_subnet-1">remove_client_subnet</h4>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<p>從查詢中移除 <code>edns0-subnet</code> OPT 額外記錄，並抑制 <code>dns.client_subnet</code>。</p>
+<p>與 <code>client_subnet</code> 衝突。</p>
+<h3 id="respond">respond</h3>
+<aside data-type="info" data-title="自 sing-box 1.14.0 起"></aside>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;respond&quot;
+}
+</code></pre>
+<p><code>respond</code> 會終止規則評估，並傳回前面 <a href="/zh-Hant/docs/configuration/dns/rule_action/#evaluate"><code>evaluate</code></a> 動作的已評估回應。</p>
+<p>僅允許用於前面已有頂層 <code>evaluate</code> 規則的情況。若執行時到達此動作卻沒有已評估的回應，請求會以錯誤失敗，而不會繼續比對後續規則。</p>
+<h3 id="route-options">route-options</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;route-options&quot;,
+  &quot;disable_cache&quot;: false,
+  &quot;disable_optimistic_cache&quot;: false,
+  &quot;rewrite_ttl&quot;: null,
+  &quot;timeout&quot;: &quot;&quot;,
+  &quot;client_subnet&quot;: null,
+  &quot;remove_client_subnet&quot;: false
+}
+</code></pre>
+<p><code>route-options</code> 為路由設定選項。</p>
+<h3 id="reject">reject</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;reject&quot;,
+  &quot;method&quot;: &quot;&quot;,
+  &quot;no_drop&quot;: false
+}
+</code></pre>
+<p><code>reject</code> 會拒絕 DNS 請求。</p>
+<h4 id="method">method</h4>
+<ul>
+<li><code>default</code>：以 REFUSED 回覆。</li>
+<li><code>drop</code>：丟棄請求。</li>
+</ul>
+<p>預設使用 <code>default</code>。</p>
+<h4 id="no_drop">no_drop</h4>
+<p>若未啟用，30 秒內觸發 50 次後，<code>method</code> 會暫時被覆寫為 <code>drop</code>。</p>
+<p><code>method</code> 設為 drop 時無法使用。</p>
+<h3 id="predefined">predefined</h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;predefined&quot;,
+  &quot;rcode&quot;: &quot;&quot;,
+  &quot;answer&quot;: [],
+  &quot;ns&quot;: [],
+  &quot;extra&quot;: []
+}
+</code></pre>
+<p><code>predefined</code> 以預先定義的 DNS 記錄回應。</p>
+<h4 id="rcode">rcode</h4>
+<p>回應碼。</p>
+<table>
+<thead>
+<tr><th>值</th><th>舊版 rcode 伺服器中的值</th><th>說明</th></tr>
+</thead>
+<tbody>
+<tr><td><code>NOERROR</code></td><td><code>success</code></td><td>成功</td></tr>
+<tr><td><code>FORMERR</code></td><td><code>format_error</code></td><td>錯誤的請求</td></tr>
+<tr><td><code>SERVFAIL</code></td><td><code>server_failure</code></td><td>伺服器失敗</td></tr>
+<tr><td><code>NXDOMAIN</code></td><td><code>name_error</code></td><td>找不到</td></tr>
+<tr><td><code>NOTIMP</code></td><td><code>not_implemented</code></td><td>未實作</td></tr>
+<tr><td><code>REFUSED</code></td><td><code>refused</code></td><td>已拒絕</td></tr>
+</tbody>
+</table>
+<p>預設使用 <code>NOERROR</code>。</p>
+<h4 id="answer">answer</h4>
+<p>作為回答回應的文字 DNS 記錄清單。</p>
+<p>範例：</p>
+<table>
+<thead>
+<tr><th>記錄類型</th><th>範例</th></tr>
+</thead>
+<tbody>
+<tr><td><code>A</code></td><td><code>localhost. IN A 127.0.0.1</code></td></tr>
+<tr><td><code>AAAA</code></td><td><code>localhost. IN AAAA ::1</code></td></tr>
+<tr><td><code>TXT</code></td><td><code>localhost. IN TXT \&quot;Hello\&quot;</code></td></tr>
+</tbody>
+</table>
+<h4 id="ns">ns</h4>
+<p>作為名稱伺服器回應的文字 DNS 記錄清單。</p>
+<h4 id="extra">extra</h4>
+<p>作為額外記錄回應的文字 DNS 記錄清單。</p>
+14:["$","$L23",null,{"lang":"zh-Hant","slug":"$9:0:1:d:r:props:children:1:props:serverProvidedParams:params:slug","article":{"title":"DNS 規則動作","html":"$24"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"DNS 規則動作 · sing-box"}],["$","link","1",{"rel":"canonical","href":"https://sing-box.sagernet.org/zh-Hant/docs/configuration/dns/rule_action/"}],["$","link","2",{"rel":"icon","href":"/icon.svg"}],["$","$L25","3",{}]]
