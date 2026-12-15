@@ -56,7 +56,7 @@ func prepareWorkingDirectory() error {
 	if err != nil {
 		return err
 	}
-	err = libbox.Setup(&libbox.SetupOptions{
+	err = libbox.Setup(libbox.SetupOptions{
 		BasePath:          workingDirectory,
 		WorkingPath:       workingDirectory,
 		TempPath:          workingDirectory,
