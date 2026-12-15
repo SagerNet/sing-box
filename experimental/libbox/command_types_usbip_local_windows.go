@@ -4,9 +4,8 @@ package libbox
 
 import (
 	"context"
-	"errors"
-	"io"
 	"sync"
+	"sync/atomic"
 
 	"github.com/sagernet/sing-box/daemon"
 	rpc "github.com/sagernet/sing-box/experimental/libbox/internal/desktop"
@@ -15,81 +14,123 @@ import (
 )
 
 type USBLocalProviderManager struct {
-	stream  rpc.Desktop_ManageUSBDevicesClient
+	client  *CommandClient
+	handler USBLocalProviderHandler
+	closed  atomic.Bool
 	access  sync.Mutex
-	replies chan *rpc.USBEvent
+	stream  *usbLocalProviderStream
+
+	deviceAccess sync.Mutex
+	devices      map[string]string
+}
+
+type usbLocalProviderStream struct {
+	rpc.Desktop_ManageUSBDevicesClient
 	cancel  context.CancelFunc
-	closed  bool
+	replies chan *rpc.USBEvent
+	done    chan struct{}
 }
 
 func (c *CommandClient) NewUSBLocalProvider(handler USBLocalProviderHandler) (*USBLocalProviderManager, error) {
-	client, ctx, err := c.desktopClient()
+	manager := &USBLocalProviderManager{client: c, handler: handler, devices: make(map[string]string)}
+	err := manager.open()
 	if err != nil {
 		return nil, err
 	}
+	return manager, nil
+}
+
+func (m *USBLocalProviderManager) open() error {
+	c := m.client
+	client, ctx, err := c.desktopClient()
+	if err != nil {
+		return err
+	}
 	ctx, cancel := context.WithCancel(ctx)
-	stream, err := client.ManageUSBDevices(ctx)
+	rpcStream, err := client.ManageUSBDevices(ctx)
 	if err != nil {
 		cancel()
 		if c.standalone {
 			c.closeConnection()
 		}
-		return nil, err
+		return err
 	}
-	manager := &USBLocalProviderManager{stream: stream, cancel: cancel, replies: make(chan *rpc.USBEvent, 1)}
+	stream := &usbLocalProviderStream{
+		Desktop_ManageUSBDevicesClient: rpcStream,
+		cancel:                         cancel,
+		replies:                        make(chan *rpc.USBEvent),
+		done:                           make(chan struct{}),
+	}
+	m.stream = stream
 	go func() {
 		defer cancel()
 		if c.standalone {
 			defer c.closeConnection()
 		}
-		defer close(manager.replies)
+		defer close(stream.done)
 		for {
 			event, err := stream.Recv()
 			if err != nil {
-				if ctx.Err() == nil && !errors.Is(err, io.EOF) && handler != nil {
-					handler.OnSessionError("", err.Error())
+				m.deviceAccess.Lock()
+				clear(m.devices)
+				m.deviceAccess.Unlock()
+				if !m.closed.Load() && m.handler != nil {
+					m.handler.OnSessionError("", E.Cause(err, "USB sharing session").Error())
 				}
 				return
 			}
 			switch event.Type {
 			case rpc.USBEvent_REPLY:
 				select {
-				case manager.replies <- event:
+				case stream.replies <- event:
 				case <-ctx.Done():
 					return
 				}
 			case rpc.USBEvent_CHANGED:
-				if handler != nil {
-					handler.OnLocalDevicesChanged()
+				if m.handler != nil {
+					m.handler.OnLocalDevicesChanged()
 				}
 			case rpc.USBEvent_DETACHED:
-				if handler != nil {
-					handler.OnDeviceError(event.ServerTag, event.DeviceId, event.Error)
+				m.deviceAccess.Lock()
+				delete(m.devices, event.DeviceId)
+				m.deviceAccess.Unlock()
+				if m.handler != nil {
+					m.handler.OnDeviceError(event.ServerTag, event.DeviceId, event.Error)
 				}
 			}
 		}
 	}()
-	return manager, nil
+	return nil
 }
 
 func (m *USBLocalProviderManager) request(request *rpc.USBRequest) (*rpc.USBEvent, error) {
 	m.access.Lock()
 	defer m.access.Unlock()
-	if m.closed {
+	if m.closed.Load() {
 		return nil, E.New("USB sharing session closed")
 	}
-	err := m.stream.Send(request)
+	select {
+	case <-m.stream.done:
+		err := m.open()
+		if err != nil {
+			return nil, E.Cause(err, "reopen USB sharing session")
+		}
+	default:
+	}
+	stream := m.stream
+	err := stream.Send(request)
 	if err != nil {
 		return nil, err
 	}
-	reply, ok := <-m.replies
-	if !ok {
-		return nil, E.New("USB sharing session closed")
+	select {
+	case reply := <-stream.replies:
+		if reply.Error != "" {
+			return nil, E.New(reply.Error)
+		}
+		return reply, nil
+	case <-stream.done:
+		return nil, E.New("USB sharing session interrupted")
 	}
-	if reply.Error != "" {
-		return nil, E.New(reply.Error)
-	}
-	return reply, nil
 }
 
 func (m *USBLocalProviderManager) ListDevices() ([]USBLocalDeviceInfo, error) {
@@ -119,25 +160,39 @@ func (m *USBLocalProviderManager) Attach(serverTag string, localDeviceID string)
 		return USBLocalProvidedDevice{}, E.New("missing USB device descriptor")
 	}
 	info := usbSharedDeviceFromGRPC(reply.Devices[0])
+	m.deviceAccess.Lock()
+	m.devices[info.BusID] = serverTag
+	m.deviceAccess.Unlock()
 	return USBLocalProvidedDevice{ServerTag: serverTag, DeviceID: info.BusID, LocalDeviceID: localDeviceID, Label: info.Product, VendorID: info.VendorID, ProductID: info.ProductID}, nil
 }
 
 func (m *USBLocalProviderManager) Detach(deviceID string) error {
-	_, err := m.request(&rpc.USBRequest{Action: rpc.USBRequest_DETACH, DeviceId: deviceID})
-	return err
+	m.deviceAccess.Lock()
+	serverTag, loaded := m.devices[deviceID]
+	m.deviceAccess.Unlock()
+	if !loaded {
+		return E.New("USB device is not shared: ", deviceID)
+	}
+	_, err := m.request(&rpc.USBRequest{Action: rpc.USBRequest_DETACH, ServerTag: serverTag, DeviceId: deviceID})
+	if err != nil {
+		return err
+	}
+	m.deviceAccess.Lock()
+	delete(m.devices, deviceID)
+	m.deviceAccess.Unlock()
+	return nil
 }
 
 func (m *USBLocalProviderManager) Close() error {
 	m.access.Lock()
 	defer m.access.Unlock()
-	if m.closed {
+	if m.closed.Swap(true) {
 		return nil
 	}
-	m.closed = true
-	defer m.cancel()
+	defer m.stream.cancel()
 	err := m.stream.CloseSend()
 	if err == nil {
-		<-m.replies
+		<-m.stream.done
 	}
 	return err
 }
