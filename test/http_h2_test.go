@@ -400,11 +400,15 @@ func TestHTTPInboundHTTP2Cleartext(t *testing.T) {
 
 	forwardRequest, err := http.NewRequest(http.MethodGet, origin.url("/hello"), nil)
 	require.NoError(t, err)
+	forwardRequest.Header.Set("User-Agent", "")
 	forwardRequest.Header.Set("Proxy-Authorization", proxyAuthorization)
 	forwardResponse, err := clientConn.RoundTrip(forwardRequest)
 	require.NoError(t, err)
+	forwardBody, err := io.ReadAll(forwardResponse.Body)
 	forwardResponse.Body.Close()
-	require.Equal(t, http.StatusBadRequest, forwardResponse.StatusCode)
+	require.NoError(t, err)
+	require.Equal(t, http.StatusOK, forwardResponse.StatusCode)
+	require.Equal(t, "hello", string(forwardBody))
 }
 
 func TestHTTPOutboundHTTP2Deadline(t *testing.T) {
