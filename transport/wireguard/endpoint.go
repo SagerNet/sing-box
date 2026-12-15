@@ -319,12 +319,13 @@ func (e *Endpoint) resume() {
 }
 
 func (e *Endpoint) resumeLocked(wgDevice *device.Device) {
-	if !e.idle.Swap(false) {
+	if !e.idle.Load() {
 		return
 	}
 	if e.pause == nil || !e.pause.IsNetworkPaused() {
 		wgDevice.Up()
 	}
+	e.idle.Store(false)
 }
 
 func (e *Endpoint) Close() error {
