@@ -26,7 +26,6 @@ type Device interface {
 	Start() error
 	UpdateConfiguration(configuration Configuration) error
 	WriteInboundBuffers(packetBuffers []*buf.Buffer) error
-	WriteInboundBuffersWithUser(packetBuffers []*buf.Buffer, user string) error
 	SetPacketWriter(writer PacketWriter)
 	PortAddresses() (netip.Addr, netip.Addr)
 	PortMTU() uint32
@@ -41,7 +40,6 @@ type DeviceOptions struct {
 	Logger           logger.ContextLogger
 	System           bool
 	Handler          tun.Handler
-	Users            []string
 	UDPTimeout       time.Duration
 	ICMPTimeout      time.Duration
 	UDPMapping       tun.NATMapping
@@ -110,13 +108,13 @@ func (d *baseDevice) writeOutbound(packetBuffers []*buf.Buffer) error {
 	return d.packetWriter(packetBuffers)
 }
 
-func (d *baseDevice) processInboundBuffers(packetBuffers []*buf.Buffer, user string, writeBuffers func(packetBuffers []*buf.Buffer, user string) error) error {
+func (d *baseDevice) processInboundBuffers(packetBuffers []*buf.Buffer, writeBuffers func(packetBuffers []*buf.Buffer) error) error {
 	if len(packetBuffers) == 0 {
 		return nil
 	}
 	state := d.returnState.Load()
 	if state == nil {
-		return writeBuffers(packetBuffers, user)
+		return writeBuffers(packetBuffers)
 	}
 	packets := make([][]byte, len(packetBuffers))
 	for i, packetBuffer := range packetBuffers {
@@ -133,7 +131,7 @@ func (d *baseDevice) processInboundBuffers(packetBuffers []*buf.Buffer, user str
 		packetBuffer.Advance(state.headroom)
 		unconsumedBuffers[i] = packetBuffer
 	}
-	return writeBuffers(unconsumedBuffers, user)
+	return writeBuffers(unconsumedBuffers)
 }
 
 func (d *baseDevice) AttachReturn(returnPath tun.Return) error {

@@ -287,14 +287,10 @@ func (d *systemDevice) blockIPv6Enabled() bool {
 }
 
 func (d *systemDevice) WriteInboundBuffers(packetBuffers []*buf.Buffer) error {
-	return d.WriteInboundBuffersWithUser(packetBuffers, "")
+	return d.processInboundBuffers(packetBuffers, d.writeBuffers)
 }
 
-func (d *systemDevice) WriteInboundBuffersWithUser(packetBuffers []*buf.Buffer, user string) error {
-	return d.processInboundBuffers(packetBuffers, user, d.writeBuffers)
-}
-
-func (d *systemDevice) writeBuffers(packetBuffers []*buf.Buffer, _ string) error {
+func (d *systemDevice) writeBuffers(packetBuffers []*buf.Buffer) error {
 	d.stateAccess.RLock()
 	tunInterface := d.device
 	reconfiguring := d.reconfiguring
