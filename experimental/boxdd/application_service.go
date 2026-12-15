@@ -60,7 +60,7 @@ func (s *applicationService) EncodeProfile(ctx context.Context, request *Profile
 		AutoUpdateInterval: request.AutoUpdateInterval,
 		LastUpdated:        request.LastUpdated,
 	}
-	return &ProfileData{Data: content.Encode()}, nil
+	return &ProfileData{Data: libbox.EncodeProfileContent(content)}, nil
 }
 
 func (s *applicationService) DecodeProfile(ctx context.Context, request *ProfileData) (*ProfileContent, error) {

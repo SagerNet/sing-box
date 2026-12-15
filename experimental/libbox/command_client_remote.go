@@ -29,10 +29,7 @@ type remoteConnection struct {
 	dialOptions []grpc.DialOption
 }
 
-func newRemoteConnection(options *RemoteConnectionOptions) (*remoteConnection, error) {
-	if options == nil {
-		return nil, E.New("missing remote connection options")
-	}
+func newRemoteConnection(options RemoteConnectionOptions) (*remoteConnection, error) {
 	urlString := options.URL
 	if !strings.Contains(urlString, "://") {
 		urlString = "http://" + urlString
@@ -89,7 +86,7 @@ func newRemoteConnection(options *RemoteConnectionOptions) (*remoteConnection, e
 	}, nil
 }
 
-func NewRemoteCommandClient(handler CommandClientHandler, options CommandClientOptions, remoteOptions *RemoteConnectionOptions) (*CommandClient, error) {
+func NewRemoteCommandClient(handler CommandClientHandler, options CommandClientOptions, remoteOptions RemoteConnectionOptions) (*CommandClient, error) {
 	remote, err := newRemoteConnection(remoteOptions)
 	if err != nil {
 		return nil, err
@@ -99,7 +96,7 @@ func NewRemoteCommandClient(handler CommandClientHandler, options CommandClientO
 	return client, nil
 }
 
-func NewStandaloneRemoteCommandClient(remoteOptions *RemoteConnectionOptions) (*CommandClient, error) {
+func NewStandaloneRemoteCommandClient(remoteOptions RemoteConnectionOptions) (*CommandClient, error) {
 	remote, err := newRemoteConnection(remoteOptions)
 	if err != nil {
 		return nil, err

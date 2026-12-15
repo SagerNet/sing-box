@@ -65,7 +65,7 @@ type SetupOptions struct {
 	PlatformMetadata        string
 }
 
-func applySetupOptions(options *SetupOptions) {
+func applySetupOptions(options SetupOptions) {
 	sBasePath = options.BasePath
 	sWorkingPath = options.WorkingPath
 	sTempPath = options.TempPath
@@ -87,7 +87,7 @@ func applySetupOptions(options *SetupOptions) {
 	ReloadSetupOptions(options)
 }
 
-func ReloadSetupOptions(options *SetupOptions) {
+func ReloadSetupOptions(options SetupOptions) {
 	applyOOMOptions(options.OomKillerEnabled, options.OomKillerDisabled, options.OomMemoryLimit)
 	sPowerReportEnabled = options.PowerReportEnabled
 	if json.Valid([]byte(options.PlatformMetadata)) {
@@ -116,7 +116,7 @@ func applyOOMOptions(enabled bool, disabled bool, limit int64) {
 	}
 }
 
-func Setup(options *SetupOptions) error {
+func Setup(options SetupOptions) error {
 	applySetupOptions(options)
 	os.MkdirAll(sWorkingPath, 0o777)
 	os.MkdirAll(sTempPath, 0o777)

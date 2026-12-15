@@ -42,7 +42,7 @@ type CommandServer struct {
 type CommandServerHandler interface {
 	ServiceStop() error
 	ServiceReload() error
-	GetSystemProxyStatus() (*SystemProxyStatus, error)
+	GetSystemProxyStatus() (SystemProxyStatus, error)
 	SetSystemProxyEnabled(enabled bool) error
 	TriggerNativeCrash() error
 	WriteDebugMessage(message string)
@@ -199,7 +199,7 @@ type OverrideOptions struct {
 	ExcludePackage []string
 }
 
-func (s *CommandServer) StartOrReloadService(configContent string, options *OverrideOptions) error {
+func (s *CommandServer) StartOrReloadService(configContent string, options OverrideOptions) error {
 	saveConfigSnapshot(configContent)
 	if s.powerManager.Recorder() != nil {
 		copyConfigSnapshot(filepath.Join(sWorkingPath, powerreport.DraftDirectoryName))

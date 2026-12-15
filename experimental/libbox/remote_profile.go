@@ -20,20 +20,20 @@ type ImportRemoteProfile struct {
 	Host string
 }
 
-func ParseRemoteProfileImportLink(importLink string) (*ImportRemoteProfile, error) {
+func ParseRemoteProfileImportLink(importLink string) (ImportRemoteProfile, error) {
 	importURL, err := url.Parse(importLink)
 	if err != nil {
-		return nil, err
+		return ImportRemoteProfile{}, err
 	}
 	remoteURL, err := url.Parse(importURL.Query().Get("url"))
 	if err != nil {
-		return nil, err
+		return ImportRemoteProfile{}, err
 	}
 	name := importURL.Fragment
 	if name == "" {
 		name = remoteURL.Host
 	}
-	return &ImportRemoteProfile{
+	return ImportRemoteProfile{
 		Name: name,
 		URL:  remoteURL.String(),
 		Host: remoteURL.Host,

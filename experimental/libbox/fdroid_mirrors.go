@@ -1,3 +1,5 @@
+//go:build android
+
 package libbox
 
 type FDroidMirror struct {
