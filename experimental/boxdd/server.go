@@ -36,6 +36,7 @@ type Daemon struct {
 	oomRecorder             *oomkiller.Recorder
 	server                  *grpc.Server
 	runtimeWorkingDirectory string
+	setRestrictedDirectory  func(directory string)
 	lifecycleAccess         sync.Mutex
 	closed                  bool
 	peerAccess              sync.Mutex
@@ -192,6 +193,7 @@ func (d *Daemon) configureWorkingDirectoryLocked(directory string) error {
 	if err != nil {
 		return err
 	}
+	d.setRestrictedDirectory(directory)
 	err = libbox.Setup(&libbox.SetupOptions{
 		BasePath:          directory,
 		WorkingPath:       directory,
