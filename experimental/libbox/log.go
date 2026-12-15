@@ -57,8 +57,10 @@ func archiveCrashReport(path string, crashReportsDir string) {
 	copyConfigSnapshot(destPath)
 }
 
+const configSnapshotFileName = "configuration.json"
+
 func configSnapshotPath() string {
-	return filepath.Join(sBasePath, "configuration.json")
+	return filepath.Join(sBasePath, configSnapshotFileName)
 }
 
 func saveConfigSnapshot(configContent string) {

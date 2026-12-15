@@ -35,6 +35,7 @@ import (
 const (
 	windowsOwnerFileName       = "owner.json"
 	windowsLegacyUsersDirName  = "users"
+	windowsLegacyConfigName    = "config.json"
 	windowsStartOptionsName    = "start_options.json"
 	windowsServiceStateName    = "service.json"
 	windowsWorkingDirectory    = "working"
@@ -336,6 +337,10 @@ func prepareWindowsUserDirectory(root string, userID string) (string, string, er
 			if err != nil {
 				return "", "", err
 			}
+			err = migrateWindowsLegacyFiles(legacyWorking, directory)
+			if err != nil {
+				return "", "", E.Cause(err, "migrate legacy service files")
+			}
 			err = os.Rename(legacyWorking, working)
 			if err != nil {
 				return "", "", E.Cause(err, "migrate legacy working directory")
@@ -348,6 +353,28 @@ func prepareWindowsUserDirectory(root string, userID string) (string, string, er
 		return "", "", err
 	}
 	return directory, working, nil
+}
+
+func migrateWindowsLegacyFiles(legacyWorking string, directory string) error {
+	legacyStartOptions := filepath.Join(legacyWorking, windowsStartOptionsName)
+	content, err := os.ReadFile(legacyStartOptions)
+	if err == nil {
+		err = atomicfile.WriteFile(filepath.Join(directory, windowsServiceStateName), content, 0o600)
+		if err != nil {
+			return err
+		}
+		err = os.Rename(legacyStartOptions, filepath.Join(directory, windowsStartOptionsName))
+		if err != nil {
+			return err
+		}
+	} else if !os.IsNotExist(err) {
+		return err
+	}
+	err = os.Rename(filepath.Join(legacyWorking, windowsLegacyConfigName), filepath.Join(directory, configSnapshotFileName))
+	if err != nil && !os.IsNotExist(err) {
+		return err
+	}
+	return nil
 }
 
 func (h *windowsCommandHandler) authorizeUnary(ctx context.Context, request any, info *grpc.UnaryServerInfo, handler grpc.UnaryHandler) (any, error) {
