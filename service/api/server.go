@@ -87,7 +87,7 @@ func (s *Service) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 			return ctx
 		},
 	}
-	badhttp.ConfigureHTTP2(httpServer, true)
+	badhttp.ConfigureHTTP2(httpServer)
 	if s.tlsConfig != nil {
 		err := s.tlsConfig.Start()
 		if err != nil {

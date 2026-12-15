@@ -111,7 +111,7 @@ func NewRealmService(ctx context.Context, logger log.ContextLogger, tag string, 
 		},
 		server: server,
 	}
-	badhttp.ConfigureHTTP2(s.httpServer, true)
+	badhttp.ConfigureHTTP2(s.httpServer)
 	if options.TLS != nil {
 		tlsConfig, err := tls.NewServer(ctx, logger, common.PtrValueOrDefault(options.TLS))
 		if err != nil {

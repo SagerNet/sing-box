@@ -257,7 +257,7 @@ func (d *Service) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 		}
 		tcpListener = aTLS.NewListener(tcpListener, d.tlsConfig)
 		httpServer := &http.Server{Handler: derpMux}
-		badhttp.ConfigureHTTP2(httpServer, true)
+		badhttp.ConfigureHTTP2(httpServer)
 		scope.Add(httpServer.Close)
 		go httpServer.Serve(tcpListener)
 
