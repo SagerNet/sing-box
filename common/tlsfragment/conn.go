@@ -1,7 +1,6 @@
 package tf
 
 import (
-	"bytes"
 	"context"
 	"encoding/binary"
 	"math/rand"
@@ -10,173 +9,111 @@ import (
 	"time"
 
 	C "github.com/sagernet/sing-box/constant"
+	"github.com/sagernet/sing-box/option"
+	E "github.com/sagernet/sing/common/exceptions"
 	N "github.com/sagernet/sing/common/network"
-
-	"golang.org/x/net/publicsuffix"
 )
 
 type Conn struct {
 	net.Conn
 	tcpConn                 *net.TCPConn
 	ctx                     context.Context
+	method                  option.TLSFragment
+	fallbackDelay           time.Duration
 	firstClientHelloWritten bool
 	dummyCCSWritten         bool
 	handshakeFinished       bool
-	splitPacket             bool
-	splitRecord             bool
-	fallbackDelay           time.Duration
 }
 
-func NewConn(conn net.Conn, ctx context.Context, splitPacket bool, splitRecord bool, fallbackDelay time.Duration) *Conn {
-	if fallbackDelay == 0 {
-		fallbackDelay = C.TLSFragmentFallbackDelay
+func NewConn(conn net.Conn, ctx context.Context, method option.TLSFragment, fallbackDelay time.Duration) (*Conn, error) {
+	c := &Conn{Conn: conn, ctx: ctx, method: method}
+	switch method {
+	case C.TLSFragmentSegment:
+		c.tcpConn, _ = N.CastWriter[*net.TCPConn](conn)
+		if fallbackDelay == 0 {
+			fallbackDelay = C.TLSFragmentFallbackDelay
+		}
+		c.fallbackDelay = fallbackDelay
+	case C.TLSFragmentDisorder:
+		writer, _ := N.UnwrapCountWriter(conn, nil)
+		c.tcpConn, _ = N.CastWriter[*net.TCPConn](writer)
+		if c.tcpConn == nil {
+			return nil, E.New("TLS disorder requires a direct TCP connection")
+		}
 	}
-	tcpConn, _ := N.UnwrapReader(conn).(*net.TCPConn)
-	return &Conn{
-		Conn:          conn,
-		tcpConn:       tcpConn,
-		ctx:           ctx,
-		splitPacket:   splitPacket,
-		splitRecord:   splitRecord,
-		fallbackDelay: fallbackDelay,
-	}
+	return c, nil
 }
 
-func (c *Conn) Write(b []byte) (n int, err error) {
+func (c *Conn) Write(b []byte) (int, error) {
 	if c.handshakeFinished || len(b) == 0 {
 		return c.Conn.Write(b)
 	}
 	var prefixLen int
-	if !c.firstClientHelloWritten {
-		serverName := IndexTLSServerName(b)
-		if serverName == nil {
-			c.handshakeFinished = true
-			return c.Conn.Write(b)
-		}
-		c.firstClientHelloWritten = true
-		err = c.writeClientHello(b, 0, serverName)
-		if err != nil {
-			return 0, err
-		}
-		return len(b), nil
-	}
-	if !c.dummyCCSWritten && isDummyChangeCipherSpec(b) {
+	if c.firstClientHelloWritten && !c.dummyCCSWritten && isDummyChangeCipherSpec(b) {
 		c.dummyCCSWritten = true
 		if len(b) == dummyCCSRecordLen {
 			return c.Conn.Write(b)
 		}
 		prefixLen = dummyCCSRecordLen
 	}
-	c.handshakeFinished = true
-	serverName := IndexTLSServerName(b[prefixLen:])
+	hello := b[prefixLen:]
+	c.handshakeFinished = c.firstClientHelloWritten
+	c.firstClientHelloWritten = true
+	if c.method == C.TLSFragmentDisorder {
+		if len(hello) <= recordLayerHeaderLen || hello[0] != contentType || hello[1] != 3 || hello[recordLayerHeaderLen] != handshakeType {
+			c.handshakeFinished = true
+			return c.Conn.Write(b)
+		}
+		return c.writeDisorder(b, prefixLen)
+	}
+	serverName := IndexTLSServerName(hello)
 	if serverName == nil {
+		c.handshakeFinished = true
 		return c.Conn.Write(b)
 	}
-	err = c.writeClientHello(b, prefixLen, serverName)
+	label, _, _ := strings.Cut(serverName.ServerName, ".")
+	if label == "" {
+		return c.Conn.Write(b)
+	}
+	split := prefixLen + serverName.Index + rand.Intn(len(label))
+	if c.method == C.TLSFragmentRecord {
+		return c.writeRecords(b, prefixLen, split)
+	}
+	return c.writeSegments(b, split)
+}
+
+func (c *Conn) writeSegments(b []byte, split int) (int, error) {
+	if c.tcpConn != nil {
+		err := writeAndWaitAck(c.ctx, c.tcpConn, b[:split], c.fallbackDelay)
+		if err != nil {
+			return 0, err
+		}
+	} else {
+		n, err := c.Conn.Write(b[:split])
+		if err != nil {
+			return n, err
+		}
+		time.Sleep(c.fallbackDelay)
+	}
+	n, err := c.Conn.Write(b[split:])
+	return split + n, err
+}
+
+func (c *Conn) writeRecords(b []byte, prefixLen, split int) (int, error) {
+	header := b[prefixLen : prefixLen+recordLayerHeaderLen]
+	firstLen := split - prefixLen - recordLayerHeaderLen
+	secondLen := int(binary.BigEndian.Uint16(header[3:])) - firstLen
+	records := make([]byte, 0, len(b)+recordLayerHeaderLen)
+	records = append(records, b[:split]...)
+	binary.BigEndian.PutUint16(records[prefixLen+3:], uint16(firstLen))
+	records = append(records, header[:3]...)
+	records = binary.BigEndian.AppendUint16(records, uint16(secondLen))
+	records = append(records, b[split:]...)
+	_, err := c.Conn.Write(records)
 	if err != nil {
 		return 0, err
 	}
 	return len(b), nil
-}
-
-func (c *Conn) writeClientHello(b []byte, prefixLen int, serverName *MyServerName) error {
-	if c.splitPacket && c.tcpConn != nil {
-		err := c.tcpConn.SetNoDelay(true)
-		if err != nil {
-			return err
-		}
-	}
-	hello := b[prefixLen:]
-	recordLen := recordLayerHeaderLen + int(binary.BigEndian.Uint16(hello[3:5]))
-	record := hello[:recordLen]
-	trailing := hello[recordLen:]
-	splits := strings.Split(serverName.ServerName, ".")
-	currentIndex := serverName.Index
-	if publicSuffix := publicsuffix.List.PublicSuffix(serverName.ServerName); publicSuffix != "" {
-		splits = splits[:len(splits)-strings.Count(serverName.ServerName, ".")]
-	}
-	if len(splits) > 1 && splits[0] == "..." {
-		currentIndex += len(splits[0]) + 1
-		splits = splits[1:]
-	}
-	var splitIndexes []int
-	for i, split := range splits {
-		splitAt := rand.Intn(len(split))
-		splitIndexes = append(splitIndexes, currentIndex+splitAt)
-		currentIndex += len(split)
-		if i != len(splits)-1 {
-			currentIndex++
-		}
-	}
-	var buffer bytes.Buffer
-	if c.splitRecord && !c.splitPacket && prefixLen > 0 {
-		buffer.Write(b[:prefixLen])
-	}
-	for i := 0; i <= len(splitIndexes); i++ {
-		var payload []byte
-		if c.splitRecord {
-			if c.splitPacket {
-				buffer.Reset()
-				if i == 0 && prefixLen > 0 {
-					buffer.Write(b[:prefixLen])
-				}
-			}
-			var fragment []byte
-			if i == 0 {
-				fragment = record[recordLayerHeaderLen:splitIndexes[i]]
-			} else if i == len(splitIndexes) {
-				fragment = record[splitIndexes[i-1]:]
-			} else {
-				fragment = record[splitIndexes[i-1]:splitIndexes[i]]
-			}
-			buffer.Write(record[:3])
-			binary.Write(&buffer, binary.BigEndian, uint16(len(fragment)))
-			buffer.Write(fragment)
-			if i == len(splitIndexes) && len(trailing) > 0 {
-				buffer.Write(trailing)
-			}
-			if c.splitPacket {
-				payload = buffer.Bytes()
-			}
-		} else {
-			if i == 0 {
-				payload = b[:prefixLen+splitIndexes[i]]
-			} else if i == len(splitIndexes) {
-				payload = b[prefixLen+splitIndexes[i-1]:]
-			} else {
-				payload = record[splitIndexes[i-1]:splitIndexes[i]]
-			}
-		}
-		if c.splitPacket {
-			if c.tcpConn != nil && i != len(splitIndexes) {
-				err := writeAndWaitAck(c.ctx, c.tcpConn, payload, c.fallbackDelay)
-				if err != nil {
-					return err
-				}
-			} else {
-				_, err := c.Conn.Write(payload)
-				if err != nil {
-					return err
-				}
-				if i != len(splitIndexes) {
-					time.Sleep(c.fallbackDelay)
-				}
-			}
-		}
-	}
-	if c.splitRecord && !c.splitPacket {
-		_, err := c.Conn.Write(buffer.Bytes())
-		if err != nil {
-			return err
-		}
-	}
-	if c.tcpConn != nil {
-		err := c.tcpConn.SetNoDelay(false)
-		if err != nil {
-			return err
-		}
-	}
-	return nil
 }
 
 func (c *Conn) ReaderReplaceable() bool {

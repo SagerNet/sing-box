@@ -159,9 +159,25 @@ func (r *DNSRuleAction) UnmarshalJSONContext(ctx context.Context, data []byte) e
 	return nil
 }
 
-type RouteActionOptions struct {
+type _RouteActionOptions struct {
 	Outbound string `json:"outbound,omitempty" reference:"outbound"`
 	RawRouteOptionsActionOptions
+}
+
+type RouteActionOptions _RouteActionOptions
+
+type legacyRouteActionOptions struct {
+	*_RouteActionOptions
+	TLSRecordFragment bool `json:"tls_record_fragment,omitempty"`
+}
+
+func (r *RouteActionOptions) UnmarshalJSONContext(ctx context.Context, data []byte) error {
+	options := legacyRouteActionOptions{_RouteActionOptions: (*_RouteActionOptions)(r)}
+	err := json.UnmarshalContextDisallowUnknownFields(ctx, data, &options)
+	if err != nil {
+		return err
+	}
+	return r.TLSFragment.mergeRecordFragment(ctx, options.TLSRecordFragment, "tls_")
 }
 
 type RawRouteOptionsActionOptions struct {
@@ -175,9 +191,8 @@ type RawRouteOptionsActionOptions struct {
 	UDPConnect                bool               `json:"udp_connect,omitempty"`
 	UDPTimeout                badoption.Duration `json:"udp_timeout,omitempty"`
 
-	TLSFragment              bool               `json:"tls_fragment,omitempty"`
+	TLSFragment              TLSFragment        `json:"tls_fragment,omitempty"`
 	TLSFragmentFallbackDelay badoption.Duration `json:"tls_fragment_fallback_delay,omitempty"`
-	TLSRecordFragment        bool               `json:"tls_record_fragment,omitempty"`
 	TLSSpoof                 string             `json:"tls_spoof,omitempty"`
 	TLSSpoofMethod           string             `json:"tls_spoof_method,omitempty" enum:"wrong-sequence,wrong-checksum,wrong-ack,wrong-md5,wrong-timestamp"`
 }
@@ -211,15 +226,20 @@ func (c FallbackDelayCompat) DescribeSchema(builder schema.Builder) (*schema.Nod
 type RouteOptionsActionOptions RawRouteOptionsActionOptions
 
 func (r *RouteOptionsActionOptions) UnmarshalJSONContext(ctx context.Context, data []byte) error {
-	err := json.UnmarshalContextDisallowUnknownFields(ctx, data, (*RawRouteOptionsActionOptions)(r))
+	options := struct {
+		*RawRouteOptionsActionOptions
+		TLSRecordFragment bool `json:"tls_record_fragment,omitempty"`
+	}{RawRouteOptionsActionOptions: (*RawRouteOptionsActionOptions)(r)}
+	err := json.UnmarshalContextDisallowUnknownFields(ctx, data, &options)
+	if err != nil {
+		return err
+	}
+	err = r.TLSFragment.mergeRecordFragment(ctx, options.TLSRecordFragment, "tls_")
 	if err != nil {
 		return err
 	}
 	if *r == (RouteOptionsActionOptions{}) {
 		return E.New("empty route option action")
-	}
-	if r.TLSFragment && r.TLSRecordFragment {
-		return E.New("`tls_fragment` and `tls_record_fragment` are mutually exclusive")
 	}
 	return nil
 }
