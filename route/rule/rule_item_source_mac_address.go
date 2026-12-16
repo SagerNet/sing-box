@@ -15,19 +15,22 @@ type SourceMACAddressItem struct {
 }
 
 func NewSourceMACAddressItem(addressList []string) *SourceMACAddressItem {
-	rule := &SourceMACAddressItem{
+	return &SourceMACAddressItem{
 		addresses:  addressList,
-		addressMap: make(map[string]bool),
+		addressMap: newMACAddressMap(addressList),
 	}
+}
+
+func newMACAddressMap(addressList []string) map[string]bool {
+	addressMap := make(map[string]bool, len(addressList))
 	for _, address := range addressList {
 		parsed, err := net.ParseMAC(address)
 		if err == nil {
-			rule.addressMap[parsed.String()] = true
-		} else {
-			rule.addressMap[address] = true
+			address = parsed.String()
 		}
+		addressMap[address] = true
 	}
-	return rule
+	return addressMap
 }
 
 func (r *SourceMACAddressItem) Match(metadata *adapter.InboundContext) bool {
