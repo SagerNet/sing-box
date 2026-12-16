@@ -19,7 +19,7 @@ const (
 )
 
 var (
-	routeRuleActionKeys = jsonFieldNames(reflect.TypeFor[_RuleAction](), reflect.TypeFor[RouteActionOptions]())
+	routeRuleActionKeys = jsonFieldNames(reflect.TypeFor[_RuleAction](), reflect.TypeFor[legacyRouteActionOptions]())
 	dnsRuleActionKeys   = jsonFieldNames(reflect.TypeFor[_DNSRuleAction](), reflect.TypeFor[DNSRouteActionOptions](), reflect.TypeFor[DNSEvaluateActionOptions]())
 )
 
@@ -70,7 +70,7 @@ func inspectRouteRuleAction(ctx context.Context, content []byte) (string, RouteA
 		return "", RouteActionOptions{}, err
 	}
 	var routeOptions RouteActionOptions
-	err = json.UnmarshalContext(context.Background(), content, &routeOptions)
+	err = json.UnmarshalContext(context.Background(), content, (*_RouteActionOptions)(&routeOptions))
 	if err != nil {
 		return "", RouteActionOptions{}, err
 	}
