@@ -59,6 +59,7 @@ type NetworkManager struct {
 	wifiMonitor             settings.WIFIMonitor
 	wifiState               adapter.WIFIState
 	networkEnvironment      uint64
+	gatewayMACAddresses     []string
 	stateAccess             sync.RWMutex
 	environmentUpdateAccess sync.Mutex
 	environmentUpdateTimer  *time.Timer

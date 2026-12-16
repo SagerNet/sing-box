@@ -1462,6 +1462,19 @@
                     }
                   ]
                 },
+                "gateway_mac_address": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  ]
+                },
                 "source_mac_address": {
                   "anyOf": [
                     {
@@ -10438,6 +10451,19 @@
                 }
               ]
             },
+            "gateway_mac_address": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              ]
+            },
             "source_mac_address": {
               "anyOf": [
                 {
@@ -11083,6 +11109,19 @@
                   "type": "array",
                   "items": {
                     "$ref": "#/$defs/IPAddressOrPrefix"
+                  }
+                }
+              ]
+            },
+            "gateway_mac_address": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
                   }
                 }
               ]
@@ -16279,6 +16318,19 @@
                       "type": "array",
                       "items": {
                         "$ref": "#/$defs/IPAddressOrPrefix"
+                      }
+                    }
+                  ]
+                },
+                "gateway_mac_address": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
                       }
                     }
                   ]

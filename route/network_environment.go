@@ -17,6 +17,12 @@ func (r *NetworkManager) NetworkEnvironment() uint64 {
 	return r.networkEnvironment
 }
 
+func (r *NetworkManager) GatewayMACAddresses() []string {
+	r.stateAccess.RLock()
+	defer r.stateAccess.RUnlock()
+	return r.gatewayMACAddresses
+}
+
 func (r *NetworkManager) postUpdateNetworkEnvironment() {
 	r.environmentUpdateAccess.Lock()
 	defer r.environmentUpdateAccess.Unlock()
@@ -50,10 +56,8 @@ func (r *NetworkManager) updateNetworkEnvironment() {
 		gateways = common.Uniq(gateways)
 		slices.SortFunc(gateways, netip.Addr.Compare)
 		gatewayStrings = common.Map(gateways, netip.Addr.String)
-		wifiState := r.WIFIState()
-		if wifiState.SSID != "" {
-			wifiSSID = wifiState.SSID
-		} else if len(gateways) > 0 {
+		wifiSSID = r.WIFIState().SSID
+		if len(gateways) > 0 {
 			hardwareAddresses := systemNeighborHardwareAddresses(defaultInterface.Interface.Index, gateways)
 			for _, gateway := range gateways {
 				hardwareAddress := hardwareAddresses[gateway]
@@ -69,8 +73,7 @@ func (r *NetworkManager) updateNetworkEnvironment() {
 	}
 	if wifiSSID != "" {
 		options = append(options, "ssid "+wifiSSID)
-	}
-	if len(hardwareStrings) > 0 {
+	} else if len(hardwareStrings) > 0 {
 		options = append(options, "gateway_mac "+formatEnvironmentValues(hardwareStrings))
 	}
 	var environmentHash uint64
@@ -85,6 +88,7 @@ func (r *NetworkManager) updateNetworkEnvironment() {
 	r.stateAccess.Lock()
 	changed := environmentHash != r.networkEnvironment
 	r.networkEnvironment = environmentHash
+	r.gatewayMACAddresses = hardwareStrings
 	r.stateAccess.Unlock()
 	if !changed {
 		return
