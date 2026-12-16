@@ -8,3 +8,9 @@ const (
 	TLSEngineApple   = "apple"
 	TLSEngineWindows = "windows"
 )
+
+const (
+	TLSFragmentSegment  = "segment"
+	TLSFragmentDisorder = "disorder"
+	TLSFragmentRecord   = "record"
+)

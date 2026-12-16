@@ -7,8 +7,10 @@ import (
 	"net"
 	"os"
 	"strings"
+	"time"
 
 	"github.com/sagernet/sing-box/common/badtls"
+	"github.com/sagernet/sing-box/common/tlsfragment"
 	"github.com/sagernet/sing-box/common/tlsspoof"
 	C "github.com/sagernet/sing-box/constant"
 	"github.com/sagernet/sing-box/option"
@@ -24,28 +26,46 @@ var (
 	errRealityVerificationFailed = E.New("reality verification failed")
 )
 
-func parseTLSSpoofOptions(serverName string, options option.OutboundTLSOptions) (string, tlsspoof.Method, error) {
-	spoof, method, err := tlsspoof.ParseOptions(options.Spoof, options.SpoofMethod)
-	if err != nil {
-		return "", 0, err
-	}
-	if spoof == "" {
-		return "", 0, nil
-	}
-	if options.DisableSNI || serverName == "" || M.ParseAddr(serverName).IsValid() {
-		return "", 0, E.New("`spoof` requires TLS ClientHello with SNI")
-	}
-	if strings.EqualFold(spoof, serverName) {
-		return "", 0, E.New("`spoof` must differ from `server_name`")
-	}
-	return spoof, method, nil
+type clientHelloOptions struct {
+	fragment              option.TLSFragment
+	fragmentFallbackDelay time.Duration
+	spoof                 string
+	spoofMethod           tlsspoof.Method
 }
 
-func applyTLSSpoof(conn net.Conn, spoof string, method tlsspoof.Method) (net.Conn, error) {
-	if spoof == "" {
-		return conn, nil
+func parseClientHelloOptions(serverName string, options option.OutboundTLSOptions) (clientHelloOptions, error) {
+	spoof, method, err := tlsspoof.ParseOptions(options.Spoof, options.SpoofMethod)
+	if err != nil {
+		return clientHelloOptions{}, err
 	}
-	return tlsspoof.NewConn(conn, method, spoof)
+	if spoof != "" {
+		if options.DisableSNI || serverName == "" || M.ParseAddr(serverName).IsValid() {
+			return clientHelloOptions{}, E.New("`spoof` requires TLS ClientHello with SNI")
+		}
+		if strings.EqualFold(spoof, serverName) {
+			return clientHelloOptions{}, E.New("`spoof` must differ from `server_name`")
+		}
+	}
+	return clientHelloOptions{
+		fragment:              options.Fragment,
+		fragmentFallbackDelay: time.Duration(options.FragmentFallbackDelay),
+		spoof:                 spoof,
+		spoofMethod:           method,
+	}, nil
+}
+
+func (o clientHelloOptions) wrapConn(ctx context.Context, conn net.Conn) (net.Conn, error) {
+	if o.fragment != "" {
+		fragmentConn, err := tf.NewConn(conn, ctx, o.fragment, o.fragmentFallbackDelay)
+		if err != nil {
+			return nil, err
+		}
+		conn = fragmentConn
+	}
+	if o.spoof != "" {
+		return tlsspoof.NewConn(conn, o.spoofMethod, o.spoof)
+	}
+	return conn, nil
 }
 
 func NewDialerFromOptions(dialer N.Dialer, options ClientOptions) (N.Dialer, error) {
