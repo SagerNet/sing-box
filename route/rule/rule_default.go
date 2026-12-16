@@ -268,6 +268,11 @@ func NewDefaultRule(ctx context.Context, logger log.ContextLogger, options optio
 		rule.items = append(rule.items, item)
 		rule.allItems = append(rule.allItems, item)
 	}
+	if len(options.GatewayMACAddress) > 0 {
+		item := NewGatewayMACAddressItem(networkManager, options.GatewayMACAddress)
+		rule.items = append(rule.items, item)
+		rule.allItems = append(rule.allItems, item)
+	}
 	if len(options.SourceMACAddress) > 0 {
 		item := NewSourceMACAddressItem(options.SourceMACAddress)
 		rule.items = append(rule.items, item)

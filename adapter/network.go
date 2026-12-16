@@ -21,6 +21,7 @@ type NetworkManager interface {
 	DefaultNetworkInterface() *NetworkInterface
 	NetworkInterfaces() []NetworkInterface
 	NetworkEnvironment() uint64
+	GatewayMACAddresses() []string
 	AutoDetectInterface() bool
 	AutoDetectInterfaceFunc() control.Func
 	ProtectFunc() control.Func
