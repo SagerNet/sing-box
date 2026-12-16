@@ -1,12 +1,17 @@
 package option
 
 import (
+	"context"
 	"crypto/tls"
-	"encoding/json"
+	"reflect"
+	"slices"
 	"strings"
 
+	C "github.com/sagernet/sing-box/constant"
+	"github.com/sagernet/sing-box/experimental/deprecated"
 	"github.com/sagernet/sing-box/schema"
 	E "github.com/sagernet/sing/common/exceptions"
+	"github.com/sagernet/sing/common/json"
 	"github.com/sagernet/sing/common/json/badoption"
 )
 
@@ -105,7 +110,7 @@ func (o *InboundTLSOptionsContainer) ReplaceInboundTLSOptions(options *InboundTL
 	o.TLS = options
 }
 
-type OutboundTLSOptions struct {
+type _OutboundTLSOptions struct {
 	Enabled                    bool                            `json:"enabled,omitempty"`
 	Engine                     string                          `json:"engine,omitempty" enum:"go,apple,windows"`
 	DisableSNI                 bool                            `json:"disable_sni,omitempty"`
@@ -124,9 +129,8 @@ type OutboundTLSOptions struct {
 	ClientCertificatePath      string                          `json:"client_certificate_path,omitempty"`
 	ClientKey                  badoption.Listable[string]      `json:"client_key,omitempty"`
 	ClientKeyPath              string                          `json:"client_key_path,omitempty"`
-	Fragment                   bool                            `json:"fragment,omitempty"`
+	Fragment                   TLSFragment                     `json:"fragment,omitempty"`
 	FragmentFallbackDelay      badoption.Duration              `json:"fragment_fallback_delay,omitempty"`
-	RecordFragment             bool                            `json:"record_fragment,omitempty"`
 	Spoof                      string                          `json:"spoof,omitempty"`
 	SpoofMethod                string                          `json:"spoof_method,omitempty" enum:"wrong-sequence,wrong-checksum,wrong-ack,wrong-md5,wrong-timestamp"`
 	KernelTx                   bool                            `json:"kernel_tx,omitempty"`
@@ -135,6 +139,73 @@ type OutboundTLSOptions struct {
 	ECH                        *OutboundECHOptions             `json:"ech,omitempty"`
 	UTLS                       *OutboundUTLSOptions            `json:"utls,omitempty"`
 	Reality                    *OutboundRealityOptions         `json:"reality,omitempty"`
+}
+
+type OutboundTLSOptions _OutboundTLSOptions
+
+func (o *OutboundTLSOptions) UnmarshalJSONContext(ctx context.Context, data []byte) error {
+	options := struct {
+		*_OutboundTLSOptions
+		RecordFragment bool `json:"record_fragment,omitempty"`
+	}{_OutboundTLSOptions: (*_OutboundTLSOptions)(o)}
+	err := json.UnmarshalContextDisallowUnknownFields(ctx, data, &options)
+	if err != nil {
+		return err
+	}
+	return o.Fragment.mergeRecordFragment(ctx, options.RecordFragment, "")
+}
+
+func (o OutboundTLSOptions) DescribeSchema(builder schema.Builder) (*schema.Node, error) {
+	return builder.Define("OutboundTLSOptions", func() (*schema.Node, error) {
+		node := schema.StrictObject()
+		err := builder.FlattenStruct(node, reflect.TypeFor[OutboundTLSOptions]())
+		if err != nil {
+			return nil, err
+		}
+		return node, nil
+	})
+}
+
+type TLSFragment string
+
+var tlsFragmentMethods = []string{"", C.TLSFragmentSegment, C.TLSFragmentDisorder, C.TLSFragmentRecord}
+
+func (f *TLSFragment) UnmarshalJSONContext(ctx context.Context, data []byte) error {
+	var enabled bool
+	err := json.Unmarshal(data, &enabled)
+	if err == nil {
+		if enabled {
+			deprecated.Report(ctx, deprecated.OptionLegacyTLSFragment)
+			*f = C.TLSFragmentSegment
+		}
+		return nil
+	}
+	var method string
+	err = json.Unmarshal(data, &method)
+	if err != nil {
+		return err
+	}
+	if !slices.Contains(tlsFragmentMethods, method) {
+		return E.New("unknown TLS fragment method: ", method)
+	}
+	*f = TLSFragment(method)
+	return nil
+}
+
+func (f *TLSFragment) mergeRecordFragment(ctx context.Context, enabled bool, prefix string) error {
+	if !enabled {
+		return nil
+	}
+	deprecated.Report(ctx, deprecated.OptionLegacyTLSFragment)
+	if *f != "" {
+		return E.New("`", prefix, "fragment` and `", prefix, "record_fragment` are mutually exclusive")
+	}
+	*f = C.TLSFragmentRecord
+	return nil
+}
+
+func (f TLSFragment) DescribeSchema(builder schema.Builder) (*schema.Node, error) {
+	return schema.StringEnum(tlsFragmentMethods...), nil
 }
 
 type OutboundTLSOptionsContainer struct {

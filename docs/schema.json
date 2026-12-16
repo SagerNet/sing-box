@@ -15656,13 +15656,16 @@
           "type": "string"
         },
         "fragment": {
-          "type": "boolean"
+          "type": "string",
+          "enum": [
+            "",
+            "segment",
+            "disorder",
+            "record"
+          ]
         },
         "fragment_fallback_delay": {
           "$ref": "#/$defs/Duration"
-        },
-        "record_fragment": {
-          "type": "boolean"
         },
         "spoof": {
           "type": "string"
@@ -16460,13 +16463,16 @@
               "$ref": "#/$defs/Duration"
             },
             "tls_fragment": {
-              "type": "boolean"
+              "type": "string",
+              "enum": [
+                "",
+                "segment",
+                "disorder",
+                "record"
+              ]
             },
             "tls_fragment_fallback_delay": {
               "$ref": "#/$defs/Duration"
-            },
-            "tls_record_fragment": {
-              "type": "boolean"
             },
             "tls_spoof": {
               "type": "string"
@@ -16518,13 +16524,16 @@
               "$ref": "#/$defs/Duration"
             },
             "tls_fragment": {
-              "type": "boolean"
+              "type": "string",
+              "enum": [
+                "",
+                "segment",
+                "disorder",
+                "record"
+              ]
             },
             "tls_fragment_fallback_delay": {
               "$ref": "#/$defs/Duration"
-            },
-            "tls_record_fragment": {
-              "type": "boolean"
             },
             "tls_spoof": {
               "type": "string"
@@ -16583,13 +16592,16 @@
               "$ref": "#/$defs/Duration"
             },
             "tls_fragment": {
-              "type": "boolean"
+              "type": "string",
+              "enum": [
+                "",
+                "segment",
+                "disorder",
+                "record"
+              ]
             },
             "tls_fragment_fallback_delay": {
               "$ref": "#/$defs/Duration"
-            },
-            "tls_record_fragment": {
-              "type": "boolean"
             },
             "tls_spoof": {
               "type": "string"

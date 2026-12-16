@@ -175,6 +175,15 @@ var OptionLegacyRouteOptionsFallbackDelay = Note{
 	EnvName:           "LEGACY_ROUTE_OPTIONS_FALLBACK_DELAY",
 }
 
+var OptionLegacyTLSFragment = Note{
+	Name:              "legacy-tls-fragment",
+	Description:       "legacy TLS fragmentation configuration",
+	DeprecatedVersion: "1.15.0",
+	ScheduledVersion:  "1.17.0",
+	EnvName:           "LEGACY_TLS_FRAGMENT",
+	MigrationLink:     "https://sing-box.sagernet.org/en/docs/migration/#migrate-tls-fragmentation-options",
+}
+
 var Options = []Note{
 	OptionOutboundDNSRuleItem,
 	OptionMissingDomainResolver,
@@ -189,4 +198,5 @@ var Options = []Note{
 	OptionImplicitDefaultHTTPClient,
 	OptionTunStack,
 	OptionLegacyRouteOptionsFallbackDelay,
+	OptionLegacyTLSFragment,
 }
