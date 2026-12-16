@@ -64,6 +64,11 @@ func systemNeighborHardwareAddresses(interfaceIndex int, addresses []netip.Addr)
 		}
 		hardwareAddresses[destination] = net.HardwareAddr(linkAddress.Addr)
 	}
+	for _, address := range addresses {
+		if address.Is4() && hardwareAddresses[address] == nil {
+			hardwareAddresses[address] = systemGatewayMACAddress(interfaceIndex, address)
+		}
+	}
 	return hardwareAddresses
 }
 
