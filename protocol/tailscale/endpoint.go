@@ -30,6 +30,7 @@ import (
 	"github.com/sagernet/sing-box/protocol/tailscale/tailssh"
 	R "github.com/sagernet/sing-box/route/rule"
 	"github.com/sagernet/sing-box/service/oomkiller"
+	"github.com/sagernet/sing-box/transport/device"
 	"github.com/sagernet/sing-tun"
 	"github.com/sagernet/sing/common"
 	"github.com/sagernet/sing/common/bufio"
@@ -292,12 +293,8 @@ func (t *Endpoint) start(scope *adapter.Scope) error {
 			mtu = uint32(tsTUN.DefaultTUNMTU())
 		}
 		t.systemInterfaceMTU = mtu
-		tunName := t.systemInterfaceName
-		if tunName == "" {
-			tunName = tun.CalculateInterfaceName("tailscale")
-		}
 		tunOptions := tun.Options{
-			Name:                      tunName,
+			Name:                      t.systemInterfaceName,
 			MTU:                       mtu,
 			GSO:                       true,
 			InterfaceScope:            true,
@@ -306,7 +303,7 @@ func (t *Endpoint) start(scope *adapter.Scope) error {
 			Logger:                    t.logger,
 			EXP_ExternalConfiguration: true,
 		}
-		systemTun, err := tun.New(tunOptions)
+		systemTun, err := device.OpenTun(&tunOptions, "tailscale", "")
 		if err != nil {
 			return err
 		}
@@ -321,7 +318,7 @@ func (t *Endpoint) start(scope *adapter.Scope) error {
 		}
 		systemDialer, err := dialer.NewDefault(t.ctx, option.DialerOptions{
 			AbstractDialerOptions: option.AbstractDialerOptions{
-				BindInterface: tunName,
+				BindInterface: tunOptions.Name,
 			},
 		})
 		if err != nil {
