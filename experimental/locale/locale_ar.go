@@ -20,5 +20,8 @@ var localeAR = &Locale{
 	VPNAuthentication:       "تلزم المصادقة",
 	VPNConnected:            "متصل",
 	VPNError:                "خطأ",
+	VPNUsername:             "اسم المستخدم",
+	VPNPassword:             "كلمة السر",
+	VPNResponse:             "الاستجابة",
 	Unknown:                 "غير معروف",
 }

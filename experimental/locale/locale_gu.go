@@ -20,5 +20,8 @@ var localeGU = &Locale{
 	VPNAuthentication:       "પ્રમાણીકરણ આવશ્યક",
 	VPNConnected:            "કનેક્ટ થયેલ",
 	VPNError:                "ભૂલ",
+	VPNUsername:             "વપરાશકર્તાનામ",
+	VPNPassword:             "પાસવર્ડ",
+	VPNResponse:             "પ્રતિસાદ",
 	Unknown:                 "અજ્ઞાત",
 }

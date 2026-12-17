@@ -20,5 +20,8 @@ var localeHR = &Locale{
 	VPNAuthentication:       "Potrebna autentifikacija",
 	VPNConnected:            "Povezano",
 	VPNError:                "Pogreška",
+	VPNUsername:             "Korisničko ime",
+	VPNPassword:             "Lozinka",
+	VPNResponse:             "Odgovor",
 	Unknown:                 "Nepoznato",
 }
