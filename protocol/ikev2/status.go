@@ -1,17 +1,14 @@
 package ikev2
 
 import (
-	"net/netip"
-	"slices"
-
 	"github.com/sagernet/sing-box/adapter"
-	"github.com/sagernet/sing/common"
+	C "github.com/sagernet/sing-box/constant"
 )
 
-var _ adapter.IKEv2Endpoint = (*ClientEndpoint)(nil)
+var _ adapter.VPNEndpoint = (*ClientEndpoint)(nil)
 
-func (c *ClientEndpoint) IKEv2Status() adapter.IKEv2Status {
-	var status adapter.IKEv2Status
+func (c *ClientEndpoint) VPNStatus() adapter.VPNStatus {
+	status := adapter.VPNStatus{ProtocolName: C.VPNIKEv2}
 	clientStatus := c.client.Status()
 	if clientStatus.TerminalError != nil {
 		status.Error = clientStatus.TerminalError.Error()
@@ -19,28 +16,17 @@ func (c *ClientEndpoint) IKEv2Status() adapter.IKEv2Status {
 	if clientStatus.LastError != nil {
 		status.LastError = clientStatus.LastError.Error()
 	}
-	switch {
-	case status.Error != "":
-		status.State = adapter.IKEv2StateError
-	case clientStatus.Ready:
-		status.State = adapter.IKEv2StateConnected
-		status.TunnelInfo = &adapter.IKEv2TunnelInfo{
-			Server:        c.server,
-			Transport:     string(clientStatus.Transport),
-			LocalAddress:  clientStatus.LocalAddress,
-			RemoteAddress: clientStatus.RemoteAddress,
-			IPv4: common.Filter(clientStatus.Configuration.Addresses, func(address netip.Prefix) bool {
-				return address.Addr().Is4()
-			}),
-			IPv6: common.Filter(clientStatus.Configuration.Addresses, func(address netip.Prefix) bool {
-				return address.Addr().Is6()
-			}),
-			DNS:            slices.Clone(clientStatus.Configuration.DNS),
+	if clientStatus.Ready {
+		status.TunnelInfo = &adapter.VPNTunnelInfo{
+			Server:         c.server,
+			Transport:      string(clientStatus.Transport),
+			LocalAddress:   clientStatus.LocalAddress,
+			RemoteAddress:  clientStatus.RemoteAddress,
+			DNS:            clientStatus.Configuration.DNS,
 			MTU:            clientStatus.Configuration.MTU,
 			ConnectedSince: clientStatus.EstablishedAt,
 		}
-	default:
-		status.State = adapter.IKEv2StateConnecting
+		status.TunnelInfo.SetAddresses(clientStatus.Configuration.Addresses)
 	}
 	return status
 }

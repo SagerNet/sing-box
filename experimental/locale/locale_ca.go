@@ -20,5 +20,8 @@ var localeCA = &Locale{
 	VPNAuthentication:       "Cal autenticació",
 	VPNConnected:            "Connectat",
 	VPNError:                "Error",
+	VPNUsername:             "Nom d’usuari",
+	VPNPassword:             "Contrasenya",
+	VPNResponse:             "Resposta",
 	Unknown:                 "Desconegut",
 }

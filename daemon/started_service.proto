@@ -47,12 +47,14 @@ service StartedService {
   rpc ProvideUSBDevices(stream USBProviderMessage) returns (stream USBServerMessage) {}
   rpc SubscribeUSBIPServerStatus(google.protobuf.Empty) returns (stream USBIPServerStatusUpdate) {}
   rpc SubscribeOpenConnectStatus(google.protobuf.Empty) returns (stream OpenConnectStatusUpdate) {}
-  rpc SubmitOpenConnectAuthResponse(OpenConnectAuthResponseSubmission) returns (google.protobuf.Empty) {}
-  rpc CancelOpenConnectAuthChallenge(OpenConnectAuthChallengeCancel) returns (google.protobuf.Empty) {}
+  rpc SubmitOpenConnectAuthResponse(VPNAuthResponseSubmission) returns (google.protobuf.Empty) {}
+  rpc CancelOpenConnectAuthChallenge(VPNAuthChallengeCancel) returns (google.protobuf.Empty) {}
   rpc SubscribeOpenVPNStatus(google.protobuf.Empty) returns (stream OpenVPNStatusUpdate) {}
   rpc SubmitOpenVPNChallengeResponse(OpenVPNChallengeSubmission) returns (google.protobuf.Empty) {}
-  rpc CancelOpenVPNChallenge(OpenVPNChallengeCancel) returns (google.protobuf.Empty) {}
-  rpc SubscribeIKEv2Status(google.protobuf.Empty) returns (stream IKEv2StatusUpdate) {}
+  rpc CancelOpenVPNChallenge(VPNAuthChallengeCancel) returns (google.protobuf.Empty) {}
+  rpc SubscribeVPNStatus(google.protobuf.Empty) returns (stream VPNStatusUpdate) {}
+  rpc SubmitVPNAuthResponse(VPNAuthResponseSubmission) returns (google.protobuf.Empty) {}
+  rpc CancelVPNAuthChallenge(VPNAuthChallengeCancel) returns (google.protobuf.Empty) {}
   rpc SubscribeNotifications(google.protobuf.Empty) returns (stream NotificationEvent) {}
 }
 
@@ -676,27 +678,9 @@ message OpenConnectAuthChallenge {
   string message = 3;
   string error = 4;
   oneof challenge {
-    OpenConnectAuthForm form = 5;
+    VPNAuthForm form = 5;
     OpenConnectBrowserRequest browser = 6;
   }
-}
-
-message OpenConnectAuthForm {
-  repeated OpenConnectAuthFormField fields = 1;
-}
-
-message OpenConnectAuthFormField {
-  string submissionKey = 1;
-  string name = 2;
-  string label = 3;
-  string kind = 4;
-  string value = 5;
-  repeated OpenConnectAuthFormChoice options = 6;
-}
-
-message OpenConnectAuthFormChoice {
-  string value = 1;
-  string label = 2;
 }
 
 message OpenConnectBrowserRequest {
@@ -707,40 +691,6 @@ message OpenConnectBrowserRequest {
   repeated string callbackURLPrefixes = 5;
   repeated string earlyCookieNames = 6;
   string cacheID = 7;
-}
-
-message OpenConnectBrowserCookie {
-  string name = 1;
-  string value = 2;
-}
-
-message OpenConnectBrowserHeader {
-  string name = 1;
-  repeated string values = 2;
-}
-
-message OpenConnectAuthFormResponse {
-  map<string, string> values = 1;
-}
-
-message OpenConnectBrowserResult {
-  string finalURL = 1;
-  repeated OpenConnectBrowserCookie cookies = 2;
-  repeated OpenConnectBrowserHeader headers = 3;
-}
-
-message OpenConnectAuthResponseSubmission {
-  string endpointTag = 1;
-  string challengeID = 2;
-  oneof response {
-    OpenConnectAuthFormResponse form = 3;
-    OpenConnectBrowserResult browser = 4;
-  }
-}
-
-message OpenConnectAuthChallengeCancel {
-  string endpointTag = 1;
-  string challengeID = 2;
 }
 
 message OpenVPNStatusUpdate {
@@ -788,34 +738,127 @@ message OpenVPNChallengeSubmission {
   string secret = 5;
 }
 
-message OpenVPNChallengeCancel {
+message VPNStatusUpdate {
+  repeated VPNEndpointStatus endpoints = 1;
+}
+
+message VPNEndpointStatus {
   string endpointTag = 1;
-  string challengeID = 2;
+  string endpointType = 2;
+  string protocolName = 3;
+  string state = 4;
+  string stateText = 5;
+  string error = 6;
+  string lastError = 7;
+  VPNTunnelInfo tunnelInfo = 8;
+  VPNAuthChallenge authChallenge = 9;
 }
 
-message IKEv2StatusUpdate {
-  repeated IKEv2EndpointStatus endpoints = 1;
-}
-
-message IKEv2EndpointStatus {
-  string endpointTag = 1;
-  string state = 2;
-  string stateText = 3;
-  string error = 4;
-  string lastError = 5;
-  IKEv2TunnelInfo tunnelInfo = 6;
-}
-
-message IKEv2TunnelInfo {
+message VPNTunnelInfo {
   string server = 1;
   string transport = 2;
-  string localAddress = 3;
-  string remoteAddress = 4;
-  repeated string ipv4 = 5;
-  repeated string ipv6 = 6;
-  repeated string dns = 7;
-  uint32 mtu = 8;
-  int64 connectedSince = 9;
+  string network = 3;
+  string flavor = 4;
+  string cipher = 5;
+  string authMethod = 6;
+  string localAddress = 7;
+  string remoteAddress = 8;
+  repeated string ipv4 = 9;
+  repeated string ipv6 = 10;
+  repeated string dns = 11;
+  uint32 mtu = 12;
+  int64 connectedSince = 13;
+}
+
+message VPNAuthChallenge {
+  string id = 1;
+  string banner = 2;
+  string message = 3;
+  string error = 4;
+  oneof challenge {
+    VPNAuthForm form = 5;
+    VPNBrowserRequest browser = 6;
+    string openURL = 7;
+  }
+  int64 deadline = 8;
+  string username = 9;
+}
+
+message VPNAuthForm {
+  repeated VPNAuthFormField fields = 1;
+}
+
+message VPNAuthFormField {
+  string submissionKey = 1;
+  string name = 2;
+  string label = 3;
+  string kind = 4;
+  string value = 5;
+  repeated VPNAuthFormChoice options = 6;
+}
+
+message VPNAuthFormChoice {
+  string value = 1;
+  string label = 2;
+}
+
+message VPNBrowserRequest {
+  string url = 1;
+  string storageID = 2;
+  oneof mode {
+    VPNBrowserCallback callback = 3;
+    VPNBrowserCookies cookies = 4;
+    VPNBrowserHeaders headers = 5;
+  }
+}
+
+message VPNBrowserCallback {
+  repeated string prefixes = 1;
+}
+
+message VPNBrowserCookies {
+  string finalURL = 1;
+  repeated string names = 2;
+  repeated string earlyNames = 3;
+}
+
+message VPNBrowserHeaders {
+  repeated string required = 1;
+  repeated string alternatives = 2;
+}
+
+message VPNBrowserCookie {
+  string name = 1;
+  string value = 2;
+}
+
+message VPNBrowserHeader {
+  string name = 1;
+  repeated string values = 2;
+}
+
+message VPNAuthFormResponse {
+  map<string, string> values = 1;
+}
+
+message VPNBrowserResult {
+  string finalURL = 1;
+  repeated VPNBrowserCookie cookies = 2;
+  repeated VPNBrowserHeader headers = 3;
+}
+
+message VPNAuthResponseSubmission {
+  string endpointTag = 1;
+  string challengeID = 2;
+  oneof response {
+    VPNAuthFormResponse form = 3;
+    VPNBrowserResult browser = 4;
+  }
+}
+
+message VPNAuthChallengeCancel {
+  string endpointTag = 1;
+  string challengeID = 2;
 }
 
 message NotificationEvent {
