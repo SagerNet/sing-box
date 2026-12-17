@@ -2,7 +2,9 @@ package option
 
 import (
 	"context"
+	"net/netip"
 	"reflect"
+	"strings"
 
 	C "github.com/sagernet/sing-box/constant"
 	"github.com/sagernet/sing-box/schema"
@@ -84,8 +86,8 @@ type DialerOptions struct {
 
 type AbstractDialerOptions struct {
 	BindInterface              string                            `json:"bind_interface,omitempty"`
-	Inet4BindAddress           *badoption.Addr                   `json:"inet4_bind_address,omitempty"`
-	Inet6BindAddress           *badoption.Addr                   `json:"inet6_bind_address,omitempty"`
+	Inet4BindAddress           *BindAddress                      `json:"inet4_bind_address,omitempty"`
+	Inet6BindAddress           *BindAddress                      `json:"inet6_bind_address,omitempty"`
 	BindAddressNoPort          bool                              `json:"bind_address_no_port,omitempty"`
 	ProtectPath                string                            `json:"protect_path,omitempty"`
 	RoutingMark                FwMark                            `json:"routing_mark,omitempty"`
@@ -109,6 +111,44 @@ type AbstractDialerOptions struct {
 
 	// Deprecated: migrated to domain resolver
 	DomainStrategy DomainStrategy `json:"domain_strategy,omitempty" schema:"omit"`
+}
+
+type BindAddress struct {
+	Addr   netip.Addr
+	Prefix netip.Prefix
+}
+
+func (a BindAddress) MarshalText() ([]byte, error) {
+	if a.Prefix.IsValid() {
+		return a.Prefix.MarshalText()
+	}
+	return a.Addr.MarshalText()
+}
+
+func (a *BindAddress) UnmarshalText(text []byte) error {
+	value := string(text)
+	if !strings.Contains(value, "/") {
+		addr, err := netip.ParseAddr(value)
+		if err != nil {
+			return err
+		}
+		*a = BindAddress{Addr: addr}
+		return nil
+	}
+	prefix, err := netip.ParsePrefix(value)
+	if err != nil {
+		return err
+	}
+	if prefix.IsSingleIP() {
+		*a = BindAddress{Addr: prefix.Addr()}
+	} else {
+		*a = BindAddress{Prefix: prefix.Masked()}
+	}
+	return nil
+}
+
+func (a BindAddress) DescribeSchema(builder schema.Builder) (*schema.Node, error) {
+	return builder.Describe(reflect.TypeFor[badoption.Prefixable]())
 }
 
 type _DomainResolveOptions struct {
