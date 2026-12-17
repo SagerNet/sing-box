@@ -45,10 +45,10 @@ type masqueEnvironment struct {
 func startMASQUE(t *testing.T, serverVersions []int, clientVersion int, disableVersionFallback bool, mtu uint32, serverRoutes []netip.Prefix, clientRoutes []netip.Prefix) masqueEnvironment {
 	t.Helper()
 	environment := masqueEnvironment{
-		serverProxyPort: reserveOpenVPNTCPPort(t),
-		clientProxyPort: reserveOpenVPNTCPPort(t),
+		serverProxyPort: reserveLoopbackTCPPort(t),
+		clientProxyPort: reserveLoopbackTCPPort(t),
 	}
-	masquePort := reserveOpenVPNEchoPort(t)
+	masquePort := reserveEchoPort(t)
 	environment.serverPort = masquePort
 	_, certPem, keyPem := createSelfSignedCertificate(t, "example.org")
 	users := []option.VPNServerUser{{Username: "sekai", Password: "password"}}
@@ -90,7 +90,7 @@ func startMASQUE(t *testing.T, serverVersions []int, clientVersion int, disableV
 		DisableVersionFallback: disableVersionFallback,
 		AdvertiseRoutes:        clientRoutes,
 	}, environment.clientProxyPort, "127.0.0.1"))
-	waitForOpenVPNClientReady(t, environment.clientProxyPort, reserveOpenVPNEchoPort(t), masqueServerAddress)
+	waitForVPNClientReady(t, environment.clientProxyPort, reserveEchoPort(t), masqueServerAddress)
 	return environment
 }
 
@@ -170,14 +170,14 @@ func TestMASQUESelfToSelf(t *testing.T) {
 	} {
 		t.Run(testCase.name, func(t *testing.T) {
 			environment := startMASQUE(t, nil, testCase.version, true, 0, nil, nil)
-			testSuitOpenVPN(t, environment.clientProxyPort, reserveOpenVPNEchoPort(t), masqueServerAddress)
+			testSuitVPN(t, environment.clientProxyPort, reserveEchoPort(t), masqueServerAddress)
 		})
 	}
 }
 
 func TestMASQUEVersionFallback(t *testing.T) {
 	environment := startMASQUE(t, []int{1, 2}, 0, false, 0, nil, nil)
-	testSuitOpenVPN(t, environment.clientProxyPort, reserveOpenVPNEchoPort(t), masqueServerAddress)
+	testSuitVPN(t, environment.clientProxyPort, reserveEchoPort(t), masqueServerAddress)
 }
 
 func TestMASQUEHTTP2ConnectMode(t *testing.T) {
@@ -218,7 +218,7 @@ func TestMASQUEHTTP2ConnectMode(t *testing.T) {
 				ipHeader := header.IPv4(packet)
 				assert.Equal(t, address.Addr(), ipHeader.SourceAddr())
 				source := netip.AddrPortFrom(ipHeader.SourceAddr(), header.UDP(ipHeader.Payload()).SourcePort())
-				response := newOpenVPNDataPathUDPPacket(destination, source, payload)
+				response := newIPv4UDPPacket(destination, source, payload)
 				assert.NoError(t, http3.WriteCapsule(quicvarint.NewWriter(writer), 0, response))
 				writer.(http.Flusher).Flush()
 				<-request.Context().Done()
@@ -248,7 +248,7 @@ func TestMASQUEHTTP2ConnectMode(t *testing.T) {
 				CapsuleIncludeContextID: common.Ptr(false),
 				Address:                 []netip.Prefix{address},
 				OnDemand:                true,
-			}, reserveOpenVPNTCPPort(t), ""))
+			}, reserveLoopbackTCPPort(t), ""))
 			endpoint, loaded := instance.Endpoint().Get("masque")
 			require.True(t, loaded)
 			ctx, cancel := context.WithTimeout(t.Context(), 5*time.Second)
@@ -264,11 +264,11 @@ func TestMASQUEHTTP2ConnectMode(t *testing.T) {
 
 func TestMASQUEAdvertiseRoutes(t *testing.T) {
 	environment := startMASQUE(t, nil, 0, false, 0, nil, []netip.Prefix{netip.MustParsePrefix("10.9.0.0/24")})
-	readinessPort := reserveOpenVPNEchoPort(t)
-	closeEcho := startOpenVPNReadinessEcho(t, readinessPort)
-	waitForOpenVPNRemoteReady(t, environment.serverProxyPort, masqueSiteAddress, readinessPort, 30*time.Second)
+	readinessPort := reserveEchoPort(t)
+	closeEcho := startReadinessEcho(t, readinessPort)
+	waitForVPNRemoteReady(t, environment.serverProxyPort, masqueSiteAddress, readinessPort, 30*time.Second)
 	closeEcho()
-	testSuitOpenVPN(t, environment.serverProxyPort, reserveOpenVPNEchoPort(t), masqueSiteAddress)
+	testSuitVPN(t, environment.serverProxyPort, reserveEchoPort(t), masqueSiteAddress)
 }
 
 func TestMASQUENoRoute(t *testing.T) {
@@ -288,7 +288,7 @@ func TestMASQUENoRoute(t *testing.T) {
 
 func TestMASQUEPacketTooBig(t *testing.T) {
 	environment := startMASQUE(t, nil, 3, true, 1500, nil, nil)
-	testSuitOpenVPN(t, environment.clientProxyPort, reserveOpenVPNEchoPort(t), masqueServerAddress)
+	testSuitVPN(t, environment.clientProxyPort, reserveEchoPort(t), masqueServerAddress)
 }
 
 func TestMASQUEReconnectBackoff(t *testing.T) {
@@ -314,7 +314,7 @@ func TestMASQUEReconnectBackoff(t *testing.T) {
 			ServerPort: uint16(listener.Addr().(*net.TCPAddr).Port),
 		},
 		Version: 1,
-	}, reserveOpenVPNTCPPort(t), ""))
+	}, reserveLoopbackTCPPort(t), ""))
 	time.Sleep(2500 * time.Millisecond)
 	require.Positive(t, accepted.Load())
 	require.LessOrEqual(t, accepted.Load(), int32(3))
@@ -367,8 +367,8 @@ func TestMASQUEStuckClient(t *testing.T) {
 	case <-time.After(10 * time.Second):
 	}
 
-	echoPort := reserveOpenVPNEchoPort(t)
-	closeEcho := startOpenVPNReadinessEcho(t, echoPort)
+	echoPort := reserveEchoPort(t)
+	closeEcho := startReadinessEcho(t, echoPort)
 	defer closeEcho()
-	require.NoError(t, probeOpenVPNTCPWithTimeout(environment.clientProxyPort, masqueServerAddress, echoPort, 5*time.Second))
+	require.NoError(t, probeVPNTCPWithTimeout(environment.clientProxyPort, masqueServerAddress, echoPort, 5*time.Second))
 }

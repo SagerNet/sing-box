@@ -20,5 +20,8 @@ var localeTE = &Locale{
 	VPNAuthentication:       "ప్రామాణీకరణ అవసరం",
 	VPNConnected:            "కనెక్ట్ చేయబడింది",
 	VPNError:                "ఎర్రర్",
+	VPNUsername:             "యూజర్\u200cనేమ్",
+	VPNPassword:             "పాస్\u200cవర్డ్",
+	VPNResponse:             "ప్రతిస్పందన",
 	Unknown:                 "తెలియదు",
 }

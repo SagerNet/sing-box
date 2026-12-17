@@ -20,5 +20,8 @@ var localeUK = &Locale{
 	VPNAuthentication:       "Потрібна автентифікація",
 	VPNConnected:            "Підключено",
 	VPNError:                "Помилка",
+	VPNUsername:             "Імʼя користувача",
+	VPNPassword:             "Пароль",
+	VPNResponse:             "Відповідь",
 	Unknown:                 "Невідомо",
 }

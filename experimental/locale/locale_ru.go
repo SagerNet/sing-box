@@ -20,5 +20,8 @@ var localeRU = &Locale{
 	VPNAuthentication:       "Требуется аутентификация",
 	VPNConnected:            "Подключено",
 	VPNError:                "Ошибка",
+	VPNUsername:             "Имя пользователя",
+	VPNPassword:             "Пароль",
+	VPNResponse:             "Ответ",
 	Unknown:                 "Неизвестно",
 }

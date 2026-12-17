@@ -20,5 +20,8 @@ var localeSV = &Locale{
 	VPNAuthentication:       "Autentisering krävs",
 	VPNConnected:            "Ansluten",
 	VPNError:                "Fel",
+	VPNUsername:             "Användarnamn",
+	VPNPassword:             "Lösenord",
+	VPNResponse:             "Svar",
 	Unknown:                 "Okänd",
 }

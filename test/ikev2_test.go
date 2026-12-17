@@ -8,7 +8,6 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sagernet/sing-box"
 	"github.com/sagernet/sing-box/adapter"
 	C "github.com/sagernet/sing-box/constant"
 	"github.com/sagernet/sing-box/option"
@@ -36,7 +35,7 @@ var (
 )
 
 func TestIKEv2SelfToSelf(t *testing.T) {
-	certificates := createOpenVPNCertificateBundle(t)
+	certificates := createVPNCertificateBundle(t)
 	for _, testCase := range []struct {
 		name          string
 		ipv6          bool
@@ -197,11 +196,11 @@ func TestIKEv2SelfToSelf(t *testing.T) {
 				serverOptions.NATTraversalPort = serverOptions.ListenPort
 				clientOptions.NATTraversalPort = serverOptions.ListenPort
 			}
-			proxyPort := reserveOpenVPNTCPPort(t)
-			startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Server, &serverOptions, reserveOpenVPNTCPPort(t)))
+			proxyPort := reserveLoopbackTCPPort(t)
+			startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Server, &serverOptions, reserveLoopbackTCPPort(t)))
 			startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Client, &clientOptions, proxyPort))
-			waitForOpenVPNClientReady(t, proxyPort, reserveOpenVPNEchoPort(t), ikev2ServerAddress)
-			testSuitOpenVPN(t, proxyPort, reserveOpenVPNEchoPort(t), ikev2ServerAddress)
+			waitForVPNClientReady(t, proxyPort, reserveEchoPort(t), ikev2ServerAddress)
+			testSuitVPN(t, proxyPort, reserveEchoPort(t), ikev2ServerAddress)
 		})
 	}
 }
@@ -217,11 +216,9 @@ func TestIKEv2Status(t *testing.T) {
 		PreSharedKey: ikev2PreSharedKey,
 	}
 	setIKEv2Transport(t, &serverOptions, &clientOptions, netip.MustParseAddr("127.0.0.1"), "127.0.0.1")
-	startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Server, &serverOptions, reserveOpenVPNTCPPort(t)))
-	clientEndpoint := requireIKEv2Endpoint(t, startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Client, &clientOptions, reserveOpenVPNTCPPort(t))), "ikev2")
-	status := waitForIKEv2Status(t, clientEndpoint, time.Minute, func(status adapter.IKEv2Status) bool {
-		return status.State == adapter.IKEv2StateConnected
-	})
+	startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Server, &serverOptions, reserveLoopbackTCPPort(t)))
+	clientEndpoint := requireVPNEndpoint[adapter.VPNEndpoint](t, startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Client, &clientOptions, reserveLoopbackTCPPort(t))), "ikev2")
+	status := waitForVPNState(t, clientEndpoint, adapter.VPNStateConnected, time.Minute)
 	require.Empty(t, status.Error)
 	require.NotNil(t, status.TunnelInfo)
 	require.Equal(t, "127.0.0.1", status.TunnelInfo.Server)
@@ -236,7 +233,7 @@ func TestIKEv2Status(t *testing.T) {
 
 func TestIKEv2CertificateStore(t *testing.T) {
 	t.Parallel()
-	certificates := createOpenVPNCertificateBundle(t)
+	certificates := createVPNCertificateBundle(t)
 	serverOptions := option.IKEv2ServerEndpointOptions{
 		Users:           ikev2Users,
 		CertificatePath: certificates.serverCertPath,
@@ -247,32 +244,32 @@ func TestIKEv2CertificateStore(t *testing.T) {
 		Password: ikev2Password,
 	}
 	setIKEv2Transport(t, &serverOptions, &clientOptions, netip.MustParseAddr("127.0.0.1"), "127.0.0.1")
-	proxyPort := reserveOpenVPNTCPPort(t)
+	proxyPort := reserveLoopbackTCPPort(t)
 	clientInstanceOptions := ikev2InstanceOptions(C.TypeIKEv2Client, &clientOptions, proxyPort)
 	clientInstanceOptions.Certificate = &option.CertificateOptions{
 		Store:           C.CertificateStoreNone,
 		CertificatePath: []string{certificates.caPath},
 	}
-	startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Server, &serverOptions, reserveOpenVPNTCPPort(t)))
+	startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Server, &serverOptions, reserveLoopbackTCPPort(t)))
 	startInstance(t, clientInstanceOptions)
-	waitForOpenVPNClientReady(t, proxyPort, reserveOpenVPNEchoPort(t), ikev2ServerAddress)
+	waitForVPNClientReady(t, proxyPort, reserveEchoPort(t), ikev2ServerAddress)
 }
 
 func TestIKEv2ServerName(t *testing.T) {
 	t.Run("match", func(t *testing.T) {
 		t.Parallel()
-		proxyPort := reserveOpenVPNTCPPort(t)
+		proxyPort := reserveLoopbackTCPPort(t)
 		startIKEv2ServerName(t, "ikev2.test", proxyPort)
-		waitForOpenVPNClientReady(t, proxyPort, reserveOpenVPNEchoPort(t), ikev2ServerAddress)
+		waitForVPNClientReady(t, proxyPort, reserveEchoPort(t), ikev2ServerAddress)
 	})
 	t.Run("mismatch", func(t *testing.T) {
 		t.Parallel()
-		clientEndpoint := startIKEv2ServerName(t, "other.test", reserveOpenVPNTCPPort(t))
+		clientEndpoint := startIKEv2ServerName(t, "other.test", reserveLoopbackTCPPort(t))
 		requireIKEv2DialError(t, clientEndpoint, ikev2.ErrClientAuthenticationFailed)
 	})
 }
 
-func startIKEv2ServerName(t *testing.T, certificateName string, proxyPort uint16) adapter.IKEv2Endpoint {
+func startIKEv2ServerName(t *testing.T, certificateName string, proxyPort uint16) adapter.VPNEndpoint {
 	t.Helper()
 	caPath, certificatePath, keyPath := createSelfSignedCertificate(t, certificateName)
 	serverOptions := option.IKEv2ServerEndpointOptions{
@@ -296,8 +293,8 @@ func startIKEv2ServerName(t *testing.T, certificateName string, proxyPort uint16
 			Strategy: option.DomainStrategy(C.DomainStrategyPreferIPv6),
 		},
 	}}
-	startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Server, &serverOptions, reserveOpenVPNTCPPort(t)))
-	return requireIKEv2Endpoint(t, startInstance(t, clientInstanceOptions), "ikev2")
+	startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Server, &serverOptions, reserveLoopbackTCPPort(t)))
+	return requireVPNEndpoint[adapter.VPNEndpoint](t, startInstance(t, clientInstanceOptions), "ikev2")
 }
 
 func TestIKEv2RemoteID(t *testing.T) {
@@ -312,12 +309,10 @@ func TestIKEv2RemoteID(t *testing.T) {
 		OnDemand:     true,
 	}
 	setIKEv2Transport(t, &serverOptions, &clientOptions, netip.MustParseAddr("127.0.0.1"), "127.0.0.1")
-	startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Server, &serverOptions, reserveOpenVPNTCPPort(t)))
-	clientEndpoint := requireIKEv2Endpoint(t, startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Client, &clientOptions, reserveOpenVPNTCPPort(t))), "ikev2")
+	startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Server, &serverOptions, reserveLoopbackTCPPort(t)))
+	clientEndpoint := requireVPNEndpoint[adapter.VPNEndpoint](t, startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Client, &clientOptions, reserveLoopbackTCPPort(t))), "ikev2")
 	requireIKEv2DialError(t, clientEndpoint, ikev2.ErrClientAuthenticationFailed)
-	status := waitForIKEv2Status(t, clientEndpoint, 30*time.Second, func(status adapter.IKEv2Status) bool {
-		return status.State == adapter.IKEv2StateError
-	})
+	status := waitForVPNState(t, clientEndpoint, adapter.VPNStateError, 30*time.Second)
 	require.NotEmpty(t, status.Error)
 	require.Nil(t, status.TunnelInfo)
 }
@@ -367,7 +362,7 @@ func TestIKEv2DNS(t *testing.T) {
 			hosts := new(badjson.TypedMap[string, badoption.Listable[netip.Addr]])
 			hosts.Put("host.corp.test", []netip.Addr{netip.MustParseAddr(ikev2ServerAddress)})
 			hosts.Put("other.test", []netip.Addr{netip.MustParseAddr(ikev2ServerAddress)})
-			serverInstanceOptions := ikev2InstanceOptions(C.TypeIKEv2Server, &serverOptions, reserveOpenVPNTCPPort(t))
+			serverInstanceOptions := ikev2InstanceOptions(C.TypeIKEv2Server, &serverOptions, reserveLoopbackTCPPort(t))
 			serverInstanceOptions.DNS = &option.DNSOptions{RawDNSOptions: option.RawDNSOptions{
 				Servers: []option.DNSServerOptions{{Type: C.DNSTypeHosts, Tag: "hosts", Options: &option.HostsDNSServerOptions{Predefined: hosts}}},
 			}}
@@ -378,7 +373,7 @@ func TestIKEv2DNS(t *testing.T) {
 					RuleAction:     option.RuleAction{Action: C.RuleActionTypeHijackDNS},
 				},
 			}}, serverInstanceOptions.Route.Rules...)
-			proxyPort := reserveOpenVPNTCPPort(t)
+			proxyPort := reserveLoopbackTCPPort(t)
 			clientInstanceOptions := ikev2InstanceOptions(C.TypeIKEv2Client, &clientOptions, proxyPort)
 			dnsServerOptions := testCase.dnsOptions
 			dnsServerOptions.Endpoint = clientInstanceOptions.Endpoints[0].Tag
@@ -387,15 +382,15 @@ func TestIKEv2DNS(t *testing.T) {
 			}}
 			startInstance(t, serverInstanceOptions)
 			startInstance(t, clientInstanceOptions)
-			echoPort := reserveOpenVPNEchoPort(t)
-			closeEcho := startOpenVPNReadinessEcho(t, echoPort)
+			echoPort := reserveEchoPort(t)
+			closeEcho := startReadinessEcho(t, echoPort)
 			defer closeEcho()
-			waitForOpenVPNRemoteReady(t, proxyPort, ikev2ServerAddress, echoPort, time.Minute)
+			waitForVPNRemoteReady(t, proxyPort, ikev2ServerAddress, echoPort, time.Minute)
 			for _, domain := range testCase.resolved {
-				require.NoError(t, probeOpenVPNTCP(proxyPort, domain, echoPort), domain)
+				require.NoError(t, probeVPNTCP(proxyPort, domain, echoPort), domain)
 			}
 			for _, domain := range testCase.unresolved {
-				require.Error(t, probeOpenVPNTCP(proxyPort, domain, echoPort), domain)
+				require.Error(t, probeVPNTCP(proxyPort, domain, echoPort), domain)
 			}
 		})
 	}
@@ -411,26 +406,26 @@ func TestIKEv2ServerRestart(t *testing.T) {
 		PreSharedKey: ikev2PreSharedKey,
 	}
 	setIKEv2Transport(t, &serverOptions, &clientOptions, netip.MustParseAddr("127.0.0.1"), "127.0.0.1")
-	proxyPort := reserveOpenVPNTCPPort(t)
-	serverInstance := startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Server, &serverOptions, reserveOpenVPNTCPPort(t)))
+	proxyPort := reserveLoopbackTCPPort(t)
+	serverInstance := startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Server, &serverOptions, reserveLoopbackTCPPort(t)))
 	startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Client, &clientOptions, proxyPort))
-	waitForOpenVPNClientReady(t, proxyPort, reserveOpenVPNEchoPort(t), ikev2ServerAddress)
+	waitForVPNClientReady(t, proxyPort, reserveEchoPort(t), ikev2ServerAddress)
 	require.NoError(t, serverInstance.Close())
 	restartedServerOptions := serverOptions
 	restartedServerOptions.Address = []netip.Prefix{netip.MustParsePrefix("10.8.1.1/24")}
-	startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Server, &restartedServerOptions, reserveOpenVPNTCPPort(t)))
-	echoPort := reserveOpenVPNEchoPort(t)
-	closeEcho := startOpenVPNReadinessEcho(t, echoPort)
+	startInstance(t, ikev2InstanceOptions(C.TypeIKEv2Server, &restartedServerOptions, reserveLoopbackTCPPort(t)))
+	echoPort := reserveEchoPort(t)
+	closeEcho := startReadinessEcho(t, echoPort)
 	defer closeEcho()
-	waitForOpenVPNRemoteReady(t, proxyPort, "10.8.1.1", echoPort, 15*time.Second)
+	waitForVPNRemoteReady(t, proxyPort, "10.8.1.1", echoPort, 15*time.Second)
 }
 
 func setIKEv2Transport(t *testing.T, serverOptions *option.IKEv2ServerEndpointOptions, clientOptions *option.IKEv2ClientEndpointOptions, listenAddress netip.Addr, server string) {
 	t.Helper()
 	serverOptions.Listen = common.Ptr(badoption.Addr(listenAddress))
-	serverOptions.ListenPort = reserveOpenVPNUDPPort(t)
-	serverOptions.NATTraversalPort = reserveOpenVPNUDPPort(t)
-	serverOptions.TCPPort = reserveOpenVPNTCPPort(t)
+	serverOptions.ListenPort = reserveLoopbackUDPPort(t)
+	serverOptions.NATTraversalPort = reserveLoopbackUDPPort(t)
+	serverOptions.TCPPort = reserveLoopbackTCPPort(t)
 	serverOptions.Address = ikev2ServerPrefix
 	clientOptions.Server = server
 	switch ikev2.Transport(clientOptions.Transport) {
@@ -441,32 +436,6 @@ func setIKEv2Transport(t *testing.T, serverOptions *option.IKEv2ServerEndpointOp
 	default:
 		clientOptions.ServerPort = serverOptions.ListenPort
 		clientOptions.NATTraversalPort = serverOptions.NATTraversalPort
-	}
-}
-
-func requireIKEv2Endpoint(t *testing.T, instance *box.Box, tag string) adapter.IKEv2Endpoint {
-	t.Helper()
-	endpoint, loaded := instance.Endpoint().Get(tag)
-	require.True(t, loaded)
-	ikev2Endpoint, supported := endpoint.(adapter.IKEv2Endpoint)
-	require.True(t, supported)
-	return ikev2Endpoint
-}
-
-func waitForIKEv2Status(t *testing.T, endpoint adapter.IKEv2Endpoint, timeout time.Duration, predicate func(status adapter.IKEv2Status) bool) adapter.IKEv2Status {
-	t.Helper()
-	timeoutChannel := time.After(timeout)
-	for {
-		statusUpdated := endpoint.StatusUpdated()
-		status := endpoint.IKEv2Status()
-		if predicate(status) {
-			return status
-		}
-		select {
-		case <-statusUpdated:
-		case <-timeoutChannel:
-			t.Fatalf("timed out waiting for IKEv2 endpoint status, last state %q, error %q, last error %q", status.State, status.Error, status.LastError)
-		}
 	}
 }
 

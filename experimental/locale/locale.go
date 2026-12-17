@@ -5,6 +5,7 @@ import (
 	"strings"
 	"sync/atomic"
 
+	C "github.com/sagernet/sing-box/constant"
 	"github.com/sagernet/sing/common"
 
 	"golang.org/x/text/language"
@@ -46,6 +47,9 @@ type Locale struct {
 	VPNAuthentication       string
 	VPNConnected            string
 	VPNError                string
+	VPNUsername             string
+	VPNPassword             string
+	VPNResponse             string
 	Unknown                 string
 }
 
@@ -69,6 +73,9 @@ var defaultLocale = &Locale{
 	VPNAuthentication:       "Authentication required",
 	VPNConnected:            "Connected",
 	VPNError:                "Error",
+	VPNUsername:             "Username",
+	VPNPassword:             "Password",
+	VPNResponse:             "Response",
 	Unknown:                 "Unknown",
 }
 
@@ -185,5 +192,18 @@ func (l *Locale) VPNStateText(state string) string {
 		return l.VPNError
 	default:
 		return l.Unknown
+	}
+}
+
+func (l *Locale) VPNFieldLabel(name string) string {
+	switch name {
+	case C.VPNFieldUsername:
+		return l.VPNUsername
+	case C.VPNFieldPassword:
+		return l.VPNPassword
+	case C.VPNFieldSecret:
+		return l.VPNResponse
+	default:
+		return name
 	}
 }

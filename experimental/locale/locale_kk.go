@@ -20,5 +20,8 @@ var localeKK = &Locale{
 	VPNAuthentication:       "Аутентификация қажет",
 	VPNConnected:            "Қосылды",
 	VPNError:                "Қате",
+	VPNUsername:             "Пайдаланушы аты",
+	VPNPassword:             "Құпиясөз",
+	VPNResponse:             "Жауап",
 	Unknown:                 "Белгісіз",
 }

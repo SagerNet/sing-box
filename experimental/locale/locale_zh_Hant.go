@@ -20,5 +20,8 @@ var localeZHHant = &Locale{
 	VPNAuthentication:       "需要認證",
 	VPNConnected:            "已連線",
 	VPNError:                "錯誤",
+	VPNUsername:             "使用者名稱",
+	VPNPassword:             "密碼",
+	VPNResponse:             "回應",
 	Unknown:                 "未知",
 }

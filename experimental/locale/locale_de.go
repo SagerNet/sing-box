@@ -20,5 +20,8 @@ var localeDE = &Locale{
 	VPNAuthentication:       "Authentifizierung erforderlich",
 	VPNConnected:            "Verbunden",
 	VPNError:                "Fehler",
+	VPNUsername:             "Benutzername",
+	VPNPassword:             "Passwort",
+	VPNResponse:             "Antwort",
 	Unknown:                 "Unbekannt",
 }

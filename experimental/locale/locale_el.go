@@ -20,5 +20,8 @@ var localeEL = &Locale{
 	VPNAuthentication:       "Απαιτείται έλεγχος ταυτότητας",
 	VPNConnected:            "Συνδεδεμένο",
 	VPNError:                "Σφάλμα",
+	VPNUsername:             "Όνομα χρήστη",
+	VPNPassword:             "Συνθηματικό",
+	VPNResponse:             "Απόκριση",
 	Unknown:                 "Άγνωστο",
 }
