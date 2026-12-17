@@ -76,7 +76,7 @@ type clientState struct {
 	routeSet         *netipx.IPSet
 	preferredDomains map[string]bool
 	configuration    openconnecttransport.Configuration
-	tunnelInfo       adapter.OpenConnectTunnelInfo
+	tunnelInfo       adapter.VPNTunnelInfo
 }
 
 func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextLogger, tag string, options option.OpenConnectEndpointOptions) (adapter.Endpoint, error) {
@@ -378,15 +378,6 @@ func (e *Endpoint) handleTunnelConfiguration(event openconnect.TunnelConfigurati
 		e.deviceStarted = true
 	}
 	preferredDomains := buildPreferredDomains(configuration)
-	var ipv4Addresses []netip.Prefix
-	var ipv6Addresses []netip.Prefix
-	for _, address := range configuration.Addresses {
-		if address.Addr().Is4() {
-			ipv4Addresses = append(ipv4Addresses, address)
-		} else if address.Addr().Is6() {
-			ipv6Addresses = append(ipv6Addresses, address)
-		}
-	}
 	e.updateState(func(state *clientState) {
 		connectedSince := state.tunnelInfo.ConnectedSince
 		if event.Reason == openconnect.TunnelConfigurationEventInitial ||
@@ -399,16 +390,15 @@ func (e *Endpoint) handleTunnelConfiguration(event openconnect.TunnelConfigurati
 		state.routeSet = routeSet
 		state.preferredDomains = preferredDomains
 		state.configuration = configuration
-		state.tunnelInfo = adapter.OpenConnectTunnelInfo{
+		state.tunnelInfo = adapter.VPNTunnelInfo{
 			Server:         e.server,
 			Flavor:         e.flavor,
 			Transport:      state.tunnelInfo.Transport,
-			IPv4:           ipv4Addresses,
-			IPv6:           ipv6Addresses,
 			DNS:            configuration.DNS,
 			MTU:            configuration.MTU,
 			ConnectedSince: connectedSince,
 		}
+		state.tunnelInfo.SetAddresses(configuration.Addresses)
 	})
 	e.dnsTransportAccess.Lock()
 	dnsTransport := e.dnsTransport

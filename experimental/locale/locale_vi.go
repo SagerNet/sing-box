@@ -20,5 +20,8 @@ var localeVI = &Locale{
 	VPNAuthentication:       "Cần xác thực",
 	VPNConnected:            "Đã kết nối",
 	VPNError:                "Lỗi",
+	VPNUsername:             "Tên người dùng",
+	VPNPassword:             "Mật khẩu",
+	VPNResponse:             "Phản hồi",
 	Unknown:                 "Không xác định",
 }

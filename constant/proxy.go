@@ -108,15 +108,15 @@ func ProxyDisplayName(proxyType string) string {
 	case TypeAnyTLS:
 		return "AnyTLS"
 	case TypeIKEv2Client:
-		return "IKEv2 Client"
+		return VPNIKEv2 + " Client"
 	case TypeIKEv2Server:
-		return "IKEv2 Server"
+		return VPNIKEv2 + " Server"
 	case TypeOpenConnect:
-		return "OpenConnect"
+		return VPNOpenConnect
 	case TypeOpenVPNClient:
-		return "OpenVPN Client"
+		return VPNOpenVPN + " Client"
 	case TypeOpenVPNServer:
-		return "OpenVPN Server"
+		return VPNOpenVPN + " Server"
 	case TypeMASQUEClient:
 		return "MASQUE Client"
 	case TypeMASQUEServer:

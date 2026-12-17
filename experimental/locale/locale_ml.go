@@ -20,5 +20,8 @@ var localeML = &Locale{
 	VPNAuthentication:       "പ്രാമാണീകരണം ആവശ്യമാണ്",
 	VPNConnected:            "കണക്റ്റ് ചെയ്തു",
 	VPNError:                "പിശക്",
+	VPNUsername:             "ഉപയോക്തൃനാമം",
+	VPNPassword:             "പാസ്\u200cവേഡ്",
+	VPNResponse:             "പ്രതികരണം",
 	Unknown:                 "അജ്ഞാതം",
 }

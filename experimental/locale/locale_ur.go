@@ -20,5 +20,8 @@ var localeUR = &Locale{
 	VPNAuthentication:       "تصدیق درکار ہے",
 	VPNConnected:            "منسلک",
 	VPNError:                "خرابی",
+	VPNUsername:             "صارف نام",
+	VPNPassword:             "پاس ورڈ",
+	VPNResponse:             "جواب",
 	Unknown:                 "نامعلوم",
 }
