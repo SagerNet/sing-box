@@ -20,5 +20,8 @@ var localeTA = &Locale{
 	VPNAuthentication:       "அங்கீகாரம் தேவை",
 	VPNConnected:            "இணைக்கப்பட்டது",
 	VPNError:                "பிழை",
+	VPNUsername:             "பயனர்பெயர்",
+	VPNPassword:             "கடவுச்சொல்",
+	VPNResponse:             "பதில்",
 	Unknown:                 "தெரியவில்லை",
 }

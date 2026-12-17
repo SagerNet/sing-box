@@ -5,15 +5,9 @@ import (
 	"bytes"
 	"context"
 	"crypto/rand"
-	"crypto/rsa"
-	"crypto/sha1"
 	"crypto/sha256"
-	"crypto/x509"
-	"crypto/x509/pkix"
-	"encoding/asn1"
 	"encoding/hex"
 	"encoding/pem"
-	"io"
 	"net"
 	"net/netip"
 	"os"
@@ -26,20 +20,15 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sagernet/sing-box"
 	"github.com/sagernet/sing-box/adapter"
 	C "github.com/sagernet/sing-box/constant"
 	"github.com/sagernet/sing-box/option"
 	ovpn "github.com/sagernet/sing-openvpn"
 	"github.com/sagernet/sing-tun"
-	"github.com/sagernet/sing-tun/gtcpip/header"
 	"github.com/sagernet/sing/common"
-	"github.com/sagernet/sing/common/bufio"
 	E "github.com/sagernet/sing/common/exceptions"
 	"github.com/sagernet/sing/common/json/badoption"
-	M "github.com/sagernet/sing/common/metadata"
 	N "github.com/sagernet/sing/common/network"
-	"github.com/sagernet/sing/protocol/socks"
 
 	typesapi "github.com/docker/docker/api/types"
 	containerapi "github.com/docker/docker/api/types/container"
@@ -56,9 +45,6 @@ const (
 	openVPNTLSPassword             = "test-password"
 	openVPNStaticChallengeText     = "Enter OTP"
 	openVPNStaticChallengeResponse = "31337"
-	openVPNLargeDataTimeout        = 3 * time.Minute
-	openVPNLargeTCPPackets         = 1
-	openVPNLargeTCPSize            = 2048
 
 	openVPNDockerImage          = "sing-box-openvpn-2.6.14-options:test"
 	openVPNDockerPackageVersion = "2.6.14-0+deb12u2"
@@ -70,16 +56,8 @@ var (
 	openVPNDockerImageErr  error
 )
 
-type openVPNCertificateBundle struct {
-	caPath         string
-	serverCertPath string
-	serverKeyPath  string
-	clientCertPath string
-	clientKeyPath  string
-}
-
 type openVPNDockerServerEnvironment struct {
-	certificates openVPNCertificateBundle
+	certificates vpnCertificateBundle
 	workspace    string
 	openVPNPort  uint16
 	echoPort     uint16
@@ -205,13 +183,10 @@ func TestOpenVPNStaticKeyClientDataPath(t *testing.T) {
 		MSSFixDisabled:      true,
 		PingRestartDisabled: true,
 	}
-	proxyPort := reserveOpenVPNTCPPort(t)
+	proxyPort := reserveLoopbackTCPPort(t)
 	clientInstance := startInstance(t, openVPNClientInstanceOptions(clientOptions, proxyPort))
-	clientEndpoint := requireOpenVPNEndpoint(t, clientInstance, "openvpn-client")
-	connectedStatus := waitForOpenVPNStatus(t, clientEndpoint, 30*time.Second, func(status adapter.OpenVPNStatus) bool {
-		require.NotEqual(t, adapter.OpenVPNStateError, status.State, status.Error)
-		return status.State == adapter.OpenVPNStateConnected
-	})
+	clientEndpoint := requireVPNEndpoint[adapter.VPNEndpoint](t, clientInstance, "openvpn-client")
+	connectedStatus := waitForVPNState(t, clientEndpoint, adapter.VPNStateConnected, 30*time.Second)
 	require.Equal(t, []netip.Prefix{netip.MustParsePrefix(clientTunnelAddress + "/30")}, connectedStatus.TunnelInfo.IPv4)
 
 	port, supported := clientEndpoint.(tun.Port)
@@ -221,7 +196,7 @@ func TestOpenVPNStaticKeyClientDataPath(t *testing.T) {
 	require.NoError(t, err)
 	t.Cleanup(func() { _ = port.DetachReturn(returnPath) })
 
-	outboundPacket := newOpenVPNDataPathUDPPacket(
+	outboundPacket := newIPv4UDPPacket(
 		netip.MustParseAddrPort(clientTunnelAddress+":12000"),
 		netip.MustParseAddrPort(peerTunnelAddress+":13000"),
 		[]byte("sing-box static-key outbound"),
@@ -234,7 +209,7 @@ func TestOpenVPNStaticKeyClientDataPath(t *testing.T) {
 	require.NoError(t, err)
 	require.Equal(t, outboundPacket, peerPacket)
 
-	inboundPacket := newOpenVPNDataPathUDPPacket(
+	inboundPacket := newIPv4UDPPacket(
 		netip.MustParseAddrPort(peerTunnelAddress+":13000"),
 		netip.MustParseAddrPort(clientTunnelAddress+":12000"),
 		[]byte("sing-box static-key inbound"),
@@ -267,12 +242,12 @@ func runOpenVPNStaticKeySelfToSelf(t *testing.T, protocol string) {
 	var clientOpenVPNPort uint16
 	var serverRemote string
 	if protocol == N.NetworkUDP {
-		clientOpenVPNPort = reserveOpenVPNUDPPort(t)
+		clientOpenVPNPort = reserveLoopbackUDPPort(t)
 		serverRemote = "127.0.0.1"
 	}
-	proxyPort := reserveOpenVPNTCPPort(t)
-	echoPort := reserveOpenVPNEchoPort(t)
-	readinessPort := reserveOpenVPNEchoPort(t)
+	proxyPort := reserveLoopbackTCPPort(t)
+	echoPort := reserveEchoPort(t)
+	readinessPort := reserveEchoPort(t)
 	staticKeyPath := writeOpenVPNStaticKeyFile(t, createOpenVPNStaticKey(t))
 	serverOptions := option.OpenVPNServerEndpointOptions{
 		ListenOptions: option.ListenOptions{
@@ -314,8 +289,8 @@ func runOpenVPNStaticKeySelfToSelf(t *testing.T, protocol string) {
 
 	startInstance(t, openVPNServerInstanceOptions(serverOptions))
 	startInstance(t, openVPNClientInstanceOptions(clientOptions, proxyPort))
-	waitForOpenVPNClientReady(t, proxyPort, readinessPort, serverTunnelAddress)
-	testSuitOpenVPN(t, proxyPort, echoPort, serverTunnelAddress)
+	waitForVPNClientReady(t, proxyPort, readinessPort, serverTunnelAddress)
+	testSuitVPN(t, proxyPort, echoPort, serverTunnelAddress)
 }
 
 func TestOpenVPNDockerInterop(t *testing.T) {
@@ -331,13 +306,13 @@ func runOpenVPNSelfToSelf(t *testing.T, testCase openVPNSelfCase) {
 	t.Helper()
 	const serverAddress = "10.8.0.1"
 	serverPrefix := netip.MustParsePrefix(serverAddress + "/24")
-	proxyPort := reserveOpenVPNTCPPort(t)
+	proxyPort := reserveLoopbackTCPPort(t)
 	openVPNPort := reserveOpenVPNProtocolPort(t, testCase.protocol)
-	echoPort := reserveOpenVPNEchoPort(t)
-	readinessPort := reserveOpenVPNEchoPort(t)
-	certificates := createOpenVPNCertificateBundle(t)
+	echoPort := reserveEchoPort(t)
+	readinessPort := reserveEchoPort(t)
+	certificates := createVPNCertificateBundle(t)
 	if testCase.omitServerKeyUsage {
-		certificates = createOpenVPNCertificateBundleWithServerKeyUsage(t, 0)
+		certificates = createVPNCertificateBundleWithServerKeyUsage(t, 0)
 	}
 	serverOptions := option.OpenVPNServerEndpointOptions{
 		ListenOptions: option.ListenOptions{
@@ -382,14 +357,14 @@ func runOpenVPNSelfToSelf(t *testing.T, testCase openVPNSelfCase) {
 
 	startInstance(t, openVPNServerInstanceOptions(serverOptions))
 	startInstance(t, openVPNClientInstanceOptions(clientOptions, proxyPort))
-	waitForOpenVPNClientReady(t, proxyPort, readinessPort, serverAddress)
-	testSuitOpenVPN(t, proxyPort, echoPort, serverAddress)
+	waitForVPNClientReady(t, proxyPort, readinessPort, serverAddress)
+	testSuitVPN(t, proxyPort, echoPort, serverAddress)
 }
 
 func testOpenVPNDockerOfficialServerToSingBoxClient(t *testing.T) {
 	t.Helper()
 	environment := startOpenVPNDockerOfficialServer(t, "official-server")
-	proxyPort := reserveOpenVPNTCPPort(t)
+	proxyPort := reserveLoopbackTCPPort(t)
 
 	clientOptions := newOpenVPNTLSClientOptions(
 		N.NetworkUDP,
@@ -401,14 +376,14 @@ func testOpenVPNDockerOfficialServerToSingBoxClient(t *testing.T) {
 	clientOptions.Username = openVPNTLSUsername
 	clientOptions.Password = openVPNTLSPassword
 	startInstance(t, openVPNClientInstanceOptions(clientOptions, proxyPort))
-	waitForOpenVPNRemoteReady(t, proxyPort, "10.8.0.1", environment.echoPort, 30*time.Second)
+	waitForVPNRemoteReady(t, proxyPort, "10.8.0.1", environment.echoPort, 30*time.Second)
 	testRemoteEchoThroughSocks(t, proxyPort, "10.8.0.1", environment.echoPort)
 }
 
 func TestOpenVPNDockerMultiRemoteFailover(t *testing.T) {
 	environment := startOpenVPNDockerOfficialServer(t, "multi-remote-server")
-	deadPort := reserveOpenVPNTCPPort(t)
-	proxyPort := reserveOpenVPNTCPPort(t)
+	deadPort := reserveLoopbackTCPPort(t)
+	proxyPort := reserveLoopbackTCPPort(t)
 	clientOptions := newOpenVPNTLSClientOptions(
 		N.NetworkUDP,
 		environment.openVPNPort,
@@ -437,17 +412,17 @@ func TestOpenVPNDockerMultiRemoteFailover(t *testing.T) {
 	clientOptions.Username = openVPNTLSUsername
 	clientOptions.Password = openVPNTLSPassword
 	startInstance(t, openVPNClientInstanceOptions(clientOptions, proxyPort))
-	waitForOpenVPNRemoteReady(t, proxyPort, "10.8.0.1", environment.echoPort, 30*time.Second)
+	waitForVPNRemoteReady(t, proxyPort, "10.8.0.1", environment.echoPort, 30*time.Second)
 	testRemoteEchoThroughSocks(t, proxyPort, "10.8.0.1", environment.echoPort)
 }
 
 func TestOpenVPNDockerMSSFix(t *testing.T) {
 	dockerClient := requireOpenVPNDockerEnvironment(t)
-	certificates := createOpenVPNCertificateBundle(t)
+	certificates := createVPNCertificateBundle(t)
 	workspace := newOpenVPNDockerWorkspace(t, certificates)
-	openVPNPort := reserveOpenVPNUDPPort(t)
-	proxyPort := reserveOpenVPNTCPPort(t)
-	echoPort := reserveOpenVPNEchoPort(t)
+	openVPNPort := reserveLoopbackUDPPort(t)
+	proxyPort := reserveLoopbackTCPPort(t)
+	echoPort := reserveEchoPort(t)
 	writeOpenVPNDockerServerConfig(t, workspace, openVPNPort, "/config/check_userpass.sh", "mssfix 1200")
 	writeOpenVPNDockerEchoServer(t, workspace, "10.8.0.1", echoPort)
 	serverCommand := strings.Join([]string{
@@ -478,7 +453,7 @@ func TestOpenVPNDockerMSSFix(t *testing.T) {
 	clientOptions.Password = openVPNTLSPassword
 	clientOptions.MSSFix = 1200
 	startInstance(t, openVPNClientInstanceOptions(clientOptions, proxyPort))
-	waitForOpenVPNRemoteReady(t, proxyPort, "10.8.0.1", echoPort, 30*time.Second)
+	waitForVPNRemoteReady(t, proxyPort, "10.8.0.1", echoPort, 30*time.Second)
 	testRemoteEchoThroughSocks(t, proxyPort, "10.8.0.1", echoPort)
 	waitForOpenVPNDockerFile(t, serverContainer, filepath.Join(workspace, "mss.log"), "mss 1136", 30*time.Second)
 }
@@ -489,7 +464,7 @@ func TestOpenVPNDockerCompressionNegotiation(t *testing.T) {
 		"compress stub",
 		"push \"compress stub\"",
 	)
-	proxyPort := reserveOpenVPNTCPPort(t)
+	proxyPort := reserveLoopbackTCPPort(t)
 	clientOptions := newOpenVPNTLSClientOptions(
 		N.NetworkUDP,
 		environment.openVPNPort,
@@ -502,7 +477,7 @@ func TestOpenVPNDockerCompressionNegotiation(t *testing.T) {
 	clientOptions.Compression = "stub"
 	clientOptions.AllowCompression = "asym"
 	startInstance(t, openVPNClientInstanceOptions(clientOptions, proxyPort))
-	waitForOpenVPNRemoteReady(t, proxyPort, "10.8.0.1", environment.echoPort, 30*time.Second)
+	waitForVPNRemoteReady(t, proxyPort, "10.8.0.1", environment.echoPort, 30*time.Second)
 	testRemoteEchoThroughSocks(t, proxyPort, "10.8.0.1", environment.echoPort)
 	waitForOpenVPNDockerFile(t, environment.container, filepath.Join(environment.workspace, "openvpn.log"), "IV_LZO=1", 30*time.Second)
 }
@@ -516,7 +491,7 @@ func TestOpenVPNDockerPeerFingerprint(t *testing.T) {
 	}
 
 	t.Run("matching", func(matchingTest *testing.T) {
-		matchingProxyPort := reserveOpenVPNTCPPort(matchingTest)
+		matchingProxyPort := reserveLoopbackTCPPort(matchingTest)
 		matchingClientOptions := newOpenVPNTLSClientOptions(
 			N.NetworkUDP,
 			environment.openVPNPort,
@@ -528,12 +503,12 @@ func TestOpenVPNDockerPeerFingerprint(t *testing.T) {
 		matchingClientOptions.Password = openVPNTLSPassword
 		matchingClientOptions.TLS.PeerFingerprint = []string{fingerprint}
 		startInstance(matchingTest, openVPNClientInstanceOptions(matchingClientOptions, matchingProxyPort))
-		waitForOpenVPNRemoteReady(matchingTest, matchingProxyPort, "10.8.0.1", environment.echoPort, 30*time.Second)
+		waitForVPNRemoteReady(matchingTest, matchingProxyPort, "10.8.0.1", environment.echoPort, 30*time.Second)
 		testRemoteEchoThroughSocks(matchingTest, matchingProxyPort, "10.8.0.1", environment.echoPort)
 	})
 
 	t.Run("mismatch", func(mismatchTest *testing.T) {
-		mismatchProxyPort := reserveOpenVPNTCPPort(mismatchTest)
+		mismatchProxyPort := reserveLoopbackTCPPort(mismatchTest)
 		mismatchClientOptions := newOpenVPNTLSClientOptions(
 			N.NetworkUDP,
 			environment.openVPNPort,
@@ -545,10 +520,8 @@ func TestOpenVPNDockerPeerFingerprint(t *testing.T) {
 		mismatchClientOptions.Password = openVPNTLSPassword
 		mismatchClientOptions.TLS.PeerFingerprint = []string{wrongFingerprint}
 		mismatchInstance := startInstance(mismatchTest, openVPNClientInstanceOptions(mismatchClientOptions, mismatchProxyPort))
-		mismatchEndpoint := requireOpenVPNEndpoint(mismatchTest, mismatchInstance, "openvpn-client")
-		mismatchStatus := waitForOpenVPNStatus(mismatchTest, mismatchEndpoint, 30*time.Second, func(status adapter.OpenVPNStatus) bool {
-			return status.State == adapter.OpenVPNStateError
-		})
+		mismatchEndpoint := requireVPNEndpoint[adapter.VPNEndpoint](mismatchTest, mismatchInstance, "openvpn-client")
+		mismatchStatus := waitForVPNState(mismatchTest, mismatchEndpoint, adapter.VPNStateError, 30*time.Second)
 		require.Contains(mismatchTest, mismatchStatus.Error, "peer fingerprint mismatch")
 	})
 }
@@ -558,7 +531,7 @@ func TestOpenVPNDockerClientRoutes(t *testing.T) {
 	localRoute := netip.MustParsePrefix("192.0.2.0/24")
 
 	t.Run("routes", func(routesTest *testing.T) {
-		routesProxyPort := reserveOpenVPNTCPPort(routesTest)
+		routesProxyPort := reserveLoopbackTCPPort(routesTest)
 		routesClientOptions := newOpenVPNTLSClientOptions(
 			N.NetworkUDP,
 			environment.openVPNPort,
@@ -570,7 +543,7 @@ func TestOpenVPNDockerClientRoutes(t *testing.T) {
 		routesClientOptions.Password = openVPNTLSPassword
 		routesClientOptions.Routes = []netip.Prefix{localRoute}
 		routesInstance := startInstance(routesTest, openVPNClientInstanceOptions(routesClientOptions, routesProxyPort))
-		waitForOpenVPNRemoteReady(routesTest, routesProxyPort, "10.8.0.1", environment.echoPort, 30*time.Second)
+		waitForVPNRemoteReady(routesTest, routesProxyPort, "10.8.0.1", environment.echoPort, 30*time.Second)
 		routesEndpoint, loaded := routesInstance.Endpoint().Get("openvpn-client")
 		require.True(routesTest, loaded)
 		preferredRoutes, supported := routesEndpoint.(adapter.OutboundWithPreferredRoutes)
@@ -580,7 +553,7 @@ func TestOpenVPNDockerClientRoutes(t *testing.T) {
 	})
 
 	t.Run("redirect_gateway", func(redirectTest *testing.T) {
-		redirectProxyPort := reserveOpenVPNTCPPort(redirectTest)
+		redirectProxyPort := reserveLoopbackTCPPort(redirectTest)
 		redirectClientOptions := newOpenVPNTLSClientOptions(
 			N.NetworkUDP,
 			environment.openVPNPort,
@@ -594,7 +567,7 @@ func TestOpenVPNDockerClientRoutes(t *testing.T) {
 		redirectClientOptions.RedirectGateway = true
 		redirectClientOptions.RedirectGatewayFlags = []string{"def1"}
 		redirectInstance := startInstance(redirectTest, openVPNClientInstanceOptions(redirectClientOptions, redirectProxyPort))
-		waitForOpenVPNRemoteReady(redirectTest, redirectProxyPort, "10.8.0.1", environment.echoPort, 30*time.Second)
+		waitForVPNRemoteReady(redirectTest, redirectProxyPort, "10.8.0.1", environment.echoPort, 30*time.Second)
 		redirectEndpoint, loaded := redirectInstance.Endpoint().Get("openvpn-client")
 		require.True(redirectTest, loaded)
 		preferredRoutes, supported := redirectEndpoint.(adapter.OutboundWithPreferredRoutes)
@@ -608,10 +581,10 @@ func TestOpenVPNDockerClientRoutes(t *testing.T) {
 func startOpenVPNDockerOfficialServer(t *testing.T, nameSuffix string, serverDirectives ...string) openVPNDockerServerEnvironment {
 	t.Helper()
 	dockerClient := requireOpenVPNDockerEnvironment(t)
-	certificates := createOpenVPNCertificateBundle(t)
+	certificates := createVPNCertificateBundle(t)
 	workspace := newOpenVPNDockerWorkspace(t, certificates)
-	openVPNPort := reserveOpenVPNUDPPort(t)
-	echoPort := reserveOpenVPNEchoPort(t)
+	openVPNPort := reserveLoopbackUDPPort(t)
+	echoPort := reserveEchoPort(t)
 	writeOpenVPNDockerServerConfig(t, workspace, openVPNPort, "/config/check_userpass.sh", serverDirectives...)
 	writeOpenVPNDockerEchoServer(t, workspace, "10.8.0.1", echoPort)
 	serverContainer := startOpenVPNDockerContainer(t, dockerClient, nameSuffix, workspace, "python3 /config/echo_server.py & exec openvpn --config /config/server.conf")
@@ -629,11 +602,11 @@ func startOpenVPNDockerOfficialServer(t *testing.T, nameSuffix string, serverDir
 
 func TestOpenVPNInteractiveAuth(t *testing.T) {
 	dockerClient := requireOpenVPNDockerEnvironment(t)
-	certificates := createOpenVPNCertificateBundle(t)
+	certificates := createVPNCertificateBundle(t)
 	workspace := newOpenVPNDockerWorkspace(t, certificates)
-	openVPNPort := reserveOpenVPNUDPPort(t)
-	proxyPort := reserveOpenVPNTCPPort(t)
-	echoPort := reserveOpenVPNEchoPort(t)
+	openVPNPort := reserveLoopbackUDPPort(t)
+	proxyPort := reserveLoopbackTCPPort(t)
+	echoPort := reserveEchoPort(t)
 
 	writeOpenVPNDockerStaticChallengeScript(t, workspace)
 	writeOpenVPNDockerServerConfig(t, workspace, openVPNPort, "/config/check_scrv1.sh")
@@ -653,33 +626,35 @@ func TestOpenVPNInteractiveAuth(t *testing.T) {
 	clientOptions.StaticChallenge = openVPNStaticChallengeText
 	clientOptions.StaticChallengeEcho = true
 	clientInstance := startInstance(t, openVPNClientInstanceOptions(clientOptions, proxyPort))
-	clientEndpoint := requireOpenVPNEndpoint(t, clientInstance, "openvpn-client")
+	clientEndpoint := requireVPNEndpoint[adapter.VPNAuthEndpoint](t, clientInstance, "openvpn-client")
 
-	challengeStatus := waitForOpenVPNStatus(t, clientEndpoint, 30*time.Second, func(status adapter.OpenVPNStatus) bool {
-		require.NotEqual(t, adapter.OpenVPNStateConnected, status.State)
-		require.NotEqual(t, adapter.OpenVPNStateError, status.State, status.Error)
-		return status.State == adapter.OpenVPNStateAuthPending
-	})
-	challenge := challengeStatus.Challenge
+	challengeStatus := waitForVPNState(t, clientEndpoint, adapter.VPNStateAuthPending, 30*time.Second)
+	challenge := challengeStatus.AuthChallenge
 	require.NotNil(t, challenge)
 	require.NotEmpty(t, challenge.ID)
-	require.Equal(t, "credentials", challenge.Kind)
-	require.Equal(t, openVPNStaticChallengeText, challenge.SecretMessage)
-	require.True(t, challenge.Echo)
-	require.Empty(t, challenge.PreviousError)
+	require.Empty(t, challenge.Error)
+	require.NotNil(t, challenge.Form)
+	fields := challenge.Form.Fields
+	require.Len(t, fields, 3)
+	require.Equal(t, "username", fields[0].Name)
+	require.Equal(t, "text", fields[0].Kind)
+	require.Equal(t, "password", fields[1].Name)
+	require.Equal(t, "password", fields[1].Kind)
+	require.Equal(t, "secret", fields[2].Name)
+	require.Equal(t, openVPNStaticChallengeText, fields[2].Label)
+	require.Equal(t, "text", fields[2].Kind)
 
-	err := clientEndpoint.CompleteChallenge(challenge.ID, adapter.OpenVPNChallengeResponse{
-		Username: openVPNTLSUsername,
-		Password: openVPNTLSPassword,
-		Secret:   openVPNStaticChallengeResponse,
+	err := clientEndpoint.CompleteAuthChallenge(challenge.ID, adapter.VPNAuthResponse{
+		Form: &adapter.VPNAuthFormResponse{Values: map[string]string{
+			fields[0].SubmissionKey: openVPNTLSUsername,
+			fields[1].SubmissionKey: openVPNTLSPassword,
+			fields[2].SubmissionKey: openVPNStaticChallengeResponse,
+		}},
 	})
 	require.NoError(t, err)
 
-	waitForOpenVPNStatus(t, clientEndpoint, time.Minute, func(status adapter.OpenVPNStatus) bool {
-		require.NotEqual(t, adapter.OpenVPNStateError, status.State, status.Error)
-		return status.State == adapter.OpenVPNStateConnected
-	})
-	waitForOpenVPNRemoteReady(t, proxyPort, "10.8.0.1", echoPort, 30*time.Second)
+	waitForVPNState(t, clientEndpoint, adapter.VPNStateConnected, time.Minute)
+	waitForVPNRemoteReady(t, proxyPort, "10.8.0.1", echoPort, 30*time.Second)
 	testRemoteEchoThroughSocks(t, proxyPort, "10.8.0.1", echoPort)
 }
 
@@ -707,40 +682,14 @@ func writeOpenVPNDockerStaticChallengeScript(t *testing.T, workspace string) {
 	require.NoError(t, err)
 }
 
-func requireOpenVPNEndpoint(t *testing.T, instance *box.Box, tag string) adapter.OpenVPNEndpoint {
-	t.Helper()
-	endpoint, loaded := instance.Endpoint().Get(tag)
-	require.True(t, loaded)
-	openVPNEndpoint, supported := endpoint.(adapter.OpenVPNEndpoint)
-	require.True(t, supported)
-	return openVPNEndpoint
-}
-
-func waitForOpenVPNStatus(t *testing.T, endpoint adapter.OpenVPNEndpoint, timeout time.Duration, predicate func(status adapter.OpenVPNStatus) bool) adapter.OpenVPNStatus {
-	t.Helper()
-	timeoutChannel := time.After(timeout)
-	for {
-		statusUpdated := endpoint.StatusUpdated()
-		status := endpoint.OpenVPNStatus()
-		if predicate(status) {
-			return status
-		}
-		select {
-		case <-statusUpdated:
-		case <-timeoutChannel:
-			t.Fatalf("timed out waiting for OpenVPN endpoint status, last state %q, error %q", status.State, status.Error)
-		}
-	}
-}
-
 func TestOpenVPNClientReconnectSelfToSelf(t *testing.T) {
 	const serverAddress = "10.8.0.1"
 	serverPrefix := netip.MustParsePrefix(serverAddress + "/24")
-	proxyPort := reserveOpenVPNTCPPort(t)
-	openVPNPort := reserveOpenVPNUDPPort(t)
-	echoPort := reserveOpenVPNEchoPort(t)
-	readinessPort := reserveOpenVPNEchoPort(t)
-	certificates := createOpenVPNCertificateBundle(t)
+	proxyPort := reserveLoopbackTCPPort(t)
+	openVPNPort := reserveLoopbackUDPPort(t)
+	echoPort := reserveEchoPort(t)
+	readinessPort := reserveEchoPort(t)
+	certificates := createVPNCertificateBundle(t)
 	serverOptions := option.OpenVPNServerEndpointOptions{
 		ListenOptions: option.ListenOptions{
 			Listen:     common.Ptr(badoption.Addr(netip.MustParseAddr("127.0.0.1"))),
@@ -771,23 +720,23 @@ func TestOpenVPNClientReconnectSelfToSelf(t *testing.T) {
 	clientOptions.Password = openVPNTLSPassword
 	serverInstance := startInstance(t, openVPNServerInstanceOptions(serverOptions))
 	startInstance(t, openVPNClientInstanceOptions(clientOptions, proxyPort))
-	waitForOpenVPNClientReady(t, proxyPort, readinessPort, serverAddress)
+	waitForVPNClientReady(t, proxyPort, readinessPort, serverAddress)
 	err := serverInstance.Close()
 	require.NoError(t, err)
 	startInstance(t, openVPNServerInstanceOptions(serverOptions))
-	waitForOpenVPNClientReady(t, proxyPort, readinessPort, serverAddress)
-	testSuitOpenVPN(t, proxyPort, echoPort, serverAddress)
+	waitForVPNClientReady(t, proxyPort, readinessPort, serverAddress)
+	testSuitVPN(t, proxyPort, echoPort, serverAddress)
 }
 
 func testOpenVPNDockerOfficialClientToSingBoxServer(t *testing.T) {
 	t.Helper()
 	dockerClient := requireOpenVPNDockerEnvironment(t)
-	certificates := createOpenVPNCertificateBundle(t)
+	certificates := createVPNCertificateBundle(t)
 	workspace := newOpenVPNDockerWorkspace(t, certificates)
-	openVPNPort := reserveOpenVPNUDPPort(t)
-	echoPort := reserveOpenVPNEchoPort(t)
+	openVPNPort := reserveLoopbackUDPPort(t)
+	echoPort := reserveEchoPort(t)
 
-	startOpenVPNHostEchoServers(t, echoPort)
+	startHostEchoServers(t, echoPort)
 	serverOptions := option.OpenVPNServerEndpointOptions{
 		ListenOptions: option.ListenOptions{
 			Listen:     common.Ptr(badoption.Addr(netip.MustParseAddr("127.0.0.1"))),
@@ -826,79 +775,6 @@ func testOpenVPNDockerOfficialClientToSingBoxServer(t *testing.T) {
 	dumpOpenVPNDockerLogsOnFailure(t, clientContainer, workspace)
 	waitResult := clientContainer.Wait(t, 60*time.Second)
 	require.Equal(t, int64(0), waitResult.exitCode, waitResult.logs)
-}
-
-func waitForOpenVPNClientReady(t *testing.T, proxyPort uint16, echoPort uint16, tunnelAddress string) {
-	t.Helper()
-	closeEcho := startOpenVPNReadinessEcho(t, echoPort)
-	defer closeEcho()
-	waitForOpenVPNRemoteReady(t, proxyPort, tunnelAddress, echoPort, 3*time.Minute)
-}
-
-func startOpenVPNReadinessEcho(t *testing.T, port uint16) func() {
-	t.Helper()
-	listener, err := listen("tcp", ":"+strconv.Itoa(int(port)))
-	require.NoError(t, err)
-	done := make(chan struct{})
-	go func() {
-		defer close(done)
-		for {
-			conn, acceptErr := listener.Accept()
-			if acceptErr != nil {
-				return
-			}
-			go echoOpenVPNTCPConnection(conn)
-		}
-	}()
-	return func() {
-		listener.Close()
-		<-done
-	}
-}
-
-func waitForOpenVPNRemoteReady(t *testing.T, proxyPort uint16, tunnelAddress string, tunnelPort uint16, timeout time.Duration) {
-	t.Helper()
-	deadline := time.Now().Add(timeout)
-	var lastErr error
-	for time.Now().Before(deadline) {
-		lastErr = probeOpenVPNTCPWithTimeout(proxyPort, tunnelAddress, tunnelPort, 3*time.Second)
-		if lastErr == nil {
-			return
-		}
-		time.Sleep(100 * time.Millisecond)
-	}
-	require.NoError(t, lastErr)
-}
-
-func probeOpenVPNTCPWithTimeout(proxyPort uint16, tunnelAddress string, tunnelPort uint16, timeout time.Duration) error {
-	resultCh := make(chan error, 1)
-	go func() {
-		probeErr := probeOpenVPNTCP(proxyPort, tunnelAddress, tunnelPort)
-		resultCh <- probeErr
-	}()
-	select {
-	case resultErr := <-resultCh:
-		return resultErr
-	case <-time.After(timeout):
-		return E.New("timeout")
-	}
-}
-
-func probeOpenVPNTCP(proxyPort uint16, tunnelAddress string, tunnelPort uint16) error {
-	dialer := socks.NewClient(N.SystemDialer, M.ParseSocksaddrHostPort("127.0.0.1", proxyPort), socks.Version5, "", "")
-	destination := M.ParseSocksaddrHostPort(tunnelAddress, tunnelPort)
-	ctx, cancel := context.WithTimeout(context.Background(), time.Second)
-	defer cancel()
-	conn, err := dialer.DialContext(ctx, N.NetworkTCP, destination)
-	if err != nil {
-		return err
-	}
-	defer conn.Close()
-	err = conn.SetDeadline(time.Now().Add(time.Second))
-	if err != nil {
-		return err
-	}
-	return writeAndReadEcho(conn, []byte("ready"))
 }
 
 func openVPNServerInstanceOptions(serverOptions option.OpenVPNServerEndpointOptions) option.Options {
@@ -988,7 +864,7 @@ func writeOpenVPNStaticKeyFile(t *testing.T, staticKey string) string {
 	return path
 }
 
-func newOpenVPNDockerWorkspace(t *testing.T, certificates openVPNCertificateBundle) string {
+func newOpenVPNDockerWorkspace(t *testing.T, certificates vpnCertificateBundle) string {
 	t.Helper()
 	workspace := t.TempDir()
 	copyOpenVPNFile(t, certificates.caPath, filepath.Join(workspace, "ca.crt"), 0o600)
@@ -1101,154 +977,6 @@ func writeOpenVPNDockerEchoClient(t *testing.T, workspace string, host string, p
 	script = strings.ReplaceAll(script, "{{PORT}}", strconv.Itoa(int(port)))
 	err := os.WriteFile(filepath.Join(workspace, "echo_client.py"), []byte(script), 0o700)
 	require.NoError(t, err)
-}
-
-func testRemoteEchoThroughSocks(t *testing.T, proxyPort uint16, destinationAddress string, destinationPort uint16) {
-	t.Helper()
-	dialer := socks.NewClient(N.SystemDialer, M.ParseSocksaddrHostPort("127.0.0.1", proxyPort), socks.Version5, "", "")
-	destination := M.ParseSocksaddrHostPort(destinationAddress, destinationPort)
-	err := testRemoteTCPEcho(t, dialer, destination)
-	require.NoError(t, err)
-	err = testRemoteUDPEcho(t, dialer, destination)
-	require.NoError(t, err)
-}
-
-func testRemoteTCPEcho(t *testing.T, dialer *socks.Client, destination M.Socksaddr) error {
-	t.Helper()
-	conn, err := dialer.DialContext(context.Background(), N.NetworkTCP, destination)
-	if err != nil {
-		return err
-	}
-	defer conn.Close()
-	err = conn.SetDeadline(time.Now().Add(30 * time.Second))
-	if err != nil {
-		return err
-	}
-	err = writeAndReadEcho(conn, []byte("ping"))
-	if err != nil {
-		return err
-	}
-	payload := make([]byte, 64*1024)
-	for i := 0; i < 100; i++ {
-		_, err = rand.Read(payload[1:])
-		if err != nil {
-			return err
-		}
-		payload[0] = byte(i)
-		err = writeAndReadEcho(conn, payload)
-		if err != nil {
-			return err
-		}
-	}
-	return nil
-}
-
-func testRemoteUDPEcho(t *testing.T, dialer *socks.Client, destination M.Socksaddr) error {
-	t.Helper()
-	conn, err := dialer.DialContext(context.Background(), N.NetworkUDP, destination)
-	if err != nil {
-		return err
-	}
-	defer conn.Close()
-	err = conn.SetDeadline(time.Now().Add(30 * time.Second))
-	if err != nil {
-		return err
-	}
-	err = writeAndReadPacketEcho(conn, []byte("ping"))
-	if err != nil {
-		return err
-	}
-	payload := make([]byte, 1500)
-	for i := 0; i < 50; i++ {
-		_, err = rand.Read(payload[1:])
-		if err != nil {
-			return err
-		}
-		payload[0] = byte(i)
-		err = writeAndReadPacketEcho(conn, payload)
-		if err != nil {
-			return err
-		}
-	}
-	return nil
-}
-
-func writeAndReadEcho(conn net.Conn, payload []byte) error {
-	_, err := conn.Write(payload)
-	if err != nil {
-		return err
-	}
-	response := make([]byte, len(payload))
-	_, err = io.ReadFull(conn, response)
-	if err != nil {
-		return err
-	}
-	if !bytes.Equal(payload, response) {
-		return E.New("unexpected TCP echo response")
-	}
-	return nil
-}
-
-func writeAndReadPacketEcho(conn net.Conn, payload []byte) error {
-	_, err := conn.Write(payload)
-	if err != nil {
-		return err
-	}
-	response := make([]byte, len(payload)+512)
-	n, err := conn.Read(response)
-	if err != nil {
-		return err
-	}
-	if !bytes.Equal(payload, response[:n]) {
-		return E.New("unexpected UDP echo response")
-	}
-	return nil
-}
-
-func startOpenVPNHostEchoServers(t *testing.T, port uint16) {
-	t.Helper()
-	tcpListener, err := listen("tcp", ":"+strconv.Itoa(int(port)))
-	require.NoError(t, err)
-	udpConnection, err := listenPacket("udp", ":"+strconv.Itoa(int(port)))
-	require.NoError(t, err)
-	t.Cleanup(func() {
-		tcpListener.Close()
-		udpConnection.Close()
-	})
-	go func() {
-		for {
-			conn, acceptErr := tcpListener.Accept()
-			if acceptErr != nil {
-				return
-			}
-			go echoOpenVPNTCPConnection(conn)
-		}
-	}()
-	go func() {
-		buffer := make([]byte, 64*1024)
-		for {
-			n, address, readErr := udpConnection.ReadFrom(buffer)
-			if readErr != nil {
-				return
-			}
-			_, _ = udpConnection.WriteTo(buffer[:n], address)
-		}
-	}()
-}
-
-func echoOpenVPNTCPConnection(conn net.Conn) {
-	defer conn.Close()
-	buffer := make([]byte, 64*1024)
-	for {
-		n, err := conn.Read(buffer)
-		if err != nil {
-			return
-		}
-		_, err = conn.Write(buffer[:n])
-		if err != nil {
-			return
-		}
-	}
 }
 
 type openVPNDockerContainer struct {
@@ -1673,293 +1401,6 @@ check_udp()
 print("echo client ok", flush=True)
 `
 
-func testSuitOpenVPN(t *testing.T, proxyPort uint16, echoPort uint16, tunnelAddress string) {
-	t.Helper()
-	dialer := socks.NewClient(N.SystemDialer, M.ParseSocksaddrHostPort("127.0.0.1", proxyPort), socks.Version5, "", "")
-	destination := M.ParseSocksaddrHostPort(tunnelAddress, echoPort)
-	dialTCP := func() (net.Conn, error) {
-		return dialer.DialContext(context.Background(), N.NetworkTCP, destination)
-	}
-	dialUDP := func() (net.PacketConn, error) {
-		conn, err := dialer.DialContext(context.Background(), N.NetworkUDP, destination)
-		if err != nil {
-			return nil, err
-		}
-		return bufio.NewUnbindPacketConn(conn), nil
-	}
-	require.NoError(t, testOpenVPNEchoWithConn(echoPort, dialTCP))
-	require.NoError(t, testOpenVPNEchoWithPacketConn(echoPort, dialUDP))
-	require.NoError(t, testOpenVPNLargeDataWithConn(echoPort, dialTCP))
-}
-
-func testOpenVPNEchoWithConn(port uint16, dialTCP func() (net.Conn, error)) error {
-	listener, err := listen("tcp", ":"+strconv.Itoa(int(port)))
-	if err != nil {
-		return err
-	}
-	defer listener.Close()
-	serverErrCh := make(chan error, 1)
-	go func() {
-		serverConn, acceptErr := listener.Accept()
-		if acceptErr != nil {
-			serverErrCh <- acceptErr
-			return
-		}
-		defer serverConn.Close()
-		deadlineErr := serverConn.SetDeadline(time.Now().Add(openVPNLargeDataTimeout))
-		if deadlineErr != nil {
-			serverErrCh <- deadlineErr
-			return
-		}
-		buffer := make([]byte, 4)
-		_, readErr := io.ReadFull(serverConn, buffer)
-		if readErr != nil {
-			serverErrCh <- readErr
-			return
-		}
-		_, writeErr := serverConn.Write(buffer)
-		if writeErr != nil {
-			serverErrCh <- writeErr
-			return
-		}
-		serverErrCh <- nil
-	}()
-	conn, err := dialTCP()
-	if err != nil {
-		return err
-	}
-	defer conn.Close()
-	err = conn.SetDeadline(time.Now().Add(openVPNLargeDataTimeout))
-	if err != nil {
-		return err
-	}
-	err = writeAndReadEcho(conn, []byte("ping"))
-	if err != nil {
-		return err
-	}
-	return <-serverErrCh
-}
-
-func testOpenVPNEchoWithPacketConn(port uint16, listenUDP func() (net.PacketConn, error)) error {
-	listener, err := listenPacket("udp", ":"+strconv.Itoa(int(port)))
-	if err != nil {
-		return err
-	}
-	defer listener.Close()
-	serverErrCh := make(chan error, 1)
-	go func() {
-		buffer := make([]byte, 1024)
-		readCount, address, readErr := listener.ReadFrom(buffer)
-		if readErr != nil {
-			serverErrCh <- readErr
-			return
-		}
-		_, writeErr := listener.WriteTo(buffer[:readCount], address)
-		if writeErr != nil {
-			serverErrCh <- writeErr
-			return
-		}
-		serverErrCh <- nil
-	}()
-	packetConn, err := listenUDP()
-	if err != nil {
-		return err
-	}
-	defer packetConn.Close()
-	remoteAddress := &net.UDPAddr{IP: localIP.AsSlice(), Port: int(port)}
-	payload := []byte("ping")
-	_, err = packetConn.WriteTo(payload, remoteAddress)
-	if err != nil {
-		return err
-	}
-	response := make([]byte, 1024)
-	readCount, err := readOpenVPNPacketWithTimeout(packetConn, response)
-	if err != nil {
-		return err
-	}
-	if !bytes.Equal(response[:readCount], payload) {
-		return E.New("unexpected UDP echo response")
-	}
-	return <-serverErrCh
-}
-
-func testOpenVPNLargeDataWithConn(port uint16, dialTCP func() (net.Conn, error)) error {
-	listener, err := listen("tcp", ":"+strconv.Itoa(int(port)))
-	if err != nil {
-		return err
-	}
-	defer listener.Close()
-	serverErrCh := make(chan error, 1)
-	go func() {
-		serverConn, acceptErr := listener.Accept()
-		if acceptErr != nil {
-			serverErrCh <- acceptErr
-			return
-		}
-		defer serverConn.Close()
-		deadlineErr := serverConn.SetDeadline(time.Now().Add(openVPNLargeDataTimeout))
-		if deadlineErr != nil {
-			serverErrCh <- deadlineErr
-			return
-		}
-		buffer := make([]byte, openVPNLargeTCPSize)
-		for range openVPNLargeTCPPackets {
-			_, readErr := io.ReadFull(serverConn, buffer)
-			if readErr != nil {
-				serverErrCh <- readErr
-				return
-			}
-			_, writeErr := serverConn.Write(buffer)
-			if writeErr != nil {
-				serverErrCh <- writeErr
-				return
-			}
-		}
-		serverErrCh <- nil
-	}()
-	conn, err := dialTCP()
-	if err != nil {
-		return err
-	}
-	defer conn.Close()
-	err = conn.SetDeadline(time.Now().Add(openVPNLargeDataTimeout))
-	if err != nil {
-		return err
-	}
-	response := make([]byte, openVPNLargeTCPSize)
-	for index := range openVPNLargeTCPPackets {
-		payload := make([]byte, openVPNLargeTCPSize)
-		payload[0] = byte(index)
-		_, err = rand.Read(payload[1:])
-		if err != nil {
-			return err
-		}
-		_, err = conn.Write(payload)
-		if err != nil {
-			return err
-		}
-		_, err = io.ReadFull(conn, response)
-		if err != nil {
-			return err
-		}
-		if !bytes.Equal(response, payload) {
-			return E.New("unexpected tcp large response")
-		}
-	}
-	return <-serverErrCh
-}
-
-type openVPNPacketReadResult struct {
-	readCount int
-	err       error
-}
-
-func readOpenVPNPacketWithTimeout(packetConn net.PacketConn, buffer []byte) (int, error) {
-	resultCh := make(chan openVPNPacketReadResult, 1)
-	go func() {
-		readCount, _, readErr := packetConn.ReadFrom(buffer)
-		resultCh <- openVPNPacketReadResult{
-			readCount: readCount,
-			err:       readErr,
-		}
-	}()
-	select {
-	case result := <-resultCh:
-		return result.readCount, result.err
-	case <-time.After(openVPNLargeDataTimeout):
-		return 0, E.New("timeout")
-	}
-}
-
-func createOpenVPNCertificateBundle(t *testing.T) openVPNCertificateBundle {
-	return createOpenVPNCertificateBundleWithServerKeyUsage(t, x509.KeyUsageKeyEncipherment|x509.KeyUsageDigitalSignature)
-}
-
-func createOpenVPNCertificateBundleWithServerKeyUsage(t *testing.T, serverKeyUsage x509.KeyUsage) openVPNCertificateBundle {
-	t.Helper()
-	tempDir := t.TempDir()
-	caKey, err := rsa.GenerateKey(rand.Reader, 3072)
-	require.NoError(t, err)
-	spkiASN1, err := x509.MarshalPKIXPublicKey(caKey.Public())
-	require.NoError(t, err)
-	var spki struct {
-		Algorithm        pkix.AlgorithmIdentifier
-		SubjectPublicKey asn1.BitString
-	}
-	_, err = asn1.Unmarshal(spkiASN1, &spki)
-	require.NoError(t, err)
-	subjectKeyID := sha1.Sum(spki.SubjectPublicKey.Bytes)
-	caTemplate := &x509.Certificate{
-		SerialNumber: randomSerialNumber(t),
-		Subject: pkix.Name{
-			Organization: []string{"sing-box OpenVPN test CA"},
-			CommonName:   "sing-box OpenVPN test CA",
-		},
-		SubjectKeyId:          subjectKeyID[:],
-		NotAfter:              time.Now().AddDate(1, 0, 0),
-		NotBefore:             time.Now().Add(-time.Minute),
-		KeyUsage:              x509.KeyUsageCertSign | x509.KeyUsageCRLSign,
-		BasicConstraintsValid: true,
-		IsCA:                  true,
-		MaxPathLenZero:        true,
-	}
-	caCertificate, err := x509.CreateCertificate(rand.Reader, caTemplate, caTemplate, caKey.Public(), caKey)
-	require.NoError(t, err)
-	caPath := filepath.Join(tempDir, "ca.crt")
-	writePEMFile(t, caPath, "CERTIFICATE", caCertificate)
-	serverCertPath, serverKeyPath := createOpenVPNLeafCertificate(t, tempDir, "server", serverKeyUsage, x509.ExtKeyUsageServerAuth, caTemplate, caKey)
-	clientCertPath, clientKeyPath := createOpenVPNLeafCertificate(t, tempDir, "client", x509.KeyUsageKeyEncipherment|x509.KeyUsageDigitalSignature, x509.ExtKeyUsageClientAuth, caTemplate, caKey)
-	return openVPNCertificateBundle{
-		caPath:         caPath,
-		serverCertPath: serverCertPath,
-		serverKeyPath:  serverKeyPath,
-		clientCertPath: clientCertPath,
-		clientKeyPath:  clientKeyPath,
-	}
-}
-
-func createOpenVPNLeafCertificate(t *testing.T, tempDir string, commonName string, keyUsage x509.KeyUsage, extendedKeyUsage x509.ExtKeyUsage, caTemplate *x509.Certificate, caKey *rsa.PrivateKey) (string, string) {
-	t.Helper()
-	leafKey, err := rsa.GenerateKey(rand.Reader, 2048)
-	require.NoError(t, err)
-	leafTemplate := &x509.Certificate{
-		SerialNumber: randomSerialNumber(t),
-		Subject: pkix.Name{
-			Organization: []string{"sing-box OpenVPN test"},
-			CommonName:   commonName,
-		},
-		NotBefore: time.Now().Add(-time.Minute),
-		NotAfter:  time.Now().AddDate(0, 1, 0),
-		KeyUsage:  keyUsage,
-		ExtKeyUsage: []x509.ExtKeyUsage{
-			extendedKeyUsage,
-		},
-	}
-	if extendedKeyUsage == x509.ExtKeyUsageServerAuth {
-		leafTemplate.IPAddresses = append(leafTemplate.IPAddresses, net.ParseIP("127.0.0.1"))
-		leafTemplate.DNSNames = append(leafTemplate.DNSNames, "localhost")
-	}
-	leafCertificate, err := x509.CreateCertificate(rand.Reader, leafTemplate, caTemplate, leafKey.Public(), caKey)
-	require.NoError(t, err)
-	certPath := filepath.Join(tempDir, commonName+".crt")
-	keyPath := filepath.Join(tempDir, commonName+".key")
-	writePEMFile(t, certPath, "CERTIFICATE", leafCertificate)
-	privateKey, err := x509.MarshalPKCS8PrivateKey(leafKey)
-	require.NoError(t, err)
-	writePEMFile(t, keyPath, "PRIVATE KEY", privateKey)
-	return certPath, keyPath
-}
-
-func writePEMFile(t *testing.T, path string, blockType string, bytes []byte) {
-	t.Helper()
-	content := pem.EncodeToMemory(&pem.Block{
-		Type:  blockType,
-		Bytes: bytes,
-	})
-	err := os.WriteFile(path, content, 0o600)
-	require.NoError(t, err)
-}
-
 func createOpenVPNStaticKey(t *testing.T) string {
 	t.Helper()
 	keyMaterial := make([]byte, 256)
@@ -1974,68 +1415,10 @@ func createOpenVPNStaticKey(t *testing.T) string {
 	return strings.Join(lines, "\n")
 }
 
-func newOpenVPNDataPathUDPPacket(source netip.AddrPort, destination netip.AddrPort, payload []byte) []byte {
-	packet := make([]byte, header.IPv4MinimumSize+header.UDPMinimumSize+len(payload))
-	ipHeader := header.IPv4(packet)
-	ipHeader.Encode(&header.IPv4Fields{
-		TotalLength: uint16(len(packet)),
-		TTL:         64,
-		Protocol:    uint8(header.UDPProtocolNumber),
-		SrcAddr:     source.Addr(),
-		DstAddr:     destination.Addr(),
-	})
-	ipHeader.SetChecksum(^ipHeader.CalculateChecksum())
-	udpHeader := header.UDP(packet[header.IPv4MinimumSize:])
-	udpHeader.Encode(&header.UDPFields{
-		SrcPort: source.Port(),
-		DstPort: destination.Port(),
-		Length:  uint16(header.UDPMinimumSize + len(payload)),
-	})
-	copy(udpHeader.Payload(), payload)
-	return packet
-}
-
 func reserveOpenVPNProtocolPort(t *testing.T, protocol string) uint16 {
 	t.Helper()
 	if protocol == N.NetworkTCP {
-		return reserveOpenVPNTCPPort(t)
+		return reserveLoopbackTCPPort(t)
 	}
-	return reserveOpenVPNUDPPort(t)
-}
-
-func reserveOpenVPNTCPPort(t *testing.T) uint16 {
-	t.Helper()
-	listener, err := net.Listen("tcp", "127.0.0.1:0")
-	require.NoError(t, err)
-	defer listener.Close()
-	tcpAddress := listener.Addr().(*net.TCPAddr)
-	return uint16(tcpAddress.Port)
-}
-
-func reserveOpenVPNUDPPort(t *testing.T) uint16 {
-	t.Helper()
-	listener, err := net.ListenPacket("udp", "127.0.0.1:0")
-	require.NoError(t, err)
-	defer listener.Close()
-	udpAddress := listener.LocalAddr().(*net.UDPAddr)
-	return uint16(udpAddress.Port)
-}
-
-func reserveOpenVPNEchoPort(t *testing.T) uint16 {
-	t.Helper()
-	for i := 0; i < 20; i++ {
-		tcpListener, err := net.Listen("tcp", ":0")
-		require.NoError(t, err)
-		tcpAddress := tcpListener.Addr().(*net.TCPAddr)
-		port := uint16(tcpAddress.Port)
-		udpListener, err := net.ListenPacket("udp", ":"+strconv.Itoa(int(port)))
-		if err == nil {
-			udpListener.Close()
-			tcpListener.Close()
-			return port
-		}
-		tcpListener.Close()
-	}
-	t.Fatal("reserve TCP and UDP echo port")
-	return 0
+	return reserveLoopbackUDPPort(t)
 }

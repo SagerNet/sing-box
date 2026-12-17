@@ -20,5 +20,8 @@ var localeSK = &Locale{
 	VPNAuthentication:       "Vyžaduje sa overenie",
 	VPNConnected:            "Pripojené",
 	VPNError:                "Chyba",
+	VPNUsername:             "Používateľské meno",
+	VPNPassword:             "Heslo",
+	VPNResponse:             "Odpoveď",
 	Unknown:                 "Neznáme",
 }

@@ -17,7 +17,6 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sagernet/sing-box"
 	"github.com/sagernet/sing-box/adapter"
 	C "github.com/sagernet/sing-box/constant"
 	"github.com/sagernet/sing-box/option"
@@ -123,8 +122,8 @@ func TestOpenConnectDockerInterop(t *testing.T) {
 			openConnectUsername,
 			openConnectPassword,
 		))
-		endpoint := requireOpenConnectEndpoint(subtest, instance)
-		status := waitForOpenConnectState(subtest, endpoint, adapter.OpenConnectStateConnected, 45*time.Second)
+		endpoint := requireVPNEndpoint[adapter.VPNEndpoint](subtest, instance, "openconnect-client")
+		status := waitForVPNState(subtest, endpoint, adapter.VPNStateConnected, 45*time.Second)
 		require.Nil(subtest, status.AuthChallenge)
 		err := exchangeOpenConnectTCPEcho(endpoint, 256*1024, 30*time.Second)
 		require.NoError(subtest, err)
@@ -140,7 +139,7 @@ func TestOpenConnectDockerInterop(t *testing.T) {
 			"",
 			"",
 		))
-		endpoint := requireOpenConnectEndpoint(subtest, instance)
+		endpoint := requireVPNEndpoint[adapter.VPNAuthEndpoint](subtest, instance, "openconnect-client")
 		driveOpenConnectInteractiveAuthentication(subtest, endpoint, 45*time.Second)
 		err := exchangeOpenConnectTCPEcho(endpoint, 64*1024, 30*time.Second)
 		require.NoError(subtest, err)
@@ -155,8 +154,8 @@ func TestOpenConnectDockerInterop(t *testing.T) {
 			openConnectUsername,
 			openConnectPassword,
 		))
-		endpoint := requireOpenConnectEndpoint(subtest, instance)
-		waitForOpenConnectState(subtest, endpoint, adapter.OpenConnectStateConnected, 45*time.Second)
+		endpoint := requireVPNEndpoint[adapter.VPNEndpoint](subtest, instance, "openconnect-client")
+		waitForVPNState(subtest, endpoint, adapter.VPNStateConnected, 45*time.Second)
 		waitForOpenConnectTCPEcho(subtest, endpoint, 30*time.Second)
 
 		acceptedBeforeDrop := proxy.accepted.Load()
@@ -167,8 +166,8 @@ func TestOpenConnectDockerInterop(t *testing.T) {
 		waitForOpenConnectProxyAccept(subtest, proxy, acceptedBeforeDrop, 30*time.Second)
 		waitForOpenConnectTCPEcho(subtest, endpoint, 60*time.Second)
 
-		status := endpoint.OpenConnectStatus()
-		require.Equal(subtest, adapter.OpenConnectStateConnected, status.State, status.Error)
+		status := endpoint.VPNStatus()
+		require.Equal(subtest, adapter.VPNStateConnected, status.State(), status.Error)
 		require.Nil(subtest, status.AuthChallenge)
 		logs, err := openConnectDockerOutput(ctx, "logs", container.name)
 		require.NoError(subtest, err)
@@ -213,37 +212,7 @@ func openConnectInstanceOptions(server string, certificateAuthorityPath string, 
 	}
 }
 
-func requireOpenConnectEndpoint(t *testing.T, instance *box.Box) adapter.OpenConnectEndpoint {
-	t.Helper()
-	endpoint, loaded := instance.Endpoint().Get("openconnect-client")
-	require.True(t, loaded)
-	openConnectEndpoint, supported := endpoint.(adapter.OpenConnectEndpoint)
-	require.True(t, supported)
-	return openConnectEndpoint
-}
-
-func waitForOpenConnectState(t *testing.T, endpoint adapter.OpenConnectEndpoint, expectedState string, timeout time.Duration) adapter.OpenConnectStatus {
-	t.Helper()
-	timeoutTimer := time.NewTimer(timeout)
-	defer timeoutTimer.Stop()
-	for {
-		statusUpdated := endpoint.StatusUpdated()
-		status := endpoint.OpenConnectStatus()
-		if status.State == expectedState {
-			return status
-		}
-		if status.State == adapter.OpenConnectStateError {
-			t.Fatalf("OpenConnect endpoint failed while waiting for %q: %s", expectedState, status.Error)
-		}
-		select {
-		case <-statusUpdated:
-		case <-timeoutTimer.C:
-			t.Fatalf("timed out waiting for OpenConnect state %q; last state %q, error %q", expectedState, status.State, status.Error)
-		}
-	}
-}
-
-func driveOpenConnectInteractiveAuthentication(t *testing.T, endpoint adapter.OpenConnectEndpoint, timeout time.Duration) {
+func driveOpenConnectInteractiveAuthentication(t *testing.T, endpoint adapter.VPNAuthEndpoint, timeout time.Duration) {
 	t.Helper()
 	timeoutTimer := time.NewTimer(timeout)
 	defer timeoutTimer.Stop()
@@ -252,15 +221,15 @@ func driveOpenConnectInteractiveAuthentication(t *testing.T, endpoint adapter.Op
 	sawPassword := false
 	for {
 		statusUpdated := endpoint.StatusUpdated()
-		status := endpoint.OpenConnectStatus()
-		switch status.State {
-		case adapter.OpenConnectStateConnected:
+		status := endpoint.VPNStatus()
+		switch status.State() {
+		case adapter.VPNStateConnected:
 			require.True(t, sawUsername)
 			require.True(t, sawPassword)
 			return
-		case adapter.OpenConnectStateError:
+		case adapter.VPNStateError:
 			t.Fatal(status.Error)
-		case adapter.OpenConnectStateAuthPending:
+		case adapter.VPNStateAuthPending:
 			challenge := status.AuthChallenge
 			require.NotNil(t, challenge)
 			require.NotNil(t, challenge.Form)
@@ -283,8 +252,8 @@ func driveOpenConnectInteractiveAuthentication(t *testing.T, endpoint adapter.Op
 					}
 				}
 				require.NotEmpty(t, values)
-				err := endpoint.CompleteAuthChallenge(challenge.ID, adapter.OpenConnectAuthResponse{
-					Form: &adapter.OpenConnectAuthFormResponse{Values: values},
+				err := endpoint.CompleteAuthChallenge(challenge.ID, adapter.VPNAuthResponse{
+					Form: &adapter.VPNAuthFormResponse{Values: values},
 				})
 				require.NoError(t, err)
 				completedForms[challenge.ID] = struct{}{}
@@ -294,12 +263,12 @@ func driveOpenConnectInteractiveAuthentication(t *testing.T, endpoint adapter.Op
 		select {
 		case <-statusUpdated:
 		case <-timeoutTimer.C:
-			t.Fatalf("timed out driving OpenConnect authentication; last state %q, error %q", status.State, status.Error)
+			t.Fatalf("timed out driving OpenConnect authentication; last state %q, error %q", status.State(), status.Error)
 		}
 	}
 }
 
-func exchangeOpenConnectTCPEcho(endpoint adapter.OpenConnectEndpoint, payloadSize int, timeout time.Duration) error {
+func exchangeOpenConnectTCPEcho(endpoint adapter.VPNEndpoint, payloadSize int, timeout time.Duration) error {
 	ctx, cancel := context.WithTimeout(context.Background(), timeout)
 	defer cancel()
 	conn, err := endpoint.DialContext(ctx, N.NetworkTCP, M.ParseSocksaddrHostPort(openConnectTunnelAddress, openConnectEchoPort))
@@ -336,7 +305,7 @@ func exchangeOpenConnectTCPEcho(endpoint adapter.OpenConnectEndpoint, payloadSiz
 	return nil
 }
 
-func exchangeOpenConnectUDPEcho(endpoint adapter.OpenConnectEndpoint, payloadSize int, timeout time.Duration) error {
+func exchangeOpenConnectUDPEcho(endpoint adapter.VPNEndpoint, payloadSize int, timeout time.Duration) error {
 	ctx, cancel := context.WithTimeout(context.Background(), timeout)
 	defer cancel()
 	conn, err := endpoint.DialContext(ctx, N.NetworkUDP, M.ParseSocksaddrHostPort(openConnectTunnelAddress, openConnectEchoPort))
@@ -368,7 +337,7 @@ func exchangeOpenConnectUDPEcho(endpoint adapter.OpenConnectEndpoint, payloadSiz
 	return nil
 }
 
-func waitForOpenConnectTCPEcho(t *testing.T, endpoint adapter.OpenConnectEndpoint, timeout time.Duration) {
+func waitForOpenConnectTCPEcho(t *testing.T, endpoint adapter.VPNEndpoint, timeout time.Duration) {
 	t.Helper()
 	deadline := time.Now().Add(timeout)
 	var lastErr error

@@ -72,7 +72,7 @@ type clientState struct {
 	blockIPv6        bool
 	configuration    ovpntransport.Configuration
 	preferredDomains []string
-	tunnelInfo       adapter.OpenVPNTunnelInfo
+	tunnelInfo       adapter.VPNTunnelInfo
 }
 
 func NewClientEndpoint(ctx context.Context, router adapter.Router, logger log.ContextLogger, tag string, options option.OpenVPNClientEndpointOptions) (adapter.Endpoint, error) {
