@@ -43,10 +43,6 @@ func newHTTP3RoundTripper(
 	baseTLSConfig tls.Config,
 	options option.QUICOptions,
 ) *http3.Transport {
-	var handshakeTimeout time.Duration
-	if baseTLSConfig != nil {
-		handshakeTimeout = baseTLSConfig.HandshakeTimeout()
-	}
 	quicConfig := &quic.Config{
 		InitialStreamReceiveWindow:     options.StreamReceiveWindow.Value(),
 		MaxStreamReceiveWindow:         options.StreamReceiveWindow.Value(),
@@ -62,30 +58,19 @@ func newHTTP3RoundTripper(
 	if options.MaxConcurrentStreams > 0 {
 		quicConfig.MaxIncomingStreams = int64(options.MaxConcurrentStreams)
 	}
-	if handshakeTimeout > 0 {
+	if handshakeTimeout := baseTLSConfig.HandshakeTimeout(); handshakeTimeout > 0 {
 		quicConfig.HandshakeIdleTimeout = handshakeTimeout
 	}
 	h3Transport := &http3.Transport{
 		TLSClientConfig: &stdTLS.Config{},
 		QUICConfig:      quicConfig,
-		Dial: func(ctx context.Context, addr string, tlsConfig *stdTLS.Config, quicConfig *quic.Config) (*quic.Conn, error) {
-			if handshakeTimeout > 0 && quicConfig.HandshakeIdleTimeout == 0 {
-				quicConfig = quicConfig.Clone()
-				quicConfig.HandshakeIdleTimeout = handshakeTimeout
-			}
+		Dial: func(ctx context.Context, addr string, _ *stdTLS.Config, quicConfig *quic.Config) (*quic.Conn, error) {
 			destination := M.ParseSocksaddr(addr)
 			conn, err := rawDialer.DialContext(ctx, N.NetworkUDP, destination)
 			if err != nil {
 				return nil, err
 			}
-			var quicConn *quic.Conn
-			if baseTLSConfig != nil {
-				quicConn, err = qtls.DialEarly(ctx, conn, prepareTLSConfig(baseTLSConfig, destination, []string{http3.NextProtoH3}), quicConfig)
-			} else {
-				tlsConfig = tlsConfig.Clone()
-				tlsConfig.NextProtos = []string{http3.NextProtoH3}
-				quicConn, err = quic.DialEarlyConn(ctx, conn, tlsConfig, quicConfig)
-			}
+			quicConn, err := qtls.DialEarly(ctx, conn, prepareTLSConfig(baseTLSConfig, destination, []string{http3.NextProtoH3}), quicConfig)
 			if err != nil {
 				conn.Close()
 				return nil, err
@@ -148,7 +133,7 @@ func (t *http3FallbackTransport) RoundTrip(request *http.Request) (*http.Respons
 func (t *http3FallbackTransport) roundTripHTTP3(request *http.Request) (*http.Response, error) {
 	authority := requestAuthority(request)
 	if t.h3Broken(authority) {
-		return t.h2FallbackRoundTrip(request)
+		return t.h2Fallback.RoundTrip(request)
 	}
 	response, err := t.h3Transport.RoundTripOpt(request, http3.RoundTripOpt{OnlyCachedConn: true})
 	if err == nil {
@@ -157,7 +142,7 @@ func (t *http3FallbackTransport) roundTripHTTP3(request *http.Request) (*http.Re
 	}
 	if !errors.Is(err, http3.ErrNoCachedConn) {
 		t.markH3Broken(authority)
-		return t.h2FallbackRoundTrip(cloneRequestForRetry(request))
+		return t.h2Fallback.RoundTrip(cloneRequestForRetry(request))
 	}
 	if !requestReplayable(request) {
 		response, err = t.h3Transport.RoundTrip(request)
@@ -194,7 +179,7 @@ func (t *http3FallbackTransport) roundTripHTTP3Race(request *http.Request, autho
 			if useH3 {
 				response, err = t.h3Transport.RoundTrip(raceRequest)
 			} else {
-				response, err = t.h2FallbackRoundTrip(raceRequest)
+				response, err = t.h2Fallback.RoundTrip(raceRequest)
 			}
 			results <- result{response: response, err: err, h3: useH3}
 		}()
@@ -243,12 +228,7 @@ func (t *http3FallbackTransport) roundTripHTTP3Race(request *http.Request, autho
 				t.markH3Broken(authority)
 				h3Err = raceResult.err
 				if len(cancels) == 1 {
-					if !timer.Stop() {
-						select {
-						case <-timer.C:
-						default:
-						}
-					}
+					timer.Stop()
 					startRoundTrip(false)
 				}
 			} else {
@@ -258,14 +238,7 @@ func (t *http3FallbackTransport) roundTripHTTP3Race(request *http.Request, autho
 				continue
 			}
 			finish(-1)
-			switch {
-			case h3Err != nil && fallbackErr != nil:
-				return nil, E.Errors(h3Err, fallbackErr)
-			case fallbackErr != nil:
-				return nil, fallbackErr
-			default:
-				return nil, h3Err
-			}
+			return nil, E.Errors(h3Err, fallbackErr)
 		}
 	}
 }
@@ -281,13 +254,6 @@ func (b *cancelOnCloseBody) Close() error {
 	return err
 }
 
-func (t *http3FallbackTransport) h2FallbackRoundTrip(request *http.Request) (*http.Response, error) {
-	if fallback, isFallback := t.h2Fallback.(*http2FallbackTransport); isFallback {
-		return fallback.roundTrip(request, true)
-	}
-	return t.h2Fallback.RoundTrip(request)
-}
-
 func (t *http3FallbackTransport) CloseIdleConnections() {
 	t.h3Transport.CloseIdleConnections()
 	t.h2Fallback.CloseIdleConnections()
@@ -299,16 +265,13 @@ func (t *http3FallbackTransport) Close() error {
 }
 
 func (t *http3FallbackTransport) h3Broken(authority string) bool {
-	if authority == "" {
-		return false
-	}
 	t.brokenAccess.Lock()
 	defer t.brokenAccess.Unlock()
 	entry, found := t.broken[authority]
 	if !found {
 		return false
 	}
-	if entry.until.IsZero() || !time.Now().Before(entry.until) {
+	if !time.Now().Before(entry.until) {
 		delete(t.broken, authority)
 		return false
 	}
@@ -316,18 +279,12 @@ func (t *http3FallbackTransport) h3Broken(authority string) bool {
 }
 
 func (t *http3FallbackTransport) clearH3Broken(authority string) {
-	if authority == "" {
-		return
-	}
 	t.brokenAccess.Lock()
 	delete(t.broken, authority)
 	t.brokenAccess.Unlock()
 }
 
 func (t *http3FallbackTransport) markH3Broken(authority string) {
-	if authority == "" {
-		return
-	}
 	t.brokenAccess.Lock()
 	defer t.brokenAccess.Unlock()
 	entry := t.broken[authority]

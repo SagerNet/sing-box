@@ -8,7 +8,6 @@ import (
 	"strings"
 
 	"github.com/sagernet/sing-box/common/tls"
-	E "github.com/sagernet/sing/common/exceptions"
 	M "github.com/sagernet/sing/common/metadata"
 	N "github.com/sagernet/sing/common/network"
 
@@ -16,9 +15,6 @@ import (
 )
 
 func dialTLS(ctx context.Context, rawDialer N.Dialer, baseTLSConfig tls.Config, destination M.Socksaddr, nextProtos []string, expectProto string) (net.Conn, error) {
-	if baseTLSConfig == nil {
-		return nil, E.New("TLS transport unavailable")
-	}
 	tlsConn, err := tls.NewDialer(rawDialer, prepareTLSConfig(baseTLSConfig, destination, nextProtos)).DialTLSContext(ctx, destination)
 	if err != nil {
 		return nil, err
@@ -65,23 +61,10 @@ func mustGetBody(request *http.Request) io.ReadCloser {
 }
 
 func requestAuthority(request *http.Request) string {
-	if request == nil || request.URL == nil || request.URL.Host == "" {
-		return ""
-	}
-	host, port, err := net.SplitHostPort(request.URL.Host)
-	if err != nil {
-		host = request.URL.Host
-		port = ""
-	}
+	host := request.URL.Hostname()
+	port := request.URL.Port()
 	if port == "" {
-		if request.URL.Scheme == "http" {
-			port = "80"
-		} else {
-			port = "443"
-		}
-	}
-	if strings.HasPrefix(host, "[") && strings.HasSuffix(host, "]") {
-		return host + ":" + port
+		port = "443"
 	}
 	ascii, idnaErr := idna.Lookup.ToASCII(host)
 	if idnaErr == nil {

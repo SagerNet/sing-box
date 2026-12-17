@@ -43,9 +43,6 @@ func newHTTP2FallbackTransport(rawDialer N.Dialer, baseTLSConfig tls.Config, opt
 }
 
 func (t *http2FallbackTransport) isH2Fallback(authority string) bool {
-	if authority == "" {
-		return false
-	}
 	t.fallbackAccess.RLock()
 	_, found := t.fallbackAuthority[authority]
 	t.fallbackAccess.RUnlock()
@@ -53,35 +50,22 @@ func (t *http2FallbackTransport) isH2Fallback(authority string) bool {
 }
 
 func (t *http2FallbackTransport) markH2Fallback(authority string) {
-	if authority == "" {
-		return
-	}
 	t.fallbackAccess.Lock()
 	t.fallbackAuthority[authority] = struct{}{}
 	t.fallbackAccess.Unlock()
 }
 
 func (t *http2FallbackTransport) RoundTrip(request *http.Request) (*http.Response, error) {
-	return t.roundTrip(request, true)
-}
-
-func (t *http2FallbackTransport) roundTrip(request *http.Request, allowHTTP1Fallback bool) (*http.Response, error) {
 	if request.URL.Scheme != "https" || requestRequiresHTTP1(request) {
 		return t.h1Transport.RoundTrip(request)
 	}
 	authority := requestAuthority(request)
 	if t.isH2Fallback(authority) {
-		if !allowHTTP1Fallback {
-			return nil, errHTTP2Fallback
-		}
 		return t.h1Transport.RoundTrip(request)
 	}
 	response, err := t.h2Transport.RoundTrip(request)
-	if err == nil {
-		return response, nil
-	}
-	if !errors.Is(err, errHTTP2Fallback) || !allowHTTP1Fallback {
-		return nil, err
+	if !errors.Is(err, errHTTP2Fallback) {
+		return response, err
 	}
 	t.markH2Fallback(authority)
 	return t.h1Transport.RoundTrip(cloneRequestForRetry(request))

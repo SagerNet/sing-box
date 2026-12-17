@@ -115,11 +115,9 @@ func newTransport(rawDialer N.Dialer, baseTLSConfig tls.Config, options option.H
 			transport, err = newHTTP2FallbackTransport(rawDialer, baseTLSConfig, options.HTTP2Options)
 		}
 	case 3:
-		if baseTLSConfig != nil {
-			_, err = baseTLSConfig.STDConfig()
-			if err != nil {
-				return nil, err
-			}
+		_, err = baseTLSConfig.STDConfig()
+		if err != nil {
+			return nil, err
 		}
 		if options.DisableVersionFallback {
 			transport, err = newHTTP3Transport(rawDialer, baseTLSConfig, options.HTTP3Options)
