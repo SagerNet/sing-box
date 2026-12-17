@@ -192,7 +192,7 @@ func (d *DefaultDialer) dialInterface(ctx context.Context, dialer net.Dialer, ne
 		conn net.Conn
 		err  error
 	)
-	if d.tcpFastOpen {
+	if !d.dialer.DisableTFO {
 		conn, err = N.DialSerial(ctx, boundDialer, network, destination, destinationAddresses)
 	} else {
 		conn, err = N.DialParallel(ctx, boundDialer, network, destination, destinationAddresses, destinationAddresses[0].Is6(), fallbackDelay)
