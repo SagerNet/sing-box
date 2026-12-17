@@ -13,14 +13,23 @@ func OpenTun(options *tun.Options, namePrefix, previousName string) (tun.Tun, er
 	if options.Name == "" {
 		autoNameAccess.Lock()
 		defer autoNameAccess.Unlock()
-		if previousName != "" {
+		options.Name = tun.CalculateInterfaceName(namePrefix)
+		if options.Name != "" && previousName != "" {
 			if _, err := net.InterfaceByName(previousName); err != nil {
 				options.Name = previousName
 			}
 		}
-		if options.Name == "" {
-			options.Name = tun.CalculateInterfaceName(namePrefix)
+	}
+	device, err := tun.New(*options)
+	if err != nil {
+		return nil, err
+	}
+	if options.Name == "" {
+		options.Name, err = device.Name()
+		if err != nil {
+			device.Close()
+			return nil, err
 		}
 	}
-	return tun.New(*options)
+	return device, nil
 }
