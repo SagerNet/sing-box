@@ -52,6 +52,14 @@ func (d *systemStackDevice) UpdateConfiguration(configuration Configuration) err
 	return d.stackDevice.UpdateConfiguration(configuration)
 }
 
+func (d *systemStackDevice) IsLocalAddress(address netip.Addr) bool {
+	return d.stackDevice.IsLocalAddress(address)
+}
+
+func (d *systemStackDevice) PathMTU(destination netip.Addr) uint32 {
+	return d.stackDevice.memoryTun.PathMTU(destination)
+}
+
 func (d *systemStackDevice) WriteInboundBuffers(packetBuffers []*buf.Buffer) error {
 	return d.systemDevice.processInboundBuffers(packetBuffers, func(unconsumedBuffers []*buf.Buffer) error {
 		return d.writeBuffers(unconsumedBuffers, d.stackDevice.writeBuffers)
