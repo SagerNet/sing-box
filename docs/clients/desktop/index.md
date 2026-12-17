@@ -9,8 +9,8 @@ and provides platform-specific functionality, such as TUN transparent proxying.
 
 ## :material-graph: Requirements
 
-* Windows 10+ (x64 / x86 / arm64)
-* Linux (x64 / arm64 / armv7l)
+* Windows 10+ (x64 / arm64)
+* Linux (x64 / arm64)
 
 ## :material-download: Download
 
