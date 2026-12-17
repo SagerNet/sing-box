@@ -87,14 +87,11 @@ func (b *backendDarwin) Start(stage adapter.StartStage, scope *adapter.Scope) er
 }
 
 func (b *backendDarwin) start(scope *adapter.Scope) error {
-	b.tunName = tun.CalculateInterfaceName(b.bridgeName)
-	b.anchorName = "com.apple/sing-box-" + b.tunName
 	scope.Add(func() error {
 		b.readGroup.Wait()
 		return nil
 	})
 	tunInterface, err := tun.New(tun.Options{
-		Name:                      b.tunName,
 		MTU:                       bridgeTunMTUDarwin,
 		AutoRoute:                 false,
 		InterfaceMonitor:          b.networkManager.InterfaceMonitor(),
@@ -106,6 +103,11 @@ func (b *backendDarwin) start(scope *adapter.Scope) error {
 		return E.Cause(err, "create bridge tun")
 	}
 	scope.Add(tunInterface.Close)
+	b.tunName, err = tunInterface.Name()
+	if err != nil {
+		return E.Cause(err, "query bridge tun name")
+	}
+	b.anchorName = "com.apple/sing-box-" + b.tunName
 	b.tunInterface = tunInterface
 	err = tunInterface.Start()
 	if err != nil {

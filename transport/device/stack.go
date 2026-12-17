@@ -4,6 +4,7 @@ import (
 	"context"
 	"net"
 	"net/netip"
+	"slices"
 	"sync"
 
 	"github.com/sagernet/sing-box/common/interrupt"
@@ -45,7 +46,9 @@ func newStackDevice(options Options) (*stackDevice, error) {
 				options.Logger.Debug(E.Cause(err, "write packet batch"))
 			}
 		},
-		Route: options.Route,
+		Route:              options.Route,
+		RouteByDestination: options.RouteByDestination,
+		IsLocalAddress:     device.IsLocalAddress,
 	})
 	var err error
 	device.stack, err = newStack(options, device.memoryTun)
@@ -58,6 +61,14 @@ func newStackDevice(options Options) (*stackDevice, error) {
 
 func (d *stackDevice) Start() error {
 	return d.stack.Start()
+}
+
+func (d *stackDevice) IsLocalAddress(address netip.Addr) bool {
+	d.stateAccess.RLock()
+	defer d.stateAccess.RUnlock()
+	return slices.ContainsFunc(d.options.Configuration.Address, func(prefix netip.Prefix) bool {
+		return prefix.Addr() == address
+	})
 }
 
 func (d *stackDevice) UpdateConfiguration(configuration Configuration) error {
