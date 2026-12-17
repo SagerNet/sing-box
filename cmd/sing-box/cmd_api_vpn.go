@@ -24,6 +24,7 @@ func init() {
 		newVPNCommand(C.VPNOpenConnect, C.TypeOpenConnect),
 		newVPNCommand(C.VPNOpenVPN, C.TypeOpenVPNClient),
 		newVPNCommand(C.VPNIKEv2, C.TypeIKEv2Client),
+		newVPNCommand(C.VPNSSTP, C.TypeSSTPClient),
 	)
 }
 

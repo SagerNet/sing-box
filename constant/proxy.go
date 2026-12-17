@@ -28,6 +28,8 @@ const (
 	TypeHysteria2          = "hysteria2"
 	TypeIKEv2Client        = "ikev2-client"
 	TypeIKEv2Server        = "ikev2-server"
+	TypeSSTPClient         = "sstp-client"
+	TypeSSTPServer         = "sstp-server"
 	TypeOpenConnect        = "openconnect"
 	TypeOpenVPNClient      = "openvpn-client"
 	TypeOpenVPNServer      = "openvpn-server"
@@ -111,6 +113,10 @@ func ProxyDisplayName(proxyType string) string {
 		return VPNIKEv2 + " Client"
 	case TypeIKEv2Server:
 		return VPNIKEv2 + " Server"
+	case TypeSSTPClient:
+		return VPNSSTP + " Client"
+	case TypeSSTPServer:
+		return VPNSSTP + " Server"
 	case TypeOpenConnect:
 		return VPNOpenConnect
 	case TypeOpenVPNClient:
