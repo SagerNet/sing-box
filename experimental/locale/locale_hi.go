@@ -20,5 +20,8 @@ var localeHI = &Locale{
 	VPNAuthentication:       "प्रमाणीकरण आवश्यक",
 	VPNConnected:            "कनेक्ट किया गया",
 	VPNError:                "त्रुटि",
+	VPNUsername:             "यूज़रनेम",
+	VPNPassword:             "पासवर्ड",
+	VPNResponse:             "जवाब",
 	Unknown:                 "अज्ञात",
 }

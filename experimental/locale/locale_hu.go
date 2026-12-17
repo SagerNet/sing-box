@@ -20,5 +20,8 @@ var localeHU = &Locale{
 	VPNAuthentication:       "Hitelesítés szükséges",
 	VPNConnected:            "Csatlakoztatva",
 	VPNError:                "Hiba",
+	VPNUsername:             "Felhasználónév",
+	VPNPassword:             "Jelszó",
+	VPNResponse:             "Válasz",
 	Unknown:                 "Ismeretlen",
 }
