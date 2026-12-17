@@ -4,6 +4,7 @@ const (
 	VPNOpenConnect = "OpenConnect"
 	VPNOpenVPN     = "OpenVPN"
 	VPNIKEv2       = "IKEv2"
+	VPNSSTP        = "SSTP"
 )
 
 const (
