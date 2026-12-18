@@ -34,7 +34,7 @@ func init() {
 }
 
 func merge(outputPath string) error {
-	mergedOptions, err := readConfigAndMerge()
+	mergedOptions, err := readConfigAndMerge(globalCtx)
 	if err != nil {
 		return err
 	}

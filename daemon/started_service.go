@@ -1126,11 +1126,7 @@ func (s *StartedService) GetDeprecatedWarnings(ctx context.Context, empty *empty
 	}
 	boxService := s.instance
 	s.serviceAccess.RUnlock()
-	manager, isCollecting := service.FromContext[deprecated.Manager](boxService.ctx).(*deprecatedManager)
-	if !isCollecting {
-		return &DeprecatedWarnings{}, nil
-	}
-	notes := manager.Get()
+	notes := deprecated.Take(boxService.ctx)
 	selectedLocale := locale.FromContext(ctx)
 	return &DeprecatedWarnings{
 		Warnings: common.Map(notes, func(it deprecated.Note) *DeprecatedWarning {

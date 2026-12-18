@@ -27,7 +27,7 @@ func init() {
 }
 
 func check() error {
-	options, err := readConfigAndMerge()
+	options, err := readConfigAndMerge(globalCtx)
 	if err != nil {
 		return err
 	}

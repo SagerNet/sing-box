@@ -33,7 +33,7 @@ func init() {
 }
 
 func format() error {
-	optionsList, err := readConfig()
+	optionsList, err := readConfig(globalCtx)
 	if err != nil {
 		return err
 	}
