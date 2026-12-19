@@ -35,7 +35,7 @@ func newHTTP2Transport(rawDialer N.Dialer, baseTLSConfig tls.Config, options opt
 		nextProtos = append(nextProtos, "http/1.1")
 		transport.fallbackAuthority = make(map[string]struct{})
 	}
-	transport.h2Transport = NewHTTP2Transport(NewHTTP2Config(options), func(ctx context.Context, network, addr string) (net.Conn, error) {
+	transport.h2Transport = NewHTTP2Transport(newHTTP2Config(options), func(ctx context.Context, network, addr string) (net.Conn, error) {
 		if allowFallback && transport.isH2Fallback(addr) {
 			return nil, errHTTP2Fallback
 		}
