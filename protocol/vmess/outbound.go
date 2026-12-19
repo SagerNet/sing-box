@@ -28,6 +28,7 @@ func RegisterOutbound(registry *outbound.Registry) {
 }
 
 var (
+	_ adapter.IPOnlyOutbound          = (*Outbound)(nil)
 	_ adapter.OutboundWithMultiplex   = (*Outbound)(nil)
 	_ adapter.InterfaceUpdateListener = (*Outbound)(nil)
 	_ adapter.IdleConnectionKeeper    = (*Outbound)(nil)
@@ -165,6 +166,10 @@ func (h *Outbound) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 		scope.Add(h.multiplexDialer.Close)
 	}
 	return nil
+}
+
+func (h *Outbound) IPOnly(metadata *adapter.InboundContext) bool {
+	return metadata.Network == N.NetworkUDP && h.multiplexDialer == nil && h.packetAddr && !metadata.UDPConnect
 }
 
 func (h *Outbound) DialContext(ctx context.Context, network string, destination M.Socksaddr) (net.Conn, error) {

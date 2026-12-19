@@ -32,7 +32,7 @@ import (
 )
 
 var (
-	_ adapter.Outbound                   = (*TailcatOutbound)(nil)
+	_ adapter.IPOnlyOutbound             = (*TailcatOutbound)(nil)
 	_ adapter.IdleConnectionKeeper       = (*TailcatOutbound)(nil)
 	_ adapter.OutboundWithMultiplex      = (*TailcatOutbound)(nil)
 	_ adapter.InterfaceUpdateListener    = (*TailcatOutbound)(nil)
@@ -239,6 +239,10 @@ func (o *TailcatOutbound) InterfaceUpdated(ctx context.Context) {
 	if o.node != nil {
 		o.node.interfaceUpdated()
 	}
+}
+
+func (o *TailcatOutbound) IPOnly(metadata *adapter.InboundContext) bool {
+	return true
 }
 
 func (o *TailcatOutbound) DialContext(ctx context.Context, network string, destination M.Socksaddr) (net.Conn, error) {
