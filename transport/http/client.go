@@ -34,20 +34,21 @@ type tlsDialer interface {
 }
 
 type ClientOptions struct {
-	Dialer                 N.Dialer
-	HTTP1Dialer            N.Dialer
-	RawDialer              N.Dialer
-	TLSConfig              aTLS.Config
-	Server                 M.Socksaddr
-	Authority              string
-	Username               string
-	Password               string
-	Path                   string
-	Headers                http.Header
-	Version                int
-	DisableVersionFallback bool
-	HTTP2Options           option.HTTP2Options
-	HTTP3Options           option.QUICOptions
+	Dialer                     N.Dialer
+	HTTP1Dialer                N.Dialer
+	RawDialer                  N.Dialer
+	TLSConfig                  aTLS.Config
+	Server                     M.Socksaddr
+	Authority                  string
+	Username                   string
+	Password                   string
+	Path                       string
+	Headers                    http.Header
+	Version                    int
+	DisableVersionFallback     bool
+	ConnectionRotationInterval time.Duration
+	HTTP2Options               option.HTTP2Options
+	HTTP3Options               option.QUICOptions
 }
 
 type http3Client interface {
@@ -162,7 +163,7 @@ func NewClient(options ClientOptions) (*Client, error) {
 		client.authorization = "Basic " + base64.StdEncoding.EncodeToString([]byte(options.Username+":"+options.Password))
 	}
 	if dialer, isTLSDialer := options.Dialer.(tlsDialer); isTLSDialer && client.version >= 2 {
-		if err := client.initHTTP2(dialer, options.HTTP2Options); err != nil {
+		if err := client.initHTTP2(dialer, options); err != nil {
 			return nil, err
 		}
 	} else if client.version == 2 && options.DisableVersionFallback {

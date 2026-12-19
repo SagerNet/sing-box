@@ -5,6 +5,7 @@ import (
 	"net/http"
 	"sync"
 	"sync/atomic"
+	"time"
 
 	"github.com/sagernet/sing-box/adapter"
 	E "github.com/sagernet/sing/common/exceptions"
@@ -20,10 +21,12 @@ type innerTransport interface {
 var _ adapter.HTTPTransport = (*ManagedTransport)(nil)
 
 type ManagedTransport struct {
-	epoch         atomic.Pointer[transportEpoch]
-	rebuildAccess sync.Mutex
-	factory       func() (innerTransport, error)
-	cheapRebuild  bool
+	epoch            atomic.Pointer[transportEpoch]
+	rebuildAccess    sync.Mutex
+	factory          func(*versionFallback) (innerTransport, error)
+	allowFallback    bool
+	rotationInterval time.Duration
+	cheapRebuild     bool
 
 	dialer          N.Dialer
 	headers         http.Header
@@ -36,6 +39,9 @@ type ManagedTransport struct {
 
 type transportEpoch struct {
 	transport innerTransport
+	fallback  *versionFallback
+	start     sync.Once
+	deadline  time.Time
 	active    atomic.Int64
 	marked    atomic.Bool
 	closeOnce sync.Once
@@ -63,31 +69,51 @@ func (b *managedResponseBody) Close() error {
 	return err
 }
 
-func (t *ManagedTransport) getEpoch() (*transportEpoch, error) {
-	epoch := t.epoch.Load()
-	if epoch != nil {
-		return epoch, nil
-	}
-	t.rebuildAccess.Lock()
-	defer t.rebuildAccess.Unlock()
-	epoch = t.epoch.Load()
-	if epoch != nil {
-		return epoch, nil
-	}
-	inner, err := t.factory()
-	if err != nil {
-		return nil, err
-	}
-	epoch = &transportEpoch{transport: inner}
-	t.epoch.Store(epoch)
-	return epoch, nil
+func (e *transportEpoch) expired(interval time.Duration) bool {
+	now := time.Now()
+	e.start.Do(func() {
+		e.deadline = now.Add(interval)
+	})
+	return !now.Before(e.deadline)
 }
 
-func (t *ManagedTransport) acquireEpoch() (*transportEpoch, error) {
+func (t *ManagedTransport) rebuild(previous *transportEpoch) error {
+	t.rebuildAccess.Lock()
+	defer t.rebuildAccess.Unlock()
+	if t.epoch.Load() != previous {
+		return nil
+	}
+	next := &transportEpoch{}
+	if previous != nil {
+		next.fallback = previous.fallback
+	} else if t.allowFallback {
+		next.fallback = &versionFallback{}
+	}
+	var err error
+	next.transport, err = t.factory(next.fallback)
+	if err != nil {
+		return err
+	}
+	if !t.epoch.CompareAndSwap(previous, next) {
+		return next.transport.Close()
+	}
+	if previous != nil {
+		previous.transport.CloseIdleConnections()
+		t.retireEpoch(previous)
+	}
+	return nil
+}
+
+func (t *ManagedTransport) acquireEpoch(request *http.Request) (*transportEpoch, error) {
+	rotate := t.rotationInterval > 0 && request.URL.Scheme == "https" && !requestRequiresHTTP1(request)
 	for {
-		epoch, err := t.getEpoch()
-		if err != nil {
-			return nil, err
+		epoch := t.epoch.Load()
+		if epoch == nil || rotate && epoch.expired(t.rotationInterval) {
+			err := t.rebuild(epoch)
+			if err != nil {
+				return nil, err
+			}
+			continue
 		}
 		epoch.active.Add(1)
 		if epoch == t.epoch.Load() {
@@ -114,7 +140,7 @@ func (t *ManagedTransport) retireEpoch(epoch *transportEpoch) {
 }
 
 func (t *ManagedTransport) RoundTrip(request *http.Request) (*http.Response, error) {
-	epoch, err := t.acquireEpoch()
+	epoch, err := t.acquireEpoch(request)
 	if err != nil {
 		return nil, E.Cause(err, "rebuild http transport")
 	}
@@ -152,14 +178,7 @@ func (t *ManagedTransport) CloseIdleConnections() {
 func (t *ManagedTransport) Reset() {
 	oldEpoch := t.epoch.Swap(nil)
 	if t.cheapRebuild {
-		t.rebuildAccess.Lock()
-		if t.epoch.Load() == nil {
-			inner, err := t.factory()
-			if err == nil {
-				t.epoch.Store(&transportEpoch{transport: inner})
-			}
-		}
-		t.rebuildAccess.Unlock()
+		_ = t.rebuild(nil)
 	}
 	t.retireEpoch(oldEpoch)
 }
