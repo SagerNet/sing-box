@@ -4227,6 +4227,9 @@
             "on_demand": {
               "type": "boolean"
             },
+            "connection_rotation_interval": {
+              "$ref": "#/$defs/Duration"
+            },
             "idle_timeout": {
               "$ref": "#/$defs/Duration"
             },
@@ -6280,6 +6283,9 @@
         "headers": {
           "$ref": "#/$defs/HTTPHeader"
         },
+        "connection_rotation_interval": {
+          "$ref": "#/$defs/Duration"
+        },
         "tls": {
           "$ref": "#/$defs/OutboundTLSOptions"
         },
@@ -6452,6 +6458,9 @@
             },
             "headers": {
               "$ref": "#/$defs/HTTPHeader"
+            },
+            "connection_rotation_interval": {
+              "$ref": "#/$defs/Duration"
             },
             "tls": {
               "$ref": "#/$defs/OutboundTLSOptions"
@@ -12973,6 +12982,9 @@
             "disable_version_fallback": {
               "type": "boolean"
             },
+            "connection_rotation_interval": {
+              "$ref": "#/$defs/Duration"
+            },
             "idle_timeout": {
               "$ref": "#/$defs/Duration"
             },
@@ -17725,6 +17737,9 @@
                         "headers": {
                           "$ref": "#/$defs/HTTPHeader"
                         },
+                        "connection_rotation_interval": {
+                          "$ref": "#/$defs/Duration"
+                        },
                         "tls": {
                           "$ref": "#/$defs/OutboundTLSOptions"
                         },
@@ -17906,6 +17921,9 @@
                           },
                           "headers": {
                             "$ref": "#/$defs/HTTPHeader"
+                          },
+                          "connection_rotation_interval": {
+                            "$ref": "#/$defs/Duration"
                           },
                           "tls": {
                             "$ref": "#/$defs/OutboundTLSOptions"

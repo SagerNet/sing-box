@@ -31,18 +31,23 @@ type QUICOptions struct {
 	DisablePathMTUDiscovery bool `json:"disable_path_mtu_discovery,omitempty"`
 }
 
+type HTTPClientTransportOptions struct {
+	ConnectionRotationInterval badoption.Duration `json:"connection_rotation_interval,omitempty"`
+	HTTP2Options               HTTP2Options       `json:"-"`
+	HTTP3Options               QUICOptions        `json:"-"`
+}
+
 type _HTTPClientOptions struct {
-	Tag                     string               `json:"tag,omitempty"`
-	Engine                  string               `json:"engine,omitempty" enum:"go,apple"`
-	Version                 int                  `json:"version,omitempty" enum:"0,1,2,3"`
-	DisableVersionFallback  bool                 `json:"disable_version_fallback,omitempty"`
-	Headers                 badoption.HTTPHeader `json:"headers,omitempty"`
-	HTTP2Options            HTTP2Options         `json:"-"`
-	HTTP3Options            QUICOptions          `json:"-"`
-	DefaultOutbound         bool                 `json:"-"`
-	DisableEmptyDirectCheck bool                 `json:"-"`
-	ResolveOnDetour         bool                 `json:"-"`
-	DirectResolver          bool                 `json:"-"`
+	Tag                    string               `json:"tag,omitempty"`
+	Engine                 string               `json:"engine,omitempty" enum:"go,apple"`
+	Version                int                  `json:"version,omitempty" enum:"0,1,2,3"`
+	DisableVersionFallback bool                 `json:"disable_version_fallback,omitempty"`
+	Headers                badoption.HTTPHeader `json:"headers,omitempty"`
+	HTTPClientTransportOptions
+	DefaultOutbound         bool `json:"-"`
+	DisableEmptyDirectCheck bool `json:"-"`
+	ResolveOnDetour         bool `json:"-"`
+	DirectResolver          bool `json:"-"`
 	OutboundTLSOptionsContainer
 	DialerOptions
 }
@@ -72,7 +77,7 @@ func (o HTTPClientOptions) MarshalJSON() ([]byte, error) {
 	if o.Tag != "" {
 		return json.Marshal(o.Tag)
 	}
-	return badjson.MarshallObjects(_HTTPClientOptions(o), httpClientVariant(_HTTPClientOptions(o)))
+	return badjson.MarshallObjects(_HTTPClientOptions(o), o.versionOptions(o.Version))
 }
 
 func (o *HTTPClientOptions) UnmarshalJSONContext(ctx context.Context, content []byte) error {
@@ -85,7 +90,7 @@ func (o *HTTPClientOptions) UnmarshalJSONContext(ctx context.Context, content []
 	if err != nil {
 		return err
 	}
-	err = unmarshalHTTPVersionOptions(ctx, content, &options, options.Version, &options.HTTP2Options, &options.HTTP3Options)
+	err = options.unmarshalVersionOptions(ctx, content, &options, options.Version)
 	if err != nil {
 		return err
 	}
@@ -95,7 +100,7 @@ func (o *HTTPClientOptions) UnmarshalJSONContext(ctx context.Context, content []
 }
 
 func (h HTTPClient) MarshalJSON() ([]byte, error) {
-	return badjson.MarshallObjects(_HTTPClientOptions(h), httpClientVariant(_HTTPClientOptions(h)))
+	return badjson.MarshallObjects(_HTTPClientOptions(h), h.versionOptions(h.Version))
 }
 
 func (h *HTTPClient) UnmarshalJSONContext(ctx context.Context, content []byte) error {
@@ -103,17 +108,20 @@ func (h *HTTPClient) UnmarshalJSONContext(ctx context.Context, content []byte) e
 	if err != nil {
 		return err
 	}
-	return unmarshalHTTPVersionOptions(ctx, content, (*_HTTPClientOptions)(h), h.Version, &h.HTTP2Options, &h.HTTP3Options)
+	return h.unmarshalVersionOptions(ctx, content, (*_HTTPClientOptions)(h), h.Version)
 }
 
-func unmarshalHTTPVersionOptions(ctx context.Context, content []byte, baseStruct any, version int, http2Options *HTTP2Options, http3Options *QUICOptions) error {
+func (o *HTTPClientTransportOptions) unmarshalVersionOptions(ctx context.Context, content []byte, baseStruct any, version int) error {
 	switch version {
 	case 1:
+		if o.ConnectionRotationInterval != 0 {
+			return E.New("connection_rotation_interval requires HTTP/2 or HTTP/3")
+		}
 		return json.UnmarshalContextDisallowUnknownFields(ctx, content, baseStruct)
 	case 0, 2:
-		return badjson.UnmarshallExcludedContext(ctx, content, baseStruct, http2Options)
+		return badjson.UnmarshallExcludedContext(ctx, content, baseStruct, &o.HTTP2Options)
 	case 3:
-		return badjson.UnmarshallExcludedContext(ctx, content, baseStruct, http3Options)
+		return badjson.UnmarshallExcludedContext(ctx, content, baseStruct, &o.HTTP3Options)
 	default:
 		return E.New("unknown HTTP version: ", version)
 	}
@@ -151,21 +159,15 @@ func httpVersionsVariant(versions []int, http2Options HTTP2Options, http3Options
 	}
 }
 
-func httpVersionVariant(version int, http2Options HTTP2Options, http3Options QUICOptions) any {
+func (o HTTPClientTransportOptions) versionOptions(version int) any {
 	switch version {
-	case 1:
-		return nil
 	case 0, 2:
-		return http2Options
+		return o.HTTP2Options
 	case 3:
-		return http3Options
+		return o.HTTP3Options
 	default:
 		return nil
 	}
-}
-
-func httpClientVariant(options _HTTPClientOptions) any {
-	return httpVersionVariant(options.Version, options.HTTP2Options, options.HTTP3Options)
 }
 
 func describeHTTPClientObject(builder schema.Builder) (*schema.Node, error) {

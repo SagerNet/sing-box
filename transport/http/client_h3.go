@@ -29,24 +29,27 @@ func init() {
 }
 
 type http3ClientImpl struct {
-	dialer        N.Dialer
-	tlsConfig     aTLS.Config
-	server        M.Socksaddr
-	authority     string
-	headers       http.Header
-	authorization string
-	quicConfig    *quic.Config
-	allowFallback bool
-	transport     *http3.Transport
-	closeIdle     *atomic.Bool
-	access        sync.Mutex
-	conn          *http3Conn
-	dial          *dialOffer
+	dialer           N.Dialer
+	tlsConfig        aTLS.Config
+	server           M.Socksaddr
+	authority        string
+	headers          http.Header
+	authorization    string
+	quicConfig       *quic.Config
+	allowFallback    bool
+	rotationInterval time.Duration
+	transport        *http3.Transport
+	closeIdle        *atomic.Bool
+	access           sync.Mutex
+	conn             *http3Conn
+	draining         map[*http3Conn]struct{}
+	dial             *dialOffer
 }
 
 type http3Conn struct {
 	*http3.ClientConn
-	streams int
+	streams  int
+	rotateAt time.Time
 }
 
 func newHTTP3Client(options ClientOptions, authorization string, closeIdle *atomic.Bool) (http3Client, error) {
@@ -71,27 +74,30 @@ func newHTTP3Client(options ClientOptions, authorization string, closeIdle *atom
 		headers.Del("Host")
 	}
 	return &http3ClientImpl{
-		dialer:        dialer,
-		tlsConfig:     options.TLSConfig,
-		server:        options.Server,
-		authority:     authority,
-		headers:       headers,
-		authorization: authorization,
-		quicConfig:    quicConfig,
-		allowFallback: !options.DisableVersionFallback,
-		transport:     &http3.Transport{EnableDatagrams: true, DisableCompression: true},
-		closeIdle:     closeIdle,
+		dialer:           dialer,
+		tlsConfig:        options.TLSConfig,
+		server:           options.Server,
+		authority:        authority,
+		headers:          headers,
+		authorization:    authorization,
+		quicConfig:       quicConfig,
+		allowFallback:    !options.DisableVersionFallback,
+		rotationInterval: options.ConnectionRotationInterval,
+		transport:        &http3.Transport{EnableDatagrams: true, DisableCompression: true},
+		closeIdle:        closeIdle,
 	}, nil
 }
 
 func (c *http3ClientImpl) acquire(ctx context.Context) (*http3Conn, error) {
 	for {
 		c.access.Lock()
-		if c.conn != nil && c.conn.Context().Err() == nil {
-			conn := c.conn
-			conn.streams++
-			c.access.Unlock()
-			return conn, nil
+		if conn := c.conn; conn != nil && conn.Context().Err() == nil {
+			if conn.rotateAt.IsZero() || time.Now().Before(conn.rotateAt) {
+				conn.streams++
+				c.access.Unlock()
+				return conn, nil
+			}
+			c.retire()
 		}
 		offer := c.dial
 		if offer == nil {
@@ -145,18 +151,37 @@ func (c *http3ClientImpl) dialConn(ctx context.Context, offer *dialOffer) (*http
 		return nil, net.ErrClosed
 	}
 	c.conn = &http3Conn{ClientConn: c.transport.NewClientConn(quicConn), streams: 1}
+	if c.rotationInterval > 0 {
+		c.conn.rotateAt = time.Now().Add(c.rotationInterval)
+	}
 	return c.conn, nil
+}
+
+func (c *http3ClientImpl) retire() {
+	conn := c.conn
+	c.conn = nil
+	if conn.streams == 0 {
+		conn.CloseWithError(0, "")
+		return
+	}
+	if c.draining == nil {
+		c.draining = make(map[*http3Conn]struct{})
+	}
+	c.draining[conn] = struct{}{}
 }
 
 func (c *http3ClientImpl) release(conn *http3Conn, keepSession bool) {
 	c.access.Lock()
 	defer c.access.Unlock()
 	conn.streams--
-	if conn.streams == 0 && !keepSession && c.closeIdle.Load() {
+	if conn.streams != 0 {
+		return
+	}
+	if conn != c.conn {
+		delete(c.draining, conn)
 		conn.CloseWithError(0, "")
-		if c.conn == conn {
-			c.conn = nil
-		}
+	} else if !keepSession && c.closeIdle.Load() {
+		c.retire()
 	}
 }
 
@@ -187,7 +212,7 @@ func (c *http3ClientImpl) openRequestStream(ctx context.Context, extendedConnect
 			if retry && errors.Is(err, http3.ErrNoMoreStreams) {
 				c.access.Lock()
 				if c.conn == conn {
-					c.conn = nil
+					c.retire()
 				}
 				c.access.Unlock()
 				c.release(conn, keepSession)
@@ -303,8 +328,7 @@ func (c *http3ClientImpl) CloseIdleConnections() {
 	c.access.Lock()
 	defer c.access.Unlock()
 	if c.conn != nil && c.conn.streams == 0 {
-		c.conn.CloseWithError(0, "")
-		c.conn = nil
+		c.retire()
 	}
 }
 
@@ -316,6 +340,10 @@ func (c *http3ClientImpl) ResetConnection() {
 		c.conn.CloseWithError(0, "")
 		c.conn = nil
 	}
+	for conn := range c.draining {
+		conn.CloseWithError(0, "")
+	}
+	clear(c.draining)
 }
 
 func (c *http3ClientImpl) Close() error {

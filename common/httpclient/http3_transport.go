@@ -8,7 +8,6 @@ import (
 	"errors"
 	"io"
 	"net/http"
-	"sync"
 	"time"
 
 	"github.com/sagernet/quic-go"
@@ -25,17 +24,11 @@ type http3Transport struct {
 	h3Transport *http3.Transport
 }
 
-type http3BrokenEntry struct {
-	until   time.Time
-	backoff time.Duration
-}
-
 type http3FallbackTransport struct {
 	h3Transport   *http3.Transport
 	h2Fallback    innerTransport
 	fallbackDelay time.Duration
-	brokenAccess  sync.Mutex
-	broken        map[string]http3BrokenEntry
+	*versionFallback
 }
 
 func newHTTP3RoundTripper(
@@ -84,15 +77,15 @@ func newHTTP3Transport(
 func newHTTP3FallbackTransport(
 	rawDialer N.Dialer,
 	baseTLSConfig tls.Config,
-	h2Fallback innerTransport,
+	h2Fallback *http2Transport,
 	options option.QUICOptions,
 	fallbackDelay time.Duration,
 ) (innerTransport, error) {
 	return &http3FallbackTransport{
-		h3Transport:   newHTTP3RoundTripper(rawDialer, baseTLSConfig, options),
-		h2Fallback:    h2Fallback,
-		fallbackDelay: fallbackDelay,
-		broken:        make(map[string]http3BrokenEntry),
+		h3Transport:     newHTTP3RoundTripper(rawDialer, baseTLSConfig, options),
+		h2Fallback:      h2Fallback,
+		fallbackDelay:   fallbackDelay,
+		versionFallback: h2Fallback.versionFallback,
 	}, nil
 }
 
@@ -271,7 +264,7 @@ func (t *http3FallbackTransport) Close() error {
 	return t.h3Transport.Close()
 }
 
-func (t *http3FallbackTransport) h3Broken(authority string) bool {
+func (t *versionFallback) h3Broken(authority string) bool {
 	t.brokenAccess.Lock()
 	defer t.brokenAccess.Unlock()
 	entry, found := t.broken[authority]
@@ -285,15 +278,18 @@ func (t *http3FallbackTransport) h3Broken(authority string) bool {
 	return true
 }
 
-func (t *http3FallbackTransport) clearH3Broken(authority string) {
+func (t *versionFallback) clearH3Broken(authority string) {
 	t.brokenAccess.Lock()
 	delete(t.broken, authority)
 	t.brokenAccess.Unlock()
 }
 
-func (t *http3FallbackTransport) markH3Broken(authority string) {
+func (t *versionFallback) markH3Broken(authority string) {
 	t.brokenAccess.Lock()
 	defer t.brokenAccess.Unlock()
+	if t.broken == nil {
+		t.broken = make(map[string]http3BrokenEntry)
+	}
 	entry := t.broken[authority]
 	if entry.backoff == 0 {
 		entry.backoff = 5 * time.Minute

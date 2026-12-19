@@ -108,14 +108,15 @@ func NewClientEndpoint(ctx context.Context, router adapter.Router, logger log.Co
 		}
 	}
 	httpClient, err := http.NewClientWithTLS(ctx, logger, outboundDialer, options.ServerOptions, common.PtrValueOrDefault(options.TLS), options.DomainResolver, http.ClientOptions{
-		Authority:              authority,
-		Username:               options.Username,
-		Password:               options.Password,
-		Headers:                headers,
-		Version:                version,
-		DisableVersionFallback: options.DisableVersionFallback,
-		HTTP2Options:           http2Options,
-		HTTP3Options:           options.HTTP3Options,
+		Authority:                  authority,
+		Username:                   options.Username,
+		Password:                   options.Password,
+		Headers:                    headers,
+		Version:                    version,
+		DisableVersionFallback:     options.DisableVersionFallback,
+		ConnectionRotationInterval: time.Duration(options.ConnectionRotationInterval),
+		HTTP2Options:               http2Options,
+		HTTP3Options:               options.HTTP3Options,
 	})
 	if err != nil {
 		return nil, err
