@@ -39,11 +39,11 @@ require (
 	github.com/sagernet/netlink v0.0.0-20261125120807-b006b90aa077
 	github.com/sagernet/nftables v0.3.0-mod.4.0.20261114074246-0b310c3e010b
 	github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1
-	github.com/sagernet/sing v0.9.7-0.20261215065026-5380e42d66c5
+	github.com/sagernet/sing v0.9.7-0.20261219001901-c2d2d0790875
 	github.com/sagernet/sing-anytls v0.0.0-20261130041010-3d7db6ab4eb1
 	github.com/sagernet/sing-cloudflared v0.1.4-0.20261215151234-52a3a5dde868
 	github.com/sagernet/sing-ikev2 v0.0.0-20261217042009-10b5bf01520b
-	github.com/sagernet/sing-mux v0.3.10-0.20261130041448-9cdc0254e52b
+	github.com/sagernet/sing-mux v0.3.10-0.20261218213903-3bbfeb3d261e
 	github.com/sagernet/sing-openconnect v0.1.1-0.20261219010209-a3fcf367a93b
 	github.com/sagernet/sing-openvpn v0.1.1-0.20261217042010-ab47cee6201b
 	github.com/sagernet/sing-quic v0.7.2-0.20261207120018-5d931954bd65
