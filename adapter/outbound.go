@@ -31,6 +31,11 @@ type OutboundWithMultiplex interface {
 	MultiplexEnabled() bool
 }
 
+type IPOnlyOutbound interface {
+	Outbound
+	IPOnly(metadata *InboundContext) bool
+}
+
 type FlowOutbound interface {
 	Outbound
 	tun.Port
