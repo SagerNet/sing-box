@@ -320,6 +320,7 @@ type RouteActionSniff struct {
 }
 
 type RouteActionResolve struct {
+	RouteOnly              bool                  `json:"route_only,omitempty"`
 	Server                 string                `json:"server,omitempty" reference:"dns_server"`
 	Timeout                badoption.Duration    `json:"timeout,omitempty"`
 	Strategy               DomainStrategy        `json:"strategy,omitempty"`
