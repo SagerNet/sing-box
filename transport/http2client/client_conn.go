@@ -32,6 +32,7 @@ type clientConn struct {
 	access     sync.Mutex
 	err        error
 	draining   bool
+	rotateAt   time.Time
 	done       chan struct{}
 	settings   chan struct{}
 	closeIdle  *atomic.Bool
@@ -110,6 +111,11 @@ func (cc *clientConn) state(extended bool) connState {
 	if cc.err != nil || cc.draining {
 		return connUnavailable
 	}
+	if !cc.rotateAt.IsZero() && !time.Now().Before(cc.rotateAt) {
+		cc.draining = true
+		cc.writeReady.Signal()
+		return connUnavailable
+	}
 	if extended || cc.nextID > 1 {
 		select {
 		case <-cc.settings:
@@ -141,6 +147,9 @@ func (cc *clientConn) openStream(request Request, keep bool) (*StreamConn, error
 		written:       make(chan writeResult, 1),
 		readDeadline:  pipe.MakeDeadline(),
 		writeDeadline: pipe.MakeDeadline(),
+	}
+	if cc.nextID == 1 && cc.config.ConnectionRotationInterval > 0 {
+		cc.rotateAt = time.Now().Add(cc.config.ConnectionRotationInterval)
 	}
 	cc.streams[stream.id] = stream
 	cc.nextID += 2

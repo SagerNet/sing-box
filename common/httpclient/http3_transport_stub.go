@@ -14,7 +14,7 @@ import (
 func newHTTP3FallbackTransport(
 	rawDialer N.Dialer,
 	baseTLSConfig tls.Config,
-	h2Fallback innerTransport,
+	h2Fallback *http2Transport,
 	options option.QUICOptions,
 	fallbackDelay time.Duration,
 ) (innerTransport, error) {

@@ -6,23 +6,24 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/sagernet/sing-box/option"
 	"github.com/sagernet/sing-box/transport/http2client"
 	M "github.com/sagernet/sing/common/metadata"
 )
 
-func (c *Client) initHTTP2(dialer tlsDialer, options option.HTTP2Options) error {
+func (c *Client) initHTTP2(dialer tlsDialer, options ClientOptions) error {
 	header, err := http2client.NewHeader(buildRequestHeader(c.headers, c.authorization, false))
 	if err != nil {
 		return err
 	}
 	c.http2ConnectHeader = header
+	http2Options := options.HTTP2Options
 	c.http2 = http2client.NewClient(http2client.Config{
-		StreamReceiveWindow:     options.StreamReceiveWindow.Value(),
-		ConnectionReceiveWindow: options.ConnectionReceiveWindow.Value(),
-		MaxConcurrentStreams:    options.MaxConcurrentStreams,
-		SendPingTimeout:         time.Duration(options.KeepAlivePeriod),
-		PingTimeout:             time.Duration(options.IdleTimeout),
+		StreamReceiveWindow:        http2Options.StreamReceiveWindow.Value(),
+		ConnectionReceiveWindow:    http2Options.ConnectionReceiveWindow.Value(),
+		ConnectionRotationInterval: options.ConnectionRotationInterval,
+		MaxConcurrentStreams:       http2Options.MaxConcurrentStreams,
+		SendPingTimeout:            time.Duration(http2Options.KeepAlivePeriod),
+		PingTimeout:                time.Duration(http2Options.IdleTimeout),
 	}, func(ctx context.Context) (net.Conn, bool, error) {
 		return c.dialHTTP2(ctx, dialer)
 	})
