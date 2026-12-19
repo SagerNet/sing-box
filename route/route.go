@@ -149,7 +149,7 @@ func (r *Router) routeConnection(ctx context.Context, conn net.Conn, metadata ad
 	if selectedRule == nil {
 		selectedOutbound = r.outbound.Default()
 	}
-	chain, err := resolveOutbound(selectedOutbound, N.NetworkTCP)
+	chain, err := resolveOutbound(selectedOutbound, &metadata)
 	if err != nil {
 		buf.ReleaseMulti(buffers)
 		return err
@@ -176,7 +176,8 @@ func (r *Router) routeConnection(ctx context.Context, conn net.Conn, metadata ad
 	return nil
 }
 
-func resolveOutbound(outbound adapter.Outbound, network string) ([]adapter.Outbound, error) {
+func resolveOutbound(outbound adapter.Outbound, metadata *adapter.InboundContext) ([]adapter.Outbound, error) {
+	network := metadata.Network
 	chain := []adapter.Outbound{outbound}
 	for {
 		group, isGroup := outbound.(adapter.OutboundGroup)
@@ -192,7 +193,21 @@ func resolveOutbound(outbound adapter.Outbound, network string) ([]adapter.Outbo
 	if !common.Contains(outbound.Network(), network) {
 		return nil, E.New(strings.ToUpper(network), " is not supported by outbound: ", outbound.Tag())
 	}
+	if metadata.DestinationAddressesRouteOnly && !outboundRequiresIP(outbound, metadata) {
+		metadata.DestinationAddresses = nil
+	}
 	return chain, nil
+}
+
+func outboundRequiresIP(outbound adapter.Outbound, metadata *adapter.InboundContext) bool {
+	switch outbound := outbound.(type) {
+	case adapter.FlowOutbound:
+		return true
+	case adapter.IPOnlyOutbound:
+		return outbound.IPOnly(metadata)
+	default:
+		return false
+	}
 }
 
 func registerInterrupt(chain []adapter.Outbound, closer io.Closer, onClose N.CloseHandlerFunc) N.CloseHandlerFunc {
@@ -306,7 +321,7 @@ func (r *Router) routePacketConnection(ctx context.Context, conn N.PacketConn, m
 	if selectedRule == nil || selectReturn {
 		selectedOutbound = r.outbound.Default()
 	}
-	chain, err := resolveOutbound(selectedOutbound, N.NetworkUDP)
+	chain, err := resolveOutbound(selectedOutbound, &metadata)
 	if err != nil {
 		N.ReleaseMultiPacketBuffer(packetBuffers)
 		return err
@@ -447,6 +462,8 @@ func (r *Router) PreMatch(metadata adapter.InboundContext, firstPacket []byte) a
 
 func applyRouteOptionsOverride(metadata *adapter.InboundContext, routeOptions *R.RuleActionRouteOptions) {
 	if routeOptions.OverrideAddress.IsValid() {
+		metadata.DestinationAddresses = nil
+		metadata.DestinationAddressesRouteOnly = false
 		metadata.Destination = M.Socksaddr{
 			Addr: routeOptions.OverrideAddress.Addr,
 			Port: metadata.Destination.Port,
@@ -477,7 +494,7 @@ func (r *Router) preMatchFlow(ctx context.Context, metadata *adapter.InboundCont
 			return continueResult
 		}
 	}
-	chain, err := resolveOutbound(outbound, metadata.Network)
+	chain, err := resolveOutbound(outbound, metadata)
 	if err != nil {
 		return continueResult
 	}
@@ -642,9 +659,6 @@ match:
 			// TODO: add nat
 			if (routeOptions.OverrideAddress.IsValid() || routeOptions.OverridePort > 0) && !metadata.RouteOriginalDestination.IsValid() {
 				metadata.RouteOriginalDestination = metadata.Destination
-			}
-			if routeOptions.OverrideAddress.IsValid() {
-				metadata.DestinationAddresses = nil
 			}
 			applyRouteOptionsOverride(metadata, routeOptions)
 			if routeOptions.NetworkStrategy != nil {
@@ -911,6 +925,7 @@ func (r *Router) actionResolve(ctx context.Context, metadata *adapter.InboundCon
 			return err
 		}
 		metadata.DestinationAddresses = addresses
+		metadata.DestinationAddressesRouteOnly = action.RouteOnly
 		r.logger.DebugContext(ctx, "resolved [", strings.Join(F.MapToString(metadata.DestinationAddresses), " "), "]")
 	}
 	return nil

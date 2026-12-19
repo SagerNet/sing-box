@@ -17249,6 +17249,9 @@
             "action": {
               "const": "resolve"
             },
+            "route_only": {
+              "type": "boolean"
+            },
             "server": {
               "type": "string",
               "x-tag-reference": "dns_server"

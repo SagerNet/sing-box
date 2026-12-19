@@ -24,7 +24,7 @@ func RegisterOutbound(registry *outbound.Registry) {
 	outbound.Register[option.SOCKSOutboundOptions](registry, C.TypeSOCKS, NewOutbound)
 }
 
-var _ adapter.Outbound = (*Outbound)(nil)
+var _ adapter.IPOnlyOutbound = (*Outbound)(nil)
 
 type Outbound struct {
 	outbound.Adapter
@@ -65,6 +65,10 @@ func NewOutbound(ctx context.Context, router adapter.Router, logger log.ContextL
 		}
 	}
 	return outbound, nil
+}
+
+func (h *Outbound) IPOnly(metadata *adapter.InboundContext) bool {
+	return h.resolve && (metadata.Network != N.NetworkUDP || h.uotClient == nil)
 }
 
 func (h *Outbound) DialContext(ctx context.Context, network string, destination M.Socksaddr) (net.Conn, error) {

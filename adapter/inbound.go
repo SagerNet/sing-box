@@ -88,6 +88,7 @@ type InboundContext struct {
 	FallbackDelay   time.Duration
 
 	DestinationAddresses                []netip.Addr
+	DestinationAddressesRouteOnly       bool
 	DNSResponse                         *dns.Msg
 	NamedDNSResponses                   map[string]*dns.Msg
 	DestinationAddressMatchFromResponse bool
