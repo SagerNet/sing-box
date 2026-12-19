@@ -13,12 +13,16 @@ import (
 	"github.com/sagernet/sing/common/json/badoption"
 )
 
-type HTTP2Options struct {
-	IdleTimeout             badoption.Duration       `json:"idle_timeout,omitempty"`
-	KeepAlivePeriod         badoption.Duration       `json:"keep_alive_period,omitempty"`
+type ReceiveWindowOptions struct {
 	StreamReceiveWindow     *byteformats.MemoryBytes `json:"stream_receive_window,omitempty"`
 	ConnectionReceiveWindow *byteformats.MemoryBytes `json:"connection_receive_window,omitempty"`
-	MaxConcurrentStreams    int                      `json:"max_concurrent_streams,omitempty"`
+}
+
+type HTTP2Options struct {
+	IdleTimeout     badoption.Duration `json:"idle_timeout,omitempty"`
+	KeepAlivePeriod badoption.Duration `json:"keep_alive_period,omitempty"`
+	ReceiveWindowOptions
+	MaxConcurrentStreams int `json:"max_concurrent_streams,omitempty"`
 }
 
 type QUICOptions struct {
