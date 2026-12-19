@@ -38,8 +38,7 @@ type _MASQUEClientEndpointOptions struct {
 	AdvertiseRoutes         []netip.Prefix                   `json:"advertise_routes,omitempty"`
 	UDPTimeout              badoption.Duration               `json:"udp_timeout,omitempty"`
 	OnDemand                bool                             `json:"on_demand,omitempty"`
-	HTTP2Options            HTTP2Options                     `json:"-"`
-	HTTP3Options            QUICOptions                      `json:"-"`
+	HTTPClientTransportOptions
 }
 
 type MASQUEClientEndpointOptions _MASQUEClientEndpointOptions
@@ -52,7 +51,7 @@ func (o MASQUEClientEndpointOptions) ResolvedVersion() int {
 }
 
 func (o MASQUEClientEndpointOptions) MarshalJSON() ([]byte, error) {
-	return badjson.MarshallObjects(_MASQUEClientEndpointOptions(o), httpVersionVariant(o.ResolvedVersion(), o.HTTP2Options, o.HTTP3Options))
+	return badjson.MarshallObjects(_MASQUEClientEndpointOptions(o), o.versionOptions(o.ResolvedVersion()))
 }
 
 func (o *MASQUEClientEndpointOptions) UnmarshalJSONContext(ctx context.Context, content []byte) error {
@@ -60,7 +59,7 @@ func (o *MASQUEClientEndpointOptions) UnmarshalJSONContext(ctx context.Context, 
 	if err != nil {
 		return err
 	}
-	return unmarshalHTTPVersionOptions(ctx, content, (*_MASQUEClientEndpointOptions)(o), o.ResolvedVersion(), &o.HTTP2Options, &o.HTTP3Options)
+	return o.unmarshalVersionOptions(ctx, content, (*_MASQUEClientEndpointOptions)(o), o.ResolvedVersion())
 }
 
 func (o MASQUEClientEndpointOptions) DescribeSchema(builder schema.Builder) (*schema.Node, error) {
