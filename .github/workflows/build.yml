@@ -1056,11 +1056,22 @@ jobs:
       - name: Sign and package
         shell: bash
         run: make -C clients/windows setup ARCH=${{ matrix.arch }}
+      - name: Archive NativeAOT symbols
+        working-directory: clients/windows
+        run: |-
+          $native = "bin/Release/*/win-${{ matrix.arch }}/native"
+          $symbols = Get-Item "SFW/$native/SFW.pdb", "Service/$native/SFW.Service.pdb"
+          if ($symbols.Count -ne 2) { throw "Expected native symbols for SFW and SFW.Service" }
+          Compress-Archive -LiteralPath $symbols.FullName -DestinationPath "build/SFW-$env:VERSION-${{ matrix.arch }}.pdb.zip"
+        env:
+          VERSION: ${{ needs.calculate_version.outputs.version }}
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
           name: binary-windows-client-${{ matrix.arch }}
-          path: clients/windows/build/SFW-${{ needs.calculate_version.outputs.version }}-${{ matrix.arch }}.exe
+          path: |
+            clients/windows/build/SFW-${{ needs.calculate_version.outputs.version }}-${{ matrix.arch }}.exe
+            clients/windows/build/SFW-${{ needs.calculate_version.outputs.version }}-${{ matrix.arch }}.pdb.zip
           if-no-files-found: error
   build_linux_client:
     name: Build Linux client (${{ matrix.desktop_arch }})
