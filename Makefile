@@ -237,9 +237,6 @@ submit_app_store:
 
 release_app_store: release_ios release_tvos submit_app_store
 
-publish_app_store:
-	go run -v ./cmd/internal/app_store_connect publish_app_store $(filter-out $@,$(MAKECMDGOALS))
-
 test:
 	@go test -v ./... && \
 	cd test && \
