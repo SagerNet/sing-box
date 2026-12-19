@@ -566,11 +566,8 @@ func (m *queryMultiplexer) completeContextDone(queryId uint16, ctx context.Conte
 		return
 	}
 	err := ctx.Err()
-	if errors.Is(err, context.DeadlineExceeded) && pending.conn.readEpoch.Load() == pending.readEpoch {
-		m.connection.Invalidate(pending.conn, err)
-	} else {
-		m.connection.Release(pending.conn, true)
-	}
+	stalled := errors.Is(err, context.DeadlineExceeded) && pending.conn.readEpoch.Load() == pending.readEpoch
+	m.connection.Release(pending.conn, !stalled)
 	pending.callback(nil, err)
 	m.closeIdleConnection()
 }
