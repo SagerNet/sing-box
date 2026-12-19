@@ -222,6 +222,8 @@ func (t *http3FallbackTransport) roundTripHTTP3Race(request *http.Request, autho
 				if raceResult.h3 {
 					winner = 0
 					t.clearH3Broken(authority)
+				} else if h3Err == nil {
+					t.markH3Broken(authority)
 				}
 				finish(winner)
 				raceResult.response.Body = &cancelOnCloseBody{ReadCloser: raceResult.response.Body, cancel: cancels[winner]}
