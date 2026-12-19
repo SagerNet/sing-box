@@ -13657,6 +13657,20 @@
                 }
               ]
             },
+            "connection_receive_window": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "type": "string"
+                }
+              ]
+            },
+            "connection_rotation_interval": {
+              "$ref": "#/$defs/Duration"
+            },
             "udp_over_tcp": {
               "anyOf": [
                 {
@@ -13692,17 +13706,6 @@
                 "bbr2",
                 "cubic",
                 "reno"
-              ]
-            },
-            "quic_session_receive_window": {
-              "anyOf": [
-                {
-                  "type": "integer",
-                  "minimum": 0
-                },
-                {
-                  "type": "string"
-                }
               ]
             },
             "tls": {
