@@ -20,42 +20,29 @@ import (
 	N "github.com/sagernet/sing/common/network"
 )
 
-var _ adapter.V2RayMultiplexClientTransport = (*Client)(nil)
+var (
+	_ adapter.V2RayClientTransport          = (*Client)(nil)
+	_ adapter.V2RayMultiplexClientTransport = (*http2Client)(nil)
+)
 
 type Client struct {
 	dialer     N.Dialer
 	serverAddr M.Socksaddr
-	http2      *http2client.Client
-	requestURL url.URL
-	host       []string
-	method     string
-	headers    http.Header
+	hosts      []string
+	request    http.Request
+}
+
+type http2Client struct {
+	*http2client.Client
+	hosts   []string
+	request http2client.Request
 }
 
 func NewClient(ctx context.Context, dialer N.Dialer, serverAddr M.Socksaddr, options option.V2RayHTTPOptions, tlsConfig tls.Config) (adapter.V2RayClientTransport, error) {
-	var http2Client *http2client.Client
-	if tlsConfig != nil {
-		if len(tlsConfig.NextProtos()) == 0 {
-			tlsConfig.SetNextProtos([]string{"h2"})
-		}
-		http2Client = http2client.NewClient(tls.NewDialer(dialer, tlsConfig), serverAddr, &http.Transport{
-			HTTP2: &http.HTTP2Config{
-				SendPingTimeout: time.Duration(options.IdleTimeout),
-				PingTimeout:     time.Duration(options.PingTimeout),
-			},
-		})
-	}
 	if options.Method == "" {
 		options.Method = http.MethodPut
 	}
-	var requestURL url.URL
-	if tlsConfig == nil {
-		requestURL.Scheme = "http"
-	} else {
-		requestURL.Scheme = "https"
-	}
-	requestURL.Host = serverAddr.String()
-	requestURL.Path = options.Path
+	requestURL := url.URL{Host: serverAddr.String()}
 	err := badhttp.URLSetPath(&requestURL, options.Path)
 	if err != nil {
 		return nil, E.Cause(err, "parse path")
@@ -63,98 +50,84 @@ func NewClient(ctx context.Context, dialer N.Dialer, serverAddr M.Socksaddr, opt
 	if !strings.HasPrefix(requestURL.Path, "/") {
 		requestURL.Path = "/" + requestURL.Path
 	}
-	client := &Client{
-		dialer:     dialer,
-		serverAddr: serverAddr,
-		requestURL: requestURL,
-		host:       options.Host,
-		method:     options.Method,
-		headers:    options.Headers.Build(),
-		http2:      http2Client,
+	hosts := options.Host
+	if len(hosts) == 0 {
+		if tlsConfig != nil {
+			// https://github.com/v2fly/v2ray-core/blob/master/transport/internet/http/config.go#L13
+			hosts = []string{"www.example.com"}
+		} else if serverAddr.IsIPv6() {
+			hosts = []string{"[" + serverAddr.AddrString() + "]"}
+		} else {
+			hosts = []string{serverAddr.AddrString()}
+		}
 	}
-	return client, nil
+	if tlsConfig == nil {
+		requestURL.Scheme = "http"
+		return &Client{
+			dialer:     dialer,
+			serverAddr: serverAddr,
+			hosts:      hosts,
+			request: http.Request{
+				Method: options.Method,
+				URL:    &requestURL,
+				Header: options.Headers.Build(),
+			},
+		}, nil
+	}
+	header, err := http2client.NewHeader(options.Headers.Build())
+	if err != nil {
+		return nil, err
+	}
+	if len(tlsConfig.NextProtos()) == 0 {
+		tlsConfig.SetNextProtos([]string{"h2"})
+	}
+	return &http2Client{
+		Client: http2client.NewClient(http2client.Config{
+			SendPingTimeout: time.Duration(options.IdleTimeout),
+			PingTimeout:     time.Duration(options.PingTimeout),
+		}, http2client.NewDialFunc(tls.NewDialer(dialer, tlsConfig), serverAddr)),
+		hosts: hosts,
+		request: http2client.Request{
+			Method: options.Method,
+			Scheme: "https",
+			Path:   requestURL.RequestURI(),
+			Header: header,
+		},
+	}, nil
 }
 
 func (c *Client) DialContext(ctx context.Context) (net.Conn, error) {
-	if c.http2 == nil {
-		return c.dialHTTP(ctx)
-	} else {
-		return c.dialHTTP2(ctx)
-	}
-}
-
-func (c *Client) dialHTTP(ctx context.Context) (net.Conn, error) {
 	conn, err := c.dialer.DialContext(ctx, N.NetworkTCP, c.serverAddr)
 	if err != nil {
 		return nil, err
 	}
 
-	request := &http.Request{
-		Method: c.method,
-		URL:    &c.requestURL,
-		Header: c.headers.Clone(),
-	}
-	switch hostLen := len(c.host); hostLen {
-	case 0:
-		if c.serverAddr.IsIPv6() {
-			request.Host = "[" + c.serverAddr.AddrString() + "]"
-		} else {
-			request.Host = c.serverAddr.AddrString()
-		}
-	case 1:
-		request.Host = c.host[0]
-	default:
-		request.Host = c.host[rand.Intn(hostLen)]
-	}
+	request := c.request
+	request.Header = request.Header.Clone()
+	request.Host = c.hosts[rand.Intn(len(c.hosts))]
 
-	return NewHTTP1Conn(conn, request), nil
-}
-
-func (c *Client) dialHTTP2(ctx context.Context) (net.Conn, error) {
-	request := &http.Request{
-		Method: c.method,
-		URL:    &c.requestURL,
-		Header: c.headers.Clone(),
-	}
-	switch hostLen := len(c.host); hostLen {
-	case 0:
-		// https://github.com/v2fly/v2ray-core/blob/master/transport/internet/http/config.go#L13
-		request.Host = "www.example.com"
-	case 1:
-		request.Host = c.host[0]
-	default:
-		request.Host = c.host[rand.Intn(hostLen)]
-	}
-	session, _, err := c.http2.Acquire(ctx)
-	if err != nil {
-		return nil, err
-	}
-	responseTimeout := C.TCPTimeout
-	if deadline, hasDeadline := ctx.Deadline(); hasDeadline {
-		responseTimeout = time.Until(deadline)
-	}
-	return session.Open(ctx, request, responseTimeout), nil
-}
-
-func (c *Client) MultiplexEnabled() bool {
-	return c.http2 != nil
-}
-
-func (c *Client) SetKeepIdleConnections(keep bool) {
-	if c.http2 != nil {
-		c.http2.SetKeepIdleConnections(keep)
-	}
-}
-
-func (c *Client) CloseIdleConnections() {
-	if c.http2 != nil {
-		c.http2.CloseIdleConnections()
-	}
+	return NewHTTP1Conn(conn, &request), nil
 }
 
 func (c *Client) Close() error {
-	if c.http2 != nil {
-		return c.http2.Close()
-	}
 	return nil
+}
+
+func (c *http2Client) DialContext(ctx context.Context) (net.Conn, error) {
+	request := c.request
+	request.Authority = c.hosts[rand.Intn(len(c.hosts))]
+	deadline, hasDeadline := ctx.Deadline()
+	if !hasDeadline {
+		deadline = time.Now().Add(C.TCPTimeout)
+	}
+	request.ResponseDeadline = deadline
+	stream, _, err := c.Open(ctx, request)
+	if err != nil {
+		return nil, err
+	}
+	return stream, nil
+}
+
+func (c *http2Client) MultiplexEnabled() bool {
+	return true
 }

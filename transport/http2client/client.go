@@ -2,9 +2,8 @@ package http2client
 
 import (
 	"context"
+	"math"
 	"net"
-	"net/http"
-	"os"
 	"slices"
 	"sync"
 	"sync/atomic"
@@ -14,149 +13,156 @@ import (
 	E "github.com/sagernet/sing/common/exceptions"
 	M "github.com/sagernet/sing/common/metadata"
 	N "github.com/sagernet/sing/common/network"
-	"github.com/sagernet/sing/common/pipe"
+
+	"golang.org/x/net/http/httpguts"
 )
 
-type clientConn interface {
-	http.RoundTripper
-	Reserve() error
-	Close() error
-}
+type DialFunc func(ctx context.Context) (conn net.Conn, isHTTP2 bool, err error)
 
 type Client struct {
-	dial      func(ctx context.Context) (clientConn, net.Conn, error)
+	dial      DialFunc
+	config    Config
 	access    sync.Mutex
-	sessions  []*Session
+	conns     []*clientConn
 	dialing   *dialOffer
 	closeIdle atomic.Bool
 }
 
-type Session struct {
-	client     *Client
-	clientConn clientConn
-	streams    int
-}
-
 type dialOffer struct {
-	done chan struct{}
-	err  error
+	done   chan struct{}
+	cancel context.CancelFunc
+	err    error
 }
 
-func NewClient(dialer N.Dialer, serverAddr M.Socksaddr, transport *http.Transport) *Client {
-	transport.Protocols = new(http.Protocols)
-	transport.Protocols.SetUnencryptedHTTP2(true)
-	transport.DialContext = func(ctx context.Context, network, _ string) (net.Conn, error) {
-		return dialer.DialContext(ctx, network, serverAddr)
-	}
-	return &Client{
-		dial: func(ctx context.Context) (clientConn, net.Conn, error) {
-			conn, err := transport.NewClientConn(ctx, "http", serverAddr.String())
-			return conn, nil, err
-		},
+type Config struct {
+	StreamReceiveWindow     uint64
+	ConnectionReceiveWindow uint64
+	MaxConcurrentStreams    int
+	SendPingTimeout         time.Duration
+	PingTimeout             time.Duration
+}
+
+func NewDialFunc(dialer N.Dialer, serverAddr M.Socksaddr) DialFunc {
+	return func(ctx context.Context) (net.Conn, bool, error) {
+		conn, err := dialer.DialContext(ctx, N.NetworkTCP, serverAddr)
+		return conn, true, err
 	}
 }
 
-type DialFunc func(ctx context.Context) (conn net.Conn, isHTTP2 bool, err error)
+func NewClient(config Config, dial DialFunc) *Client {
+	if config.StreamReceiveWindow == 0 {
+		config.StreamReceiveWindow = defaultStreamWindow
+	}
+	if config.ConnectionReceiveWindow < initialWindow {
+		config.ConnectionReceiveWindow = defaultConnectionWindow
+	}
+	config.StreamReceiveWindow = min(config.StreamReceiveWindow, math.MaxInt32)
+	config.ConnectionReceiveWindow = min(config.ConnectionReceiveWindow, math.MaxInt32)
+	if config.PingTimeout <= 0 {
+		config.PingTimeout = defaultPingTimeout
+	}
+	return &Client{dial: dial, config: config}
+}
 
-func NewTunnelClient(config *http.HTTP2Config, dial DialFunc) (*Client, error) {
-	newConn, err := newTunnelTransport(&http.Transport{HTTP2: config, DisableCompression: true})
+func (c *Client) Open(ctx context.Context, request Request) (*StreamConn, net.Conn, error) {
+	authority, err := httpguts.PunycodeHostPort(request.Authority)
 	if err != nil {
-		return nil, err
+		return nil, nil, E.Cause(err, "encode HTTP/2 authority")
 	}
-	return &Client{
-		dial: func(ctx context.Context) (clientConn, net.Conn, error) {
-			conn, isHTTP2, err := dial(ctx)
-			if err != nil || !isHTTP2 {
-				return nil, conn, err
-			}
-			clientConn, err := newConn(conn)
-			if err != nil {
-				conn.Close()
-				return nil, nil, E.Cause(err, "create HTTP/2 connection")
-			}
-			return clientConn, nil, nil
-		},
-	}, nil
-}
-
-func (c *Client) Acquire(ctx context.Context) (*Session, net.Conn, error) {
+	request.Authority = authority
+	keep := adapter.KeepSessionFromContext(ctx)
+	var dialed *clientConn
 	for {
+		if err := ctx.Err(); err != nil {
+			return nil, nil, err
+		}
 		c.access.Lock()
-		var reserved *Session
-		c.sessions = slices.DeleteFunc(c.sessions, func(session *Session) bool {
-			if reserved != nil {
-				return false
-			}
-			if session.clientConn.Reserve() == nil {
-				reserved = session
-				return false
-			}
-			if session.streams > 0 {
-				return false
-			}
-			session.clientConn.Close()
-			return true
-		})
-		if reserved != nil {
-			reserved.streams++
+		stream, pending, err := c.tryOpen(request, keep)
+		if stream != nil || err != nil {
 			c.access.Unlock()
-			return reserved, nil, nil
+			return stream, nil, err
+		}
+		if pending != nil {
+			c.access.Unlock()
+			if err := pending.waitSettings(ctx); err != nil {
+				return nil, nil, err
+			}
+			continue
+		}
+		if dialed != nil && dialed.isClosed() {
+			c.access.Unlock()
+			return nil, nil, dialed.err
 		}
 		offer := c.dialing
 		if offer == nil {
-			offer = &dialOffer{done: make(chan struct{})}
+			dialCtx, cancel := context.WithCancel(adapter.ContextForMultiplexSession(ctx))
+			offer = &dialOffer{done: make(chan struct{}), cancel: cancel}
 			c.dialing = offer
 			c.access.Unlock()
-			return c.dialSession(ctx, offer)
+			var fallback net.Conn
+			dialed, fallback, err = c.dialConn(dialCtx, offer)
+			cancel()
+			if err != nil || fallback != nil {
+				return nil, fallback, err
+			}
+			continue
 		}
 		c.access.Unlock()
 		select {
 		case <-offer.done:
+			if offer.err != nil {
+				return nil, nil, offer.err
+			}
 		case <-ctx.Done():
 			return nil, nil, ctx.Err()
 		}
-		if offer.err != nil {
-			return nil, nil, offer.err
-		}
 	}
 }
 
-func (c *Client) dialSession(ctx context.Context, offer *dialOffer) (*Session, net.Conn, error) {
-	clientConn, conn, err := c.dial(adapter.ContextForMultiplexSession(ctx))
-	c.access.Lock()
-	defer c.access.Unlock()
-	defer close(offer.done)
-	current := c.dialing == offer
-	if current {
-		c.dialing = nil
-	}
-	if err != nil {
-		if ctx.Err() != nil {
-			return nil, nil, ctx.Err()
+func (c *Client) tryOpen(request Request, keep bool) (*StreamConn, *clientConn, error) {
+	c.conns = slices.DeleteFunc(c.conns, (*clientConn).isClosed)
+	var pending *clientConn
+	for _, cc := range c.conns {
+		cc.access.Lock()
+		switch cc.state(request.Protocol != "") {
+		case connWaitSettings:
+			pending = cc
+		case connReady:
+			stream, err := cc.openStream(request, keep)
+			cc.access.Unlock()
+			return stream, nil, err
 		}
-		offer.err = err
+		cc.access.Unlock()
+	}
+	return nil, pending, nil
+}
+
+func (c *Client) dialConn(ctx context.Context, offer *dialOffer) (*clientConn, net.Conn, error) {
+	conn, isHTTP2, err := c.dial(ctx)
+	c.access.Lock()
+	defer close(offer.done)
+	if c.dialing != offer {
+		c.access.Unlock()
+		if conn != nil {
+			conn.Close()
+		}
+		offer.err = net.ErrClosed
+		return nil, nil, offer.err
+	}
+	defer c.access.Unlock()
+	c.dialing = nil
+	if err != nil {
+		if ctx.Err() == nil {
+			offer.err = err
+		}
 		return nil, nil, err
 	}
-	if clientConn == nil {
+	if !isHTTP2 {
 		return nil, conn, nil
 	}
-	if !current {
-		clientConn.Close()
-		return nil, nil, net.ErrClosed
-	}
-	clientConn.Reserve()
-	session := &Session{client: c, clientConn: clientConn, streams: 1}
-	c.sessions = append(c.sessions, session)
-	return session, nil, nil
-}
-
-func (c *Client) release(session *Session, keepSession bool) {
-	c.access.Lock()
-	defer c.access.Unlock()
-	session.streams--
-	if session.streams == 0 && !keepSession && c.closeIdle.Load() {
-		session.clientConn.Close()
-	}
+	cc := newClientConn(conn, c.config, &c.closeIdle)
+	c.conns = append(c.conns, cc)
+	return cc, nil, nil
 }
 
 func (c *Client) SetKeepIdleConnections(keep bool) {
@@ -169,82 +175,21 @@ func (c *Client) SetKeepIdleConnections(keep bool) {
 func (c *Client) CloseIdleConnections() {
 	c.access.Lock()
 	defer c.access.Unlock()
-	for _, session := range c.sessions {
-		if session.streams == 0 {
-			session.clientConn.Close()
-		}
-	}
+	c.conns = slices.DeleteFunc(c.conns, (*clientConn).closeIfIdle)
 }
 
 func (c *Client) Close() error {
 	c.access.Lock()
-	defer c.access.Unlock()
-	for _, session := range c.sessions {
-		session.clientConn.Close()
-	}
-	c.sessions = nil
+	conns := c.conns
+	c.conns = nil
+	offer := c.dialing
 	c.dialing = nil
+	c.access.Unlock()
+	if offer != nil {
+		offer.cancel()
+	}
+	for _, conn := range conns {
+		conn.close(net.ErrClosed)
+	}
 	return nil
-}
-
-func (s *Session) newStream(ctx context.Context, request *http.Request) (*StreamConn, *http.Request) {
-	keepSession := adapter.KeepSessionFromContext(ctx)
-	requestBody, writer := pipe.Pipe()
-	streamCtx, cancel := context.WithCancel(context.Background())
-	request.Body = requestBody
-	stream := &StreamConn{
-		writer:      writer,
-		requestBody: requestBody,
-		created:     make(chan struct{}),
-		cancel:      cancel,
-		onClose:     func() { s.client.release(s, keepSession) },
-	}
-	return stream, request.WithContext(streamCtx)
-}
-
-func (s *Session) RoundTrip(ctx context.Context, request *http.Request) (*StreamConn, *http.Response, error) {
-	stream, request := s.newStream(ctx, request)
-	stop := context.AfterFunc(ctx, stream.cancel)
-	response, err := s.clientConn.RoundTrip(request)
-	if !stop() {
-		if err == nil {
-			response.Body.Close()
-		}
-		err = ctx.Err()
-	}
-	if err != nil {
-		stream.Close()
-		return nil, nil, err
-	}
-	stream.setup(response.Body, nil)
-	return stream, response, nil
-}
-
-func (s *Session) Open(ctx context.Context, request *http.Request, responseTimeout time.Duration) *StreamConn {
-	stream, request := s.newStream(ctx, request)
-	var responseTimer *time.Timer
-	if responseTimeout != 0 {
-		responseTimer = time.AfterFunc(responseTimeout, stream.cancel)
-	}
-	go func() {
-		response, err := s.clientConn.RoundTrip(request)
-		if responseTimer != nil && !responseTimer.Stop() {
-			if err == nil {
-				response.Body.Close()
-			}
-			err = os.ErrDeadlineExceeded
-		}
-		if err == nil && response.StatusCode != http.StatusOK {
-			response.Body.Close()
-			err = E.New("unexpected status: ", response.Status)
-		}
-		if err != nil {
-			stream.setup(nil, err)
-			stream.writer.Close()
-			stream.requestBody.Close()
-			return
-		}
-		stream.setup(response.Body, nil)
-	}()
-	return stream
 }
