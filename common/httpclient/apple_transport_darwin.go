@@ -165,6 +165,9 @@ func newAppleSessionConfig(ctx context.Context, options option.HTTPClientOptions
 	if options.DisableVersionFallback {
 		return appleSessionConfig{}, E.New("disable_version_fallback is unsupported in Apple HTTP engine")
 	}
+	if options.ConnectionRotationInterval != 0 {
+		return appleSessionConfig{}, E.New("connection_rotation_interval is unsupported in Apple HTTP engine")
+	}
 	if options.HTTP2Options != (option.HTTP2Options{}) {
 		return appleSessionConfig{}, E.New("HTTP/2 options are unsupported in Apple HTTP engine")
 	}

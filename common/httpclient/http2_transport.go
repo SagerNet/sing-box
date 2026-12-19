@@ -7,7 +7,6 @@ import (
 	"net"
 	"net/http"
 	"net/http/httptrace"
-	"sync"
 	"sync/atomic"
 
 	"github.com/sagernet/sing-box/common/tls"
@@ -20,43 +19,45 @@ import (
 var errHTTP2Fallback = E.New("fallback to HTTP/1.1")
 
 type http2Transport struct {
-	h2Transport       *http.Transport
-	h1Transport       *http1Transport
-	fallbackAccess    sync.RWMutex
-	fallbackAuthority map[string]struct{}
+	h2Transport *http.Transport
+	h1Transport *http1Transport
+	*versionFallback
 }
 
-func newHTTP2Transport(rawDialer N.Dialer, baseTLSConfig tls.Config, options option.HTTP2Options, allowFallback bool) *http2Transport {
+func newHTTP2Transport(rawDialer N.Dialer, baseTLSConfig tls.Config, options option.HTTP2Options, fallback *versionFallback) *http2Transport {
 	transport := &http2Transport{
-		h1Transport: newHTTP1Transport(rawDialer, baseTLSConfig),
+		h1Transport:     newHTTP1Transport(rawDialer, baseTLSConfig),
+		versionFallback: fallback,
 	}
 	nextProtos := []string{"h2"}
-	if allowFallback {
+	if fallback != nil {
 		nextProtos = append(nextProtos, "http/1.1")
-		transport.fallbackAuthority = make(map[string]struct{})
 	}
 	transport.h2Transport = NewHTTP2Transport(newHTTP2Config(options), func(ctx context.Context, network, addr string) (net.Conn, error) {
-		if allowFallback && transport.isH2Fallback(addr) {
+		if fallback != nil && fallback.isH2Fallback(addr) {
 			return nil, errHTTP2Fallback
 		}
 		conn, err := dialTLS(ctx, rawDialer, baseTLSConfig, M.ParseSocksaddr(addr), nextProtos, "h2")
-		if allowFallback && errors.Is(err, errHTTP2Fallback) {
-			transport.markH2Fallback(addr)
+		if fallback != nil && errors.Is(err, errHTTP2Fallback) {
+			fallback.markH2Fallback(addr)
 		}
 		return conn, err
 	})
 	return transport
 }
 
-func (t *http2Transport) isH2Fallback(authority string) bool {
+func (t *versionFallback) isH2Fallback(authority string) bool {
 	t.fallbackAccess.RLock()
 	_, found := t.fallbackAuthority[authority]
 	t.fallbackAccess.RUnlock()
 	return found
 }
 
-func (t *http2Transport) markH2Fallback(authority string) {
+func (t *versionFallback) markH2Fallback(authority string) {
 	t.fallbackAccess.Lock()
+	if t.fallbackAuthority == nil {
+		t.fallbackAuthority = make(map[string]struct{})
+	}
 	t.fallbackAuthority[authority] = struct{}{}
 	t.fallbackAccess.Unlock()
 }
@@ -77,7 +78,7 @@ func (t *http2Transport) RoundTrip(request *http.Request) (*http.Response, error
 	if request.URL.Scheme != "https" || requestRequiresHTTP1(request) {
 		return t.h1Transport.RoundTrip(request)
 	}
-	if t.fallbackAuthority == nil {
+	if t.versionFallback == nil {
 		return t.h2Transport.RoundTrip(request)
 	}
 	if t.isH2Fallback(requestAuthority(request)) {
