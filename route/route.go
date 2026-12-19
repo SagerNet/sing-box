@@ -36,6 +36,8 @@ var defaultPacketSniffers = []sniff.PacketSniffer{
 	sniff.DomainNameQuery,
 	sniff.QUICClientHello,
 	sniff.STUNMessage,
+	sniff.WireGuard,
+	sniff.TailscaleDisco,
 	sniff.UTP,
 	sniff.UDPTracker,
 	sniff.DTLSRecord,
