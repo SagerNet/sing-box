@@ -35,11 +35,12 @@ type dialOffer struct {
 }
 
 type Config struct {
-	StreamReceiveWindow     uint64
-	ConnectionReceiveWindow uint64
-	MaxConcurrentStreams    int
-	SendPingTimeout         time.Duration
-	PingTimeout             time.Duration
+	StreamReceiveWindow        uint64
+	ConnectionReceiveWindow    uint64
+	ConnectionRotationInterval time.Duration
+	MaxConcurrentStreams       int
+	SendPingTimeout            time.Duration
+	PingTimeout                time.Duration
 }
 
 func NewDialFunc(dialer N.Dialer, serverAddr M.Socksaddr) DialFunc {
