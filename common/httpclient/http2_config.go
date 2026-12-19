@@ -9,7 +9,7 @@ import (
 	"github.com/sagernet/sing-box/option"
 )
 
-func NewHTTP2Config(options option.HTTP2Options) *http.HTTP2Config {
+func newHTTP2Config(options option.HTTP2Options) *http.HTTP2Config {
 	return &http.HTTP2Config{
 		MaxReceiveBufferPerStream:     int(options.StreamReceiveWindow.Value()),
 		MaxReceiveBufferPerConnection: int(options.ConnectionReceiveWindow.Value()),
