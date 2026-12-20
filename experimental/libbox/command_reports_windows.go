@@ -151,14 +151,10 @@ func (h *windowsCommandHandler) ReadReport(request *rpc.ReportRequest, stream rp
 	defer report.Close()
 	files := reportFormats[request.Kind].files
 	for _, name := range files {
-		content, err := readReportPreview(report, name)
+		err = sendReportFile(report, name, request.FullContent, stream)
 		if os.IsNotExist(err) {
 			continue
 		}
-		if err != nil {
-			return err
-		}
-		err = stream.Send(&rpc.ReportFile{Name: name, Content: content})
 		if err != nil {
 			return err
 		}
@@ -182,30 +178,44 @@ func (h *windowsCommandHandler) ReadReport(request *rpc.ReportRequest, stream rp
 	return nil
 }
 
-func readReportPreview(report *os.Root, name string) ([]byte, error) {
-	const limit = 1024 * 1024
+func sendReportFile(report *os.Root, name string, fullContent bool, stream rpc.Desktop_ReadReportServer) error {
+	const chunkSize = 1024 * 1024
 	file, err := report.Open(name)
 	if err != nil {
-		return nil, err
+		return err
 	}
 	defer file.Close()
 	info, err := file.Stat()
 	if err != nil {
-		return nil, err
+		return err
 	}
 	if !info.Mode().IsRegular() {
-		return nil, os.ErrInvalid
+		return os.ErrInvalid
 	}
-	var buffer bytes.Buffer
-	if info.Size() > limit {
-		_, err = file.Seek(-limit, io.SeekEnd)
+	remaining := info.Size()
+	preview := !fullContent && remaining > chunkSize
+	if preview {
+		_, err = file.Seek(-chunkSize, io.SeekEnd)
 		if err != nil {
-			return nil, err
+			return err
 		}
-		buffer.WriteString("…\n")
+		remaining = chunkSize
 	}
-	_, err = io.Copy(&buffer, io.LimitReader(file, limit))
-	return buffer.Bytes(), err
+	for {
+		content := make([]byte, min(remaining, chunkSize))
+		_, err = io.ReadFull(file, content)
+		if err != nil {
+			return err
+		}
+		remaining -= int64(len(content))
+		if preview {
+			content = append([]byte("…\n"), content...)
+		}
+		err = stream.Send(&rpc.ReportFile{Name: name, Content: content})
+		if err != nil || remaining == 0 {
+			return err
+		}
+	}
 }
 
 func (h *windowsCommandHandler) MarkReportRead(ctx context.Context, request *rpc.ReportRequest) (*emptypb.Empty, error) {

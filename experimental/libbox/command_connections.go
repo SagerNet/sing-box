@@ -174,7 +174,7 @@ func (c *Connection) matchesTerm(term string) bool {
 		case "inbound":
 			return containsFold(c.Inbound, value)
 		case "inbound.type":
-			return strings.EqualFold(c.InboundType, value)
+			return containsFold(c.InboundType, value)
 		case "source":
 			return containsFold(c.Source, value)
 		case "destination":
