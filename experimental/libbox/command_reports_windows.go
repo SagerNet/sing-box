@@ -5,7 +5,6 @@ import (
 	"bytes"
 	"cmp"
 	"context"
-	"encoding/json"
 	"io"
 	"io/fs"
 	"os"
@@ -13,8 +12,8 @@ import (
 	"path/filepath"
 	"slices"
 	"strings"
-	"time"
 
+	"github.com/sagernet/sing-box/experimental/desktop"
 	rpc "github.com/sagernet/sing-box/experimental/libbox/internal/desktop"
 	"github.com/sagernet/sing-box/service/oomkiller"
 	"github.com/sagernet/sing-box/service/powerreport"
@@ -32,7 +31,7 @@ type reportFormat struct {
 }
 
 var reportFormats = map[int32]reportFormat{
-	ReportCrash: {"crash_reports", "crashedAt", []string{"metadata.json", "native.log", "go.log", "managed.log", "configuration.json"}},
+	ReportCrash: {"crash_reports", "crashedAt", []string{"metadata.json", "native.log", "go.log", "managed.log", "leak.txt", "configuration.json"}},
 	ReportOOM:   {oomkiller.ReportsDirectoryName, "recordedAt", []string{"metadata.json", "configuration.json", "go.log"}},
 	ReportPower: {powerreport.ReportsDirectoryName, "startedAt", []string{"metadata.json", "configuration.json", "timeline.jsonl", "events.jsonl", "go.log"}},
 }
@@ -124,29 +123,17 @@ func (h *windowsCommandHandler) forEachReport(ctx context.Context, kind int32, v
 	return nil
 }
 
-func reportTimestamp(report *os.Root, key string) int64 {
-	content, err := report.ReadFile("metadata.json")
-	if err == nil {
-		var metadata map[string]json.RawMessage
-		if json.Unmarshal(content, &metadata) == nil {
-			var timestamp time.Time
-			if json.Unmarshal(metadata[key], &timestamp) == nil && !timestamp.IsZero() {
-				return timestamp.UnixMilli()
-			}
-		}
-	}
-	info, err := report.Stat(".")
-	if err != nil {
-		return 0
-	}
-	return info.ModTime().UnixMilli()
-}
-
 func (h *windowsCommandHandler) ListReports(ctx context.Context, request *rpc.ReportRequest) (*rpc.ReportList, error) {
 	var result rpc.ReportList
 	err := h.forEachReport(ctx, request.Kind, func(_ *os.Root, name string, report *os.Root) error {
+		info := desktop.ReadReportInfo(report.FS(), reportFormats[request.Kind].timestamp)
 		_, err := report.Stat(".read")
-		result.Reports = append(result.Reports, &rpc.ReportEntry{Name: name, RecordedAt: reportTimestamp(report, reportFormats[request.Kind].timestamp), IsRead: err == nil})
+		result.Reports = append(result.Reports, &rpc.ReportEntry{
+			Name:       name,
+			RecordedAt: info.Timestamp,
+			IsRead:     err == nil,
+			Subtype:    info.Kind,
+		})
 		return nil
 	})
 	if err != nil {
@@ -184,7 +171,7 @@ func (h *windowsCommandHandler) ReadReport(request *rpc.ReportRequest, stream rp
 		if !entry.Type().IsRegular() || strings.HasPrefix(entry.Name(), ".") || slices.Contains(files, entry.Name()) {
 			continue
 		}
-		if request.Kind == ReportCrash && !strings.EqualFold(path.Ext(entry.Name()), ".dmp") {
+		if request.Kind == ReportCrash && !desktop.IsCrashReportAttachment(entry.Name()) {
 			continue
 		}
 		err = stream.Send(&rpc.ReportFile{Name: entry.Name(), IsProfile: true})

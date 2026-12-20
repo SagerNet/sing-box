@@ -8,6 +8,8 @@ import (
 	"sort"
 	"strings"
 
+	"github.com/sagernet/sing-box/experimental/desktop"
+
 	"google.golang.org/protobuf/types/known/emptypb"
 )
 
@@ -46,7 +48,7 @@ func (s *desktopService) ListPowerReports(ctx context.Context, empty *emptypb.Em
 		}
 		reports = append(reports, &OOMReportEntry{
 			Name:       entry.Name(),
-			RecordedAt: reportTime(fullPath, "startedAt").UnixMilli(),
+			RecordedAt: desktop.ReadReportInfo(os.DirFS(fullPath), "startedAt").Timestamp,
 			IsRead:     reportIsRead(fullPath),
 		})
 	}

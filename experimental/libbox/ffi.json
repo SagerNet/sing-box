@@ -2,7 +2,7 @@
   "version": 2,
   "name": "Libbox",
   "package": ".",
-  "exclude": ["OOMRecorderOptions", "PowerReportOptions"],
+  "exclude": ["NewLeakReporter", "OOMRecorderOptions", "PowerReportOptions"],
   "variables": {
     "VERSION": "unknown",
     "OUT": "../../build/ffi"

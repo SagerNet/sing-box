@@ -797,6 +797,7 @@ type CrashReportEntry struct {
 	Name          string                 `protobuf:"bytes,1,opt,name=name,proto3" json:"name,omitempty"`
 	CrashedAt     int64                  `protobuf:"varint,2,opt,name=crashed_at,json=crashedAt,proto3" json:"crashed_at,omitempty"`
 	IsRead        bool                   `protobuf:"varint,3,opt,name=is_read,json=isRead,proto3" json:"is_read,omitempty"`
+	Subtype       string                 `protobuf:"bytes,4,opt,name=subtype,proto3" json:"subtype,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -850,6 +851,13 @@ func (x *CrashReportEntry) GetIsRead() bool {
 		return x.IsRead
 	}
 	return false
+}
+
+func (x *CrashReportEntry) GetSubtype() string {
+	if x != nil {
+		return x.Subtype
+	}
+	return ""
 }
 
 type CrashReportRequest struct {
@@ -1012,6 +1020,7 @@ type CrashReportFile struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Name          string                 `protobuf:"bytes,1,opt,name=name,proto3" json:"name,omitempty"`
 	Content       string                 `protobuf:"bytes,2,opt,name=content,proto3" json:"content,omitempty"`
+	IsBinary      bool                   `protobuf:"varint,3,opt,name=is_binary,json=isBinary,proto3" json:"is_binary,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -1058,6 +1067,13 @@ func (x *CrashReportFile) GetContent() string {
 		return x.Content
 	}
 	return ""
+}
+
+func (x *CrashReportFile) GetIsBinary() bool {
+	if x != nil {
+		return x.IsBinary
+	}
+	return false
 }
 
 type CrashReportArchive struct {
@@ -1714,12 +1730,13 @@ const file_experimental_boxdd_desktop_service_proto_rawDesc = "" +
 	"\x04path\x18\x01 \x01(\tR\x04path\x12\x12\n" +
 	"\x04size\x18\x02 \x01(\x03R\x04size\"F\n" +
 	"\x0fCrashReportList\x123\n" +
-	"\areports\x18\x01 \x03(\v2\x19.desktop.CrashReportEntryR\areports\"^\n" +
+	"\areports\x18\x01 \x03(\v2\x19.desktop.CrashReportEntryR\areports\"x\n" +
 	"\x10CrashReportEntry\x12\x12\n" +
 	"\x04name\x18\x01 \x01(\tR\x04name\x12\x1d\n" +
 	"\n" +
 	"crashed_at\x18\x02 \x01(\x03R\tcrashedAt\x12\x17\n" +
-	"\ais_read\x18\x03 \x01(\bR\x06isRead\"(\n" +
+	"\ais_read\x18\x03 \x01(\bR\x06isRead\x12\x18\n" +
+	"\asubtype\x18\x04 \x01(\tR\asubtype\"(\n" +
 	"\x12CrashReportRequest\x12\x12\n" +
 	"\x04name\x18\x01 \x01(\tR\x04name\"\x92\x01\n" +
 	"\x18CrashReportExportRequest\x12\x12\n" +
@@ -1728,10 +1745,11 @@ const file_experimental_boxdd_desktop_service_proto_rawDesc = "" +
 	"\bwith_log\x18\x03 \x01(\bR\awithLog\x12\x18\n" +
 	"\aencrypt\x18\x04 \x01(\bR\aencrypt\"D\n" +
 	"\x12CrashReportContent\x12.\n" +
-	"\x05files\x18\x01 \x03(\v2\x18.desktop.CrashReportFileR\x05files\"?\n" +
+	"\x05files\x18\x01 \x03(\v2\x18.desktop.CrashReportFileR\x05files\"\\\n" +
 	"\x0fCrashReportFile\x12\x12\n" +
 	"\x04name\x18\x01 \x01(\tR\x04name\x12\x18\n" +
-	"\acontent\x18\x02 \x01(\tR\acontent\"E\n" +
+	"\acontent\x18\x02 \x01(\tR\acontent\x12\x1b\n" +
+	"\tis_binary\x18\x03 \x01(\bR\bisBinary\"E\n" +
 	"\x12CrashReportArchive\x12\x1b\n" +
 	"\tfile_name\x18\x01 \x01(\tR\bfileName\x12\x12\n" +
 	"\x04data\x18\x02 \x01(\fR\x04data\"B\n" +
