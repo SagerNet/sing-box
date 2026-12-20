@@ -14,6 +14,7 @@ import (
 	"github.com/sagernet/sing-box/common/certificate"
 	"github.com/sagernet/sing-box/common/dialer"
 	"github.com/sagernet/sing-box/common/httpclient"
+	"github.com/sagernet/sing-box/common/leakcheck"
 	"github.com/sagernet/sing-box/common/netns"
 	"github.com/sagernet/sing-box/common/taskmonitor"
 	"github.com/sagernet/sing-box/common/tls"
@@ -663,6 +664,10 @@ func (s *Box) start() error {
 }
 
 func (s *Box) Close() error {
+	if check := service.PtrFromContext[leakcheck.Check](s.scope.Context()); check != nil {
+		stop := check.WatchClose()
+		defer stop()
+	}
 	return s.scope.Close()
 }
 

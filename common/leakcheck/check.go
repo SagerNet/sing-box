@@ -3,6 +3,7 @@ package leakcheck
 import (
 	"bytes"
 	"iter"
+	"math"
 	"runtime"
 	"strconv"
 	"sync/atomic"
@@ -12,8 +13,9 @@ import (
 )
 
 const (
-	ReasonStop       = "stop"
-	ReasonStartError = "start_error"
+	ReasonStop         = "stop"
+	ReasonStartError   = "start_error"
+	ReasonCloseTimeout = "close_timeout"
 )
 
 var currentSession atomic.Uint64
@@ -23,26 +25,35 @@ func CurrentSession() uint64 {
 }
 
 type Result struct {
-	Session    uint64
-	Reason     string
-	StartedAt  time.Time
-	StoppedAt  time.Time
-	CheckedAt  time.Time
-	Goroutines []string
+	Session          uint64
+	Reason           string
+	StartedAt        time.Time
+	ClosingAt        time.Time
+	StoppedAt        time.Time
+	CheckedAt        time.Time
+	Stacks           []byte
+	Configuration    []byte
+	LeakedGoroutines int
 }
 
 type ReporterFactory func() func(Result)
 
 type Check struct {
-	session   uint64
-	startedAt time.Time
-	baseline  map[uint64]struct{}
+	session       uint64
+	startedAt     time.Time
+	baseline      map[uint64]struct{}
+	newReporter   ReporterFactory
+	closeWatched  bool
+	Configuration []byte
 }
 
-func (c *Check) Start() {
-	if c.session != 0 {
+func (c *Check) Start(newReporter ReporterFactory) {
+	c.closeWatched = false
+	c.Configuration = nil
+	if c.session != 0 || newReporter == nil {
 		return
 	}
+	c.newReporter = newReporter
 	c.session = currentSession.Add(1)
 	c.startedAt = time.Now()
 	dump := Dump(maxSnapshotSize)
@@ -55,39 +66,67 @@ func (c *Check) Start() {
 	}
 }
 
-func (c *Check) Finish(reason string, newReporter ReporterFactory) {
-	if c.session == 0 {
-		return
+func (c *Check) WatchClose() func() {
+	if c == nil || c.session == 0 || c.closeWatched {
+		return func() {}
 	}
-	baseline := c.baseline
+	c.closeWatched = true
 	result := Result{
-		Session:   c.session,
-		Reason:    reason,
-		StartedAt: c.startedAt,
-		StoppedAt: time.Now(),
+		Session:       c.session,
+		Reason:        ReasonCloseTimeout,
+		StartedAt:     c.startedAt,
+		ClosingAt:     time.Now(),
+		Configuration: c.Configuration,
 	}
-	*c = Check{}
-	if baseline == nil {
+	report := c.newReporter()
+	timer := time.AfterFunc(C.StopTimeout, func() {
+		result.CheckedAt = time.Now()
+		result.Stacks = Dump(math.MaxInt)
+		report(result)
+	})
+	return func() {
+		if timer.Stop() {
+			c.closeWatched = false
+		}
+	}
+}
+
+func (c *Check) Finish(reason string) {
+	if c == nil || c.session == 0 {
 		return
+	}
+	check := *c
+	*c = Check{}
+	if check.baseline == nil || check.closeWatched {
+		return
+	}
+	result := Result{
+		Session:   check.session,
+		Reason:    reason,
+		StartedAt: check.startedAt,
+		StoppedAt: time.Now(),
 	}
 	candidates := make(map[uint64]struct{})
 	for id, stack := range stacks(Dump(maxSnapshotSize)) {
-		if _, existed := baseline[id]; !existed && !ignore(stack) {
+		if _, existed := check.baseline[id]; !existed && !ignore(stack) {
 			candidates[id] = struct{}{}
 		}
 	}
 	if len(candidates) == 0 || result.Session != CurrentSession() {
 		return
 	}
-	report := newReporter()
-	time.AfterFunc(C.FatalStopTimeout, func() {
+	report := check.newReporter()
+	time.AfterFunc(C.StopTimeout, func() {
 		result.CheckedAt = time.Now()
+		var leaked [][]byte
 		for id, stack := range stacks(Dump(maxSnapshotSize)) {
 			if _, watching := candidates[id]; watching && !ignore(stack) {
-				result.Goroutines = append(result.Goroutines, string(stack))
+				leaked = append(leaked, stack)
 			}
 		}
-		if len(result.Goroutines) > 0 {
+		if len(leaked) > 0 {
+			result.Stacks = bytes.Join(leaked, []byte("\n\n"))
+			result.LeakedGoroutines = len(leaked)
 			report(result)
 		}
 	})
