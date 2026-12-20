@@ -6,12 +6,14 @@ import (
 	"path/filepath"
 	"sort"
 
+	"github.com/sagernet/sing-box/experimental/desktop"
+
 	"google.golang.org/protobuf/types/known/emptypb"
 )
 
 const crashReportsDirectoryName = "crash_reports"
 
-var crashReportFileOrder = []string{metadataFileName, nativeLogFileName, goLogFileName, configSnapshotFileName}
+var crashReportFileOrder = []string{metadataFileName, nativeLogFileName, goLogFileName, "leak.txt", configSnapshotFileName}
 
 func (s *desktopService) ListCrashReports(ctx context.Context, empty *emptypb.Empty) (*CrashReportList, error) {
 	reportsDirectory, userID, err := s.daemon.reportCaller(ctx, crashReportsDirectoryName)
@@ -34,9 +36,11 @@ func (s *desktopService) ListCrashReports(ctx context.Context, empty *emptypb.Em
 		if !reportOwnedBy(fullPath, userID) {
 			continue
 		}
+		info := desktop.ReadReportInfo(os.DirFS(fullPath), "crashedAt")
 		reports = append(reports, &CrashReportEntry{
 			Name:      entry.Name(),
-			CrashedAt: reportTime(fullPath, "crashedAt").UnixMilli(),
+			CrashedAt: info.Timestamp,
+			Subtype:   info.Kind,
 			IsRead:    reportIsRead(fullPath),
 		})
 	}
@@ -68,6 +72,15 @@ func (s *desktopService) ReadCrashReport(ctx context.Context, request *CrashRepo
 			Name:    fileName,
 			Content: string(content),
 		})
+	}
+	entries, err := os.ReadDir(fullPath)
+	if err != nil {
+		return nil, err
+	}
+	for _, entry := range entries {
+		if entry.Type().IsRegular() && desktop.IsCrashReportAttachment(entry.Name()) {
+			files = append(files, &CrashReportFile{Name: entry.Name(), IsBinary: true})
+		}
 	}
 	return &CrashReportContent{Files: files}, nil
 }
