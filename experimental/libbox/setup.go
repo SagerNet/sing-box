@@ -66,6 +66,9 @@ type SetupOptions struct {
 }
 
 func applySetupOptions(options SetupOptions) {
+	if sBasePath != options.BasePath || sWorkingPath != options.WorkingPath {
+		invalidateLeakReports()
+	}
 	sBasePath = options.BasePath
 	sWorkingPath = options.WorkingPath
 	sTempPath = options.TempPath

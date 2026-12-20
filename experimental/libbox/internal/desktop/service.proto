@@ -72,6 +72,7 @@ message ReportEntry {
   string name = 1;
   int64 recorded_at = 2;
   bool is_read = 3;
+  string subtype = 4;
 }
 
 message ReportFile {

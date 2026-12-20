@@ -2,11 +2,9 @@ package main
 
 import (
 	"context"
-	"encoding/json"
 	"os"
 	"path/filepath"
 	"strings"
-	"time"
 
 	"github.com/sagernet/sing-box/experimental/libbox"
 	"github.com/sagernet/sing/common/rw"
@@ -136,27 +134,6 @@ func deleteReportsForUser(reportsDirectory string, userID string) error {
 		}
 	}
 	return nil
-}
-
-func reportTime(fullPath string, timestampKey string) time.Time {
-	metadataContent, err := os.ReadFile(filepath.Join(fullPath, metadataFileName))
-	if err == nil {
-		var metadata map[string]any
-		err = json.Unmarshal(metadataContent, &metadata)
-		if err == nil {
-			if timestamp, isString := metadata[timestampKey].(string); isString && timestamp != "" {
-				parsedTime, parseError := time.Parse(time.RFC3339, timestamp)
-				if parseError == nil {
-					return parsedTime
-				}
-			}
-		}
-	}
-	info, err := os.Stat(fullPath)
-	if err != nil {
-		return time.Time{}
-	}
-	return info.ModTime()
 }
 
 func reportIsRead(fullPath string) bool {

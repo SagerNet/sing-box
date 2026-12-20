@@ -36,14 +36,6 @@ func archiveCrashReport(path string, crashReportsDir string) {
 		crashTime = info.ModTime().UTC()
 	}
 
-	initReportDir(crashReportsDir)
-	destPath, err := nextAvailableReportPath(crashReportsDir, crashTime)
-	if err != nil {
-		return
-	}
-	initReportDir(destPath)
-
-	writeReportFile(destPath, "go.log", content)
 	metadata := crashReportMetadata{
 		reportMetadata: baseReportMetadata(),
 		CrashedAt:      crashTime.Format(time.RFC3339),
@@ -52,9 +44,17 @@ func archiveCrashReport(path string, crashReportsDir string) {
 	if platformSnapshot != nil {
 		metadata.Platform = platformSnapshot
 	}
-	writeReportMetadata(destPath, metadata)
-	os.Remove(path)
-	copyConfigSnapshot(destPath)
+	err = archiveReport(crashReportsDir, crashTime, func(directory string) error {
+		err := writeReportFile(directory, "go.log", content)
+		if err != nil {
+			return err
+		}
+		copyConfigSnapshot(directory)
+		return writeReportMetadata(directory, metadata)
+	})
+	if err == nil {
+		os.Remove(path)
+	}
 }
 
 const configSnapshotFileName = "configuration.json"

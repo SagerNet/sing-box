@@ -10,6 +10,7 @@ import (
 
 	"github.com/sagernet/sing-box/adapter"
 	"github.com/sagernet/sing-box/common/dialer"
+	"github.com/sagernet/sing-box/common/leakcheck"
 	"github.com/sagernet/sing-box/common/networkquality"
 	"github.com/sagernet/sing-box/common/stun"
 	"github.com/sagernet/sing-box/common/trafficcontrol"
@@ -57,6 +58,8 @@ type StartedService struct {
 	// groupID          int
 	// systemProxyEnabled      bool
 	lifecycleAccess           sync.Mutex
+	leakCheck                 leakcheck.Check
+	newLeakReporter           leakcheck.ReporterFactory
 	serviceAccess             sync.RWMutex
 	closed                    bool
 	startInterrupted          bool
@@ -89,6 +92,7 @@ type ServiceOptions struct {
 	OOMKillerEnabled  bool
 	OOMKillerDisabled bool
 	OOMMemoryLimit    uint64
+	NewLeakReporter   leakcheck.ReporterFactory
 	// WorkingDirectory   string
 	// TempDirectory      string
 	// UserID             int
@@ -106,6 +110,7 @@ func NewStartedService(options ServiceOptions) *StartedService {
 		oomKillerEnabled:  options.OOMKillerEnabled,
 		oomKillerDisabled: options.OOMKillerDisabled,
 		oomMemoryLimit:    options.OOMMemoryLimit,
+		newLeakReporter:   options.NewLeakReporter,
 		// workingDirectory: options.WorkingDirectory,
 		// tempDirectory:    options.TempDirectory,
 		// userID:           options.UserID,
@@ -269,7 +274,7 @@ func (s *StartedService) followInstance(ctx context.Context, run func(ctx contex
 	}
 }
 
-func (s *StartedService) StartOrReloadService(ctx context.Context, profileContent string, options *OverrideOptions) error {
+func (s *StartedService) StartOrReloadService(ctx context.Context, profileContent string, options *OverrideOptions) (err error) {
 	s.interruptStart()
 	s.lifecycleAccess.Lock()
 	defer s.lifecycleAccess.Unlock()
@@ -299,6 +304,14 @@ func (s *StartedService) StartOrReloadService(ctx context.Context, profileConten
 		s.resetLogs()
 	}
 	s.serviceAccess.Unlock()
+	if s.newLeakReporter != nil {
+		s.leakCheck.Start()
+		defer func() {
+			if err != nil {
+				s.leakCheck.Finish(leakcheck.ReasonStartError, s.newLeakReporter)
+			}
+		}()
+	}
 	instance, err := s.newInstance(ctx, profileContent, options, oldInstance != nil)
 	if err != nil {
 		s.serviceAccess.Lock()
@@ -371,6 +384,7 @@ func (s *StartedService) CloseService() error {
 	s.updateStatus(ServiceStatus_IDLE)
 	s.serviceAccess.Unlock()
 	runtimeDebug.FreeOSMemory()
+	s.leakCheck.Finish(leakcheck.ReasonStop, s.newLeakReporter)
 	return nil
 }
 

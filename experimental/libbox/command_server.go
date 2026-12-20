@@ -7,8 +7,10 @@ import (
 	"path/filepath"
 	"strconv"
 	"sync"
+	"sync/atomic"
 
 	"github.com/sagernet/sing-box/adapter"
+	"github.com/sagernet/sing-box/common/leakcheck"
 	C "github.com/sagernet/sing-box/constant"
 	"github.com/sagernet/sing-box/daemon"
 	"github.com/sagernet/sing-box/log"
@@ -37,6 +39,8 @@ type CommandServer struct {
 	oomRecorder    *oomkiller.Recorder
 	grpcServer     *grpc.Server
 	listener       net.Listener
+	leakCheck      leakcheck.Check
+	serviceStarted atomic.Bool
 }
 
 type CommandServerHandler interface {
@@ -50,8 +54,11 @@ type CommandServerHandler interface {
 }
 
 func NewCommandServer(handler CommandServerHandler, platformInterface PlatformInterface) (*CommandServer, error) {
+	var check leakcheck.Check
+	check.Start()
 	ctx := baseContext(platformInterface)
-	server := newCommandServer(ctx, &platformHandler{handler})
+	server := newCommandServer(ctx, &platformHandler{handler}, nil)
+	server.leakCheck = check
 	service.MustRegister[adapter.PlatformInterface](ctx, &platformInterfaceWrapper{
 		iif:          platformInterface,
 		powerManager: server.powerManager,
@@ -64,7 +71,7 @@ type commandHandler interface {
 	daemon.ManagedHandler
 }
 
-func newCommandServer(ctx context.Context, handler commandHandler, options ...grpc.ServerOption) *CommandServer {
+func newCommandServer(ctx context.Context, handler commandHandler, newLeakReporter leakcheck.ReporterFactory, options ...grpc.ServerOption) *CommandServer {
 	powerManager := powerreport.NewManager()
 	service.MustRegister[*powerreport.Manager](ctx, powerManager)
 	server := &CommandServer{
@@ -79,6 +86,7 @@ func newCommandServer(ctx context.Context, handler commandHandler, options ...gr
 		OOMKillerEnabled:  sOOMKillerEnabled,
 		OOMKillerDisabled: sOOMKillerDisabled,
 		OOMMemoryLimit:    uint64(sOOMMemoryLimit),
+		NewLeakReporter:   newLeakReporter,
 	})
 	oomRecorder := oomkiller.NewRecorder(OOMRecorderOptions(server.StartedService))
 	service.MustRegister[*oomkiller.Recorder](ctx, oomRecorder)
@@ -191,6 +199,11 @@ func (s *CommandServer) Close() {
 	s.StartedService.Close()
 	s.oomRecorder.Close()
 	s.powerManager.Close()
+	reason := leakcheck.ReasonStop
+	if !s.serviceStarted.Load() {
+		reason = leakcheck.ReasonStartError
+	}
+	s.leakCheck.Finish(reason, NewLeakReporter)
 }
 
 type OverrideOptions struct {
@@ -209,6 +222,7 @@ func (s *CommandServer) StartOrReloadService(configContent string, options Overr
 		IncludePackage: options.IncludePackage,
 		ExcludePackage: options.ExcludePackage,
 	})
+	s.serviceStarted.Store(err == nil)
 	if err != nil {
 		return E.Cause(err, "start or reload service")
 	}
