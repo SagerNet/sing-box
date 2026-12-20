@@ -100,7 +100,7 @@ func NewWindowsCommandServer(root string, platformInterface WindowsPlatformInter
 	ctx := baseContext(nil)
 	service.MustRegister[adapter.PlatformInterface](ctx, platform)
 	handler.fileManager = desktop.RegisterSecurityPolicy(ctx, root, root, handler.insecureModeEnabled)
-	handler.server = newCommandServer(ctx, handler,
+	handler.server = newCommandServer(ctx, handler, NewLeakReporter,
 		grpc.WaitForHandlers(true),
 		grpc.Creds(&windowsPeerCredentials{handler: handler}),
 		grpc.ChainUnaryInterceptor(handler.authorizeUnary),
@@ -138,8 +138,12 @@ func (s *WindowsCommandServer) Start() error {
 	if err != nil {
 		return E.Cause(err, "listen command pipe")
 	}
-	if ownerID != "" && h.state.WasRunning {
+	restore := ownerID != "" && h.state.WasRunning
+	if restore {
 		h.access.Lock()
+	}
+	h.server.serve(listener)
+	if restore {
 		go func() {
 			defer h.access.Unlock()
 			if err := h.reload(h.server.ctx); err != nil {
@@ -151,7 +155,6 @@ func (s *WindowsCommandServer) Start() error {
 			}
 		}()
 	}
-	h.server.serve(listener)
 	return nil
 }
 
@@ -283,6 +286,7 @@ func (h *windowsCommandHandler) claimLocked(connection *windowsPeerConnection) e
 }
 
 func (h *windowsCommandHandler) configureOwnerLocked(userID string) error {
+	invalidateLeakReports()
 	directory, working, err := prepareWindowsUserDirectory(h.root, userID)
 	if err != nil {
 		return E.Cause(err, "prepare user data directory")

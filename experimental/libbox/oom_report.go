@@ -63,20 +63,24 @@ func OOMRecorderOptions(startedService *daemon.StartedService) oomkiller.Recorde
 			return formatLogEntries(startedService.SavedLog())
 		},
 		SnapshotCallback: func(directory string, prefix string) {
-			for _, name := range oomReportProfiles {
-				writeOOMProfile(filepath.Join(directory, prefix+"."+name+".pb"), name)
-			}
-			runtimeInfoPath := filepath.Join(directory, prefix+".runtime.json")
-			err := runtimeinfo.WriteFile(runtimeInfoPath)
-			if err == nil {
-				chownReport(runtimeInfoPath)
-			}
+			writeRuntimeSnapshot(directory, prefix+".")
 			copyConfigSnapshot(directory)
 			content := oomConnectionsContent(startedService)
 			if content != nil {
 				writeReportFile(directory, prefix+".connections.json", content)
 			}
 		},
+	}
+}
+
+func writeRuntimeSnapshot(directory string, prefix string) {
+	for _, name := range oomReportProfiles {
+		writeOOMProfile(filepath.Join(directory, prefix+name+".pb"), name)
+	}
+	runtimeInfoPath := filepath.Join(directory, prefix+"runtime.json")
+	err := runtimeinfo.WriteFile(runtimeInfoPath)
+	if err == nil {
+		chownReport(runtimeInfoPath)
 	}
 }
 
