@@ -62,6 +62,7 @@ message ReportRequest {
   bool with_configuration = 3;
   bool with_log = 4;
   bool encrypt = 5;
+  bool full_content = 6;
 }
 
 message ReportList {
