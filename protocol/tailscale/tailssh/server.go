@@ -59,11 +59,11 @@ type Server struct {
 	serverCtx    context.Context
 	serverCancel context.CancelFunc
 
-	access    sync.Mutex
-	closed    bool
-	conns     map[*sshConn]struct{}
-	policy    *tailcfg.SSHPolicy
-	sessionWg sync.WaitGroup
+	access sync.Mutex
+	closed bool
+	conns  map[*sshConn]struct{}
+	shells map[shellSession]struct{}
+	policy *tailcfg.SSHPolicy
 }
 
 func New(ctx context.Context, tsnetServer *tsnet.Server, platformInterface adapter.PlatformInterface, options *option.TailscaleSSHServerOptions, logger logger.ContextLogger) (*Server, error) {
@@ -75,6 +75,7 @@ func New(ctx context.Context, tsnetServer *tsnet.Server, platformInterface adapt
 		disableSFTP:       options.DisableSFTP,
 		disableForwarding: options.DisableForwarding,
 		conns:             make(map[*sshConn]struct{}),
+		shells:            make(map[shellSession]struct{}),
 	}
 	s.serverCtx, s.serverCancel = context.WithCancel(ctx)
 	hostSigner, err := s.loadOrGenerateHostKey()
@@ -209,6 +210,9 @@ func (s *Server) Close() error {
 	for conn := range s.conns {
 		conn.close()
 	}
+	for shell := range s.shells {
+		shell.Kill()
+	}
 	s.access.Unlock()
 	var err error
 	if s.server != nil {
@@ -216,16 +220,6 @@ func (s *Server) Close() error {
 	}
 	if s.listener != nil {
 		s.listener.Close()
-	}
-	sessionsDone := make(chan struct{})
-	go func() {
-		s.sessionWg.Wait()
-		close(sessionsDone)
-	}()
-	select {
-	case <-sessionsDone:
-	case <-time.After(shutdownTimeout):
-		s.logger.Warn("SSH sessions did not finish within ", shutdownTimeout, " of shutdown")
 	}
 	if s.backend != nil {
 		s.backend.Close()
@@ -524,7 +518,7 @@ func (s *Server) handleSession(session gliderssh.Session) {
 		defer rec.Close()
 		defer cancel(nil)
 	}
-	shellSession, err := s.backend.OpenSession(shellRequest{
+	shellSession, err := s.openShell(shellRequest{
 		User:         localUser,
 		Command:      command,
 		Env:          env,
@@ -592,7 +586,7 @@ func (s *Server) handleSession(session gliderssh.Session) {
 	// request loop ends (winCh close) and the connection closes (session context done).
 	shellAccess.Lock()
 	shellAlive = false
-	shellSession.Close()
+	s.closeShell(shellSession)
 	shellAccess.Unlock()
 }
 
@@ -614,6 +608,39 @@ func (s *Server) startSessionRecording(ctx context.Context, cancel context.Cance
 		return nil, err
 	}
 	return rec, nil
+}
+
+func (s *Server) openShell(request shellRequest) (shellSession, error) {
+	if s.platformInterface == nil {
+		s.access.Lock()
+		defer s.access.Unlock()
+	}
+	if err := s.serverCtx.Err(); err != nil {
+		return nil, err
+	}
+	shell, err := s.backend.OpenSession(request)
+	if err != nil {
+		return nil, err
+	}
+	if s.platformInterface != nil {
+		s.access.Lock()
+		if s.closed {
+			s.access.Unlock()
+			shell.Kill()
+			shell.Close()
+			return nil, net.ErrClosed
+		}
+		defer s.access.Unlock()
+	}
+	s.shells[shell] = struct{}{}
+	return shell, nil
+}
+
+func (s *Server) closeShell(shell shellSession) {
+	s.access.Lock()
+	delete(s.shells, shell)
+	s.access.Unlock()
+	shell.Close()
 }
 
 // pumpSession copies between the SSH channel and the backend session. It signals
@@ -706,7 +733,7 @@ func (s *Server) handleSFTP(ctx context.Context, cancel context.CancelCauseFunc,
 		return
 	}
 	env := s.buildEnvironment(session, conn)
-	sftpSession, err := s.backend.OpenSession(shellRequest{
+	sftpSession, err := s.openShell(shellRequest{
 		User:    localUser,
 		Command: sftpCommand(sftpPath, localUser.Shell),
 		Env:     env,
@@ -720,7 +747,7 @@ func (s *Server) handleSFTP(ctx context.Context, cancel context.CancelCauseFunc,
 	// Use the cancelable child ctx (not session.Context()) so SessionDuration and
 	// OnReconfig revocation also terminate SFTP transfers.
 	s.pumpSession(ctx, session, sftpSession, nil)
-	sftpSession.Close()
+	s.closeShell(sftpSession)
 }
 
 func (s *Server) serveBuiltinSFTP(ctx context.Context, session gliderssh.Session, user *adapter.PlatformUser) {

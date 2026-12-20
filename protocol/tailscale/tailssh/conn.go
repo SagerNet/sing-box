@@ -24,7 +24,6 @@ const (
 	loginGraceTime       = 120 * time.Second
 	delegateFetchTimeout = 30 * time.Minute
 	holdDelegateGrace    = delegateFetchTimeout + 5*time.Minute
-	shutdownTimeout      = 10 * time.Second
 	ioDrainTimeout       = 30 * time.Second
 	revokeFlushTimeout   = 3 * time.Second
 )
@@ -241,7 +240,6 @@ func (c *sshConn) attachSession(session *activeSession) bool {
 	if c.server.closed {
 		return false
 	}
-	c.server.sessionWg.Add(1)
 	c.access.Lock()
 	c.sessions[session] = struct{}{}
 	c.access.Unlock()
@@ -253,7 +251,6 @@ func (c *sshConn) detachSession(session *activeSession) {
 	delete(c.sessions, session)
 	c.access.Unlock()
 	close(session.done)
-	c.server.sessionWg.Done()
 }
 
 func (c *sshConn) revoke(reason error) {

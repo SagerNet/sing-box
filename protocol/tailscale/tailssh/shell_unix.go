@@ -72,6 +72,13 @@ func (s *Shell) Signal(sig int) error {
 	return s.waiter.Signal(sig)
 }
 
+func (s *Shell) Kill() error {
+	if s.waiter.Exited() {
+		return nil
+	}
+	return syscall.Kill(-s.waiter.Pid(), syscall.SIGKILL)
+}
+
 func (s *Shell) CloseWrite() error {
 	if s.isPty {
 		// A pty has no half-close; stdin EOF is delivered via the line discipline.
