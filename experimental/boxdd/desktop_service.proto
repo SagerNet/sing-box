@@ -126,6 +126,7 @@ message CrashReportEntry {
   string name = 1;
   int64 crashed_at = 2;
   bool is_read = 3;
+  string subtype = 4;
 }
 
 message CrashReportRequest {
@@ -146,6 +147,7 @@ message CrashReportContent {
 message CrashReportFile {
   string name = 1;
   string content = 2;
+  bool is_binary = 3;
 }
 
 message CrashReportArchive {

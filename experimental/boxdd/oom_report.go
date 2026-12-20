@@ -8,6 +8,8 @@ import (
 	"sort"
 	"strings"
 
+	"github.com/sagernet/sing-box/experimental/desktop"
+
 	"google.golang.org/protobuf/types/known/emptypb"
 )
 
@@ -41,7 +43,7 @@ func (s *desktopService) ListOOMReports(ctx context.Context, empty *emptypb.Empt
 		}
 		reports = append(reports, &OOMReportEntry{
 			Name:       entry.Name(),
-			RecordedAt: reportTime(fullPath, "recordedAt").UnixMilli(),
+			RecordedAt: desktop.ReadReportInfo(os.DirFS(fullPath), "recordedAt").Timestamp,
 			IsRead:     reportIsRead(fullPath),
 		})
 	}

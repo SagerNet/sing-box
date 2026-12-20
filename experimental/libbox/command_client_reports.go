@@ -25,6 +25,7 @@ type ReportEntry struct {
 	Name       string
 	RecordedAt int64
 	IsRead     bool
+	Subtype    string
 }
 
 type ReportFile struct {
@@ -82,7 +83,7 @@ func (c *CommandClient) ListReports(kind int32) ([]ReportEntry, error) {
 			return nil, err
 		}
 		return common.Map(response.Reports, func(entry *rpc.ReportEntry) ReportEntry {
-			return ReportEntry{Name: entry.Name, RecordedAt: entry.RecordedAt, IsRead: entry.IsRead}
+			return ReportEntry{Name: entry.Name, RecordedAt: entry.RecordedAt, IsRead: entry.IsRead, Subtype: entry.Subtype}
 		}), nil
 	})
 }
