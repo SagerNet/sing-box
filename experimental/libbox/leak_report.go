@@ -6,7 +6,6 @@ import (
 	"context"
 	"os"
 	"path/filepath"
-	"strings"
 	"sync"
 	"time"
 
@@ -21,8 +20,9 @@ type leakReportMetadata struct {
 	crashReportMetadata
 	Kind             string `json:"kind"`
 	Reason           string `json:"reason"`
-	StoppedAt        string `json:"stoppedAt"`
-	LeakedGoroutines int    `json:"leakedGoroutines,string"`
+	ClosingAt        string `json:"closingAt,omitempty"`
+	StoppedAt        string `json:"stoppedAt,omitempty"`
+	LeakedGoroutines int    `json:"leakedGoroutines,string,omitempty"`
 	MemoryUsage      string `json:"memoryUsage,omitempty"`
 	AvailableMemory  string `json:"availableMemory,omitempty"`
 }
@@ -60,24 +60,30 @@ func NewLeakReporter() func(leakcheck.Result) {
 				},
 				Kind:             "leak",
 				Reason:           result.Reason,
-				StoppedAt:        result.StoppedAt.UTC().Format(time.RFC3339),
-				LeakedGoroutines: len(result.Goroutines),
+				LeakedGoroutines: result.LeakedGoroutines,
 			}
 			metadata.StartedAt = result.StartedAt.UTC().Format(time.RFC3339)
+			if result.Reason == leakcheck.ReasonCloseTimeout {
+				metadata.ClosingAt = result.ClosingAt.UTC().Format(time.RFC3339)
+			} else {
+				metadata.StoppedAt = result.StoppedAt.UTC().Format(time.RFC3339)
+			}
 			if result.Session == leakcheck.CurrentSession() {
 				metadata.MemoryUsage = byteformats.FormatMemoryBytes(memory.Total())
 				if available := memory.Available(); available > 0 {
 					metadata.AvailableMemory = byteformats.FormatMemoryBytes(available)
 				}
 				writeRuntimeSnapshot(directory, "")
-				if configInfo != nil && (result.Reason == leakcheck.ReasonStop || !configInfo.ModTime().Before(result.StartedAt)) {
+				if len(result.Configuration) > 0 {
+					writeReportFile(directory, configSnapshotFileName, result.Configuration)
+				} else if configInfo != nil && (result.Reason == leakcheck.ReasonStop || !configInfo.ModTime().Before(result.StartedAt)) {
 					copyConfigSnapshotFrom(directory, configPath, configInfo)
 				}
 				if result.Session != leakcheck.CurrentSession() {
 					return context.Canceled
 				}
 			}
-			err := writeReportFile(directory, "leak.txt", []byte(strings.Join(result.Goroutines, "\n\n")))
+			err := writeReportFile(directory, "leak.txt", result.Stacks)
 			if err != nil {
 				return err
 			}
