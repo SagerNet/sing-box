@@ -445,6 +445,7 @@ type ReportRequest struct {
 	WithConfiguration bool                   `protobuf:"varint,3,opt,name=with_configuration,json=withConfiguration,proto3" json:"with_configuration,omitempty"`
 	WithLog           bool                   `protobuf:"varint,4,opt,name=with_log,json=withLog,proto3" json:"with_log,omitempty"`
 	Encrypt           bool                   `protobuf:"varint,5,opt,name=encrypt,proto3" json:"encrypt,omitempty"`
+	FullContent       bool                   `protobuf:"varint,6,opt,name=full_content,json=fullContent,proto3" json:"full_content,omitempty"`
 	unknownFields     protoimpl.UnknownFields
 	sizeCache         protoimpl.SizeCache
 }
@@ -510,6 +511,13 @@ func (x *ReportRequest) GetWithLog() bool {
 func (x *ReportRequest) GetEncrypt() bool {
 	if x != nil {
 		return x.Encrypt
+	}
+	return false
+}
+
+func (x *ReportRequest) GetFullContent() bool {
+	if x != nil {
+		return x.FullContent
 	}
 	return false
 }
@@ -928,13 +936,14 @@ const file_experimental_libbox_internal_desktop_service_proto_rawDesc = "" +
 	"\x12oom_killer_enabled\x18\x01 \x01(\bR\x10oomKillerEnabled\x12.\n" +
 	"\x13oom_killer_disabled\x18\x02 \x01(\bR\x11oomKillerDisabled\x12(\n" +
 	"\x10oom_memory_limit\x18\x03 \x01(\x03R\x0eoomMemoryLimit\x120\n" +
-	"\x14power_report_enabled\x18\x04 \x01(\bR\x12powerReportEnabled\"\x9b\x01\n" +
+	"\x14power_report_enabled\x18\x04 \x01(\bR\x12powerReportEnabled\"\xbe\x01\n" +
 	"\rReportRequest\x12\x12\n" +
 	"\x04kind\x18\x01 \x01(\x05R\x04kind\x12\x12\n" +
 	"\x04name\x18\x02 \x01(\tR\x04name\x12-\n" +
 	"\x12with_configuration\x18\x03 \x01(\bR\x11withConfiguration\x12\x19\n" +
 	"\bwith_log\x18\x04 \x01(\bR\awithLog\x12\x18\n" +
-	"\aencrypt\x18\x05 \x01(\bR\aencrypt\"C\n" +
+	"\aencrypt\x18\x05 \x01(\bR\aencrypt\x12!\n" +
+	"\ffull_content\x18\x06 \x01(\bR\vfullContent\"C\n" +
 	"\n" +
 	"ReportList\x125\n" +
 	"\areports\x18\x01 \x03(\v2\x1b.libbox.desktop.ReportEntryR\areports\"u\n" +
