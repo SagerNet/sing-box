@@ -15,7 +15,6 @@ const (
 	DefaultURLTestIdleTimeout = 30 * time.Minute
 	StartTimeout              = 10 * time.Second
 	StopTimeout               = 5 * time.Second
-	FatalStopTimeout          = 10 * time.Second
 	TLSFragmentFallbackDelay  = 500 * time.Millisecond
 )
 

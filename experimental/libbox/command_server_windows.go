@@ -100,7 +100,7 @@ func NewWindowsCommandServer(root string, platformInterface WindowsPlatformInter
 	ctx := baseContext(nil)
 	service.MustRegister[adapter.PlatformInterface](ctx, platform)
 	handler.fileManager = desktop.RegisterSecurityPolicy(ctx, root, root, handler.insecureModeEnabled)
-	handler.server = newCommandServer(ctx, handler, NewLeakReporter,
+	handler.server = newCommandServer(ctx, handler, nil,
 		grpc.WaitForHandlers(true),
 		grpc.Creds(&windowsPeerCredentials{handler: handler}),
 		grpc.ChainUnaryInterceptor(handler.authorizeUnary),
