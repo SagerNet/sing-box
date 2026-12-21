@@ -208,7 +208,7 @@ func testShadowsocksSelf(t *testing.T, method string, password string) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "ss-out",
+								Outbound: option.OutboundReference{Tag: "ss-out"},
 							},
 						},
 					},
@@ -278,7 +278,7 @@ func TestShadowsocksUoT(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "ss-out",
+								Outbound: option.OutboundReference{Tag: "ss-out"},
 							},
 						},
 					},
@@ -348,7 +348,7 @@ func testShadowsocks2022EIH(t *testing.T, method string, password string) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "ss-out",
+								Outbound: option.OutboundReference{Tag: "ss-out"},
 							},
 						},
 					},

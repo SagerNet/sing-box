@@ -42,7 +42,7 @@ func newRuleActionRouteOptions(options option.RawRouteOptionsActionOptions) (Rul
 	}, nil
 }
 
-func NewRuleAction(logger logger.ContextLogger, action option.RuleAction) (adapter.RuleAction, error) {
+func NewRuleAction(ctx context.Context, logger logger.ContextLogger, action option.RuleAction) (adapter.RuleAction, error) {
 	switch action.Action {
 	case "":
 		return nil, nil
@@ -51,10 +51,12 @@ func NewRuleAction(logger logger.ContextLogger, action option.RuleAction) (adapt
 		if err != nil {
 			return nil, err
 		}
-		return &RuleActionRoute{
-			Outbound:               action.RouteOptions.Outbound,
-			RuleActionRouteOptions: routeOptions,
-		}, nil
+		result := &RuleActionRoute{RuleActionRouteOptions: routeOptions}
+		err = adapter.BindOutboundReference(ctx, action.RouteOptions.Outbound, &result.Outbound)
+		if err != nil {
+			return nil, err
+		}
+		return result, nil
 	case C.RuleActionTypeRouteOptions:
 		routeOptions, err := newRuleActionRouteOptions(option.RawRouteOptionsActionOptions(action.RouteOptionsOptions))
 		if err != nil {
@@ -66,10 +68,12 @@ func NewRuleAction(logger logger.ContextLogger, action option.RuleAction) (adapt
 		if err != nil {
 			return nil, err
 		}
-		return &RuleActionBypass{
-			Outbound:               action.BypassOptions.Outbound,
-			RuleActionRouteOptions: routeOptions,
-		}, nil
+		result := &RuleActionBypass{RuleActionRouteOptions: routeOptions}
+		err = adapter.BindOutboundReference(ctx, action.BypassOptions.Outbound, &result.Outbound)
+		if err != nil {
+			return nil, err
+		}
+		return result, nil
 	case C.RuleActionTypeReject:
 		return &RuleActionReject{
 			Method: action.RejectOptions.Method,

@@ -49,8 +49,8 @@ func NewInbound(ctx context.Context, router adapter.Router, logger log.ContextLo
 		handshakeForServerName = make(map[string]shadowtls.HandshakeConfig)
 		if options.HandshakeForServerName != nil {
 			for _, entry := range options.HandshakeForServerName.Entries() {
-				if entry.Value.Detour != "" {
-					inbound.references = append(inbound.references, entry.Value.Detour)
+				if entry.Value.Detour.Tag != "" {
+					inbound.references = append(inbound.references, entry.Value.Detour.Tag)
 				}
 				handshakeDialer, err := dialer.New(ctx, entry.Value.DialerOptions, entry.Value.ServerIsDomain())
 				if err != nil {
@@ -71,8 +71,8 @@ func NewInbound(ctx context.Context, router adapter.Router, logger log.ContextLo
 	if err != nil {
 		return nil, err
 	}
-	if options.Handshake.Detour != "" {
-		inbound.references = append(inbound.references, options.Handshake.Detour)
+	if options.Handshake.Detour.Tag != "" {
+		inbound.references = append(inbound.references, options.Handshake.Detour.Tag)
 	}
 	service, err := shadowtls.NewService(shadowtls.ServiceConfig{
 		Version:  options.Version,

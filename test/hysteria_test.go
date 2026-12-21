@@ -86,7 +86,7 @@ func TestHysteriaSelf(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "hy-out",
+								Outbound: option.OutboundReference{Tag: "hy-out"},
 							},
 						},
 					},

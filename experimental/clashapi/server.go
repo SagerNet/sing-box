@@ -86,13 +86,16 @@ func NewServer(ctx context.Context, logFactory log.ObservableFactory, options op
 			Addr:    options.ExternalController,
 			Handler: chiRouter,
 		},
-		trafficManager:           trafficManager,
-		urlTestHistory:           urlTestHistory,
-		clashMode:                clashMode,
-		logDebug:                 logFactory.Level() >= log.LevelDebug,
-		externalController:       options.ExternalController != "",
-		externalUIDownloadURL:    options.ExternalUIDownloadURL,
-		externalUIDownloadDetour: options.ExternalUIDownloadDetour,
+		trafficManager:        trafficManager,
+		urlTestHistory:        urlTestHistory,
+		clashMode:             clashMode,
+		logDebug:              logFactory.Level() >= log.LevelDebug,
+		externalController:    options.ExternalController != "",
+		externalUIDownloadURL: options.ExternalUIDownloadURL,
+	}
+	err := adapter.BindOutboundReference(ctx, options.ExternalUIDownloadDetour, &s.externalUIDownloadDetour)
+	if err != nil {
+		return nil, err
 	}
 	//goland:noinspection GoDeprecation
 	//nolint:staticcheck

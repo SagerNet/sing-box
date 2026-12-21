@@ -125,16 +125,24 @@ func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextL
 		if options.DisableControlDERPServers {
 			return nil, E.New("`derp_dialer` requires `derp_servers` when `disable_control_derp_servers` is enabled")
 		}
-		if options.DERPDialer.Detour != "" && options.DERPRegion == 0 {
+		if options.DERPDialer.Detour.Tag != "" && options.DERPRegion == 0 {
 			return nil, E.New("`derp_dialer.detour` requires `derp_region` or `derp_servers`")
 		}
 	}
-	if options.WireGuardDialer != nil && options.WireGuardDialer.Detour != "" {
+	if options.WireGuardDialer != nil && options.WireGuardDialer.Detour.Tag != "" {
 		if options.ListenPort != 0 {
 			return nil, E.New("`wireguard_dialer.detour` conflicts with `listen_port`")
 		}
 		if options.RelayServerPort != nil {
 			return nil, E.New("`wireguard_dialer.detour` conflicts with `relay_server_port`")
+		}
+	}
+	for _, dialOptions := range []*option.DialerOptions{options.DERPDialer, options.WireGuardDialer} {
+		if dialOptions != nil {
+			err := adapter.BindOutboundReference(ctx, dialOptions.Detour, nil)
+			if err != nil {
+				return nil, err
+			}
 		}
 	}
 	controlDialer, err := dialer.NewWithOptions(dialer.Options{
@@ -194,7 +202,7 @@ func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextL
 		dnsRouter:         service.FromContext[adapter.DNSRouter](ctx),
 		network:           networkManager,
 		platformInterface: platformInterface,
-		controlDetour:     options.Detour,
+		controlDetour:     options.Detour.Tag,
 		controlDialer:     controlDialer,
 		derpDialer:        options.DERPDialer,
 		wireGuardDialer:   options.WireGuardDialer,
@@ -241,8 +249,8 @@ func (t *Endpoint) References() ([]string, []string) {
 		references = append(references, t.controlDetour)
 	}
 	for _, options := range []*option.DialerOptions{t.derpDialer, t.wireGuardDialer} {
-		if options != nil && options.Detour != "" {
-			references = append(references, options.Detour)
+		if options != nil && options.Detour.Tag != "" {
+			references = append(references, options.Detour.Tag)
 		}
 	}
 	if t.derpDialer != nil && t.derpDialer.DomainResolver != nil && t.derpDialer.DomainResolver.Server != "" {

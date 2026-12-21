@@ -20,8 +20,8 @@ func NewAdapter(endpointType string, endpointTag string, network []string, depen
 
 func NewAdapterWithDialerOptions(endpointType string, endpointTag string, network []string, dialOptions option.DialerOptions) Adapter {
 	var dependencies []string
-	if dialOptions.Detour != "" {
-		dependencies = []string{dialOptions.Detour}
+	if dialOptions.Detour.Tag != "" {
+		dependencies = []string{dialOptions.Detour.Tag}
 	}
 	return NewAdapter(endpointType, endpointTag, network, dependencies)
 }

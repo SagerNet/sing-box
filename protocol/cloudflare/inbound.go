@@ -86,7 +86,7 @@ func NewInbound(ctx context.Context, router adapter.Router, logger log.ContextLo
 	return &Inbound{
 		Adapter:       inbound.NewAdapter(C.TypeCloudflared, tag),
 		service:       service,
-		references:    common.FilterNotDefault([]string{options.ControlDialer.Detour, options.TunnelDialer.Detour}),
+		references:    common.FilterNotDefault([]string{options.ControlDialer.Detour.Tag, options.TunnelDialer.Detour.Tag}),
 		dnsReferences: dnsReferences,
 	}, nil
 }
