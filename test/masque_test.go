@@ -132,7 +132,7 @@ func masqueInstanceOptions(endpointType string, endpointOptions any, proxyPort u
 						RuleAction: option.RuleAction{
 							Action: C.RuleActionTypeRoute,
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "masque",
+								Outbound: option.OutboundReference{Tag: "masque"},
 							},
 						},
 					},
@@ -146,7 +146,7 @@ func masqueInstanceOptions(endpointType string, endpointOptions any, proxyPort u
 						RuleAction: option.RuleAction{
 							Action: C.RuleActionTypeRoute,
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "direct",
+								Outbound: option.OutboundReference{Tag: "direct"},
 								RawRouteOptionsActionOptions: option.RawRouteOptionsActionOptions{
 									OverrideAddress: overrideAddress,
 								},

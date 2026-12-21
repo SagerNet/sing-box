@@ -43,19 +43,20 @@ func NewWithOptions(options Options) (N.Dialer, error) {
 		dialer N.Dialer
 		err    error
 	)
-	hasDetour := dialOptions.Detour != "" || options.DefaultOutbound
-	if dialOptions.Detour != "" {
+	hasDetour := dialOptions.Detour.Tag != "" || options.DefaultOutbound
+	if hasDetour {
 		outboundManager := service.FromContext[adapter.OutboundManager](options.Context)
 		if outboundManager == nil {
 			return nil, E.New("missing outbound manager")
 		}
-		dialer = NewDetour(outboundManager, dialOptions.Detour, options.DisableEmptyDirectCheck)
-	} else if options.DefaultOutbound {
-		outboundManager := service.FromContext[adapter.OutboundManager](options.Context)
-		if outboundManager == nil {
-			return nil, E.New("missing outbound manager")
+		if dialOptions.Detour.Tag != "" {
+			dialer, err = NewDetour(outboundManager, dialOptions.Detour, options.DisableEmptyDirectCheck)
+			if err != nil {
+				return nil, err
+			}
+		} else {
+			dialer = NewDefaultOutboundDetour(outboundManager)
 		}
-		dialer = NewDefaultOutboundDetour(outboundManager)
 	} else {
 		dialer, err = NewDefault(options.Context, dialOptions)
 		if err != nil {
@@ -92,7 +93,7 @@ func NewWithOptions(options Options) (N.Dialer, error) {
 		dialer = NewResolveDialer(
 			options.Context,
 			dialer,
-			dialOptions.Detour == "" && !dialOptions.TCPFastOpen,
+			dialOptions.Detour.Tag == "" && !dialOptions.TCPFastOpen,
 			server,
 			dnsQueryOptions,
 			time.Duration(dialOptions.FallbackDelay),

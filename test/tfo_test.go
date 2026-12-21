@@ -73,7 +73,7 @@ func TestTCPSlowOpen(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "ss-out",
+								Outbound: option.OutboundReference{Tag: "ss-out"},
 							},
 						},
 					},

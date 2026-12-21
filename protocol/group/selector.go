@@ -44,28 +44,24 @@ type Selector struct {
 }
 
 func NewSelector(ctx context.Context, router adapter.Router, logger log.ContextLogger, tag string, options option.SelectorOutboundOptions) (adapter.Outbound, error) {
+	tags, err := bindMembers(ctx, options.Outbounds)
+	if err != nil {
+		return nil, err
+	}
 	outbound := &Selector{
-		Adapter:                      outbound.NewAdapter(C.TypeSelector, tag, nil, options.Outbounds),
+		Adapter:                      outbound.NewAdapter(C.TypeSelector, tag, nil, tags),
 		ctx:                          ctx,
 		outbound:                     service.FromContext[adapter.OutboundManager](ctx),
 		logger:                       logger,
-		tags:                         options.Outbounds,
-		defaultTag:                   options.Default,
+		tags:                         tags,
 		outbounds:                    make(map[string]adapter.Outbound),
 		history:                      service.PtrFromContext[urltest.HistoryStorage](ctx),
 		interruptGroup:               interrupt.NewGroup(),
 		interruptExternalConnections: options.InterruptExistConnections,
 	}
-	if len(outbound.tags) == 0 {
-		return nil, E.New("missing tags")
-	}
-	tagSet := make(map[string]struct{}, len(outbound.tags))
-	for _, tag := range outbound.tags {
-		_, loaded := tagSet[tag]
-		if loaded {
-			return nil, E.New("duplicate tag: ", tag)
-		}
-		tagSet[tag] = struct{}{}
+	err = adapter.BindOutboundReference(ctx, options.Default, &outbound.defaultTag)
+	if err != nil {
+		return nil, E.Cause(err, "default")
 	}
 	return outbound, nil
 }

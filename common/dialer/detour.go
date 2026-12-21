@@ -6,6 +6,7 @@ import (
 	"sync"
 
 	"github.com/sagernet/sing-box/adapter"
+	"github.com/sagernet/sing-box/option"
 	"github.com/sagernet/sing/common"
 	E "github.com/sagernet/sing/common/exceptions"
 	M "github.com/sagernet/sing/common/metadata"
@@ -26,12 +27,16 @@ type DetourDialer struct {
 	initErr                 error
 }
 
-func NewDetour(outboundManager adapter.OutboundManager, detour string, disableEmptyDirectCheck bool) N.Dialer {
-	return &DetourDialer{
+func NewDetour(outboundManager adapter.OutboundManager, reference option.OutboundReference, disableEmptyDirectCheck bool) (N.Dialer, error) {
+	dialer := &DetourDialer{
 		outboundManager:         outboundManager,
-		detour:                  detour,
 		disableEmptyDirectCheck: disableEmptyDirectCheck,
 	}
+	err := outboundManager.BindReference(reference, &dialer.detour)
+	if err != nil {
+		return nil, err
+	}
+	return dialer, nil
 }
 
 func NewDefaultOutboundDetour(outboundManager adapter.OutboundManager) N.Dialer {
@@ -56,7 +61,7 @@ func (d *DetourDialer) Dialer() (N.Dialer, error) {
 
 func (d *DetourDialer) init() {
 	var dialer adapter.Outbound
-	if d.detour != "" {
+	if !d.defaultOutbound {
 		var loaded bool
 		dialer, loaded = d.outboundManager.Outbound(d.detour)
 		if !loaded {

@@ -61,7 +61,7 @@ func _TestProxyProtocol(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "proxy-out",
+								Outbound: option.OutboundReference{Tag: "proxy-out"},
 							},
 						},
 					},

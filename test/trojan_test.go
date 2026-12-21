@@ -129,7 +129,7 @@ func TestTrojanSelf(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "trojan-out",
+								Outbound: option.OutboundReference{Tag: "trojan-out"},
 							},
 						},
 					},
@@ -197,7 +197,7 @@ func TestTrojanPlainSelf(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "trojan-out",
+								Outbound: option.OutboundReference{Tag: "trojan-out"},
 							},
 						},
 					},

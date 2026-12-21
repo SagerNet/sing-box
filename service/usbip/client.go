@@ -48,7 +48,7 @@ func NewClientService(ctx context.Context, logger log.ContextLogger, tag string,
 		ctx:     ctx,
 		logger:  logger,
 		inner:   inner,
-		detour:  options.Detour,
+		detour:  options.Detour.Tag,
 	}, nil
 }
 

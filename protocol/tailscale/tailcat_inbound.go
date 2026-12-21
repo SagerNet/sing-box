@@ -84,7 +84,7 @@ func NewTailcatInbound(ctx context.Context, router adapter.Router, logger log.Co
 		router:  router,
 		logger:  logger,
 		dialer:  outboundDialer,
-		detour:  options.Detour,
+		detour:  options.Detour.Tag,
 		options: tailcat.ServerOptions{
 			PrivateKey:   privateKey,
 			PresharedKey: presharedKey,

@@ -38,7 +38,7 @@ func NewReferenceManager(ctx context.Context, logger log.ContextLogger, options 
 		staticTransports []string
 	)
 	if options.NTP != nil && options.NTP.Enabled {
-		staticOutbounds = append(staticOutbounds, options.NTP.Detour)
+		staticOutbounds = append(staticOutbounds, options.NTP.Detour.Tag)
 		staticTransports = append(staticTransports, domainResolverServer(options.NTP.DialerOptions))
 	}
 	domainResolvers := make(map[string]string)

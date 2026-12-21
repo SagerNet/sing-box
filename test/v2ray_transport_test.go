@@ -119,7 +119,7 @@ func testVMessTransportSelf(t *testing.T, server *option.V2RayTransportOptions, 
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "vmess-out",
+								Outbound: option.OutboundReference{Tag: "vmess-out"},
 							},
 						},
 					},
@@ -207,7 +207,7 @@ func testTrojanTransportSelf(t *testing.T, server *option.V2RayTransportOptions,
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "vmess-out",
+								Outbound: option.OutboundReference{Tag: "vmess-out"},
 							},
 						},
 					},
@@ -299,7 +299,7 @@ func TestVMessQUICSelf(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "vmess-out",
+								Outbound: option.OutboundReference{Tag: "vmess-out"},
 							},
 						},
 					},
@@ -372,7 +372,7 @@ func testV2RayTransportNOTLSSelf(t *testing.T, transport *option.V2RayTransportO
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "vmess-out",
+								Outbound: option.OutboundReference{Tag: "vmess-out"},
 							},
 						},
 					},

@@ -25,7 +25,7 @@ func TestNewRuleRejectsNestedRuleAction(t *testing.T) {
 						RuleAction: option.RuleAction{
 							Action: C.RuleActionTypeRoute,
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "direct",
+								Outbound: option.OutboundReference{Tag: "direct"},
 							},
 						},
 					},
