@@ -3,6 +3,7 @@
 package tailssh
 
 import (
+	"errors"
 	"os"
 	"os/exec"
 	"syscall"
@@ -25,12 +26,30 @@ func StartPtyProcess(shell string, args, env []string, dir string, uid, gid int,
 		Ctty:    0,
 	}
 	setCredential(attrs, uid, gid, groups)
-	var size *pty.Winsize
-	if rows > 0 && cols > 0 {
-		size = &pty.Winsize{Rows: rows, Cols: cols, X: widthPixels, Y: heightPixels}
-	}
-	master, err := pty.StartWithAttrs(cmd, size, attrs)
+	master, slave, err := pty.Open()
 	if err != nil {
+		return nil, nil, err
+	}
+	defer slave.Close()
+	if uid >= 0 && uid != os.Getuid() {
+		err = slave.Chown(uid, -1)
+		if err != nil && !(C.IsLinux && errors.Is(err, syscall.EPERM)) {
+			master.Close()
+			return nil, nil, E.Cause(err, "set terminal owner")
+		}
+	}
+	if rows > 0 && cols > 0 {
+		err = SetWinsize(int(master.Fd()), rows, cols, widthPixels, heightPixels)
+		if err != nil {
+			master.Close()
+			return nil, nil, err
+		}
+	}
+	cmd.SysProcAttr = attrs
+	cmd.Stdin, cmd.Stdout, cmd.Stderr = slave, slave, slave
+	err = cmd.Start()
+	if err != nil {
+		master.Close()
 		return nil, nil, err
 	}
 	return master, cmd.Process, nil
