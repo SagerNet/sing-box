@@ -71,7 +71,7 @@
       "entrypoint": "Libbox",
       "tags_append": [
         "with_purego", "with_dhcp", "with_acme", "with_ccm", "with_ocm", "with_cloudflared",
-        "with_external_windivert", "with_external_usbip_drivers"
+        "with_external_windivert", "with_external_usbip_drivers", "with_external_wintun"
       ],
       "format": "nuget",
       "package_id": "SagerNet.Libbox",
