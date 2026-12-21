@@ -97,16 +97,6 @@ func NewClientEndpoint(ctx context.Context, router adapter.Router, logger log.Co
 	headers := options.Headers.Build()
 	authority := headers.Get("Host")
 	headers.Del("Host")
-	if authority == "" {
-		server := options.ServerOptions.Build()
-		authority = server.String()
-		if server.Port == 443 {
-			authority = server.AddrString()
-			if server.IsIPv6() {
-				authority = "[" + authority + "]"
-			}
-		}
-	}
 	httpClient, err := http.NewClientWithTLS(ctx, logger, outboundDialer, options.ServerOptions, common.PtrValueOrDefault(options.TLS), options.DomainResolver, http.ClientOptions{
 		Authority:                  authority,
 		Username:                   options.Username,

@@ -58,12 +58,7 @@ func NewClient(ctx context.Context, dialer N.Dialer, serverAddr M.Socksaddr, opt
 		headers.Del("Host")
 		requestURL.Host = host
 	} else if tlsConfig != nil && tlsConfig.ServerName() != "" {
-		serverName := M.ParseSocksaddrHostPort(tlsConfig.ServerName(), 0).Unwrap()
-		if serverName.IsIPv6() {
-			requestURL.Host = "[" + serverName.AddrString() + "]"
-		} else {
-			requestURL.Host = serverName.AddrString()
-		}
+		requestURL.Host = badhttp.FormatHost(tlsConfig.ServerName())
 	}
 	if headers.Get("User-Agent") == "" {
 		headers.Set("User-Agent", "Go-http-client/1.1")
