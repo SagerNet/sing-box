@@ -82,14 +82,9 @@ func newSystemTLSConfig(ctx context.Context, serverAddress string, options optio
 	if err != nil {
 		return systemTLSConfig{}, SystemTLSValidated{}, err
 	}
-	var serverName string
-	if options.ServerName != "" {
-		serverName = options.ServerName
-	} else if serverAddress != "" {
-		serverName = serverAddress
-	}
-	if serverName == "" && !options.Insecure && !allowEmptyServerName {
-		return systemTLSConfig{}, SystemTLSValidated{}, errMissingServerName
+	serverName, err := resolveServerName(serverAddress, options, allowEmptyServerName)
+	if err != nil {
+		return systemTLSConfig{}, SystemTLSValidated{}, err
 	}
 	handshakeTimeout := C.TCPTimeout
 	if options.HandshakeTimeout > 0 {

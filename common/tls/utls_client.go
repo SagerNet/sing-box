@@ -188,14 +188,9 @@ func NewUTLSClient(ctx context.Context, logger logger.ContextLogger, serverAddre
 }
 
 func newUTLSClient(ctx context.Context, logger logger.ContextLogger, serverAddress string, options option.OutboundTLSOptions, allowEmptyServerName bool, domainResolver *option.DomainResolveOptions, directResolver bool) (Config, error) {
-	var serverName string
-	if options.ServerName != "" {
-		serverName = options.ServerName
-	} else if serverAddress != "" {
-		serverName = serverAddress
-	}
-	if serverName == "" && !options.Insecure && !allowEmptyServerName {
-		return nil, errMissingServerName
+	serverName, err := resolveServerName(serverAddress, options, allowEmptyServerName)
+	if err != nil {
+		return nil, err
 	}
 
 	var tlsConfig utls.Config

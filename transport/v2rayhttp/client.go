@@ -55,10 +55,8 @@ func NewClient(ctx context.Context, dialer N.Dialer, serverAddr M.Socksaddr, opt
 		if tlsConfig != nil {
 			// https://github.com/v2fly/v2ray-core/blob/master/transport/internet/http/config.go#L13
 			hosts = []string{"www.example.com"}
-		} else if serverAddr.IsIPv6() {
-			hosts = []string{"[" + serverAddr.AddrString() + "]"}
 		} else {
-			hosts = []string{serverAddr.AddrString()}
+			hosts = []string{badhttp.FormatHost(serverAddr.AddrString())}
 		}
 	}
 	if tlsConfig == nil {

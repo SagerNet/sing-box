@@ -76,24 +76,14 @@ func NewHTTPS(ctx context.Context, logger log.ContextLogger, tag string, options
 		tlsConfig.SetNextProtos([]string{"h2", "http/1.1"})
 	}
 	headers := options.Headers.Build()
-	host := headers.Get("Host")
-	if host != "" {
-		headers.Del("Host")
-	} else {
-		if tlsConfig.ServerName() != "" {
-			host = tlsConfig.ServerName()
-		} else {
-			host = options.Server
-		}
-	}
-	destinationAddress := M.ParseSocksaddrHostPort(host, options.ServerPort)
 	destinationURL := url.URL{Scheme: "https"}
-	if options.ServerPort != 0 && options.ServerPort != 443 {
-		destinationURL.Host = destinationAddress.String()
-	} else if destinationAddress.IsIPv6() {
-		destinationURL.Host = "[" + destinationAddress.AddrString() + "]"
+	if host := headers.Get("Host"); host != "" {
+		headers.Del("Host")
+		destinationURL.Host = host
+	} else if tlsConfig.ServerName() != "" {
+		destinationURL.Host = badhttp.FormatHostPort(tlsConfig.ServerName(), options.ServerPort, 443)
 	} else {
-		destinationURL.Host = destinationAddress.AddrString()
+		destinationURL.Host = badhttp.FormatHostPort(options.Server, options.ServerPort, 443)
 	}
 	path := options.Path
 	if path == "" {
