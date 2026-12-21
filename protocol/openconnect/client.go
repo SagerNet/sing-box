@@ -499,7 +499,6 @@ func (e *Endpoint) readLoop(ctx context.Context) {
 			return
 		}
 		err = e.device.WriteInboundBuffers(packetBuffers)
-		buf.ReleaseMulti(packetBuffers)
 		if err != nil {
 			if E.IsCanceled(err) || ctx.Err() != nil {
 				return

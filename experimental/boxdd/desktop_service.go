@@ -9,7 +9,7 @@ import (
 	C "github.com/sagernet/sing-box/constant"
 	"github.com/sagernet/sing-box/experimental/locale"
 	E "github.com/sagernet/sing/common/exceptions"
-	"github.com/sagernet/tailscale/atomicfile"
+	"github.com/sagernet/sing/service/filemanager"
 
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
@@ -94,7 +94,7 @@ func (s *desktopService) StartService(ctx context.Context, request *StartService
 		return nil, s.daemon.cleanFailedStartLocked(identity.UserID, mergedOptions, err)
 	}
 	directory := userWorkingDirectory(identity.UserID)
-	configError := atomicfile.WriteFile(filepath.Join(directory, serviceConfigFileName), []byte(request.ConfigContent), 0o600)
+	configError := filemanager.WriteFileAtomic(context.Background(), filepath.Join(directory, serviceConfigFileName), []byte(request.ConfigContent), 0o600)
 	optionsError := saveStartOptions(identity.UserID, mergedOptions)
 	if configError != nil || optionsError != nil {
 		return nil, s.daemon.cleanFailedStartLocked(identity.UserID, mergedOptions, E.Errors(configError, optionsError))

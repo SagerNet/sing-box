@@ -161,9 +161,7 @@ func writeEndpointUDPPacket(t *testing.T, tunnelDevice device.Device, source net
 		Length:  uint16(header.UDPMinimumSize + len(payload)),
 	})
 	copy(udpHeader.Payload(), payload)
-	packetBuffer := buf.As(packet)
-	require.NoError(t, tunnelDevice.WriteInboundBuffers([]*buf.Buffer{packetBuffer}))
-	packetBuffer.Release()
+	require.NoError(t, tunnelDevice.WriteInboundBuffers([]*buf.Buffer{buf.As(packet)}))
 }
 
 func endpointUDPPacketBuffer(conn N.PacketConn, payload string) *buf.Buffer {
