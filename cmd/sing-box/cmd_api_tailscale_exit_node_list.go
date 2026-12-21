@@ -33,7 +33,7 @@ func runAPITailscaleExitNodeList() error {
 	candidates := common.Filter(tailscalePeerEntries(endpoint), func(it tailscalePeerEntry) bool {
 		return !it.self && it.peer.GetExitNodeOption()
 	})
-	sortTailscalePeerEntries(candidates)
+	sortPeerEntries(candidates)
 	table := tableWriter{
 		header:       []string{"DNS NAME", "IP", "ONLINE", "STATUS"},
 		emptyMessage: "no exit nodes",
@@ -43,9 +43,10 @@ func runAPITailscaleExitNodeList() error {
 		if selectedStableID != "" && entry.peer.GetStableID() == selectedStableID {
 			exitNodeStatus = "selected"
 		}
+		identity := entry.identity()
 		table.addRow(
-			tailscalePeerName(entry.peer),
-			tailscalePeerAddress(entry.peer),
+			identity.name(),
+			identity.address(),
 			formatYesNo(entry.peer.GetOnline()),
 			exitNodeStatus,
 		)

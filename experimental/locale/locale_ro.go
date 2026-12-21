@@ -19,6 +19,7 @@ var localeRO = &Locale{
 	VPNConnecting:           "Se conectează",
 	VPNAuthentication:       "Necesită autentificare",
 	VPNConnected:            "Conectat",
+	VPNSuspended:            "Suspendat",
 	VPNError:                "Eroare",
 	VPNUsername:             "Nume de utilizator",
 	VPNPassword:             "Parolă",

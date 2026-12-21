@@ -104,8 +104,8 @@ func chownUserSocket(listener net.Listener, localUser *adapter.PlatformUser) err
 	return os.Lchown(listener.Addr().String(), localUser.Uid, localUser.Gid)
 }
 
-func privilegedPortRestricted(localUser *adapter.PlatformUser) bool {
-	return !isRootUser(localUser)
+func privilegedPortRestricted(account systemUser) bool {
+	return !account.IsRoot()
 }
 
 func platformEnvironment(_ *adapter.PlatformUser) []string {

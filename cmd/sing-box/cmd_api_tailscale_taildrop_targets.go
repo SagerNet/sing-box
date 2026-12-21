@@ -36,7 +36,7 @@ func runAPITaildropTargets() error {
 	if len(entries) > 0 && entries[0].self {
 		entries = entries[1:]
 	}
-	sortTailscalePeerEntries(entries)
+	sortPeerEntries(entries)
 	table := tableWriter{
 		header:       []string{"DNS NAME", "IP", "ONLINE"},
 		emptyMessage: "no file targets",
@@ -45,9 +45,10 @@ func runAPITaildropTargets() error {
 		if !entry.peer.GetCanReceiveFiles() {
 			continue
 		}
+		identity := entry.identity()
 		table.addRow(
-			tailscalePeerName(entry.peer),
-			tailscalePeerAddress(entry.peer),
+			identity.name(),
+			identity.address(),
 			formatYesNo(entry.peer.GetOnline()),
 		)
 	}

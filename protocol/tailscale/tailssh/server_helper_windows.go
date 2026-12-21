@@ -12,8 +12,8 @@ import (
 
 	gliderssh "github.com/sagernet/gliderssh"
 	"github.com/sagernet/sing-box/adapter"
+	"github.com/sagernet/sing-box/common/winutil"
 	E "github.com/sagernet/sing/common/exceptions"
-	"github.com/sagernet/tailscale/util/winutil"
 
 	winio "github.com/tailscale/go-winio"
 	"golang.org/x/sys/windows"
@@ -91,7 +91,7 @@ func chownUserSocket(_ net.Listener, _ *adapter.PlatformUser) error {
 	return nil
 }
 
-func privilegedPortRestricted(_ *adapter.PlatformUser) bool {
+func privilegedPortRestricted(_ systemUser) bool {
 	return false
 }
 

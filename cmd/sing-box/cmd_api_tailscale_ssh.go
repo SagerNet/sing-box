@@ -57,13 +57,14 @@ func runAPITailscaleSSH(target string) error {
 	if err != nil {
 		return err
 	}
-	entry, err := resolveTailscalePeer(tailscalePeerEntries(endpoint), selector)
+	entry, err := resolvePeer(tailscalePeerEntries(endpoint), selector)
 	if err != nil {
 		return err
 	}
-	peerAddress := tailscalePeerAddress(entry.peer)
+	peer := entry.identity()
+	peerAddress := peer.address()
 	if peerAddress == "" {
-		return E.New("peer has no tailscale address: ", tailscalePeerName(entry.peer))
+		return E.New("peer has no tailscale address: ", peer.name())
 	}
 	clientConn.Close()
 	sshPath, err := exec.LookPath("ssh")

@@ -674,7 +674,6 @@ func (c *ClientEndpoint) readLoop(ctx context.Context) {
 			return
 		}
 		err = c.device.WriteInboundBuffers(packetBuffers)
-		buf.ReleaseMulti(packetBuffers)
 		if err != nil {
 			if E.IsCanceled(err) || ctx.Err() != nil {
 				return
@@ -796,11 +795,7 @@ func (c *ClientEndpoint) WritePackets(packets [][]byte) error {
 			return nil
 		}
 	}
-	packetBuffers := make([]*buf.Buffer, len(packets))
-	for i, packet := range packets {
-		packetBuffers[i] = buf.As(packet)
-	}
-	err := c.client.WriteDataPacketBuffers(packetBuffers)
+	err := c.client.WriteDataPackets(packets)
 	if E.IsMulti(err, ovpn.ErrDataChannelNotReady) {
 		return endpoint.ErrNotReady
 	}

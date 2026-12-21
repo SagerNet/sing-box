@@ -19,6 +19,7 @@ var localeNL = &Locale{
 	VPNConnecting:           "Verbinden",
 	VPNAuthentication:       "Verificatie vereist",
 	VPNConnected:            "Verbonden",
+	VPNSuspended:            "Gepauzeerd",
 	VPNError:                "Fout",
 	VPNUsername:             "Gebruikersnaam",
 	VPNPassword:             "Wachtwoord",

@@ -214,15 +214,11 @@ func (h *serverConnectionHandler) NewConnection(ctx context.Context, conn net.Co
 }
 
 func (s *ServerEndpoint) WriteInboundBuffers(packetBuffers []*buf.Buffer) error {
-	err := s.device.WriteInboundBuffers(packetBuffers)
-	buf.ReleaseMulti(packetBuffers)
-	return err
+	return s.device.WriteInboundBuffers(packetBuffers)
 }
 
 func (s *ServerEndpoint) WaitWriteInboundBuffers(packetBuffers []*buf.Buffer) error {
-	err := s.device.WaitWriteInboundBuffers(packetBuffers)
-	buf.ReleaseMulti(packetBuffers)
-	return err
+	return s.device.WaitWriteInboundBuffers(packetBuffers)
 }
 
 func (s *ServerEndpoint) FrontHeadroom() int {

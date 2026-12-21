@@ -19,6 +19,7 @@ var localeKO = &Locale{
 	VPNConnecting:           "연결 중",
 	VPNAuthentication:       "인증 필요",
 	VPNConnected:            "연결됨",
+	VPNSuspended:            "일시 중단됨",
 	VPNError:                "오류",
 	VPNUsername:             "사용자 이름",
 	VPNPassword:             "암호",

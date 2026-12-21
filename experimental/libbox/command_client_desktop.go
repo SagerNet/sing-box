@@ -107,13 +107,13 @@ type ServiceStatusSubscription struct {
 
 func (c *CommandClient) SubscribeServiceStatus(handler ServiceStatusHandler) (*ServiceStatusSubscription, error) {
 	session := new(ServiceStatusSubscription)
-	err := subscribeStatus(c, &session.streamSession, "service status", false, func(ctx context.Context, client *commandServiceClient) (statusStream[daemon.ServiceStatus], error) {
+	err := startStream(c, &session.streamSession, "service status", false, func(ctx context.Context, client *commandServiceClient) (commandStream[daemon.ServiceStatus], error) {
 		return client.SubscribeServiceStatus(ctx, &emptypb.Empty{})
 	}, func(update *daemon.ServiceStatus) {
 		handler.OnStatusUpdate(int32(update.Status), update.ErrorMessage)
 	}, handler.OnError)
 	if err != nil {
-		return nil, err
+		return nil, E.Cause(err, "subscribe service status")
 	}
 	return session, nil
 }
@@ -130,7 +130,7 @@ type NotificationSubscription struct {
 
 func (c *CommandClient) SubscribeNotifications(handler NotificationHandler) (*NotificationSubscription, error) {
 	session := new(NotificationSubscription)
-	err := subscribeStatus(c, &session.streamSession, "notifications", false, func(ctx context.Context, client *commandServiceClient) (statusStream[daemon.NotificationEvent], error) {
+	err := startStream(c, &session.streamSession, "notifications", false, func(ctx context.Context, client *commandServiceClient) (commandStream[daemon.NotificationEvent], error) {
 		return client.SubscribeNotifications(ctx, &emptypb.Empty{})
 	}, func(update *daemon.NotificationEvent) {
 		switch event := update.Event.(type) {
@@ -150,7 +150,7 @@ func (c *CommandClient) SubscribeNotifications(handler NotificationHandler) (*No
 		}
 	}, handler.OnError)
 	if err != nil {
-		return nil, err
+		return nil, E.Cause(err, "subscribe notifications")
 	}
 	return session, nil
 }

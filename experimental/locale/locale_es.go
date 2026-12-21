@@ -19,6 +19,7 @@ var localeES = &Locale{
 	VPNConnecting:           "Conectando",
 	VPNAuthentication:       "Es necesaria la autenticación",
 	VPNConnected:            "Conectado",
+	VPNSuspended:            "Suspendido",
 	VPNError:                "Error",
 	VPNUsername:             "Nombre de usuario",
 	VPNPassword:             "Contraseña",

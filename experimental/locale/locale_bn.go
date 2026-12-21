@@ -19,6 +19,7 @@ var localeBN = &Locale{
 	VPNConnecting:           "সংযোগ করা হচ্ছে",
 	VPNAuthentication:       "প্রমাণীকরণ প্রয়োজন",
 	VPNConnected:            "সংযুক্ত",
+	VPNSuspended:            "স্থগিত",
 	VPNError:                "ত্রুটি",
 	VPNUsername:             "ইউজারনেম",
 	VPNPassword:             "পাসওয়ার্ড",

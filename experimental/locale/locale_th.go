@@ -19,6 +19,7 @@ var localeTH = &Locale{
 	VPNConnecting:           "กำลังเชื่อมต่อ",
 	VPNAuthentication:       "ต้องตรวจสอบสิทธิ์",
 	VPNConnected:            "เชื่อมต่อแล้ว",
+	VPNSuspended:            "ระงับชั่วคราว",
 	VPNError:                "ข้อผิดพลาด",
 	VPNUsername:             "ชื่อผู้ใช้",
 	VPNPassword:             "รหัสผ่าน",

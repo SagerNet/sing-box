@@ -29,7 +29,7 @@ func runAPITailscaleExitNodeSet(selector string) error {
 	if err != nil {
 		return err
 	}
-	entry, err := resolveTailscalePeer(tailscalePeerEntries(endpoint), selector)
+	entry, err := resolvePeer(tailscalePeerEntries(endpoint), selector)
 	if err != nil {
 		return err
 	}

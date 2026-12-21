@@ -19,6 +19,7 @@ var localeHE = &Locale{
 	VPNConnecting:           "מתבצעת התחברות",
 	VPNAuthentication:       "נדרש אימות",
 	VPNConnected:            "מחובר",
+	VPNSuspended:            "מושהה",
 	VPNError:                "שגיאה",
 	VPNUsername:             "שם משתמש",
 	VPNPassword:             "סיסמה",

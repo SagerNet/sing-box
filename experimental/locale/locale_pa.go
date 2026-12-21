@@ -19,6 +19,7 @@ var localePA = &Locale{
 	VPNConnecting:           "ਕਨੈਕਟ ਹੋ ਰਿਹਾ ਹੈ",
 	VPNAuthentication:       "ਪ੍ਰਮਾਣੀਕਰਨ ਲੋੜੀਂਦਾ",
 	VPNConnected:            "ਕਨੈਕਟ ਹੈ",
+	VPNSuspended:            "ਅਸਥਾਈ ਤੌਰ ’ਤੇ ਰੋਕਿਆ ਗਿਆ",
 	VPNError:                "ਗਲਤੀ",
 	VPNUsername:             "ਵਰਤੋਂਕਾਰ ਨਾਮ",
 	VPNPassword:             "ਪਾਸਵਰਡ",

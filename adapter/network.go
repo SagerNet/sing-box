@@ -22,10 +22,11 @@ type NetworkManager interface {
 	UpdateInterfaces() error
 	DefaultNetworkInterface() *NetworkInterface
 	NetworkInterfaces() []NetworkInterface
+	GatewayAddresses(interfaceIndex int) []netip.Addr
 	NetworkEnvironment() uint64
 	GatewayMACAddresses() []string
 	AutoDetectInterface() bool
-	AutoDetectInterfaceFunc() control.Func
+	AutoDetectInterfaceFunc(selected **control.Interface) control.Func
 	ProtectFunc() control.Func
 	DefaultOptions() NetworkOptions
 	RegisterAutoRedirectOutputMark(mark uint32) error

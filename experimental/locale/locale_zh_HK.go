@@ -19,6 +19,7 @@ var localeZHHK = &Locale{
 	VPNConnecting:           "正在連線",
 	VPNAuthentication:       "需要驗證",
 	VPNConnected:            "已連線",
+	VPNSuspended:            "已暫停",
 	VPNError:                "錯誤",
 	VPNUsername:             "用戶名稱",
 	VPNPassword:             "密碼",

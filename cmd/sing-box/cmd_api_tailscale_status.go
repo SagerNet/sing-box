@@ -40,7 +40,11 @@ func runAPITailscaleStatus() error {
 		}
 		os.Stdout.WriteString(endpoint.GetEndpointTag() + "\n")
 		var block blockWriter
-		block.addLine("  State", endpoint.GetBackendState())
+		state := endpoint.GetBackendState()
+		if state == "Stopped" {
+			state = "Suspended"
+		}
+		block.addLine("  State", state)
 		if endpoint.GetNetworkName() != "" {
 			block.addLine("  Network", endpoint.GetNetworkName())
 		}

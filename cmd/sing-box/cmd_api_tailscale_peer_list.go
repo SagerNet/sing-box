@@ -32,15 +32,16 @@ func runAPITailscalePeerList() error {
 	if len(sortableEntries) > 0 && sortableEntries[0].self {
 		sortableEntries = sortableEntries[1:]
 	}
-	sortTailscalePeerEntries(sortableEntries)
+	sortPeerEntries(sortableEntries)
 	table := tableWriter{
 		header:       []string{"DNS NAME", "IP", "ONLINE"},
 		emptyMessage: "no peers",
 	}
 	for _, entry := range entries {
+		identity := entry.identity()
 		table.addRow(
-			tailscalePeerName(entry.peer),
-			tailscalePeerAddress(entry.peer),
+			identity.name(),
+			identity.address(),
 			formatYesNo(entry.peer.GetOnline()),
 		)
 	}

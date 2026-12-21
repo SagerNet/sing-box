@@ -19,6 +19,7 @@ var localeJA = &Locale{
 	VPNConnecting:           "接続中",
 	VPNAuthentication:       "認証が必要",
 	VPNConnected:            "接続済み",
+	VPNSuspended:            "一時停止中",
 	VPNError:                "エラー",
 	VPNUsername:             "ユーザ名",
 	VPNPassword:             "パスワード",

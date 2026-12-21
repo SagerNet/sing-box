@@ -37,8 +37,9 @@ func runAPITailscaleExitNode() error {
 		os.Stdout.WriteString("none\n")
 		return nil
 	}
-	name := tailscalePeerName(exitNode)
-	address := tailscalePeerAddress(exitNode)
+	peer := tailscalePeerEntry{peer: exitNode}.identity()
+	name := peer.name()
+	address := peer.address()
 	if address == "" {
 		os.Stdout.WriteString(name + "\n")
 		return nil
