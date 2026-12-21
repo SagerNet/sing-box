@@ -20,9 +20,7 @@ var builtinFDroidMirrors = []FDroidMirror{
 	// China
 	{URL: "https://mirrors.tuna.tsinghua.edu.cn/fdroid/repo", Country: "China", Name: "Tsinghua TUNA"},
 	{URL: "https://mirrors.nju.edu.cn/fdroid/repo", Country: "China", Name: "Nanjing University"},
-	{URL: "https://mirror.iscas.ac.cn/fdroid/repo", Country: "China", Name: "ISCAS"},
 	{URL: "https://mirror.nyist.edu.cn/fdroid/repo", Country: "China", Name: "NYIST"},
-	{URL: "https://mirrors.cqupt.edu.cn/fdroid/repo", Country: "China", Name: "CQUPT"},
 	{URL: "https://mirrors.shanghaitech.edu.cn/fdroid/repo", Country: "China", Name: "ShanghaiTech"},
 
 	// India
@@ -34,7 +32,7 @@ var builtinFDroidMirrors = []FDroidMirror{
 
 	// France
 	{URL: "https://fdroid.tetaneutral.net/fdroid/repo", Country: "France", Name: "tetaneutral.net"},
-	{URL: "https://mirror.freedif.org/fdroid/repo", Country: "France", Name: "FreeDif"},
+	{URL: "https://mirror.cyberbits.eu/fdroid/repo", Country: "France", Name: "Cyberbits EU"},
 
 	// Germany
 	{URL: "https://ftp.fau.de/fdroid/repo", Country: "Germany", Name: "FAU Erlangen"},
@@ -52,8 +50,9 @@ var builtinFDroidMirrors = []FDroidMirror{
 	// Denmark
 	{URL: "https://mirrors.dotsrc.org/fdroid/repo", Country: "Denmark", Name: "dotsrc.org"},
 
-	// Austria
-	{URL: "https://mirror.kumi.systems/fdroid/repo", Country: "Austria", Name: "Kumi Systems"},
+	// Finland
+	{URL: "https://mirror.kumi.systems/fdroid/repo", Country: "Finland", Name: "Kumi Systems"},
+	{URL: "https://mirror.eu.ossplanet.net/fdroid/repo", Country: "Finland", Name: "OSSPlanet EU"},
 
 	// Switzerland
 	{URL: "https://mirror.init7.net/fdroid/repo", Country: "Switzerland", Name: "Init7"},
@@ -70,6 +69,7 @@ var builtinFDroidMirrors = []FDroidMirror{
 	{URL: "https://forksystems.mm.fcix.net/fdroid/repo", Country: "US", Name: "Fork Systems"},
 	{URL: "https://southfront.mm.fcix.net/fdroid/repo", Country: "US", Name: "South Front"},
 	{URL: "https://ziply.mm.fcix.net/fdroid/repo", Country: "US", Name: "Ziply"},
+	{URL: "https://mirrors.jevincanders.net/fdroid/repo", Country: "US", Name: "Jevincanders"},
 
 	// Canada
 	{URL: "https://mirror.quantum5.ca/fdroid/repo", Country: "Canada", Name: "Quantum5"},
@@ -77,13 +77,13 @@ var builtinFDroidMirrors = []FDroidMirror{
 	// Australia
 	{URL: "https://mirror.aarnet.edu.au/fdroid/repo", Country: "Australia", Name: "AARNet"},
 
-	// Other
-	{URL: "https://mirror.cyberbits.eu/fdroid/repo", Country: "Europe", Name: "Cyberbits EU"},
-	{URL: "https://mirror.eu.ossplanet.net/fdroid/repo", Country: "Europe", Name: "OSSPlanet EU"},
-	{URL: "https://mirror.cyberbits.asia/fdroid/repo", Country: "Asia", Name: "Cyberbits Asia"},
-	{URL: "https://mirrors.jevincanders.net/fdroid/repo", Country: "US", Name: "Jevincanders"},
-	{URL: "https://mirrors.komogoto.com/fdroid/repo", Country: "US", Name: "Komogoto"},
-	{URL: "https://fdroid.rasp.sh/fdroid/repo", Country: "Europe", Name: "rasp.sh"},
+	// Singapore
+	{URL: "https://mirror.freedif.org/fdroid/repo", Country: "Singapore", Name: "FreeDif"},
+
+	// Thailand
+	{URL: "https://mirror.cyberbits.asia/fdroid/repo", Country: "Thailand", Name: "Cyberbits Asia"},
+
+	// Europe
 	{URL: "https://mirror.gofoss.xyz/fdroid/repo", Country: "Europe", Name: "GoFOSS"},
 }
 
