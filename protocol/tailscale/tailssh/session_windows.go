@@ -325,6 +325,10 @@ func (s *conptyShellSession) Write(p []byte) (int, error) {
 	return s.input.Write(p)
 }
 
+func (s *conptyShellSession) Stderr() *os.File {
+	return nil
+}
+
 func (s *conptyShellSession) Resize(rows, cols, _, _ uint16) error {
 	return s.console.Resize(windows.Coord{X: clampConsoleDimension(cols), Y: clampConsoleDimension(rows)})
 }
@@ -372,14 +376,15 @@ func (s *conptyShellSession) Close() error {
 type pipeShellSession struct {
 	stdin    *os.File
 	stdout   *os.File
+	stderr   *os.File
 	process  windows.Handle
 	done     chan struct{}
 	exitCode uint32
 }
 
-func openPipeSession(request shellRequest, shell string, userToken windows.Token) (shellSession, error) {
+func openPipeSession(request shellRequest, shell string, userToken windows.Token) (_ shellSession, err error) {
 	var stdinR, stdinW windows.Handle
-	err := windows.CreatePipe(&stdinR, &stdinW, nil, 0)
+	err = windows.CreatePipe(&stdinR, &stdinW, nil, 0)
 	if err != nil {
 		return nil, E.Cause(err, "create stdin pipe")
 	}
@@ -390,46 +395,54 @@ func openPipeSession(request shellRequest, shell string, userToken windows.Token
 		windows.CloseHandle(stdinW)
 		return nil, E.Cause(err, "create stdout pipe")
 	}
-	// Give stderr its own handle: SetStdHandles takes ownership of each handle it
-	// receives and StartupInfoBuilder.Close closes StdOutput and StdErr separately,
-	// so passing stdoutW twice would CloseHandle the same value twice.
+	var stderr *os.File
+	defer func() {
+		if err != nil {
+			windows.CloseHandle(stdinW)
+			windows.CloseHandle(stdoutR)
+			if stderr != nil {
+				stderr.Close()
+			}
+		}
+	}()
 	var stderrW windows.Handle
-	currentProcess := windows.CurrentProcess()
-	err = windows.DuplicateHandle(currentProcess, stdoutW, currentProcess, &stderrW, 0, false, windows.DUPLICATE_SAME_ACCESS)
+	if request.Term != "" {
+		// Keep terminal output merged when ConPTY is unavailable.
+		currentProcess := windows.CurrentProcess()
+		err = windows.DuplicateHandle(currentProcess, stdoutW, currentProcess, &stderrW, 0, false, windows.DUPLICATE_SAME_ACCESS)
+	} else {
+		var stderrR windows.Handle
+		err = windows.CreatePipe(&stderrR, &stderrW, nil, 0)
+		if err == nil {
+			stderr = os.NewFile(uintptr(stderrR), "pipe-stderr")
+		}
+	}
 	if err != nil {
 		windows.CloseHandle(stdinR)
-		windows.CloseHandle(stdinW)
-		windows.CloseHandle(stdoutR)
 		windows.CloseHandle(stdoutW)
-		return nil, E.Cause(err, "duplicate stderr handle")
+		return nil, E.Cause(err, "set up stderr")
 	}
 	var startupInfoBuilder winutil.StartupInfoBuilder
 	err = startupInfoBuilder.SetStdHandles(stdinR, stdoutW, stderrW)
 	if err != nil {
 		windows.CloseHandle(stdinR)
-		windows.CloseHandle(stdinW)
-		windows.CloseHandle(stdoutR)
 		windows.CloseHandle(stdoutW)
 		windows.CloseHandle(stderrW)
 		return nil, E.Cause(err, "set std handles")
 	}
+	defer startupInfoBuilder.Close()
 	startupInfo, inheritHandles, createProcessFlags, err := startupInfoBuilder.Resolve()
 	if err != nil {
-		startupInfoBuilder.Close()
-		windows.CloseHandle(stdinW)
-		windows.CloseHandle(stdoutR)
 		return nil, E.Cause(err, "resolve startup info")
 	}
 	process, err := createShellProcess(shell, request, startupInfo, inheritHandles, createProcessFlags, userToken)
-	startupInfoBuilder.Close()
 	if err != nil {
-		windows.CloseHandle(stdinW)
-		windows.CloseHandle(stdoutR)
 		return nil, err
 	}
 	session := &pipeShellSession{
 		stdin:   os.NewFile(uintptr(stdinW), "pipe-stdin"),
 		stdout:  os.NewFile(uintptr(stdoutR), "pipe-stdout"),
+		stderr:  stderr,
 		process: process,
 		done:    make(chan struct{}),
 	}
@@ -449,6 +462,10 @@ func (s *pipeShellSession) Read(p []byte) (int, error) {
 
 func (s *pipeShellSession) Write(p []byte) (int, error) {
 	return s.stdin.Write(p)
+}
+
+func (s *pipeShellSession) Stderr() *os.File {
+	return s.stderr
 }
 
 func (s *pipeShellSession) Resize(_, _, _, _ uint16) error {
@@ -488,6 +505,9 @@ func (s *pipeShellSession) Close() error {
 		<-s.done
 	}
 	s.stdout.Close()
+	if s.stderr != nil {
+		s.stderr.Close()
+	}
 	windows.CloseHandle(s.process)
 	s.process = 0
 	return nil

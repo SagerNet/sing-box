@@ -55,32 +55,39 @@ func StartPtyProcess(shell string, args, env []string, dir string, uid, gid int,
 	return master, cmd.Process, nil
 }
 
-func StartSocketpairProcess(shell string, args, env []string, dir string, uid, gid int, groups []int) (*os.File, *os.Process, error) {
+func StartSocketpairProcess(shell string, args, env []string, dir string, uid, gid int, groups []int) (*os.File, *os.File, *os.Process, error) {
 	fds, err := unix.Socketpair(unix.AF_UNIX, unix.SOCK_STREAM, 0)
 	if err != nil {
-		return nil, nil, E.Cause(err, "socketpair")
+		return nil, nil, nil, E.Cause(err, "socketpair")
 	}
 	syscall.CloseOnExec(fds[0])
 	syscall.CloseOnExec(fds[1])
 	childFile := os.NewFile(uintptr(fds[1]), "socketpair-child")
+	defer childFile.Close()
+	stderr, stderrWriter, err := os.Pipe()
+	if err != nil {
+		syscall.Close(fds[0])
+		return nil, nil, nil, E.Cause(err, "create stderr pipe")
+	}
+	defer stderrWriter.Close()
 	cmd := exec.Command(shell)
 	cmd.Args = args
 	cmd.Dir = dir
 	cmd.Env = env
 	cmd.Stdin = childFile
 	cmd.Stdout = childFile
-	cmd.Stderr = childFile
+	cmd.Stderr = stderrWriter
 	cmd.SysProcAttr = &syscall.SysProcAttr{
 		Setsid: true,
 	}
 	setCredential(cmd.SysProcAttr, uid, gid, groups)
 	err = cmd.Start()
-	childFile.Close()
 	if err != nil {
 		syscall.Close(fds[0])
-		return nil, nil, err
+		stderr.Close()
+		return nil, nil, nil, err
 	}
-	return os.NewFile(uintptr(fds[0]), "socketpair-parent"), cmd.Process, nil
+	return os.NewFile(uintptr(fds[0]), "socketpair-parent"), stderr, cmd.Process, nil
 }
 
 func setCredential(attr *syscall.SysProcAttr, uid, gid int, groups []int) {

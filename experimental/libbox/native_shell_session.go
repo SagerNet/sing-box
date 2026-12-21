@@ -57,6 +57,13 @@ func (s *nativeShellSession) MasterFD() int32 {
 	return int32(s.shell.MasterFD())
 }
 
+func (s *nativeShellSession) StderrFD() int32 {
+	if s.shell.IsPty() {
+		return -1
+	}
+	return int32(s.shell.Stderr().Fd())
+}
+
 func (s *nativeShellSession) Resize(rows, cols int32) error {
 	return s.shell.Resize(uint16(rows), uint16(cols), 0, 0)
 }

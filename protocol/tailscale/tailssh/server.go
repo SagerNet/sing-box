@@ -701,7 +701,14 @@ func (s *Server) pumpSession(ctx context.Context, session gliderssh.Session, she
 	}()
 	outputDone := make(chan struct{})
 	go func() {
+		var output sync.WaitGroup
+		if stderr := shell.Stderr(); stderr != nil {
+			output.Go(func() {
+				io.Copy(rec.writer(session.Stderr()), stderr)
+			})
+		}
 		io.Copy(rec.writer(session), shell)
+		output.Wait()
 		close(outputDone)
 	}()
 	exitCh := make(chan uint32, 1)
