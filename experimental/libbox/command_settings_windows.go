@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 
 	rpc "github.com/sagernet/sing-box/experimental/libbox/internal/desktop"
-	"github.com/sagernet/tailscale/atomicfile"
+	"github.com/sagernet/sing/service/filemanager"
 
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
@@ -49,7 +49,7 @@ func (h *windowsCommandHandler) SetInsecureModeEnabled(ctx context.Context, requ
 		return nil, os.ErrClosed
 	}
 	enabled := h.insecureModeEnabled()
-	err := atomicfile.WriteFile(filepath.Join(h.root, windowsSettingsFileName), []byte(`{"insecure_mode_enabled":false}`), 0o600)
+	err := filemanager.WriteFileAtomic(context.Background(), filepath.Join(h.root, windowsSettingsFileName), []byte(`{"insecure_mode_enabled":false}`), 0o600)
 	if err != nil {
 		return nil, err
 	}
@@ -156,7 +156,7 @@ func (h *windowsCommandHandler) SetReportSettings(ctx context.Context, request *
 	if err != nil {
 		return nil, err
 	}
-	err = atomicfile.WriteFile(filepath.Join(sBasePath, "start_options.json"), content, 0o600)
+	err = filemanager.WriteFileAtomic(context.Background(), filepath.Join(sBasePath, "start_options.json"), content, 0o600)
 	if err != nil {
 		return nil, err
 	}

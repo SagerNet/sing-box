@@ -4,7 +4,6 @@ import (
 	"net/netip"
 
 	"github.com/sagernet/sing-tun"
-	"github.com/sagernet/sing-tun/gtcpip/header"
 	"github.com/sagernet/sing/common/buf"
 	E "github.com/sagernet/sing/common/exceptions"
 )
@@ -29,8 +28,12 @@ func newSystemStackDevice(options Options) (*systemStackDevice, error) {
 }
 
 func (d *systemStackDevice) SetPacketWriter(writer PacketWriter) {
-	d.systemDevice.SetPacketWriter(writer)
-	d.stackDevice.SetPacketWriter(writer)
+	d.systemDevice.SetPacketWriter(func(packetBuffers []*buf.Buffer) error {
+		return splitBuffers(packetBuffers, d.isStackFlow, d.stackDevice.writeBuffers, writer)
+	})
+	d.stackDevice.SetPacketWriter(func(packetBuffers []*buf.Buffer) error {
+		return splitBuffers(packetBuffers, d.isLocalDestination, d.systemDevice.writeBuffers, writer)
+	})
 }
 
 func (d *systemStackDevice) Start() error {
@@ -62,68 +65,56 @@ func (d *systemStackDevice) PathMTU(destination netip.Addr) uint32 {
 
 func (d *systemStackDevice) WriteInboundBuffers(packetBuffers []*buf.Buffer) error {
 	return d.systemDevice.processInboundBuffers(packetBuffers, func(unconsumedBuffers []*buf.Buffer) error {
-		return d.writeBuffers(unconsumedBuffers, d.stackDevice.writeBuffers)
+		return splitBuffers(unconsumedBuffers, d.isSystemInbound, d.systemDevice.writeBuffers, d.stackDevice.writeBuffers)
 	})
 }
 
 func (d *systemStackDevice) WaitWriteInboundBuffers(packetBuffers []*buf.Buffer) error {
 	return d.systemDevice.processInboundBuffers(packetBuffers, func(unconsumedBuffers []*buf.Buffer) error {
-		return d.writeBuffers(unconsumedBuffers, d.stackDevice.waitWriteBuffers)
+		return splitBuffers(unconsumedBuffers, d.isSystemInbound, d.systemDevice.writeBuffers, d.stackDevice.waitWriteBuffers)
 	})
 }
 
-func (d *systemStackDevice) writeBuffers(packetBuffers []*buf.Buffer, writeStackBuffers func(packetBuffers []*buf.Buffer) error) error {
-	addresses := d.systemDevice.configurationAddresses()
+func (d *systemStackDevice) isLocalDestination(packet []byte) bool {
+	return d.stackDevice.IsLocalAddress(tun.PacketDestination(packet))
+}
+
+func (d *systemStackDevice) isStackFlow(packet []byte) bool {
+	if d.options.StackFlow == nil {
+		return false
+	}
+	return d.options.StackFlow(tun.PacketEndpoints(packet))
+}
+
+func (d *systemStackDevice) isSystemInbound(packet []byte) bool {
+	return d.isLocalDestination(packet) && !d.isStackFlow(packet)
+}
+
+func splitBuffers(packetBuffers []*buf.Buffer, match func(packet []byte) bool, writeMatched PacketWriter, writeUnmatched PacketWriter) error {
 	runStart := 0
-	runUsesSystemDevice := false
+	runMatched := false
 	var writeErr error
 	for i, packetBuffer := range packetBuffers {
-		destination := packetDestination(packetBuffer.Bytes())
-		useSystemDevice := false
-		for _, prefix := range addresses {
-			if prefix.Contains(destination) {
-				useSystemDevice = true
-				break
-			}
-		}
-		if i > runStart && useSystemDevice != runUsesSystemDevice {
-			var err error
-			if runUsesSystemDevice {
-				err = d.systemDevice.writeBuffers(packetBuffers[runStart:i])
+		matched := match(packetBuffer.Bytes())
+		if i > runStart && matched != runMatched {
+			if runMatched {
+				writeErr = E.Errors(writeErr, writeMatched(packetBuffers[runStart:i]))
 			} else {
-				err = writeStackBuffers(packetBuffers[runStart:i])
+				writeErr = E.Errors(writeErr, writeUnmatched(packetBuffers[runStart:i]))
 			}
-			writeErr = E.Errors(writeErr, err)
 			runStart = i
 		}
 		if i == runStart {
-			runUsesSystemDevice = useSystemDevice
+			runMatched = matched
 		}
 	}
 	if runStart == len(packetBuffers) {
 		return writeErr
 	}
-	if runUsesSystemDevice {
-		return E.Errors(writeErr, d.systemDevice.writeBuffers(packetBuffers[runStart:]))
+	if runMatched {
+		return E.Errors(writeErr, writeMatched(packetBuffers[runStart:]))
 	}
-	return E.Errors(writeErr, writeStackBuffers(packetBuffers[runStart:]))
-}
-
-func packetDestination(packet []byte) netip.Addr {
-	switch header.IPVersion(packet) {
-	case header.IPv4Version:
-		if len(packet) < header.IPv4MinimumSize {
-			return netip.Addr{}
-		}
-		return header.IPv4(packet).DestinationAddr()
-	case header.IPv6Version:
-		if len(packet) < header.IPv6MinimumSize {
-			return netip.Addr{}
-		}
-		return header.IPv6(packet).DestinationAddr()
-	default:
-		return netip.Addr{}
-	}
+	return E.Errors(writeErr, writeUnmatched(packetBuffers[runStart:]))
 }
 
 func (d *systemStackDevice) NewOutboundQueue(handler func(packetBuffers []*buf.Buffer)) *tun.OutboundQueue {
