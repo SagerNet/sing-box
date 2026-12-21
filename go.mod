@@ -52,11 +52,11 @@ require (
 	github.com/sagernet/sing-shadowtls v0.2.2-0.20261130041900-48a23e99c5db
 	github.com/sagernet/sing-snell v0.0.0-20261222102955-6be4ed9421fb
 	github.com/sagernet/sing-sstp v0.0.0-20261221022145-6364445b0f84
-	github.com/sagernet/sing-tailscale v0.0.0-20261221104247-aac6db6a6e9b
+	github.com/sagernet/sing-tailscale v0.0.0-20261221114422-954b5af0b769
 	github.com/sagernet/sing-tun v0.9.7-0.20261221070108-ebc7b80c02a7
 	github.com/sagernet/sing-usbip v0.0.0-20261221003954-546702904739
 	github.com/sagernet/sing-vmess v0.2.9-0.20261223024356-cfd88b812f47
-	github.com/sagernet/sing-wireguard v0.0.0-20261221104121-34e63e425c47
+	github.com/sagernet/sing-wireguard v0.0.0-20261221114002-7d1ce2770f64
 	github.com/sagernet/smux v1.5.50-sing-box-mod.1
 	github.com/sagernet/ws v0.0.0-20231204124109-acfe8907c854
 	github.com/spf13/cobra v1.10.2
