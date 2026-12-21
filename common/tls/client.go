@@ -26,6 +26,19 @@ var (
 	errRealityVerificationFailed = E.New("reality verification failed")
 )
 
+func resolveServerName(serverAddress string, options option.OutboundTLSOptions, allowEmptyServerName bool) (string, error) {
+	var serverName string
+	if options.ServerName != "" {
+		serverName = options.ServerName
+	} else if serverAddress != "" {
+		serverName = serverAddress
+	}
+	if serverName == "" && !options.Insecure && !allowEmptyServerName {
+		return "", errMissingServerName
+	}
+	return serverName, nil
+}
+
 type clientHelloOptions struct {
 	fragment              option.TLSFragment
 	fragmentFallbackDelay time.Duration

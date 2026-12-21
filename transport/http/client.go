@@ -128,6 +128,17 @@ func NewClientWithTLS(ctx context.Context, logger logger.ContextLogger, outbound
 	}
 	options.RawDialer = outboundDialer
 	options.Server = serverOptions.Build()
+	if options.Authority == "" {
+		var defaultPort uint16 = 80
+		if baseTLSConfig != nil {
+			defaultPort = 443
+		}
+		host := options.Server.AddrString()
+		if baseTLSConfig != nil && baseTLSConfig.ServerName() != "" {
+			host = baseTLSConfig.ServerName()
+		}
+		options.Authority = badhttp.FormatHostPort(host, options.Server.Port, defaultPort)
+	}
 	return NewClient(options)
 }
 
