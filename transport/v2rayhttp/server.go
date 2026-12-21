@@ -135,7 +135,7 @@ func (s *Server) ServeHTTP(writer http.ResponseWriter, request *http.Request) {
 		flusher := writer.(http.Flusher)
 		flusher.Flush()
 		done := make(chan struct{})
-		conn := NewHTTP2Wrapper(&ServerHTTPConn{
+		conn := NewHTTP2Wrapper(request.Context(), &ServerHTTPConn{
 			HTTP2Conn:  NewHTTPConn(request.Body, writer),
 			Controller: http.NewResponseController(writer),
 		})

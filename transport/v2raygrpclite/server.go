@@ -71,7 +71,7 @@ func (s *Server) ServeHTTP(writer http.ResponseWriter, request *http.Request) {
 	writer.Header().Set("TE", "trailers")
 	writer.WriteHeader(http.StatusOK)
 	done := make(chan struct{})
-	conn := v2rayhttp.NewHTTP2Wrapper(newGunConn(&v2rayhttp.ServerHTTPConn{
+	conn := v2rayhttp.NewHTTP2Wrapper(request.Context(), newGunConn(&v2rayhttp.ServerHTTPConn{
 		HTTP2Conn:  v2rayhttp.NewHTTPConn(request.Body, writer),
 		Controller: http.NewResponseController(writer),
 	}))

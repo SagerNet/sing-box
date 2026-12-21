@@ -212,7 +212,7 @@ func (c *serverConn) relayUpgrade(ctx context.Context, response *http.Response, 
 	}
 	upstream := c.upstream
 	c.upstream = nil
-	var upstreamConn net.Conn = upstream
+	upstreamConn := upstream.Conn
 	if upstream.reader.Buffered() > 0 {
 		buffer := buf.NewSize(upstream.reader.Buffered())
 		_, err = buffer.ReadFullFrom(upstream.reader, buffer.FreeLen())

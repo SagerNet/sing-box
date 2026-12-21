@@ -1,6 +1,7 @@
 package v2rayquic
 
 import (
+	"context"
 	"net"
 	"sync"
 	"time"
@@ -36,6 +37,10 @@ func (s *StreamWrapper) RemoteAddr() net.Addr {
 
 func (s *StreamWrapper) Upstream() any {
 	return s.Stream
+}
+
+func (s *StreamWrapper) NotifyClose(callback func()) {
+	context.AfterFunc(s.Stream.Context(), callback)
 }
 
 func (s *StreamWrapper) Close() error {
