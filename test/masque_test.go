@@ -51,7 +51,10 @@ func startMASQUE(t *testing.T, serverVersions []int, clientVersion int, disableV
 	masquePort := reserveEchoPort(t)
 	environment.serverPort = masquePort
 	_, certPem, keyPem := createSelfSignedCertificate(t, "example.org")
-	users := []option.VPNServerUser{{Username: "sekai", Password: "password"}}
+	users := []option.MASQUEServerUser{{
+		VPNServerUser: option.VPNServerUser{Username: "sekai", Password: "password"},
+		AllowedRoutes: clientRoutes,
+	}}
 	startInstance(t, masqueInstanceOptions(C.TypeMASQUEServer, &option.MASQUEServerEndpointOptions{
 		ListenOptions: option.ListenOptions{
 			Listen:     common.Ptr(badoption.Addr(netip.MustParseAddr("127.0.0.1"))),
