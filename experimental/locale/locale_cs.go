@@ -19,6 +19,7 @@ var localeCS = &Locale{
 	VPNConnecting:           "Připojování",
 	VPNAuthentication:       "Vyžaduje ověření",
 	VPNConnected:            "Připojeno",
+	VPNSuspended:            "Pozastaveno",
 	VPNError:                "Chyba",
 	VPNUsername:             "Uživatelské jméno",
 	VPNPassword:             "Heslo",

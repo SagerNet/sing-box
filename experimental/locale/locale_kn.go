@@ -19,6 +19,7 @@ var localeKN = &Locale{
 	VPNConnecting:           "ಸಂಪರ್ಕಿಸಲಾಗುತ್ತಿದೆ",
 	VPNAuthentication:       "ದೃಢೀಕರಣ ಅಗತ್ಯವಿದೆ",
 	VPNConnected:            "ಸಂಪರ್ಕಗೊಂಡಿದೆ",
+	VPNSuspended:            "ತಾತ್ಕಾಲಿಕವಾಗಿ ನಿಲ್ಲಿಸಲಾಗಿದೆ",
 	VPNError:                "ದೋಷ",
 	VPNUsername:             "ಬಳಕೆದಾರ ಹೆಸರು",
 	VPNPassword:             "ಪಾಸ್\u200cವರ್ಡ್",

@@ -42,7 +42,7 @@ func runAPITaildropSend(selector string, filePaths []string) error {
 	if !endpoint.GetCanShareFiles() {
 		return E.New("file sharing not enabled by Tailscale admin")
 	}
-	entry, err := resolveTailscalePeer(tailscalePeerEntries(endpoint), selector)
+	entry, err := resolvePeer(tailscalePeerEntries(endpoint), selector)
 	if err != nil {
 		return err
 	}
@@ -50,7 +50,7 @@ func runAPITaildropSend(selector string, filePaths []string) error {
 		return E.New("cannot send files to this device")
 	}
 	if !entry.peer.GetCanReceiveFiles() {
-		return E.New("peer cannot receive files: ", tailscalePeerName(entry.peer))
+		return E.New("peer cannot receive files: ", entry.identity().name())
 	}
 
 	type outgoingFile struct {
@@ -144,7 +144,7 @@ func runAPITaildropSend(selector string, filePaths []string) error {
 		}
 	}()
 
-	peerName := tailscalePeerName(entry.peer)
+	peerName := entry.identity().name()
 	for {
 		message, recvErr := stream.Recv()
 		if recvErr != nil {

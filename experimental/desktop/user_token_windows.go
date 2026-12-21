@@ -12,10 +12,10 @@ import (
 	"syscall"
 	"unsafe"
 
+	"github.com/sagernet/sing-box/common/winutil"
+	"github.com/sagernet/sing-box/common/winutil/winenv"
 	"github.com/sagernet/sing/common"
 	E "github.com/sagernet/sing/common/exceptions"
-	"github.com/sagernet/tailscale/util/winutil"
-	"github.com/sagernet/tailscale/util/winutil/winenv"
 
 	winio "github.com/tailscale/go-winio"
 	"golang.org/x/sys/windows"

@@ -17,10 +17,12 @@ import (
 	C "github.com/sagernet/sing-box/constant"
 	"github.com/sagernet/sing-box/option"
 	"github.com/sagernet/sing-box/service/powerreport"
+	"github.com/sagernet/sing-tun"
 	"github.com/sagernet/sing/common"
 	"github.com/sagernet/sing/common/bufio"
 	"github.com/sagernet/sing/common/control"
 	E "github.com/sagernet/sing/common/exceptions"
+	"github.com/sagernet/sing/common/logger"
 	M "github.com/sagernet/sing/common/metadata"
 	N "github.com/sagernet/sing/common/network"
 	"github.com/sagernet/sing/service"
@@ -28,10 +30,7 @@ import (
 	"github.com/database64128/tfo-go/v2"
 )
 
-var (
-	_ ParallelNetworkDialer = (*DefaultDialer)(nil)
-	_ UDPListener           = (*DefaultDialer)(nil)
-)
+var _ ParallelNetworkDialer = (*DefaultDialer)(nil)
 
 type DefaultDialer struct {
 	dialer                 tfo.Dialer
@@ -43,6 +42,7 @@ type DefaultDialer struct {
 	netns                  string
 	bindInterface          string
 	autoDetectBindFunc     control.Func
+	baseControl            control.Func
 	connectionManager      adapter.ConnectionManager
 	networkManager         adapter.NetworkManager
 	powerManager           *powerreport.Manager
@@ -134,9 +134,7 @@ func NewDefault(ctx context.Context, options option.DialerOptions) (*DefaultDial
 				dialer.Control = control.Append(dialer.Control, bindFunc)
 				listenConfig.Control = control.Append(listenConfig.Control, bindFunc)
 			} else {
-				bindFunc := networkManager.AutoDetectInterfaceFunc()
-				dialer.Control = control.Append(dialer.Control, bindFunc)
-				autoDetectBindFunc = bindFunc
+				autoDetectBindFunc = networkManager.AutoDetectInterfaceFunc(nil)
 			}
 		} else if defaultOptions.BindInterface != "" && !disableDefaultBind && options.NetNs == "" {
 			bindFunc := control.BindToInterface(networkManager.InterfaceFinder(), defaultOptions.BindInterface, -1)
@@ -229,7 +227,10 @@ func NewDefault(ctx context.Context, options option.DialerOptions) (*DefaultDial
 			sourceAddresses = new(sourceaddr.Table)
 		}
 	}
+	baseControl := dialer.Control
+	dialer.Control = control.Append(baseControl, autoDetectBindFunc)
 	defaultDialer := &DefaultDialer{
+		baseControl:            baseControl,
 		dialer:                 tfo.Dialer{Dialer: dialer, DisableTFO: !options.TCPFastOpen},
 		udpListener:            listenConfig,
 		udpBindPort:            options.UDPBindPort,
@@ -283,7 +284,9 @@ func (d *DefaultDialer) DialContext(ctx context.Context, network string, address
 			} else if d.autoDetectBindFunc != nil || d.defaultNetworkStrategy {
 				iif, err := d.networkManager.InterfaceFinder().ByAddr(address.Addr)
 				if err != nil {
-					iif = d.networkManager.InterfaceMonitor().DefaultInterface()
+					if monitor := d.networkManager.InterfaceMonitor(); monitor != nil {
+						iif = monitor.DefaultInterface()
+					}
 				}
 				if iif != nil {
 					address.Addr = address.Addr.WithZone(strconv.Itoa(iif.Index))
@@ -498,13 +501,37 @@ func (d *DefaultDialer) listenSerialInterfacePacket(ctx context.Context, destina
 	return d.trackPacketConn(ctx, destination, packetConn, nil)
 }
 
-func (d *DefaultDialer) UDPListenerControl() (control.Func, bool) {
-	egressEnabled := d.autoDetectBindFunc != nil && d.netns == ""
+func (d *DefaultDialer) UDPListenerControl() control.Func {
 	listenerControl := d.udpListener.Control
-	if egressEnabled && d.networkManager.AutoRedirectOutputMark() == 0 {
+	if d.autoDetectBindFunc != nil && d.netns == "" && d.networkManager.AutoRedirectOutputMark() == 0 {
 		listenerControl = control.Append(listenerControl, d.autoDetectBindFunc)
 	}
-	return listenerControl, egressEnabled
+	return listenerControl
+}
+
+func (d *DefaultDialer) ListenUDP(ctx context.Context, logger logger.Logger, network string, address netip.AddrPort) (net.PacketConn, error) {
+	listenConfig := net.ListenConfig{Control: d.UDPListenerControl()}
+	packetConn, err := listenConfig.ListenPacket(ctx, network, address.String())
+	if err != nil {
+		return nil, err
+	}
+	return d.NewUDPListenerConn(logger, network, packetConn.(*net.UDPConn)), nil
+}
+
+func (d *DefaultDialer) NewUDPListenerConn(logger logger.Logger, network string, conn *net.UDPConn) net.PacketConn {
+	if d.autoDetectBindFunc == nil || d.networkManager.InterfaceMonitor() == nil || d.netns != "" {
+		return conn
+	}
+	return tun.NewUDPEgressConn(conn, tun.UDPEgressOptions{
+		Logger:           logger,
+		Network:          network,
+		Control:          d.udpListener.Control,
+		InterfaceFinder:  d.networkManager.InterfaceFinder(),
+		InterfaceMonitor: d.networkManager.InterfaceMonitor(),
+		IsExempt: func() bool {
+			return d.networkManager.AutoRedirectOutputMark() != 0
+		},
+	})
 }
 
 func (d *DefaultDialer) trackConn(ctx context.Context, destination M.Socksaddr, conn net.Conn, err error) (net.Conn, error) {

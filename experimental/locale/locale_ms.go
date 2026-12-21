@@ -19,6 +19,7 @@ var localeMS = &Locale{
 	VPNConnecting:           "Menyambung",
 	VPNAuthentication:       "Perlu pengesahan",
 	VPNConnected:            "Disambungkan",
+	VPNSuspended:            "Digantung",
 	VPNError:                "Ralat",
 	VPNUsername:             "Nama pengguna",
 	VPNPassword:             "Kata laluan",

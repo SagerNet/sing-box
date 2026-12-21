@@ -49,11 +49,7 @@ func (r *NetworkManager) updateNetworkEnvironment() {
 		wifiSSID        string
 	)
 	if defaultInterface != nil {
-		gateways := defaultInterface.Gateways
-		if len(gateways) == 0 {
-			gateways = systemGateways(defaultInterface.Interface.Index)
-		}
-		gateways = common.Uniq(gateways)
+		gateways := common.Uniq(r.GatewayAddresses(defaultInterface.Index))
 		slices.SortFunc(gateways, netip.Addr.Compare)
 		gatewayStrings = common.Map(gateways, netip.Addr.String)
 		wifiSSID = r.WIFIState().SSID

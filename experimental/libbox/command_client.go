@@ -962,14 +962,14 @@ func (c *CommandClient) StartSTUNTest(server string, outboundTag string, handler
 	return session, nil
 }
 
-type statusStream[T any] interface {
+type commandStream[T any] interface {
 	Recv() (*T, error)
 }
 
-func subscribeStatus[T any](c *CommandClient, session *streamSession, name string, optional bool, start func(context.Context, *commandServiceClient) (statusStream[T], error), onUpdate func(*T), onError func(string)) error {
+func startStream[T any](c *CommandClient, session *streamSession, name string, optional bool, start func(context.Context, *commandServiceClient) (commandStream[T], error), onUpdate func(*T), onError func(string)) error {
 	client, parentCtx, err := c.getClientForCall()
 	if err != nil {
-		return E.Cause(err, "subscribe ", name)
+		return err
 	}
 
 	streamCtx, cancel := context.WithCancel(parentCtx)
@@ -985,7 +985,7 @@ func subscribeStatus[T any](c *CommandClient, session *streamSession, name strin
 		if c.standalone {
 			c.closeConnection()
 		}
-		return E.Cause(err, "subscribe ", name)
+		return err
 	}
 
 	c.receiveStream(session, func() func() {
@@ -1026,33 +1026,33 @@ func (c *CommandClient) receiveStream(session *streamSession, receive func() fun
 
 func (c *CommandClient) SubscribeTailscaleStatus(handler TailscaleStatusHandler) (*TailscaleStatusSubscription, error) {
 	session := new(TailscaleStatusSubscription)
-	err := subscribeStatus(c, &session.streamSession, "tailscale status", true, func(ctx context.Context, client *commandServiceClient) (statusStream[daemon.TailscaleStatusUpdate], error) {
+	err := startStream(c, &session.streamSession, "tailscale status", true, func(ctx context.Context, client *commandServiceClient) (commandStream[daemon.TailscaleStatusUpdate], error) {
 		return client.SubscribeTailscaleStatus(ctx, &emptypb.Empty{})
 	}, func(update *daemon.TailscaleStatusUpdate) {
 		handler.OnStatusUpdate(tailscaleStatusUpdateFromGRPC(update))
 	}, handler.OnError)
 	if err != nil {
-		return nil, err
+		return nil, E.Cause(err, "subscribe tailscale status")
 	}
 	return session, nil
 }
 
 func (c *CommandClient) SubscribeUSBIPServerStatus(handler USBIPServerStatusHandler) (*USBIPServerStatusSubscription, error) {
 	session := new(USBIPServerStatusSubscription)
-	err := subscribeStatus(c, &session.streamSession, "usbip server status", true, func(ctx context.Context, client *commandServiceClient) (statusStream[daemon.USBIPServerStatusUpdate], error) {
+	err := startStream(c, &session.streamSession, "usbip server status", true, func(ctx context.Context, client *commandServiceClient) (commandStream[daemon.USBIPServerStatusUpdate], error) {
 		return client.SubscribeUSBIPServerStatus(ctx, &emptypb.Empty{})
 	}, func(update *daemon.USBIPServerStatusUpdate) {
 		handler.OnStatusUpdate(usbipServerStatusUpdateFromGRPC(update))
 	}, handler.OnError)
 	if err != nil {
-		return nil, err
+		return nil, E.Cause(err, "subscribe usbip server status")
 	}
 	return session, nil
 }
 
 func (c *CommandClient) SubscribeVPNStatus(handler VPNStatusHandler) (*VPNStatusSubscription, error) {
 	session := new(VPNStatusSubscription)
-	err := subscribeStatus(c, &session.streamSession, "vpn status", true, func(ctx context.Context, client *commandServiceClient) (statusStream[daemon.VPNStatusUpdate], error) {
+	err := startStream(c, &session.streamSession, "vpn status", true, func(ctx context.Context, client *commandServiceClient) (commandStream[daemon.VPNStatusUpdate], error) {
 		api, err := client.api(ctx)
 		if err != nil {
 			return nil, err
@@ -1064,7 +1064,7 @@ func (c *CommandClient) SubscribeVPNStatus(handler VPNStatusHandler) (*VPNStatus
 		})
 	}, handler.OnError)
 	if err != nil {
-		return nil, err
+		return nil, E.Cause(err, "subscribe vpn status")
 	}
 	return session, nil
 }
@@ -1107,48 +1107,18 @@ func (c *CommandClient) TailscaleReauthenticate(endpointTag string) error {
 }
 
 func (c *CommandClient) StartTailscalePing(endpointTag string, peerIP string, handler TailscalePingHandler) (*TailscalePingSession, error) {
-	client, parentCtx, err := c.getClientForCall()
+	session := new(TailscalePingSession)
+	err := startStream(c, &session.streamSession, "tailscale ping", false, func(ctx context.Context, client *commandServiceClient) (commandStream[daemon.TailscalePingResponse], error) {
+		return client.StartTailscalePing(ctx, &daemon.TailscalePingRequest{
+			EndpointTag: endpointTag,
+			PeerIP:      peerIP,
+		})
+	}, func(event *daemon.TailscalePingResponse) {
+		handler.OnPingResult(tailscalePingResultFromGRPC(event))
+	}, handler.OnError)
 	if err != nil {
 		return nil, E.Cause(err, "start tailscale ping")
 	}
-
-	streamCtx, cancel := context.WithCancel(parentCtx)
-	session := &TailscalePingSession{
-		streamSession: streamSession{
-			ctx:       streamCtx,
-			cancel:    cancel,
-			closeDone: make(chan struct{}),
-		},
-	}
-
-	failStart := func(cause error, message string) (*TailscalePingSession, error) {
-		cancel()
-		if c.standalone {
-			c.closeConnection()
-		}
-		return nil, E.Cause(cause, message)
-	}
-
-	stream, err := client.StartTailscalePing(streamCtx, &daemon.TailscalePingRequest{
-		EndpointTag: endpointTag,
-		PeerIP:      peerIP,
-	})
-	if err != nil {
-		return failStart(err, "start tailscale ping")
-	}
-
-	c.receiveStream(&session.streamSession, func() func() {
-		for {
-			event, recvErr := stream.Recv()
-			if recvErr != nil {
-				return func() {
-					handler.OnError(E.Cause(recvErr, "tailscale ping recv").Error())
-				}
-			}
-			handler.OnPingResult(tailscalePingResultFromGRPC(event))
-		}
-	})
-
 	return session, nil
 }
 
@@ -1317,13 +1287,13 @@ func (c *CommandClient) ProvideUSBDevices(handler USBProviderHandler) (*USBProvi
 
 func (c *CommandClient) SubscribeTaildropInbox(endpointTag string, handler TaildropInboxHandler) (*TaildropInboxSubscription, error) {
 	session := new(TaildropInboxSubscription)
-	err := subscribeStatus(c, &session.streamSession, "taildrop inbox", true, func(ctx context.Context, client *commandServiceClient) (statusStream[daemon.TaildropInbox], error) {
+	err := startStream(c, &session.streamSession, "taildrop inbox", true, func(ctx context.Context, client *commandServiceClient) (commandStream[daemon.TaildropInbox], error) {
 		return client.SubscribeTaildropInbox(ctx, &daemon.SubscribeTaildropInboxRequest{EndpointTag: endpointTag})
 	}, func(update *daemon.TaildropInbox) {
 		handler.OnInboxUpdate(taildropInboxFromGRPC(update))
 	}, handler.OnError)
 	if err != nil {
-		return nil, err
+		return nil, E.Cause(err, "subscribe taildrop inbox")
 	}
 	return session, nil
 }

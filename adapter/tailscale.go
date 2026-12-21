@@ -8,7 +8,7 @@ import (
 
 type TailscaleEndpoint interface {
 	SubscribeTailscaleStatus(ctx context.Context, fn func(*TailscaleEndpointStatus)) error
-	StartTailscalePing(ctx context.Context, peerIP string, fn func(*TailscalePingResult)) error
+	StartTailscalePing(ctx context.Context, peerIP string, fn func(*TailscalePingResult) error) error
 	SetTailscaleExitNode(ctx context.Context, stableID string) error
 	Logout(ctx context.Context) error
 	Reauthenticate(ctx context.Context) error

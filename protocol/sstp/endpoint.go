@@ -118,7 +118,6 @@ func (e *endpointBase) startReading(scope *adapter.Scope, tunnel packetTunnel) {
 				return
 			}
 			err = e.device.WriteInboundBuffers(buffers)
-			buf.ReleaseMulti(buffers)
 			if err != nil {
 				if E.IsClosedOrCanceled(err) || ctx.Err() != nil {
 					return

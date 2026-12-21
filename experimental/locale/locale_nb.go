@@ -19,6 +19,7 @@ var localeNB = &Locale{
 	VPNConnecting:           "Kobler til",
 	VPNAuthentication:       "Krever autentisering",
 	VPNConnected:            "Tilkoblet",
+	VPNSuspended:            "Satt på pause",
 	VPNError:                "Feil",
 	VPNUsername:             "Brukernavn",
 	VPNPassword:             "Passord",

@@ -1,10 +1,9 @@
-//go:build !windows
-
 package oomkiller
 
 import (
 	"os"
-	"syscall"
+
+	"github.com/sagernet/sing-box/common/filelock"
 )
 
 func lockDraft(path string) (*os.File, error) {
@@ -12,7 +11,7 @@ func lockDraft(path string) (*os.File, error) {
 	if err != nil {
 		return nil, err
 	}
-	err = syscall.Flock(int(file.Fd()), syscall.LOCK_EX|syscall.LOCK_NB)
+	err = filelock.TryLock(file)
 	if err != nil {
 		file.Close()
 		return nil, err
@@ -21,6 +20,6 @@ func lockDraft(path string) (*os.File, error) {
 }
 
 func unlockDraft(file *os.File) {
-	syscall.Flock(int(file.Fd()), syscall.LOCK_UN)
+	filelock.Unlock(file)
 	file.Close()
 }

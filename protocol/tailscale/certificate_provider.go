@@ -5,20 +5,16 @@ package tailscale
 import (
 	"context"
 	"crypto/tls"
-	"net"
-	"sync"
+	"time"
 
 	"github.com/sagernet/sing-box/adapter"
 	"github.com/sagernet/sing-box/adapter/certificate"
-	"github.com/sagernet/sing-box/common/dialer"
 	C "github.com/sagernet/sing-box/constant"
 	"github.com/sagernet/sing-box/log"
 	"github.com/sagernet/sing-box/option"
+	"github.com/sagernet/sing-tailscale"
 	E "github.com/sagernet/sing/common/exceptions"
-	M "github.com/sagernet/sing/common/metadata"
-	N "github.com/sagernet/sing/common/network"
 	"github.com/sagernet/sing/service"
-	"github.com/sagernet/tailscale/client/local"
 )
 
 func RegisterCertificateProvider(registry *certificate.Registry) {
@@ -35,28 +31,16 @@ type CertificateProvider struct {
 	endpointTag     string
 	outboundManager adapter.OutboundManager
 	endpoint        *Endpoint
-	dialer          N.Dialer
-	access          sync.Mutex
-	localClient     *local.Client
 }
 
 func NewCertificateProvider(ctx context.Context, _ log.ContextLogger, tag string, options option.TailscaleCertificateProviderOptions) (adapter.CertificateProviderService, error) {
 	if options.Endpoint == "" {
 		return nil, E.New("missing tailscale endpoint tag")
 	}
-	providerDialer, err := dialer.NewWithOptions(dialer.Options{
-		Context:        ctx,
-		Options:        option.DialerOptions{},
-		RemoteIsDomain: true,
-	})
-	if err != nil {
-		return nil, E.Cause(err, "create tailscale certificate provider dialer")
-	}
 	return &CertificateProvider{
 		Adapter:         certificate.NewAdapter(C.TypeTailscale, tag),
 		endpointTag:     options.Endpoint,
 		outboundManager: service.FromContext[adapter.OutboundManager](ctx),
-		dialer:          providerDialer,
 	}, nil
 }
 
@@ -81,28 +65,17 @@ func (p *CertificateProvider) Start(stage adapter.StartStage, scope *adapter.Sco
 }
 
 func (p *CertificateProvider) GetCertificate(clientHello *tls.ClientHelloInfo) (*tls.Certificate, error) {
-	if p.endpoint == nil || !p.endpoint.started.Load() {
-		return nil, E.New("Tailscale is not ready yet")
+	if clientHello.ServerName == "" {
+		return nil, E.New("missing SNI server name")
 	}
-	p.access.Lock()
-	localClient := p.localClient
-	if localClient == nil {
-		baseClient, err := p.endpoint.Server().LocalClient()
-		if err != nil {
-			p.access.Unlock()
-			return nil, E.Cause(err, "initialize tailscale local client for endpoint ", p.endpointTag)
-		}
-		originalDial := baseClient.Dial
-		localClient = &local.Client{
-			Dial: func(ctx context.Context, network, addr string) (net.Conn, error) {
-				if originalDial != nil && addr == "local-tailscaled.sock:80" {
-					return originalDial(ctx, network, addr)
-				}
-				return p.dialer.DialContext(ctx, network, M.ParseSocksaddr(addr))
-			},
-		}
-		p.localClient = localClient
+	if !p.endpoint.started.Load() {
+		return nil, tailscale.ErrNotReady
 	}
-	p.access.Unlock()
-	return localClient.GetCertificate(clientHello)
+	ctx, cancel := context.WithTimeout(clientHello.Context(), time.Minute)
+	defer cancel()
+	pair, err := p.endpoint.certificates.Get(ctx, clientHello.ServerName, 0)
+	if err != nil {
+		return nil, err
+	}
+	return &pair.Certificate, nil
 }

@@ -19,6 +19,7 @@ var localeLT = &Locale{
 	VPNConnecting:           "Jungiamasi",
 	VPNAuthentication:       "Reikia autentifikavimo",
 	VPNConnected:            "Prisijungta",
+	VPNSuspended:            "Pristabdyta",
 	VPNError:                "Klaida",
 	VPNUsername:             "Naudotojo vardas",
 	VPNPassword:             "Slaptažodis",

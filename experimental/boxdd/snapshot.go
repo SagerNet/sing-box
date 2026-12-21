@@ -1,13 +1,14 @@
 package main
 
 import (
+	"context"
 	"crypto/sha256"
 	"encoding/hex"
 	"os"
 	"path/filepath"
 
 	"github.com/sagernet/sing/common/json"
-	"github.com/sagernet/tailscale/atomicfile"
+	"github.com/sagernet/sing/service/filemanager"
 )
 
 const (
@@ -61,7 +62,7 @@ func saveOwner(userID string, sessionID uint32) error {
 	if err != nil {
 		return err
 	}
-	return atomicfile.WriteFile(filepath.Join(workingDirectory, ownerFileName), content, 0o600)
+	return filemanager.WriteFileAtomic(context.Background(), filepath.Join(workingDirectory, ownerFileName), content, 0o600)
 }
 
 func (o startOptions) systemProxyEnabled() bool {
@@ -98,5 +99,5 @@ func saveStartOptions(userID string, options startOptions) error {
 	if err != nil {
 		return err
 	}
-	return atomicfile.WriteFile(filepath.Join(directory, startOptionsFileName), content, 0o600)
+	return filemanager.WriteFileAtomic(context.Background(), filepath.Join(directory, startOptionsFileName), content, 0o600)
 }

@@ -19,6 +19,7 @@ var localeDE = &Locale{
 	VPNConnecting:           "Verbindung wird hergestellt",
 	VPNAuthentication:       "Authentifizierung erforderlich",
 	VPNConnected:            "Verbunden",
+	VPNSuspended:            "Pausiert",
 	VPNError:                "Fehler",
 	VPNUsername:             "Benutzername",
 	VPNPassword:             "Passwort",

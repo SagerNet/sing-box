@@ -82,11 +82,13 @@ func (s *StartedService) StartTailscaleSSHSession(
 		return nil
 	}
 
-	peerConn, err := endpoint.DialContext(ctx, N.NetworkTCP, peerAddr)
+	peerConn, err := endpoint.DialContext(sessionCtx, N.NetworkTCP, peerAddr)
 	if err != nil {
 		return finishWithError(E.Cause(err, "dial peer").Error())
 	}
 
+	stop := context.AfterFunc(sessionCtx, func() { peerConn.Close() })
+	defer stop()
 	var lastBanner string
 	config := &ssh.ClientConfig{
 		User: start.Username,
@@ -211,7 +213,7 @@ func (s *StartedService) StartTailscaleSSHSession(
 		Message: &TailscaleSSHServerMessage_Ready{Ready: &TailscaleSSHReady{}},
 	})
 
-	workersWg.Go(func() {
+	go func() {
 		for {
 			msg, recvErr := server.Recv()
 			if recvErr == io.EOF {
@@ -241,7 +243,7 @@ func (s *StartedService) StartTailscaleSSHSession(
 				}))
 			}
 		}
-	})
+	}()
 
 	pumpReader := func(reader io.Reader) {
 		buffer := buf.Get(buf.BufferSize)
@@ -297,7 +299,7 @@ func (s *StartedService) StartTailscaleSSHSession(
 
 	go func() {
 		<-sessionCtx.Done()
-		common.Close(peerConn, sshSession, sshClient)
+		common.Close(sshSession, sshClient)
 	}()
 
 	workersWg.Wait()

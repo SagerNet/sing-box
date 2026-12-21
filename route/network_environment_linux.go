@@ -8,24 +8,6 @@ import (
 	"github.com/sagernet/netlink"
 )
 
-func systemGateways(interfaceIndex int) []netip.Addr {
-	routes, err := netlink.RouteListFiltered(netlink.FAMILY_ALL, &netlink.Route{LinkIndex: interfaceIndex}, netlink.RT_FILTER_OIF|netlink.RT_FILTER_DST)
-	if err != nil {
-		return nil
-	}
-	var gateways []netip.Addr
-	for _, currentRoute := range routes {
-		if currentRoute.Gw == nil {
-			continue
-		}
-		gateway, valid := netip.AddrFromSlice(currentRoute.Gw)
-		if valid {
-			gateways = append(gateways, gateway.Unmap())
-		}
-	}
-	return gateways
-}
-
 func systemNeighborHardwareAddresses(interfaceIndex int, addresses []netip.Addr) map[netip.Addr]net.HardwareAddr {
 	neighbors, err := netlink.NeighList(interfaceIndex, netlink.FAMILY_ALL)
 	if err != nil {

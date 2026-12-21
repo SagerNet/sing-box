@@ -19,6 +19,7 @@ var localeFRCA = &Locale{
 	VPNConnecting:           "Connexion en cours",
 	VPNAuthentication:       "Authentification requise",
 	VPNConnected:            "Connecté",
+	VPNSuspended:            "Suspendu",
 	VPNError:                "Erreur",
 	VPNUsername:             "Nom d’utilisateur",
 	VPNPassword:             "Mot de passe",

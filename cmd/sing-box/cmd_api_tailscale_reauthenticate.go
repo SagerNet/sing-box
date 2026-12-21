@@ -65,6 +65,8 @@ func runAPITailscaleReauthenticate() error {
 			return E.New("endpoint not found: ", endpointTag)
 		}
 		switch {
+		case endpoint.GetBackendState() == "Stopped":
+			return E.New("endpoint ", endpointTag, " is suspended")
 		case endpoint.GetAuthURL() != "" && endpoint.GetAuthURL() != authURL:
 			authURL = endpoint.GetAuthURL()
 			os.Stdout.WriteString("To authenticate, visit: " + authURL + "\n")

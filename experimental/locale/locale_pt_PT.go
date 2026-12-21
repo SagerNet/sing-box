@@ -19,6 +19,7 @@ var localePTPT = &Locale{
 	VPNConnecting:           "A ligar",
 	VPNAuthentication:       "Autenticação necessária",
 	VPNConnected:            "Ligado",
+	VPNSuspended:            "Suspenso",
 	VPNError:                "Erro",
 	VPNUsername:             "Nome de utilizador",
 	VPNPassword:             "Palavra‑passe",

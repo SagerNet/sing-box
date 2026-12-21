@@ -19,6 +19,7 @@ var localeFI = &Locale{
 	VPNConnecting:           "Yhdistetään",
 	VPNAuthentication:       "Vaatii todennuksen",
 	VPNConnected:            "Yhdistetty",
+	VPNSuspended:            "Keskeytetty",
 	VPNError:                "Virhe",
 	VPNUsername:             "Käyttäjänimi",
 	VPNPassword:             "Salasana",
