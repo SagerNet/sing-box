@@ -44,6 +44,12 @@ func (h *Endpoint) UnmarshalJSONContext(ctx context.Context, content []byte) err
 	if err != nil {
 		return err
 	}
+	if wireGuard, isWireGuard := options.(*WireGuardEndpointOptions); isWireGuard {
+		err = wireGuard.checkPeerFields(ctx, content)
+		if err != nil {
+			return err
+		}
+	}
 	h.Options = options
 	return nil
 }

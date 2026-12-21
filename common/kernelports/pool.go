@@ -38,7 +38,29 @@ func (p *Pool) Contains(protocol uint8, port uint16) bool {
 	})
 }
 
+type selector struct {
+	protocol uint8
+	address  netip.AddrPort
+}
+
+func (p *Pool) ReserveSelector(protocol uint8, address netip.AddrPort) bool {
+	if protocol != uint8(header.TCPProtocolNumber) && protocol != uint8(header.UDPProtocolNumber) {
+		return true
+	}
+	key := selector{protocol, address}
+	p.access.Lock()
+	defer p.access.Unlock()
+	if _, exists := p.reserved[key]; exists || p.reserved == nil || !p.available(protocol, address) {
+		return false
+	}
+	p.reserved[key] = struct{}{}
+	return true
+}
+
 func (p *Pool) ReleaseSelector(protocol uint8, address netip.AddrPort) {
+	p.access.Lock()
+	delete(p.reserved, selector{protocol, address})
+	p.access.Unlock()
 }
 
 var (

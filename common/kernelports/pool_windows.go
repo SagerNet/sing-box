@@ -28,12 +28,16 @@ type Pool struct {
 	tcp atomic.Pointer[[]tun.SelectorRange]
 	udp atomic.Pointer[[]tun.SelectorRange]
 
-	access sync.Mutex
-	blocks map[uint8][]windows.Handle
+	access   sync.Mutex
+	blocks   map[uint8][]windows.Handle
+	reserved map[selector]struct{}
 }
 
 func New() (*Pool, error) {
-	pool := &Pool{blocks: make(map[uint8][]windows.Handle)}
+	pool := &Pool{
+		blocks:   make(map[uint8][]windows.Handle),
+		reserved: make(map[selector]struct{}),
+	}
 	for _, protocol := range []uint8{uint8(header.TCPProtocolNumber), uint8(header.UDPProtocolNumber)} {
 		_, err := pool.Acquire(protocol)
 		if err != nil {
@@ -59,7 +63,7 @@ func (p *Pool) Acquire(protocol uint8) (tun.SelectorRange, error) {
 	}
 	p.access.Lock()
 	defer p.access.Unlock()
-	if len(p.blocks[protocol]) >= maxBlocks {
+	if p.reserved == nil || len(p.blocks[protocol]) >= maxBlocks {
 		return tun.SelectorRange{}, ErrExhausted
 	}
 	socket, err := windows.Socket(windows.AF_INET, socketType, socketProtocol)
@@ -104,8 +108,8 @@ func (p *Pool) Acquire(protocol uint8) (tun.SelectorRange, error) {
 	return block, nil
 }
 
-func (p *Pool) ReserveSelector(protocol uint8, address netip.AddrPort) bool {
-	return true
+func (p *Pool) available(protocol uint8, address netip.AddrPort) bool {
+	return p.Contains(protocol, address.Port())
 }
 
 func (p *Pool) Close() error {
@@ -117,5 +121,6 @@ func (p *Pool) Close() error {
 		}
 	}
 	clear(p.blocks)
+	p.reserved = nil
 	return nil
 }
