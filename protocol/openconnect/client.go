@@ -122,7 +122,7 @@ func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextL
 		cancelLoop:      cancelLoop,
 		dnsRouter:       service.FromContext[adapter.DNSRouter](ctx),
 		outboundManager: service.FromContext[adapter.OutboundManager](ctx),
-		detour:          options.Detour,
+		detour:          options.Detour.Tag,
 		onDemand:        options.OnDemand,
 		statusUpdated:   make(chan struct{}),
 	}
@@ -346,7 +346,7 @@ func (e *Endpoint) buildClientOptions(options option.OpenConnectEndpointOptions,
 		},
 		FormEntries:           formEntries,
 		Dialer:                outboundDialer,
-		ProxiedDialer:         options.Detour != "",
+		ProxiedDialer:         options.Detour.Tag != "",
 		Logger:                e.logger,
 		OnTunnelConfiguration: e.handleTunnelConfiguration,
 	}, nil

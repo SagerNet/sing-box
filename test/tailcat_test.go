@@ -100,7 +100,7 @@ func TestTailcat(t *testing.T) {
 			},
 		}},
 		Outbounds: []option.Outbound{{Type: C.TypeDirect, Tag: "direct", Options: &option.DirectOutboundOptions{}}},
-		Route:     &option.RouteOptions{Final: "direct"},
+		Route:     &option.RouteOptions{Final: option.OutboundReference{Tag: "direct"}},
 	})
 	client := startInstance(t, option.Options{
 		Outbounds: []option.Outbound{{
@@ -114,7 +114,7 @@ func TestTailcat(t *testing.T) {
 				TailcatDERPOptions: option.TailcatDERPOptions{DERPServers: derpServers},
 			},
 		}},
-		Route: &option.RouteOptions{Final: "tailcat-out"},
+		Route: &option.RouteOptions{Final: option.OutboundReference{Tag: "tailcat-out"}},
 	})
 	outbound, loaded := client.Outbound().Outbound("tailcat-out")
 	require.True(t, loaded)

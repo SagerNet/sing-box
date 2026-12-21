@@ -82,7 +82,7 @@ func TestTUICDomainUDP(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "tuic-out",
+								Outbound: option.OutboundReference{Tag: "tuic-out"},
 							},
 						},
 					},

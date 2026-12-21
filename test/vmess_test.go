@@ -325,7 +325,7 @@ func testVMessSelf(t *testing.T, security string, alterId int, globalPadding boo
 						RuleAction: option.RuleAction{
 							Action: C.RuleActionTypeRoute,
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "vmess-out",
+								Outbound: option.OutboundReference{Tag: "vmess-out"},
 							},
 						},
 					},

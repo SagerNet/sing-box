@@ -170,7 +170,7 @@ func TestMuxCoolSelf(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "vmess-out",
+								Outbound: option.OutboundReference{Tag: "vmess-out"},
 							},
 						},
 					},

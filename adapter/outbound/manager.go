@@ -8,6 +8,7 @@ import (
 
 	"github.com/sagernet/sing-box/adapter"
 	"github.com/sagernet/sing-box/log"
+	"github.com/sagernet/sing-box/option"
 	"github.com/sagernet/sing/common"
 	E "github.com/sagernet/sing/common/exceptions"
 )
@@ -17,7 +18,9 @@ var _ adapter.OutboundManager = (*Manager)(nil)
 type Manager struct {
 	registry         adapter.OutboundRegistry
 	endpointRegistry adapter.EndpointRegistry
-	defaultTag       string
+	defaultReference option.OutboundReference
+	references       map[referenceKey]*referenceBinding
+	pending          []*referenceBinding
 	access           sync.RWMutex
 	outbounds        []adapter.Outbound
 	outboundByTag    map[string]adapter.Outbound
@@ -26,11 +29,12 @@ type Manager struct {
 	sortedOutbounds  []adapter.Outbound
 }
 
-func NewManager(registry adapter.OutboundRegistry, endpointRegistry adapter.EndpointRegistry, defaultTag string) *Manager {
+func NewManager(registry adapter.OutboundRegistry, endpointRegistry adapter.EndpointRegistry, defaultReference option.OutboundReference) *Manager {
 	return &Manager{
 		registry:         registry,
 		endpointRegistry: endpointRegistry,
-		defaultTag:       defaultTag,
+		defaultReference: defaultReference,
+		references:       make(map[referenceKey]*referenceBinding),
 		outboundByTag:    make(map[string]adapter.Outbound),
 	}
 }
@@ -38,25 +42,38 @@ func NewManager(registry adapter.OutboundRegistry, endpointRegistry adapter.Endp
 func (m *Manager) Initialize(defaultOutboundFallback func() (adapter.Outbound, error)) error {
 	m.access.Lock()
 	defer m.access.Unlock()
-	if m.defaultTag != "" {
-		defaultOutbound, loaded := m.outboundByTag[m.defaultTag]
+	defaultTag := m.defaultReference.Tag
+	if len(m.defaultReference.Parameters) > 0 {
+		m.registerReference(m.defaultReference, &defaultTag)
+	}
+	if defaultTag == "" {
+		if m.firstOutbound != nil {
+			m.defaultOutbound = m.firstOutbound
+		} else {
+			directOutbound, err := defaultOutboundFallback()
+			if err != nil {
+				return E.Cause(err, "create direct outbound for fallback")
+			}
+			if _, loaded := m.outboundByTag[directOutbound.Tag()]; loaded {
+				return E.New("duplicate outbound tag: ", directOutbound.Tag())
+			}
+			m.outbounds = append(m.outbounds, directOutbound)
+			m.outboundByTag[directOutbound.Tag()] = directOutbound
+			m.defaultOutbound = directOutbound
+		}
+	}
+	if len(m.pending) > 0 {
+		err := m.resolveReferences()
+		if err != nil {
+			return err
+		}
+	}
+	if defaultTag != "" {
+		defaultOutbound, loaded := m.outboundByTag[defaultTag]
 		if !loaded {
-			return E.New("default outbound not found: ", m.defaultTag)
+			return E.New("default outbound not found: ", defaultTag)
 		}
 		m.defaultOutbound = defaultOutbound
-	} else if m.firstOutbound != nil {
-		m.defaultOutbound = m.firstOutbound
-	} else {
-		directOutbound, err := defaultOutboundFallback()
-		if err != nil {
-			return E.Cause(err, "create direct outbound for fallback")
-		}
-		if _, loaded := m.outboundByTag[directOutbound.Tag()]; loaded {
-			return E.New("duplicate outbound tag: ", directOutbound.Tag())
-		}
-		m.outbounds = append(m.outbounds, directOutbound)
-		m.outboundByTag[directOutbound.Tag()] = directOutbound
-		m.defaultOutbound = directOutbound
 	}
 	sortedOutbounds, err := sortOutbounds(m.outbounds)
 	if err != nil {

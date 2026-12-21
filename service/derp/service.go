@@ -96,6 +96,18 @@ func NewService(ctx context.Context, logger log.ContextLogger, tag string, optio
 		verifyClientKeys = append(verifyClientKeys, key.NodePublic(publicKey))
 	}
 
+	for _, verify := range options.VerifyClientURL {
+		err = adapter.BindOutboundReference(ctx, verify.Detour, nil)
+		if err != nil {
+			return nil, err
+		}
+	}
+	for _, mesh := range options.MeshWith {
+		err = adapter.BindOutboundReference(ctx, mesh.Detour, nil)
+		if err != nil {
+			return nil, err
+		}
+	}
 	var stunListener *listener.Listener
 	if options.STUN != nil && options.STUN.Enabled {
 		if options.STUN.Listen == nil {
@@ -323,7 +335,7 @@ func (d *Service) startMeshWithHost(derpServer *derp.Server, server *option.DERP
 
 func (d *Service) References() ([]string, []string) {
 	references := common.FilterNotDefault(common.Map(d.meshWith, func(it *option.DERPMeshOptions) string {
-		return it.Detour
+		return it.Detour.Tag
 	}))
 	return append(references, d.verifyClientEndpoint...), nil
 }

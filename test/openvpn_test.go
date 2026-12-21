@@ -831,7 +831,7 @@ func openVPNClientInstanceOptions(clientOptions option.OpenVPNClientEndpointOpti
 						RuleAction: option.RuleAction{
 							Action: C.RuleActionTypeRoute,
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "openvpn-client",
+								Outbound: option.OutboundReference{Tag: "openvpn-client"},
 							},
 						},
 					},

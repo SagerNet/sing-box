@@ -79,7 +79,7 @@ func sstpClientInstanceOptions(client option.SSTPClientEndpointOptions, proxyPor
 			Type: C.RuleTypeDefault,
 			DefaultOptions: option.DefaultRule{
 				RawDefaultRule: option.RawDefaultRule{Inbound: []string{"socks-in"}},
-				RuleAction:     option.RuleAction{Action: C.RuleActionTypeRoute, RouteOptions: option.RouteActionOptions{Outbound: "sstp"}},
+				RuleAction:     option.RuleAction{Action: C.RuleActionTypeRoute, RouteOptions: option.RouteActionOptions{Outbound: option.OutboundReference{Tag: "sstp"}}},
 			},
 		}}}
 	}
@@ -206,7 +206,7 @@ func TestSSTPUserRoutes(t *testing.T) {
 				RuleAction: option.RuleAction{
 					Action: C.RuleActionTypeRoute,
 					RouteOptions: option.RouteActionOptions{
-						Outbound:                     "direct",
+						Outbound:                     option.OutboundReference{Tag: "direct"},
 						RawRouteOptionsActionOptions: option.RawRouteOptionsActionOptions{OverrideAddress: "127.0.0.1"},
 					},
 				},
@@ -362,7 +362,7 @@ func TestSSTPOnDemand(t *testing.T) {
 	client.MTU = 1360
 	startInstance(t, sstpServerInstanceOptions(server))
 	config := sstpClientInstanceOptions(client, 0)
-	config.Route = &option.RouteOptions{Final: "sstp"}
+	config.Route = &option.RouteOptions{Final: option.OutboundReference{Tag: "sstp"}}
 	ctx := pause.WithDefaultManager(include.Context(t.Context()))
 	manager := service.FromContext[pause.Manager](ctx)
 	manager.DevicePause()
