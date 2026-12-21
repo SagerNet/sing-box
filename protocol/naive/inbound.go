@@ -230,7 +230,7 @@ func (n *Inbound) newConnection(ctx context.Context, waitForClose bool, conn net
 		n.router.RouteConnectionEx(ctx, conn, metadata, nil)
 	} else {
 		done := make(chan struct{})
-		wrapper := v2rayhttp.NewHTTP2Wrapper(conn)
+		wrapper := v2rayhttp.NewHTTP2Wrapper(ctx, conn)
 		n.router.RouteConnectionEx(ctx, wrapper, metadata, N.OnceClose(func(it error) {
 			close(done)
 		}))

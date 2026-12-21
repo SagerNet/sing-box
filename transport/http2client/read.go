@@ -193,6 +193,9 @@ func (cc *clientConn) applySetting(setting http2.Setting) error {
 
 func (s *StreamConn) enqueue(data []byte, endStream bool) {
 	s.readEnd = endStream
+	if endStream && s.writeEnd {
+		s.notifyClosed()
+	}
 	if len(data) > 0 && len(s.queue) > 0 {
 		last := s.queue[len(s.queue)-1]
 		n, _ := last.Write(data)
