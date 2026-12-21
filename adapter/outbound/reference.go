@@ -77,11 +77,13 @@ func (m *Manager) resolveReferences() error {
 		if tag == "" {
 			return E.New("empty derived outbound tag for ", reference.Tag)
 		}
-		if _, exists := m.lookup(tag); exists || names[tag] {
-			return E.New("duplicate derived outbound tag: ", tag)
+		if outbound != base {
+			if _, exists := m.lookup(tag); exists || names[tag] {
+				return E.New("duplicate derived outbound tag: ", tag)
+			}
+			derived = append(derived, outbound)
 		}
 		names[tag] = true
-		derived = append(derived, outbound)
 		binding.resolved = tag
 		for _, target := range binding.targets {
 			*target = tag
