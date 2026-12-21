@@ -31,6 +31,7 @@ type StreamConn struct {
 	responded     bool
 	err           error
 	closed        bool
+	onClose       []func()
 
 	readAccess    sync.Mutex
 	readable      chan struct{}
@@ -75,6 +76,24 @@ func (s *StreamConn) finishResponse() {
 	close(s.response)
 }
 
+func (s *StreamConn) NotifyClose(callback func()) {
+	s.conn.access.Lock()
+	if s.err != nil || s.writeEnd && s.readEnd {
+		s.conn.access.Unlock()
+		callback()
+		return
+	}
+	s.onClose = append(s.onClose, callback)
+	s.conn.access.Unlock()
+}
+
+func (s *StreamConn) notifyClosed() {
+	for _, callback := range s.onClose {
+		go callback()
+	}
+	s.onClose = nil
+}
+
 func (s *StreamConn) fail(err error) {
 	if s.err != nil {
 		return
@@ -85,6 +104,7 @@ func (s *StreamConn) fail(err error) {
 	}
 	s.finishWrite(err)
 	close(s.readable)
+	s.notifyClosed()
 }
 
 func (s *StreamConn) reset(err error, code http2.ErrCode) {
@@ -200,6 +220,9 @@ func (s *StreamConn) CloseWrite() error {
 	}
 	s.writeEnd = true
 	cc.queueControl(func(w *frameWriter) error { return w.WriteData(s.id, true, nil) })
+	if s.readEnd {
+		s.notifyClosed()
+	}
 	return nil
 }
 

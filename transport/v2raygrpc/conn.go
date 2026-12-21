@@ -2,6 +2,7 @@ package v2raygrpc
 
 import (
 	"context"
+	"io"
 	"net"
 	"os"
 	"sync"
@@ -60,6 +61,10 @@ func (c *GRPCConn) Write(b []byte) (n int, err error) {
 	return len(b), nil
 }
 
+func (c *GRPCConn) NotifyClose(callback func()) {
+	context.AfterFunc(c.Context(), callback)
+}
+
 func (c *GRPCConn) Close() error {
 	c.closeOnce.Do(func() {
 		if c.cancel != nil {
@@ -101,9 +106,19 @@ var _ N.WriteCloser = (*GRPCClientConn)(nil)
 
 type GRPCClientConn struct {
 	*GRPCConn
-	client grpc.ClientStream
+	client    grpc.ClientStream
+	drainOnce sync.Once
 }
 
 func (c *GRPCClientConn) CloseWrite() error {
 	return c.client.CloseSend()
+}
+
+func (c *GRPCClientConn) NotifyClose(callback func()) {
+	c.GRPCConn.NotifyClose(callback)
+	c.drainOnce.Do(func() {
+		if c.Context().Err() == nil {
+			go io.Copy(io.Discard, c)
+		}
+	})
 }
