@@ -35,55 +35,37 @@ func generatePaddingHeader() string {
 type paddingConn struct {
 	readPadding      int
 	writePadding     int
+	readHeader       [3]byte
+	readHeaderLen    int
 	readRemaining    int
 	paddingRemaining int
 }
 
-func (p *paddingConn) readWithPadding(reader io.Reader, buffer []byte) (n int, err error) {
-	if p.readRemaining > 0 {
-		if len(buffer) > p.readRemaining {
-			buffer = buffer[:p.readRemaining]
+func (p *paddingConn) readWithPadding(reader io.Reader, buffer []byte) (int, error) {
+	for p.readRemaining == 0 {
+		if p.paddingRemaining > 0 {
+			n, err := io.CopyN(rw.Discard, reader, int64(p.paddingRemaining))
+			p.paddingRemaining -= int(n)
+			if err != nil {
+				return 0, err
+			}
 		}
-		n, err = reader.Read(buffer)
+		if p.readPadding == paddingCount {
+			return reader.Read(buffer)
+		}
+		n, err := io.ReadFull(reader, p.readHeader[p.readHeaderLen:])
 		if err != nil {
-			return
+			p.readHeaderLen += n
+			return 0, err
 		}
-		p.readRemaining -= n
-		return
-	}
-	if p.paddingRemaining > 0 {
-		err = rw.SkipN(reader, p.paddingRemaining)
-		if err != nil {
-			return
-		}
-		p.paddingRemaining = 0
-	}
-	if p.readPadding < paddingCount {
-		var paddingHeader []byte
-		if len(buffer) >= 3 {
-			paddingHeader = buffer[:3]
-		} else {
-			paddingHeader = make([]byte, 3)
-		}
-		_, err = io.ReadFull(reader, paddingHeader)
-		if err != nil {
-			return
-		}
-		originalDataSize := int(binary.BigEndian.Uint16(paddingHeader[:2]))
-		paddingSize := int(paddingHeader[2])
-		if len(buffer) > originalDataSize {
-			buffer = buffer[:originalDataSize]
-		}
-		n, err = reader.Read(buffer)
-		if err != nil {
-			return
-		}
+		p.readHeaderLen = 0
 		p.readPadding++
-		p.readRemaining = originalDataSize - n
-		p.paddingRemaining = paddingSize
-		return
+		p.readRemaining = int(binary.BigEndian.Uint16(p.readHeader[:2]))
+		p.paddingRemaining = int(p.readHeader[2])
 	}
-	return reader.Read(buffer)
+	n, err := reader.Read(buffer[:min(len(buffer), p.readRemaining)])
+	p.readRemaining -= n
+	return n, err
 }
 
 func (p *paddingConn) writeWithPadding(writer io.Writer, data []byte) (n int, err error) {
