@@ -1111,39 +1111,54 @@ func collectProbeRound(ctx context.Context, foreignClient *http.Client, selfClie
 }
 
 func runProbe(ctx context.Context, client *http.Client, rawURL string, expectReuse bool) (probeMeasurement, error) {
-	var trace probeTrace
+	var traceMu sync.Mutex
+	var liveTrace probeTrace
 	start := time.Now()
 	req, err := newRequest(httptrace.WithClientTrace(ctx, &httptrace.ClientTrace{
 		ConnectStart: func(string, string) {
-			if trace.connectStart.IsZero() {
-				trace.connectStart = time.Now()
+			traceMu.Lock()
+			if liveTrace.connectStart.IsZero() {
+				liveTrace.connectStart = time.Now()
 			}
+			traceMu.Unlock()
 		},
 		ConnectDone: func(string, string, error) {
-			if trace.connectDone.IsZero() {
-				trace.connectDone = time.Now()
+			traceMu.Lock()
+			if liveTrace.connectDone.IsZero() {
+				liveTrace.connectDone = time.Now()
 			}
+			traceMu.Unlock()
 		},
 		TLSHandshakeStart: func() {
-			if trace.tlsStart.IsZero() {
-				trace.tlsStart = time.Now()
+			traceMu.Lock()
+			if liveTrace.tlsStart.IsZero() {
+				liveTrace.tlsStart = time.Now()
 			}
+			traceMu.Unlock()
 		},
 		TLSHandshakeDone: func(state tls.ConnectionState, _ error) {
-			if trace.tlsDone.IsZero() {
-				trace.tlsDone = time.Now()
-				trace.tlsVersion = state.Version
+			traceMu.Lock()
+			if liveTrace.tlsDone.IsZero() {
+				liveTrace.tlsDone = time.Now()
+				liveTrace.tlsVersion = state.Version
 			}
+			traceMu.Unlock()
 		},
 		GotConn: func(info httptrace.GotConnInfo) {
-			trace.reused = info.Reused
-			trace.gotConn = time.Now()
+			traceMu.Lock()
+			liveTrace.reused = info.Reused
+			liveTrace.gotConn = time.Now()
+			traceMu.Unlock()
 		},
 		WroteRequest: func(httptrace.WroteRequestInfo) {
-			trace.wroteRequest = time.Now()
+			traceMu.Lock()
+			liveTrace.wroteRequest = time.Now()
+			traceMu.Unlock()
 		},
 		GotFirstResponseByte: func() {
-			trace.firstResponseByte = time.Now()
+			traceMu.Lock()
+			liveTrace.firstResponseByte = time.Now()
+			traceMu.Unlock()
 		},
 	}), http.MethodGet, rawURL, nil)
 	if err != nil {
@@ -1165,6 +1180,9 @@ func runProbe(ctx context.Context, client *http.Client, rawURL string, expectReu
 	if err != nil {
 		return probeMeasurement{}, err
 	}
+	traceMu.Lock()
+	trace := liveTrace
+	traceMu.Unlock()
 	if expectReuse && !trace.reused {
 		return probeMeasurement{}, E.New("self probe did not reuse an existing connection")
 	}
