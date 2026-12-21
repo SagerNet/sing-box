@@ -663,8 +663,7 @@
           "type": "string"
         },
         "external_ui_download_detour": {
-          "type": "string",
-          "x-tag-reference": "outbound"
+          "$ref": "#/$defs/OutboundReference"
         },
         "secret": {
           "type": "string"
@@ -709,8 +708,7 @@
           "$ref": "#/$defs/OutboundTLSOptions"
         },
         "detour": {
-          "type": "string",
-          "x-tag-reference": "outbound"
+          "$ref": "#/$defs/OutboundReference"
         },
         "bind_interface": {
           "type": "string"
@@ -1917,8 +1915,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -2077,8 +2074,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -2255,8 +2251,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -2413,8 +2408,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -2543,8 +2537,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -2734,8 +2727,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -2928,8 +2920,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -3050,8 +3041,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -3175,8 +3165,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -3331,8 +3320,7 @@
       "type": "object",
       "properties": {
         "detour": {
-          "type": "string",
-          "x-tag-reference": "outbound"
+          "$ref": "#/$defs/OutboundReference"
         },
         "bind_interface": {
           "type": "string"
@@ -3500,8 +3488,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -4026,8 +4013,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -4378,7 +4364,7 @@
             "users": {
               "type": "array",
               "items": {
-                "$ref": "#/$defs/VPNServerUser"
+                "$ref": "#/$defs/MASQUEServerUser"
               }
             },
             "version": {
@@ -4482,8 +4468,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -4762,8 +4747,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -5425,8 +5409,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -5851,8 +5834,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -5987,6 +5969,56 @@
               "items": {
                 "type": "string"
               }
+            },
+            "derp_dialer": {
+              "$ref": "#/$defs/DialerOptions"
+            },
+            "derp_region": {
+              "type": "integer"
+            },
+            "derp_servers": {
+              "type": "array",
+              "items": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "host": {
+                        "type": "string"
+                      },
+                      "ipv4": {
+                        "type": "string"
+                      },
+                      "ipv6": {
+                        "type": "string"
+                      },
+                      "derp_port": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 65535
+                      },
+                      "stun_port": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 65535
+                      },
+                      "cert_name": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                ]
+              }
+            },
+            "disable_control_derp_servers": {
+              "type": "boolean"
+            },
+            "wireguard_dialer": {
+              "$ref": "#/$defs/DialerOptions"
             },
             "listen_port": {
               "type": "integer",
@@ -6135,8 +6167,7 @@
               "type": "boolean"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -6294,8 +6325,7 @@
           "$ref": "#/$defs/OutboundTLSOptions"
         },
         "detour": {
-          "type": "string",
-          "x-tag-reference": "outbound"
+          "$ref": "#/$defs/OutboundReference"
         },
         "bind_interface": {
           "type": "string"
@@ -6470,8 +6500,7 @@
               "$ref": "#/$defs/OutboundTLSOptions"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -8891,8 +8920,7 @@
               "$ref": "#/$defs/HTTPClientReference"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -9939,8 +9967,7 @@
           "maximum": 65535
         },
         "detour": {
-          "type": "string",
-          "x-tag-reference": "outbound"
+          "$ref": "#/$defs/OutboundReference"
         },
         "bind_interface": {
           "type": "string"
@@ -10343,6 +10370,37 @@
       },
       "additionalProperties": false
     },
+    "MASQUEServerUser": {
+      "type": "object",
+      "properties": {
+        "username": {
+          "type": "string"
+        },
+        "password": {
+          "type": "string"
+        },
+        "address": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/IPPrefix"
+            },
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/IPPrefix"
+              }
+            }
+          ]
+        },
+        "allowed_routes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/IPPrefix"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
     "NTPOptions": {
       "type": "object",
       "properties": {
@@ -10364,8 +10422,7 @@
           "maximum": 65535
         },
         "detour": {
-          "type": "string",
-          "x-tag-reference": "outbound"
+          "$ref": "#/$defs/OutboundReference"
         },
         "bind_interface": {
           "type": "string"
@@ -12565,8 +12622,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -12747,8 +12803,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -12861,8 +12916,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -13050,8 +13104,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -13291,8 +13344,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -13552,8 +13604,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -13753,13 +13804,11 @@
             "outbounds": {
               "type": "array",
               "items": {
-                "type": "string",
-                "x-tag-reference": "outbound"
+                "$ref": "#/$defs/OutboundReference"
               }
             },
             "default": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "interrupt_exist_connections": {
               "type": "boolean"
@@ -13780,8 +13829,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -13983,8 +14031,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -14124,8 +14171,7 @@
                   "const": 4
                 },
                 "detour": {
-                  "type": "string",
-                  "x-tag-reference": "outbound"
+                  "$ref": "#/$defs/OutboundReference"
                 },
                 "bind_interface": {
                   "type": "string"
@@ -14291,8 +14337,7 @@
                   "const": 6
                 },
                 "detour": {
-                  "type": "string",
-                  "x-tag-reference": "outbound"
+                  "$ref": "#/$defs/OutboundReference"
                 },
                 "bind_interface": {
                   "type": "string"
@@ -14454,8 +14499,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -14636,8 +14680,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -14903,8 +14946,7 @@
               "$ref": "#/$defs/HTTPClientReference"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -15017,8 +15059,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -15149,8 +15190,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -15304,8 +15344,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -15519,8 +15558,7 @@
             "outbounds": {
               "type": "array",
               "items": {
-                "type": "string",
-                "x-tag-reference": "outbound"
+                "$ref": "#/$defs/OutboundReference"
               }
             },
             "url": {
@@ -15556,8 +15594,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -15717,8 +15754,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -15965,6 +16001,26 @@
         }
       },
       "additionalProperties": false
+    },
+    "OutboundReference": {
+      "anyOf": [
+        {
+          "type": "string",
+          "x-tag-reference": "outbound"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "tag": {
+              "type": "string",
+              "x-tag-reference": "outbound"
+            }
+          },
+          "required": [
+            "tag"
+          ]
+        }
+      ]
     },
     "OutboundTLSOptions": {
       "type": "object",
@@ -16262,8 +16318,7 @@
           }
         },
         "final": {
-          "type": "string",
-          "x-tag-reference": "outbound"
+          "$ref": "#/$defs/OutboundReference"
         },
         "find_process": {
           "type": "boolean"
@@ -16964,8 +17019,7 @@
               "const": "route"
             },
             "outbound": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "override_address": {
               "type": "string"
@@ -17093,8 +17147,7 @@
               "const": "bypass"
             },
             "outbound": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "override_address": {
               "type": "string"
@@ -17767,8 +17820,7 @@
                           "$ref": "#/$defs/OutboundTLSOptions"
                         },
                         "detour": {
-                          "type": "string",
-                          "x-tag-reference": "outbound"
+                          "$ref": "#/$defs/OutboundReference"
                         },
                         "bind_interface": {
                           "type": "string"
@@ -17952,8 +18004,7 @@
                             "$ref": "#/$defs/OutboundTLSOptions"
                           },
                           "detour": {
-                            "type": "string",
-                            "x-tag-reference": "outbound"
+                            "$ref": "#/$defs/OutboundReference"
                           },
                           "bind_interface": {
                             "type": "string"
@@ -18540,8 +18591,7 @@
               "type": "string"
             },
             "detour": {
-              "type": "string",
-              "x-tag-reference": "outbound"
+              "$ref": "#/$defs/OutboundReference"
             },
             "bind_interface": {
               "type": "string"
@@ -18833,8 +18883,7 @@
           "maximum": 65535
         },
         "detour": {
-          "type": "string",
-          "x-tag-reference": "outbound"
+          "$ref": "#/$defs/OutboundReference"
         },
         "bind_interface": {
           "type": "string"
@@ -19309,6 +19358,9 @@
     "WireGuardPeer": {
       "type": "object",
       "properties": {
+        "tag": {
+          "type": "string"
+        },
         "address": {
           "type": "string"
         },

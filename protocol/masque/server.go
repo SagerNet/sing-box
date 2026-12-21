@@ -89,26 +89,33 @@ func NewServerEndpoint(ctx context.Context, router adapter.Router, logger log.Co
 		quicOptions:    options.HTTP3Options,
 		localAddresses: options.Address,
 	}
-	userAddressPools, err := option.BuildVPNAddressPools(options.Users, options.Address)
+	userAddressPools, err := option.BuildVPNAddressPools(common.Map(options.Users, func(user option.MASQUEServerUser) option.VPNServerUser {
+		return user.VPNServerUser
+	}), options.Address)
+	if err != nil {
+		return nil, err
+	}
+	userAllowedRoutes, err := buildAllowedRoutes(options.Users, options.Address)
 	if err != nil {
 		return nil, err
 	}
 	server, err := masque.NewServer(masque.ServerOptions{
-		Context:          ctx,
-		Logger:           logger,
-		Path:             options.Path,
-		Address:          options.Address,
-		UserAddressPools: userAddressPools,
-		AdvertiseRoutes:  options.AdvertiseRoutes,
-		Resolve:          serverEndpoint.resolve,
-		Handler:          serverEndpoint,
+		Context:           ctx,
+		Logger:            logger,
+		Path:              options.Path,
+		Address:           options.Address,
+		UserAddressPools:  userAddressPools,
+		UserAllowedRoutes: userAllowedRoutes,
+		AdvertiseRoutes:   options.AdvertiseRoutes,
+		Resolve:           serverEndpoint.resolve,
+		Handler:           serverEndpoint,
 	})
 	if err != nil {
 		return nil, err
 	}
 	serverEndpoint.server = server
 	serverEndpoint.httpServer = http.NewServer(http.ServerOptions{
-		Authenticator: auth.NewAuthenticator(common.Map(options.Users, func(user option.VPNServerUser) auth.User {
+		Authenticator: auth.NewAuthenticator(common.Map(options.Users, func(user option.MASQUEServerUser) auth.User {
 			return auth.User{Username: user.Username, Password: user.Password}
 		})),
 		Logger:       logger,
@@ -146,6 +153,41 @@ func NewServerEndpoint(ctx context.Context, router adapter.Router, logger log.Co
 	serverEndpoint.deviceOptions = newDeviceOptions(ctx, logger, serverEndpoint, options.MASQUEEndpointOptions, time.Duration(options.UDPTimeout), options.Address)
 	serverEndpoint.deviceOptions.Route = server.RouteOutbound
 	return serverEndpoint, nil
+}
+
+func buildAllowedRoutes(users []option.MASQUEServerUser, addresses []netip.Prefix) (map[string][]netip.Prefix, error) {
+	allowedRoutes := make(map[string][]netip.Prefix)
+	for userIndex, user := range users {
+		if len(user.AllowedRoutes) == 0 {
+			continue
+		}
+		if user.Username == "" {
+			return nil, E.New("users[", userIndex, "].allowed_routes requires a username")
+		}
+		if previous, loaded := allowedRoutes[user.Username]; loaded {
+			if !slices.Equal(previous, user.AllowedRoutes) {
+				return nil, E.New("users[", userIndex, "].allowed_routes conflicts with another entry for the same username")
+			}
+			continue
+		}
+		for prefixIndex, prefix := range user.AllowedRoutes {
+			if !prefix.IsValid() || prefix != prefix.Masked() {
+				return nil, E.New("users[", userIndex, "].allowed_routes[", prefixIndex, "]: expected a network prefix, got ", prefix)
+			}
+			if slices.ContainsFunc(addresses, func(address netip.Prefix) bool {
+				return address.Bits() <= prefix.Bits() && address.Contains(prefix.Addr())
+			}) {
+				return nil, E.New("users[", userIndex, "].allowed_routes[", prefixIndex, "]: ", prefix, " is inside the server address pools")
+			}
+			for username, routes := range allowedRoutes {
+				if slices.ContainsFunc(routes, prefix.Overlaps) {
+					return nil, E.New("users[", userIndex, "].allowed_routes[", prefixIndex, "]: ", prefix, " overlaps with the allowed routes of user ", username)
+				}
+			}
+		}
+		allowedRoutes[user.Username] = user.AllowedRoutes
+	}
+	return allowedRoutes, nil
 }
 
 func (s *ServerEndpoint) resolve(ctx context.Context, domain string) ([]netip.Addr, error) {
