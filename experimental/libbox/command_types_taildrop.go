@@ -1,12 +1,12 @@
 package libbox
 
 import (
-	"os"
+	"context"
 
 	"github.com/sagernet/sing-box/daemon"
 )
 
-const TaildropChunkSize = daemon.TaildropChunkSize
+const TaildropUnknownSize = daemon.TaildropUnknownSize
 
 type TaildropInbox struct {
 	EndpointTag string
@@ -85,45 +85,7 @@ type TaildropDownloadSession struct {
 }
 
 type TaildropSendHandler interface {
+	ReadChunk(ctx context.Context, fileIndex int32, maxBytes int32) ([]byte, error)
 	OnProgress(fileIndex int32, sentBytes int64)
 	OnFileCompleted(fileIndex int32, sentBytes int64)
-	OnFinish(errorMessage string)
-}
-
-type TaildropSendSession struct {
-	streamSession
-	stream daemon.StartedService_SendTaildropFilesClient
-}
-
-func (s *TaildropSendSession) WriteChunk(data []byte) error {
-	if s.ctx.Err() != nil {
-		return os.ErrClosed
-	}
-	err := s.stream.Send(&daemon.TaildropSendClientMessage{
-		Message: &daemon.TaildropSendClientMessage_Chunk{Chunk: &daemon.TaildropFileChunk{Data: data}},
-	})
-	if err != nil {
-		return s.finishSend()
-	}
-	return nil
-}
-
-func (s *TaildropSendSession) FinishFile() error {
-	if s.ctx.Err() != nil {
-		return os.ErrClosed
-	}
-	err := s.stream.Send(&daemon.TaildropSendClientMessage{
-		Message: &daemon.TaildropSendClientMessage_FileDone{FileDone: &daemon.TaildropFileDone{}},
-	})
-	if err != nil {
-		return s.finishSend()
-	}
-	return nil
-}
-
-// grpc-go reports the RPC status only through RecvMsg; a Send on a stream
-// terminated by the server returns bare io.EOF.
-func (s *TaildropSendSession) finishSend() error {
-	<-s.closeDone
-	return os.ErrClosed
 }
