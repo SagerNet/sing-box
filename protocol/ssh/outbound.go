@@ -4,6 +4,7 @@ import (
 	"bytes"
 	"context"
 	"encoding/base64"
+	"io"
 	"math/rand"
 	"net"
 	"os"
@@ -270,17 +271,45 @@ func (s *Outbound) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 }
 
 func (s *Outbound) DialContext(ctx context.Context, network string, destination M.Socksaddr) (net.Conn, error) {
+	if N.NetworkName(network) != N.NetworkTCP {
+		return nil, E.Extend(N.ErrUnknownNetwork, network)
+	}
 	client, err := s.connect(ctx)
 	if err != nil {
 		return nil, err
 	}
-	conn, err := client.Dial(network, destination.String())
+	payload := struct {
+		Host       string
+		Port       uint32
+		Origin     string
+		OriginPort uint32
+	}{
+		Host:   destination.AddrString(),
+		Port:   uint32(destination.Port),
+		Origin: net.IPv4zero.String(),
+	}
+	channel, requests, err := client.OpenChannel("direct-tcpip", ssh.Marshal(&payload))
 	if err != nil {
 		s.releaseStream(client, false)
 		return nil, err
 	}
+	channelCtx, cancel := context.WithCancel(context.Background())
+	go func() {
+		ssh.DiscardRequests(requests)
+		cancel()
+	}()
+	go io.Copy(io.Discard, channel.Stderr())
 	keepSession := adapter.KeepSessionFromContext(ctx)
-	return &chanConnWrapper{Conn: conn, onClose: func() { s.releaseStream(client, keepSession) }}, nil
+	return &chanConnWrapper{
+		ReadWriter: channel,
+		ctx:        channelCtx,
+		close: sync.OnceValue(func() error {
+			cancel()
+			err := channel.Close()
+			s.releaseStream(client, keepSession)
+			return err
+		}),
+	}, nil
 }
 
 func (s *Outbound) ListenPacket(ctx context.Context, destination M.Socksaddr) (net.PacketConn, error) {
@@ -288,15 +317,25 @@ func (s *Outbound) ListenPacket(ctx context.Context, destination M.Socksaddr) (n
 }
 
 type chanConnWrapper struct {
-	net.Conn
-	closeOnce sync.Once
-	onClose   func()
+	io.ReadWriter
+	ctx   context.Context
+	close func() error
+}
+
+func (c *chanConnWrapper) NotifyClose(callback func()) {
+	context.AfterFunc(c.ctx, callback)
 }
 
 func (c *chanConnWrapper) Close() error {
-	err := c.Conn.Close()
-	c.closeOnce.Do(c.onClose)
-	return err
+	return c.close()
+}
+
+func (c *chanConnWrapper) LocalAddr() net.Addr {
+	return &net.TCPAddr{IP: net.IPv4zero}
+}
+
+func (c *chanConnWrapper) RemoteAddr() net.Addr {
+	return &net.TCPAddr{IP: net.IPv4zero}
 }
 
 func (c *chanConnWrapper) SetDeadline(t time.Time) error {

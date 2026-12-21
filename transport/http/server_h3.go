@@ -6,7 +6,10 @@ import (
 	"context"
 	"errors"
 	"io"
+	"net"
 	"net/http"
+	"sync"
+	"sync/atomic"
 	"time"
 
 	"github.com/sagernet/quic-go"
@@ -76,33 +79,61 @@ func init() {
 			return nil, false
 		}
 		return &datagramStream{
-			Stream:           streamer.HTTPStream(),
-			datagramsEnabled: settingser.Settings().EnableDatagrams,
+			http3DatagramStream: streamer.HTTPStream(),
+			datagramsEnabled:    settingser.Settings().EnableDatagrams,
 		}, true
 	}
 }
 
+type http3DatagramStream interface {
+	DatagramStream
+	StreamID() quic.StreamID
+	CancelRead(quic.StreamErrorCode)
+	SetWriteDeadline(time.Time) error
+}
+
 type datagramStream struct {
-	*http3.Stream
+	http3DatagramStream
 	datagramsEnabled bool
+	onClose          func()
+	writeAccess      sync.Mutex
+	closed           atomic.Bool
+}
+
+func (s *datagramStream) Write(p []byte) (int, error) {
+	s.writeAccess.Lock()
+	defer s.writeAccess.Unlock()
+	if s.closed.Load() {
+		return 0, net.ErrClosed
+	}
+	return s.http3DatagramStream.Write(p)
 }
 
 func (s *datagramStream) SendDatagram(payload []byte) error {
 	if !s.datagramsEnabled {
 		return ErrDatagramUnsupported
 	}
-	err := s.Stream.SendDatagram(payload)
+	err := s.http3DatagramStream.SendDatagram(payload)
 	if err == nil {
 		return nil
 	}
 	if tooLarge, ok := errors.AsType[*quic.DatagramTooLargeError](err); ok {
-		return &DatagramTooLargeError{MaxPayloadSize: int(tooLarge.MaxDatagramPayloadSize) - VarintLen(uint64(s.Stream.StreamID()/4))}
+		return &DatagramTooLargeError{MaxPayloadSize: int(tooLarge.MaxDatagramPayloadSize) - VarintLen(uint64(s.StreamID()/4))}
 	}
 	return err
 }
 
 func (s *datagramStream) Close() error {
-	s.Stream.SetWriteDeadline(time.Now())
-	s.Stream.CancelRead(0)
-	return s.Stream.Close()
+	if s.closed.Swap(true) {
+		return nil
+	}
+	s.SetWriteDeadline(time.Now())
+	s.CancelRead(0)
+	s.writeAccess.Lock()
+	err := s.http3DatagramStream.Close()
+	s.writeAccess.Unlock()
+	if s.onClose != nil {
+		s.onClose()
+	}
+	return err
 }

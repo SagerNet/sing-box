@@ -179,21 +179,21 @@ func (m *ConnectionManager) NewConnection(ctx context.Context, this N.Dialer, co
 		}
 		remoteConn = spoofConn
 	}
-	var done atomic.Bool
-	if closed, _ := m.kickWriteHandshake(ctx, remoteConn, conn, false, true, &done, onClose); closed {
+	if closed, _ := m.kickWriteHandshake(ctx, remoteConn, conn, false, true, onClose); closed {
 		return
 	}
 	waitPayload := !sniff.Skip(&metadata) && !E.IsTimeout(metadata.SniffError)
-	closed, sourceEOF := m.kickWriteHandshake(ctx, conn, remoteConn, waitPayload, false, &done, onClose)
+	closed, sourceEOF := m.kickWriteHandshake(ctx, conn, remoteConn, waitPayload, false, onClose)
 	if closed {
 		return
 	}
+	relay := bufio.NewConnRelay(conn, remoteConn, onClose)
 	if sourceEOF {
-		go m.finishConnectionCopy(ctx, conn, remoteConn, nil, false, &done, onClose)
+		go m.finishConnectionCopy(ctx, nil, false, relay)
 	} else {
-		go m.connectionCopy(ctx, conn, remoteConn, false, &done, onClose)
+		go m.connectionCopy(ctx, conn, remoteConn, false, relay)
 	}
-	go m.connectionCopy(ctx, remoteConn, conn, true, &done, onClose)
+	go m.connectionCopy(ctx, remoteConn, conn, true, relay)
 }
 
 func (m *ConnectionManager) NewPacketConnection(ctx context.Context, this N.Dialer, conn N.PacketConn, metadata adapter.InboundContext, onClose N.CloseHandlerFunc) {
@@ -329,32 +329,13 @@ func (m *ConnectionManager) deleteURLTestHistory(chain []adapter.Outbound, err e
 	}
 }
 
-func (m *ConnectionManager) connectionCopy(ctx context.Context, source net.Conn, destination net.Conn, direction bool, done *atomic.Bool, onClose N.CloseHandlerFunc) {
-	_, err := bufio.CopyWithIncreateBuffer(destination, source, bufio.DefaultIncreaseBufferAfter, bufio.DefaultBatchSize)
-	m.finishConnectionCopy(ctx, source, destination, err, direction, done, onClose)
+func (m *ConnectionManager) connectionCopy(ctx context.Context, source net.Conn, destination net.Conn, direction bool, relay *bufio.ConnRelay) {
+	_, err := bufio.Copy(destination, source)
+	m.finishConnectionCopy(ctx, err, direction, relay)
 }
 
-func (m *ConnectionManager) finishConnectionCopy(ctx context.Context, source net.Conn, destination net.Conn, err error, direction bool, done *atomic.Bool, onClose N.CloseHandlerFunc) {
-	if err != nil {
-		common.Close(source, destination)
-	} else {
-		destinationWriter, _ := N.UnwrapCountWriter(destination, nil)
-		duplexDst, isDuplex := N.UnwrapWriter(destinationWriter).(N.WriteCloser)
-		if isDuplex {
-			err = duplexDst.CloseWrite()
-			if err != nil {
-				common.Close(source, destination)
-			}
-		} else {
-			destination.Close()
-		}
-	}
-	if done.Swap(true) {
-		if onClose != nil {
-			onClose(err)
-		}
-		common.Close(source, destination)
-	}
+func (m *ConnectionManager) finishConnectionCopy(ctx context.Context, err error, direction bool, relay *bufio.ConnRelay) {
+	err = relay.Finish(direction, err)
 	if !direction {
 		if err == nil {
 			m.logger.DebugContext(ctx, "connection upload finished")
@@ -374,7 +355,7 @@ func (m *ConnectionManager) finishConnectionCopy(ctx context.Context, source net
 	}
 }
 
-func (m *ConnectionManager) kickWriteHandshake(ctx context.Context, source net.Conn, destination net.Conn, waitPayload bool, direction bool, done *atomic.Bool, onClose N.CloseHandlerFunc) (bool, bool) {
+func (m *ConnectionManager) kickWriteHandshake(ctx context.Context, source net.Conn, destination net.Conn, waitPayload bool, direction bool, onClose N.CloseHandlerFunc) (bool, bool) {
 	if !N.NeedHandshakeForWrite(destination) {
 		return false, false
 	}
@@ -429,12 +410,10 @@ func (m *ConnectionManager) kickWriteHandshake(ctx context.Context, source net.C
 			return false, sourceEOF
 		}
 	}
-	if !done.Swap(true) {
-		if onClose != nil {
-			onClose(err)
-		}
-	}
 	common.Close(source, destination)
+	if onClose != nil {
+		onClose(err)
+	}
 	if !direction {
 		m.logger.ErrorContext(ctx, "connection upload handshake: ", err)
 	} else {
@@ -511,6 +490,7 @@ type trackedConn struct {
 	socketOwner
 	manager *ConnectionManager
 	element *list.Element[io.Closer]
+	onClose []func()
 }
 
 func (c *trackedConn) SyscallConn() (syscall.RawConn, error) {
@@ -529,8 +509,16 @@ func (c *trackedConn) Detach() {
 
 func (c *trackedConn) Close() error {
 	c.manager.access.Lock()
-	c.manager.connections.Remove(c.element)
+	if c.element != nil {
+		c.manager.connections.Remove(c.element)
+		c.element = nil
+	}
+	handlers := c.onClose
+	c.onClose = nil
 	c.manager.access.Unlock()
+	for _, handler := range handlers {
+		handler()
+	}
 	if c.socketOwner.close() {
 		return nil
 	}
