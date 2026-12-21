@@ -132,10 +132,14 @@ func promptVPNBrowserCookies(prompter *authPrompter, loginURL string, request *d
 	writeAuthLine("")
 	writeAuthLine(" 1. Open this URL in any browser:")
 	writeAuthLine("      " + loginURL)
-	writeAuthLine(" 2. Sign in until the browser lands on:")
-	writeAuthLine("      " + request.FinalURL)
-	writeAuthLine(" 3. Open the developer tools (F12) > Application > Cookies, and read the")
-	writeAuthLine("    value of the cookie listed below for that page.")
+	if request.FinalURL != "" {
+		writeAuthLine(" 2. Sign in and wait for the browser to reach:")
+		writeAuthLine("      " + request.FinalURL)
+	} else {
+		writeAuthLine(" 2. Sign in to the VPN gateway.")
+	}
+	writeAuthLine(" 3. Open Developer Tools (F12) > Application > Cookies and enter")
+	writeAuthLine("    each requested cookie value for that site.")
 	writeAuthLine("")
 	var cookies []*daemon.VPNBrowserCookie
 	for index, name := range request.Names {
