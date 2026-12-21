@@ -98,7 +98,7 @@ func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextL
 		listenPort:     options.ListenPort,
 		workers:        options.Workers,
 	}
-	if options.Detour != "" && options.ListenPort != 0 {
+	if options.Detour.Tag != "" && options.ListenPort != 0 {
 		return nil, E.New("`listen_port` is conflict with `detour`")
 	}
 	outboundDialer, err := dialer.NewWithOptions(dialer.Options{
@@ -113,7 +113,7 @@ func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextL
 		return nil, err
 	}
 	ep.outboundDialer = outboundDialer
-	if options.Detour == "" {
+	if options.Detour.Tag == "" {
 		ep.udpDialer, err = dialer.NewDefault(ctx, options.DialerOptions)
 		if err != nil {
 			return nil, err

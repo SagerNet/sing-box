@@ -54,7 +54,7 @@ func newEnvironment(ctx context.Context, logger logger.ContextLogger, outboundDi
 	udpDialer := directDialer
 	var udpDetour N.Dialer
 	if wireGuardOptions != nil {
-		if wireGuardOptions.Detour == "" {
+		if wireGuardOptions.Detour.Tag == "" {
 			udpDialer, err = dialer.NewDefault(ctx, *wireGuardOptions)
 		} else {
 			udpDetour, err = dialer.NewWithOptions(dialer.Options{

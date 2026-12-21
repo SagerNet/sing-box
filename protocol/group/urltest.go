@@ -52,28 +52,21 @@ type URLTest struct {
 }
 
 func NewURLTest(ctx context.Context, router adapter.Router, logger log.ContextLogger, tag string, options option.URLTestOutboundOptions) (adapter.Outbound, error) {
+	tags, err := bindMembers(ctx, options.Outbounds)
+	if err != nil {
+		return nil, err
+	}
 	outbound := &URLTest{
-		Adapter:                      outbound.NewAdapter(C.TypeURLTest, tag, []string{N.NetworkTCP, N.NetworkUDP}, options.Outbounds),
+		Adapter:                      outbound.NewAdapter(C.TypeURLTest, tag, []string{N.NetworkTCP, N.NetworkUDP}, tags),
 		ctx:                          ctx,
 		outbound:                     service.FromContext[adapter.OutboundManager](ctx),
 		logger:                       logger,
-		tags:                         options.Outbounds,
+		tags:                         tags,
 		link:                         options.URL,
 		interval:                     time.Duration(options.Interval),
 		tolerance:                    options.Tolerance,
 		idleTimeout:                  time.Duration(options.IdleTimeout),
 		interruptExternalConnections: options.InterruptExistConnections,
-	}
-	if len(outbound.tags) == 0 {
-		return nil, E.New("missing tags")
-	}
-	tagSet := make(map[string]struct{}, len(outbound.tags))
-	for _, tag := range outbound.tags {
-		_, loaded := tagSet[tag]
-		if loaded {
-			return nil, E.New("duplicate tag: ", tag)
-		}
-		tagSet[tag] = struct{}{}
 	}
 	return outbound, nil
 }

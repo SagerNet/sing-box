@@ -54,6 +54,12 @@ func NewService(ctx context.Context, logger log.ContextLogger, tag string, optio
 		s.tlsConfig = tlsConfig
 	}
 	if options.Dashboard != nil && options.Dashboard.Enabled {
+		if client := options.Dashboard.HTTPClient; client != nil {
+			err := adapter.BindOutboundReference(ctx, client.Detour, nil)
+			if err != nil {
+				return nil, err
+			}
+		}
 		s.dashboard = newDashboard(ctx, logger, *options.Dashboard)
 	}
 	return s, nil

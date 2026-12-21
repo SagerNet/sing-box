@@ -60,7 +60,7 @@ func TestHTTPSelf(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "http-out",
+								Outbound: option.OutboundReference{Tag: "http-out"},
 							},
 						},
 					},

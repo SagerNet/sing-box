@@ -231,6 +231,21 @@ func New(options Options) (*Box, error) {
 		return nil, E.Cause(err, "initialize network manager")
 	}
 	service.MustRegister[adapter.NetworkManager](ctx, networkManager)
+	for _, detour := range []option.OutboundReference{
+		common.PtrValueOrDefault(routeOptions.GeoIP).DownloadDetour,
+		common.PtrValueOrDefault(routeOptions.Geosite).DownloadDetour,
+	} {
+		err = outboundManager.BindReference(detour, nil)
+		if err != nil {
+			return nil, err
+		}
+	}
+	for _, client := range options.HTTPClients {
+		err = outboundManager.BindReference(client.Detour, nil)
+		if err != nil {
+			return nil, E.Cause(err, "http_client[", client.Tag, "]")
+		}
+	}
 	// Must register after ConnectionManager: the Apple HTTP engine's proxy bridge reads it from the context when Manager.Start resolves the default client.
 	httpClientManager := httpclient.NewManager(ctx, logFactory.NewLogger("httpclient"), options.HTTPClients, routeOptions.DefaultHTTPClient)
 	service.MustRegister[adapter.HTTPClientManager](ctx, httpClientManager)

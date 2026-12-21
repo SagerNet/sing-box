@@ -113,7 +113,7 @@ func testShadowsocksMux(t *testing.T, options option.OutboundMultiplexOptions) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "ss-out",
+								Outbound: option.OutboundReference{Tag: "ss-out"},
 							},
 						},
 					},
@@ -186,7 +186,7 @@ func testVMessMux(t *testing.T, options option.OutboundMultiplexOptions) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "vmess-out",
+								Outbound: option.OutboundReference{Tag: "vmess-out"},
 							},
 						},
 					},

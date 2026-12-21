@@ -20,7 +20,7 @@ func NewRule(ctx context.Context, logger log.ContextLogger, options option.Rule,
 		}
 		switch options.DefaultOptions.Action {
 		case "", C.RuleActionTypeRoute:
-			if options.DefaultOptions.RouteOptions.Outbound == "" && checkOutbound {
+			if options.DefaultOptions.RouteOptions.Outbound.Tag == "" && checkOutbound {
 				return nil, E.New("missing outbound field")
 			}
 		}
@@ -31,7 +31,7 @@ func NewRule(ctx context.Context, logger log.ContextLogger, options option.Rule,
 		}
 		switch options.LogicalOptions.Action {
 		case "", C.RuleActionTypeRoute:
-			if options.LogicalOptions.RouteOptions.Outbound == "" && checkOutbound {
+			if options.LogicalOptions.RouteOptions.Outbound.Tag == "" && checkOutbound {
 				return nil, E.New("missing outbound field")
 			}
 		}
@@ -53,7 +53,7 @@ type RuleItem interface {
 }
 
 func NewDefaultRule(ctx context.Context, logger log.ContextLogger, options option.DefaultRule) (*DefaultRule, error) {
-	action, err := NewRuleAction(logger, options.RuleAction)
+	action, err := NewRuleAction(ctx, logger, options.RuleAction)
 	if err != nil {
 		return nil, E.Cause(err, "action")
 	}
@@ -321,7 +321,7 @@ type LogicalRule struct {
 }
 
 func NewLogicalRule(ctx context.Context, logger log.ContextLogger, options option.LogicalRule) (*LogicalRule, error) {
-	action, err := NewRuleAction(logger, options.RuleAction)
+	action, err := NewRuleAction(ctx, logger, options.RuleAction)
 	if err != nil {
 		return nil, E.Cause(err, "action")
 	}

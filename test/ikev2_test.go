@@ -491,7 +491,7 @@ func ikev2InstanceOptions(endpointType string, endpointOptions any, proxyPort ui
 						RuleAction: option.RuleAction{
 							Action: C.RuleActionTypeRoute,
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "ikev2",
+								Outbound: option.OutboundReference{Tag: "ikev2"},
 							},
 						},
 					},
@@ -505,7 +505,7 @@ func ikev2InstanceOptions(endpointType string, endpointOptions any, proxyPort ui
 						RuleAction: option.RuleAction{
 							Action: C.RuleActionTypeRoute,
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "direct",
+								Outbound: option.OutboundReference{Tag: "direct"},
 							},
 						},
 					},

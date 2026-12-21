@@ -95,7 +95,7 @@ func TestECH(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "trojan-out",
+								Outbound: option.OutboundReference{Tag: "trojan-out"},
 							},
 						},
 					},
@@ -185,7 +185,7 @@ func TestECHQUIC(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "tuic-out",
+								Outbound: option.OutboundReference{Tag: "tuic-out"},
 							},
 						},
 					},
@@ -275,7 +275,7 @@ func TestECHHysteria2(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "hy2-out",
+								Outbound: option.OutboundReference{Tag: "hy2-out"},
 							},
 						},
 					},

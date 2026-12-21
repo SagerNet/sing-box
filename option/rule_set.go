@@ -183,7 +183,7 @@ type RemoteRuleSet struct {
 	HTTPClient     *HTTPClientOptions `json:"http_client,omitempty"`
 	UpdateInterval badoption.Duration `json:"update_interval,omitempty"`
 	// Deprecated: use http_client instead
-	DownloadDetour string `json:"download_detour,omitempty" reference:"outbound" schema:"omit"`
+	DownloadDetour OutboundReference `json:"download_detour,omitzero" schema:"omit"`
 }
 
 type _HeadlessRule struct {

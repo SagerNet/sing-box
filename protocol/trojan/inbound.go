@@ -62,8 +62,8 @@ func NewInbound(ctx context.Context, router adapter.Router, logger log.ContextLo
 			return nil, err
 		}
 		inbound.tlsConfig = tlsConfig
-		if options.TLS.Reality != nil && options.TLS.Reality.Enabled && options.TLS.Reality.Handshake.Detour != "" {
-			inbound.references = []string{options.TLS.Reality.Handshake.Detour}
+		if options.TLS.Reality != nil && options.TLS.Reality.Enabled && options.TLS.Reality.Handshake.Detour.Tag != "" {
+			inbound.references = []string{options.TLS.Reality.Handshake.Detour.Tag}
 		}
 	}
 	var fallbackHandler N.TCPConnectionHandlerEx

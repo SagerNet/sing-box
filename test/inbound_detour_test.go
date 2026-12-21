@@ -66,7 +66,7 @@ func TestChainedInbound(t *testing.T) {
 					Method:   method,
 					Password: password,
 					DialerOptions: option.DialerOptions{
-						Detour: "detour-out",
+						Detour: option.OutboundReference{Tag: "detour-out"},
 					},
 				},
 			},
@@ -95,7 +95,7 @@ func TestChainedInbound(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "ss-out",
+								Outbound: option.OutboundReference{Tag: "ss-out"},
 							},
 						},
 					},
