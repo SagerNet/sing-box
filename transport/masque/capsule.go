@@ -110,6 +110,26 @@ func parseRoutes(payload []byte) ([]AddressRange, error) {
 	return routes, nil
 }
 
+func intersectRoutes(routes []AddressRange, allowedRoutes []AddressRange) []AddressRange {
+	var intersection []AddressRange
+	for _, route := range routes {
+		for _, allowedRoute := range allowedRoutes {
+			start := route.Start
+			if start.Less(allowedRoute.Start) {
+				start = allowedRoute.Start
+			}
+			end := route.End
+			if allowedRoute.End.Less(end) {
+				end = allowedRoute.End
+			}
+			if start.Compare(end) <= 0 {
+				intersection = append(intersection, AddressRange{Start: start, End: end, Protocol: route.Protocol})
+			}
+		}
+	}
+	return intersection
+}
+
 func appendAddress(payload []byte, address netip.Addr) []byte {
 	if address.Is4() {
 		payload = append(payload, 4)

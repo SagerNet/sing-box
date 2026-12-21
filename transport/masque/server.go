@@ -28,14 +28,15 @@ type ServerHandler interface {
 }
 
 type ServerOptions struct {
-	Context          context.Context
-	Logger           logger.ContextLogger
-	Path             string
-	Address          []netip.Prefix
-	UserAddressPools map[string][]netip.Prefix
-	AdvertiseRoutes  []netip.Prefix
-	Resolve          func(ctx context.Context, domain string) ([]netip.Addr, error)
-	Handler          ServerHandler
+	Context           context.Context
+	Logger            logger.ContextLogger
+	Path              string
+	Address           []netip.Prefix
+	UserAddressPools  map[string][]netip.Prefix
+	UserAllowedRoutes map[string][]netip.Prefix
+	AdvertiseRoutes   []netip.Prefix
+	Resolve           func(ctx context.Context, domain string) ([]netip.Addr, error)
+	Handler           ServerHandler
 }
 
 type Server struct {
@@ -43,9 +44,9 @@ type Server struct {
 	logger          logger.ContextLogger
 	template        *Template
 	pools           []*addressPool
-	reserved        *netipx.IPSet
 	inet4Address    netip.Addr
 	inet6Address    netip.Addr
+	allowedRoutes   map[string][]AddressRange
 	advertiseRoutes *netipx.IPSet
 	resolve         func(ctx context.Context, domain string) ([]netip.Addr, error)
 	handler         ServerHandler
@@ -74,20 +75,21 @@ func NewServer(options ServerOptions) (*Server, error) {
 		return nil, E.New("missing address")
 	}
 	server := &Server{
-		ctx:       options.Context,
-		logger:    options.Logger,
-		template:  template,
-		resolve:   options.Resolve,
-		handler:   options.Handler,
-		addresses: make(map[netip.Addr]*serverSession),
+		ctx:           options.Context,
+		logger:        options.Logger,
+		template:      template,
+		allowedRoutes: make(map[string][]AddressRange),
+		resolve:       options.Resolve,
+		handler:       options.Handler,
+		addresses:     make(map[netip.Addr]*serverSession),
 	}
-	var reserved netipx.IPSetBuilder
+	var reservedBuilder netipx.IPSetBuilder
 	for _, prefixes := range options.UserAddressPools {
 		for _, prefix := range prefixes {
-			reserved.AddPrefix(prefix)
+			reservedBuilder.AddPrefix(prefix)
 		}
 	}
-	server.reserved, err = reserved.IPSet()
+	reserved, err := reservedBuilder.IPSet()
 	if err != nil {
 		return nil, E.Cause(err, "build user address pools")
 	}
@@ -105,11 +107,27 @@ func NewServer(options ServerOptions) (*Server, error) {
 			}
 			server.inet6Address = address.Addr()
 		}
-		pool, poolErr := newAddressPool(address, options.UserAddressPools, server.reserved)
+		pool, poolErr := newAddressPool(address, options.UserAddressPools, reserved)
 		if poolErr != nil {
 			return nil, poolErr
 		}
 		server.pools = append(server.pools, pool)
+	}
+	for username, prefixes := range options.UserAllowedRoutes {
+		var allowedBuilder netipx.IPSetBuilder
+		for _, prefix := range prefixes {
+			allowedBuilder.AddPrefix(prefix)
+		}
+		for _, address := range options.Address {
+			allowedBuilder.RemovePrefix(address.Masked())
+		}
+		allowedSet, allowedErr := allowedBuilder.IPSet()
+		if allowedErr != nil {
+			return nil, E.Cause(allowedErr, "build allowed routes for user ", username)
+		}
+		server.allowedRoutes[username] = common.Map(allowedSet.Ranges(), func(it netipx.IPRange) AddressRange {
+			return AddressRange{Start: it.From(), End: it.To()}
+		})
 	}
 	if len(options.AdvertiseRoutes) == 0 {
 		builder.AddPrefix(netip.PrefixFrom(netip.IPv4Unspecified(), 0))
@@ -266,9 +284,6 @@ func (s *Server) lookup(destination netip.Addr, protocol uint8) *serverSession {
 	if loaded {
 		return current
 	}
-	if destination == s.inet4Address || destination == s.inet6Address || s.reserved.Contains(destination) {
-		return nil
-	}
 	for _, advertisement := range slices.Backward(s.advertisements) {
 		if RoutesContain(advertisement.peerRoutes, destination, protocol) {
 			return advertisement
@@ -301,10 +316,7 @@ func (s *Server) Contains(address netip.Addr) bool {
 	s.access.RLock()
 	defer s.access.RUnlock()
 	_, loaded := s.addresses[address]
-	if loaded || s.reserved.Contains(address) {
-		return loaded
-	}
-	return slices.ContainsFunc(s.advertisements, func(it *serverSession) bool {
+	return loaded || slices.ContainsFunc(s.advertisements, func(it *serverSession) bool {
 		return rangesContain(it.peerRoutes, address)
 	})
 }
@@ -315,9 +327,6 @@ func (s *Server) AuthenticatedUsername(sourceAddress netip.Addr) string {
 	current, loaded := s.addresses[sourceAddress]
 	if loaded {
 		return current.user
-	}
-	if s.reserved.Contains(sourceAddress) {
-		return ""
 	}
 	for _, advertisement := range slices.Backward(s.advertisements) {
 		if rangesContain(advertisement.peerRoutes, sourceAddress) {
@@ -426,16 +435,20 @@ func (s *serverSession) handleAddressRequest(addresses []AssignedAddress) error 
 }
 
 func (s *serverSession) handleRouteAdvertisement(routes []AddressRange) error {
+	acceptedRoutes := intersectRoutes(routes, s.server.allowedRoutes[s.user])
 	s.server.access.Lock()
-	s.peerRoutes = routes
+	s.peerRoutes = acceptedRoutes
 	s.server.advertisements = slices.DeleteFunc(s.server.advertisements, func(it *serverSession) bool {
 		return it == s
 	})
-	if len(routes) > 0 {
+	if len(acceptedRoutes) > 0 {
 		s.server.advertisements = append(s.server.advertisements, s)
 	}
 	s.server.access.Unlock()
-	s.server.logger.InfoContext(s.ctx, "peer advertised ", len(routes), " routes")
+	if !slices.Equal(acceptedRoutes, routes) {
+		s.server.logger.WarnContext(s.ctx, "ignored advertised routes outside of the allowed routes of the user")
+	}
+	s.server.logger.InfoContext(s.ctx, "accepted ", len(acceptedRoutes), " advertised routes")
 	return nil
 }
 
@@ -450,7 +463,7 @@ func (s *serverSession) handlePacket(buffer *buf.Buffer) {
 	s.server.access.RUnlock()
 	errorType := tun.ICMPErrorNoRoute
 	switch {
-	case !slices.Contains(s.addresses, source) && (s.server.reserved.Contains(source) || !rangesContain(peerRoutes, source)):
+	case !slices.Contains(s.addresses, source) && !rangesContain(peerRoutes, source):
 		errorType = tun.ICMPErrorSourcePolicy
 	case destination.IsLinkLocalUnicast() || destination.IsLinkLocalMulticast() || destination.IsInterfaceLocalMulticast():
 		buffer.Release()

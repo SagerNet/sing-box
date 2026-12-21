@@ -75,10 +75,15 @@ func (o MASQUEClientEndpointOptions) DescribeSchema(builder schema.Builder) (*sc
 	return node, nil
 }
 
+type MASQUEServerUser struct {
+	VPNServerUser
+	AllowedRoutes []netip.Prefix `json:"allowed_routes,omitempty"`
+}
+
 type _MASQUEServerEndpointOptions struct {
 	ListenOptions
 	MASQUEEndpointOptions
-	Users   []VPNServerUser         `json:"users,omitempty"`
+	Users   []MASQUEServerUser      `json:"users,omitempty"`
 	Version badoption.Listable[int] `json:"version,omitempty" enum:"1,2,3"`
 	InboundTLSOptionsContainer
 	Path            string                           `json:"path,omitempty"`
