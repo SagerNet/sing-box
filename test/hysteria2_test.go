@@ -125,7 +125,7 @@ func testHysteria2Self(t *testing.T, salamanderPassword string, portHop bool) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "hy2-out",
+								Outbound: option.OutboundReference{Tag: "hy2-out"},
 							},
 						},
 					},

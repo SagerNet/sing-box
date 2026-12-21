@@ -89,7 +89,7 @@ func TestKTLS(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "trojan-out",
+								Outbound: option.OutboundReference{Tag: "trojan-out"},
 							},
 						},
 					},
@@ -185,7 +185,7 @@ func TestKTLSECH(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "trojan-out",
+								Outbound: option.OutboundReference{Tag: "trojan-out"},
 							},
 						},
 					},
@@ -283,7 +283,7 @@ func TestKTLSReality(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "ss-out",
+								Outbound: option.OutboundReference{Tag: "ss-out"},
 							},
 						},
 					},

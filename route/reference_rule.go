@@ -142,11 +142,11 @@ func collectRuleReferences(rules []option.Rule, mode string, outbounds *[]string
 		var final bool
 		switch action.Action {
 		case C.RuleActionTypeRoute:
-			*outbounds = append(*outbounds, action.RouteOptions.Outbound)
+			*outbounds = append(*outbounds, action.RouteOptions.Outbound.Tag)
 			final = true
 		case C.RuleActionTypeBypass:
-			if action.BypassOptions.Outbound != "" {
-				*outbounds = append(*outbounds, action.BypassOptions.Outbound)
+			if action.BypassOptions.Outbound.Tag != "" {
+				*outbounds = append(*outbounds, action.BypassOptions.Outbound.Tag)
 				final = true
 			}
 		case C.RuleActionTypeReject, C.RuleActionTypeHijackDNS:

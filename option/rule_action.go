@@ -160,7 +160,7 @@ func (r *DNSRuleAction) UnmarshalJSONContext(ctx context.Context, data []byte) e
 }
 
 type _RouteActionOptions struct {
-	Outbound string `json:"outbound,omitempty" reference:"outbound"`
+	Outbound OutboundReference `json:"outbound,omitzero"`
 	RawRouteOptionsActionOptions
 }
 

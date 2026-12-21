@@ -109,7 +109,7 @@ func testShadowTLS(t *testing.T, version int, password string, utlsEanbled bool,
 					Method:   method,
 					Password: ssPassword,
 					DialerOptions: option.DialerOptions{
-						Detour: "detour",
+						Detour: option.OutboundReference{Tag: "detour"},
 					},
 				},
 			},
@@ -151,7 +151,7 @@ func testShadowTLS(t *testing.T, version int, password string, utlsEanbled bool,
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "direct",
+								Outbound: option.OutboundReference{Tag: "direct"},
 							},
 						},
 					},
@@ -395,7 +395,7 @@ func TestShadowTLSInbound(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "out",
+								Outbound: option.OutboundReference{Tag: "out"},
 							},
 						},
 					},
@@ -447,7 +447,7 @@ func TestShadowTLSOutbound(t *testing.T) {
 					Method:   method,
 					Password: password,
 					DialerOptions: option.DialerOptions{
-						Detour: "detour",
+						Detour: option.OutboundReference{Tag: "detour"},
 					},
 				},
 			},
@@ -486,7 +486,7 @@ func TestShadowTLSOutbound(t *testing.T) {
 							Action: C.RuleActionTypeRoute,
 
 							RouteOptions: option.RouteActionOptions{
-								Outbound: "direct",
+								Outbound: option.OutboundReference{Tag: "direct"},
 							},
 						},
 					},

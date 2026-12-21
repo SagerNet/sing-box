@@ -415,7 +415,7 @@ func TestHTTPForwardUserIsolation(t *testing.T) {
 						},
 						RuleAction: option.RuleAction{
 							Action:       C.RuleActionTypeRoute,
-							RouteOptions: option.RouteActionOptions{Outbound: "block"},
+							RouteOptions: option.RouteActionOptions{Outbound: option.OutboundReference{Tag: "block"}},
 						},
 					},
 				},
