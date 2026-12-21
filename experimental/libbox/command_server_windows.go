@@ -21,7 +21,7 @@ import (
 	E "github.com/sagernet/sing/common/exceptions"
 	"github.com/sagernet/sing/common/rw"
 	"github.com/sagernet/sing/service"
-	"github.com/sagernet/tailscale/atomicfile"
+	"github.com/sagernet/sing/service/filemanager"
 
 	"github.com/tailscale/go-winio"
 	"golang.org/x/sys/windows"
@@ -259,7 +259,7 @@ func (h *windowsCommandHandler) saveOwner() error {
 	if err != nil {
 		return err
 	}
-	return atomicfile.WriteFile(filepath.Join(h.root, windowsOwnerFileName), content, 0o600)
+	return filemanager.WriteFileAtomic(context.Background(), filepath.Join(h.root, windowsOwnerFileName), content, 0o600)
 }
 
 func (h *windowsCommandHandler) prepareOwnerLocked(connection *windowsPeerConnection) error {
@@ -363,7 +363,7 @@ func migrateWindowsLegacyFiles(legacyWorking string, directory string) error {
 	legacyStartOptions := filepath.Join(legacyWorking, windowsStartOptionsName)
 	content, err := os.ReadFile(legacyStartOptions)
 	if err == nil {
-		err = atomicfile.WriteFile(filepath.Join(directory, windowsServiceStateName), content, 0o600)
+		err = filemanager.WriteFileAtomic(context.Background(), filepath.Join(directory, windowsServiceStateName), content, 0o600)
 		if err != nil {
 			return err
 		}
@@ -496,7 +496,7 @@ func (h *windowsCommandHandler) saveState() error {
 	if err != nil {
 		return err
 	}
-	return atomicfile.WriteFile(filepath.Join(sBasePath, windowsServiceStateName), content, 0o600)
+	return filemanager.WriteFileAtomic(context.Background(), filepath.Join(sBasePath, windowsServiceStateName), content, 0o600)
 }
 
 func (h *windowsCommandHandler) StartOrReloadService(ctx context.Context, request *wrapperspb.StringValue) (*emptypb.Empty, error) {
@@ -505,7 +505,7 @@ func (h *windowsCommandHandler) StartOrReloadService(ctx context.Context, reques
 	if h.closed {
 		return nil, os.ErrClosed
 	}
-	err := atomicfile.WriteFile(configSnapshotPath(), []byte(request.Value), 0o600)
+	err := filemanager.WriteFileAtomic(context.Background(), configSnapshotPath(), []byte(request.Value), 0o600)
 	if err != nil {
 		return nil, E.Cause(err, "save service configuration")
 	}

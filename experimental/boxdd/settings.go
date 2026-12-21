@@ -1,13 +1,14 @@
 package main
 
 import (
+	"context"
 	"os"
 	"path/filepath"
 	"sync"
 
 	"github.com/sagernet/sing-box/experimental/locale"
 	"github.com/sagernet/sing/common/json"
-	"github.com/sagernet/tailscale/atomicfile"
+	"github.com/sagernet/sing/service/filemanager"
 )
 
 const (
@@ -45,7 +46,7 @@ func updateDaemonSettings(directory string, modify func(settings *daemonSettings
 	if err != nil {
 		return err
 	}
-	err = atomicfile.WriteFile(filepath.Join(directory, settingsFileName), content, 0o600)
+	err = filemanager.WriteFileAtomic(context.Background(), filepath.Join(directory, settingsFileName), content, 0o600)
 	if err != nil {
 		return err
 	}

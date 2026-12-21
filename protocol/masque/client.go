@@ -197,9 +197,7 @@ func (c *ClientEndpoint) WriteInboundBuffers(packetBuffers []*buf.Buffer) error 
 		buf.ReleaseMulti(packetBuffers)
 		return nil
 	}
-	err := c.device.WriteInboundBuffers(packetBuffers)
-	buf.ReleaseMulti(packetBuffers)
-	return err
+	return c.device.WriteInboundBuffers(packetBuffers)
 }
 
 func (c *ClientEndpoint) WaitWriteInboundBuffers(packetBuffers []*buf.Buffer) error {
@@ -207,9 +205,7 @@ func (c *ClientEndpoint) WaitWriteInboundBuffers(packetBuffers []*buf.Buffer) er
 		buf.ReleaseMulti(packetBuffers)
 		return nil
 	}
-	err := c.device.WaitWriteInboundBuffers(packetBuffers)
-	buf.ReleaseMulti(packetBuffers)
-	return err
+	return c.device.WaitWriteInboundBuffers(packetBuffers)
 }
 
 func (c *ClientEndpoint) FrontHeadroom() int {

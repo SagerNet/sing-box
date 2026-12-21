@@ -50,26 +50,6 @@ type ServerEndpoint struct {
 	started        atomic.Bool
 }
 
-type udpEgressPacketConn struct {
-	*tun.UDPEgressConn
-}
-
-func (c *udpEgressPacketConn) ReadFrom(buffer []byte) (int, net.Addr, error) {
-	dataLength, source, err := c.ReadFromUDPAddrPort(buffer)
-	if err != nil {
-		return 0, nil, err
-	}
-	return dataLength, net.UDPAddrFromAddrPort(source), nil
-}
-
-func (c *udpEgressPacketConn) WriteTo(buffer []byte, destination net.Addr) (int, error) {
-	destinationAddress := M.SocksaddrFromNet(destination)
-	if !destinationAddress.IsIP() {
-		return 0, E.New("invalid UDP destination: ", destination)
-	}
-	return c.WriteToUDPAddrPort(buffer, destinationAddress.AddrPort())
-}
-
 func NewServerEndpoint(ctx context.Context, router adapter.Router, logger log.ContextLogger, tag string, options option.OpenVPNServerEndpointOptions) (adapter.Endpoint, error) {
 	if options.MTU == 0 {
 		options.MTU = ovpntransport.DefaultMTU
@@ -197,11 +177,14 @@ func (s *ServerEndpoint) Start(stage adapter.StartStage, scope *adapter.Scope) e
 	if protocol == N.NetworkTCP {
 		streamListener, err = s.listener.ListenTCP()
 	} else {
-		var listenConfig net.ListenConfig
-		var egressEnabled bool
+		var (
+			listenConfig net.ListenConfig
+			udpDialer    *dialer.DefaultDialer
+		)
 		listenAddress := s.options.Listen.Build(netip.AddrFrom4([4]byte{127, 0, 0, 1}))
 		if listenAddress.IsUnspecified() && s.options.BindInterface == "" && s.options.RoutingMark == 0 && s.options.NetNs == "" {
-			udpDialer, dialerErr := dialer.NewDefault(s.ctx, option.DialerOptions{
+			var dialerErr error
+			udpDialer, dialerErr = dialer.NewDefault(s.ctx, option.DialerOptions{
 				AbstractDialerOptions: option.AbstractDialerOptions{
 					ReuseAddr:          s.options.ReuseAddr,
 					UDPFragment:        s.options.UDPFragment,
@@ -211,30 +194,13 @@ func (s *ServerEndpoint) Start(stage adapter.StartStage, scope *adapter.Scope) e
 			if dialerErr != nil {
 				return dialerErr
 			}
-			listenConfig.Control, egressEnabled = udpDialer.UDPListenerControl()
+			listenConfig.Control = udpDialer.UDPListenerControl()
 		}
 		packetConn, err = s.listener.ListenUDPWithConfig(listenConfig)
 		if err == nil {
 			tuneOpenVPNUDPSocket(packetConn)
-			if egressEnabled {
-				udpConn := packetConn.(*net.UDPConn)
-				networkManager := service.FromContext[adapter.NetworkManager](s.ctx)
-				egressPool := tun.NewUDPEgressPool(tun.UDPEgressPoolOptions{
-					Logger:           s.logger,
-					Network:          M.NetworkFromNetAddr(N.NetworkUDP, listenAddress),
-					Control:          listenConfig.Control,
-					InterfaceFinder:  networkManager.InterfaceFinder(),
-					InterfaceMonitor: networkManager.InterfaceMonitor(),
-					IsExempt: func() bool {
-						return networkManager.AutoRedirectOutputMark() != 0
-					},
-				})
-				listenPort := udpConn.LocalAddr().(*net.UDPAddr).AddrPort().Port()
-				if egressPool.SetEgressPort(listenPort) {
-					packetConn = &udpEgressPacketConn{tun.NewUDPEgressConn(udpConn, egressPool)}
-				} else {
-					egressPool.Close()
-				}
+			if udpDialer != nil {
+				packetConn = udpDialer.NewUDPListenerConn(s.logger, M.NetworkFromNetAddr(N.NetworkUDP, listenAddress), packetConn.(*net.UDPConn))
 			}
 		}
 	}
@@ -642,7 +608,6 @@ func (s *ServerEndpoint) readLoop(ctx context.Context) {
 			packetBuffers[i] = packetBuffer.Buffer
 		}
 		err = s.device.WriteInboundBuffers(packetBuffers)
-		buf.ReleaseMulti(packetBuffers)
 		if err != nil {
 			if E.IsCanceled(err) || ctx.Err() != nil {
 				return

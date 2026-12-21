@@ -25,6 +25,11 @@ type TailscaleEndpointOptions struct {
 	AdvertiseRoutes            []netip.Prefix             `json:"advertise_routes,omitempty"`
 	AdvertiseExitNode          bool                       `json:"advertise_exit_node,omitempty"`
 	AdvertiseTags              LegacyListable[string]     `json:"advertise_tags,omitempty"`
+	DERPDialer                 *DialerOptions             `json:"derp_dialer,omitempty"`
+	DERPRegion                 int                        `json:"derp_region,omitempty"`
+	DERPServers                []TailcatDERPServer        `json:"derp_servers,omitempty"`
+	DisableControlDERPServers  bool                       `json:"disable_control_derp_servers,omitempty"`
+	WireGuardDialer            *DialerOptions             `json:"wireguard_dialer,omitempty"`
 	ListenPort                 uint16                     `json:"listen_port,omitempty"`
 	RelayServerPort            *uint16                    `json:"relay_server_port,omitempty"`
 	RelayServerStaticEndpoints []netip.AddrPort           `json:"relay_server_static_endpoints,omitempty"`
