@@ -58,6 +58,7 @@ type Options struct {
 	StackFlow           func(network uint8, source netip.AddrPort, destination netip.AddrPort) bool
 	InterfaceRoute      bool
 	Configuration       Configuration
+	portReservation     tun.PortWithSelectorReservation
 }
 
 type Configuration struct {
@@ -88,6 +89,7 @@ func newStack(options Options, memoryTun *tun.MemoryTun) (*tun.Go, error) {
 		Logger:          options.Logger,
 		InterfaceFinder: options.InterfaceFinder,
 		MemoryPressure:  options.MemoryPressure,
+		PortReservation: options.portReservation,
 	})
 }
 

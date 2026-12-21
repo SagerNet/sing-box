@@ -5,6 +5,7 @@ package kernelports
 import (
 	"errors"
 	"net/netip"
+	"sync"
 	"sync/atomic"
 	"syscall"
 
@@ -19,6 +20,9 @@ const lowestSelector = 1024
 type Pool struct {
 	tcp atomic.Pointer[[]tun.SelectorRange]
 	udp atomic.Pointer[[]tun.SelectorRange]
+
+	access   sync.Mutex
+	reserved map[selector]struct{}
 }
 
 func New() (*Pool, error) {
@@ -36,7 +40,7 @@ func New() (*Pool, error) {
 		selected = tun.SelectorRange{Start: 49152, Count: 65535 - 49152 + 1}
 	}
 	ranges := []tun.SelectorRange{selected}
-	pool := &Pool{}
+	pool := &Pool{reserved: make(map[selector]struct{})}
 	pool.tcp.Store(&ranges)
 	pool.udp.Store(&ranges)
 	return pool, nil
@@ -46,15 +50,10 @@ func (p *Pool) Acquire(protocol uint8) (tun.SelectorRange, error) {
 	return tun.SelectorRange{}, ErrExhausted
 }
 
-func (p *Pool) ReserveSelector(protocol uint8, address netip.AddrPort) bool {
-	var socketType int
-	switch protocol {
-	case uint8(header.TCPProtocolNumber):
-		socketType = unix.SOCK_STREAM
-	case uint8(header.UDPProtocolNumber):
+func (p *Pool) available(protocol uint8, address netip.AddrPort) bool {
+	socketType := unix.SOCK_STREAM
+	if protocol == uint8(header.UDPProtocolNumber) {
 		socketType = unix.SOCK_DGRAM
-	default:
-		return true
 	}
 	family := unix.AF_INET
 	var sockaddr unix.Sockaddr
@@ -83,5 +82,8 @@ func (p *Pool) ReserveSelector(protocol uint8, address netip.AddrPort) bool {
 }
 
 func (p *Pool) Close() error {
+	p.access.Lock()
+	p.reserved = nil
+	p.access.Unlock()
 	return nil
 }
