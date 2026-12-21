@@ -36,7 +36,7 @@ require (
 	github.com/sagernet/cronet-go v0.0.0-20261126083600-ccefd17767e7
 	github.com/sagernet/cronet-go/all v0.0.0-20261126083600-ccefd17767e7
 	github.com/sagernet/fswatch v0.1.3-0.20261206004412-0f3da2cc8c36
-	github.com/sagernet/gliderssh v0.3.4-0.20261023092853-e0cad6d28647
+	github.com/sagernet/gliderssh v0.3.4-0.20261220033922-3c435f70482b
 	github.com/sagernet/gomobile v0.1.12
 	github.com/sagernet/gvisor v0.0.0-20260727.0-sing-box-mod.1
 	github.com/sagernet/netlink v0.0.0-20261125120807-b006b90aa077

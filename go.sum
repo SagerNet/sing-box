@@ -298,8 +298,8 @@ github.com/sagernet/cronet-go/lib/windows_arm64 v0.0.0-20261126082848-2767273ce7
 github.com/sagernet/cronet-go/lib/windows_arm64 v0.0.0-20261126082848-2767273ce7ab/go.mod h1:n34YyLgapgjWdKa0IoeczjAFCwD3/dxbsH5sucKw0bw=
 github.com/sagernet/fswatch v0.1.3-0.20261206004412-0f3da2cc8c36 h1:RY1J/BxUPPNspZmn/RXThfGIaKVsjeGzT721xHb9A4g=
 github.com/sagernet/fswatch v0.1.3-0.20261206004412-0f3da2cc8c36/go.mod h1:Kiyt2FElXESdAWKm3zsjIZFU6K/4VOeDLBMu68TvRM8=
-github.com/sagernet/gliderssh v0.3.4-0.20261023092853-e0cad6d28647 h1:k4Yg+5FnI1CIYc25zxHJJ1A5JDr/VULxw0Bs5U7fpsY=
-github.com/sagernet/gliderssh v0.3.4-0.20261023092853-e0cad6d28647/go.mod h1:FmW0l0t/PzGIdJMr3iXOL+KuxvJTt6XAfF4GxbMlfZc=
+github.com/sagernet/gliderssh v0.3.4-0.20261220033922-3c435f70482b h1:LUJtGZqWQGeT0n5j+8Fl6v6ct6dpc5H5Sdgzz9Bfw/k=
+github.com/sagernet/gliderssh v0.3.4-0.20261220033922-3c435f70482b/go.mod h1:FmW0l0t/PzGIdJMr3iXOL+KuxvJTt6XAfF4GxbMlfZc=
 github.com/sagernet/gomobile v0.1.12 h1:XwzjZaclFF96deLqwAgK8gU3w0M2A8qxgDmhV+A0wjg=
 github.com/sagernet/gomobile v0.1.12/go.mod h1:A8l3FlHi2D/+mfcd4HHvk5DGFPW/ShFb9jHP5VmSiDY=
 github.com/sagernet/gvisor v0.0.0-20260727.0-sing-box-mod.1 h1:IdQ7yTKkB2wv8txwshxUroPlO4npOYAV71xb7xQ7Lys=

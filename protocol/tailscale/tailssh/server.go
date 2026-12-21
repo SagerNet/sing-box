@@ -664,9 +664,6 @@ func (s *Server) handleSession(session gliderssh.Session) {
 		}
 	}()
 	if isPty && winCh != nil {
-		// winCh (buffer 1) is fed synchronously from the same request loop and closed
-		// by gliderssh when the loop ends. Drain to completion: stopping early blocks
-		// the loop on a full winCh and leaks its goroutine.
 		go func() {
 			for win := range winCh {
 				shellAccess.Lock()
