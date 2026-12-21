@@ -344,6 +344,7 @@ func (t *Endpoint) start(scope *adapter.Scope) error {
 		Configure:        t.configure,
 		WriteInbound:     t.device.WriteInboundBuffers,
 		NewOutboundQueue: t.device.NewOutboundQueue,
+		NewExitNodeStack: t.newExitNodeStack,
 	})
 	if err != nil {
 		return err
