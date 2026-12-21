@@ -350,6 +350,9 @@ func (d *Service) startMeshWithHost(derpServer *derpserver.Server, server *optio
 		if _, isDynamicECH := tlsConfig.(*tls.ECHClientConfig); !isDynamicECH {
 			stdConfig, _ = tlsConfig.STDConfig()
 		}
+		if server.Host == "" && tlsConfig.ServerName() != "" {
+			hostname = tlsConfig.ServerName()
+		}
 	}
 	logf := func(format string, args ...any) {
 		d.logger.Debug(F.ToString("mesh(", hostname, "): ", fmt.Sprintf(format, args...)))
@@ -358,15 +361,11 @@ func (d *Service) startMeshWithHost(derpServer *derpserver.Server, server *optio
 	if meshPort == 0 && tlsConfig != nil {
 		meshPort = 443
 	}
-	meshAddress := M.ParseSocksaddrHostPort(hostname, meshPort)
-	var meshHost string
-	if meshPort != 0 && (stdConfig == nil || meshPort != 443) {
-		meshHost = meshAddress.String()
-	} else if meshAddress.IsIPv6() {
-		meshHost = "[" + meshAddress.AddrString() + "]"
-	} else {
-		meshHost = meshAddress.AddrString()
+	var defaultPort uint16
+	if stdConfig != nil {
+		defaultPort = 443
 	}
+	meshHost := badhttp.FormatHostPort(hostname, meshPort, defaultPort)
 	var serverURL string
 	if stdConfig != nil {
 		serverURL = "https://" + meshHost + "/derp"

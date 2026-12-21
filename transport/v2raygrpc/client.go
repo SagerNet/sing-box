@@ -8,6 +8,7 @@ import (
 	"time"
 
 	"github.com/sagernet/sing-box/adapter"
+	"github.com/sagernet/sing-box/common/badhttp"
 	"github.com/sagernet/sing-box/common/tls"
 	"github.com/sagernet/sing-box/option"
 	M "github.com/sagernet/sing/common/metadata"
@@ -41,7 +42,7 @@ func NewClient(ctx context.Context, dialer N.Dialer, serverAddr M.Socksaddr, opt
 		dialer = tls.NewDialer(dialer, tlsConfig)
 		dialOptions = append(dialOptions, grpc.WithTransportCredentials(NewTLSTransportCredentials(tlsConfig)))
 		if tlsConfig.ServerName() != "" {
-			dialOptions = append(dialOptions, grpc.WithAuthority(tlsConfig.ServerName()))
+			dialOptions = append(dialOptions, grpc.WithAuthority(badhttp.FormatHost(tlsConfig.ServerName())))
 		}
 	} else {
 		dialOptions = append(dialOptions, grpc.WithTransportCredentials(insecure.NewCredentials()))
