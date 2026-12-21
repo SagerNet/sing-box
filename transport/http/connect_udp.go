@@ -90,7 +90,7 @@ func (h *httpHandler) serveConnectUDP(ctx context.Context, writer http.ResponseW
 			return
 		}
 	}
-	conn := v2rayhttp.NewHTTP2Wrapper(&v2rayhttp.ServerHTTPConn{
+	conn := v2rayhttp.NewHTTP2Wrapper(request.Context(), &v2rayhttp.ServerHTTPConn{
 		HTTP2Conn:  v2rayhttp.NewHTTPConn(request.Body, writer),
 		Controller: http.NewResponseController(writer),
 	})

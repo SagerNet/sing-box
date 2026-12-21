@@ -130,7 +130,7 @@ func (r *httpTunnelRequest) Accept() (io.ReadWriteCloser, error) {
 			return stream, nil
 		}
 	}
-	r.wrapper = v2rayhttp.NewHTTP2Wrapper(&v2rayhttp.ServerHTTPConn{
+	r.wrapper = v2rayhttp.NewHTTP2Wrapper(r.request.Context(), &v2rayhttp.ServerHTTPConn{
 		HTTP2Conn:  v2rayhttp.NewHTTPConn(r.request.Body, r.writer),
 		Controller: http.NewResponseController(r.writer),
 	})
