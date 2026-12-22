@@ -311,6 +311,8 @@ TLS 版本值：
 
 服务器证书链路径，PEM 格式。
 
+如果设置了 `certificate`，则忽略此项。
+
 #### certificate_public_key_sha256
 
 !!! question "自 sing-box 1.13.0 起"
@@ -365,10 +367,6 @@ echo | openssl s_client -servername example.com -connect example.com:443 2>/dev/
 
 ==仅服务器==
 
-!!! note ""
-
-    文件更改时将自动重新加载。
-
 服务器 PEM 私钥行数组。
 
 #### key_path
@@ -380,6 +378,8 @@ echo | openssl s_client -servername example.com -connect example.com:443 2>/dev/
     文件更改时将自动重新加载。
 
 服务器私钥路径，PEM 格式。
+
+如果设置了 `key`，则忽略此项。
 
 #### client_authentication
 
@@ -419,6 +419,8 @@ echo | openssl s_client -servername example.com -connect example.com:443 2>/dev/
     文件更改时将自动重新加载。
 
 客户端证书链路径列表，PEM 格式。
+
+如果设置了 `client_certificate`，则忽略此项。
 
 #### client_certificate_public_key_sha256
 
@@ -582,6 +584,8 @@ ECH 密钥行数组，PEM 格式。
     文件更改时将自动重新加载。
 
 ECH 密钥路径，PEM 格式。
+
+如果设置了 `ech.key`，则忽略此项。
 
 #### config
 

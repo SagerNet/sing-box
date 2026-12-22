@@ -367,8 +367,11 @@ func NewSTDServer(ctx context.Context, logger log.ContextLogger, options option.
 	}
 	tlsConfig.ClientAuth = tls.ClientAuthType(options.ClientAuthentication)
 	var (
-		certificate []byte
-		key         []byte
+		certificate           []byte
+		key                   []byte
+		certificatePath       string
+		keyPath               string
+		clientCertificatePath []string
 	)
 	if certificateProvider == nil {
 		if len(options.Certificate) > 0 {
@@ -379,6 +382,7 @@ func NewSTDServer(ctx context.Context, logger log.ContextLogger, options option.
 				return nil, E.Cause(err, "read certificate")
 			}
 			certificate = content
+			certificatePath = options.CertificatePath
 		}
 		if len(options.Key) > 0 {
 			key = []byte(strings.Join(options.Key, "\n"))
@@ -388,6 +392,7 @@ func NewSTDServer(ctx context.Context, logger log.ContextLogger, options option.
 				return nil, E.Cause(err, "read key")
 			}
 			key = content
+			keyPath = options.KeyPath
 		}
 		if certificate == nil && key == nil && options.Insecure {
 			timeFunc := ntp.TimeFuncFromContext(ctx)
@@ -427,6 +432,7 @@ func NewSTDServer(ctx context.Context, logger log.ContextLogger, options option.
 			}
 			tlsConfig.ClientCAs = clientCertificateCA
 		} else if len(options.ClientCertificatePath) > 0 {
+			clientCertificatePath = slices.Clone(options.ClientCertificatePath)
 			clientCertificateCA := x509.NewCertPool()
 			for _, path := range options.ClientCertificatePath {
 				content, err := filemanager.ReadFile(ctx, path)
@@ -469,9 +475,6 @@ func NewSTDServer(ctx context.Context, logger log.ContextLogger, options option.
 	} else {
 		handshakeTimeout = C.TCPTimeout
 	}
-	certificatePath := options.CertificatePath
-	keyPath := options.KeyPath
-	clientCertificatePath := slices.Clone(options.ClientCertificatePath)
 	for _, path := range []*string{&certificatePath, &keyPath, &echKeyPath} {
 		if *path != "" {
 			*path, _ = filepath.Abs(filemanager.BasePath(ctx, *path))

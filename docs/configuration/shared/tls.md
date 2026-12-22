@@ -314,6 +314,7 @@ Server certificates chain line array, in PEM format.
 
 The path to server certificate chain, in PEM format.
 
+Ignored if `certificate` is set.
 
 #### certificate_public_key_sha256
 
@@ -381,6 +382,8 @@ The server private key line array, in PEM format.
 
 The path to the server private key, in PEM format.
 
+Ignored if `key` is set.
+
 #### client_authentication
 
 !!! question "Since sing-box 1.13.0"
@@ -419,6 +422,8 @@ Client certificate chain line array, in PEM format.
     Will be automatically reloaded if file modified.
 
 List of path to client certificate chain, in PEM format.
+
+Ignored if `client_certificate` is set.
 
 #### client_certificate_public_key_sha256
 
@@ -585,6 +590,8 @@ ECH key line array, in PEM format.
     Will be automatically reloaded if file modified.
 
 The path to ECH key, in PEM format.
+
+Ignored if `ech.key` is set.
 
 #### config
 
