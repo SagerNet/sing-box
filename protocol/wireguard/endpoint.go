@@ -14,6 +14,7 @@ import (
 	"github.com/sagernet/sing-box/common/dialer"
 	"github.com/sagernet/sing-box/common/iponly"
 	C "github.com/sagernet/sing-box/constant"
+	"github.com/sagernet/sing-box/experimental/deprecated"
 	"github.com/sagernet/sing-box/log"
 	"github.com/sagernet/sing-box/option"
 	"github.com/sagernet/sing-box/service/oomkiller"
@@ -133,7 +134,7 @@ func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextL
 		return peer.AllowedIPs != nil
 	})
 	if ep.legacyRouting {
-		logger.Warn("WireGuard peer allowed_ips is deprecated")
+		deprecated.Report(ctx, deprecated.OptionWireGuardAllowedIPs)
 	}
 	peerTags := make(map[string]bool)
 	for peerIndex, rawPeer := range options.Peers {
