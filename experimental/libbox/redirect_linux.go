@@ -46,6 +46,7 @@ func (w *platformInterfaceWrapper) CreateAutoRedirect(options adapter.AutoRedire
 	session, err := w.iif.CreateAutoRedirect(encodedOptions, &autoRedirectHandlerWrapper{
 		judgeFlowFD:               socketPair[1],
 		listenerFileDescriptor:    options.RedirectListenerFileDescriptor,
+		packetFileDescriptor:      options.RedirectPacketFileDescriptor,
 		routeAddressSetDescriptor: options.RouteAddressSetFileDescriptor,
 		logger:                    options.TunOptions.Logger,
 	})
@@ -75,6 +76,7 @@ func (w *autoRedirectSessionWrapper) UpdateRouteAddressSet() error {
 type autoRedirectHandlerWrapper struct {
 	judgeFlowFD               int
 	listenerFileDescriptor    func() (int, error)
+	packetFileDescriptor      func() (int, error)
 	routeAddressSetDescriptor func() (int, error)
 	logger                    logger.Logger
 }
@@ -89,6 +91,14 @@ func (w *autoRedirectHandlerWrapper) JudgeFlowFileDescriptor() (int32, error) {
 
 func (w *autoRedirectHandlerWrapper) RedirectListenerFileDescriptor() (int32, error) {
 	fd, err := w.listenerFileDescriptor()
+	if err != nil {
+		return 0, err
+	}
+	return int32(fd), nil
+}
+
+func (w *autoRedirectHandlerWrapper) RedirectPacketFileDescriptor() (int32, error) {
+	fd, err := w.packetFileDescriptor()
 	if err != nil {
 		return 0, err
 	}
@@ -162,6 +172,10 @@ func NewAutoRedirectService(options []byte, handler AutoRedirectHandler) (AutoRe
 		CustomRedirectPort: func() int { return int(redirectPort) },
 		CustomRedirectListenerFD: func() (int, error) {
 			fd, fdErr := handler.RedirectListenerFileDescriptor()
+			return int(fd), fdErr
+		},
+		CustomRedirectPacketFD: func() (int, error) {
+			fd, fdErr := handler.RedirectPacketFileDescriptor()
 			return int(fd), fdErr
 		},
 		RouteAddressSet: func() ([]netip.Prefix, []netip.Prefix, error) {

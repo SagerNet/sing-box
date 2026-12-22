@@ -53,6 +53,7 @@ func (r *platformAutoRedirect) Start() error {
 		TableName:                      "sing-box",
 		RedirectPort:                   redirectServer.Port(),
 		RedirectListenerFileDescriptor: redirectServer.ListenerFileDescriptor,
+		RedirectPacketFileDescriptor:   redirectServer.PacketFileDescriptor,
 		RouteAddressSetFileDescriptor:  r.routeAddressSetFileDescriptor,
 		Handler:                        handler,
 	})
