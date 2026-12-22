@@ -41,6 +41,7 @@ var (
 	modsecur32 = windows.NewLazySystemDLL("secur32.dll")
 
 	procAcquireCredentialsHandleW  = modsecur32.NewProc("AcquireCredentialsHandleW")
+	procApplyControlToken          = modsecur32.NewProc("ApplyControlToken")
 	procDecryptMessage             = modsecur32.NewProc("DecryptMessage")
 	procDeleteSecurityContext      = modsecur32.NewProc("DeleteSecurityContext")
 	procEncryptMessage             = modsecur32.NewProc("EncryptMessage")
@@ -52,6 +53,12 @@ var (
 
 func sspiAcquireCredentialsHandle(principal *uint16, pkgname *uint16, credentialUse uint32, logonID *uint64, authData unsafe.Pointer, getKeyFn uintptr, getKeyArg uintptr, credential *secHandle, expiry *windows.Filetime) (ret syscall.Errno) {
 	r0, _, _ := syscall.SyscallN(procAcquireCredentialsHandleW.Addr(), uintptr(unsafe.Pointer(principal)), uintptr(unsafe.Pointer(pkgname)), uintptr(credentialUse), uintptr(unsafe.Pointer(logonID)), uintptr(authData), uintptr(getKeyFn), uintptr(getKeyArg), uintptr(unsafe.Pointer(credential)), uintptr(unsafe.Pointer(expiry)))
+	ret = syscall.Errno(r0)
+	return
+}
+
+func sspiApplyControlToken(context *secHandle, input *secBufferDesc) (ret syscall.Errno) {
+	r0, _, _ := syscall.SyscallN(procApplyControlToken.Addr(), uintptr(unsafe.Pointer(context)), uintptr(unsafe.Pointer(input)))
 	ret = syscall.Errno(r0)
 	return
 }
