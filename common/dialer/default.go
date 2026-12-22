@@ -518,7 +518,18 @@ func (d *DefaultDialer) NewUDPListenerConn(logger logger.Logger, network string,
 	if d.autoDetectBindFunc == nil || d.netns != "" {
 		return conn
 	}
-	return tun.NewUDPEgressConn(conn, tun.UDPEgressOptions{
+	return tun.NewUDPEgressConn(conn, d.udpEgressOptions(network, logger))
+}
+
+func (d *DefaultDialer) WatchUDPEgress(network string, logger logger.Logger, add func(prefix netip.Prefix, control control.Func) (remove func(), err error)) (stop func()) {
+	if d.autoDetectBindFunc == nil || d.netns != "" {
+		return nil
+	}
+	return tun.WatchUDPEgress(d.udpEgressOptions(network, logger), add)
+}
+
+func (d *DefaultDialer) udpEgressOptions(network string, logger logger.Logger) tun.UDPEgressOptions {
+	return tun.UDPEgressOptions{
 		Logger:           logger,
 		Network:          network,
 		Control:          d.UDPListenerControl(),
@@ -527,7 +538,7 @@ func (d *DefaultDialer) NewUDPListenerConn(logger logger.Logger, network string,
 		IsExempt: func() bool {
 			return d.networkManager.AutoRedirectOutputMark() != 0
 		},
-	})
+	}
 }
 
 func (d *DefaultDialer) trackConn(ctx context.Context, destination M.Socksaddr, conn net.Conn, err error) (net.Conn, error) {
