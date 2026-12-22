@@ -313,8 +313,8 @@ github.com/sagernet/sing-shadowtls v0.2.2-0.20261130041900-48a23e99c5db h1:dnRMV
 github.com/sagernet/sing-shadowtls v0.2.2-0.20261130041900-48a23e99c5db/go.mod h1:WyztWlXzZUKSu8uXVRfXTo4vgK2Jvpe5X6+sWRmUZrI=
 github.com/sagernet/sing-snell v0.0.0-20261222102955-6be4ed9421fb h1:lMb1SqVnBD4DDy0xOomJ6/e77HGjRwePp1eMZpYdKRM=
 github.com/sagernet/sing-snell v0.0.0-20261222102955-6be4ed9421fb/go.mod h1:SF2JfXMK6npXwF9pFLdszBd5aqMJG0FfS4/kJs11kFY=
-github.com/sagernet/sing-sstp v0.0.0-20261221022145-6364445b0f84 h1:WV8tbx0KEDLOOdhLNEkVtor2VpRLB2GKc+piVVFepgI=
-github.com/sagernet/sing-sstp v0.0.0-20261221022145-6364445b0f84/go.mod h1:4rgJPFwkVkDeYCgKYW1vrxE7x2+Nk6XOQMlcsdQsLHA=
+github.com/sagernet/sing-sstp v0.0.0-20261222094048-e0309992b8c5 h1:+MAGPJECSy9dDqNJaLkwpQMz5j8o9tkbEtUsXc58QPs=
+github.com/sagernet/sing-sstp v0.0.0-20261222094048-e0309992b8c5/go.mod h1:4rgJPFwkVkDeYCgKYW1vrxE7x2+Nk6XOQMlcsdQsLHA=
 github.com/sagernet/sing-tailscale v0.0.0-20261222081628-062206fc4668 h1:5XD8Zya2KXAQHg3X6JwUtx8gDHbEMPS5Tjg4/9ZxhCo=
 github.com/sagernet/sing-tailscale v0.0.0-20261222081628-062206fc4668/go.mod h1:HxwcE0Qp8RyUy6hyouG65SiHWlaVZ1yyktQkdncCg30=
 github.com/sagernet/sing-tun v0.9.7-0.20261222081548-f52e7506fe1f h1:+dGpN6i5BeRmNLOONLhkzioKlUhxKVaDRrfPY+pqJ4s=
