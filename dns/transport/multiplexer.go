@@ -8,6 +8,7 @@ import (
 	"sync/atomic"
 	"time"
 
+	"github.com/sagernet/sing-box/dns"
 	E "github.com/sagernet/sing/common/exceptions"
 
 	mDNS "github.com/miekg/dns"
@@ -224,7 +225,7 @@ func (m *queryMultiplexer) readSingle(conn net.Conn) (*mDNS.Msg, error) {
 	if m.options.readNext != nil {
 		message, err := m.options.readNext(conn)
 		if err == nil && m.options.tcpKeepalive && message != nil && message.Response {
-			stripEDNS0TCPKeepalive(message)
+			dns.StripTCPKeepalive(message)
 		}
 		return message, err
 	}
@@ -238,7 +239,7 @@ func (m *queryMultiplexer) writePooled(conn net.Conn, message *mDNS.Msg, queryId
 		}
 		exMessage := message.Copy()
 		if !exMessage.Response {
-			setEDNS0TCPKeepalive(exMessage)
+			dns.SetTCPKeepalive(exMessage, 0)
 		}
 		return m.options.write(conn, exMessage, queryId)
 	}

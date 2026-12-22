@@ -46,23 +46,27 @@ func NewDNSConnection(ctx context.Context, router adapter.DNSRouter, conn net.Co
 		if err != nil {
 			return err
 		}
+		_, tcpKeepalive := dns.StripTCPKeepalive(&message)
 		metadataInQuery := metadata
 		router.ExchangeAsync(adapter.WithContext(ctx, &metadataInQuery), &message, adapter.DNSQueryOptions{}, func(response *mDNS.Msg, err error) {
 			if err != nil {
 				conn.Close()
 				return
 			}
-			go writeStreamResponse(conn, &writeAccess, response)
+			go writeStreamResponse(conn, &writeAccess, response, tcpKeepalive)
 		})
 	}
 }
 
-func writeStreamResponse(conn net.Conn, writeAccess *sync.Mutex, response *mDNS.Msg) {
-	responseLength := response.Len()
+func writeStreamResponse(conn net.Conn, writeAccess *sync.Mutex, response *mDNS.Msg, tcpKeepalive bool) {
+	compressedResponse := response.Copy()
+	if tcpKeepalive {
+		dns.SetTCPKeepalive(compressedResponse, C.DNSTimeout)
+	}
+	responseLength := compressedResponse.Len()
 	responseBuffer := buf.NewSize(3 + responseLength)
 	defer responseBuffer.Release()
 	responseBuffer.Resize(2, 0)
-	compressedResponse := response.Copy()
 	compressedResponse.Compress = true
 	rawMessage, err := compressedResponse.PackBuffer(responseBuffer.FreeBytes())
 	if err != nil {
