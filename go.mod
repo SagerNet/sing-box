@@ -42,7 +42,7 @@ require (
 	github.com/sagernet/sing v0.9.7-0.20261221092956-36ef201ba833
 	github.com/sagernet/sing-anytls v0.0.0-20261130041010-3d7db6ab4eb1
 	github.com/sagernet/sing-cloudflared v0.1.4-0.20261222102955-90d26f53df6a
-	github.com/sagernet/sing-ikev2 v0.0.0-20261217042009-10b5bf01520b
+	github.com/sagernet/sing-ikev2 v0.0.0-20261222092754-9048c43ef92e
 	github.com/sagernet/sing-mux v0.3.10-0.20261223024355-29cb9368ad34
 	github.com/sagernet/sing-openconnect v0.1.1-0.20261220134724-1a09e4663452
 	github.com/sagernet/sing-openvpn v0.1.1-0.20261217042010-ab47cee6201b
