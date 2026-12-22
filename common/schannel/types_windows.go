@@ -13,6 +13,8 @@ const (
 
 	secPkgCredOutbound = 2
 
+	schannelShutdown = 1
+
 	iscReqSequenceDetect       = 0x00000008
 	iscReqReplayDetect         = 0x00000004
 	iscReqConfidentiality      = 0x00000010
