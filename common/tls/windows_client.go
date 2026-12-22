@@ -324,6 +324,7 @@ type windowsTLSConn struct {
 var (
 	_ N.ExtendedConn    = (*windowsTLSConn)(nil)
 	_ N.ReadWaitCreator = (*windowsTLSConn)(nil)
+	_ N.WriteCloser     = (*windowsTLSConn)(nil)
 )
 
 type (
@@ -569,6 +570,38 @@ func (c *windowsTLSConn) WriteBuffer(buffer *buf.Buffer) error {
 	defer buffer.Release()
 	_, err := c.Write(buffer.Bytes())
 	return err
+}
+
+func (c *windowsTLSConn) CloseWrite() error {
+	err := c.beginWrite()
+	if err != nil {
+		return err
+	}
+	defer c.finishWrite()
+	cleanup, err := c.applyWriteDeadline()
+	if err != nil {
+		return err
+	}
+	defer cleanup()
+	token, err := c.shutdownToken()
+	if err != nil {
+		return err
+	}
+	_, err = c.rawConn.Write(token)
+	if err != nil {
+		_ = c.Close()
+		return E.Cause(err, "tls write")
+	}
+	return nil
+}
+
+func (c *windowsTLSConn) shutdownToken() ([]byte, error) {
+	c.contextAccess.Lock()
+	defer c.contextAccess.Unlock()
+	if c.client == nil {
+		return nil, net.ErrClosed
+	}
+	return c.client.Shutdown()
 }
 
 func (c *windowsTLSConn) CreateReadWaiter() (N.ReadWaiter, bool) {
