@@ -350,6 +350,33 @@ func (c *ClientContext) PostHandshake(input []byte) (StepResult, error) {
 	return result, nil
 }
 
+// Shutdown returns the close_notify alert, which must be written to the peer
+// verbatim. Decrypt remains usable afterwards.
+func (c *ClientContext) Shutdown() ([]byte, error) {
+	controlToken := uint32(schannelShutdown)
+	controlBuffer := secBuffer{
+		cbBuffer:   uint32(unsafe.Sizeof(controlToken)),
+		bufferType: secbufferToken,
+		pvBuffer:   (*byte)(unsafe.Pointer(&controlToken)),
+	}
+	status := sspiApplyControlToken(&c.handle, &secBufferDesc{
+		ulVersion: secbufferVersion,
+		cBuffers:  1,
+		pBuffers:  &controlBuffer,
+	})
+	if status != secEOK {
+		return nil, sspiError("ApplyControlToken", status)
+	}
+	output, status, err := c.initializeSecurityContext(nil)
+	if err != nil {
+		return nil, err
+	}
+	if status != secEOK && status != secIContextExpired {
+		return nil, sspiError("InitializeSecurityContext(shutdown)", status)
+	}
+	return output, nil
+}
+
 func parseDecryptResult(input []byte, bufs []secBuffer, renegotiate bool) (DecryptResult, error) {
 	var result DecryptResult
 	var dataBuffer, extraBuffer *secBuffer
@@ -468,6 +495,28 @@ const handshakeContextReq = iscReqSequenceDetect |
 // final (error or more-data-needed), signalling that the caller must skip
 // extra-buffer post-processing.
 func (c *ClientContext) runInitializeSecurityContext(inputDesc *secBufferDesc, opLabel string) (StepResult, bool, error) {
+	var result StepResult
+	output, status, err := c.initializeSecurityContext(inputDesc)
+	if err != nil {
+		return result, true, err
+	}
+	result.Output = output
+	switch status {
+	case secEOK, secICompleteNeeded:
+		result.Done = true
+		return result, false, nil
+	case secIContinueNeeded, secICompleteAndContinue:
+		return result, false, nil
+	case secEIncompleteMessage:
+		c.valid = true
+		result.Incomplete = true
+		return result, true, nil
+	default:
+		return result, true, sspiError(opLabel, status)
+	}
+}
+
+func (c *ClientContext) initializeSecurityContext(inputDesc *secBufferDesc) ([]byte, syscall.Errno, error) {
 	var outputBufs [1]secBuffer
 	outputBufs[0].bufferType = secbufferToken
 	outputDesc := secBufferDesc{
@@ -506,29 +555,16 @@ func (c *ClientContext) runInitializeSecurityContext(inputDesc *secBufferDesc, o
 			if outputBufs[0].pvBuffer != nil {
 				sspiFreeContextBuffer(outputBufs[0].pvBuffer)
 			}
-			return StepResult{}, true, sspiError("CompleteAuthToken", completeStatus)
+			return nil, status, sspiError("CompleteAuthToken", completeStatus)
 		}
 	}
 
-	var result StepResult
+	var output []byte
 	if outputBufs[0].cbBuffer > 0 && outputBufs[0].pvBuffer != nil {
-		result.Output = unsafeSliceCopy(outputBufs[0].pvBuffer, int(outputBufs[0].cbBuffer))
+		output = unsafeSliceCopy(outputBufs[0].pvBuffer, int(outputBufs[0].cbBuffer))
 		sspiFreeContextBuffer(outputBufs[0].pvBuffer)
 	}
-
-	switch status {
-	case secEOK, secICompleteNeeded:
-		result.Done = true
-		return result, false, nil
-	case secIContinueNeeded, secICompleteAndContinue:
-		return result, false, nil
-	case secEIncompleteMessage:
-		c.valid = true
-		result.Incomplete = true
-		return result, true, nil
-	default:
-		return result, true, sspiError(opLabel, status)
-	}
+	return output, status, nil
 }
 
 func consumedFromExtra(extraBuf *secBuffer, inputLen int) (int, error) {
