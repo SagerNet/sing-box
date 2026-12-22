@@ -65,6 +65,9 @@ func parseECHClientConfig(ctx context.Context, clientConfig ECHCapableConfig, op
 }
 
 func parseECHServerConfig(ctx context.Context, options option.InboundTLSOptions, tlsConfig *tls.Config, echKeyPath *string) error {
+	if len(options.ECH.Key) > 0 && options.ECH.KeyPath != "" {
+		return E.New("ech.key is conflict with ech.key_path")
+	}
 	var echKey []byte
 	if len(options.ECH.Key) > 0 {
 		echKey = []byte(strings.Join(options.ECH.Key, "\n"))
