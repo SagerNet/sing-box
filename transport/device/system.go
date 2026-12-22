@@ -135,15 +135,18 @@ func (d *systemDevice) buildTunOptions() tun.Options {
 	}
 }
 
+type tunBatchReader interface {
+	BatchRead(frontHeadroom int, rearHeadroom int) ([]*buf.Buffer, error)
+}
+
 func (d *systemDevice) readLoop(tunInterface tun.Tun, mtu int) {
 	linuxTUN, isLinuxTUN := tunInterface.(tun.LinuxTUN)
 	if isLinuxTUN && linuxTUN.BatchSize() > 1 {
 		d.readLoopLinux(linuxTUN, linuxTUN.BatchSize(), mtu)
 		return
 	}
-	darwinTUN, isDarwinTUN := tunInterface.(tun.DarwinTUN)
-	if isDarwinTUN {
-		d.readLoopDarwin(darwinTUN)
+	if reader, ok := tunInterface.(tunBatchReader); ok {
+		d.readLoopBatch(reader)
 		return
 	}
 	frontHeadroom := d.options.PacketFrontHeadroom
@@ -220,7 +223,7 @@ func (d *systemDevice) readLoopLinux(tunInterface tun.LinuxTUN, batchSize int, m
 	}
 }
 
-func (d *systemDevice) readLoopDarwin(tunInterface tun.DarwinTUN) {
+func (d *systemDevice) readLoopBatch(tunInterface tunBatchReader) {
 	frontHeadroom := d.options.PacketFrontHeadroom
 	rearHeadroom := d.options.PacketRearHeadroom
 	for {
