@@ -241,6 +241,15 @@ func NewSTDServer(ctx context.Context, logger log.ContextLogger, options option.
 	if !options.Enabled {
 		return nil, nil
 	}
+	if len(options.Certificate) > 0 && options.CertificatePath != "" {
+		return nil, E.New("certificate is conflict with certificate_path")
+	}
+	if len(options.Key) > 0 && options.KeyPath != "" {
+		return nil, E.New("key is conflict with key_path")
+	}
+	if len(options.ClientCertificate) > 0 && len(options.ClientCertificatePath) > 0 {
+		return nil, E.New("client_certificate is conflict with client_certificate_path")
+	}
 	//nolint:staticcheck
 	if options.CertificateProvider != nil && options.ACME != nil {
 		return nil, E.New("certificate_provider and acme are mutually exclusive")
