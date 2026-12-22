@@ -138,7 +138,7 @@ func (e *Endpoint) Start(postStart bool) error {
 	hasDomainPeer := common.Any(e.peers, func(peer peerConfig) bool {
 		return peer.destination.IsDomain()
 	})
-	if postStart != hasDomainPeer {
+	if postStart != (!e.options.System || hasDomainPeer) {
 		return nil
 	}
 	var bind conn.Bind
