@@ -3,10 +3,12 @@
 package tailssh
 
 import (
+	"context"
+
 	"github.com/sagernet/sing-box/adapter"
 )
 
-func resolveLocalUser(platformInterface adapter.PlatformInterface, username string) (*adapter.PlatformUser, error) {
+func resolveLocalUser(ctx context.Context, platformInterface adapter.PlatformInterface, username string) (*adapter.PlatformUser, error) {
 	var (
 		localUser *adapter.PlatformUser
 		err       error
@@ -14,7 +16,7 @@ func resolveLocalUser(platformInterface adapter.PlatformInterface, username stri
 	if platformInterface != nil && platformInterface.UsePlatformShell() {
 		localUser, err = platformInterface.LookupUser(username)
 	} else {
-		localUser, err = resolveLocalUserNative(username)
+		localUser, err = resolveLocalUserNative(ctx, username)
 	}
 	if err != nil {
 		return nil, err

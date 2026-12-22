@@ -519,7 +519,7 @@ func (s *Server) connInfoFromContext(ctx gliderssh.Context) *sshConnInfo {
 
 func (s *Server) resolveConnUser(connInfo *sshConnInfo) (*adapter.PlatformUser, error) {
 	connInfo.localUserOnce.Do(func() {
-		connInfo.localUserInfo, connInfo.localUserErr = resolveLocalUser(s.platformInterface, connInfo.localUser)
+		connInfo.localUserInfo, connInfo.localUserErr = resolveLocalUser(s.serverCtx, s.platformInterface, connInfo.localUser)
 	})
 	return connInfo.localUserInfo, connInfo.localUserErr
 }

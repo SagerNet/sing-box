@@ -11,6 +11,7 @@ import (
 
 	gliderssh "github.com/sagernet/gliderssh"
 	"github.com/sagernet/sing-box/adapter"
+	C "github.com/sagernet/sing-box/constant"
 	E "github.com/sagernet/sing/common/exceptions"
 )
 
@@ -44,6 +45,9 @@ func systemHostKeyPath() string {
 }
 
 func defaultPathEnv(_ adapter.PlatformInterface) string {
+	if C.IsAndroid {
+		return "/system/bin:/system/xbin:/vendor/bin"
+	}
 	return "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
 }
 
@@ -81,7 +85,23 @@ func newAgentListener(localUser *adapter.PlatformUser) (net.Listener, error) {
 }
 
 func platformEnvironment(_ *adapter.PlatformUser) []string {
-	return nil
+	if !C.IsAndroid {
+		return nil
+	}
+	environment := []string{"TMPDIR=/data/local/tmp"}
+	for _, name := range []string{
+		"ANDROID_ASSETS", "ANDROID_DATA", "ANDROID_ROOT", "ANDROID_STORAGE",
+		"EXTERNAL_STORAGE", "ASEC_MOUNTPOINT", "LOOP_MOUNTPOINT",
+		"ANDROID_RUNTIME_ROOT", "ANDROID_ART_ROOT",
+		"ANDROID_I18N_ROOT", "ANDROID_TZDATA_ROOT",
+		"BOOTCLASSPATH", "DEX2OATBOOTCLASSPATH", "SYSTEMSERVERCLASSPATH",
+	} {
+		value, loaded := os.LookupEnv(name)
+		if loaded {
+			environment = append(environment, name+"="+value)
+		}
+	}
+	return environment
 }
 
 func sftpCommand(sftpPath, _ string) string {
