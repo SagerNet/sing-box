@@ -37,6 +37,7 @@ type PlatformInterface interface {
 type AutoRedirectHandler interface {
 	JudgeFlowFileDescriptor() (int32, error)
 	RedirectListenerFileDescriptor() (int32, error)
+	RedirectPacketFileDescriptor() (int32, error)
 	RouteAddressSetFileDescriptor() (int32, error)
 	WriteLog(level int32, message string)
 }
