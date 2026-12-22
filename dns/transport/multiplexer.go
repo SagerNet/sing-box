@@ -26,8 +26,6 @@ const (
 	reuseProbeRetryInterval = time.Minute
 	reuseDemoteFailureLimit = 3
 
-	defaultTCPKeepaliveTimeout = 10 * time.Second
-
 	reuseProbeQueryIdA uint16 = 1
 	reuseProbeQueryIdB uint16 = 2
 )
@@ -475,12 +473,7 @@ func (m *queryMultiplexer) dialConn(ctx context.Context) (*multiplexConn, error)
 	if err != nil {
 		return nil, err
 	}
-	mConn := &multiplexConn{Conn: conn}
-	if m.options.tcpKeepalive {
-		mConn.keepaliveTimeout.Store(int64(defaultTCPKeepaliveTimeout))
-		mConn.expiresAt.Store(monotonicNow() + int64(defaultTCPKeepaliveTimeout))
-	}
-	return mConn, nil
+	return &multiplexConn{Conn: conn}, nil
 }
 
 func (m *queryMultiplexer) register(ctx context.Context, connCtx context.Context, conn *multiplexConn, message *mDNS.Msg, callback func(response *mDNS.Msg, err error), retryReadError bool) (uint16, error) {
