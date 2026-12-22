@@ -68,6 +68,7 @@ type AutoRedirectOptions struct {
 	TableName                      string
 	RedirectPort                   uint16
 	RedirectListenerFileDescriptor func() (int, error)
+	RedirectPacketFileDescriptor   func() (int, error)
 	RouteAddressSetFileDescriptor  func() (int, error)
 	Handler                        tun.AutoRedirectHandler
 }
