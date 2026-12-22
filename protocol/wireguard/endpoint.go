@@ -297,13 +297,7 @@ func (w *Endpoint) newLink(wgDevice *wireguard.Device[struct{}]) *udp.Link[struc
 	if w.udpDialer == nil {
 		return udp.NewDetourLink(w.ctx, wgDevice, options, w.outboundDialer)
 	}
-	options.ListenPacket = func(ctx context.Context, network string, address netip.AddrPort) (net.PacketConn, error) {
-		return w.udpDialer.ListenUDP(ctx, w.logger, network, address)
-	}
-	options.Connect = func(ctx context.Context, destination M.Socksaddr) (net.Conn, error) {
-		connectDialer := net.Dialer{Control: w.udpDialer.UDPListenerControl()}
-		return connectDialer.DialContext(ctx, N.NetworkUDP, destination.String())
-	}
+	options.Listener = w.udpDialer
 	powerManager := service.FromContext[*powerreport.Manager](w.ctx)
 	if powerManager != nil {
 		recorder := powerManager.Recorder()

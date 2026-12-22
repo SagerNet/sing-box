@@ -77,9 +77,7 @@ func newEnvironment(ctx context.Context, logger logger.ContextLogger, outboundDi
 			RootCAs: adapter.RootPoolFromContext(ctx),
 			Time:    ntp.TimeFuncFromContext(ctx),
 		},
-		ListenPacket: func(ctx context.Context, network string, address netip.AddrPort) (net.PacketConn, error) {
-			return udpDialer.ListenUDP(ctx, logger, network, address)
-		},
+		UDPListener:      udpDialer,
 		UDPDetour:        udpDetour,
 		InterfaceFinder:  networkManager.InterfaceFinder(),
 		GatewayAddresses: udpDialer.GatewayAddresses,

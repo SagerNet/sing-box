@@ -509,20 +509,24 @@ func (d *DefaultDialer) UDPListenerControl() control.Func {
 	return listenerControl
 }
 
-func (d *DefaultDialer) ListenUDP(ctx context.Context, logger logger.Logger, network string, address netip.AddrPort) (net.PacketConn, error) {
-	listenConfig := net.ListenConfig{Control: d.UDPListenerControl()}
-	packetConn, err := listenConfig.ListenPacket(ctx, network, address.String())
-	if err != nil {
-		return nil, err
-	}
-	return d.NewUDPListenerConn(logger, network, packetConn.(*net.UDPConn)), nil
-}
-
 func (d *DefaultDialer) NewUDPListenerConn(logger logger.Logger, network string, conn *net.UDPConn) net.PacketConn {
 	if d.autoDetectBindFunc == nil || d.networkManager.InterfaceMonitor() == nil || d.netns != "" {
 		return conn
 	}
-	return tun.NewUDPEgressConn(conn, tun.UDPEgressOptions{
+	return tun.NewUDPEgressConn(conn, d.udpEgressOptions(network, logger))
+}
+
+func (d *DefaultDialer) WatchUDPEgress(network string, logger logger.Logger, add func(prefix netip.Prefix, control control.Func) (remove func(), err error)) (stop func()) {
+	if d.autoDetectBindFunc == nil || d.networkManager.InterfaceMonitor() == nil || d.netns != "" {
+		return nil
+	}
+	return tun.WatchUDPEgress(d.udpEgressOptions(network, logger), func(_ int, prefix netip.Prefix, memberControl control.Func) (func(), error) {
+		return add(prefix, memberControl)
+	})
+}
+
+func (d *DefaultDialer) udpEgressOptions(network string, logger logger.Logger) tun.UDPEgressOptions {
+	return tun.UDPEgressOptions{
 		Logger:           logger,
 		Network:          network,
 		Control:          d.udpListener.Control,
@@ -531,7 +535,7 @@ func (d *DefaultDialer) NewUDPListenerConn(logger logger.Logger, network string,
 		IsExempt: func() bool {
 			return d.networkManager.AutoRedirectOutputMark() != 0
 		},
-	})
+	}
 }
 
 func (d *DefaultDialer) trackConn(ctx context.Context, destination M.Socksaddr, conn net.Conn, err error) (net.Conn, error) {
