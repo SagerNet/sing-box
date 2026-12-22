@@ -65,7 +65,11 @@ func (t *Transport) Reset() {
 
 func (t *Transport) Exchange(ctx context.Context, message *mDNS.Msg) (*mDNS.Msg, error) {
 	question := message.Question[0]
-	if question.Qtype != mDNS.TypeA && question.Qtype != mDNS.TypeAAAA {
+	switch question.Qtype {
+	case mDNS.TypeA, mDNS.TypeAAAA:
+	case mDNS.TypeHTTPS, mDNS.TypeSVCB:
+		return dns.FixedResponseStatus(message, mDNS.RcodeSuccess), nil
+	default:
 		return nil, E.New("only IP queries are supported by fakeip")
 	}
 	if question.Qtype == mDNS.TypeA && !t.inet4Enabled || question.Qtype == mDNS.TypeAAAA && !t.inet6Enabled {
