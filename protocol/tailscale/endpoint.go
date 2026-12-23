@@ -332,7 +332,7 @@ func (t *Endpoint) start(scope *adapter.Scope) error {
 				DialContext: func(ctx context.Context, network, address string) (net.Conn, error) {
 					return t.controlDialer.DialContext(ctx, network, M.ParseSocksaddr(address))
 				},
-				TLSClientConfig: environment.TLSConfig,
+				TLSClientConfig: environment.TLSConfig.Clone(),
 			},
 		},
 	})
