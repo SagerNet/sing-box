@@ -68,7 +68,7 @@ func NewTailcatOutbound(ctx context.Context, router adapter.Router, logger log.C
 			return nil, E.Cause(err, "parse pre_shared_key")
 		}
 	}
-	derpOptions, err := newTailcatDERPOptions(ctx, logger, options.TailcatDERPOptions)
+	derpOptions, err := newTailcatDERPOptions(ctx, logger, options.TailcatDERPOptions, options.DomainResolver)
 	if err != nil {
 		return nil, err
 	}

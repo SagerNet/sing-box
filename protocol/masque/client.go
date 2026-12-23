@@ -133,7 +133,7 @@ func NewClientEndpoint(ctx context.Context, router adapter.Router, logger log.Co
 		Protocol:             options.Protocol,
 		Path:                 options.Path,
 		HTTP2ConnectMode:     options.HTTP2ConnectMode,
-		OmitCapsuleContextID: options.CapsuleIncludeContextID != nil && !*options.CapsuleIncludeContextID,
+		OmitCapsuleContextID: options.DisableCapsuleContextID,
 		Address:              options.Address,
 		AdvertiseRoutes:      options.AdvertiseRoutes,
 		Handler:              clientEndpoint,

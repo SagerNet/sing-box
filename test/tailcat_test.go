@@ -9,7 +9,6 @@ import (
 	"crypto/sha256"
 	"crypto/tls"
 	"crypto/x509"
-	"encoding/hex"
 	"encoding/pem"
 	"io"
 	"net"
@@ -50,13 +49,15 @@ func TestTailcat(t *testing.T) {
 	var presharedKey [32]byte
 	_, err = rand.Read(presharedKey[:])
 	require.NoError(t, err)
-	derpServers := []option.TailcatDERPServer{{
-		Host:     "localhost",
-		IPv4:     loopback.String(),
-		IPv6:     "none",
-		DERPPort: derpPort,
+	derpServers := []option.DERPServerOptions{{
+		ServerOptions: option.ServerOptions{
+			Server:     loopback.String(),
+			ServerPort: derpPort,
+		},
 		STUNPort: stunPort,
-		CertName: "sha256-raw:" + hex.EncodeToString(certHash[:]),
+		OutboundTLSOptionsContainer: option.OutboundTLSOptionsContainer{
+			TLS: &option.OutboundTLSOptions{CertificateSHA256: [][]byte{certHash[:]}},
+		},
 	}}
 
 	startInstance(t, option.Options{

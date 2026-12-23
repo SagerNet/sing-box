@@ -159,7 +159,11 @@ func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextL
 	var customDERP *derp.Region
 	if len(options.DERPServers) > 0 {
 		homeDERP = 900
-		customDERP, err = newDERPRegion(homeDERP, options.DERPServers)
+		domainResolver := options.DomainResolver
+		if options.DERPDialer != nil && options.DERPDialer.DomainResolver != nil && options.DERPDialer.DomainResolver.Server != "" {
+			domainResolver = options.DERPDialer.DomainResolver
+		}
+		customDERP, err = newDERPRegion(ctx, logger, homeDERP, options.DERPServers, domainResolver)
 		if err != nil {
 			return nil, err
 		}
