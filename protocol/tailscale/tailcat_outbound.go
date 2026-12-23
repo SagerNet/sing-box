@@ -103,7 +103,7 @@ func (o *TailcatOutbound) Start(stage adapter.StartStage, scope *adapter.Scope) 
 	if stage != adapter.StartStateInitialize {
 		return nil
 	}
-	environment, err := newEnvironment(o.ctx, o.logger, o.dialer, nil, nil)
+	environment, err := newEnvironment(o.ctx, o.logger, o.dialer, o.dialer.(dialer.ResolveDialer).QueryOptions(), nil)
 	if err != nil {
 		return err
 	}
