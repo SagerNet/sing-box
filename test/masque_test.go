@@ -248,7 +248,7 @@ func TestMASQUEHTTP2ConnectMode(t *testing.T) {
 				Path:                    "/vpn",
 				Protocol:                "example-ip",
 				HTTP2ConnectMode:        mode,
-				CapsuleIncludeContextID: common.Ptr(false),
+				DisableCapsuleContextID: true,
 				Address:                 []netip.Prefix{address},
 				OnDemand:                true,
 			}, reserveLoopbackTCPPort(t), ""))

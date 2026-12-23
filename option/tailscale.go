@@ -1,6 +1,7 @@
 package option
 
 import (
+	"context"
 	"net/netip"
 	"net/url"
 	"reflect"
@@ -14,32 +15,32 @@ import (
 
 type TailscaleEndpointOptions struct {
 	DialerOptions
-	StateDirectory             string                     `json:"state_directory,omitempty"`
-	AuthKey                    string                     `json:"auth_key,omitempty"`
-	ControlURL                 string                     `json:"control_url,omitempty"`
-	Ephemeral                  bool                       `json:"ephemeral,omitempty"`
-	Hostname                   string                     `json:"hostname,omitempty"`
-	AcceptRoutes               bool                       `json:"accept_routes,omitempty"`
-	ExitNode                   string                     `json:"exit_node,omitempty"`
-	ExitNodeAllowLANAccess     bool                       `json:"exit_node_allow_lan_access,omitempty"`
-	AdvertiseRoutes            []netip.Prefix             `json:"advertise_routes,omitempty"`
-	AdvertiseExitNode          bool                       `json:"advertise_exit_node,omitempty"`
-	AdvertiseTags              LegacyListable[string]     `json:"advertise_tags,omitempty"`
-	DERPDialer                 *DialerOptions             `json:"derp_dialer,omitempty"`
-	DERPRegion                 int                        `json:"derp_region,omitempty"`
-	DERPServers                []TailcatDERPServer        `json:"derp_servers,omitempty"`
-	DisableControlDERPServers  bool                       `json:"disable_control_derp_servers,omitempty"`
-	WireGuardDialer            *DialerOptions             `json:"wireguard_dialer,omitempty"`
-	ListenPort                 uint16                     `json:"listen_port,omitempty"`
-	RelayServerPort            *uint16                    `json:"relay_server_port,omitempty"`
-	RelayServerStaticEndpoints []netip.AddrPort           `json:"relay_server_static_endpoints,omitempty"`
-	SystemInterface            bool                       `json:"system_interface,omitempty"`
-	SystemInterfaceName        string                     `json:"system_interface_name,omitempty"`
-	SystemInterfaceMTU         uint32                     `json:"system_interface_mtu,omitempty"`
-	UDPTimeout                 UDPTimeoutCompat           `json:"udp_timeout,omitempty"`
-	SSHServer                  *TailscaleSSHServerOptions `json:"ssh_server,omitempty"`
-	TaildropDirectory          string                     `json:"taildrop_directory,omitempty"`
-	OnDemand                   bool                       `json:"on_demand,omitempty"`
+	StateDirectory             string                                `json:"state_directory,omitempty"`
+	AuthKey                    string                                `json:"auth_key,omitempty"`
+	ControlURL                 string                                `json:"control_url,omitempty"`
+	Ephemeral                  bool                                  `json:"ephemeral,omitempty"`
+	Hostname                   string                                `json:"hostname,omitempty"`
+	AcceptRoutes               bool                                  `json:"accept_routes,omitempty"`
+	ExitNode                   string                                `json:"exit_node,omitempty"`
+	ExitNodeAllowLANAccess     bool                                  `json:"exit_node_allow_lan_access,omitempty"`
+	AdvertiseRoutes            badoption.Listable[netip.Prefix]      `json:"advertise_routes,omitempty"`
+	AdvertiseExitNode          bool                                  `json:"advertise_exit_node,omitempty"`
+	AdvertiseTags              LegacyListable[string]                `json:"advertise_tags,omitempty"`
+	DERPDialer                 *DialerOptions                        `json:"derp_dialer,omitempty"`
+	DERPRegion                 int                                   `json:"derp_region,omitempty"`
+	DERPServers                badoption.Listable[DERPServerOptions] `json:"derp_servers,omitempty"`
+	DisableControlDERPServers  bool                                  `json:"disable_control_derp_servers,omitempty"`
+	WireGuardDialer            *DialerOptions                        `json:"wireguard_dialer,omitempty"`
+	ListenPort                 uint16                                `json:"listen_port,omitempty"`
+	RelayServerPort            *uint16                               `json:"relay_server_port,omitempty"`
+	RelayServerStaticEndpoints []netip.AddrPort                      `json:"relay_server_static_endpoints,omitempty"`
+	SystemInterface            bool                                  `json:"system_interface,omitempty"`
+	SystemInterfaceName        string                                `json:"system_interface_name,omitempty"`
+	SystemInterfaceMTU         uint32                                `json:"system_interface_mtu,omitempty"`
+	UDPTimeout                 UDPTimeoutCompat                      `json:"udp_timeout,omitempty"`
+	SSHServer                  *TailscaleSSHServerOptions            `json:"ssh_server,omitempty"`
+	TaildropDirectory          string                                `json:"taildrop_directory,omitempty"`
+	OnDemand                   bool                                  `json:"on_demand,omitempty"`
 }
 
 type _TailscaleSSHServerOptions struct {
@@ -154,6 +155,40 @@ func (d DERPVerifyClientURLOptions) DescribeSchema(builder schema.Builder) (*sch
 		return nil, err
 	}
 	objectForm.Properties.Put("url", schema.StringNode())
+	return schema.AnyOf(schema.StringNode(), objectForm), nil
+}
+
+type _DERPServerOptions struct {
+	ServerOptions
+	STUNPort uint16 `json:"stun_port,omitempty"`
+	OutboundTLSOptionsContainer
+}
+
+type DERPServerOptions _DERPServerOptions
+
+func (o DERPServerOptions) MarshalJSON() ([]byte, error) {
+	if o == (DERPServerOptions{ServerOptions: ServerOptions{Server: o.Server}}) {
+		return json.Marshal(o.Server)
+	}
+	return json.Marshal(_DERPServerOptions(o))
+}
+
+func (o *DERPServerOptions) UnmarshalJSONContext(ctx context.Context, content []byte) error {
+	var server string
+	err := json.Unmarshal(content, &server)
+	if err == nil {
+		*o = DERPServerOptions{ServerOptions: ServerOptions{Server: server}}
+		return nil
+	}
+	return json.UnmarshalContextDisallowUnknownFields(ctx, content, (*_DERPServerOptions)(o))
+}
+
+func (o DERPServerOptions) DescribeSchema(builder schema.Builder) (*schema.Node, error) {
+	objectForm := schema.StrictObject()
+	err := builder.FlattenStruct(objectForm, reflect.TypeFor[DERPServerOptions]())
+	if err != nil {
+		return nil, err
+	}
 	return schema.AnyOf(schema.StringNode(), objectForm), nil
 }
 
