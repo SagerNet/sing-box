@@ -158,18 +158,18 @@ func WriteMessage(writer io.Writer, messageId uint16, message *mDNS.Msg) error {
 func writeMessage(writer io.Writer, messageId uint16, message *mDNS.Msg, tcpKeepalive bool) error {
 	exMessage := message.Copy()
 	exMessage.Id = messageId
-	exMessage.Compress = true
 	if tcpKeepalive && !exMessage.Response {
 		dns.SetTCPKeepalive(exMessage, 0)
 	}
 	buffer := buf.NewSize(3 + exMessage.Len())
 	defer buffer.Release()
+	exMessage.Compress = true
 	lengthBuffer := buffer.Extend(2)
 	rawMessage, err := exMessage.PackBuffer(buffer.FreeBytes())
 	if err != nil {
 		return err
 	}
 	binary.BigEndian.PutUint16(lengthBuffer, uint16(len(rawMessage)))
-	buffer.Truncate(2 + len(rawMessage))
+	common.Must1(buffer.Write(rawMessage))
 	return common.Error(writer.Write(buffer.Bytes()))
 }
