@@ -64,7 +64,7 @@ func NewTailcatInbound(ctx context.Context, router adapter.Router, logger log.Co
 		}
 		users = append(users, tailcat.User{Name: user.Name, PublicKey: publicKey})
 	}
-	derpOptions, err := newTailcatDERPOptions(ctx, logger, options.TailcatDERPOptions)
+	derpOptions, err := newTailcatDERPOptions(ctx, logger, options.TailcatDERPOptions, options.DomainResolver)
 	if err != nil {
 		return nil, err
 	}
