@@ -293,7 +293,25 @@ func (t *Endpoint) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 }
 
 func (t *Endpoint) start(scope *adapter.Scope) error {
-	environment, err := newEnvironment(t.ctx, t.logger, t.controlDialer, t.derpDialer, t.wireGuardDialer)
+	var derpDialer N.Dialer
+	queryOptions := t.controlDialer.(dialer.ResolveDialer).QueryOptions()
+	if t.derpDialer != nil {
+		var err error
+		derpDialer, err = dialer.NewWithOptions(dialer.Options{
+			Context: t.ctx,
+			Options: *t.derpDialer,
+		})
+		if err != nil {
+			return E.Cause(err, "create DERP dialer")
+		}
+		if resolver := t.derpDialer.DomainResolver; resolver != nil && resolver.Server != "" {
+			queryOptions, err = dialer.NewDNSQueryOptions(t.ctx, resolver, true)
+			if err != nil {
+				return E.Cause(err, "create DERP domain resolver")
+			}
+		}
+	}
+	environment, err := newEnvironment(t.ctx, t.logger, derpDialer, queryOptions, t.wireGuardDialer)
 	if err != nil {
 		return err
 	}
