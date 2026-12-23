@@ -16,12 +16,12 @@ type IKEv2EndpointOptions struct {
 }
 
 type IKEv2ProtocolOptions struct {
-	IKEProposals  []string           `json:"ike_proposals,omitempty"`
-	ESPProposals  []string           `json:"esp_proposals,omitempty"`
-	PostQuantum   string             `json:"post_quantum,omitempty" enum:"preferred,required"`
-	DPDInterval   badoption.Duration `json:"dpd_interval,omitempty"`
-	IKELifetime   badoption.Duration `json:"ike_lifetime,omitempty"`
-	ChildLifetime badoption.Duration `json:"child_lifetime,omitempty"`
+	IKEProposals  badoption.Listable[string] `json:"ike_proposals,omitempty"`
+	ESPProposals  badoption.Listable[string] `json:"esp_proposals,omitempty"`
+	PostQuantum   string                     `json:"post_quantum,omitempty" enum:"preferred,required"`
+	DPDInterval   badoption.Duration         `json:"dpd_interval,omitempty"`
+	IKELifetime   badoption.Duration         `json:"ike_lifetime,omitempty"`
+	ChildLifetime badoption.Duration         `json:"child_lifetime,omitempty"`
 }
 
 type IKEv2ClientEndpointOptions struct {
@@ -79,9 +79,9 @@ type IKEv2ServerEndpointOptions struct {
 	ClientCertificatePath string                           `json:"client_certificate_path,omitempty"`
 	EAPTLS                *IKEv2ServerEAPTLSOptions        `json:"eap_tls,omitempty"`
 	Address               badoption.Listable[netip.Prefix] `json:"address"`
-	AdvertiseRoutes       []netip.Prefix                   `json:"advertise_routes,omitempty"`
+	AdvertiseRoutes       badoption.Listable[netip.Prefix] `json:"advertise_routes,omitempty"`
 	DNS                   badoption.Listable[netip.Addr]   `json:"dns,omitempty"`
-	SplitDNSDomains       []string                         `json:"split_dns_domains,omitempty"`
+	SplitDNSDomains       badoption.Listable[string]       `json:"split_dns_domains,omitempty"`
 }
 
 type IKEv2ServerEAPTLSOptions struct {
