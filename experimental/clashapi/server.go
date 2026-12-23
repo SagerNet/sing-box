@@ -6,6 +6,7 @@ import (
 	"errors"
 	"net"
 	"net/http"
+	"net/url"
 	"os"
 	"runtime"
 	"strings"
@@ -110,7 +111,7 @@ func NewServer(ctx context.Context, logFactory log.ObservableFactory, options op
 		AllowPrivateNetwork: options.AccessControlAllowPrivateNetwork,
 		MaxAge:              300,
 	})
-	chiRouter.Use(cors.Handler)
+	chiRouter.Use(cors.Handler, webSocketOrigin)
 	chiRouter.Group(func(r chi.Router) {
 		r.Use(authentication(options.Secret))
 		r.Get("/", hello(options.ExternalUI != ""))
@@ -179,6 +180,21 @@ func (s *Server) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 		}()
 	}
 	return nil
+}
+
+func webSocketOrigin(next http.Handler) http.Handler {
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		origin := r.Header.Get("Origin")
+		if r.Header.Get("Upgrade") == "websocket" && origin != "" && w.Header().Get("Access-Control-Allow-Origin") == "" {
+			originURL, err := url.Parse(origin)
+			if err != nil || !strings.EqualFold(originURL.Host, r.Host) {
+				render.Status(r, http.StatusForbidden)
+				render.JSON(w, r, ErrForbidden)
+				return
+			}
+		}
+		next.ServeHTTP(w, r)
+	})
 }
 
 func authentication(serverSecret string) func(next http.Handler) http.Handler {
