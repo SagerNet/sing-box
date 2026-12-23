@@ -358,6 +358,9 @@ jobs:
           PKG_VERSION="${{ needs.calculate_version.outputs.version }}"
           PKG_VERSION="${PKG_VERSION//-/\~}"
           echo "PKG_VERSION=${PKG_VERSION}" >> "${GITHUB_ENV}"
+      - name: Detect track
+        if: matrix.debian != '' || matrix.rpm != ''
+        run: bash .github/detect_track.sh
       - name: Package DEB
         if: matrix.debian != ''
         run: |
@@ -366,6 +369,7 @@ jobs:
           sudo apt-get install -y debsigs
           cp .fpm_systemd .fpm
           fpm -t deb \
+            --name "$NAME" \
             -v "$PKG_VERSION" \
             -p "dist/sing-box_${{ needs.calculate_version.outputs.version }}_${{ matrix.os }}_${{ matrix.debian }}.deb" \
             --architecture ${{ matrix.debian }} \
@@ -383,6 +387,7 @@ jobs:
           echo '%_rpmformat 4' > "$HOME/.rpmmacros"
           cp .fpm_systemd .fpm
           fpm -t rpm \
+            --name "$NAME" \
             -v "$PKG_VERSION" \
             -p "dist/sing-box_${{ needs.calculate_version.outputs.version }}_${{ matrix.os }}_${{ matrix.rpm }}.rpm" \
             --architecture ${{ matrix.rpm }} \
@@ -1669,6 +1674,7 @@ jobs:
     if: "!failure() && github.event_name == 'workflow_dispatch' && (inputs.build == 'All' || inputs.build == 'Binary' || inputs.build == 'Android' || inputs.build == 'Windows' || inputs.build == 'Linux' || inputs.build == 'Apple-release' || inputs.build == 'macOS-standalone' || inputs.build == 'iOS-jailbreak')"
     runs-on: ubuntu-latest
     permissions:
+      actions: write
       contents: write
       id-token: write
       attestations: write
@@ -1731,6 +1737,7 @@ jobs:
         run: |-
           export PATH="$PATH:$HOME/go/bin"
           ghr --replace -p 5 "v${VERSION}" dist
+          gh workflow run update-packages.yml --ref "$GITHUB_REF_NAME"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
   cache_gc:

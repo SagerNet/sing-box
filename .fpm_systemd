@@ -7,6 +7,11 @@
 --vendor SagerNet
 --maintainer "nekohasekai <contact-git@sekai.icu>"
 --deb-field "Bug: https://github.com/SagerNet/sing-box/issues"
+--conflicts sing-box
+--conflicts sing-box-beta
+--conflicts sing-box-testing
+--conflicts sing-box-oldstable
+--deb-field "Replaces: sing-box, sing-box-beta, sing-box-testing, sing-box-oldstable"
 --no-deb-generate-changes
 --config-files /etc/sing-box/config.json
 --after-install release/config/sing-box.postinst
