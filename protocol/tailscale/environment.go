@@ -20,7 +20,7 @@ import (
 	"github.com/sagernet/sing/service"
 )
 
-func newEnvironment(ctx context.Context, logger logger.ContextLogger, outboundDialer N.Dialer, derpOptions, wireGuardOptions *option.DialerOptions) (tailscale.Environment, error) {
+func newEnvironment(ctx context.Context, logger logger.ContextLogger, derpDialer N.Dialer, queryOptions adapter.DNSQueryOptions, wireGuardOptions *option.DialerOptions) (tailscale.Environment, error) {
 	networkManager := service.FromContext[adapter.NetworkManager](ctx)
 	platformInterface := service.FromContext[adapter.PlatformInterface](ctx)
 	if platformInterface != nil && platformInterface.UsePlatformNetworkInterfaces() {
@@ -33,24 +33,10 @@ func newEnvironment(ctx context.Context, logger logger.ContextLogger, outboundDi
 	if err != nil {
 		return tailscale.Environment{}, err
 	}
-	dnsRouter := service.FromContext[adapter.DNSRouter](ctx)
-	queryOptions := outboundDialer.(dialer.ResolveDialer).QueryOptions()
-	var derpDialer N.Dialer = directDialer
-	if derpOptions != nil {
-		derpDialer, err = dialer.NewWithOptions(dialer.Options{
-			Context: ctx,
-			Options: *derpOptions,
-		})
-		if err != nil {
-			return tailscale.Environment{}, E.Cause(err, "create DERP dialer")
-		}
-		if resolver := derpOptions.DomainResolver; resolver != nil && resolver.Server != "" {
-			queryOptions, err = dialer.NewDNSQueryOptions(ctx, resolver, true)
-			if err != nil {
-				return tailscale.Environment{}, E.Cause(err, "create DERP domain resolver")
-			}
-		}
+	if derpDialer == nil {
+		derpDialer = directDialer
 	}
+	dnsRouter := service.FromContext[adapter.DNSRouter](ctx)
 	udpDialer := directDialer
 	var udpDetour N.Dialer
 	if wireGuardOptions != nil {
