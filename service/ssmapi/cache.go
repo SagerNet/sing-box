@@ -117,7 +117,12 @@ func (s *Service) decodeCache(cacheBinary []byte) error {
 		if !loaded {
 			continue
 		}
-		userManager.usersMap = typedMap(entry.Value.Users)
+		if entry.Value.Users != nil {
+			for _, user := range entry.Value.Users.Entries() {
+				userManager.userNames = append(userManager.userNames, user.Key)
+				userManager.usersMap[user.Key] = user.Value
+			}
+		}
 		_ = userManager.postUpdate(false)
 	}
 	return nil
@@ -165,13 +170,9 @@ func (s *Service) encodeCache() ([]byte, error) {
 				userUDPSessions.Put(user, udpSessions.Load())
 			}
 		}
-		userManager := s.users[tag]
-		if userManager != nil && len(userManager.usersMap) > 0 {
-			userMap = new(badjson.TypedMap[string, string])
-			for username, password := range userManager.usersMap {
-				if username != "" && password != "" {
-					userMap.Put(username, password)
-				}
+		for _, user := range s.users[tag].List() {
+			if user.UserName != "" && user.Password != "" {
+				userMap.Put(user.UserName, user.Password)
 			}
 		}
 		endpoints.Put(tag, &EndpointCache{
@@ -187,7 +188,7 @@ func (s *Service) encodeCache() ([]byte, error) {
 			UserDownlinkPackets:   sortTypedMap(userDownlinkPackets),
 			UserTCPSessions:       sortTypedMap(userTCPSessions),
 			UserUDPSessions:       sortTypedMap(userUDPSessions),
-			Users:                 sortTypedMap(userMap),
+			Users:                 userMap,
 		})
 	}
 	var buffer bytes.Buffer
@@ -223,16 +224,6 @@ func typedAtomicInt64Map(trafficMap *badjson.TypedMap[string, int64]) map[string
 			counter := new(atomic.Int64)
 			counter.Store(entry.Value)
 			result[entry.Key] = counter
-		}
-	}
-	return result
-}
-
-func typedMap[T comparable](trafficMap *badjson.TypedMap[string, T]) map[string]T {
-	result := make(map[string]T)
-	if trafficMap != nil {
-		for _, entry := range trafficMap.Entries() {
-			result[entry.Key] = entry.Value
 		}
 	}
 	return result

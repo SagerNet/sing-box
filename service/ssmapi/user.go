@@ -1,14 +1,17 @@
 package ssmapi
 
 import (
+	"slices"
 	"sync"
 
 	"github.com/sagernet/sing-box/adapter"
+	"github.com/sagernet/sing/common"
 	E "github.com/sagernet/sing/common/exceptions"
 )
 
 type UserManager struct {
 	access         sync.Mutex
+	userNames      []string
 	usersMap       map[string]string
 	server         adapter.ManagedSSMServer
 	trafficManager *TrafficManager
@@ -23,18 +26,15 @@ func NewUserManager(inbound adapter.ManagedSSMServer, trafficManager *TrafficMan
 }
 
 func (m *UserManager) postUpdate(updated bool) error {
-	users := make([]string, 0, len(m.usersMap))
-	uPSKs := make([]string, 0, len(m.usersMap))
-	for username, password := range m.usersMap {
-		users = append(users, username)
-		uPSKs = append(uPSKs, password)
-	}
-	err := m.server.UpdateUsers(users, uPSKs)
+	uPSKs := common.Map(m.userNames, func(username string) string {
+		return m.usersMap[username]
+	})
+	err := m.server.UpdateUsers(slices.Clone(m.userNames), uPSKs)
 	if err != nil {
 		return err
 	}
 	if updated {
-		m.trafficManager.UpdateUsers(users)
+		m.trafficManager.UpdateUsers(m.userNames)
 	}
 	return nil
 }
@@ -42,15 +42,12 @@ func (m *UserManager) postUpdate(updated bool) error {
 func (m *UserManager) List() []*UserObject {
 	m.access.Lock()
 	defer m.access.Unlock()
-
-	users := make([]*UserObject, 0, len(m.usersMap))
-	for username, password := range m.usersMap {
-		users = append(users, &UserObject{
+	return common.Map(m.userNames, func(username string) *UserObject {
+		return &UserObject{
 			UserName: username,
-			Password: password,
-		})
-	}
-	return users
+			Password: m.usersMap[username],
+		}
+	})
 }
 
 func (m *UserManager) Add(username string, password string) error {
@@ -59,6 +56,7 @@ func (m *UserManager) Add(username string, password string) error {
 	if _, found := m.usersMap[username]; found {
 		return E.New("user ", username, " already exists")
 	}
+	m.userNames = append(m.userNames, username)
 	m.usersMap[username] = password
 	return m.postUpdate(true)
 }
@@ -75,6 +73,9 @@ func (m *UserManager) Get(username string) (string, bool) {
 func (m *UserManager) Update(username string, password string) error {
 	m.access.Lock()
 	defer m.access.Unlock()
+	if _, found := m.usersMap[username]; !found {
+		m.userNames = append(m.userNames, username)
+	}
 	m.usersMap[username] = password
 	return m.postUpdate(true)
 }
@@ -82,6 +83,10 @@ func (m *UserManager) Update(username string, password string) error {
 func (m *UserManager) Delete(username string) error {
 	m.access.Lock()
 	defer m.access.Unlock()
+	index := slices.Index(m.userNames, username)
+	if index != -1 {
+		m.userNames = slices.Delete(m.userNames, index, index+1)
+	}
 	delete(m.usersMap, username)
 	return m.postUpdate(true)
 }
