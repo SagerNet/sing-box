@@ -77,19 +77,20 @@ func New(options Options) (Device, error) {
 
 func newStack(options Options, memoryTun *tun.MemoryTun) (*tun.Go, error) {
 	return tun.NewGo(tun.StackOptions{
-		Context:         options.Context,
-		Tun:             memoryTun,
-		TunOptions:      tun.Options{MTU: options.MTU},
-		UDPTimeout:      options.UDPTimeout,
-		ICMPTimeout:     options.ICMPTimeout,
-		UDPMapping:      options.UDPMapping,
-		UDPFiltering:    options.UDPFiltering,
-		UDPNATMax:       options.UDPNATMax,
-		Handler:         options.Handler,
-		Logger:          options.Logger,
-		InterfaceFinder: options.InterfaceFinder,
-		MemoryPressure:  options.MemoryPressure,
-		PortReservation: options.portReservation,
+		Context:              options.Context,
+		Tun:                  memoryTun,
+		TunOptions:           tun.Options{MTU: options.MTU},
+		TCPCongestionControl: "bbr",
+		UDPTimeout:           options.UDPTimeout,
+		ICMPTimeout:          options.ICMPTimeout,
+		UDPMapping:           options.UDPMapping,
+		UDPFiltering:         options.UDPFiltering,
+		UDPNATMax:            options.UDPNATMax,
+		Handler:              options.Handler,
+		Logger:               options.Logger,
+		InterfaceFinder:      options.InterfaceFinder,
+		MemoryPressure:       options.MemoryPressure,
+		PortReservation:      options.portReservation,
 	})
 }
 
