@@ -453,7 +453,6 @@ func (c *Client) ExchangeAsync(ctx context.Context, transport adapter.DNSTranspo
 }
 
 func (c *Client) Lookup(ctx context.Context, transport adapter.DNSTransport, domain string, options adapter.DNSQueryOptions, responseChecker func(response *dns.Msg) bool) ([]netip.Addr, error) {
-	domain = FqdnToDomain(domain)
 	dnsName := dns.Fqdn(domain)
 	var strategy C.DomainStrategy
 	if options.LookupStrategy != C.DomainStrategyAsIS {

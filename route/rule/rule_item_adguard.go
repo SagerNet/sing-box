@@ -1,8 +1,6 @@
 package rule
 
 import (
-	"strings"
-
 	"github.com/sagernet/sing-box/adapter"
 	"github.com/sagernet/sing/common/domain"
 )
@@ -26,16 +24,11 @@ func NewRawAdGuardDomainItem(matcher *domain.AdGuardMatcher) *AdGuardDomainItem 
 }
 
 func (r *AdGuardDomainItem) Match(metadata *adapter.InboundContext) bool {
-	var domainHost string
-	if metadata.Domain != "" {
-		domainHost = metadata.Domain
-	} else {
-		domainHost = metadata.Destination.Fqdn
-	}
+	domainHost := metadata.DomainForMatch()
 	if domainHost == "" {
 		return false
 	}
-	return r.matcher.Match(strings.ToLower(domainHost))
+	return r.matcher.Match(domainHost)
 }
 
 func (r *AdGuardDomainItem) String() string {

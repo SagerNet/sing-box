@@ -44,16 +44,11 @@ func (r *PreferredByDNSItem) Start() error {
 }
 
 func (r *PreferredByDNSItem) Match(metadata *adapter.InboundContext) bool {
-	var domainHost string
-	if metadata.Domain != "" {
-		domainHost = metadata.Domain
-	} else {
-		domainHost = metadata.Destination.Fqdn
-	}
+	domainHost := metadata.DomainForMatch()
 	if domainHost == "" {
 		return false
 	}
-	canonical := mDNS.CanonicalName(domainHost)
+	canonical := mDNS.Fqdn(domainHost)
 	for _, transport := range r.transports {
 		if transport.PreferredDomain(canonical) {
 			return true

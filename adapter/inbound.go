@@ -4,6 +4,7 @@ import (
 	"context"
 	"net"
 	"net/netip"
+	"strings"
 	"time"
 
 	"github.com/sagernet/sing-box/common/interrupt"
@@ -128,6 +129,14 @@ func (c *InboundContext) ResetRuleMatchCache() {
 	c.DestinationAddressMatch = false
 	c.DestinationPortMatch = false
 	c.DeferredIPCIDRMatchGroups = 0
+}
+
+func (c *InboundContext) DomainForMatch() string {
+	domain := c.Domain
+	if domain == "" {
+		domain = c.Destination.Fqdn
+	}
+	return strings.ToLower(strings.TrimSuffix(domain, "."))
 }
 
 func (c *InboundContext) DNSResponseAddressesForMatch() []netip.Addr {
