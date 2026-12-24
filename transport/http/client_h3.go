@@ -18,6 +18,7 @@ import (
 	"github.com/sagernet/sing-box/common/httpclient"
 	C "github.com/sagernet/sing-box/constant"
 	"github.com/sagernet/sing-quic"
+	congestion_meta2 "github.com/sagernet/sing-quic/congestion_meta2"
 	E "github.com/sagernet/sing/common/exceptions"
 	M "github.com/sagernet/sing/common/metadata"
 	N "github.com/sagernet/sing/common/network"
@@ -126,6 +127,7 @@ func (c *http3ClientImpl) dialConn(ctx context.Context, offer *dialOffer) (*http
 		if err != nil {
 			rawConn.Close()
 		} else {
+			quicConn.SetCongestionControl(congestion_meta2.NewBbrSenderWithProfile(quicConn.InitialPacketSize(), congestion_meta2.ProfileStandard))
 			context.AfterFunc(quicConn.Context(), func() {
 				rawConn.Close()
 			})

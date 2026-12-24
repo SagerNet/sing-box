@@ -10,6 +10,7 @@ import (
 	"github.com/sagernet/quic-go"
 	"github.com/sagernet/quic-go/http3"
 	box "github.com/sagernet/sing-box"
+	congestion_meta2 "github.com/sagernet/sing-quic/congestion_meta2"
 	M "github.com/sagernet/sing/common/metadata"
 	N "github.com/sagernet/sing/common/network"
 )
@@ -32,6 +33,7 @@ func initializeHTTP3Client(instance *box.Box) error {
 					udpConn.Close()
 					return nil, dErr
 				}
+				quicConn.SetCongestionControl(congestion_meta2.NewBbrSenderWithProfile(quicConn.InitialPacketSize(), congestion_meta2.ProfileStandard))
 				go func() {
 					<-quicConn.Context().Done()
 					udpConn.Close()

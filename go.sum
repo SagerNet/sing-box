@@ -279,8 +279,8 @@ github.com/sagernet/sing v0.9.7-0.20261228055619-d56611d3a94d h1:XEg9ingq8LVuwu2
 github.com/sagernet/sing v0.9.7-0.20261228055619-d56611d3a94d/go.mod h1:K3Owt3xPhHugvlnlPPxZJ/exXdaJfEPOTNorGk4AXjo=
 github.com/sagernet/sing-anytls v0.0.0-20261130041010-3d7db6ab4eb1 h1:ZzcpfoMH6J7ZSqEdC98mV34gHgj3yTbDJOTyzrlm7bo=
 github.com/sagernet/sing-anytls v0.0.0-20261130041010-3d7db6ab4eb1/go.mod h1:VRKLnj0ObEsN228h+zuzf91p+6sjtYE8SBaLPVsBy5o=
-github.com/sagernet/sing-cloudflared v0.1.4-0.20261222102955-90d26f53df6a h1:Px+jcE13+3/urNVH7QV+giiDn6ZVYhVpdu3dW4wxyi8=
-github.com/sagernet/sing-cloudflared v0.1.4-0.20261222102955-90d26f53df6a/go.mod h1:7vngyBNShfp3ULUURR3k+zOf7tjZEkhe9Thfi8w9zOQ=
+github.com/sagernet/sing-cloudflared v0.1.4-0.20261228133244-51adfce56aec h1:/5SoTquI/hxaxJqxNS+pkFvFgGaaNIh2aH6a8pHDUl8=
+github.com/sagernet/sing-cloudflared v0.1.4-0.20261228133244-51adfce56aec/go.mod h1:Rw6qYJKp25KTivH5E6FyOuh1faJEIkFVRWE6FduYUVA=
 github.com/sagernet/sing-ffi v0.1.0-beta.9 h1:Loe92XmGFzVUF89kzPWI6oIBmVi0TWtKVNgPhEsLrBs=
 github.com/sagernet/sing-ffi v0.1.0-beta.9/go.mod h1:VBhmK+uGF8gCrDmiBNoyfKcP3GmRuXTOFsl8Coxumxk=
 github.com/sagernet/sing-ikev2 v0.0.0-20261228091829-f5e460948da9 h1:BXgBdjhlUgFTZCo6WXabJBjLMvq4/zhl4DeJ/yYU+y4=
