@@ -57,6 +57,10 @@
         "macos/arm64", "macos/amd64"
       ],
       "tags_append": ["with_dhcp", "grpcnotrace"],
+      "overlay": {
+        "internal/cpu/cpu_arm64_other.go": "",
+        "internal/cpu/cpu_arm64_ios.go": "overlay/cpu_arm64_ios.go"
+      },
       "overrides": [
         { "match": { "os": "ios" }, "tags_append": ["with_low_memory"] },
         { "match": { "os": "tvos" }, "tags_append": ["with_low_memory"] }
