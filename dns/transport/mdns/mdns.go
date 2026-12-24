@@ -290,29 +290,39 @@ func (t *Transport) queryTargets() ([]queryTarget, error) {
 }
 
 func (t *Transport) fetchInterfaces() ([]control.Interface, error) {
-	finder := t.networkManager.InterfaceFinder()
+	var (
+		hostInterfaces []control.Interface
+		myInterfaces   []string
+	)
+	if monitor := t.networkManager.InterfaceMonitor(); monitor != nil {
+		hostInterfaces = t.networkManager.InterfaceFinder().Interfaces()
+		myInterfaces = monitor.MyInterfaces()
+	} else {
+		var err error
+		hostInterfaces, err = control.Interfaces()
+		if err != nil {
+			return nil, E.Cause(err, "mdns: list interfaces")
+		}
+	}
 	var interfaces []control.Interface
 	if len(t.interfaceNames) > 0 {
 		for _, interfaceName := range t.interfaceNames {
-			iface, err := finder.ByName(interfaceName)
-			if err != nil {
+			iface := common.Find(hostInterfaces, func(iface control.Interface) bool {
+				return iface.Name == interfaceName
+			})
+			if iface.Name == "" {
 				t.logger.Warn("mdns: interface ", interfaceName, " not found")
 				continue
 			}
-			if !isUsableInterface(*iface) {
+			if !isUsableInterface(iface, myInterfaces) {
 				t.logger.Warn("mdns: interface ", interfaceName, " is not usable")
 				continue
 			}
-			interfaces = append(interfaces, *iface)
+			interfaces = append(interfaces, iface)
 		}
 	} else {
-		var myInterfaces []string
-		interfaceMonitor := t.networkManager.InterfaceMonitor()
-		if interfaceMonitor != nil {
-			myInterfaces = interfaceMonitor.MyInterfaces()
-		}
-		interfaces = common.Filter(finder.Interfaces(), func(iface control.Interface) bool {
-			return isUsableInterface(iface) && iface.Flags&net.FlagPointToPoint == 0 && !slices.Contains(myInterfaces, iface.Name)
+		interfaces = common.Filter(hostInterfaces, func(iface control.Interface) bool {
+			return isUsableInterface(iface, myInterfaces) && iface.Flags&net.FlagPointToPoint == 0
 		})
 	}
 	if len(interfaces) == 0 {
@@ -321,10 +331,11 @@ func (t *Transport) fetchInterfaces() ([]control.Interface, error) {
 	return interfaces, nil
 }
 
-func isUsableInterface(iface control.Interface) bool {
+func isUsableInterface(iface control.Interface, myInterfaces []string) bool {
 	return iface.Flags&net.FlagUp != 0 &&
 		iface.Flags&net.FlagMulticast != 0 &&
-		iface.Flags&net.FlagLoopback == 0
+		iface.Flags&net.FlagLoopback == 0 &&
+		!slices.Contains(myInterfaces, iface.Name)
 }
 
 func interfaceFamilies(iface control.Interface) (supports4, supports6 bool) {

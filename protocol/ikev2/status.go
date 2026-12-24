@@ -8,8 +8,11 @@ import (
 var _ adapter.VPNEndpoint = (*ClientEndpoint)(nil)
 
 func (c *ClientEndpoint) VPNStatus() adapter.VPNStatus {
-	status := adapter.VPNStatus{ProtocolName: C.VPNIKEv2}
 	clientStatus := c.client.Status()
+	status := adapter.VPNStatus{
+		ProtocolName: C.VPNIKEv2,
+		Suspended:    clientStatus.Suspended,
+	}
 	if clientStatus.TerminalError != nil {
 		status.Error = clientStatus.TerminalError.Error()
 	}

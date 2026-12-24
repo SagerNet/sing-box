@@ -17,13 +17,15 @@ type Stream interface {
 type Client interface {
 	Subscribe(ctx context.Context) (Stream, error)
 	Submit(ctx context.Context, endpointType string, request *daemon.VPNAuthResponseSubmission) error
+	RequestDeviceCode(ctx context.Context, target *daemon.VPNAuthTarget) error
 }
 
 func New(client daemon.StartedServiceClient, apiVersion int32) Client {
+	unified := unifiedClient{client}
 	if apiVersion < unifiedAPIVersion {
-		return &legacyClient{client}
+		return &legacyClient{unified}
 	}
-	return &unifiedClient{client}
+	return &unified
 }
 
 type unifiedClient struct {
@@ -61,5 +63,10 @@ func (s *unifiedStream) Recv() (*daemon.VPNStatusUpdate, error) {
 
 func (c *unifiedClient) Submit(ctx context.Context, _ string, request *daemon.VPNAuthResponseSubmission) error {
 	_, err := c.client.SubmitVPNAuthResponse(ctx, request)
+	return err
+}
+
+func (c *unifiedClient) RequestDeviceCode(ctx context.Context, target *daemon.VPNAuthTarget) error {
+	_, err := c.client.RequestVPNDeviceCode(ctx, target)
 	return err
 }

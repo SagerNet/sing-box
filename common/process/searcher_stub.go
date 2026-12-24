@@ -9,3 +9,7 @@ import (
 func NewSearcher(_ Config) (Searcher, error) {
 	return nil, os.ErrInvalid
 }
+
+func FindRunning(paths []string) ([]string, error) {
+	return nil, os.ErrInvalid
+}

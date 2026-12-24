@@ -5,10 +5,10 @@ package tailscale
 import (
 	"cmp"
 	"context"
-	"errors"
 	"net"
 	"net/http"
 	"net/netip"
+	"net/url"
 	"os"
 	"path/filepath"
 	"strings"
@@ -19,7 +19,6 @@ import (
 	"github.com/sagernet/sing-box/adapter"
 	"github.com/sagernet/sing-box/adapter/endpoint"
 	"github.com/sagernet/sing-box/common/dialer"
-	"github.com/sagernet/sing-box/common/filelock"
 	"github.com/sagernet/sing-box/common/iponly"
 	C "github.com/sagernet/sing-box/constant"
 	"github.com/sagernet/sing-box/dns"
@@ -33,6 +32,7 @@ import (
 	"github.com/sagernet/sing-tailscale/derp"
 	"github.com/sagernet/sing-tailscale/key"
 	"github.com/sagernet/sing-tun"
+	"github.com/sagernet/sing/common"
 	"github.com/sagernet/sing/common/buf"
 	"github.com/sagernet/sing/common/bufio"
 	E "github.com/sagernet/sing/common/exceptions"
@@ -69,6 +69,7 @@ type Endpoint struct {
 	network           adapter.NetworkManager
 	platformInterface adapter.PlatformInterface
 	controlDetour     string
+	domainResolver    *option.DomainResolveOptions
 	controlDialer     N.Dialer
 	derpDialer        *option.DialerOptions
 	wireGuardDialer   *option.DialerOptions
@@ -97,14 +98,14 @@ func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextL
 	stateDirectory := filemanager.BasePath(ctx, os.ExpandEnv(cmp.Or(options.StateDirectory, "tailscale")))
 	stateDirectory, _ = filepath.Abs(stateDirectory)
 	for _, it := range service.FromContext[adapter.EndpointManager](ctx).Endpoints() {
-		if other, isTailscale := it.(*Endpoint); isTailscale && sameStateDirectory(ctx, stateDirectory, other.stateDirectory) {
+		if other, isTailscale := it.(*Endpoint); isTailscale && endpoint.SameStateDirectory(ctx, stateDirectory, other.stateDirectory) {
 			return nil, E.New("Tailscale `state_directory` is already used by endpoint[", other.Tag(), "]: ", stateDirectory)
 		}
 	}
 	platformInterface := service.FromContext[adapter.PlatformInterface](ctx)
 	hostname := options.Hostname
 	if hostname == "" && platformInterface != nil {
-		hostname = platformInterface.TailscaleHostname()
+		hostname = platformInterface.DeviceHostname()
 	}
 	if options.SSHServer != nil && options.SSHServer.Enabled {
 		err := adapter.CheckSecurityFeature(ctx, "Tailscale `ssh_server`")
@@ -151,6 +152,9 @@ func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextL
 				return nil, err
 			}
 		}
+	}
+	if _, err := url.Parse(options.ControlURL); err != nil {
+		return nil, E.Cause(err, "parse control URL")
 	}
 	controlDialer, err := dialer.NewWithOptions(dialer.Options{
 		Context:          ctx,
@@ -214,6 +218,7 @@ func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextL
 		network:           networkManager,
 		platformInterface: platformInterface,
 		controlDetour:     options.Detour.Tag,
+		domainResolver:    options.DomainResolver,
 		controlDialer:     controlDialer,
 		derpDialer:        options.DERPDialer,
 		wireGuardDialer:   options.WireGuardDialer,
@@ -254,32 +259,27 @@ func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextL
 	return tailscaleEndpoint, nil
 }
 
-func sameStateDirectory(ctx context.Context, first, second string) bool {
-	if first == second {
-		return true
-	}
-	firstInfo, err := filemanager.Stat(ctx, first)
-	if err != nil {
-		return false
-	}
-	secondInfo, err := filemanager.Stat(ctx, second)
-	return err == nil && os.SameFile(firstInfo, secondInfo)
-}
-
 func (t *Endpoint) References() ([]string, []string) {
-	var references []string
+	var outbounds []string
+	var dnsServers []string
 	if t.controlDetour != "" {
-		references = append(references, t.controlDetour)
+		outbounds = append(outbounds, t.controlDetour)
+	}
+	if t.domainResolver != nil && t.domainResolver.Server != "" {
+		dnsServers = append(dnsServers, t.domainResolver.Server)
 	}
 	for _, options := range []*option.DialerOptions{t.derpDialer, t.wireGuardDialer} {
-		if options != nil && options.Detour.Tag != "" {
-			references = append(references, options.Detour.Tag)
+		if options == nil {
+			continue
+		}
+		if options.Detour.Tag != "" {
+			outbounds = append(outbounds, options.Detour.Tag)
+		}
+		if options.DomainResolver != nil && options.DomainResolver.Server != "" {
+			dnsServers = append(dnsServers, options.DomainResolver.Server)
 		}
 	}
-	if t.derpDialer != nil && t.derpDialer.DomainResolver != nil && t.derpDialer.DomainResolver.Server != "" {
-		return references, []string{t.derpDialer.DomainResolver.Server}
-	}
-	return references, nil
+	return common.Uniq(outbounds), common.Uniq(dnsServers)
 }
 
 func (t *Endpoint) Start(stage adapter.StartStage, scope *adapter.Scope) error {
@@ -320,21 +320,10 @@ func (t *Endpoint) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 }
 
 func (t *Endpoint) start(scope *adapter.Scope) error {
-	lockFile, err := filemanager.OpenFile(t.ctx, filepath.Join(t.stateDirectory, "tailscaled.state.lock"), os.O_CREATE|os.O_RDWR, 0o600)
+	err := endpoint.LockStateDirectory(t.ctx, scope, "Tailscale", t.stateDirectory, "tailscaled.state.lock")
 	if err != nil {
-		return E.Cause(err, "open Tailscale state directory lock")
+		return err
 	}
-	err = filelock.TryLock(lockFile)
-	if err != nil {
-		lockFile.Close()
-		if errors.Is(err, filelock.ErrLocked) {
-			return E.New("Tailscale state directory is already in use: ", t.stateDirectory)
-		}
-		return E.Cause(err, "lock Tailscale state directory ", t.stateDirectory)
-	}
-	scope.Add(func() error {
-		return E.Errors(filelock.Unlock(lockFile), lockFile.Close())
-	})
 	var derpDialer N.Dialer
 	queryOptions := t.controlDialer.(dialer.ResolveDialer).QueryOptions()
 	if t.derpDialer != nil {
@@ -397,7 +386,7 @@ func (t *Endpoint) start(scope *adapter.Scope) error {
 	}
 	err = t.client.Start(t.ctx, tailscale.StartOptions{
 		Environment:      environment,
-		ControlDialer:    &loggingDialer{Dialer: t.controlDialer, logger: t.logger},
+		ControlDialer:    &dialer.LoggingDialer{Dialer: t.controlDialer, Logger: t.logger},
 		PeerDialer:       t.device,
 		InboundHeadroom:  tun.MaxReturnHeadroom,
 		SSHHostKeys:      sshHostKeys,

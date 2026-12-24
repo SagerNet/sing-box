@@ -17,7 +17,7 @@ import (
 )
 
 type legacyClient struct {
-	client daemon.StartedServiceClient
+	unifiedClient
 }
 
 type legacyStream struct {

@@ -270,8 +270,8 @@ func (w *platformInterfaceWrapper) ReadSystemSSHHostKey() ([]byte, error) {
 	return []byte(result), nil
 }
 
-func (w *platformInterfaceWrapper) TailscaleHostname() string {
-	return w.iif.TailscaleHostname()
+func (w *platformInterfaceWrapper) DeviceHostname() string {
+	return w.iif.DeviceHostname()
 }
 
 func (w *platformInterfaceWrapper) UsePlatformBridge() bool {

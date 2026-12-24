@@ -5,7 +5,6 @@ package tailscale
 import (
 	"context"
 	"crypto/tls"
-	"net"
 	"net/netip"
 
 	"github.com/sagernet/sing-box/adapter"
@@ -14,7 +13,6 @@ import (
 	"github.com/sagernet/sing-tailscale"
 	E "github.com/sagernet/sing/common/exceptions"
 	"github.com/sagernet/sing/common/logger"
-	M "github.com/sagernet/sing/common/metadata"
 	N "github.com/sagernet/sing/common/network"
 	"github.com/sagernet/sing/common/ntp"
 	"github.com/sagernet/sing/service"
@@ -37,22 +35,7 @@ func newEnvironment(ctx context.Context, logger logger.ContextLogger, derpDialer
 		derpDialer = directDialer
 	}
 	dnsRouter := service.FromContext[adapter.DNSRouter](ctx)
-	udpDialer := directDialer
-	var udpDetour N.Dialer
-	if wireGuardOptions != nil {
-		if wireGuardOptions.Detour.Tag == "" {
-			udpDialer, err = dialer.NewDefault(ctx, *wireGuardOptions)
-		} else {
-			udpDetour, err = dialer.NewWithOptions(dialer.Options{
-				Context: ctx,
-				Options: *wireGuardOptions,
-			})
-		}
-		if err != nil {
-			return tailscale.Environment{}, E.Cause(err, "create WireGuard dialer")
-		}
-	}
-	return tailscale.Environment{
+	environment := tailscale.Environment{
 		Logger:       logger,
 		DERPDialer:   derpDialer,
 		DirectDialer: directDialer,
@@ -63,30 +46,32 @@ func newEnvironment(ctx context.Context, logger logger.ContextLogger, derpDialer
 			RootCAs: adapter.RootPoolFromContext(ctx),
 			Time:    ntp.TimeFuncFromContext(ctx),
 		},
-		UDPListener:      udpDialer,
-		UDPDetour:        udpDetour,
-		InterfaceFinder:  networkManager.InterfaceFinder(),
-		GatewayAddresses: udpDialer.GatewayAddresses,
-		BindDialer:       udpDialer.Bind,
-	}, nil
-}
-
-type loggingDialer struct {
-	N.Dialer
-	logger logger.ContextLogger
-}
-
-func (d *loggingDialer) DialContext(ctx context.Context, network string, destination M.Socksaddr) (net.Conn, error) {
-	switch N.NetworkName(network) {
-	case N.NetworkTCP:
-		d.logger.InfoContext(ctx, "output connection to ", destination)
-	case N.NetworkUDP:
-		d.logger.InfoContext(ctx, "output packet connection to ", destination)
+		InterfaceFinder: networkManager.InterfaceFinder(),
 	}
-	return d.Dialer.DialContext(ctx, network, destination)
-}
-
-func (d *loggingDialer) ListenPacket(ctx context.Context, destination M.Socksaddr) (net.PacketConn, error) {
-	d.logger.InfoContext(ctx, "output packet connection")
-	return d.Dialer.ListenPacket(ctx, destination)
+	if wireGuardOptions != nil && wireGuardOptions.Detour.Tag != "" {
+		environment.UDPDetour, err = dialer.NewWithOptions(dialer.Options{
+			Context: ctx,
+			Options: *wireGuardOptions,
+		})
+		if err != nil {
+			return tailscale.Environment{}, E.Cause(err, "create WireGuard dialer")
+		}
+		return environment, nil
+	}
+	peerDialer := directDialer
+	if wireGuardOptions != nil {
+		peerDialer, err = dialer.NewDefault(ctx, *wireGuardOptions)
+		if err != nil {
+			return tailscale.Environment{}, E.Cause(err, "create WireGuard dialer")
+		}
+	}
+	environment.PeerInterfaceFinder, environment.PeerInterfaceMonitor, err = peerDialer.InterfaceFinder(ctx)
+	if err != nil {
+		return tailscale.Environment{}, err
+	}
+	environment.UDPListener = peerDialer
+	environment.BindInterface = peerDialer.BindInterface()
+	environment.GatewayAddresses = peerDialer.GatewayAddresses
+	environment.BindDialer = peerDialer.Bind
+	return environment, nil
 }

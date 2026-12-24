@@ -9,6 +9,7 @@ import (
 	"strings"
 	"syscall"
 
+	"github.com/sagernet/sing-box/adapter"
 	C "github.com/sagernet/sing-box/constant"
 	"github.com/sagernet/sing-box/daemon"
 	"github.com/sagernet/sing-box/daemon/vpnclient"
@@ -29,11 +30,13 @@ func init() {
 }
 
 type vpnCommand struct {
-	authCommand  string
-	domain       string
-	endpointType string
-	endpointTag  string
-	callbackPort uint16
+	authCommand      string
+	domain           string
+	endpointType     string
+	endpointTag      string
+	callbackPort     uint16
+	device           bool
+	challengePending bool
 }
 
 func newVPNCommand(name string, endpointType string) *cobra.Command {
@@ -43,14 +46,7 @@ func newVPNCommand(name string, endpointType string) *cobra.Command {
 		Short: "Manage " + name + " endpoints",
 	}
 	command.PersistentFlags().StringVarP(&v.endpointTag, "endpoint", "e", "", name+" endpoint tag")
-	command.AddCommand(&cobra.Command{
-		Use:   "status",
-		Short: "Print " + name + " endpoint status",
-		Args:  cobra.NoArgs,
-		RunE: func(cmd *cobra.Command, args []string) error {
-			return v.run(globalCtx, false)
-		},
-	})
+	command.AddCommand(v.statusCommand(name))
 	if endpointType != C.TypeOpenConnect && endpointType != C.TypeOpenVPNClient {
 		return command
 	}
@@ -68,12 +64,25 @@ func newVPNCommand(name string, endpointType string) *cobra.Command {
 	return command
 }
 
+func (v *vpnCommand) statusCommand(name string) *cobra.Command {
+	return &cobra.Command{
+		Use:   "status",
+		Short: "Print " + name + " endpoint status",
+		Args:  cobra.NoArgs,
+		RunE: func(cmd *cobra.Command, args []string) error {
+			return v.run(globalCtx, false)
+		},
+	}
+}
+
 func (v *vpnCommand) runAuth(cmd *cobra.Command, args []string) error {
 	ctx, cancel := signal.NotifyContext(globalCtx, os.Interrupt, syscall.SIGTERM)
 	defer cancel()
 	err := v.run(ctx, true)
 	if err != nil && ctx.Err() != nil {
-		writeAuthLine("authentication is still pending — run this command again to continue")
+		if v.challengePending {
+			writeAuthLine("authentication is still pending — run this command again to continue")
+		}
 		os.Exit(130)
 	}
 	return wrapAuthError(v.authCommand, err)
@@ -92,6 +101,9 @@ func (v *vpnCommand) run(ctx context.Context, authenticate bool) error {
 		return err
 	}
 	vpn := vpnclient.New(client, version.ApiVersion)
+	if authenticate && v.endpointType == C.TypeNetBird {
+		return v.loginNetBird(ctx, client, vpn)
+	}
 	stream, err := vpn.Subscribe(ctx)
 	if err != nil {
 		return err
@@ -101,8 +113,7 @@ func (v *vpnCommand) run(ctx context.Context, authenticate bool) error {
 		return err
 	}
 	endpoints = common.Filter(endpoints, func(endpoint *daemon.VPNEndpointStatus) bool {
-		return endpoint.EndpointType == v.endpointType &&
-			(v.endpointTag == "" || endpoint.EndpointTag == v.endpointTag)
+		return endpoint.EndpointType == v.endpointType && (v.endpointTag == "" || endpoint.EndpointTag == v.endpointTag)
 	})
 	if len(endpoints) == 0 {
 		if v.endpointTag != "" {
@@ -128,7 +139,29 @@ func (v *vpnCommand) run(ctx context.Context, authenticate bool) error {
 			return endpoint.EndpointTag
 		}), ", "))
 	}
-	return v.authenticate(ctx, vpn, stream, endpoints[0])
+	endpoint, err := newVPNAuthStatus(endpoints[0], false)
+	if err != nil {
+		return err
+	}
+	switch endpoint.State {
+	case adapter.VPNStateConnected:
+		return E.New("endpoint ", endpoint.EndpointTag, " is already connected")
+	case adapter.VPNStateError:
+		return E.New("endpoint ", endpoint.EndpointTag, " failed: ", endpoint.Error)
+	}
+	return v.authenticate(ctx, vpn, endpoint, func() (vpnAuthStatus, error) {
+		endpoints, err := recvVPNStatus(stream)
+		if err != nil {
+			return vpnAuthStatus{}, err
+		}
+		current := common.Find(endpoints, func(candidate *daemon.VPNEndpointStatus) bool {
+			return candidate.EndpointTag == endpoint.EndpointTag && candidate.EndpointType == endpoint.EndpointType
+		})
+		if current == nil {
+			return vpnAuthStatus{}, E.New("endpoint not found: ", endpoint.EndpointTag)
+		}
+		return newVPNAuthStatus(current, false)
+	})
 }
 
 func recvVPNStatus(stream vpnclient.Stream) ([]*daemon.VPNEndpointStatus, error) {

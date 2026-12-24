@@ -4,11 +4,26 @@ import (
 	"context"
 	"net/netip"
 
+	"github.com/sagernet/sing-box/adapter"
 	"github.com/sagernet/sing-box/common/listener"
 	"github.com/sagernet/sing-box/option"
+	"github.com/sagernet/sing-tun"
 	"github.com/sagernet/sing/common/control"
 	N "github.com/sagernet/sing/common/network"
+	"github.com/sagernet/sing/service"
 )
+
+func (d *DefaultDialer) BindInterface() string {
+	return d.bindInterface
+}
+
+func (d *DefaultDialer) InterfaceFinder(ctx context.Context) (control.InterfaceFinder, tun.DefaultInterfaceMonitor, error) {
+	if d.netns != "" {
+		manager := service.FromContext[adapter.NetworkNamespaceManager](ctx)
+		return manager.InterfaceFinder(d.netns)
+	}
+	return d.networkManager.InterfaceFinder(), d.networkManager.InterfaceMonitor(), nil
+}
 
 func (d *DefaultDialer) GatewayAddresses(ctx context.Context, index int) ([]netip.Addr, error) {
 	if d.netns == "" {

@@ -56,7 +56,6 @@ type Endpoint struct {
 	deviceOptions      *device.Options
 	device             device.Device
 	onDemand           bool
-	suspended          atomic.Bool
 	server             string
 	flavor             string
 	stateAccess        sync.Mutex
@@ -66,7 +65,6 @@ type Endpoint struct {
 	deviceStarted      bool
 	statusAccess       sync.Mutex
 	statusUpdated      chan struct{}
-	terminalError      string
 	hotpCounter        atomic.Uint64
 }
 
@@ -379,6 +377,12 @@ func (e *Endpoint) handleTunnelConfiguration(event openconnect.TunnelConfigurati
 		e.deviceStarted = true
 	}
 	preferredDomains := buildPreferredDomains(configuration)
+	e.dnsTransportAccess.Lock()
+	dnsTransport := e.dnsTransport
+	e.dnsTransportAccess.Unlock()
+	if dnsTransport != nil {
+		dnsTransport.updateConfiguration(configuration)
+	}
 	e.updateState(func(state *clientState) {
 		connectedSince := state.tunnelInfo.ConnectedSince
 		if event.Reason == openconnect.TunnelConfigurationEventInitial ||
@@ -401,12 +405,6 @@ func (e *Endpoint) handleTunnelConfiguration(event openconnect.TunnelConfigurati
 		}
 		state.tunnelInfo.SetAddresses(configuration.Addresses)
 	})
-	e.dnsTransportAccess.Lock()
-	dnsTransport := e.dnsTransport
-	e.dnsTransportAccess.Unlock()
-	if dnsTransport != nil {
-		dnsTransport.updateConfiguration(configuration)
-	}
 	return nil
 }
 
@@ -482,7 +480,7 @@ func (e *Endpoint) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 			e.readLoop(scope.Context())
 		})
 		loopGroup.Go(func() {
-			e.watchAuthForms(scope.Context())
+			e.watchClient(scope.Context())
 		})
 		loopGroup.Go(func() {
 			e.watchActiveTransport(scope.Context())
@@ -499,7 +497,6 @@ func (e *Endpoint) readLoop(ctx context.Context) {
 				return
 			}
 			e.logger.Error(E.Cause(err, "client terminated"))
-			e.setTerminalError(err)
 			return
 		}
 		err = e.device.WriteInboundBuffers(packetBuffers)
@@ -521,7 +518,6 @@ func (e *Endpoint) OnDemand() bool {
 }
 
 func (e *Endpoint) SetKeepIdleConnections(keep bool) {
-	e.suspended.Store(!keep)
 	if keep {
 		e.client.Resume()
 	} else {
@@ -530,44 +526,25 @@ func (e *Endpoint) SetKeepIdleConnections(keep bool) {
 }
 
 func (e *Endpoint) waitReady(ctx context.Context) error {
-	if e.suspended.Load() {
+	status := e.client.Status()
+	if status.Suspended {
 		return endpoint.ErrSuspended
+	}
+	if status.Ready && e.ready() {
+		return nil
+	}
+	if status.TerminalError != nil {
+		return status.TerminalError
 	}
 	if e.client.PendingAuthChallenge() != nil {
 		return endpoint.ErrLoginRequired
 	}
 	if !e.onDemand {
-		if !e.ready() || !e.client.Ready() {
-			return endpoint.ErrNotReady
-		}
-		return nil
+		return endpoint.ErrNotReady
 	}
 	waitCtx, cancel := context.WithTimeout(ctx, C.TCPTimeout)
 	defer cancel()
-	err := e.client.WaitReady(waitCtx)
-	if err != nil {
-		return err
-	}
-	for {
-		e.statusAccess.Lock()
-		statusUpdated := e.statusUpdated
-		terminalError := e.terminalError
-		e.statusAccess.Unlock()
-		if e.suspended.Load() {
-			return endpoint.ErrSuspended
-		}
-		if terminalError != "" {
-			return E.New(terminalError)
-		}
-		if e.ready() {
-			return nil
-		}
-		select {
-		case <-waitCtx.Done():
-			return waitCtx.Err()
-		case <-statusUpdated:
-		}
-	}
+	return e.client.WaitReady(waitCtx)
 }
 
 func (e *Endpoint) PreMatchFlow(network string, destination netip.Addr) adapter.PreMatchAction {

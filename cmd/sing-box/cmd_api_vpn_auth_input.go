@@ -22,14 +22,12 @@ type interactiveReadResult struct {
 }
 
 type interactiveReadRequest struct {
-	prompt string
 	hidden bool
 	result chan interactiveReadResult
 }
 
 func readInteractiveInput(requests <-chan interactiveReadRequest) {
 	for request := range requests {
-		os.Stderr.WriteString(request.prompt)
 		line, err := readTerminalLine(request.hidden)
 		request.result <- interactiveReadResult{line: line, err: err}
 	}
@@ -65,19 +63,31 @@ func readTerminalLine(hidden bool) (string, error) {
 }
 
 type authPrompter struct {
-	ctx   context.Context
-	input chan<- interactiveReadRequest
+	ctx     context.Context
+	input   chan<- interactiveReadRequest
+	pending chan interactiveReadResult
+	link    *daemon.VPNAuthURL
 }
 
 func (p *authPrompter) read(prompt string, hidden bool) (string, error) {
-	result := make(chan interactiveReadResult, 1)
 	select {
-	case p.input <- interactiveReadRequest{prompt: prompt, hidden: hidden, result: result}:
-	case <-p.ctx.Done():
-		return "", context.Cause(p.ctx)
+	case <-p.pending:
+		p.pending = nil
+	default:
 	}
+	if p.pending == nil {
+		result := make(chan interactiveReadResult, 1)
+		select {
+		case p.input <- interactiveReadRequest{hidden: hidden, result: result}:
+			p.pending = result
+		case <-p.ctx.Done():
+			return "", context.Cause(p.ctx)
+		}
+	}
+	os.Stderr.WriteString(prompt)
 	select {
-	case value := <-result:
+	case value := <-p.pending:
+		p.pending = nil
 		return value.line, value.err
 	case <-p.ctx.Done():
 		return "", context.Cause(p.ctx)

@@ -15,11 +15,18 @@ import (
 var _ adapter.VPNAuthResponder = (*Endpoint)(nil)
 
 func (e *Endpoint) VPNStatus() adapter.VPNStatus {
-	status := adapter.VPNStatus{ProtocolName: C.VPNOpenConnect}
+	clientStatus := e.client.Status()
+	status := adapter.VPNStatus{
+		ProtocolName: C.VPNOpenConnect,
+		Suspended:    clientStatus.Suspended,
+	}
+	if clientStatus.TerminalError != nil && !errors.Is(clientStatus.TerminalError, openconnect.ErrClientClosed) {
+		status.Error = clientStatus.TerminalError.Error()
+	}
+	if clientStatus.LastError != nil {
+		status.LastError = clientStatus.LastError.Error()
+	}
 	authChallenge := e.client.PendingAuthChallenge()
-	e.statusAccess.Lock()
-	status.Error = e.terminalError
-	e.statusAccess.Unlock()
 	if authChallenge != nil {
 		challenge := &adapter.VPNAuthChallenge{
 			ID:      authChallenge.ID,
@@ -60,7 +67,7 @@ func (e *Endpoint) VPNStatus() adapter.VPNStatus {
 		status.AuthChallenge = challenge
 	}
 	state := e.state.Load()
-	if state.started && state.tunnelConfigured && e.client.Ready() {
+	if state.started && state.tunnelConfigured && clientStatus.Ready {
 		status.TunnelInfo = &state.tunnelInfo
 	}
 	return status
@@ -108,25 +115,15 @@ func authChallengeError(err error) error {
 
 func (e *Endpoint) notifyStatusUpdated() {
 	e.statusAccess.Lock()
-	e.notifyStatusUpdatedLocked()
-	e.statusAccess.Unlock()
-}
-
-func (e *Endpoint) notifyStatusUpdatedLocked() {
+	defer e.statusAccess.Unlock()
 	close(e.statusUpdated)
 	e.statusUpdated = make(chan struct{})
 }
 
-func (e *Endpoint) setTerminalError(err error) {
-	e.statusAccess.Lock()
-	e.terminalError = err.Error()
-	e.notifyStatusUpdatedLocked()
-	e.statusAccess.Unlock()
-}
-
-func (e *Endpoint) watchAuthForms(ctx context.Context) {
+func (e *Endpoint) watchClient(ctx context.Context) {
 	var loggedAuthChallengeID string
 	for {
+		clientUpdated := e.client.StatusUpdated()
 		authChallengeUpdated := e.client.AuthChallengeUpdated()
 		authChallenge := e.client.PendingAuthChallenge()
 		if authChallenge != nil && authChallenge.ID != loggedAuthChallengeID {
@@ -141,6 +138,7 @@ func (e *Endpoint) watchAuthForms(ctx context.Context) {
 		select {
 		case <-ctx.Done():
 			return
+		case <-clientUpdated:
 		case <-authChallengeUpdated:
 		}
 	}

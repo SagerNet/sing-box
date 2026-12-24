@@ -9,6 +9,7 @@ import (
 	"os/exec"
 	"runtime"
 	"strconv"
+	"time"
 
 	"github.com/sagernet/sing-box/daemon"
 	E "github.com/sagernet/sing/common/exceptions"
@@ -220,25 +221,18 @@ func openURLInBrowser(target string) error {
 	}
 }
 
-func promptVPNLinks(prompter *authPrompter, challenge *daemon.VPNAuthChallenge) error {
-	for _, link := range challenge.GetLinks().Urls {
-		writeAuthLine("Complete authentication in your browser:")
-		writeAuthLine("")
-		writeAuthLine("  " + link.Url)
-		writeAuthLine("")
-		if authInputIsTerminal {
-			confirmed, err := prompter.promptConfirm("Open it now? [Y/n] ")
-			if err != nil {
-				return err
-			}
-			if confirmed {
-				openErr := openURLInBrowser(link.Url)
-				if openErr != nil {
-					writeAuthLine("failed to open the default browser: " + openErr.Error())
-				}
+func promptOpenURL(prompter *authPrompter, target *daemon.VPNAuthURL, prompt string) error {
+	if authInputIsTerminal {
+		confirmed, err := prompter.promptConfirm(prompt)
+		if err != nil {
+			return err
+		}
+		if confirmed && (target.Deadline == 0 || target.Deadline > time.Now().Unix()) {
+			openErr := openURLInBrowser(target.Url)
+			if openErr != nil {
+				writeAuthLine("failed to open the default browser: " + openErr.Error())
 			}
 		}
 	}
-	writeAuthLine("waiting for the server" + remainingSuffix(challenge))
 	return nil
 }

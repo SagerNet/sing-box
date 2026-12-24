@@ -19,11 +19,10 @@ import (
 )
 
 func (d *DefaultDialer) dialParallelInterface(ctx context.Context, dialer net.Dialer, network string, destination M.Socksaddr, destinationAddresses []netip.Addr, strategy C.NetworkStrategy, fallbackDelay time.Duration) (net.Conn, bool, error) {
-	primaryInterfaces, fallbackInterfaces := selectInterfaces(d.networkManager, strategy, d.networkType, d.fallbackNetworkType)
+	primaryInterfaces, fallbackInterfaces, defaultInterface := selectInterfaces(d.networkManager, strategy, d.networkType, d.fallbackNetworkType)
 	if len(primaryInterfaces)+len(fallbackInterfaces) == 0 {
 		return nil, false, E.New("no available network interface")
 	}
-	defaultInterface := d.networkManager.InterfaceMonitor().DefaultInterface()
 	if len(primaryInterfaces)+len(fallbackInterfaces) == 1 {
 		var (
 			iif     adapter.NetworkInterface
@@ -106,11 +105,10 @@ func (d *DefaultDialer) dialParallelInterface(ctx context.Context, dialer net.Di
 }
 
 func (d *DefaultDialer) dialParallelInterfaceFastFallback(ctx context.Context, dialer net.Dialer, network string, destination M.Socksaddr, destinationAddresses []netip.Addr, strategy C.NetworkStrategy, fallbackDelay time.Duration, resetFastFallback func(time.Time)) (net.Conn, bool, error) {
-	primaryInterfaces, fallbackInterfaces := selectInterfaces(d.networkManager, strategy, d.networkType, d.fallbackNetworkType)
+	primaryInterfaces, fallbackInterfaces, defaultInterface := selectInterfaces(d.networkManager, strategy, d.networkType, d.fallbackNetworkType)
 	if len(primaryInterfaces)+len(fallbackInterfaces) == 0 {
 		return nil, false, E.New("no available network interface")
 	}
-	defaultInterface := d.networkManager.InterfaceMonitor().DefaultInterface()
 	if len(primaryInterfaces)+len(fallbackInterfaces) == 1 {
 		var (
 			iif     adapter.NetworkInterface
@@ -221,21 +219,22 @@ func (d *interfaceDialer) ListenPacket(ctx context.Context, destination M.Socksa
 	return nil, os.ErrInvalid
 }
 
-func (d *DefaultDialer) serialInterfaceControl(strategy C.NetworkStrategy) control.Func {
+func (d *DefaultDialer) serialInterfaceControl(strategy C.NetworkStrategy, selected **control.Interface) control.Func {
 	return func(network, address string, conn syscall.RawConn) error {
-		primaryInterfaces, fallbackInterfaces := selectInterfaces(d.networkManager, strategy, d.networkType, d.fallbackNetworkType)
+		primaryInterfaces, fallbackInterfaces, defaultInterface := selectInterfaces(d.networkManager, strategy, d.networkType, d.fallbackNetworkType)
 		if len(primaryInterfaces)+len(fallbackInterfaces) == 0 {
 			return E.New("no available network interface")
 		}
-		defaultInterface := d.networkManager.InterfaceMonitor().DefaultInterface()
 		var errors []error
 		for _, networkInterfaces := range [][]adapter.NetworkInterface{primaryInterfaces, fallbackInterfaces} {
 			for _, networkInterface := range networkInterfaces {
 				if defaultInterface != nil && networkInterface.Index == defaultInterface.Index {
+					*selected = &networkInterface.Interface
 					return nil
 				}
 				err := control.BindToInterface0(nil, conn, network, address, networkInterface.Name, networkInterface.Index, false)
 				if err == nil {
+					*selected = &networkInterface.Interface
 					return nil
 				}
 				errors = append(errors, E.Cause(err, "bind ", networkInterface.Name, " (", networkInterface.Index, ")"))
@@ -245,9 +244,13 @@ func (d *DefaultDialer) serialInterfaceControl(strategy C.NetworkStrategy) contr
 	}
 }
 
-func selectInterfaces(networkManager adapter.NetworkManager, strategy C.NetworkStrategy, interfaceType []C.InterfaceType, fallbackInterfaceType []C.InterfaceType) (primaryInterfaces []adapter.NetworkInterface, fallbackInterfaces []adapter.NetworkInterface) {
+func selectInterfaces(networkManager adapter.NetworkManager, strategy C.NetworkStrategy, interfaceType []C.InterfaceType, fallbackInterfaceType []C.InterfaceType) (primaryInterfaces []adapter.NetworkInterface, fallbackInterfaces []adapter.NetworkInterface, defaultInterface *control.Interface) {
 	interfaces := networkManager.NetworkInterfaces()
-	myInterfaces := networkManager.InterfaceMonitor().MyInterfaces()
+	var myInterfaces []string
+	if monitor := networkManager.InterfaceMonitor(); monitor != nil {
+		myInterfaces = monitor.MyInterfaces()
+		defaultInterface = monitor.DefaultInterface()
+	}
 	if len(myInterfaces) > 0 {
 		interfaces = common.Filter(interfaces, func(it adapter.NetworkInterface) bool {
 			return !common.Contains(myInterfaces, it.Name)
@@ -256,10 +259,9 @@ func selectInterfaces(networkManager adapter.NetworkManager, strategy C.NetworkS
 	switch strategy {
 	case C.NetworkStrategyDefault:
 		if len(interfaceType) == 0 {
-			defaultIf := networkManager.InterfaceMonitor().DefaultInterface()
-			if defaultIf != nil {
+			if defaultInterface != nil {
 				for _, iif := range interfaces {
-					if iif.Index == defaultIf.Index {
+					if iif.Index == defaultInterface.Index {
 						primaryInterfaces = append(primaryInterfaces, iif)
 					}
 				}
@@ -281,10 +283,9 @@ func selectInterfaces(networkManager adapter.NetworkManager, strategy C.NetworkS
 		}
 	case C.NetworkStrategyFallback:
 		if len(interfaceType) == 0 {
-			defaultIf := networkManager.InterfaceMonitor().DefaultInterface()
-			if defaultIf != nil {
+			if defaultInterface != nil {
 				for _, iif := range interfaces {
-					if iif.Index == defaultIf.Index {
+					if iif.Index == defaultInterface.Index {
 						primaryInterfaces = append(primaryInterfaces, iif)
 						break
 					}
@@ -309,5 +310,5 @@ func selectInterfaces(networkManager adapter.NetworkManager, strategy C.NetworkS
 			})
 		}
 	}
-	return primaryInterfaces, fallbackInterfaces
+	return primaryInterfaces, fallbackInterfaces, defaultInterface
 }
