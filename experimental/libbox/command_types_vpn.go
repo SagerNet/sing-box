@@ -65,11 +65,15 @@ type VPNAuthChallenge struct {
 }
 
 type VPNAuthLinks struct {
-	URLs []VPNAuthURL
+	URLs                 []VPNAuthURL
+	CanRequestDeviceCode bool
 }
 
 type VPNAuthURL struct {
-	URL string
+	URL      string
+	Local    bool
+	Code     string
+	Deadline int64
 }
 
 type VPNAuthForm struct {
@@ -202,6 +206,19 @@ func (c *CommandClient) SubmitVPNBrowserResponse(target VPNAuthTarget, result VP
 	return nil
 }
 
+func (c *CommandClient) RequestVPNDeviceCode(target VPNAuthTarget) error {
+	err := c.callVPN(func(ctx context.Context, client vpnclient.Client) error {
+		return client.RequestDeviceCode(ctx, &daemon.VPNAuthTarget{
+			EndpointTag: target.EndpointTag,
+			ChallengeID: target.ChallengeID,
+		})
+	})
+	if err != nil {
+		return E.Cause(err, "request vpn device code")
+	}
+	return nil
+}
+
 func vpnEndpointStatusFromGRPC(status *daemon.VPNEndpointStatus) VPNEndpointStatus {
 	result := VPNEndpointStatus{
 		EndpointTag:  status.EndpointTag,
@@ -292,8 +309,9 @@ func vpnAuthChallengeFromGRPC(status *daemon.VPNEndpointStatus) VPNAuthChallenge
 		result.HasLinks = true
 		result.Links = VPNAuthLinks{
 			URLs: common.Map(links.Urls, func(link *daemon.VPNAuthURL) VPNAuthURL {
-				return VPNAuthURL{URL: link.Url}
+				return VPNAuthURL{URL: link.Url, Local: link.Local, Code: link.Code, Deadline: link.Deadline}
 			}),
+			CanRequestDeviceCode: links.CanRequestDeviceCode,
 		}
 	}
 	return result

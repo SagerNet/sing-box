@@ -299,6 +299,8 @@ github.com/sagernet/sing-ikev2 v0.0.0-20261228091829-f5e460948da9 h1:BXgBdjhlUgF
 github.com/sagernet/sing-ikev2 v0.0.0-20261228091829-f5e460948da9/go.mod h1:kHl0bBqg0L/IWwA8eNZPFfsz0pc9jB9i8tdecH53aYE=
 github.com/sagernet/sing-mux v0.3.10-0.20261230102436-9441b211b848 h1:Z+vb7wP8SJGxolRDiFFvmlUEEEYyNx6kfREAxbgmCXU=
 github.com/sagernet/sing-mux v0.3.10-0.20261230102436-9441b211b848/go.mod h1:jricpwCOndDsTEM1TM3piJvhL/2Mm7OhLkm+JadJJ1Q=
+github.com/sagernet/sing-netbird v0.0.0-20261228130444-6569766d03f4 h1:xGj6+kIJNQ119XjdDNWzdSLNMJxc+TAgaIml2MOjSPE=
+github.com/sagernet/sing-netbird v0.0.0-20261228130444-6569766d03f4/go.mod h1:hEhPO1bsMCCpP4KwDUJZSPXTDb42nVgvCze/eVGaVmc=
 github.com/sagernet/sing-openconnect v0.1.1-0.20261228091728-e3b3a9a14116 h1:8JALZ5I9Amq5pWqNaddWDaqDsjDxtDFwh6t+B6nYthY=
 github.com/sagernet/sing-openconnect v0.1.1-0.20261228091728-e3b3a9a14116/go.mod h1:ReTIMbOo8OZs50vtemGpY/nh0K/77YAoHJVqHWC9Fbc=
 github.com/sagernet/sing-openvpn v0.1.1-0.20261230132037-4465ea607577 h1:lXtnedwwx2BDDRUObQNngcaosaTp+rk//wU6PuE6ONM=

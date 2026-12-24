@@ -13,6 +13,7 @@ import (
 	"github.com/sagernet/sing-box/log"
 	"github.com/sagernet/sing-box/option"
 	"github.com/sagernet/sing-ikev2"
+	"github.com/sagernet/sing/common"
 	E "github.com/sagernet/sing/common/exceptions"
 	"github.com/sagernet/sing/common/logger"
 	M "github.com/sagernet/sing/common/metadata"
@@ -24,6 +25,7 @@ import (
 var (
 	_ adapter.DNSTransportWithPreferredDomain = (*DNSTransport)(nil)
 	_ adapter.DNSTransportWithConfiguration   = (*DNSTransport)(nil)
+	_ adapter.DNSTransportWithEnvironment     = (*DNSTransport)(nil)
 )
 
 func RegisterDNSTransport(registry *dns.TransportRegistry) {
@@ -47,6 +49,7 @@ type DNSTransport struct {
 	resolverScope          *adapter.Scope
 	serverAddresses        []netip.Addr
 	domains                []string
+	environment            []string
 }
 
 func NewDNSTransport(ctx context.Context, logger log.ContextLogger, tag string, options option.IKEv2DNSServerOptions) (adapter.DNSTransport, error) {
@@ -87,6 +90,7 @@ func (t *DNSTransport) Start(stage adapter.StartStage, scope *adapter.Scope) err
 		t.resolverScope = nil
 		t.serverAddresses = nil
 		t.domains = nil
+		t.environment = nil
 		t.access.Unlock()
 		t.updateAccess.Unlock()
 		if resolverScope != nil {
@@ -142,6 +146,7 @@ func (t *DNSTransport) updateConfiguration(configuration ikev2.TunnelConfigurati
 	t.resolverScope = resolverScope
 	t.serverAddresses = slices.Clone(configuration.DNS)
 	t.domains = domains
+	t.environment = append(common.Map(configuration.DNS, netip.Addr.String), domains...)
 	t.access.Unlock()
 	if oldResolverScope != nil {
 		oldResolverScope.Close()
@@ -172,6 +177,12 @@ func (t *DNSTransport) SearchDomains() []string {
 	t.access.RLock()
 	defer t.access.RUnlock()
 	return t.domains
+}
+
+func (t *DNSTransport) Environment() []string {
+	t.access.RLock()
+	defer t.access.RUnlock()
+	return t.environment
 }
 
 func (t *DNSTransport) PreferredDomain(domain string) bool {

@@ -382,10 +382,10 @@ func TestSSTPOnDemand(t *testing.T) {
 		{N.NetworkTCP, server.Address[0].Addr(), writeAndReadEcho},
 	} {
 		destination := M.SocksaddrFrom(request.address, echoPort)
-		require.Nil(t, clientEndpoint.VPNStatus().TunnelInfo)
+		require.Equal(t, adapter.VPNStateSuspended, clientEndpoint.VPNStatus().State())
 		_, err := clientEndpoint.DialContext(t.Context(), request.network, destination)
 		require.ErrorIs(t, err, endpoint.ErrSuspended)
-		require.Nil(t, clientEndpoint.VPNStatus().TunnelInfo)
+		require.Equal(t, adapter.VPNStateSuspended, clientEndpoint.VPNStatus().State())
 
 		manager.DeviceWake()
 		waitForSSTPTunnel(t, clientEndpoint, func(info *adapter.VPNTunnelInfo) bool {

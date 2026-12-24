@@ -193,7 +193,7 @@ func (p *linuxPlatformInterface) ReadSystemSSHHostKey() ([]byte, error) {
 	return nil, os.ErrInvalid
 }
 
-func (p *linuxPlatformInterface) TailscaleHostname() string {
+func (p *linuxPlatformInterface) DeviceHostname() string {
 	return ""
 }
 

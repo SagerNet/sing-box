@@ -11,4 +11,5 @@ RUN set -ex \
         && rm -rf /var/lib/apt/lists/*; \
     fi
 COPY sing-box-${TARGETARCH}${TARGETVARIANT} /usr/local/bin/sing-box
+COPY LICENSE /usr/share/licenses/sing-box/LICENSE
 ENTRYPOINT ["sing-box"]

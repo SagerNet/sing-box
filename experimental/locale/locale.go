@@ -190,6 +190,8 @@ func (l *Locale) VPNStateText(state string) string {
 		return l.VPNAuthentication
 	case "connected":
 		return l.VPNConnected
+	case "suspended":
+		return l.VPNSuspended
 	case "error":
 		return l.VPNError
 	default:

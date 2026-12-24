@@ -17,7 +17,9 @@ import (
 )
 
 func (s *StartedService) SubscribeVPNStatus(_ *emptypb.Empty, server grpc.ServerStreamingServer[VPNStatusUpdate]) error {
-	return subscribeVPNStatus(s, server.Context(), "", vpnEndpointStatusToProto, func(endpoints []*VPNEndpointStatus) error {
+	return subscribeVPNStatus(s, server.Context(), "", func(endpoint adapter.VPNEndpoint, selectedLocale *locale.Locale) *VPNEndpointStatus {
+		return vpnEndpointStatusToProto(endpoint.Tag(), endpoint.Type(), endpoint.VPNStatus(), selectedLocale)
+	}, func(endpoints []*VPNEndpointStatus) error {
 		return server.Send(&VPNStatusUpdate{Endpoints: endpoints})
 	})
 }
@@ -60,12 +62,11 @@ func subscribeVPNStatus[T any](s *StartedService, ctx context.Context, endpointT
 	})
 }
 
-func vpnEndpointStatusToProto(endpoint adapter.VPNEndpoint, selectedLocale *locale.Locale) *VPNEndpointStatus {
-	current := endpoint.VPNStatus()
+func vpnEndpointStatusToProto(endpointTag string, endpointType string, current adapter.VPNStatus, selectedLocale *locale.Locale) *VPNEndpointStatus {
 	state := current.State()
 	result := &VPNEndpointStatus{
-		EndpointTag:  endpoint.Tag(),
-		EndpointType: endpoint.Type(),
+		EndpointTag:  endpointTag,
+		EndpointType: endpointType,
 		ProtocolName: current.ProtocolName,
 		State:        state,
 		StateText:    selectedLocale.VPNStateText(state),
@@ -97,7 +98,8 @@ func vpnEndpointStatusToProto(endpoint adapter.VPNEndpoint, selectedLocale *loca
 		}
 		result.TunnelInfo = tunnel
 	}
-	if pending := current.AuthChallenge; pending != nil {
+	if state == adapter.VPNStateAuthPending {
+		pending := current.AuthChallenge
 		challenge := &VPNAuthChallenge{
 			Id: pending.ID, Banner: pending.Banner, Message: pending.Message, Error: pending.Error, Username: pending.Username,
 		}
@@ -109,7 +111,7 @@ func vpnEndpointStatusToProto(endpoint adapter.VPNEndpoint, selectedLocale *loca
 			challenge.Challenge = &VPNAuthChallenge_Form{Form: vpnAuthFormToProto(pending.Form, selectedLocale)}
 		case pending.Browser != nil:
 			browser := pending.Browser
-			request := &VPNBrowserRequest{Url: browser.URL, StorageID: VPNBrowserStorageID(browser.CacheID, endpoint.Tag())}
+			request := &VPNBrowserRequest{Url: browser.URL, StorageID: VPNBrowserStorageID(browser.CacheID, endpointTag)}
 			switch {
 			case browser.Callback != nil:
 				request.Mode = &VPNBrowserRequest_Callback{Callback: &VPNBrowserCallback{Prefixes: browser.Callback.Prefixes}}
@@ -126,11 +128,16 @@ func vpnEndpointStatusToProto(endpoint adapter.VPNEndpoint, selectedLocale *loca
 		case pending.Links != nil:
 			links := &VPNAuthLinks{
 				Urls: common.Map(pending.Links.URLs, func(link adapter.VPNAuthURL) *VPNAuthURL {
-					return &VPNAuthURL{Url: link.URL}
+					url := &VPNAuthURL{Url: link.URL, Local: link.Local, Code: link.Code}
+					if !link.Deadline.IsZero() {
+						url.Deadline = link.Deadline.Unix()
+					}
+					return url
 				}),
+				CanRequestDeviceCode: pending.Links.CanRequestDeviceCode,
 			}
 			challenge.Challenge = &VPNAuthChallenge_Links{Links: links}
-			if endpoint.Type() == C.TypeOpenVPNClient && len(links.Urls) == 1 {
+			if endpointType == C.TypeOpenVPNClient && len(links.Urls) == 1 {
 				challenge.OpenURL = links.Urls[0].Url
 			}
 		}
@@ -204,6 +211,14 @@ func (s *StartedService) SubmitVPNAuthResponse(ctx context.Context, request *VPN
 		}
 	}
 	return vpnAuthResult(endpoint.CompleteAuthChallenge(request.ChallengeID, response))
+}
+
+func (s *StartedService) RequestVPNDeviceCode(ctx context.Context, request *VPNAuthTarget) (*emptypb.Empty, error) {
+	endpoint, err := vpnAuthEndpoint[adapter.VPNDeviceCodeRequester](ctx, s, request.EndpointTag)
+	if err != nil {
+		return nil, err
+	}
+	return vpnAuthResult(endpoint.RequestDeviceCode(ctx, request.ChallengeID))
 }
 
 func vpnAuthResult(err error) (*emptypb.Empty, error) {

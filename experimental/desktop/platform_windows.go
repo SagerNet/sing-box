@@ -226,7 +226,7 @@ func (p *WindowsPlatform) ReadSystemSSHHostKey() ([]byte, error) {
 	return nil, os.ErrInvalid
 }
 
-func (p *WindowsPlatform) TailscaleHostname() string {
+func (p *WindowsPlatform) DeviceHostname() string {
 	return ""
 }
 

@@ -26,8 +26,19 @@ func (v *vpnCommand) writeStatus(endpoint *daemon.VPNEndpointStatus) {
 			block.addLine("Challenge", F.ToString("form (", len(request.Form.Fields), " fields)"))
 		case *daemon.VPNAuthChallenge_Links:
 			block.addLine("Challenge", "links")
-			for _, link := range request.Links.Urls {
-				block.addLine("URL", link.Url)
+			for _, link := range activeAuthURLs(request.Links) {
+				if link.Local {
+					block.addLine("Local URL", link.Url)
+				} else {
+					block.addLine("URL", link.Url)
+				}
+				addDetail("Code", link.Code)
+				if link.Deadline != 0 {
+					block.addLine("URL expires", "in "+formatAuthDeadline(link.Deadline))
+				}
+			}
+			if request.Links.CanRequestDeviceCode {
+				block.addLine("Device code", "available")
 			}
 		case *daemon.VPNAuthChallenge_Browser:
 			switch request.Browser.Mode.(type) {

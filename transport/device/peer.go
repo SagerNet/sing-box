@@ -11,6 +11,7 @@ import (
 	"github.com/sagernet/sing-box/log"
 	"github.com/sagernet/sing/common/bufio"
 	E "github.com/sagernet/sing/common/exceptions"
+	"github.com/sagernet/sing/common/json"
 	M "github.com/sagernet/sing/common/metadata"
 	N "github.com/sagernet/sing/common/network"
 	"github.com/sagernet/sing/service"
@@ -30,6 +31,28 @@ func NewPeerOutbound(ctx context.Context, base adapter.Outbound, tag string, pre
 		dnsRouter: service.FromContext[adapter.DNSRouter](ctx),
 		prepare:   prepare,
 	}
+}
+
+func NewExitNodeOutbound(ctx context.Context, base adapter.Outbound, parameters json.RawMessage, newDialer func(string) N.Dialer, prepareDial func(context.Context) error) (adapter.Outbound, error) {
+	var options struct {
+		ExitNode string `json:"exit_node"`
+	}
+	err := json.UnmarshalContextDisallowUnknownFields(ctx, parameters, &options)
+	if err != nil {
+		return nil, err
+	}
+	if options.ExitNode == "" {
+		return nil, E.New("missing exit_node")
+	}
+	tag := base.Tag() + "[exit_node=" + options.ExitNode + "]"
+	exitDialer := newDialer(options.ExitNode)
+	return NewPeerOutbound(ctx, base, tag, func(ctx context.Context) (N.Dialer, error) {
+		err := prepareDial(ctx)
+		if err != nil {
+			return nil, err
+		}
+		return exitDialer, nil
+	}), nil
 }
 
 func (o *peerOutbound) IPOnly(*adapter.InboundContext) bool {

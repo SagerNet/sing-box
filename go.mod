@@ -44,6 +44,7 @@ require (
 	github.com/sagernet/sing-cloudflared v0.1.4-0.20261222102955-90d26f53df6a
 	github.com/sagernet/sing-ikev2 v0.0.0-20261228091829-f5e460948da9
 	github.com/sagernet/sing-mux v0.3.10-0.20261230102436-9441b211b848
+	github.com/sagernet/sing-netbird v0.0.0-20261228130444-6569766d03f4
 	github.com/sagernet/sing-openconnect v0.1.1-0.20261228091728-e3b3a9a14116
 	github.com/sagernet/sing-openvpn v0.1.1-0.20261230132037-4465ea607577
 	github.com/sagernet/sing-quic v0.7.2-0.20261230081702-dcf9ddea54ea
@@ -154,7 +155,7 @@ require (
 	github.com/sagernet/cronet-go/lib/windows_amd64 v0.0.0-20261219120536-6931229edef8 // indirect
 	github.com/sagernet/cronet-go/lib/windows_arm64 v0.0.0-20261219120536-6931229edef8 // indirect
 	github.com/sagernet/gvisor v0.0.0-20260727.0-sing-box-mod.1 // indirect
-	github.com/sagernet/sing-ffi v0.1.0-beta.6 // indirect
+	github.com/sagernet/sing-ffi v0.1.0-beta.9 // indirect
 	github.com/smallstep/pkcs7 v0.1.1 // indirect
 	github.com/spf13/pflag v1.0.10 // indirect
 	github.com/tjfoc/gmsm v1.4.1 // indirect

@@ -36,6 +36,10 @@ func NewPeerStack(parent Device, options Options, write func(packetBuffers []*bu
 	return &PeerStack{stack}, nil
 }
 
+func (s *PeerStack) HasEndpoint(protocol uint8, local netip.AddrPort, remote netip.AddrPort) bool {
+	return s.stack.HasEndpoint(protocol, local, remote)
+}
+
 func (s *PeerStack) UpdateAddresses(addresses []netip.Prefix) error {
 	return s.UpdateConfiguration(Configuration{MTU: s.PortMTU(), Address: addresses})
 }

@@ -12,6 +12,7 @@ import (
 	"github.com/sagernet/sing-box/log"
 	"github.com/sagernet/sing-box/option"
 	openconnecttransport "github.com/sagernet/sing-box/transport/openconnect"
+	"github.com/sagernet/sing/common"
 	E "github.com/sagernet/sing/common/exceptions"
 	"github.com/sagernet/sing/common/logger"
 	M "github.com/sagernet/sing/common/metadata"
@@ -40,6 +41,7 @@ type DNSTransport struct {
 	searchDomains          []string
 	serverAddresses        []netip.Addr
 	defaultResolvers       []adapter.DNSTransport
+	environment            []string
 	resolverScope          *adapter.Scope
 }
 
@@ -83,6 +85,7 @@ func (t *DNSTransport) Start(stage adapter.StartStage, scope *adapter.Scope) err
 		t.searchDomains = nil
 		t.serverAddresses = nil
 		t.defaultResolvers = nil
+		t.environment = nil
 		t.resolverScope = nil
 		t.access.Unlock()
 		if resolverScope != nil {
@@ -199,6 +202,11 @@ func (t *DNSTransport) updateConfiguration(configuration openconnecttransport.Co
 	if !t.acceptDefaultResolvers || !configuration.TunnelAllDNS && (len(configuration.SplitDNS) > 0 || len(configuration.SplitDNSRules) > 0) {
 		defaultResolvers = nil
 	}
+	environment := common.Map(defaultResolvers, adapter.DNSTransport.Tag)
+	for _, route := range routes {
+		environment = append(append(environment, route.domain), common.Map(route.resolvers, adapter.DNSTransport.Tag)...)
+	}
+	environment = append(environment, searchDomains...)
 
 	resolverScope := adapter.NewScope(t.ctx, t.logger)
 	for _, resolver := range resolverByAddress {
@@ -220,6 +228,7 @@ func (t *DNSTransport) updateConfiguration(configuration openconnecttransport.Co
 	t.searchDomains = searchDomains
 	t.serverAddresses = serverAddresses
 	t.defaultResolvers = defaultResolvers
+	t.environment = environment
 	t.resolverScope = resolverScope
 	t.access.Unlock()
 	if oldResolverScope != nil {
@@ -255,6 +264,12 @@ func (t *DNSTransport) SearchDomains() []string {
 	t.access.RLock()
 	defer t.access.RUnlock()
 	return t.searchDomains
+}
+
+func (t *DNSTransport) Environment() []string {
+	t.access.RLock()
+	defer t.access.RUnlock()
+	return t.environment
 }
 
 func (t *DNSTransport) PreferredDomain(domain string) bool {
@@ -316,4 +331,5 @@ func (t *DNSTransport) collectResolversLocked() []adapter.DNSTransport {
 var (
 	_ adapter.DNSTransportWithPreferredDomain = (*DNSTransport)(nil)
 	_ adapter.DNSTransportWithConfiguration   = (*DNSTransport)(nil)
+	_ adapter.DNSTransportWithEnvironment     = (*DNSTransport)(nil)
 )

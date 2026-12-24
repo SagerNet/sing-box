@@ -125,9 +125,9 @@ func NewOutbound(ctx context.Context, router adapter.Router, logger log.ContextL
 			IPVersion: options.Realm.IPVersion,
 		}
 		if options.Realm.PortMapping != nil && options.Realm.PortMapping.Enabled {
-			realmOptions.PortMapping = &realm.PortMappingOptions{
-				Timeout:  time.Duration(options.Realm.PortMapping.Timeout),
-				Lifetime: time.Duration(options.Realm.PortMapping.Lifetime),
+			realmOptions.PortMapping, err = newPortMappingOptions(ctx, options.Realm.PortMapping, options.DialerOptions)
+			if err != nil {
+				return nil, err
 			}
 		}
 	}

@@ -6,12 +6,16 @@ import (
 	"runtime"
 	"strconv"
 	"strings"
+	"sync"
 	"syscall"
 
 	"github.com/sagernet/netlink"
 	"github.com/sagernet/sing-box/adapter"
+	"github.com/sagernet/sing-box/common/listener"
 	C "github.com/sagernet/sing-box/constant"
 	"github.com/sagernet/sing-box/option"
+	"github.com/sagernet/sing-tun"
+	"github.com/sagernet/sing/common/control"
 	E "github.com/sagernet/sing/common/exceptions"
 	"github.com/sagernet/sing/common/logger"
 
@@ -19,7 +23,16 @@ import (
 	"golang.org/x/sys/unix"
 )
 
+type namespaceInterfaces struct {
+	finder         control.InterfaceFinder
+	monitor        tun.DefaultInterfaceMonitor
+	networkMonitor tun.NetworkUpdateMonitor
+}
+
 type Manager struct {
+	access     sync.Mutex
+	interfaces map[string]namespaceInterfaces
+	scope      *adapter.Scope
 	logger     logger.ContextLogger
 	namespaces []option.NetworkNamespace
 	holderArgs []string
@@ -86,7 +99,66 @@ func (m *Manager) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 			}
 		}
 	}
+	m.scope = scope
+	m.interfaces = make(map[string]namespaceInterfaces)
+	scope.Add(func() error {
+		m.access.Lock()
+		defer m.access.Unlock()
+		m.scope = nil
+		var err error
+		for _, current := range m.interfaces {
+			err = E.Errors(err, current.monitor.Close(), current.networkMonitor.Close())
+		}
+		m.interfaces = nil
+		return err
+	})
 	return nil
+}
+
+func (m *Manager) InterfaceFinder(nameOrPath string) (control.InterfaceFinder, tun.DefaultInterfaceMonitor, error) {
+	m.access.Lock()
+	defer m.access.Unlock()
+	if m.scope == nil {
+		return nil, nil, E.New("network namespace manager not started")
+	}
+	path := m.ResolvePath(nameOrPath)
+	if !strings.HasPrefix(path, "/") {
+		path = "/run/netns/" + path
+	}
+	if current, ok := m.interfaces[path]; ok {
+		return current.finder, current.monitor, nil
+	}
+	ctx := m.scope.Context()
+	finder := control.NewInterfaceFinder(func() ([]control.Interface, error) {
+		return listener.ListenNetworkNamespace(ctx, path, control.Interfaces)
+	})
+	networkMonitor, err := tun.NewNetworkUpdateMonitor(m.logger)
+	if err != nil {
+		return nil, nil, err
+	}
+	_, err = listener.ListenNetworkNamespace(ctx, path, func() (struct{}, error) {
+		return struct{}{}, networkMonitor.Start()
+	})
+	if err != nil {
+		networkMonitor.Close()
+		return nil, nil, err
+	}
+	monitor, err := tun.NewDefaultInterfaceMonitor(networkMonitor, m.logger, tun.DefaultInterfaceMonitorOptions{
+		InterfaceFinder: finder,
+		NetNs:           path,
+	})
+	if err != nil {
+		networkMonitor.Close()
+		return nil, nil, err
+	}
+	err = monitor.Start()
+	if err != nil {
+		monitor.Close()
+		networkMonitor.Close()
+		return nil, nil, err
+	}
+	m.interfaces[path] = namespaceInterfaces{finder, monitor, networkMonitor}
+	return finder, monitor, nil
 }
 
 func (m *Manager) startNamespace(namespace option.NetworkNamespace, scope *adapter.Scope) error {

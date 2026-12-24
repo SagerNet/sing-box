@@ -444,18 +444,22 @@ func (d *DefaultDialer) ListenPacket(ctx context.Context, destination M.Socksadd
 }
 
 func (d *DefaultDialer) ICMPControl() control.Func {
+	return control.Append(d.dialer.Control, d.interfaceControl(new(*control.Interface)))
+}
+
+func (d *DefaultDialer) interfaceControl(selected **control.Interface) control.Func {
 	if d.networkStrategy == nil || d.defaultNetworkStrategy && len(d.networkType) == 0 {
-		return d.dialer.Control
+		return nil
 	}
-	interfaceControl := d.serialInterfaceControl(*d.networkStrategy)
-	return control.Append(d.dialer.Control, func(network, address string, conn syscall.RawConn) error {
+	interfaceControl := d.serialInterfaceControl(*d.networkStrategy, selected)
+	return func(network, address string, conn syscall.RawConn) error {
 		err := interfaceControl(network, address, conn)
 		// bind interface failed on legacy xiaomi systems
 		if d.defaultNetworkStrategy && errors.Is(err, syscall.EPERM) {
 			return nil
 		}
 		return err
-	})
+	}
 }
 
 func (d *DefaultDialer) ListenSerialNetworkPacket(ctx context.Context, destination M.Socksaddr, destinationAddresses []netip.Addr, strategy *C.NetworkStrategy) (net.PacketConn, netip.Addr, error) {
@@ -487,7 +491,7 @@ func (d *DefaultDialer) listenSerialInterfacePacket(ctx context.Context, destina
 		network += "4"
 	}
 	listenConfig := d.udpListener
-	listenConfig.Control = control.Append(listenConfig.Control, d.serialInterfaceControl(*strategy))
+	listenConfig.Control = control.Append(listenConfig.Control, d.serialInterfaceControl(*strategy, new(*control.Interface)))
 	packetConn, err := listenConfig.ListenPacket(ctx, network, "")
 	if err != nil {
 		// bind interface failed on legacy xiaomi systems
@@ -509,6 +513,32 @@ func (d *DefaultDialer) UDPListenerControl() control.Func {
 	return listenerControl
 }
 
+func (d *DefaultDialer) OpenUDP(ctx context.Context, network string, open func(bindAddress netip.Addr, control control.Func) error) (*control.Interface, error) {
+	return listener.ListenNetworkNamespace(ctx, d.netns, func() (*control.Interface, error) {
+		local, err := d.localAddress(network == N.NetworkUDP+"6", 0)
+		if err != nil {
+			return nil, err
+		}
+		var selected *control.Interface
+		interfaceControl := d.interfaceControl(&selected)
+		listenerControl := d.udpListener.Control
+		if d.autoDetectBindFunc != nil && d.networkManager.AutoRedirectOutputMark() == 0 {
+			listenerControl = control.Append(listenerControl, d.networkManager.AutoDetectInterfaceFunc(&selected))
+		}
+		listenerControl = control.Append(listenerControl, interfaceControl)
+		err = open(local.Addr, listenerControl)
+		if interfaceControl != nil && E.IsMulti(err, syscall.ENODEV, syscall.ENXIO, syscall.ENETDOWN, syscall.ENETUNREACH, syscall.EHOSTUNREACH, syscall.EADDRNOTAVAIL) {
+			updateErr := d.networkManager.UpdateInterfaces()
+			if updateErr != nil {
+				return nil, E.Errors(err, updateErr)
+			}
+			selected = nil
+			err = open(local.Addr, listenerControl)
+		}
+		return selected, err
+	})
+}
+
 func (d *DefaultDialer) NewUDPListenerConn(logger logger.Logger, network string, conn *net.UDPConn) net.PacketConn {
 	if d.autoDetectBindFunc == nil || d.networkManager.InterfaceMonitor() == nil || d.netns != "" {
 		return conn
@@ -516,13 +546,11 @@ func (d *DefaultDialer) NewUDPListenerConn(logger logger.Logger, network string,
 	return tun.NewUDPEgressConn(conn, d.udpEgressOptions(network, logger))
 }
 
-func (d *DefaultDialer) WatchUDPEgress(network string, logger logger.Logger, add func(prefix netip.Prefix, control control.Func) (remove func(), err error)) (stop func()) {
+func (d *DefaultDialer) WatchUDPEgress(network string, logger logger.Logger, add func(interfaceIndex int, prefix netip.Prefix, control control.Func) (remove func(), err error)) (stop func()) {
 	if d.autoDetectBindFunc == nil || d.networkManager.InterfaceMonitor() == nil || d.netns != "" {
 		return nil
 	}
-	return tun.WatchUDPEgress(d.udpEgressOptions(network, logger), func(_ int, prefix netip.Prefix, memberControl control.Func) (func(), error) {
-		return add(prefix, memberControl)
-	})
+	return tun.WatchUDPEgress(d.udpEgressOptions(network, logger), add)
 }
 
 func (d *DefaultDialer) udpEgressOptions(network string, logger logger.Logger) tun.UDPEgressOptions {

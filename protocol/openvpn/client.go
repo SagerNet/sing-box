@@ -55,14 +55,12 @@ type ClientEndpoint struct {
 	deviceOptions  *device.Options
 	device         device.Device
 	onDemand       bool
-	suspended      atomic.Bool
 	stateAccess    sync.Mutex
 	state          atomic.Pointer[clientState]
 	dnsTransport   *DNSTransport
 	deviceStarted  bool
 	statusAccess   sync.Mutex
 	statusUpdated  chan struct{}
-	terminalError  string
 }
 
 type clientState struct {
@@ -506,7 +504,13 @@ func (c *ClientEndpoint) transportDialContextWithAddressIndex(ctx context.Contex
 		tuneOpenVPNUDPSocket(connection)
 	}
 	c.stateAccess.Lock()
+	if ctx.Err() != nil {
+		c.stateAccess.Unlock()
+		_ = connection.Close()
+		return nil, ctx.Err()
+	}
 	c.updateState(func(state *clientState) {
+		state.tunnelConfigured = false
 		state.tunnelInfo.Server = address
 		state.tunnelInfo.Network = N.NetworkName(network)
 	})
@@ -517,6 +521,10 @@ func (c *ClientEndpoint) transportDialContextWithAddressIndex(ctx context.Contex
 func (c *ClientEndpoint) handleTunnelConfiguration(event ovpn.TunnelConfigurationEvent) error {
 	defer c.notifyStatusUpdated()
 	c.stateAccess.Lock()
+	if !c.client.Ready() {
+		c.stateAccess.Unlock()
+		return nil
+	}
 	configuration := configurationFromClientEvent(event, c.logger)
 	c.updateState(func(state *clientState) {
 		state.tunnelConfigured = false
@@ -553,6 +561,13 @@ func (c *ClientEndpoint) handleTunnelConfiguration(event ovpn.TunnelConfiguratio
 		})
 		preferredDomains = append(preferredDomains, servers[0].ResolveDomains...)
 	}
+	if !c.client.Ready() {
+		c.stateAccess.Unlock()
+		return nil
+	}
+	if c.dnsTransport != nil {
+		c.dnsTransport.onReconfiguration(configuration)
+	}
 	c.updateState(func(state *clientState) {
 		state.tunnelConfigured = true
 		state.localAddresses = configuration.Address
@@ -569,11 +584,7 @@ func (c *ClientEndpoint) handleTunnelConfiguration(event ovpn.TunnelConfiguratio
 			state.tunnelInfo.ConnectedSince = time.Now()
 		}
 	})
-	dnsTransport := c.dnsTransport
 	c.stateAccess.Unlock()
-	if dnsTransport != nil {
-		dnsTransport.onReconfiguration(configuration)
-	}
 	return nil
 }
 
@@ -656,7 +667,7 @@ func (c *ClientEndpoint) Start(stage adapter.StartStage, scope *adapter.Scope) e
 			c.readLoop(scope.Context())
 		})
 		loopGroup.Go(func() {
-			c.watchChallenges(scope.Context())
+			c.watchClient(scope.Context())
 		})
 	}
 	return nil
@@ -670,7 +681,6 @@ func (c *ClientEndpoint) readLoop(ctx context.Context) {
 				return
 			}
 			c.logger.Error(E.Cause(err, "client terminated"))
-			c.setTerminalError(err)
 			return
 		}
 		err = c.device.WriteInboundBuffers(packetBuffers)
@@ -692,7 +702,6 @@ func (c *ClientEndpoint) OnDemand() bool {
 }
 
 func (c *ClientEndpoint) SetKeepIdleConnections(keep bool) {
-	c.suspended.Store(!keep)
 	if keep {
 		c.client.Resume()
 	} else {
@@ -701,42 +710,34 @@ func (c *ClientEndpoint) SetKeepIdleConnections(keep bool) {
 }
 
 func (c *ClientEndpoint) waitReady(ctx context.Context) error {
-	if c.suspended.Load() {
-		return endpoint.ErrSuspended
-	}
-	if c.client.PendingChallenge() != nil {
-		return endpoint.ErrLoginRequired
-	}
-	if !c.onDemand {
-		if !c.ready() || !c.client.Ready() {
-			return endpoint.ErrNotReady
-		}
-		return nil
-	}
-	waitCtx, cancel := context.WithTimeout(ctx, C.TCPTimeout)
-	defer cancel()
-	err := c.client.WaitReady(waitCtx)
-	if err != nil {
-		return err
-	}
+	var timeout <-chan time.Time
 	for {
-		c.statusAccess.Lock()
-		statusUpdated := c.statusUpdated
-		terminalError := c.terminalError
-		c.statusAccess.Unlock()
-		if c.suspended.Load() {
+		updated := c.StatusUpdated()
+		status := c.client.Status()
+		if status.Suspended {
 			return endpoint.ErrSuspended
 		}
-		if terminalError != "" {
-			return E.New(terminalError)
-		}
-		if c.ready() {
+		if status.Ready && c.ready() {
 			return nil
 		}
+		if status.TerminalError != nil {
+			return status.TerminalError
+		}
+		if c.client.PendingChallenge() != nil {
+			return endpoint.ErrLoginRequired
+		}
+		if !c.onDemand {
+			return endpoint.ErrNotReady
+		}
+		if timeout == nil {
+			timeout = time.After(C.TCPTimeout)
+		}
 		select {
-		case <-waitCtx.Done():
-			return waitCtx.Err()
-		case <-statusUpdated:
+		case <-ctx.Done():
+			return ctx.Err()
+		case <-timeout:
+			return context.DeadlineExceeded
+		case <-updated:
 		}
 	}
 }

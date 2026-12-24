@@ -29,7 +29,8 @@ func legacyOpenConnectStatus(endpoint adapter.VPNEndpoint, selectedLocale *local
 		StateText:   selectedLocale.VPNStateText(state),
 		Error:       current.Error,
 	}
-	if pending := current.AuthChallenge; pending != nil {
+	if state == adapter.VPNStateAuthPending {
+		pending := current.AuthChallenge
 		challenge := &OpenConnectAuthChallenge{
 			Id: pending.ID, Banner: pending.Banner, Message: pending.Message, Error: pending.Error,
 		}
@@ -69,7 +70,7 @@ func (s *StartedService) SubmitOpenConnectAuthResponse(ctx context.Context, requ
 	return s.SubmitVPNAuthResponse(ctx, request)
 }
 
-func (s *StartedService) CancelOpenConnectAuthChallenge(ctx context.Context, request *VPNAuthChallengeCancel) (*emptypb.Empty, error) {
+func (s *StartedService) CancelOpenConnectAuthChallenge(ctx context.Context, request *VPNAuthTarget) (*emptypb.Empty, error) {
 	return s.CancelVPNAuthChallenge(ctx, request)
 }
 
@@ -80,7 +81,7 @@ func (s *StartedService) SubscribeOpenVPNStatus(_ *emptypb.Empty, server grpc.Se
 }
 
 func legacyOpenVPNStatus(provider adapter.VPNEndpoint, selectedLocale *locale.Locale) *OpenVPNEndpointStatus {
-	endpoint := vpnEndpointStatusToProto(provider, selectedLocale)
+	endpoint := vpnEndpointStatusToProto(provider.Tag(), provider.Type(), provider.VPNStatus(), selectedLocale)
 	result := &OpenVPNEndpointStatus{
 		EndpointTag: endpoint.EndpointTag,
 		State:       endpoint.State,
@@ -137,7 +138,7 @@ func (s *StartedService) SubmitOpenVPNChallengeResponse(ctx context.Context, req
 	})
 }
 
-func (s *StartedService) CancelOpenVPNChallenge(ctx context.Context, request *VPNAuthChallengeCancel) (*emptypb.Empty, error) {
+func (s *StartedService) CancelOpenVPNChallenge(ctx context.Context, request *VPNAuthTarget) (*emptypb.Empty, error) {
 	return s.CancelVPNAuthChallenge(ctx, request)
 }
 
@@ -146,7 +147,7 @@ type legacyVPNAuthCanceler interface {
 	CancelAuthChallenge(challengeID string) error
 }
 
-func (s *StartedService) CancelVPNAuthChallenge(ctx context.Context, request *VPNAuthChallengeCancel) (*emptypb.Empty, error) {
+func (s *StartedService) CancelVPNAuthChallenge(ctx context.Context, request *VPNAuthTarget) (*emptypb.Empty, error) {
 	endpoint, err := vpnAuthEndpoint[legacyVPNAuthCanceler](ctx, s, request.EndpointTag)
 	if err != nil {
 		return nil, err
