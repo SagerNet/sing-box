@@ -38,7 +38,7 @@ require (
 	github.com/sagernet/gliderssh v0.3.4-0.20261220033922-3c435f70482b
 	github.com/sagernet/netlink v0.0.0-20261125120807-b006b90aa077
 	github.com/sagernet/nftables v0.3.0-mod.4.0.20261114074246-0b310c3e010b
-	github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1
+	github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261224143104-80da2e178c54
 	github.com/sagernet/sing v0.9.7-0.20261228055619-d56611d3a94d
 	github.com/sagernet/sing-anytls v0.0.0-20261130041010-3d7db6ab4eb1
 	github.com/sagernet/sing-cloudflared v0.1.4-0.20261222102955-90d26f53df6a

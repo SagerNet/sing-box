@@ -12,7 +12,7 @@ require (
 	github.com/docker/go-connections v0.5.0
 	github.com/gofrs/uuid/v5 v5.5.1
 	github.com/opencontainers/image-spec v1.1.0
-	github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1
+	github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261224143104-80da2e178c54
 	github.com/sagernet/sing v0.9.7-0.20261228055619-d56611d3a94d
 	github.com/sagernet/sing-ikev2 v0.0.0-20261228091829-f5e460948da9
 	github.com/sagernet/sing-openvpn v0.1.1-0.20261228091758-432bb65cebc1
