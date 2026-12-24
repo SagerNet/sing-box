@@ -19,9 +19,12 @@ var localeEL = &Locale{
 	VPNConnecting:           "Σύνδεση",
 	VPNAuthentication:       "Απαιτείται έλεγχος ταυτότητας",
 	VPNConnected:            "Συνδεδεμένο",
+	VPNSuspended:            "Σε αναστολή",
 	VPNError:                "Σφάλμα",
 	VPNUsername:             "Όνομα χρήστη",
 	VPNPassword:             "Συνθηματικό",
 	VPNResponse:             "Απόκριση",
+	VPNDeviceCodeMessage:    "Εισαγάγετε τον κωδικό %s στη σελίδα σύνδεσης.",
+	VPNLocalLoginMessage:    "Ανοίξτε τη σελίδα σύνδεσης στη συσκευή όπου εκτελείται το sing-box.",
 	Unknown:                 "Άγνωστο",
 }

@@ -19,9 +19,12 @@ var localeCA = &Locale{
 	VPNConnecting:           "Connectant",
 	VPNAuthentication:       "Cal autenticació",
 	VPNConnected:            "Connectat",
+	VPNSuspended:            "Suspès",
 	VPNError:                "Error",
 	VPNUsername:             "Nom d’usuari",
 	VPNPassword:             "Contrasenya",
 	VPNResponse:             "Resposta",
+	VPNDeviceCodeMessage:    "Introdueix el codi %s a la pàgina d’inici de sessió.",
+	VPNLocalLoginMessage:    "Obre la pàgina d’inici de sessió al dispositiu on s’executa sing-box.",
 	Unknown:                 "Desconegut",
 }

@@ -19,9 +19,12 @@ var localeRO = &Locale{
 	VPNConnecting:           "Se conectează",
 	VPNAuthentication:       "Necesită autentificare",
 	VPNConnected:            "Conectat",
+	VPNSuspended:            "Suspendat",
 	VPNError:                "Eroare",
 	VPNUsername:             "Nume de utilizator",
 	VPNPassword:             "Parolă",
 	VPNResponse:             "Răspuns",
+	VPNDeviceCodeMessage:    "Introduceți codul %s pe pagina de conectare.",
+	VPNLocalLoginMessage:    "Deschideți pagina de conectare pe dispozitivul pe care rulează sing-box.",
 	Unknown:                 "Necunoscut",
 }

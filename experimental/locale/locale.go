@@ -46,10 +46,13 @@ type Locale struct {
 	VPNConnecting           string
 	VPNAuthentication       string
 	VPNConnected            string
+	VPNSuspended            string
 	VPNError                string
 	VPNUsername             string
 	VPNPassword             string
 	VPNResponse             string
+	VPNDeviceCodeMessage    string
+	VPNLocalLoginMessage    string
 	Unknown                 string
 }
 
@@ -72,10 +75,13 @@ var defaultLocale = &Locale{
 	VPNConnecting:           "Connecting",
 	VPNAuthentication:       "Authentication required",
 	VPNConnected:            "Connected",
+	VPNSuspended:            "Suspended",
 	VPNError:                "Error",
 	VPNUsername:             "Username",
 	VPNPassword:             "Password",
 	VPNResponse:             "Response",
+	VPNDeviceCodeMessage:    "Enter code %s on the login page.",
+	VPNLocalLoginMessage:    "Open the login page on the device running sing-box.",
 	Unknown:                 "Unknown",
 }
 
@@ -188,6 +194,8 @@ func (l *Locale) VPNStateText(state string) string {
 		return l.VPNAuthentication
 	case "connected":
 		return l.VPNConnected
+	case "suspended":
+		return l.VPNSuspended
 	case "error":
 		return l.VPNError
 	default:

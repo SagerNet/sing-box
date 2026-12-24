@@ -19,9 +19,12 @@ var localeFI = &Locale{
 	VPNConnecting:           "Yhdistetään",
 	VPNAuthentication:       "Vaatii todennuksen",
 	VPNConnected:            "Yhdistetty",
+	VPNSuspended:            "Keskeytetty",
 	VPNError:                "Virhe",
 	VPNUsername:             "Käyttäjänimi",
 	VPNPassword:             "Salasana",
 	VPNResponse:             "Vastaus",
+	VPNDeviceCodeMessage:    "Syötä koodi %s kirjautumissivulla.",
+	VPNLocalLoginMessage:    "Avaa kirjautumissivu laitteella, jossa sing-box on käynnissä.",
 	Unknown:                 "Tuntematon",
 }

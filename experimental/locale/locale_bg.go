@@ -19,9 +19,12 @@ var localeBG = &Locale{
 	VPNConnecting:           "Свързване",
 	VPNAuthentication:       "Изисква се удостоверяване",
 	VPNConnected:            "Свързано",
+	VPNSuspended:            "Временно спряно",
 	VPNError:                "Грешка",
 	VPNUsername:             "Потребителско име",
 	VPNPassword:             "Парола",
 	VPNResponse:             "Отговор",
+	VPNDeviceCodeMessage:    "Въведете кода %s на страницата за вход.",
+	VPNLocalLoginMessage:    "Отворете страницата за вход на устройството, на което работи sing-box.",
 	Unknown:                 "Неизвестно",
 }

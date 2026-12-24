@@ -19,9 +19,12 @@ var localePL = &Locale{
 	VPNConnecting:           "Łączenie",
 	VPNAuthentication:       "Wymagane uwierzytelnienie",
 	VPNConnected:            "Połączono",
+	VPNSuspended:            "Wstrzymano",
 	VPNError:                "Błąd",
 	VPNUsername:             "Nazwa użytkownika",
 	VPNPassword:             "Hasło",
 	VPNResponse:             "Odpowiedź",
+	VPNDeviceCodeMessage:    "Wpisz kod %s na stronie logowania.",
+	VPNLocalLoginMessage:    "Otwórz stronę logowania na urządzeniu, na którym działa sing-box.",
 	Unknown:                 "Nieznane",
 }

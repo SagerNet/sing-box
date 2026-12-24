@@ -19,9 +19,12 @@ var localeSV = &Locale{
 	VPNConnecting:           "Ansluter",
 	VPNAuthentication:       "Autentisering krävs",
 	VPNConnected:            "Ansluten",
+	VPNSuspended:            "Pausad",
 	VPNError:                "Fel",
 	VPNUsername:             "Användarnamn",
 	VPNPassword:             "Lösenord",
 	VPNResponse:             "Svar",
+	VPNDeviceCodeMessage:    "Ange koden %s på inloggningssidan.",
+	VPNLocalLoginMessage:    "Öppna inloggningssidan på enheten som kör sing-box.",
 	Unknown:                 "Okänd",
 }

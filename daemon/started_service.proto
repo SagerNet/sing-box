@@ -38,6 +38,12 @@ service StartedService {
   rpc TailscaleReauthenticate(TailscaleReauthenticateRequest) returns (google.protobuf.Empty) {}
   rpc GetTailscaleCertificate(TailscaleCertificateRequest) returns (TailscaleCertificate) {}
   rpc StartTailscaleSSHSession(stream TailscaleSSHClientMessage) returns (stream TailscaleSSHServerMessage) {}
+  rpc SubscribeNetBirdStatus(NetBirdStatusRequest) returns (stream NetBirdEndpointStatus) {}
+  rpc StartNetBirdPing(NetBirdPingRequest) returns (stream NetBirdPingResponse) {}
+  rpc SetNetBirdExitNode(SetNetBirdExitNodeRequest) returns (google.protobuf.Empty) {}
+  rpc SetNetBirdNetworks(SetNetBirdNetworksRequest) returns (google.protobuf.Empty) {}
+  rpc NetBirdLogin(NetBirdLoginRequest) returns (google.protobuf.Empty) {}
+  rpc NetBirdLogout(NetBirdLogoutRequest) returns (google.protobuf.Empty) {}
   rpc SubscribeTaildropInbox(SubscribeTaildropInboxRequest) returns (stream TaildropInbox) {}
   rpc MarkTaildropInboxRead(MarkTaildropInboxReadRequest) returns (google.protobuf.Empty) {}
   rpc SendTaildropFiles(stream TaildropSendClientMessage) returns (stream TaildropSendServerMessage) {}
@@ -782,6 +788,15 @@ message VPNAuthChallenge {
   }
   int64 deadline = 8;
   string username = 9;
+  string localURL = 10;
+  bool supportsDeviceCode = 11;
+  VPNDeviceCode deviceCode = 12;
+}
+
+message VPNDeviceCode {
+  string url = 1;
+  string userCode = 2;
+  int64 deadline = 3;
 }
 
 message VPNAuthForm {
@@ -853,6 +868,7 @@ message VPNAuthResponseSubmission {
   oneof response {
     VPNAuthFormResponse form = 3;
     VPNBrowserResult browser = 4;
+    google.protobuf.Empty deviceCode = 5;
   }
 }
 
@@ -881,4 +897,99 @@ message Notification {
 message NotificationCancel {
   string identifier = 1;
   int32 typeID = 2;
+}
+
+message NetBirdStatusRequest {
+  string endpointTag = 1;
+}
+
+message NetBirdEndpointStatus {
+  VPNEndpointStatus status = 1;
+  NetBirdPeer self = 2;
+  repeated NetBirdPeer peers = 3;
+  NetBirdExitNodeStatus exitNode = 4;
+  repeated NetBirdNetwork exitNodes = 5;
+  repeated NetBirdNetwork networks = 6;
+}
+
+message NetBirdPeer {
+  string publicKey = 1;
+  string hostName = 2;
+  string fqdn = 3;
+  string agentVersion = 4;
+  repeated string netBirdIPs = 5;
+  string connection = 6;
+  bool relayed = 7;
+  string endpoint = 8;
+  string relayServer = 9;
+  bool expired = 10;
+  bool exitNode = 11;
+  bool exitNodeOption = 12;
+  int64 rxBytes = 13;
+  int64 txBytes = 14;
+}
+
+message NetBirdExitNodeSelection {
+  string mode = 1;
+  string networkID = 2;
+  string publicKey = 3;
+}
+
+message NetBirdExitNodeStatus {
+  NetBirdExitNodeSelection selection = 1;
+  string defaultExitNode = 2;
+  NetBirdActiveExitNode ipv4 = 3;
+  NetBirdActiveExitNode ipv6 = 4;
+  string error = 5;
+}
+
+message NetBirdActiveExitNode {
+  string networkID = 1;
+  string publicKey = 2;
+}
+
+message NetBirdNetwork {
+  string id = 1;
+  bool enabled = 2;
+  repeated NetBirdNetworkRoute routes = 3;
+}
+
+message NetBirdNetworkRoute {
+  string prefix = 1;
+  repeated string domains = 2;
+  repeated string addresses = 3;
+  repeated string peers = 4;
+  string activePeer = 5;
+}
+
+message NetBirdPingRequest {
+  string endpointTag = 1;
+  string publicKey = 2;
+}
+
+message NetBirdPingResponse {
+  double latencyMs = 1;
+  bool isDirect = 2;
+  string endpoint = 3;
+  string relayServer = 4;
+  string error = 5;
+}
+
+message SetNetBirdExitNodeRequest {
+  string endpointTag = 1;
+  NetBirdExitNodeSelection selection = 2;
+}
+
+message SetNetBirdNetworksRequest {
+  string endpointTag = 1;
+  repeated string networkIDs = 2;
+  bool enabled = 3;
+}
+
+message NetBirdLoginRequest {
+  string endpointTag = 1;
+}
+
+message NetBirdLogoutRequest {
+  string endpointTag = 1;
 }

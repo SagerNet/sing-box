@@ -19,9 +19,12 @@ var localeVI = &Locale{
 	VPNConnecting:           "Đang kết nối",
 	VPNAuthentication:       "Cần xác thực",
 	VPNConnected:            "Đã kết nối",
+	VPNSuspended:            "Tạm ngưng",
 	VPNError:                "Lỗi",
 	VPNUsername:             "Tên người dùng",
 	VPNPassword:             "Mật khẩu",
 	VPNResponse:             "Phản hồi",
+	VPNDeviceCodeMessage:    "Nhập mã %s trên trang đăng nhập.",
+	VPNLocalLoginMessage:    "Mở trang đăng nhập trên thiết bị đang chạy sing-box.",
 	Unknown:                 "Không xác định",
 }

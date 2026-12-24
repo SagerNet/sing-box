@@ -19,9 +19,12 @@ var localeDA = &Locale{
 	VPNConnecting:           "Opretter forbindelse",
 	VPNAuthentication:       "Kræver godkendelse",
 	VPNConnected:            "Forbundet",
+	VPNSuspended:            "Sat på pause",
 	VPNError:                "Fejl",
 	VPNUsername:             "Brugernavn",
 	VPNPassword:             "Adgangskode",
 	VPNResponse:             "Svar",
+	VPNDeviceCodeMessage:    "Indtast koden %s på loginsiden.",
+	VPNLocalLoginMessage:    "Åbn loginsiden på den enhed, der kører sing-box.",
 	Unknown:                 "Ukendt",
 }

@@ -42,8 +42,14 @@ func (v *vpnCommand) writeStatus(endpoint *daemon.VPNEndpointStatus) {
 				block.addLine("Challenge", "browser")
 			}
 		default:
-			block.addLine("Challenge", "message")
+			if challenge.SupportsDeviceCode {
+				block.addLine("Challenge", "device code (not requested)")
+			} else {
+				block.addLine("Challenge", "message")
+			}
 		}
+		addDetail("Code", challenge.GetDeviceCode().GetUserCode())
+		addDetail("Local URL", challenge.LocalURL)
 		addDetail("Message", challenge.Message)
 		if challenge.Deadline != 0 {
 			block.addLine("Deadline", "in "+formatAuthDeadline(challenge.Deadline))

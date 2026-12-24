@@ -19,9 +19,12 @@ var localeSK = &Locale{
 	VPNConnecting:           "Pripájanie",
 	VPNAuthentication:       "Vyžaduje sa overenie",
 	VPNConnected:            "Pripojené",
+	VPNSuspended:            "Pozastavené",
 	VPNError:                "Chyba",
 	VPNUsername:             "Používateľské meno",
 	VPNPassword:             "Heslo",
 	VPNResponse:             "Odpoveď",
+	VPNDeviceCodeMessage:    "Na prihlasovacej stránke zadajte kód %s.",
+	VPNLocalLoginMessage:    "Otvorte prihlasovaciu stránku na zariadení, na ktorom beží sing-box.",
 	Unknown:                 "Neznáme",
 }

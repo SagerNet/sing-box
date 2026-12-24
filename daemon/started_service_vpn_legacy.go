@@ -80,7 +80,7 @@ func (s *StartedService) SubscribeOpenVPNStatus(_ *emptypb.Empty, server grpc.Se
 }
 
 func legacyOpenVPNStatus(provider adapter.VPNEndpoint, selectedLocale *locale.Locale) *OpenVPNEndpointStatus {
-	endpoint := vpnEndpointStatusToProto(provider, selectedLocale)
+	endpoint := vpnEndpointStatusToProto(provider.Tag(), provider.Type(), provider.VPNStatus(), selectedLocale, false)
 	result := &OpenVPNEndpointStatus{
 		EndpointTag: endpoint.EndpointTag,
 		State:       endpoint.State,

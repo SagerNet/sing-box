@@ -19,9 +19,12 @@ var localeZHHant = &Locale{
 	VPNConnecting:           "正在連線",
 	VPNAuthentication:       "需要認證",
 	VPNConnected:            "已連線",
+	VPNSuspended:            "已暫停",
 	VPNError:                "錯誤",
 	VPNUsername:             "使用者名稱",
 	VPNPassword:             "密碼",
 	VPNResponse:             "回應",
+	VPNDeviceCodeMessage:    "請在登入頁面輸入代碼 %s。",
+	VPNLocalLoginMessage:    "請在執行 sing-box 的裝置上開啟登入頁面。",
 	Unknown:                 "未知",
 }

@@ -19,9 +19,12 @@ var localeTR = &Locale{
 	VPNConnecting:           "Bağlanıyor",
 	VPNAuthentication:       "Kimlik doğrulama gerekli",
 	VPNConnected:            "Bağlandı",
+	VPNSuspended:            "Askıya alındı",
 	VPNError:                "Hata",
 	VPNUsername:             "Kullanıcı Adı",
 	VPNPassword:             "Parola",
 	VPNResponse:             "Yanıt",
+	VPNDeviceCodeMessage:    "Giriş sayfasında %s kodunu girin.",
+	VPNLocalLoginMessage:    "Giriş sayfasını sing-box’ın çalıştığı aygıtta açın.",
 	Unknown:                 "Bilinmiyor",
 }

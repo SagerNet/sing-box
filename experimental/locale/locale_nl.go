@@ -19,9 +19,12 @@ var localeNL = &Locale{
 	VPNConnecting:           "Verbinden",
 	VPNAuthentication:       "Verificatie vereist",
 	VPNConnected:            "Verbonden",
+	VPNSuspended:            "Gepauzeerd",
 	VPNError:                "Fout",
 	VPNUsername:             "Gebruikersnaam",
 	VPNPassword:             "Wachtwoord",
 	VPNResponse:             "Antwoord",
+	VPNDeviceCodeMessage:    "Voer code %s in op de inlogpagina.",
+	VPNLocalLoginMessage:    "Open de inlogpagina op het apparaat waarop sing-box actief is.",
 	Unknown:                 "Onbekend",
 }

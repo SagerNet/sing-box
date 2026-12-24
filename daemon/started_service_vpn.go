@@ -3,22 +3,38 @@ package daemon
 import (
 	"context"
 	"errors"
+	"fmt"
 	"net/netip"
+	"strings"
 
 	"github.com/sagernet/sing-box/adapter"
 	"github.com/sagernet/sing-box/experimental/locale"
 	"github.com/sagernet/sing/common"
+	M "github.com/sagernet/sing/common/metadata"
 
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"
+	"google.golang.org/grpc/peer"
 	"google.golang.org/grpc/status"
 	"google.golang.org/protobuf/types/known/emptypb"
 )
 
 func (s *StartedService) SubscribeVPNStatus(_ *emptypb.Empty, server grpc.ServerStreamingServer[VPNStatusUpdate]) error {
-	return subscribeVPNStatus(s, server.Context(), "", vpnEndpointStatusToProto, func(endpoints []*VPNEndpointStatus) error {
+	remote := isRemoteClient(server.Context())
+	return subscribeVPNStatus(s, server.Context(), "", func(endpoint adapter.VPNEndpoint, selectedLocale *locale.Locale) *VPNEndpointStatus {
+		return vpnEndpointStatusToProto(endpoint.Tag(), endpoint.Type(), endpoint.VPNStatus(), selectedLocale, remote)
+	}, func(endpoints []*VPNEndpointStatus) error {
 		return server.Send(&VPNStatusUpdate{Endpoints: endpoints})
 	})
+}
+
+func isRemoteClient(ctx context.Context) bool {
+	client, loaded := peer.FromContext(ctx)
+	if !loaded || client.Addr == nil {
+		return false
+	}
+	address := M.ParseSocksaddr(client.Addr.String()).Addr
+	return address.IsValid() && !address.Unmap().IsLoopback()
 }
 
 func subscribeVPNStatus[T any](s *StartedService, ctx context.Context, endpointType string, convert func(adapter.VPNEndpoint, *locale.Locale) *T, send func([]*T) error) error {
@@ -59,12 +75,11 @@ func subscribeVPNStatus[T any](s *StartedService, ctx context.Context, endpointT
 	})
 }
 
-func vpnEndpointStatusToProto(endpoint adapter.VPNEndpoint, selectedLocale *locale.Locale) *VPNEndpointStatus {
-	current := endpoint.VPNStatus()
+func vpnEndpointStatusToProto(endpointTag string, endpointType string, current adapter.VPNStatus, selectedLocale *locale.Locale, remote bool) *VPNEndpointStatus {
 	state := current.State()
 	result := &VPNEndpointStatus{
-		EndpointTag:  endpoint.Tag(),
-		EndpointType: endpoint.Type(),
+		EndpointTag:  endpointTag,
+		EndpointType: endpointType,
 		ProtocolName: current.ProtocolName,
 		State:        state,
 		StateText:    selectedLocale.VPNStateText(state),
@@ -99,6 +114,7 @@ func vpnEndpointStatusToProto(endpoint adapter.VPNEndpoint, selectedLocale *loca
 	if pending := current.AuthChallenge; pending != nil {
 		challenge := &VPNAuthChallenge{
 			Id: pending.ID, Banner: pending.Banner, Message: pending.Message, Error: pending.Error, Username: pending.Username,
+			SupportsDeviceCode: pending.SupportsDeviceCode,
 		}
 		if !pending.Deadline.IsZero() {
 			challenge.Deadline = pending.Deadline.Unix()
@@ -110,7 +126,7 @@ func vpnEndpointStatusToProto(endpoint adapter.VPNEndpoint, selectedLocale *loca
 			challenge.Challenge = &VPNAuthChallenge_OpenURL{OpenURL: pending.OpenURL}
 		case pending.Browser != nil:
 			browser := pending.Browser
-			request := &VPNBrowserRequest{Url: browser.URL, StorageID: VPNBrowserStorageID(browser.CacheID, endpoint.Tag())}
+			request := &VPNBrowserRequest{Url: browser.URL, StorageID: VPNBrowserStorageID(browser.CacheID, endpointTag)}
 			switch {
 			case browser.Callback != nil:
 				request.Mode = &VPNBrowserRequest_Callback{Callback: &VPNBrowserCallback{Prefixes: browser.Callback.Prefixes}}
@@ -124,10 +140,32 @@ func vpnEndpointStatusToProto(endpoint adapter.VPNEndpoint, selectedLocale *loca
 				}}
 			}
 			challenge.Challenge = &VPNAuthChallenge_Browser{Browser: request}
+		case pending.LocalURL != "" || pending.SupportsDeviceCode:
+			applyVPNLoginPage(challenge, pending, selectedLocale, remote)
 		}
 		result.AuthChallenge = challenge
 	}
 	return result
+}
+
+func applyVPNLoginPage(challenge *VPNAuthChallenge, pending *adapter.VPNAuthChallenge, selectedLocale *locale.Locale, remote bool) {
+	if !remote {
+		challenge.LocalURL = pending.LocalURL
+	}
+	switch code := pending.DeviceCode; {
+	case code != nil:
+		challenge.DeviceCode = &VPNDeviceCode{Url: code.URL, UserCode: code.UserCode, Deadline: code.Deadline.Unix()}
+		challenge.Deadline = challenge.DeviceCode.Deadline
+		challenge.Challenge = &VPNAuthChallenge_OpenURL{OpenURL: code.URL}
+		if !strings.Contains(code.URL, code.UserCode) {
+			challenge.Message = fmt.Sprintf(selectedLocale.VPNDeviceCodeMessage, code.UserCode)
+		}
+	case pending.LocalURL != "":
+		challenge.Challenge = &VPNAuthChallenge_OpenURL{OpenURL: pending.LocalURL}
+		if remote {
+			challenge.Message = selectedLocale.VPNLocalLoginMessage
+		}
+	}
 }
 
 func VPNBrowserStorageID(cacheID, endpointTag string) string {
@@ -182,6 +220,12 @@ func (s *StartedService) SubmitVPNAuthResponse(ctx context.Context, request *VPN
 	switch value := request.Response.(type) {
 	case *VPNAuthResponseSubmission_Form:
 		response.Form = &adapter.VPNAuthFormResponse{Values: value.Form.Values}
+	case *VPNAuthResponseSubmission_DeviceCode:
+		deviceEndpoint, loaded := endpoint.(adapter.VPNDeviceAuthEndpoint)
+		if !loaded {
+			return nil, status.Error(codes.InvalidArgument, "endpoint does not support device codes: "+request.EndpointTag)
+		}
+		return vpnAuthResult(deviceEndpoint.RequestDeviceCode(ctx, request.ChallengeID))
 	case *VPNAuthResponseSubmission_Browser:
 		response.Browser = &adapter.VPNBrowserResult{
 			FinalURL: value.Browser.FinalURL,

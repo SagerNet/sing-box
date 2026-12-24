@@ -220,18 +220,44 @@ func openURLInBrowser(target string) error {
 	}
 }
 
-func promptVPNOpenURL(prompter *authPrompter, challenge *daemon.VPNAuthChallenge) error {
-	writeAuthLine("Complete authentication in your browser:")
-	writeAuthLine("")
-	writeAuthLine("  " + challenge.GetOpenURL())
-	writeAuthLine("")
+func (v *vpnCommand) promptOpenURL(prompter *authPrompter, challenge *daemon.VPNAuthChallenge) error {
+	var target string
+	code := challenge.DeviceCode
+	if challenge.LocalURL != "" && (code == nil || !v.device) {
+		target = challenge.LocalURL
+		writeAuthLine("Complete authentication in a browser on this device:")
+		writeAuthLine("")
+		writeAuthLine("  " + challenge.LocalURL)
+		writeAuthLine("")
+	}
+	switch {
+	case code != nil:
+		if target == "" {
+			target = code.Url
+			writeAuthLine("Complete authentication in a browser on any device:")
+		} else {
+			writeAuthLine("Or in a browser on any device:")
+		}
+		writeAuthLine("")
+		writeAuthLine("  " + code.Url)
+		if code.UserCode != "" {
+			writeAuthLine("  code: " + code.UserCode)
+		}
+		writeAuthLine("")
+	case target == "":
+		target = challenge.GetOpenURL()
+		writeAuthLine("Complete authentication in your browser:")
+		writeAuthLine("")
+		writeAuthLine("  " + target)
+		writeAuthLine("")
+	}
 	if authInputIsTerminal {
 		confirmed, err := prompter.promptConfirm("Open it now? [Y/n] ")
 		if err != nil {
 			return err
 		}
 		if confirmed {
-			openErr := openURLInBrowser(challenge.GetOpenURL())
+			openErr := openURLInBrowser(target)
 			if openErr != nil {
 				writeAuthLine("failed to open the default browser: " + openErr.Error())
 			}

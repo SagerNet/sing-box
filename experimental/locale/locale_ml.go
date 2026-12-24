@@ -19,9 +19,12 @@ var localeML = &Locale{
 	VPNConnecting:           "കണക്റ്റ് ചെയ്യുന്നു",
 	VPNAuthentication:       "പ്രാമാണീകരണം ആവശ്യമാണ്",
 	VPNConnected:            "കണക്റ്റ് ചെയ്തു",
+	VPNSuspended:            "താൽക്കാലികമായി നിർത്തി",
 	VPNError:                "പിശക്",
 	VPNUsername:             "ഉപയോക്തൃനാമം",
 	VPNPassword:             "പാസ്\u200cവേഡ്",
 	VPNResponse:             "പ്രതികരണം",
+	VPNDeviceCodeMessage:    "ലോഗിൻ പേജിൽ %s എന്ന കോഡ് നൽകുക.",
+	VPNLocalLoginMessage:    "sing-box പ്രവർത്തിക്കുന്ന ഉപകരണത്തിൽ ലോഗിൻ പേജ് തുറക്കുക.",
 	Unknown:                 "അജ്ഞാതം",
 }

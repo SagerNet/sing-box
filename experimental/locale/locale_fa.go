@@ -19,9 +19,12 @@ var localeFA = &Locale{
 	VPNConnecting:           "در حال اتصال",
 	VPNAuthentication:       "نیاز به احراز هویت",
 	VPNConnected:            "متصل",
+	VPNSuspended:            "معلق",
 	VPNError:                "خطا",
 	VPNUsername:             "نام کاربری",
 	VPNPassword:             "گذرواژه",
 	VPNResponse:             "پاسخ",
+	VPNDeviceCodeMessage:    "کد %s را در صفحهٔ ورود وارد کنید.",
+	VPNLocalLoginMessage:    "صفحهٔ ورود را در دستگاهی که sing-box روی آن اجرا می\u200cشود باز کنید.",
 	Unknown:                 "ناشناخته",
 }

@@ -19,9 +19,12 @@ var localeKO = &Locale{
 	VPNConnecting:           "연결 중",
 	VPNAuthentication:       "인증 필요",
 	VPNConnected:            "연결됨",
+	VPNSuspended:            "일시 중단됨",
 	VPNError:                "오류",
 	VPNUsername:             "사용자 이름",
 	VPNPassword:             "암호",
 	VPNResponse:             "응답",
+	VPNDeviceCodeMessage:    "로그인 페이지에서 코드 %s을(를) 입력하세요.",
+	VPNLocalLoginMessage:    "sing-box가 실행 중인 기기에서 로그인 페이지를 여세요.",
 	Unknown:                 "알 수 없음",
 }

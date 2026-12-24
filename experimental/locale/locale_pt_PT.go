@@ -19,9 +19,12 @@ var localePTPT = &Locale{
 	VPNConnecting:           "A ligar",
 	VPNAuthentication:       "Autenticação necessária",
 	VPNConnected:            "Ligado",
+	VPNSuspended:            "Suspenso",
 	VPNError:                "Erro",
 	VPNUsername:             "Nome de utilizador",
 	VPNPassword:             "Palavra‑passe",
 	VPNResponse:             "Resposta",
+	VPNDeviceCodeMessage:    "Introduza o código %s na página de início de sessão.",
+	VPNLocalLoginMessage:    "Abra a página de início de sessão no dispositivo que está a executar o sing-box.",
 	Unknown:                 "Desconhecido",
 }

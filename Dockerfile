@@ -23,4 +23,5 @@ LABEL maintainer="nekohasekai <contact-git@sekai.icu>"
 RUN set -ex \
     && apk add --no-cache --upgrade bash tzdata ca-certificates nftables
 COPY --from=builder /go/bin/sing-box /usr/local/bin/sing-box
+COPY LICENSE /usr/share/licenses/sing-box/LICENSE
 ENTRYPOINT ["sing-box"]

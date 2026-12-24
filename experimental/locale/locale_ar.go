@@ -19,9 +19,12 @@ var localeAR = &Locale{
 	VPNConnecting:           "جارٍ الاتصال",
 	VPNAuthentication:       "تلزم المصادقة",
 	VPNConnected:            "متصل",
+	VPNSuspended:            "معلّق",
 	VPNError:                "خطأ",
 	VPNUsername:             "اسم المستخدم",
 	VPNPassword:             "كلمة السر",
 	VPNResponse:             "الاستجابة",
+	VPNDeviceCodeMessage:    "أدخل الرمز %s في صفحة تسجيل الدخول.",
+	VPNLocalLoginMessage:    "افتح صفحة تسجيل الدخول على الجهاز الذي يعمل عليه sing-box.",
 	Unknown:                 "غير معروف",
 }

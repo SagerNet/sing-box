@@ -43,6 +43,12 @@ const (
 	StartedService_TailscaleReauthenticate_FullMethodName        = "/daemon.StartedService/TailscaleReauthenticate"
 	StartedService_GetTailscaleCertificate_FullMethodName        = "/daemon.StartedService/GetTailscaleCertificate"
 	StartedService_StartTailscaleSSHSession_FullMethodName       = "/daemon.StartedService/StartTailscaleSSHSession"
+	StartedService_SubscribeNetBirdStatus_FullMethodName         = "/daemon.StartedService/SubscribeNetBirdStatus"
+	StartedService_StartNetBirdPing_FullMethodName               = "/daemon.StartedService/StartNetBirdPing"
+	StartedService_SetNetBirdExitNode_FullMethodName             = "/daemon.StartedService/SetNetBirdExitNode"
+	StartedService_SetNetBirdNetworks_FullMethodName             = "/daemon.StartedService/SetNetBirdNetworks"
+	StartedService_NetBirdLogin_FullMethodName                   = "/daemon.StartedService/NetBirdLogin"
+	StartedService_NetBirdLogout_FullMethodName                  = "/daemon.StartedService/NetBirdLogout"
 	StartedService_SubscribeTaildropInbox_FullMethodName         = "/daemon.StartedService/SubscribeTaildropInbox"
 	StartedService_MarkTaildropInboxRead_FullMethodName          = "/daemon.StartedService/MarkTaildropInboxRead"
 	StartedService_SendTaildropFiles_FullMethodName              = "/daemon.StartedService/SendTaildropFiles"
@@ -95,6 +101,12 @@ type StartedServiceClient interface {
 	TailscaleReauthenticate(ctx context.Context, in *TailscaleReauthenticateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	GetTailscaleCertificate(ctx context.Context, in *TailscaleCertificateRequest, opts ...grpc.CallOption) (*TailscaleCertificate, error)
 	StartTailscaleSSHSession(ctx context.Context, opts ...grpc.CallOption) (grpc.BidiStreamingClient[TailscaleSSHClientMessage, TailscaleSSHServerMessage], error)
+	SubscribeNetBirdStatus(ctx context.Context, in *NetBirdStatusRequest, opts ...grpc.CallOption) (grpc.ServerStreamingClient[NetBirdEndpointStatus], error)
+	StartNetBirdPing(ctx context.Context, in *NetBirdPingRequest, opts ...grpc.CallOption) (grpc.ServerStreamingClient[NetBirdPingResponse], error)
+	SetNetBirdExitNode(ctx context.Context, in *SetNetBirdExitNodeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	SetNetBirdNetworks(ctx context.Context, in *SetNetBirdNetworksRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	NetBirdLogin(ctx context.Context, in *NetBirdLoginRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	NetBirdLogout(ctx context.Context, in *NetBirdLogoutRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	SubscribeTaildropInbox(ctx context.Context, in *SubscribeTaildropInboxRequest, opts ...grpc.CallOption) (grpc.ServerStreamingClient[TaildropInbox], error)
 	MarkTaildropInboxRead(ctx context.Context, in *MarkTaildropInboxReadRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	SendTaildropFiles(ctx context.Context, opts ...grpc.CallOption) (grpc.BidiStreamingClient[TaildropSendClientMessage, TaildropSendServerMessage], error)
@@ -505,9 +517,87 @@ func (c *startedServiceClient) StartTailscaleSSHSession(ctx context.Context, opt
 // This type alias is provided for backwards compatibility with existing code that references the prior non-generic stream type by name.
 type StartedService_StartTailscaleSSHSessionClient = grpc.BidiStreamingClient[TailscaleSSHClientMessage, TailscaleSSHServerMessage]
 
+func (c *startedServiceClient) SubscribeNetBirdStatus(ctx context.Context, in *NetBirdStatusRequest, opts ...grpc.CallOption) (grpc.ServerStreamingClient[NetBirdEndpointStatus], error) {
+	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
+	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[12], StartedService_SubscribeNetBirdStatus_FullMethodName, cOpts...)
+	if err != nil {
+		return nil, err
+	}
+	x := &grpc.GenericClientStream[NetBirdStatusRequest, NetBirdEndpointStatus]{ClientStream: stream}
+	if err := x.ClientStream.SendMsg(in); err != nil {
+		return nil, err
+	}
+	if err := x.ClientStream.CloseSend(); err != nil {
+		return nil, err
+	}
+	return x, nil
+}
+
+// This type alias is provided for backwards compatibility with existing code that references the prior non-generic stream type by name.
+type StartedService_SubscribeNetBirdStatusClient = grpc.ServerStreamingClient[NetBirdEndpointStatus]
+
+func (c *startedServiceClient) StartNetBirdPing(ctx context.Context, in *NetBirdPingRequest, opts ...grpc.CallOption) (grpc.ServerStreamingClient[NetBirdPingResponse], error) {
+	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
+	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[13], StartedService_StartNetBirdPing_FullMethodName, cOpts...)
+	if err != nil {
+		return nil, err
+	}
+	x := &grpc.GenericClientStream[NetBirdPingRequest, NetBirdPingResponse]{ClientStream: stream}
+	if err := x.ClientStream.SendMsg(in); err != nil {
+		return nil, err
+	}
+	if err := x.ClientStream.CloseSend(); err != nil {
+		return nil, err
+	}
+	return x, nil
+}
+
+// This type alias is provided for backwards compatibility with existing code that references the prior non-generic stream type by name.
+type StartedService_StartNetBirdPingClient = grpc.ServerStreamingClient[NetBirdPingResponse]
+
+func (c *startedServiceClient) SetNetBirdExitNode(ctx context.Context, in *SetNetBirdExitNodeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, StartedService_SetNetBirdExitNode_FullMethodName, in, out, cOpts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *startedServiceClient) SetNetBirdNetworks(ctx context.Context, in *SetNetBirdNetworksRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, StartedService_SetNetBirdNetworks_FullMethodName, in, out, cOpts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *startedServiceClient) NetBirdLogin(ctx context.Context, in *NetBirdLoginRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, StartedService_NetBirdLogin_FullMethodName, in, out, cOpts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *startedServiceClient) NetBirdLogout(ctx context.Context, in *NetBirdLogoutRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, StartedService_NetBirdLogout_FullMethodName, in, out, cOpts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *startedServiceClient) SubscribeTaildropInbox(ctx context.Context, in *SubscribeTaildropInboxRequest, opts ...grpc.CallOption) (grpc.ServerStreamingClient[TaildropInbox], error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
-	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[12], StartedService_SubscribeTaildropInbox_FullMethodName, cOpts...)
+	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[14], StartedService_SubscribeTaildropInbox_FullMethodName, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -536,7 +626,7 @@ func (c *startedServiceClient) MarkTaildropInboxRead(ctx context.Context, in *Ma
 
 func (c *startedServiceClient) SendTaildropFiles(ctx context.Context, opts ...grpc.CallOption) (grpc.BidiStreamingClient[TaildropSendClientMessage, TaildropSendServerMessage], error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
-	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[13], StartedService_SendTaildropFiles_FullMethodName, cOpts...)
+	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[15], StartedService_SendTaildropFiles_FullMethodName, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -549,7 +639,7 @@ type StartedService_SendTaildropFilesClient = grpc.BidiStreamingClient[TaildropS
 
 func (c *startedServiceClient) DownloadTaildropFile(ctx context.Context, in *DownloadTaildropFileRequest, opts ...grpc.CallOption) (grpc.ServerStreamingClient[DownloadTaildropFileChunk], error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
-	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[14], StartedService_DownloadTaildropFile_FullMethodName, cOpts...)
+	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[16], StartedService_DownloadTaildropFile_FullMethodName, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -588,7 +678,7 @@ func (c *startedServiceClient) CancelTaildropReceiving(ctx context.Context, in *
 
 func (c *startedServiceClient) ProvideUSBDevices(ctx context.Context, opts ...grpc.CallOption) (grpc.BidiStreamingClient[USBProviderMessage, USBServerMessage], error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
-	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[15], StartedService_ProvideUSBDevices_FullMethodName, cOpts...)
+	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[17], StartedService_ProvideUSBDevices_FullMethodName, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -601,7 +691,7 @@ type StartedService_ProvideUSBDevicesClient = grpc.BidiStreamingClient[USBProvid
 
 func (c *startedServiceClient) SubscribeUSBIPServerStatus(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (grpc.ServerStreamingClient[USBIPServerStatusUpdate], error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
-	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[16], StartedService_SubscribeUSBIPServerStatus_FullMethodName, cOpts...)
+	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[18], StartedService_SubscribeUSBIPServerStatus_FullMethodName, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -620,7 +710,7 @@ type StartedService_SubscribeUSBIPServerStatusClient = grpc.ServerStreamingClien
 
 func (c *startedServiceClient) SubscribeOpenConnectStatus(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (grpc.ServerStreamingClient[OpenConnectStatusUpdate], error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
-	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[17], StartedService_SubscribeOpenConnectStatus_FullMethodName, cOpts...)
+	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[19], StartedService_SubscribeOpenConnectStatus_FullMethodName, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -659,7 +749,7 @@ func (c *startedServiceClient) CancelOpenConnectAuthChallenge(ctx context.Contex
 
 func (c *startedServiceClient) SubscribeOpenVPNStatus(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (grpc.ServerStreamingClient[OpenVPNStatusUpdate], error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
-	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[18], StartedService_SubscribeOpenVPNStatus_FullMethodName, cOpts...)
+	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[20], StartedService_SubscribeOpenVPNStatus_FullMethodName, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -698,7 +788,7 @@ func (c *startedServiceClient) CancelOpenVPNChallenge(ctx context.Context, in *V
 
 func (c *startedServiceClient) SubscribeVPNStatus(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (grpc.ServerStreamingClient[VPNStatusUpdate], error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
-	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[19], StartedService_SubscribeVPNStatus_FullMethodName, cOpts...)
+	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[21], StartedService_SubscribeVPNStatus_FullMethodName, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -737,7 +827,7 @@ func (c *startedServiceClient) CancelVPNAuthChallenge(ctx context.Context, in *V
 
 func (c *startedServiceClient) SubscribeNotifications(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (grpc.ServerStreamingClient[NotificationEvent], error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
-	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[20], StartedService_SubscribeNotifications_FullMethodName, cOpts...)
+	stream, err := c.cc.NewStream(ctx, &StartedService_ServiceDesc.Streams[22], StartedService_SubscribeNotifications_FullMethodName, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -786,6 +876,12 @@ type StartedServiceServer interface {
 	TailscaleReauthenticate(context.Context, *TailscaleReauthenticateRequest) (*emptypb.Empty, error)
 	GetTailscaleCertificate(context.Context, *TailscaleCertificateRequest) (*TailscaleCertificate, error)
 	StartTailscaleSSHSession(grpc.BidiStreamingServer[TailscaleSSHClientMessage, TailscaleSSHServerMessage]) error
+	SubscribeNetBirdStatus(*NetBirdStatusRequest, grpc.ServerStreamingServer[NetBirdEndpointStatus]) error
+	StartNetBirdPing(*NetBirdPingRequest, grpc.ServerStreamingServer[NetBirdPingResponse]) error
+	SetNetBirdExitNode(context.Context, *SetNetBirdExitNodeRequest) (*emptypb.Empty, error)
+	SetNetBirdNetworks(context.Context, *SetNetBirdNetworksRequest) (*emptypb.Empty, error)
+	NetBirdLogin(context.Context, *NetBirdLoginRequest) (*emptypb.Empty, error)
+	NetBirdLogout(context.Context, *NetBirdLogoutRequest) (*emptypb.Empty, error)
 	SubscribeTaildropInbox(*SubscribeTaildropInboxRequest, grpc.ServerStreamingServer[TaildropInbox]) error
 	MarkTaildropInboxRead(context.Context, *MarkTaildropInboxReadRequest) (*emptypb.Empty, error)
 	SendTaildropFiles(grpc.BidiStreamingServer[TaildropSendClientMessage, TaildropSendServerMessage]) error
@@ -924,6 +1020,30 @@ func (UnimplementedStartedServiceServer) GetTailscaleCertificate(context.Context
 
 func (UnimplementedStartedServiceServer) StartTailscaleSSHSession(grpc.BidiStreamingServer[TailscaleSSHClientMessage, TailscaleSSHServerMessage]) error {
 	return status.Error(codes.Unimplemented, "method StartTailscaleSSHSession not implemented")
+}
+
+func (UnimplementedStartedServiceServer) SubscribeNetBirdStatus(*NetBirdStatusRequest, grpc.ServerStreamingServer[NetBirdEndpointStatus]) error {
+	return status.Error(codes.Unimplemented, "method SubscribeNetBirdStatus not implemented")
+}
+
+func (UnimplementedStartedServiceServer) StartNetBirdPing(*NetBirdPingRequest, grpc.ServerStreamingServer[NetBirdPingResponse]) error {
+	return status.Error(codes.Unimplemented, "method StartNetBirdPing not implemented")
+}
+
+func (UnimplementedStartedServiceServer) SetNetBirdExitNode(context.Context, *SetNetBirdExitNodeRequest) (*emptypb.Empty, error) {
+	return nil, status.Error(codes.Unimplemented, "method SetNetBirdExitNode not implemented")
+}
+
+func (UnimplementedStartedServiceServer) SetNetBirdNetworks(context.Context, *SetNetBirdNetworksRequest) (*emptypb.Empty, error) {
+	return nil, status.Error(codes.Unimplemented, "method SetNetBirdNetworks not implemented")
+}
+
+func (UnimplementedStartedServiceServer) NetBirdLogin(context.Context, *NetBirdLoginRequest) (*emptypb.Empty, error) {
+	return nil, status.Error(codes.Unimplemented, "method NetBirdLogin not implemented")
+}
+
+func (UnimplementedStartedServiceServer) NetBirdLogout(context.Context, *NetBirdLogoutRequest) (*emptypb.Empty, error) {
+	return nil, status.Error(codes.Unimplemented, "method NetBirdLogout not implemented")
 }
 
 func (UnimplementedStartedServiceServer) SubscribeTaildropInbox(*SubscribeTaildropInboxRequest, grpc.ServerStreamingServer[TaildropInbox]) error {
@@ -1434,6 +1554,100 @@ func _StartedService_StartTailscaleSSHSession_Handler(srv interface{}, stream gr
 // This type alias is provided for backwards compatibility with existing code that references the prior non-generic stream type by name.
 type StartedService_StartTailscaleSSHSessionServer = grpc.BidiStreamingServer[TailscaleSSHClientMessage, TailscaleSSHServerMessage]
 
+func _StartedService_SubscribeNetBirdStatus_Handler(srv interface{}, stream grpc.ServerStream) error {
+	m := new(NetBirdStatusRequest)
+	if err := stream.RecvMsg(m); err != nil {
+		return err
+	}
+	return srv.(StartedServiceServer).SubscribeNetBirdStatus(m, &grpc.GenericServerStream[NetBirdStatusRequest, NetBirdEndpointStatus]{ServerStream: stream})
+}
+
+// This type alias is provided for backwards compatibility with existing code that references the prior non-generic stream type by name.
+type StartedService_SubscribeNetBirdStatusServer = grpc.ServerStreamingServer[NetBirdEndpointStatus]
+
+func _StartedService_StartNetBirdPing_Handler(srv interface{}, stream grpc.ServerStream) error {
+	m := new(NetBirdPingRequest)
+	if err := stream.RecvMsg(m); err != nil {
+		return err
+	}
+	return srv.(StartedServiceServer).StartNetBirdPing(m, &grpc.GenericServerStream[NetBirdPingRequest, NetBirdPingResponse]{ServerStream: stream})
+}
+
+// This type alias is provided for backwards compatibility with existing code that references the prior non-generic stream type by name.
+type StartedService_StartNetBirdPingServer = grpc.ServerStreamingServer[NetBirdPingResponse]
+
+func _StartedService_SetNetBirdExitNode_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(SetNetBirdExitNodeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(StartedServiceServer).SetNetBirdExitNode(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: StartedService_SetNetBirdExitNode_FullMethodName,
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(StartedServiceServer).SetNetBirdExitNode(ctx, req.(*SetNetBirdExitNodeRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _StartedService_SetNetBirdNetworks_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(SetNetBirdNetworksRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(StartedServiceServer).SetNetBirdNetworks(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: StartedService_SetNetBirdNetworks_FullMethodName,
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(StartedServiceServer).SetNetBirdNetworks(ctx, req.(*SetNetBirdNetworksRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _StartedService_NetBirdLogin_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(NetBirdLoginRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(StartedServiceServer).NetBirdLogin(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: StartedService_NetBirdLogin_FullMethodName,
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(StartedServiceServer).NetBirdLogin(ctx, req.(*NetBirdLoginRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _StartedService_NetBirdLogout_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(NetBirdLogoutRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(StartedServiceServer).NetBirdLogout(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: StartedService_NetBirdLogout_FullMethodName,
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(StartedServiceServer).NetBirdLogout(ctx, req.(*NetBirdLogoutRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _StartedService_SubscribeTaildropInbox_Handler(srv interface{}, stream grpc.ServerStream) error {
 	m := new(SubscribeTaildropInboxRequest)
 	if err := stream.RecvMsg(m); err != nil {
@@ -1759,6 +1973,22 @@ var StartedService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _StartedService_GetTailscaleCertificate_Handler,
 		},
 		{
+			MethodName: "SetNetBirdExitNode",
+			Handler:    _StartedService_SetNetBirdExitNode_Handler,
+		},
+		{
+			MethodName: "SetNetBirdNetworks",
+			Handler:    _StartedService_SetNetBirdNetworks_Handler,
+		},
+		{
+			MethodName: "NetBirdLogin",
+			Handler:    _StartedService_NetBirdLogin_Handler,
+		},
+		{
+			MethodName: "NetBirdLogout",
+			Handler:    _StartedService_NetBirdLogout_Handler,
+		},
+		{
 			MethodName: "MarkTaildropInboxRead",
 			Handler:    _StartedService_MarkTaildropInboxRead_Handler,
 		},
@@ -1856,6 +2086,16 @@ var StartedService_ServiceDesc = grpc.ServiceDesc{
 			Handler:       _StartedService_StartTailscaleSSHSession_Handler,
 			ServerStreams: true,
 			ClientStreams: true,
+		},
+		{
+			StreamName:    "SubscribeNetBirdStatus",
+			Handler:       _StartedService_SubscribeNetBirdStatus_Handler,
+			ServerStreams: true,
+		},
+		{
+			StreamName:    "StartNetBirdPing",
+			Handler:       _StartedService_StartNetBirdPing_Handler,
+			ServerStreams: true,
 		},
 		{
 			StreamName:    "SubscribeTaildropInbox",

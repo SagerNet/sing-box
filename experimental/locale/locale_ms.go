@@ -19,9 +19,12 @@ var localeMS = &Locale{
 	VPNConnecting:           "Menyambung",
 	VPNAuthentication:       "Perlu pengesahan",
 	VPNConnected:            "Disambungkan",
+	VPNSuspended:            "Digantung",
 	VPNError:                "Ralat",
 	VPNUsername:             "Nama pengguna",
 	VPNPassword:             "Kata laluan",
 	VPNResponse:             "Respons",
+	VPNDeviceCodeMessage:    "Masukkan kod %s pada halaman log masuk.",
+	VPNLocalLoginMessage:    "Buka halaman log masuk pada peranti yang menjalankan sing-box.",
 	Unknown:                 "Tidak diketahui",
 }

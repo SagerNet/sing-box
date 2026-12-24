@@ -19,9 +19,12 @@ var localeFRCA = &Locale{
 	VPNConnecting:           "Connexion en cours",
 	VPNAuthentication:       "Authentification requise",
 	VPNConnected:            "Connecté",
+	VPNSuspended:            "Suspendu",
 	VPNError:                "Erreur",
 	VPNUsername:             "Nom d’utilisateur",
 	VPNPassword:             "Mot de passe",
 	VPNResponse:             "Réponse",
+	VPNDeviceCodeMessage:    "Entrez le code %s sur la page de connexion.",
+	VPNLocalLoginMessage:    "Ouvrez la page de connexion sur l’appareil qui exécute sing-box.",
 	Unknown:                 "Inconnu",
 }

@@ -1037,6 +1037,19 @@ func (c *CommandClient) SubscribeTailscaleStatus(handler TailscaleStatusHandler)
 	return session, nil
 }
 
+func (c *CommandClient) SubscribeNetBirdStatus(endpointTag string, handler NetBirdStatusHandler) (*NetBirdStatusSubscription, error) {
+	session := new(NetBirdStatusSubscription)
+	err := subscribeStatus(c, &session.streamSession, "netbird status", true, func(ctx context.Context, client *commandServiceClient) (statusStream[daemon.NetBirdEndpointStatus], error) {
+		return client.SubscribeNetBirdStatus(ctx, &daemon.NetBirdStatusRequest{EndpointTag: endpointTag})
+	}, func(status *daemon.NetBirdEndpointStatus) {
+		handler.OnStatusUpdate(netbirdEndpointStatusFromGRPC(status))
+	}, handler.OnError)
+	if err != nil {
+		return nil, err
+	}
+	return session, nil
+}
+
 func (c *CommandClient) SubscribeUSBIPServerStatus(handler USBIPServerStatusHandler) (*USBIPServerStatusSubscription, error) {
 	session := new(USBIPServerStatusSubscription)
 	err := subscribeStatus(c, &session.streamSession, "usbip server status", true, func(ctx context.Context, client *commandServiceClient) (statusStream[daemon.USBIPServerStatusUpdate], error) {
@@ -1150,6 +1163,107 @@ func (c *CommandClient) StartTailscalePing(endpointTag string, peerIP string, ha
 	})
 
 	return session, nil
+}
+
+func (c *CommandClient) SetNetBirdExitNode(endpointTag string, selection NetBirdExitNodeSelection) error {
+	_, err := callWithResult(c, func(ctx context.Context, client daemon.StartedServiceClient) (*emptypb.Empty, error) {
+		return client.SetNetBirdExitNode(ctx, &daemon.SetNetBirdExitNodeRequest{
+			EndpointTag: endpointTag,
+			Selection: &daemon.NetBirdExitNodeSelection{
+				Mode:      selection.Mode,
+				NetworkID: selection.NetworkID,
+				PublicKey: selection.PublicKey,
+			},
+		})
+	})
+	if err != nil {
+		return E.Cause(err, "set netbird exit node")
+	}
+	return nil
+}
+
+func (c *CommandClient) SetNetBirdNetworks(endpointTag string, networkIDs []string, enabled bool) error {
+	_, err := callWithResult(c, func(ctx context.Context, client daemon.StartedServiceClient) (*emptypb.Empty, error) {
+		return client.SetNetBirdNetworks(ctx, &daemon.SetNetBirdNetworksRequest{
+			EndpointTag: endpointTag,
+			NetworkIDs:  networkIDs,
+			Enabled:     enabled,
+		})
+	})
+	if err != nil {
+		return E.Cause(err, "set netbird networks")
+	}
+	return nil
+}
+
+func (c *CommandClient) StartNetBirdPing(endpointTag string, publicKey string, handler NetBirdPingHandler) (*NetBirdPingSession, error) {
+	client, parentCtx, err := c.getClientForCall()
+	if err != nil {
+		return nil, E.Cause(err, "start netbird ping")
+	}
+
+	streamCtx, cancel := context.WithCancel(parentCtx)
+	session := &NetBirdPingSession{
+		streamSession: streamSession{
+			ctx:       streamCtx,
+			cancel:    cancel,
+			closeDone: make(chan struct{}),
+		},
+	}
+
+	failStart := func(cause error, message string) (*NetBirdPingSession, error) {
+		cancel()
+		if c.standalone {
+			c.closeConnection()
+		}
+		return nil, E.Cause(cause, message)
+	}
+
+	stream, err := client.StartNetBirdPing(streamCtx, &daemon.NetBirdPingRequest{
+		EndpointTag: endpointTag,
+		PublicKey:   publicKey,
+	})
+	if err != nil {
+		return failStart(err, "start netbird ping")
+	}
+
+	c.receiveStream(&session.streamSession, func() func() {
+		for {
+			event, recvErr := stream.Recv()
+			if recvErr != nil {
+				return func() {
+					handler.OnError(E.Cause(recvErr, "netbird ping recv").Error())
+				}
+			}
+			handler.OnPingResult(netbirdPingResultFromGRPC(event))
+		}
+	})
+
+	return session, nil
+}
+
+func (c *CommandClient) NetBirdLogin(endpointTag string) error {
+	_, err := callWithResult(c, func(ctx context.Context, client daemon.StartedServiceClient) (*emptypb.Empty, error) {
+		return client.NetBirdLogin(ctx, &daemon.NetBirdLoginRequest{
+			EndpointTag: endpointTag,
+		})
+	})
+	if err != nil {
+		return E.Cause(err, "netbird login")
+	}
+	return nil
+}
+
+func (c *CommandClient) NetBirdLogout(endpointTag string) error {
+	_, err := callWithResult(c, func(ctx context.Context, client daemon.StartedServiceClient) (*emptypb.Empty, error) {
+		return client.NetBirdLogout(ctx, &daemon.NetBirdLogoutRequest{
+			EndpointTag: endpointTag,
+		})
+	})
+	if err != nil {
+		return E.Cause(err, "netbird logout")
+	}
+	return nil
 }
 
 func (c *CommandClient) StartTailscaleSSHSession(options TailscaleSSHOptions, handler TailscaleSSHHandler) (*TailscaleSSHSession, error) {

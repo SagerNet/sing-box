@@ -21,9 +21,12 @@ var localeZHHans = &Locale{
 	VPNConnecting:           "正在连接",
 	VPNAuthentication:       "需要认证",
 	VPNConnected:            "已连接",
+	VPNSuspended:            "已暂停",
 	VPNError:                "错误",
 	VPNUsername:             "用户名",
 	VPNPassword:             "密码",
 	VPNResponse:             "响应",
+	VPNDeviceCodeMessage:    "请在登录页面输入代码 %s。",
+	VPNLocalLoginMessage:    "请在运行 sing-box 的设备上打开登录页面。",
 	Unknown:                 "未知",
 }

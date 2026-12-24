@@ -19,9 +19,12 @@ var localeMR = &Locale{
 	VPNConnecting:           "कनेक्ट होत आहे",
 	VPNAuthentication:       "प्रमाणीकरण आवश्यक",
 	VPNConnected:            "कनेक्ट केले",
+	VPNSuspended:            "स्थगित",
 	VPNError:                "त्रुटी",
 	VPNUsername:             "वापरकर्तानाव",
 	VPNPassword:             "पासवर्ड",
 	VPNResponse:             "प्रतिसाद",
+	VPNDeviceCodeMessage:    "लॉग इन पृष्ठावर कोड %s टाका.",
+	VPNLocalLoginMessage:    "ज्या डिव्हाइसवर sing-box चालू आहे त्यावर लॉग इन पृष्ठ उघडा.",
 	Unknown:                 "अज्ञात",
 }

@@ -32,6 +32,8 @@ type vpnCommand struct {
 	endpointType string
 	endpointTag  string
 	callbackPort uint16
+	device       bool
+	codeIssued   bool
 }
 
 func newVPNCommand(name string, endpointType string) *cobra.Command {
@@ -65,6 +67,9 @@ func newVPNCommand(name string, endpointType string) *cobra.Command {
 		},
 	}
 	auth.Flags().Uint16Var(&v.callbackPort, "callback-port", 8020, "Local port for the browser single sign-on callback listener")
+	if endpointType == "" {
+		auth.Flags().BoolVar(&v.device, "device", false, "Log in with a device code on another device when supported")
+	}
 	command.AddCommand(auth, &cobra.Command{
 		Use:   "cancel",
 		Short: "Cancel the pending " + name + " authentication challenge",

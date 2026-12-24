@@ -19,9 +19,12 @@ var localeSL = &Locale{
 	VPNConnecting:           "Povezovanje",
 	VPNAuthentication:       "Potrebno je preverjanje pristnosti",
 	VPNConnected:            "Povezano",
+	VPNSuspended:            "Začasno ustavljeno",
 	VPNError:                "Napaka",
 	VPNUsername:             "Uporabniško ime",
 	VPNPassword:             "Geslo",
 	VPNResponse:             "Odgovor",
+	VPNDeviceCodeMessage:    "Na strani za prijavo vnesite kodo %s.",
+	VPNLocalLoginMessage:    "Odprite stran za prijavo v napravi, v kateri se izvaja sing-box.",
 	Unknown:                 "Neznano",
 }

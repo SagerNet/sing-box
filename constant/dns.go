@@ -28,6 +28,7 @@ const (
 	DNSTypeDHCP        = "dhcp"
 	DNSTypeMDNS        = "mdns"
 	DNSTypeTailscale   = "tailscale"
+	DNSTypeNetBird     = "netbird"
 	DNSTypeIKEv2       = "ikev2"
 	DNSTypeSSTP        = "sstp"
 	DNSTypeOpenConnect = "openconnect"
