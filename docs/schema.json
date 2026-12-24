@@ -1576,6 +1576,9 @@
                     }
                   ]
                 },
+                "ip_match_ptr": {
+                  "type": "boolean"
+                },
                 "ip_cidr": {
                   "anyOf": [
                     {
@@ -11443,6 +11446,9 @@
                   "type": "string"
                 }
               ]
+            },
+            "ip_match_ptr": {
+              "type": "boolean"
             },
             "ip_cidr": {
               "anyOf": [

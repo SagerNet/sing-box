@@ -2,6 +2,10 @@ package rule
 
 import (
 	"context"
+	"encoding/hex"
+	"net/netip"
+	"slices"
+	"strings"
 
 	"github.com/sagernet/sing-box/adapter"
 	C "github.com/sagernet/sing-box/constant"
@@ -104,6 +108,7 @@ type DefaultDNSRule struct {
 	abstractDefaultRule
 	matchResponse    bool
 	matchResponseTag string
+	ipMatchPTR       bool
 	race             bool
 }
 
@@ -115,6 +120,7 @@ func NewDefaultDNSRule(ctx context.Context, logger log.ContextLogger, options op
 		},
 		matchResponse:    options.MatchResponse.IsEnabled(),
 		matchResponseTag: options.MatchResponse.ResponseTag(),
+		ipMatchPTR:       options.IPMatchPTR,
 		race:             options.Race,
 	}
 	if len(options.Inbound) > 0 {
@@ -472,7 +478,42 @@ func (r *DefaultDNSRule) matchForMatch(metadata *adapter.InboundContext) bool {
 		matchMetadata.DestinationAddressMatchFromResponse = true
 		return r.abstractDefaultRule.Match(&matchMetadata)
 	}
+	if r.ipMatchPTR {
+		matchMetadata := *metadata
+		matchMetadata.DestinationAddresses = nil
+		if metadata.QueryType == dns.TypePTR {
+			address, isAddress := parseReverseDomain(metadata.DomainForMatch())
+			if isAddress {
+				matchMetadata.DestinationAddresses = []netip.Addr{address}
+			}
+		}
+		return r.abstractDefaultRule.Match(&matchMetadata)
+	}
 	return r.abstractDefaultRule.Match(metadata)
+}
+
+func parseReverseDomain(domain string) (netip.Addr, bool) {
+	name, isIPv4 := strings.CutSuffix(domain, ".in-addr.arpa")
+	if isIPv4 {
+		labels := strings.Split(name, ".")
+		slices.Reverse(labels)
+		address, err := netip.ParseAddr(strings.Join(labels, "."))
+		return address, err == nil && address.Is4()
+	}
+	name, isIPv6 := strings.CutSuffix(domain, ".ip6.arpa")
+	if !isIPv6 {
+		return netip.Addr{}, false
+	}
+	labels := strings.Split(name, ".")
+	if len(labels) != 32 {
+		return netip.Addr{}, false
+	}
+	slices.Reverse(labels)
+	address, err := hex.DecodeString(strings.Join(labels, ""))
+	if err != nil {
+		return netip.Addr{}, false
+	}
+	return netip.AddrFromSlice(address)
 }
 
 func (r *DefaultDNSRule) MatchAddressLimit(metadata *adapter.InboundContext, response *dns.Msg) bool {
