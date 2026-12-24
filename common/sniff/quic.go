@@ -325,7 +325,7 @@ func QUICClientHello(ctx context.Context, metadata *adapter.InboundContext, pack
 		}
 		if frameTypeList[0] == frameTypeCrypto && isZero(frameTypeList[1:]) {
 			if len(fingerprint.Versions) == 2 && fingerprint.Versions[0]&ja3.GreaseBitmask == 0x0A0A &&
-				len(fingerprint.EllipticCurves) == 5 && fingerprint.EllipticCurves[0]&ja3.GreaseBitmask == 0x0A0A {
+				len(fingerprint.EllipticCurves) > 0 && fingerprint.EllipticCurves[0]&ja3.GreaseBitmask == 0x0A0A {
 				metadata.Client = C.ClientSafari
 				break
 			}
