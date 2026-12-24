@@ -1665,7 +1665,7 @@ func validateLegacyDNSModeDisabledDefaultRule(router adapter.Router, rule option
 	// rule_set entries are only rejected when every referenced set is pure-IP;
 	// mixed sets still fall through because their non-IP branches remain matchable
 	// before a DNS response is available.
-	if !rule.MatchResponse.IsEnabled() && len(rule.RuleSet) > 0 {
+	if !rule.MatchResponse.IsEnabled() && !rule.RuleSetIPCIDRMatchSource && len(rule.RuleSet) > 0 {
 		for _, tag := range rule.RuleSet {
 			metadata, err := lookupDNSRuleSetMetadata(router, tag, metadataOverrides)
 			if err != nil {
