@@ -1,7 +1,6 @@
 package main
 
 import (
-	"bytes"
 	"crypto/sha256"
 	"encoding/hex"
 	"flag"
@@ -100,11 +99,16 @@ func build() error {
 		return E.Cause(err, "build sing-box daemon")
 	}
 	if operatingSystem == "windows" {
-		err = stageWinDivertDriver(architecture, filepath.Dir(absoluteOutputPath))
+		outputDirectory := filepath.Dir(absoluteOutputPath)
+		err = build_shared.StageWintun(architecture, outputDirectory)
 		if err != nil {
 			return err
 		}
-		err = stageUSBIPDrivers(architecture, filepath.Dir(absoluteOutputPath))
+		err = stageWinDivertDriver(architecture, outputDirectory)
+		if err != nil {
+			return err
+		}
+		err = stageUSBIPDrivers(architecture, outputDirectory)
 		if err != nil {
 			return err
 		}
@@ -155,12 +159,7 @@ func stageUSBIPDrivers(architecture string, outputDirectory string) error {
 			if hex.EncodeToString(checksum[:]) != file.SHA256 {
 				return E.New(file.Name, " does not match the digest declared in sing-usbip/driverassets")
 			}
-			targetPath := filepath.Join(outputDirectory, file.Name)
-			stagedContent, err := os.ReadFile(targetPath)
-			if err == nil && bytes.Equal(stagedContent, content) {
-				continue
-			}
-			err = os.WriteFile(targetPath, content, 0o644)
+			err = build_shared.StageFile(filepath.Join(outputDirectory, file.Name), content)
 			if err != nil {
 				return E.Cause(err, "write ", file.Name)
 			}
@@ -198,12 +197,7 @@ func stageWinDivertDriver(architecture string, outputDirectory string) error {
 	if hex.EncodeToString(checksum[:]) != assetDigest {
 		return E.New(assetName, " does not match the digest declared in common/windivert")
 	}
-	targetPath := filepath.Join(outputDirectory, assetName)
-	staged, err := os.ReadFile(targetPath)
-	if err == nil && bytes.Equal(staged, content) {
-		return nil
-	}
-	err = os.WriteFile(targetPath, content, 0o644)
+	err = build_shared.StageFile(filepath.Join(outputDirectory, assetName), content)
 	if err != nil {
 		return E.Cause(err, "write ", assetName)
 	}
