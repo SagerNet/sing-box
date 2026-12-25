@@ -111,6 +111,9 @@ func main() {
 		}
 
 		if info.IsDir() {
+			if path == "clients" {
+				return filepath.SkipDir
+			}
 			return nil
 		}
 
@@ -161,6 +164,9 @@ func main() {
 		}
 
 		if info.IsDir() {
+			if path == "clients" {
+				return filepath.SkipDir
+			}
 			return nil
 		}
 
