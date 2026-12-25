@@ -12,20 +12,30 @@ MAIN_PARAMS = $(PARAMS) -tags "$(TAGS)"
 MAIN = ./cmd/sing-box
 PREFIX ?= $(shell go env GOPATH)
 
+GOOS ?= $(shell go env GOOS)
+GOARCH ?= $(shell go env GOARCH)
+ifeq ($(GOOS),windows)
+EXE = .exe
+STAGE_WINTUN = CGO_ENABLED=0 GOOS=$(GOHOSTOS) GOARCH=$(GOHOSTARCH) go run ./cmd/internal/stage_wintun $(GOARCH) "$(1)"
+endif
+
 .PHONY: test release build schema lib_android lib_apple lib_windows
 
 build:
 	export GOTOOLCHAIN=local && \
 	go build $(MAIN_PARAMS) $(MAIN)
+	$(call STAGE_WINTUN,.)
 
 race:
 	export GOTOOLCHAIN=local && \
 	go build -race $(MAIN_PARAMS) $(MAIN)
+	$(call STAGE_WINTUN,.)
 
 ci_build:
 	export GOTOOLCHAIN=local && \
 	go build $(PARAMS) $(MAIN) && \
 	go build $(MAIN_PARAMS) $(MAIN)
+	$(call STAGE_WINTUN,.)
 
 generate_completions:
 	go run -v -ldflags "$(LDFLAGS_SHARED)" --tags "$(TAGS),generate_completions" $(MAIN)
@@ -34,7 +44,8 @@ schema:
 	go run -ldflags "$(LDFLAGS_SHARED)" --tags "$(TAGS)" $(MAIN) schema -o docs/schema.json
 
 install:
-	go build -o $(PREFIX)/bin/$(NAME) $(MAIN_PARAMS) $(MAIN)
+	go build -o "$(PREFIX)/bin/$(NAME)$(EXE)" $(MAIN_PARAMS) $(MAIN)
+	$(call STAGE_WINTUN,$(PREFIX)/bin)
 
 fmt:
 	@golangci-lint fmt
