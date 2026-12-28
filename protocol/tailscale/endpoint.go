@@ -36,7 +36,6 @@ import (
 	"github.com/sagernet/sing/common/buf"
 	"github.com/sagernet/sing/common/bufio"
 	E "github.com/sagernet/sing/common/exceptions"
-	F "github.com/sagernet/sing/common/format"
 	"github.com/sagernet/sing/common/logger"
 	M "github.com/sagernet/sing/common/metadata"
 	N "github.com/sagernet/sing/common/network"
@@ -392,7 +391,6 @@ func (t *Endpoint) start(scope *adapter.Scope) error {
 		SSHHostKeys:      sshHostKeys,
 		ExchangePeerDNS:  t.exchangePeerDNS,
 		ExchangeMagicDNS: t.magicDNS.Exchange,
-		OnBrowseURL:      t.notifyAuthentication,
 		Configure:        t.configure,
 		WriteInbound:     t.device.WriteInboundBuffers,
 		NewOutboundQueue: t.device.NewOutboundQueue,
@@ -418,25 +416,6 @@ func (t *Endpoint) configure(config tailscale.InterfaceConfig) error {
 		Address: config.Addresses,
 		Routes:  config.Routes,
 	})
-}
-
-const authenticationNotificationTypeID = 10
-
-func (t *Endpoint) notifyAuthentication(url string) {
-	if t.suspended.Load() || t.platformInterface == nil || !t.platformInterface.UsePlatformNotification() {
-		return
-	}
-	err := t.platformInterface.SendNotification(&adapter.Notification{
-		Identifier: "tailscale-authentication/" + t.Tag(),
-		TypeName:   "Tailscale Authentication Notifications",
-		TypeID:     authenticationNotificationTypeID,
-		Title:      "Tailscale Authentication",
-		Body:       F.ToString("Tailscale outbound[", t.Tag(), "] is waiting for authentication."),
-		OpenURL:    url,
-	})
-	if err != nil {
-		t.logger.Error("send authentication notification: ", err)
-	}
 }
 
 func (t *Endpoint) exchangePeerDNS(ctx context.Context, source netip.AddrPort, query *mDNS.Msg) (*mDNS.Msg, error) {
@@ -491,14 +470,8 @@ func (t *Endpoint) SetKeepIdleConnections(keep bool) {
 		return
 	}
 	t.client.SetSuspended(!keep)
-	if keep || !t.started.Load() {
-		return
-	}
-	t.resetResolvers()
-	if t.platformInterface != nil && t.platformInterface.UsePlatformNotification() {
-		if err := t.platformInterface.CancelNotification("tailscale-authentication/"+t.Tag(), authenticationNotificationTypeID); err != nil {
-			t.logger.Error("cancel authentication notification: ", err)
-		}
+	if !keep && t.started.Load() {
+		t.resetResolvers()
 	}
 }
 
