@@ -49,7 +49,6 @@ type NetworkManager struct {
 	pauseManager            pause.Manager
 	platformInterface       adapter.PlatformInterface
 	connectionManager       adapter.ConnectionManager
-	endpoint                adapter.EndpointManager
 	inbound                 adapter.InboundManager
 	outbound                adapter.OutboundManager
 	needWIFIState           bool
@@ -62,6 +61,7 @@ type NetworkManager struct {
 	startedCtx              context.Context
 	interfaceUpdateAccess   sync.Mutex
 	interfaceUpdateCancel   context.CancelFunc
+	initialInterface        *control.Interface
 	bindInterface           common.TypedValue[*control.Interface]
 	networkResetPending     bool
 	resetRunAccess          sync.Mutex
@@ -105,7 +105,6 @@ func NewNetworkManager(ctx context.Context, logger logger.ContextLogger, options
 		pauseManager:      service.FromContext[pause.Manager](ctx),
 		platformInterface: service.FromContext[adapter.PlatformInterface](ctx),
 		connectionManager: service.FromContext[adapter.ConnectionManager](ctx),
-		endpoint:          service.FromContext[adapter.EndpointManager](ctx),
 		inbound:           service.FromContext[adapter.InboundManager](ctx),
 		outbound:          service.FromContext[adapter.OutboundManager](ctx),
 		needWIFIState:     hasRule(options.Rules, isWIFIRule) || hasDNSRule(dnsOptions.Rules, isWIFIDNSRule),
@@ -179,12 +178,18 @@ func (r *NetworkManager) Start(stage adapter.StartStage, scope *adapter.Scope) e
 				if err == nil && bindInterface.Flags&net.FlagUp != 0 {
 					r.bindInterface.Store(bindInterface)
 				}
+				r.interfaceUpdateAccess.Lock()
+				r.initialInterface = r.currentDefaultInterface()
+				r.interfaceUpdateAccess.Unlock()
 				bindInterfaceUpdateElement := r.interfaceFinder.RegisterInterfaceUpdateCallback(r.notifyBindInterfaceUpdate)
 				scope.Add(func() error {
 					r.interfaceFinder.UnregisterInterfaceUpdateCallback(bindInterfaceUpdateElement)
 					return nil
 				})
 			} else {
+				r.interfaceUpdateAccess.Lock()
+				r.initialInterface = r.currentDefaultInterface()
+				r.interfaceUpdateAccess.Unlock()
 				interfaceUpdateElement := r.interfaceMonitor.RegisterCallback(r.notifyInterfaceUpdate)
 				scope.Add(func() error {
 					r.interfaceMonitor.UnregisterCallback(interfaceUpdateElement)
@@ -229,6 +234,32 @@ func (r *NetworkManager) Start(stage adapter.StartStage, scope *adapter.Scope) e
 				}
 			}
 		}
+		if r.interfaceMonitor != nil {
+			r.interfaceUpdateAccess.Lock()
+			defaultInterface := r.currentDefaultInterface()
+			r.interfaceUpdateAccess.Unlock()
+			if defaultInterface == nil {
+				r.interfaceUpdateAccess.Lock()
+				r.initialInterface = nil
+				r.interfaceUpdateAccess.Unlock()
+				r.pauseManager.NetworkPause()
+				r.logger.Error("missing default interface")
+			} else {
+				r.pauseManager.NetworkWake()
+				if r.logDefaultInterface(defaultInterface) {
+					r.UpdateWIFIState(scope.Context())
+					if scope.Context().Err() == nil {
+						r.updateNetworkEnvironment()
+					}
+				} else {
+					r.interfaceUpdateAccess.Lock()
+					r.initialInterface = nil
+					r.networkResetPending = true
+					r.interfaceUpdateAccess.Unlock()
+				}
+			}
+		}
+	case adapter.StartStateStarted:
 		scope.Add(func() error {
 			r.resetRunAccess.Lock()
 			defer r.resetRunAccess.Unlock()
@@ -236,8 +267,12 @@ func (r *NetworkManager) Start(stage adapter.StartStage, scope *adapter.Scope) e
 		})
 		r.interfaceUpdateAccess.Lock()
 		r.startedCtx = scope.Context()
-		if r.interfaceMonitor != nil {
-			r.dispatchInterfaceUpdateLocked()
+		if r.interfaceMonitor != nil && r.networkResetPending {
+			if tun.InterfaceChanged(r.initialInterface, r.currentDefaultInterface()) {
+				r.dispatchInterfaceUpdateLocked()
+			} else {
+				r.networkResetPending = false
+			}
 		}
 		r.interfaceUpdateAccess.Unlock()
 		if runtime.GOOS == "windows" {
@@ -475,13 +510,6 @@ func (r *NetworkManager) ResetNetwork(ctx context.Context) {
 		r.connectionManager.CloseAll()
 	}
 
-	for _, endpoint := range r.endpoint.Endpoints() {
-		listener, isListener := endpoint.(adapter.InterfaceUpdateListener)
-		if isListener {
-			listener.InterfaceUpdated(ctx)
-		}
-	}
-
 	for _, inbound := range r.inbound.Inbounds() {
 		listener, isListener := inbound.(adapter.InterfaceUpdateListener)
 		if isListener {
@@ -543,13 +571,45 @@ func (r *NetworkManager) notifyBindInterfaceUpdate(interfaces []control.Interfac
 	}
 }
 
-func (r *NetworkManager) dispatchInterfaceUpdateLocked() {
-	var defaultInterface *control.Interface
+func (r *NetworkManager) currentDefaultInterface() *control.Interface {
 	if !r.autoDetectInterface && r.defaultOptions.BindInterface != "" {
-		defaultInterface = r.bindInterface.Load()
-	} else {
-		defaultInterface = r.interfaceMonitor.DefaultInterface()
+		return r.bindInterface.Load()
 	}
+	return r.interfaceMonitor.DefaultInterface()
+}
+
+func (r *NetworkManager) logDefaultInterface(defaultInterface *control.Interface) bool {
+	var options []string
+	options = append(options, F.ToString("index ", defaultInterface.Index))
+	if C.IsAndroid && r.platformInterface == nil {
+		var vpnStatus string
+		if r.interfaceMonitor.AndroidVPNEnabled() {
+			vpnStatus = "enabled"
+		} else {
+			vpnStatus = "disabled"
+		}
+		options = append(options, "vpn "+vpnStatus)
+	} else if r.platformInterface != nil && r.platformInterface.UsePlatformNetworkInterfaces() {
+		networkInterface := common.Find(r.networkInterfaces.Load(), func(it adapter.NetworkInterface) bool {
+			return it.Interface.Index == defaultInterface.Index
+		})
+		if networkInterface.Name == "" {
+			return false
+		}
+		options = append(options, F.ToString("type ", networkInterface.Type))
+		if networkInterface.Expensive {
+			options = append(options, "expensive")
+		}
+		if networkInterface.Constrained {
+			options = append(options, "constrained")
+		}
+	}
+	r.logger.Info("updated default interface ", defaultInterface.Name, ", ", strings.Join(options, ", "))
+	return true
+}
+
+func (r *NetworkManager) dispatchInterfaceUpdateLocked() {
+	defaultInterface := r.currentDefaultInterface()
 	if defaultInterface == nil {
 		r.pauseManager.NetworkPause()
 		r.logger.Error("missing default interface")
@@ -570,33 +630,9 @@ func (r *NetworkManager) updateInterface(ctx context.Context, defaultInterface *
 	if ctx.Err() != nil {
 		return
 	}
-	var options []string
-	options = append(options, F.ToString("index ", defaultInterface.Index))
-	if C.IsAndroid && r.platformInterface == nil {
-		var vpnStatus string
-		if r.interfaceMonitor.AndroidVPNEnabled() {
-			vpnStatus = "enabled"
-		} else {
-			vpnStatus = "disabled"
-		}
-		options = append(options, "vpn "+vpnStatus)
-	} else if r.platformInterface != nil && r.platformInterface.UsePlatformNetworkInterfaces() {
-		networkInterface := common.Find(r.networkInterfaces.Load(), func(it adapter.NetworkInterface) bool {
-			return it.Interface.Index == defaultInterface.Index
-		})
-		if networkInterface.Name == "" {
-			// race
-			return
-		}
-		options = append(options, F.ToString("type ", networkInterface.Type))
-		if networkInterface.Expensive {
-			options = append(options, "expensive")
-		}
-		if networkInterface.Constrained {
-			options = append(options, "constrained")
-		}
+	if !r.logDefaultInterface(defaultInterface) {
+		return
 	}
-	r.logger.Info("updated default interface ", defaultInterface.Name, ", ", strings.Join(options, ", "))
 	r.UpdateWIFIState(ctx)
 	if ctx.Err() != nil {
 		return

@@ -234,13 +234,13 @@ func (d *Service) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 	case adapter.StartStatePostStart:
 		if len(d.verifyClientEndpoint) > 0 {
 			var endpoints []*local.Client
-			endpointManager := service.FromContext[adapter.EndpointManager](d.ctx)
+			outboundManager := service.FromContext[adapter.OutboundManager](d.ctx)
 			for _, endpointTag := range d.verifyClientEndpoint {
-				endpoint, loaded := endpointManager.Get(endpointTag)
+				outbound, loaded := outboundManager.Outbound(endpointTag)
 				if !loaded {
 					return E.New("verify_client_endpoint: endpoint not found: ", endpointTag)
 				}
-				tsEndpoint, isTailscale := endpoint.(*boxScale.Endpoint)
+				tsEndpoint, isTailscale := outbound.(*boxScale.Endpoint)
 				if !isTailscale {
 					return E.New("verify_client_endpoint: endpoint is not Tailscale: ", endpointTag)
 				}

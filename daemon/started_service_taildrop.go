@@ -44,17 +44,17 @@ func resolveTailscaleProvider(instance *Instance, tag string) (adapter.Tailscale
 		}
 		return provider, endpoint.Tag(), nil
 	}
-	endpointManager := service.FromContext[adapter.EndpointManager](instance.ctx)
-	if endpointManager == nil {
-		return nil, "", status.Error(codes.FailedPrecondition, "endpoint manager not available")
+	outboundManager := service.FromContext[adapter.OutboundManager](instance.ctx)
+	if outboundManager == nil {
+		return nil, "", status.Error(codes.FailedPrecondition, "outbound manager not available")
 	}
-	for _, endpoint := range endpointManager.Endpoints() {
-		if endpoint.Type() != C.TypeTailscale {
+	for _, outbound := range outboundManager.Outbounds() {
+		if outbound.Type() != C.TypeTailscale {
 			continue
 		}
-		provider, loaded := endpoint.(adapter.TailscaleEndpoint)
+		provider, loaded := outbound.(adapter.TailscaleEndpoint)
 		if loaded {
-			return provider, endpoint.Tag(), nil
+			return provider, outbound.Tag(), nil
 		}
 	}
 	return nil, "", status.Error(codes.NotFound, "no Tailscale endpoint found")

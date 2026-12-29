@@ -119,7 +119,6 @@ func (w *systemDevice) Start() error {
 	if isBatchTUN && batchTUN.BatchSize() > 1 {
 		w.batchDevice = batchTUN
 	}
-	w.events <- wgTun.EventUp
 	return nil
 }
 

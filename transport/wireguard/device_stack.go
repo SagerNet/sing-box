@@ -182,7 +182,6 @@ func (w *stackDevice) Start() error {
 			return err
 		}
 	}
-	w.events <- wgTun.EventUp
 	return nil
 }
 

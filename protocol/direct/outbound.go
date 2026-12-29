@@ -102,9 +102,7 @@ func (h *Outbound) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 			scope.Add(h.icmpPort.Close)
 		}
 	case adapter.StartStatePostStart, adapter.StartStateStarted:
-		if len(h.myAddresses.Load()) == 0 {
-			h.fetchMyAddresses()
-		}
+		h.fetchMyAddresses()
 	}
 	return nil
 }

@@ -139,10 +139,8 @@ func (w *Endpoint) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 	switch stage {
 	case adapter.StartStateInitialize:
 		scope.Add(w.endpoint.Close)
-	case adapter.StartStateStart:
-		return w.endpoint.Start(false)
 	case adapter.StartStatePostStart:
-		err := w.endpoint.Start(true)
+		err := w.endpoint.Start()
 		if err != nil {
 			return err
 		}

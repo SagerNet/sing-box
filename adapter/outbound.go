@@ -48,6 +48,7 @@ type OutboundManager interface {
 	Outbound(tag string) (Outbound, bool)
 	Default() Outbound
 	Create(ctx context.Context, router Router, logger log.ContextLogger, tag string, outboundType string, options any) error
+	CreateEndpoint(ctx context.Context, router Router, logger log.ContextLogger, tag string, endpointType string, options any) error
 }
 
 type IdleConnectionKeeper interface {

@@ -134,13 +134,7 @@ func NewEndpoint(options EndpointOptions) (*Endpoint, error) {
 	}, nil
 }
 
-func (e *Endpoint) Start(postStart bool) error {
-	hasDomainPeer := common.Any(e.peers, func(peer peerConfig) bool {
-		return peer.destination.IsDomain()
-	})
-	if postStart != (!e.options.System || hasDomainPeer) {
-		return nil
-	}
+func (e *Endpoint) Start() error {
 	var bind conn.Bind
 	udpListener, isUDPListener := common.Cast[dialer.UDPListener](e.options.Dialer)
 	if isUDPListener {
@@ -253,12 +247,28 @@ func (e *Endpoint) Start(postStart bool) error {
 		wgDevice.Close()
 		return E.Cause(err, "setup wireguard: \n", ipcConf.String())
 	}
+	e.allowedIPs = wgDevice.AllowedIPs()
+	e.stateAccess.Lock()
 	e.device = wgDevice
 	e.pause = service.FromContext[pause.Manager](e.options.Context)
 	if e.pause != nil {
 		e.pauseCallback = e.pause.RegisterCallback(e.onPauseUpdated)
 	}
-	e.allowedIPs = wgDevice.AllowedIPs()
+	if e.pause == nil || !e.pause.IsNetworkPaused() {
+		err = wgDevice.Up()
+	}
+	if err != nil {
+		pauseCallback := e.pauseCallback
+		e.pauseCallback = nil
+		e.device = nil
+		e.stateAccess.Unlock()
+		if pauseCallback != nil {
+			e.pause.UnregisterCallback(pauseCallback)
+		}
+		wgDevice.Close()
+		return err
+	}
+	e.stateAccess.Unlock()
 	return nil
 }
 

@@ -44,7 +44,7 @@ func (m *Manager) Name() string {
 }
 
 func (m *Manager) Start(stage adapter.StartStage, scope *adapter.Scope) error {
-	if stage != adapter.StartStateStart {
+	if stage != adapter.StartStateInitialize {
 		return nil
 	}
 	cacheFile := service.FromContext[adapter.CacheFile](m.ctx)
