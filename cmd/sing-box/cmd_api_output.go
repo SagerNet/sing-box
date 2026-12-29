@@ -3,11 +3,12 @@ package main
 import (
 	"os"
 	"strings"
+	"unicode"
 
 	"github.com/sagernet/sing/common"
 
-	"github.com/mattn/go-runewidth"
 	"golang.org/x/term"
+	"golang.org/x/text/width"
 )
 
 var (
@@ -55,6 +56,22 @@ func stripColors(message string) string {
 	return builder.String()
 }
 
+func stringWidth(value string) int {
+	var total int
+	for _, r := range value {
+		if unicode.IsControl(r) || unicode.In(r, unicode.Mn, unicode.Me, unicode.Cf) {
+			continue
+		}
+		switch width.LookupRune(r).Kind() {
+		case width.EastAsianWide, width.EastAsianFullwidth:
+			total += 2
+		default:
+			total++
+		}
+	}
+	return total
+}
+
 type tableWriter struct {
 	header       []string
 	emptyMessage string
@@ -84,12 +101,10 @@ func (t *tableWriter) flush() {
 		os.Stdout.WriteString(output.String())
 		return
 	}
-	widths := common.Map(t.header, func(it string) int {
-		return runewidth.StringWidth(it)
-	})
+	widths := common.Map(t.header, stringWidth)
 	for _, row := range t.rows {
 		for index, cell := range row {
-			widths[index] = max(widths[index], runewidth.StringWidth(cell))
+			widths[index] = max(widths[index], stringWidth(cell))
 		}
 	}
 	renderRow := func(cells []string) string {
@@ -100,7 +115,7 @@ func (t *tableWriter) flush() {
 			}
 			builder.WriteString(cell)
 			if index < len(cells)-1 {
-				builder.WriteString(strings.Repeat(" ", widths[index]-runewidth.StringWidth(cell)))
+				builder.WriteString(strings.Repeat(" ", widths[index]-stringWidth(cell)))
 			}
 		}
 		return builder.String()
