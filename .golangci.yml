@@ -12,6 +12,7 @@ run:
     - with_netbird
     - badlinkname
     - tfogo_checklinkname0
+    - grpcnotrace
 linters:
   default: none
   enable:
