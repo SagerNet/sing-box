@@ -245,10 +245,6 @@ func (c *capsuleConn) SetWriteDeadline(t time.Time) error {
 	return c.upstream.SetWriteDeadline(t)
 }
 
-func (c *capsuleConn) NeedAdditionalReadDeadline() bool {
-	return true
-}
-
 func (c *capsuleConn) FrontHeadroom() int {
 	return CapsuleHeadroom
 }
@@ -396,6 +392,7 @@ func (c *http3PacketConn) closeWithError(err error) {
 	c.closeOnce.Do(func() {
 		c.err = err
 		c.cancel()
+		c.readDeadline.Set(time.Time{})
 		c.stream.Close()
 		go func() {
 			c.waitGroup.Wait()

@@ -21,7 +21,6 @@ import (
 	"github.com/sagernet/sing-box/transport/http2client"
 	"github.com/sagernet/sing/common/buf"
 	"github.com/sagernet/sing/common/bufio"
-	"github.com/sagernet/sing/common/bufio/deadline"
 	E "github.com/sagernet/sing/common/exceptions"
 	"github.com/sagernet/sing/common/logger"
 	M "github.com/sagernet/sing/common/metadata"
@@ -405,7 +404,7 @@ func (c *Client) ListenPacket(ctx context.Context, destination M.Socksaddr) (net
 	if err != nil {
 		return nil, err
 	}
-	return deadline.NewPacketConn(bufio.NewNetPacketConn(&boundPacketConn{PacketConn: packetConn, destination: destination.Unwrap()})), nil
+	return bufio.NewNetPacketConn(&boundPacketConn{PacketConn: packetConn, destination: destination.Unwrap()}), nil
 }
 
 func (c *Client) listenPacket(ctx context.Context, destination M.Socksaddr) (N.PacketConn, error) {
@@ -435,10 +434,6 @@ func (c *boundPacketConn) WritePacket(buffer *buf.Buffer, destination M.Socksadd
 		return E.New("connect-udp: destination mismatch: ", destination)
 	}
 	return c.PacketConn.WritePacket(buffer, destination)
-}
-
-func (c *boundPacketConn) NeedAdditionalReadDeadline() bool {
-	return true
 }
 
 func (c *boundPacketConn) Upstream() any {
