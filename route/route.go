@@ -6,6 +6,7 @@ import (
 	"io"
 	"net"
 	"net/netip"
+	"os"
 	"slices"
 	"strings"
 	"time"
@@ -105,7 +106,7 @@ func (r *Router) routeConnection(ctx context.Context, conn net.Conn, metadata ad
 	if deadline.NeedAdditionalReadDeadline(conn) {
 		conn = deadline.NewConn(conn)
 	}
-	selectedRule, _, buffers, _, err := r.matchRule(ctx, &metadata, conn, nil)
+	selectedRule, _, buffers, _, _, err := r.matchRule(ctx, &metadata, conn, nil)
 	if err != nil {
 		buf.ReleaseMulti(buffers)
 		return err
@@ -225,7 +226,7 @@ func (r *Router) RoutePacketConnection(ctx context.Context, conn N.PacketConn, m
 }
 
 func (r *Router) RoutePacketConnectionEx(ctx context.Context, conn N.PacketConn, metadata adapter.InboundContext, onClose N.CloseHandlerFunc) {
-	err := r.routePacketConnection(ctx, conn, metadata, onClose)
+	conn, err := r.routePacketConnection(ctx, conn, metadata, onClose)
 	if err != nil {
 		N.CloseOnHandshakeFailure(conn, onClose, err)
 		if E.IsClosedOrCanceled(err) || R.IsRejected(err) {
@@ -236,40 +237,40 @@ func (r *Router) RoutePacketConnectionEx(ctx context.Context, conn N.PacketConn,
 	}
 }
 
-func (r *Router) routePacketConnection(ctx context.Context, conn N.PacketConn, metadata adapter.InboundContext, onClose N.CloseHandlerFunc) error {
+func (r *Router) routePacketConnection(ctx context.Context, conn N.PacketConn, metadata adapter.InboundContext, onClose N.CloseHandlerFunc) (N.PacketConn, error) {
 	//nolint:staticcheck
 	if metadata.InboundDetour != "" {
 		if metadata.LastInbound == metadata.InboundDetour {
-			return E.New("routing loop on detour: ", metadata.InboundDetour)
+			return conn, E.New("routing loop on detour: ", metadata.InboundDetour)
 		}
 		detour, loaded := r.inbound.Get(metadata.InboundDetour)
 		if !loaded {
-			return E.New("inbound detour not found: ", metadata.InboundDetour)
+			return conn, E.New("inbound detour not found: ", metadata.InboundDetour)
 		}
 		injectable, isInjectable := detour.(adapter.UDPInjectableInbound)
 		if !isInjectable {
-			return E.New("inbound detour is not UDP injectable: ", metadata.InboundDetour)
+			return conn, E.New("inbound detour is not UDP injectable: ", metadata.InboundDetour)
 		}
 		metadata.LastInbound = metadata.Inbound
 		metadata.Inbound = metadata.InboundDetour
 		metadata.InboundDetour = ""
 		injectable.NewPacketConnection(ctx, conn, metadata, onClose)
-		return nil
+		return conn, nil
 	}
 	// TODO: move to UoT
 	metadata.Network = N.NetworkUDP
 
-	// Currently we don't have deadline usages for UDP connections
-	/*if deadline.NeedAdditionalReadDeadline(conn) {
-		conn = deadline.NewPacketConn(bufio.NewNetPacketConn(conn))
-	}*/
 	if metadata.InboundType == C.TypeTun && metadata.Protocol == C.ProtocolDNS {
-		return r.hijackDNSPacket(ctx, conn, nil, metadata, onClose)
+		return conn, r.hijackDNSPacket(ctx, conn, nil, metadata, onClose)
 	}
-	selectedRule, _, _, packetBuffers, err := r.matchRule(ctx, &metadata, nil, conn)
+	origConn := conn
+	selectedRule, _, _, packetBuffers, conn, err := r.matchRule(ctx, &metadata, nil, conn)
 	if err != nil {
 		N.ReleaseMultiPacketBuffer(packetBuffers)
-		return err
+		return conn, err
+	}
+	if replaceable, isReplaceable := conn.(N.ReaderWithUpstream); isReplaceable && replaceable.ReaderReplaceable() {
+		conn = origConn
 	}
 	var selectedOutbound adapter.Outbound
 	var selectReturn bool
@@ -280,7 +281,7 @@ func (r *Router) routePacketConnection(ctx context.Context, conn N.PacketConn, m
 			selectedOutbound, loaded = r.outbound.Outbound(action.Outbound)
 			if !loaded {
 				N.ReleaseMultiPacketBuffer(packetBuffers)
-				return E.New("outbound not found: ", action.Outbound)
+				return conn, E.New("outbound not found: ", action.Outbound)
 			}
 		case *R.RuleActionBypass:
 			if action.Outbound == "" {
@@ -290,16 +291,16 @@ func (r *Router) routePacketConnection(ctx context.Context, conn N.PacketConn, m
 			selectedOutbound, loaded = r.outbound.Outbound(action.Outbound)
 			if !loaded {
 				N.ReleaseMultiPacketBuffer(packetBuffers)
-				return E.New("outbound not found: ", action.Outbound)
+				return conn, E.New("outbound not found: ", action.Outbound)
 			}
 		case *R.RuleActionReject:
 			N.ReleaseMultiPacketBuffer(packetBuffers)
 			if action.Method == C.RuleActionRejectMethodReply {
-				return E.New("reject method `reply` is not supported for UDP connections")
+				return conn, E.New("reject method `reply` is not supported for UDP connections")
 			}
-			return action.Error(ctx)
+			return conn, action.Error(ctx)
 		case *R.RuleActionHijackDNS:
-			return r.hijackDNSPacket(ctx, conn, packetBuffers, metadata, onClose)
+			return conn, r.hijackDNSPacket(ctx, conn, packetBuffers, metadata, onClose)
 		}
 	}
 	if selectedRule == nil || selectReturn {
@@ -308,7 +309,7 @@ func (r *Router) routePacketConnection(ctx context.Context, conn N.PacketConn, m
 	chain, err := resolveOutbound(selectedOutbound, N.NetworkUDP)
 	if err != nil {
 		N.ReleaseMultiPacketBuffer(packetBuffers)
-		return err
+		return conn, err
 	}
 	for _, buffer := range slices.Backward(packetBuffers) {
 		conn = bufio.NewCachedPacketConn(conn, buffer.Buffer, buffer.Destination)
@@ -333,7 +334,7 @@ func (r *Router) routePacketConnection(ctx context.Context, conn N.PacketConn, m
 	} else {
 		r.connection.NewPacketConnection(ctx, outbound, conn, metadata, onClose)
 	}
-	return nil
+	return conn, nil
 }
 
 func (r *Router) PreMatch(metadata adapter.InboundContext, firstPacket []byte) adapter.PreMatchResult {
@@ -607,8 +608,10 @@ func (r *Router) matchRule(
 	inputConn net.Conn, inputPacketConn N.PacketConn,
 ) (
 	selectedRule adapter.Rule, selectedRuleIndex int,
-	buffers []*buf.Buffer, packetBuffers []*N.PacketBuffer, fatalErr error,
+	buffers []*buf.Buffer, packetBuffers []*N.PacketBuffer,
+	outputPacketConn N.PacketConn, fatalErr error,
 ) {
+	outputPacketConn = inputPacketConn
 	fatalErr = r.prepareMatchMetadata(ctx, metadata)
 	if fatalErr != nil {
 		return
@@ -675,12 +678,14 @@ match:
 		}
 		switch action := currentRule.Action().(type) {
 		case *R.RuleActionSniff:
-			newBuffer, newPacketBuffers, newErr := r.actionSniff(ctx, metadata, action, inputConn, inputPacketConn, buffers, packetBuffers)
+			newBuffer, newPacketBuffers, newPacketConn, newErr := r.actionSniff(ctx, metadata, action, inputConn, inputPacketConn, buffers, packetBuffers)
 			if newBuffer != nil {
 				buffers = append(buffers, newBuffer)
 			} else if len(newPacketBuffers) > 0 {
 				packetBuffers = append(packetBuffers, newPacketBuffers...)
 			}
+			inputPacketConn = newPacketConn
+			outputPacketConn = newPacketConn
 			if newErr != nil {
 				fatalErr = newErr
 				return
@@ -715,7 +720,8 @@ match:
 func (r *Router) actionSniff(
 	ctx context.Context, metadata *adapter.InboundContext, action *R.RuleActionSniff,
 	inputConn net.Conn, inputPacketConn N.PacketConn, inputBuffers []*buf.Buffer, inputPacketBuffers []*N.PacketBuffer,
-) (buffer *buf.Buffer, packetBuffers []*N.PacketBuffer, fatalErr error) {
+) (buffer *buf.Buffer, packetBuffers []*N.PacketBuffer, outputPacketConn N.PacketConn, fatalErr error) {
+	outputPacketConn = inputPacketConn
 	if sniff.Skip(metadata) {
 		r.logger.DebugContext(ctx, "sniff skipped due to port considered as server-first")
 		return
@@ -792,7 +798,6 @@ func (r *Router) actionSniff(
 		if action.Timeout > 0 {
 			sniffTimeout = action.Timeout
 		}
-		deadline := time.Now().Add(sniffTimeout)
 		var err error
 		for _, packetBuffer := range inputPacketBuffers {
 			if quicMoreData() {
@@ -818,32 +823,81 @@ func (r *Router) actionSniff(
 			}
 			goto finally
 		}
-		for len(inputPacketBuffers)+len(packetBuffers) < maxSniffPacketBuffers {
-			var (
-				sniffBuffer = buf.NewPacket()
-				destination M.Socksaddr
-				done        = make(chan struct{})
-			)
-			go func() {
-				inputPacketConn.SetReadDeadline(deadline)
-				destination, err = inputPacketConn.ReadPacket(sniffBuffer)
-				inputPacketConn.SetReadDeadline(time.Time{})
-				close(done)
-			}()
-			select {
-			case <-done:
-			case <-ctx.Done():
-				inputPacketConn.Close()
-				fatalErr = ctx.Err()
-				return
+		if cachedReader, isCached := inputPacketConn.(N.CachedPacketReader); isCached {
+			for len(inputPacketBuffers)+len(packetBuffers) < maxSniffPacketBuffers {
+				packetBuffer := cachedReader.ReadCachedPacket()
+				if packetBuffer == nil {
+					break
+				}
+				if packetBuffer.Buffer == nil {
+					N.PutPacketBuffer(packetBuffer)
+					continue
+				}
+				if quicMoreData() {
+					err = sniff.PeekPacket(
+						ctx,
+						metadata,
+						packetBuffer.Buffer.Bytes(),
+						sniff.QUICClientHello,
+					)
+				} else {
+					err = sniff.PeekPacket(
+						ctx, metadata,
+						packetBuffer.Buffer.Bytes(),
+						packetSniffers...,
+					)
+				}
+				packetBuffers = append(packetBuffers, packetBuffer)
+				metadata.SnifferNames = action.SnifferNames
+				metadata.SniffError = err
+				if errors.Is(err, sniff.ErrNeedMoreData) {
+					// TODO: replace with generic message when there are more multi-packet protocols
+					r.logger.DebugContext(ctx, "attempt to sniff fragmented QUIC client hello")
+					continue
+				}
+				goto finally
 			}
+		}
+		if len(inputPacketBuffers)+len(packetBuffers) < maxSniffPacketBuffers {
+			readDeadline := time.Now().Add(sniffTimeout)
+			err = inputPacketConn.SetReadDeadline(readDeadline)
 			if err != nil {
-				sniffBuffer.Release()
-				if !E.IsTimeout(err) {
+				if !errors.Is(err, os.ErrInvalid) {
 					fatalErr = err
 					return
 				}
-			} else {
+				inputPacketConn = deadline.NewPacketConn(bufio.NewNetPacketConn(inputPacketConn))
+				outputPacketConn = inputPacketConn
+				err = inputPacketConn.SetReadDeadline(readDeadline)
+				if err != nil {
+					fatalErr = err
+					return
+				}
+			}
+			closeTarget := inputPacketConn
+			defer func() {
+				_ = closeTarget.SetReadDeadline(time.Time{})
+			}()
+			stop := context.AfterFunc(ctx, func() {
+				_ = closeTarget.Close()
+			})
+			defer stop()
+			for len(inputPacketBuffers)+len(packetBuffers) < maxSniffPacketBuffers {
+				sniffBuffer := buf.NewPacket()
+				var destination M.Socksaddr
+				destination, err = inputPacketConn.ReadPacket(sniffBuffer)
+				if err != nil {
+					sniffBuffer.Release()
+					if ctx.Err() != nil {
+						fatalErr = ctx.Err()
+						return
+					}
+					if !E.IsTimeout(err) {
+						fatalErr = err
+						return
+					}
+					goto finally
+				}
 				if quicMoreData() {
 					err = sniff.PeekPacket(
 						ctx,
@@ -871,8 +925,8 @@ func (r *Router) actionSniff(
 					r.logger.DebugContext(ctx, "attempt to sniff fragmented QUIC client hello")
 					continue
 				}
+				goto finally
 			}
-			goto finally
 		}
 	finally:
 		if err == nil {
