@@ -34,12 +34,12 @@ func (e vpnEndpoint) VPNStatus() adapter.VPNStatus {
 	return adapter.VPNStatus{AuthChallenge: &e.challenge}
 }
 
-type vpnEndpoints struct {
-	adapter.EndpointManager
-	endpoints []adapter.Endpoint
+type vpnOutbounds struct {
+	adapter.OutboundManager
+	outbounds []adapter.Outbound
 }
 
-func (m vpnEndpoints) Endpoints() []adapter.Endpoint { return m.endpoints }
+func (m vpnOutbounds) Outbounds() []adapter.Outbound { return m.outbounds }
 
 func statusClient(t *testing.T, server daemon.StartedServiceServer) daemon.StartedServiceClient {
 	t.Helper()
@@ -59,7 +59,7 @@ func statusClient(t *testing.T, server daemon.StartedServiceServer) daemon.Start
 
 func TestVPNAuthLinks(t *testing.T) {
 	deadline := time.Now().Add(time.Minute)
-	ctx := service.ContextWith[adapter.EndpointManager](t.Context(), vpnEndpoints{endpoints: []adapter.Endpoint{
+	ctx := service.ContextWith[adapter.OutboundManager](t.Context(), vpnOutbounds{outbounds: []adapter.Outbound{
 		vpnEndpoint{kind: C.TypeOpenVPNClient, challenge: adapter.VPNAuthChallenge{
 			ID:       "openvpn",
 			Deadline: deadline,

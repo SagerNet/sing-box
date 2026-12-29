@@ -252,7 +252,7 @@ func TestMASQUEHTTP2ConnectMode(t *testing.T) {
 				Address:                 []netip.Prefix{address},
 				OnDemand:                true,
 			}, reserveLoopbackTCPPort(t), ""))
-			endpoint, loaded := instance.Endpoint().Get("masque")
+			endpoint, loaded := instance.Outbound().Outbound("masque")
 			require.True(t, loaded)
 			ctx, cancel := context.WithTimeout(t.Context(), 5*time.Second)
 			defer cancel()

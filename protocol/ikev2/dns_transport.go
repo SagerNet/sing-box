@@ -39,7 +39,7 @@ type DNSTransport struct {
 	endpointTag            string
 	acceptDefaultResolvers bool
 	acceptSearchDomain     bool
-	endpointManager        adapter.EndpointManager
+	outboundManager        adapter.OutboundManager
 	endpoint               *ClientEndpoint
 	updateAccess           sync.Mutex
 	access                 sync.RWMutex
@@ -63,7 +63,7 @@ func NewDNSTransport(ctx context.Context, logger log.ContextLogger, tag string, 
 		endpointTag:            options.Endpoint,
 		acceptDefaultResolvers: options.AcceptDefaultResolvers,
 		acceptSearchDomain:     options.AcceptSearchDomain,
-		endpointManager:        service.FromContext[adapter.EndpointManager](ctx),
+		outboundManager:        service.FromContext[adapter.OutboundManager](ctx),
 	}, nil
 }
 
@@ -71,7 +71,7 @@ func (t *DNSTransport) Start(stage adapter.StartStage, scope *adapter.Scope) err
 	if stage != adapter.StartStateInitialize {
 		return nil
 	}
-	rawEndpoint, loaded := t.endpointManager.Get(t.endpointTag)
+	rawEndpoint, loaded := t.outboundManager.Outbound(t.endpointTag)
 	if !loaded {
 		return E.New("endpoint not found: ", t.endpointTag)
 	}

@@ -67,7 +67,7 @@ func TestWireGuardEndpointDataPlane(t *testing.T) {
 				Outbounds: []option.Outbound{{Type: C.TypeDirect, Tag: "direct", Options: &option.DirectOutboundOptions{}}},
 				Route:     &option.RouteOptions{Final: option.OutboundReference{Tag: "direct"}},
 			})
-			endpoint, loaded := instance.Endpoint().Get("client")
+			endpoint, loaded := instance.Outbound().Outbound("client")
 			require.True(test, loaded)
 			for index, address := range serverAddresses {
 				for _, network := range []string{"tcp", "udp", "packet"} {

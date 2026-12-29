@@ -33,13 +33,13 @@ func subscribeVPNStatus[T any](s *StartedService, ctx context.Context, endpointT
 	return s.followInstance(ctx, func(ctx context.Context, instance *Instance) error {
 		var sources []taggedStatusSource[*T]
 		if instance != nil {
-			for _, endpoint := range instance.endpointManager.Endpoints() {
-				provider, loaded := endpoint.(adapter.VPNEndpoint)
-				if !loaded || endpointType != "" && endpoint.Type() != endpointType {
+			for _, outbound := range instance.outboundManager.Outbounds() {
+				provider, loaded := outbound.(adapter.VPNEndpoint)
+				if !loaded || endpointType != "" && outbound.Type() != endpointType {
 					continue
 				}
 				sources = append(sources, taggedStatusSource[*T]{
-					tag: endpoint.Tag(),
+					tag: outbound.Tag(),
 					subscribe: func(ctx context.Context, listener func(*T)) {
 						for {
 							updated := provider.StatusUpdated()
@@ -179,8 +179,12 @@ func vpnAuthEndpoint[T adapter.VPNEndpoint](ctx context.Context, s *StartedServi
 	if err != nil {
 		return zero, err
 	}
-	endpoint, loaded := instance.endpointManager.Get(tag)
+	outbound, loaded := instance.outboundManager.Outbound(tag)
 	if !loaded {
+		return zero, status.Error(codes.NotFound, "endpoint not found: "+tag)
+	}
+	endpoint, isEndpoint := outbound.(adapter.Endpoint)
+	if !isEndpoint {
 		return zero, status.Error(codes.NotFound, "endpoint not found: "+tag)
 	}
 	auth, loaded := endpoint.(T)

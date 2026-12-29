@@ -26,8 +26,12 @@ func (s *StartedService) resolveNetBirdEndpoint(ctx context.Context, tag string)
 
 func findNetBirdEndpoint(instance *Instance, tag string) (string, adapter.NetBirdEndpoint, error) {
 	if tag != "" {
-		endpoint, loaded := instance.endpointManager.Get(tag)
+		outbound, loaded := instance.outboundManager.Outbound(tag)
 		if !loaded {
+			return "", nil, status.Error(codes.NotFound, "endpoint not found: "+tag)
+		}
+		endpoint, isEndpoint := outbound.(adapter.Endpoint)
+		if !isEndpoint {
 			return "", nil, status.Error(codes.NotFound, "endpoint not found: "+tag)
 		}
 		provider, loaded := endpoint.(adapter.NetBirdEndpoint)
@@ -36,8 +40,8 @@ func findNetBirdEndpoint(instance *Instance, tag string) (string, adapter.NetBir
 		}
 		return tag, provider, nil
 	}
-	endpoints := common.Filter(instance.endpointManager.Endpoints(), func(endpoint adapter.Endpoint) bool {
-		_, loaded := endpoint.(adapter.NetBirdEndpoint)
+	endpoints := common.Filter(instance.outboundManager.Outbounds(), func(outbound adapter.Outbound) bool {
+		_, loaded := outbound.(adapter.NetBirdEndpoint)
 		return loaded
 	})
 	switch len(endpoints) {
@@ -46,7 +50,7 @@ func findNetBirdEndpoint(instance *Instance, tag string) (string, adapter.NetBir
 	case 1:
 		return endpoints[0].Tag(), endpoints[0].(adapter.NetBirdEndpoint), nil
 	default:
-		return "", nil, status.Error(codes.InvalidArgument, "multiple NetBird endpoints, specify one of: "+strings.Join(common.Map(endpoints, adapter.Endpoint.Tag), ", "))
+		return "", nil, status.Error(codes.InvalidArgument, "multiple NetBird endpoints, specify one of: "+strings.Join(common.Map(endpoints, adapter.Outbound.Tag), ", "))
 	}
 }
 

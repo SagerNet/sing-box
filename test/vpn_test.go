@@ -173,7 +173,7 @@ func reserveEchoPort(t *testing.T) uint16 {
 
 func requireVPNEndpoint[T adapter.VPNEndpoint](t *testing.T, instance *box.Box, tag string) T {
 	t.Helper()
-	endpoint, loaded := instance.Endpoint().Get(tag)
+	endpoint, loaded := instance.Outbound().Outbound(tag)
 	require.True(t, loaded)
 	vpnEndpoint, supported := endpoint.(T)
 	require.True(t, supported)

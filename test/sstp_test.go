@@ -221,7 +221,7 @@ func TestSSTPUserRoutes(t *testing.T) {
 		},
 	})
 	instance := startInstance(t, config)
-	serverEndpoint, found := instance.Endpoint().Get("sstp")
+	serverEndpoint, found := instance.Outbound().Outbound("sstp")
 	require.True(t, found)
 	const mppeOverhead = 4
 	for i := range peers {

@@ -207,7 +207,7 @@ func (s *ServerEndpoint) Start(stage adapter.StartStage, scope *adapter.Scope) e
 		s.device = tunnelDevice
 		s.deviceOptions = nil
 		scope.Add(s.server.Close)
-	case adapter.StartStateStart:
+	case adapter.StartStatePostStart:
 		if s.tlsConfig != nil {
 			err := s.tlsConfig.Start()
 			if err != nil {

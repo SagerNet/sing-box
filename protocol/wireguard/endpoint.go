@@ -70,7 +70,6 @@ type Endpoint struct {
 	workers        int
 	peers          []peerConfig
 	legacyRouting  bool
-	hasDomainPeer  bool
 	deviceOptions  device.Options
 	device         device.Device
 	wgDevice       *wireguard.Device[struct{}]
@@ -185,9 +184,6 @@ func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextL
 				return nil, E.New("invalid reserved value for peer ", peerIndex, ", required 3 bytes, got ", len(rawPeer.Reserved))
 			}
 			peer.reserved = [3]byte(rawPeer.Reserved)
-		}
-		if peer.address.IsDomain() {
-			ep.hasDomainPeer = true
 		}
 		ep.peers = append(ep.peers, peer)
 	}
@@ -331,16 +327,10 @@ func (w *Endpoint) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 		}
 		scope.Add(w.device.Close)
 		scope.Add(w.close)
-	case adapter.StartStateStart:
-		if w.system && !w.hasDomainPeer {
-			return w.start(scope)
-		}
 	case adapter.StartStatePostStart:
-		if !w.system || w.hasDomainPeer {
-			err := w.start(scope)
-			if err != nil {
-				return err
-			}
+		err := w.start(scope)
+		if err != nil {
+			return err
 		}
 		w.started.Store(true)
 		scope.Add(func() error {

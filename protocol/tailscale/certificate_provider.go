@@ -68,7 +68,7 @@ func (p *CertificateProvider) GetCertificate(clientHello *tls.ClientHelloInfo) (
 	if clientHello.ServerName == "" {
 		return nil, E.New("missing SNI server name")
 	}
-	if !p.endpoint.started.Load() {
+	if p.endpoint == nil || !p.endpoint.started.Load() {
 		return nil, tailscale.ErrNotReady
 	}
 	ctx, cancel := context.WithTimeout(clientHello.Context(), time.Minute)

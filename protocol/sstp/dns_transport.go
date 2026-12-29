@@ -65,7 +65,7 @@ func (t *DNSTransport) Start(stage adapter.StartStage, scope *adapter.Scope) err
 	if stage != adapter.StartStateInitialize {
 		return nil
 	}
-	rawEndpoint, found := service.FromContext[adapter.EndpointManager](t.ctx).Get(t.endpointTag)
+	rawEndpoint, found := service.FromContext[adapter.OutboundManager](t.ctx).Outbound(t.endpointTag)
 	if !found {
 		return E.New("endpoint not found: ", t.endpointTag)
 	}

@@ -81,7 +81,7 @@ type Endpoint struct {
 func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextLogger, tag string, options option.NetBirdEndpointOptions) (adapter.Endpoint, error) {
 	stateDirectory := filemanager.BasePath(ctx, os.ExpandEnv(cmp.Or(options.StateDirectory, "netbird")))
 	stateDirectory, _ = filepath.Abs(stateDirectory)
-	for _, it := range service.FromContext[adapter.EndpointManager](ctx).Endpoints() {
+	for _, it := range service.FromContext[adapter.OutboundManager](ctx).Outbounds() {
 		if other, isNetBird := it.(*Endpoint); isNetBird && endpoint.SameStateDirectory(ctx, stateDirectory, other.stateDirectory) {
 			return nil, E.New("NetBird `state_directory` is already used by endpoint[", other.Tag(), "]: ", stateDirectory)
 		}
@@ -170,9 +170,18 @@ func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextL
 		DNSLabels:       options.ExtraDNSLabels,
 	})
 
+	var dependencies []string
+	if options.Detour.Tag != "" {
+		dependencies = append(dependencies, options.Detour.Tag)
+	}
+	for _, dialOptions := range []*option.DialerOptions{options.RelayDialer, options.WireGuardDialer} {
+		if dialOptions != nil && dialOptions.Detour.Tag != "" {
+			dependencies = append(dependencies, dialOptions.Detour.Tag)
+		}
+	}
 	networkManager := service.FromContext[adapter.NetworkManager](ctx)
 	netbirdEndpoint := &Endpoint{
-		Adapter:         endpoint.NewAdapter(C.TypeNetBird, tag, []string{N.NetworkTCP, N.NetworkUDP, N.NetworkICMP}, nil),
+		Adapter:         endpoint.NewAdapter(C.TypeNetBird, tag, []string{N.NetworkTCP, N.NetworkUDP, N.NetworkICMP}, common.Uniq(dependencies)),
 		ctx:             ctx,
 		router:          router,
 		logger:          logger,
@@ -255,8 +264,6 @@ func (e *Endpoint) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 			return nil
 		})
 		e.device = tunnelDevice
-	case adapter.StartStateStart:
-		return e.device.Start()
 	case adapter.StartStatePostStart:
 		return e.start(scope)
 	}
@@ -265,6 +272,10 @@ func (e *Endpoint) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 
 func (e *Endpoint) start(scope *adapter.Scope) error {
 	err := endpoint.LockStateDirectory(e.ctx, scope, "NetBird", e.stateDirectory, "netbird.state.lock")
+	if err != nil {
+		return err
+	}
+	err = e.device.Start()
 	if err != nil {
 		return err
 	}

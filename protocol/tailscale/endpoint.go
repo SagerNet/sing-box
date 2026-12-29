@@ -96,7 +96,7 @@ type Endpoint struct {
 func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextLogger, tag string, options option.TailscaleEndpointOptions) (adapter.Endpoint, error) {
 	stateDirectory := filemanager.BasePath(ctx, os.ExpandEnv(cmp.Or(options.StateDirectory, "tailscale")))
 	stateDirectory, _ = filepath.Abs(stateDirectory)
-	for _, it := range service.FromContext[adapter.EndpointManager](ctx).Endpoints() {
+	for _, it := range service.FromContext[adapter.OutboundManager](ctx).Outbounds() {
 		if other, isTailscale := it.(*Endpoint); isTailscale && endpoint.SameStateDirectory(ctx, stateDirectory, other.stateDirectory) {
 			return nil, E.New("Tailscale `state_directory` is already used by endpoint[", other.Tag(), "]: ", stateDirectory)
 		}
@@ -207,9 +207,18 @@ func NewEndpoint(ctx context.Context, router adapter.Router, logger log.ContextL
 		RelayServerStaticEndpoints: options.RelayServerStaticEndpoints,
 		MTU:                        mtu,
 	})
+	var dependencies []string
+	if options.Detour.Tag != "" {
+		dependencies = append(dependencies, options.Detour.Tag)
+	}
+	for _, dialOptions := range []*option.DialerOptions{options.DERPDialer, options.WireGuardDialer} {
+		if dialOptions != nil && dialOptions.Detour.Tag != "" {
+			dependencies = append(dependencies, dialOptions.Detour.Tag)
+		}
+	}
 	networkManager := service.FromContext[adapter.NetworkManager](ctx)
 	tailscaleEndpoint := &Endpoint{
-		Adapter:           endpoint.NewAdapterWithDialerOptions(C.TypeTailscale, tag, []string{N.NetworkTCP, N.NetworkUDP, N.NetworkICMP}, options.DialerOptions),
+		Adapter:           endpoint.NewAdapter(C.TypeTailscale, tag, []string{N.NetworkTCP, N.NetworkUDP, N.NetworkICMP}, common.Uniq(dependencies)),
 		ctx:               ctx,
 		router:            router,
 		logger:            logger,
@@ -310,8 +319,6 @@ func (t *Endpoint) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 			return nil
 		})
 		t.device = tunnelDevice
-	case adapter.StartStateStart:
-		return t.device.Start()
 	case adapter.StartStatePostStart:
 		return t.start(scope)
 	}
@@ -320,6 +327,10 @@ func (t *Endpoint) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 
 func (t *Endpoint) start(scope *adapter.Scope) error {
 	err := endpoint.LockStateDirectory(t.ctx, scope, "Tailscale", t.stateDirectory, "tailscaled.state.lock")
+	if err != nil {
+		return err
+	}
+	err = t.device.Start()
 	if err != nil {
 		return err
 	}
