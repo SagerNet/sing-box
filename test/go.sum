@@ -323,8 +323,8 @@ github.com/sagernet/sing v0.9.7-0.20261230095658-58e6c43ce4bb h1:PAPUO14JLb51Zkr
 github.com/sagernet/sing v0.9.7-0.20261230095658-58e6c43ce4bb/go.mod h1:K3Owt3xPhHugvlnlPPxZJ/exXdaJfEPOTNorGk4AXjo=
 github.com/sagernet/sing-cloudflared v0.1.4-0.20261215151234-52a3a5dde868 h1:G20n8jPbe7OLidQ/QNKQk0BcrgCmqfg7a3DL7vtNsaY=
 github.com/sagernet/sing-cloudflared v0.1.4-0.20261215151234-52a3a5dde868/go.mod h1:XEqEDYRCAYLaoPjZ1ifVWJg5iWAJHL2gOAXe/PM28Cg=
-github.com/sagernet/sing-mux v0.3.10-0.20261222105445-e0956bd0503b h1:MyS2bNy6ahWbOl4C+6A1ZAgQcyQi3k3g2i5OYD0rhWU=
-github.com/sagernet/sing-mux v0.3.10-0.20261222105445-e0956bd0503b/go.mod h1:jricpwCOndDsTEM1TM3piJvhL/2Mm7OhLkm+JadJJ1Q=
+github.com/sagernet/sing-mux v0.3.10-0.20261230102415-5a3948a84c7e h1:e2MPN5513yJ8hgfggvut0ZjlnyA2or9jC/P/XQtd2KE=
+github.com/sagernet/sing-mux v0.3.10-0.20261230102415-5a3948a84c7e/go.mod h1:jricpwCOndDsTEM1TM3piJvhL/2Mm7OhLkm+JadJJ1Q=
 github.com/sagernet/sing-openconnect v0.1.1-0.20261219010209-89c742e08215 h1:spMf/xHMMsl/AfFi1qbKpA8gnz+hqjyMvke8Rmiagm8=
 github.com/sagernet/sing-openconnect v0.1.1-0.20261219010209-89c742e08215/go.mod h1:4AKZLVcvY3r54UaK2Gbnm7aN8pOwdLz+y4EP0QFZ5Eg=
 github.com/sagernet/sing-openvpn v0.1.1-0.20261215040643-541f0c235023 h1:Hn8xVqhz6g7LEUs4S6QC1cPNJcUshg7NdasGRK/oMXY=

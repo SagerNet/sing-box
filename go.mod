@@ -44,7 +44,7 @@ require (
 	github.com/sagernet/quic-go v0.61.0-sing-box-mod.16
 	github.com/sagernet/sing v0.9.7-0.20261230095658-58e6c43ce4bb
 	github.com/sagernet/sing-cloudflared v0.1.4-0.20261215151234-52a3a5dde868
-	github.com/sagernet/sing-mux v0.3.10-0.20261222105445-e0956bd0503b
+	github.com/sagernet/sing-mux v0.3.10-0.20261230102415-5a3948a84c7e
 	github.com/sagernet/sing-openconnect v0.1.1-0.20261219010209-89c742e08215
 	github.com/sagernet/sing-openvpn v0.1.1-0.20261215040643-541f0c235023
 	github.com/sagernet/sing-quic v0.7.2-0.20261230081637-f9ebbd469c9a

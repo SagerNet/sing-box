@@ -152,7 +152,7 @@ require (
 	github.com/sagernet/netlink v0.0.0-20261125120807-b006b90aa077 // indirect
 	github.com/sagernet/nftables v0.3.0-mod.4.0.20261114074246-0b310c3e010b // indirect
 	github.com/sagernet/sing-cloudflared v0.1.4-0.20261215151234-52a3a5dde868 // indirect
-	github.com/sagernet/sing-mux v0.3.10-0.20261222105445-e0956bd0503b // indirect
+	github.com/sagernet/sing-mux v0.3.10-0.20261230102415-5a3948a84c7e // indirect
 	github.com/sagernet/sing-openconnect v0.1.1-0.20261219010209-89c742e08215 // indirect
 	github.com/sagernet/sing-shadowtls v0.2.2-0.20261230081606-84bf1aa59bd2 // indirect
 	github.com/sagernet/sing-snell v0.0.0-20261130040758-408285b2f496 // indirect
