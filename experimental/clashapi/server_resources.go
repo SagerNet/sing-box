@@ -36,6 +36,8 @@ func (s *Server) checkAndDownloadExternalUI() {
 }
 
 func (s *Server) downloadExternalUI() error {
+	s.externalUIAccess.Lock()
+	defer s.externalUIAccess.Unlock()
 	var downloadURL string
 	if s.externalUIDownloadURL != "" {
 		downloadURL = s.externalUIDownloadURL
@@ -76,29 +78,45 @@ func (s *Server) downloadExternalUI() error {
 	if response.StatusCode != http.StatusOK {
 		return E.New("download external ui failed: ", response.Status)
 	}
-	err = s.downloadZIP(response.Body, s.externalUI)
-	if err != nil {
-		removeAllInDirectory(s.ctx, s.externalUI)
-	}
-	return err
+	return s.downloadZIP(response.Body, s.externalUI)
 }
 
 func (s *Server) downloadZIP(body io.Reader, output string) error {
-	tempFile, err := filemanager.CreateTemp(s.ctx, "external-ui.zip")
+	tempFile, err := filemanager.CreateTemp(s.ctx, "external-ui-*.zip")
 	if err != nil {
 		return err
 	}
-	defer filemanager.Remove(s.ctx, tempFile.Name())
+	tempZipPath := tempFile.Name()
+	defer filemanager.Remove(s.ctx, tempZipPath)
 	_, err = io.Copy(tempFile, body)
-	tempFile.Close()
+	closeErr := tempFile.Close()
 	if err != nil {
 		return err
 	}
-	reader, err := zip.OpenReader(tempFile.Name())
+	if closeErr != nil {
+		return closeErr
+	}
+	reader, err := zip.OpenReader(tempZipPath)
 	if err != nil {
 		return err
 	}
 	defer reader.Close()
+	output = filepath.Clean(output)
+	tempDir := output + ".tmp"
+	err = filemanager.RemoveAll(s.ctx, tempDir)
+	if err != nil {
+		return err
+	}
+	err = filemanager.MkdirAll(s.ctx, tempDir, 0o755)
+	if err != nil {
+		return err
+	}
+	var success bool
+	defer func() {
+		if !success {
+			filemanager.RemoveAll(s.ctx, tempDir)
+		}
+	}()
 	trimDir := zipIsInSingleDirectory(reader.File)
 	for _, file := range reader.File {
 		if file.FileInfo().IsDir() {
@@ -108,11 +126,14 @@ func (s *Server) downloadZIP(body io.Reader, output string) error {
 		if trimDir {
 			pathElements = pathElements[1:]
 		}
+		if len(pathElements) == 0 {
+			continue
+		}
 		relativePath := filepath.Join(pathElements...)
 		if !filepath.IsLocal(relativePath) {
 			return E.New("invalid external UI archive entry: ", file.Name)
 		}
-		savePath := filepath.Join(output, relativePath)
+		savePath := filepath.Join(tempDir, relativePath)
 		err = filemanager.MkdirAll(s.ctx, filepath.Dir(savePath), 0o755)
 		if err != nil {
 			return err
@@ -122,6 +143,15 @@ func (s *Server) downloadZIP(body io.Reader, output string) error {
 			return err
 		}
 	}
+	err = filemanager.RemoveAll(s.ctx, output)
+	if err != nil {
+		return err
+	}
+	err = filemanager.Rename(s.ctx, tempDir, output)
+	if err != nil {
+		return err
+	}
+	success = true
 	return nil
 }
 
@@ -137,16 +167,6 @@ func downloadZIPEntry(ctx context.Context, zipFile *zip.File, savePath string) e
 	}
 	defer reader.Close()
 	return common.Error(io.Copy(saveFile, reader))
-}
-
-func removeAllInDirectory(ctx context.Context, directory string) {
-	dirEntries, err := filemanager.ReadDir(ctx, directory)
-	if err != nil {
-		return
-	}
-	for _, dirEntry := range dirEntries {
-		filemanager.RemoveAll(ctx, filepath.Join(directory, dirEntry.Name()))
-	}
 }
 
 func zipIsInSingleDirectory(files []*zip.File) bool {
