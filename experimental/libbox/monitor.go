@@ -16,11 +16,11 @@ var (
 
 type platformDefaultInterfaceMonitor struct {
 	*platformInterfaceWrapper
-	logger                      logger.Logger
-	callbacks                   list.List[tun.DefaultInterfaceUpdateCallback]
-	myInterfaces                []string
-	defaultInterfaceInitialized bool
-	lastNetworkPath             string
+	logger           logger.Logger
+	callbacks        list.List[tun.DefaultInterfaceUpdateCallback]
+	myInterfaces     []string
+	defaultInterface *control.Interface
+	lastNetworkPath  string
 }
 
 func (m *platformDefaultInterfaceMonitor) Start() error {
@@ -104,8 +104,13 @@ func (m *platformDefaultInterfaceMonitor) updateDefaultInterface(interfaceName s
 		}
 		recorder.UpdateNetworkType(networkType)
 	}
-	m.isExpensive = isExpensive
-	m.isConstrained = isConstrained
+	m.defaultInterfaceAccess.Lock()
+	m.networkPath = platformNetworkPath{
+		interfaceIndex: interfaceIndex32,
+		isExpensive:    isExpensive,
+		isConstrained:  isConstrained,
+	}
+	m.defaultInterfaceAccess.Unlock()
 	err := m.networkManager.UpdateInterfaces()
 	if err != nil {
 		m.logger.Error(E.Cause(err, "update interfaces"))
@@ -113,7 +118,6 @@ func (m *platformDefaultInterfaceMonitor) updateDefaultInterface(interfaceName s
 	m.defaultInterfaceAccess.Lock()
 	if interfaceIndex32 == -1 {
 		m.defaultInterface = nil
-		m.defaultInterfaceInitialized = true
 		callbacks := m.callbacks.Array()
 		m.defaultInterfaceAccess.Unlock()
 		for _, callback := range callbacks {
@@ -129,11 +133,10 @@ func (m *platformDefaultInterfaceMonitor) updateDefaultInterface(interfaceName s
 		return
 	}
 	m.defaultInterface = newInterface
-	if m.defaultInterfaceInitialized && oldInterface != nil && oldInterface.Name == m.defaultInterface.Name && oldInterface.Index == m.defaultInterface.Index {
+	if oldInterface != nil && oldInterface.Name == newInterface.Name && oldInterface.Index == newInterface.Index {
 		m.defaultInterfaceAccess.Unlock()
 		return
 	}
-	m.defaultInterfaceInitialized = true
 	callbacks := m.callbacks.Array()
 	m.defaultInterfaceAccess.Unlock()
 	for _, callback := range callbacks {

@@ -32,9 +32,13 @@ type platformInterfaceWrapper struct {
 	myTunName              string
 	myTunAddress           []netip.Addr
 	defaultInterfaceAccess sync.Mutex
-	defaultInterface       *control.Interface
-	isExpensive            bool
-	isConstrained          bool
+	networkPath            platformNetworkPath
+}
+
+type platformNetworkPath struct {
+	interfaceIndex int32
+	isExpensive    bool
+	isConstrained  bool
 }
 
 func (w *platformInterfaceWrapper) Initialize(networkManager adapter.NetworkManager) error {
@@ -79,7 +83,9 @@ func (w *platformInterfaceWrapper) OpenInterface(options *tun.Options, platformO
 		return nil, E.Cause(err, "dup tun file descriptor")
 	}
 	options.FileDescriptor = dupFd
+	w.defaultInterfaceAccess.Lock()
 	w.myTunName = options.Name
+	w.defaultInterfaceAccess.Unlock()
 	w.myTunAddress = myTunAddress(options)
 	w.iif.RegisterMyInterface(options.Name)
 	return tun.New(*options)
@@ -124,14 +130,13 @@ func (w *platformInterfaceWrapper) NetworkInterfaces() ([]adapter.NetworkInterfa
 	if err != nil {
 		return nil, err
 	}
+	w.defaultInterfaceAccess.Lock()
+	networkPath := w.networkPath
+	myTunName := w.myTunName
+	w.defaultInterfaceAccess.Unlock()
 	var interfaces []adapter.NetworkInterface
 	for _, netInterface := range iteratorToArray[*NetworkInterface](interfaceIterator) {
-		w.defaultInterfaceAccess.Lock()
-		// (GOOS=windows) SA4006: this value of `isDefault` is never used
-		// Why not used?
-		//nolint:staticcheck
-		isDefault := netInterface.Name != w.myTunName && w.defaultInterface != nil && int(netInterface.Index) == w.defaultInterface.Index
-		w.defaultInterfaceAccess.Unlock()
+		isDefault := netInterface.Name != myTunName && netInterface.Index == networkPath.interfaceIndex
 		interfaces = append(interfaces, adapter.NetworkInterface{
 			Interface: control.Interface{
 				Index:     int(netInterface.Index),
@@ -146,8 +151,8 @@ func (w *platformInterfaceWrapper) NetworkInterfaces() ([]adapter.NetworkInterfa
 				gateway, _ := netip.ParseAddr(it)
 				return gateway.Unmap().WithZone("")
 			}), netip.Addr.IsValid),
-			Expensive:   netInterface.Metered || isDefault && w.isExpensive,
-			Constrained: isDefault && w.isConstrained,
+			Expensive:   netInterface.Metered || isDefault && networkPath.isExpensive,
+			Constrained: isDefault && networkPath.isConstrained,
 		})
 	}
 	interfaces = common.UniqBy(interfaces, func(it adapter.NetworkInterface) string {
