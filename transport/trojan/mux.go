@@ -4,7 +4,6 @@ import (
 	std_bufio "bufio"
 	"context"
 	"net"
-	"os"
 
 	"github.com/sagernet/sing/common/buf"
 	"github.com/sagernet/sing/common/bufio"
@@ -23,9 +22,8 @@ func HandleMuxConnection(ctx context.Context, conn net.Conn, source M.Socksaddr,
 	}
 	var group task.Group
 	group.Append0(func(_ context.Context) error {
-		var stream net.Conn
 		for {
-			stream, err = session.AcceptStream()
+			stream, err := session.AcceptStream()
 			if err != nil {
 				return err
 			}
@@ -34,11 +32,12 @@ func HandleMuxConnection(ctx context.Context, conn net.Conn, source M.Socksaddr,
 	})
 	group.Cleanup(func() {
 		session.Close()
-		if onClose != nil {
-			onClose(os.ErrClosed)
-		}
 	})
-	return group.Run(ctx)
+	err = group.Run(ctx)
+	if onClose != nil {
+		onClose(err)
+	}
+	return nil
 }
 
 func newMuxConnection(ctx context.Context, conn net.Conn, source M.Socksaddr, handler Handler, logger logger.ContextLogger) {
