@@ -4,6 +4,7 @@ import (
 	"bytes"
 	"context"
 	"errors"
+	"io"
 	"net"
 	"net/http"
 	"net/url"
@@ -328,15 +329,19 @@ func getLogs(ctx context.Context, logFactory log.ObservableFactory) func(w http.
 		defer logFactory.UnSubscribe(subscription)
 
 		var conn net.Conn
+		var controls chan wsutil.Message
 		if r.Header.Get("Upgrade") == "websocket" {
-			conn, _, _, err = ws.UpgradeHTTP(r, w)
+			wsConn, rw, _, err := ws.UpgradeHTTP(r, w)
+			if wsConn != nil {
+				defer wsConn.Close()
+			}
 			if err != nil {
 				return
 			}
-			defer conn.Close()
-		}
-
-		if conn == nil {
+			conn = wsConn
+			controls = make(chan wsutil.Message)
+			go readLogFrames(r.Context(), rw.Reader, controls)
+		} else {
 			w.Header().Set("Content-Type", "application/json")
 			render.Status(r, http.StatusOK)
 		}
@@ -347,8 +352,15 @@ func getLogs(ctx context.Context, logFactory log.ObservableFactory) func(w http.
 			select {
 			case <-ctx.Done():
 				return
+			case <-r.Context().Done():
+				return
 			case <-done:
 				return
+			case message, open := <-controls:
+				if !open || wsutil.HandleClientControlMessage(conn, message) != nil {
+					return
+				}
+				continue
 			case logEntry = <-subscription:
 			}
 			if logEntry.Level > level {
@@ -372,6 +384,39 @@ func getLogs(ctx context.Context, logFactory log.ObservableFactory) func(w http.
 			if err != nil {
 				break
 			}
+		}
+	}
+}
+
+func readLogFrames(ctx context.Context, source io.Reader, controls chan<- wsutil.Message) {
+	defer close(controls)
+	handleControl := func(header ws.Header, reader io.Reader) error {
+		payload := make([]byte, header.Length)
+		_, err := io.ReadFull(reader, payload)
+		if err != nil {
+			return err
+		}
+		select {
+		case controls <- wsutil.Message{OpCode: header.OpCode, Payload: payload}:
+			return nil
+		case <-ctx.Done():
+			return ctx.Err()
+		}
+	}
+	reader := wsutil.NewServerSideReader(source)
+	reader.OnIntermediate = handleControl
+	for {
+		header, err := reader.NextFrame()
+		if err != nil {
+			return
+		}
+		if header.OpCode.IsControl() {
+			err = handleControl(header, reader)
+		} else {
+			err = reader.Discard()
+		}
+		if err != nil {
+			return
 		}
 	}
 }
