@@ -115,8 +115,8 @@ func (m *platformDefaultInterfaceMonitor) updateDefaultInterface(interfaceName s
 	if err != nil {
 		m.logger.Error(E.Cause(err, "update interfaces"))
 	}
-	m.defaultInterfaceAccess.Lock()
 	if interfaceIndex32 == -1 {
+		m.defaultInterfaceAccess.Lock()
 		m.defaultInterface = nil
 		callbacks := m.callbacks.Array()
 		m.defaultInterfaceAccess.Unlock()
@@ -125,13 +125,13 @@ func (m *platformDefaultInterfaceMonitor) updateDefaultInterface(interfaceName s
 		}
 		return
 	}
-	oldInterface := m.defaultInterface
 	newInterface, err := m.networkManager.InterfaceFinder().ByIndex(int(interfaceIndex32))
 	if err != nil {
-		m.defaultInterfaceAccess.Unlock()
 		m.logger.Error(E.Cause(err, "find updated interface: ", interfaceName))
 		return
 	}
+	m.defaultInterfaceAccess.Lock()
+	oldInterface := m.defaultInterface
 	m.defaultInterface = newInterface
 	if oldInterface != nil && oldInterface.Name == newInterface.Name && oldInterface.Index == newInterface.Index {
 		m.defaultInterfaceAccess.Unlock()
