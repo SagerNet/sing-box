@@ -17,7 +17,7 @@ require (
 	github.com/sagernet/sing-quic v0.7.2-0.20261230081637-f9ebbd469c9a
 	github.com/sagernet/sing-shadowsocks v0.2.9-0.20261222105445-c2a6315dad87
 	github.com/sagernet/sing-shadowsocks2 v0.2.2-0.20261222105445-5a07ac6276e6
-	github.com/sagernet/sing-tun v0.9.7-0.20261230081627-83259b3c2ad8
+	github.com/sagernet/sing-tun v0.9.7-0.20261230124841-f1802ede657b
 	github.com/spyzhov/ajson v0.9.4
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/goleak v1.3.0
