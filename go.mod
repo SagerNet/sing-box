@@ -57,7 +57,7 @@ require (
 	github.com/sagernet/sing-vmess v0.2.9-0.20261222105445-389585b06e6f
 	github.com/sagernet/smux v1.5.50-sing-box-mod.1
 	github.com/sagernet/tailscale v1.102.1-sing-box-1.14-mod.5.0.20261224081547-4fb5ace8dccd
-	github.com/sagernet/wireguard-go v0.0.8-0.20261213132849-e688beddfd07
+	github.com/sagernet/wireguard-go v0.0.8-0.20261230030348-fe59096fca7c
 	github.com/sagernet/ws v0.0.0-20231204124109-acfe8907c854
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
