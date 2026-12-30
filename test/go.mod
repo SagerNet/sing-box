@@ -147,7 +147,7 @@ require (
 	github.com/sagernet/sing-snell v0.0.0-20261222102955-6be4ed9421fb // indirect
 	github.com/sagernet/sing-usbip v0.0.0-20261221003954-546702904739 // indirect
 	github.com/sagernet/sing-vmess v0.2.9-0.20261223024356-cfd88b812f47 // indirect
-	github.com/sagernet/sing-wireguard v0.0.0-20261228091408-f65efc98dbd8 // indirect
+	github.com/sagernet/sing-wireguard v0.0.0-20261230081613-60c18057d1a0 // indirect
 	github.com/sagernet/smux v1.5.50-sing-box-mod.1 // indirect
 	github.com/sagernet/ws v0.0.0-20231204124109-acfe8907c854 // indirect
 	github.com/smallstep/pkcs7 v0.1.1 // indirect

@@ -309,8 +309,8 @@ github.com/sagernet/sing-usbip v0.0.0-20261221003954-546702904739 h1:3rNIGhcp4Gh
 github.com/sagernet/sing-usbip v0.0.0-20261221003954-546702904739/go.mod h1:ADAZZU85MnM91XNhd2TdZRTaIbA7RjTZuQ1KCHcUbNg=
 github.com/sagernet/sing-vmess v0.2.9-0.20261223024356-cfd88b812f47 h1:HYQYGukYkdkQEQvNi0iekwAfZ+vYSADyiL4zHCx4FK8=
 github.com/sagernet/sing-vmess v0.2.9-0.20261223024356-cfd88b812f47/go.mod h1:P11scgTxMxVVQ8dlM27yNm3Cro40mD0+gHbnqrNGDuY=
-github.com/sagernet/sing-wireguard v0.0.0-20261230030346-c93485fffcef h1:vzMNlxm+Ds+MVBxHYpCJfBpvoaIMbMJeBYS8VnErecw=
-github.com/sagernet/sing-wireguard v0.0.0-20261230030346-c93485fffcef/go.mod h1:g/z+MvPyBRuM0mWYz5groVg/Ppup9RKtqVQel3eeDwE=
+github.com/sagernet/sing-wireguard v0.0.0-20261230081613-60c18057d1a0 h1:zJsxWLlaun1lcuHerRtcNxMpKSY5Iaf6m2f/H++pGEI=
+github.com/sagernet/sing-wireguard v0.0.0-20261230081613-60c18057d1a0/go.mod h1:g/z+MvPyBRuM0mWYz5groVg/Ppup9RKtqVQel3eeDwE=
 github.com/sagernet/smux v1.5.50-sing-box-mod.1 h1:XkJcivBC9V4wBjiGXIXZ229aZCU1hzcbp6kSkkyQ478=
 github.com/sagernet/smux v1.5.50-sing-box-mod.1/go.mod h1:NjhsCEWedJm7eFLyhuBgIEzwfhRmytrUoiLluxs5Sk8=
 github.com/sagernet/ws v0.0.0-20231204124109-acfe8907c854 h1:6uUiZcDRnZSAegryaUGwPC/Fj13JSHwiTftrXhMmYOc=
