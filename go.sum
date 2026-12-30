@@ -320,8 +320,8 @@ github.com/sagernet/sing-openconnect v0.1.1-0.20261219010209-89c742e08215 h1:spM
 github.com/sagernet/sing-openconnect v0.1.1-0.20261219010209-89c742e08215/go.mod h1:4AKZLVcvY3r54UaK2Gbnm7aN8pOwdLz+y4EP0QFZ5Eg=
 github.com/sagernet/sing-openvpn v0.1.1-0.20261215040643-541f0c235023 h1:Hn8xVqhz6g7LEUs4S6QC1cPNJcUshg7NdasGRK/oMXY=
 github.com/sagernet/sing-openvpn v0.1.1-0.20261215040643-541f0c235023/go.mod h1:PWX7WygD8jpwfqfaGNySXpJYTn0SOwjBI1BKHHC2+Bw=
-github.com/sagernet/sing-quic v0.7.2-0.20261225235405-bde8d2c8158b h1:tJaGIL/obg0kOItbqwfjVXH/JuGxjYiWUPRLumV3l6I=
-github.com/sagernet/sing-quic v0.7.2-0.20261225235405-bde8d2c8158b/go.mod h1:UosVu7aIq9mn6AFJrMRXLkAYDTF+W/iYXDsr9fJ4Xe4=
+github.com/sagernet/sing-quic v0.7.2-0.20261230081637-098358cebd21 h1:hzBV8gFyHuOE+Z+7yY/ls4K54wLj+XVA0MiVc+nlFsc=
+github.com/sagernet/sing-quic v0.7.2-0.20261230081637-098358cebd21/go.mod h1:UosVu7aIq9mn6AFJrMRXLkAYDTF+W/iYXDsr9fJ4Xe4=
 github.com/sagernet/sing-shadowsocks v0.2.9-0.20261222105445-c2a6315dad87 h1:PQ78t8uEfzCGGBoAxv3gBSUHEdwufMLsE/U4N41jT80=
 github.com/sagernet/sing-shadowsocks v0.2.9-0.20261222105445-c2a6315dad87/go.mod h1:lo7TWEMDcN5/h5B8S0ew+r78ZODn6SwVaFhvB6H+PTI=
 github.com/sagernet/sing-shadowsocks2 v0.2.2-0.20261222105445-5a07ac6276e6 h1:W6D0Jt9Js9nuW6cj7WQE1KesI+gvtIGmDKXrrASfilk=
@@ -330,8 +330,8 @@ github.com/sagernet/sing-shadowtls v0.2.2-0.20261230081606-84bf1aa59bd2 h1:DtfuI
 github.com/sagernet/sing-shadowtls v0.2.2-0.20261230081606-84bf1aa59bd2/go.mod h1:szrSdB+mFKrszDLRl9eZ7fr382r5k7NqTmDb/yFBfeY=
 github.com/sagernet/sing-snell v0.0.0-20261130040758-408285b2f496 h1:ZUGbEh1Kvhsv9rwc7usnGFClhcyn3irbP7/13yJa1k4=
 github.com/sagernet/sing-snell v0.0.0-20261130040758-408285b2f496/go.mod h1:9O6b0qRI/QjuycrYQVnftrRjztzHUV2qYuX6rmpDtCY=
-github.com/sagernet/sing-tun v0.9.7-0.20261226025414-09853d2cb194 h1:YEuZDiZOlHIfmbQcNeY7QP+Hhezi9bijBjuGtfD2ht4=
-github.com/sagernet/sing-tun v0.9.7-0.20261226025414-09853d2cb194/go.mod h1:oJMkxLEjgoJ/o9ngJiozzn7Ol/w2Vk20lEKxXtHj+08=
+github.com/sagernet/sing-tun v0.9.7-0.20261230081627-83259b3c2ad8 h1:3hQ2KnsDnQe0QCR98nK2l64xu+C7kGqQ3nXROjy5EbM=
+github.com/sagernet/sing-tun v0.9.7-0.20261230081627-83259b3c2ad8/go.mod h1:oJMkxLEjgoJ/o9ngJiozzn7Ol/w2Vk20lEKxXtHj+08=
 github.com/sagernet/sing-usbip v0.0.0-20261215065319-9b98aa2e5327 h1:A0+z9xyu+HzyWeM561ya15r4kiD4FiS6tJ44Tmgv+2U=
 github.com/sagernet/sing-usbip v0.0.0-20261215065319-9b98aa2e5327/go.mod h1:ADAZZU85MnM91XNhd2TdZRTaIbA7RjTZuQ1KCHcUbNg=
 github.com/sagernet/sing-vmess v0.2.9-0.20261222105445-389585b06e6f h1:e59a6JvRAh9QEIvZvRmDu2TEzF592huCMvLmizFZ3so=
