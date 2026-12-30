@@ -23,6 +23,8 @@ type Methods struct {
 	decrypt          func(hc unsafe.Pointer, record []byte) ([]byte, uint8, error)
 	setTrafficSecret func(hc unsafe.Pointer, suite unsafe.Pointer, level int, secret []byte)
 	explicitNonceLen func(hc unsafe.Pointer) int
+
+	cipherSuiteTLS13ByID func(id uint16) unsafe.Pointer
 }
 
 var methodRegistry []func(conn net.Conn) (unsafe.Pointer, *Methods, bool)
@@ -42,6 +44,8 @@ func init() {
 			decrypt:          stdDecrypt,
 			setTrafficSecret: stdSetTrafficSecret,
 			explicitNonceLen: stdExplicitNonceLen,
+
+			cipherSuiteTLS13ByID: stdCipherSuiteTLS13ByID,
 		}, true
 	})
 }
@@ -66,3 +70,6 @@ func stdSetTrafficSecret(hc unsafe.Pointer, suite unsafe.Pointer, level int, sec
 
 //go:linkname stdExplicitNonceLen crypto/tls.(*halfConn).explicitNonceLen
 func stdExplicitNonceLen(hc unsafe.Pointer) int
+
+//go:linkname stdCipherSuiteTLS13ByID crypto/tls.cipherSuiteTLS13ByID
+func stdCipherSuiteTLS13ByID(id uint16) unsafe.Pointer

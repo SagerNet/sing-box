@@ -30,6 +30,8 @@ func init() {
 			decrypt:          utlsDecrypt,
 			setTrafficSecret: utlsSetTrafficSecret,
 			explicitNonceLen: utlsExplicitNonceLen,
+
+			cipherSuiteTLS13ByID: utlsCipherSuiteTLS13ByID,
 		}, true
 	})
 }
@@ -54,3 +56,6 @@ func utlsSetTrafficSecret(hc unsafe.Pointer, suite unsafe.Pointer, level int, se
 
 //go:linkname utlsExplicitNonceLen github.com/metacubex/utls.(*halfConn).explicitNonceLen
 func utlsExplicitNonceLen(hc unsafe.Pointer) int
+
+//go:linkname utlsCipherSuiteTLS13ByID github.com/metacubex/utls.cipherSuiteTLS13ByID
+func utlsCipherSuiteTLS13ByID(id uint16) unsafe.Pointer

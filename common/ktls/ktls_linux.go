@@ -192,7 +192,7 @@ func (c *Conn) setupKernel(txOffload, rxOffload bool) error {
 
 func (c *Conn) resetupTX() (func() error, error) {
 	if !c.kernelTx {
-		return nil, nil
+		return func() error { return nil }, nil
 	}
 	support, err := KernelSupport()
 	if err != nil {
@@ -201,11 +201,11 @@ func (c *Conn) resetupTX() (func() error, error) {
 	if !support.TLS_Version13_KeyUpdate {
 		return nil, errors.New("ktls: kernel does not support rekey")
 	}
-	txCrypto := kernelCipher(support, c.rawConn.Out, *c.rawConn.CipherSuite, false)
-	if txCrypto == nil {
-		return nil, errors.New("ktls: set kernelCipher on unsupported tls session")
-	}
 	return func() error {
+		txCrypto := kernelCipher(support, c.rawConn.Out, *c.rawConn.CipherSuite, false)
+		if txCrypto == nil {
+			return errors.New("ktls: set kernelCipher on unsupported tls session")
+		}
 		return control.Raw(c.rawSyscallConn, func(fd uintptr) error {
 			return syscall.SetsockoptString(int(fd), unix.SOL_TLS, TLS_TX, txCrypto.String())
 		})

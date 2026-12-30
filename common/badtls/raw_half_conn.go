@@ -112,8 +112,8 @@ func (hc *RawHalfConn) SetErrorLocked(err error) error {
 	return hc.methods.setErrorLocked(hc.pointer, err)
 }
 
-func (hc *RawHalfConn) SetTrafficSecret(suite unsafe.Pointer, level int, secret []byte) {
-	hc.methods.setTrafficSecret(hc.pointer, suite, level, secret)
+func (hc *RawHalfConn) SetTrafficSecret(cipherSuite uint16, level int, secret []byte) {
+	hc.methods.setTrafficSecret(hc.pointer, hc.methods.cipherSuiteTLS13ByID(cipherSuite), level, secret)
 }
 
 func (hc *RawHalfConn) ExplicitNonceLen() int {

@@ -12,7 +12,7 @@ require (
 	github.com/gofrs/uuid/v5 v5.5.1
 	github.com/opencontainers/image-spec v1.1.0
 	github.com/sagernet/quic-go v0.61.0-sing-box-mod.16
-	github.com/sagernet/sing v0.9.7-0.20261229084501-2589123122d6
+	github.com/sagernet/sing v0.9.7-0.20261230031053-0d3929779d1e
 	github.com/sagernet/sing-openvpn v0.1.1-0.20261215040643-541f0c235023
 	github.com/sagernet/sing-quic v0.7.2-0.20261225235405-bde8d2c8158b
 	github.com/sagernet/sing-shadowsocks v0.2.9-0.20261222105445-c2a6315dad87
@@ -160,7 +160,7 @@ require (
 	github.com/sagernet/sing-vmess v0.2.9-0.20261222105445-389585b06e6f // indirect
 	github.com/sagernet/smux v1.5.50-sing-box-mod.1 // indirect
 	github.com/sagernet/tailscale v1.102.1-sing-box-1.14-mod.5.0.20261224081547-4fb5ace8dccd // indirect
-	github.com/sagernet/wireguard-go v0.0.8-0.20261213132849-e688beddfd07 // indirect
+	github.com/sagernet/wireguard-go v0.0.8-0.20261230030348-fe59096fca7c // indirect
 	github.com/sagernet/ws v0.0.0-20231204124109-acfe8907c854 // indirect
 	github.com/smallstep/pkcs7 v0.1.1 // indirect
 	github.com/tailscale/certstore v0.1.1-0.20260409135935-3638fb84b77d // indirect

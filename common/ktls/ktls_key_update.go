@@ -58,7 +58,7 @@ func (c *Conn) handleKeyUpdate(keyUpdate *keyUpdateMsg) error {
 	}
 
 	newSecret := nextTrafficSecret(cipherSuite, *c.rawConn.In.TrafficSecret)
-	c.rawConn.In.SetTrafficSecret(cipherSuite, 0 /*tls.QUICEncryptionLevelInitial*/, newSecret)
+	c.rawConn.In.SetTrafficSecret(*c.rawConn.CipherSuite, 0 /*tls.QUICEncryptionLevelInitial*/, newSecret)
 
 	err := c.resetupRX()
 	if err != nil {
@@ -89,7 +89,7 @@ func (c *Conn) handleKeyUpdate(keyUpdate *keyUpdateMsg) error {
 		}
 
 		newSecret := nextTrafficSecret(cipherSuite, *c.rawConn.Out.TrafficSecret)
-		c.rawConn.Out.SetTrafficSecret(cipherSuite, 0 /*QUICEncryptionLevelInitial*/, newSecret)
+		c.rawConn.Out.SetTrafficSecret(*c.rawConn.CipherSuite, 0 /*QUICEncryptionLevelInitial*/, newSecret)
 
 		err = resetup()
 		if err != nil {
