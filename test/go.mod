@@ -21,7 +21,7 @@ require (
 	github.com/sagernet/sing-shadowsocks2 v0.2.2-0.20261222105445-5a07ac6276e6
 	github.com/sagernet/sing-sstp v0.0.0-20261228091910-f006d98ef71e
 	github.com/sagernet/sing-tailscale v0.0.0-20261231022127-4f42be399a89
-	github.com/sagernet/sing-tun v0.9.7-0.20261230124850-0a5519abf29b
+	github.com/sagernet/sing-tun v0.9.7-0.20261231030758-d68d7f3ac45d
 	github.com/spyzhov/ajson v0.9.4
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/goleak v1.3.0
