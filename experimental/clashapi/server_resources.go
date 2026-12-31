@@ -19,7 +19,7 @@ import (
 	"github.com/sagernet/sing/service/filemanager"
 )
 
-func (s *Server) checkAndDownloadExternalUI() {
+func (s *Server) checkAndDownloadExternalUI(ctx context.Context) {
 	if s.externalUI == "" {
 		return
 	}
@@ -28,14 +28,14 @@ func (s *Server) checkAndDownloadExternalUI() {
 		filemanager.MkdirAll(s.ctx, s.externalUI, 0o755)
 	}
 	if len(entries) == 0 {
-		err = s.downloadExternalUI()
+		err = s.downloadExternalUI(ctx)
 		if err != nil {
 			s.logger.Error("download external ui error: ", err)
 		}
 	}
 }
 
-func (s *Server) downloadExternalUI() error {
+func (s *Server) downloadExternalUI(ctx context.Context) error {
 	s.externalUIAccess.Lock()
 	defer s.externalUIAccess.Unlock()
 	var downloadURL string
@@ -70,7 +70,11 @@ func (s *Server) downloadExternalUI() error {
 		},
 	}
 	defer httpClient.CloseIdleConnections()
-	response, err := httpClient.Get(downloadURL)
+	request, err := http.NewRequestWithContext(ctx, http.MethodGet, downloadURL, nil)
+	if err != nil {
+		return err
+	}
+	response, err := httpClient.Do(request)
 	if err != nil {
 		return err
 	}

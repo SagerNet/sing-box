@@ -155,7 +155,7 @@ func (s *Server) Start(stage adapter.StartStage, scope *adapter.Scope) error {
 		return nil
 	}
 	if s.externalController {
-		s.checkAndDownloadExternalUI()
+		s.checkAndDownloadExternalUI(scope.Context())
 		var (
 			listener net.Listener
 			err      error
