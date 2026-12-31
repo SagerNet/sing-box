@@ -79,6 +79,18 @@ func (s *Shell) Kill() error {
 	return syscall.Kill(-s.waiter.Pid(), syscall.SIGKILL)
 }
 
+func (s *Shell) Hangup() error {
+	if s.isPty {
+		s.waiter.Signal(int(syscall.SIGHUP))
+	} else {
+		syscall.Shutdown(int(s.master.Fd()), syscall.SHUT_RDWR)
+	}
+	if s.stderr != nil {
+		s.stderr.Close()
+	}
+	return s.master.Close()
+}
+
 func (s *Shell) CloseWrite() error {
 	if s.isPty {
 		// A pty has no half-close; stdin EOF is delivered via the line discipline.

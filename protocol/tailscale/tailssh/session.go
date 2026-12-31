@@ -34,5 +34,6 @@ type shellSession interface {
 	Resize(rows, cols, widthPixels, heightPixels uint16) error
 	Signal(sig int) error
 	Kill() error
+	Hangup() error
 	Wait() (exitStatus uint32, err error)
 }

@@ -29,6 +29,7 @@ func (b *platformShellBackend) OpenSession(request shellRequest) (shellSession, 
 	master := os.NewFile(uintptr(dupFd), "pty-master")
 	shellSession := &platformShellSession{
 		session:      session,
+		waitExit:     sync.OnceValues(session.WaitExit),
 		closeSession: sync.OnceValue(session.Close),
 		master:       master,
 		isPty:        request.Term != "",
@@ -54,6 +55,7 @@ func (b *platformShellBackend) Close() error {
 
 type platformShellSession struct {
 	session      adapter.ShellSession
+	waitExit     func() (int32, error)
 	closeSession func() error
 	master       *os.File
 	stderr       *os.File
@@ -77,6 +79,22 @@ func (s *platformShellSession) Close() error {
 		s.stderr.Close()
 	}
 	return E.Errors(s.master.Close(), s.closeSession())
+}
+
+func (s *platformShellSession) Hangup() error {
+	if s.isPty {
+		s.session.Signal(int32(syscall.SIGHUP))
+	} else {
+		syscall.Shutdown(int(s.master.Fd()), syscall.SHUT_RDWR)
+	}
+	go func() {
+		s.waitExit()
+		s.closeSession()
+	}()
+	if s.stderr != nil {
+		s.stderr.Close()
+	}
+	return s.master.Close()
 }
 
 func (s *platformShellSession) CloseWrite() error {
@@ -108,7 +126,7 @@ func (s *platformShellSession) Kill() error {
 }
 
 func (s *platformShellSession) Wait() (uint32, error) {
-	exitStatus, err := s.session.WaitExit()
+	exitStatus, err := s.waitExit()
 	if err != nil {
 		return 0, err
 	}

@@ -32,8 +32,8 @@ func flowNetwork(network uint8) string {
 	}
 }
 
-func (t *Endpoint) isStackFlow(network uint8, source netip.AddrPort, destination netip.AddrPort) bool {
-	return t.client.LocalService(flowNetwork(network), source, destination) != tailscale.LocalServiceNone
+func (t *Endpoint) isStackFlow(network uint8, _ netip.AddrPort, destination netip.AddrPort) bool {
+	return t.client.LocalService(flowNetwork(network), destination) != tailscale.LocalServiceNone
 }
 
 func (t *Endpoint) PreMatchFlow(network string, destination netip.Addr) adapter.PreMatchAction {
@@ -69,7 +69,7 @@ func (t *Endpoint) WritePackets(packets [][]byte) error {
 }
 
 func (t *Endpoint) JudgeFlow(network uint8, source netip.AddrPort, destination netip.AddrPort, firstPacket []byte) tun.FlowVerdict {
-	switch t.client.LocalService(flowNetwork(network), source, destination) {
+	switch t.client.LocalService(flowNetwork(network), destination) {
 	case tailscale.LocalServiceNone:
 	case tailscale.LocalServiceReject:
 		return tun.FlowVerdict{Action: tun.ActionReject}
@@ -150,7 +150,7 @@ func (t *Endpoint) NewDNSPacket(payload []byte, source M.Socksaddr, destination 
 func (t *Endpoint) NewConnectionEx(_ context.Context, conn net.Conn, source M.Socksaddr, destination M.Socksaddr, onClose N.CloseHandlerFunc) {
 	ctx := log.ContextWithNewID(t.ctx)
 	metadata := t.inboundMetadata(source, destination)
-	service := t.client.LocalService(N.NetworkTCP, source.AddrPort(), destination.AddrPort())
+	service := t.client.LocalService(N.NetworkTCP, destination.AddrPort())
 	if service != tailscale.LocalServiceNone {
 		err := N.ReportConnHandshakeSuccess(conn, conn)
 		if err != nil {
@@ -193,7 +193,7 @@ func (t *Endpoint) NewConnectionEx(_ context.Context, conn net.Conn, source M.So
 func (t *Endpoint) NewPacketConnectionEx(_ context.Context, conn N.PacketConn, source M.Socksaddr, destination M.Socksaddr, onClose N.CloseHandlerFunc) {
 	ctx := log.ContextWithNewID(t.ctx)
 	metadata := t.inboundMetadata(source, destination)
-	if t.client.LocalService(N.NetworkUDP, source.AddrPort(), destination.AddrPort()) == tailscale.LocalServiceDNS {
+	if t.client.LocalService(N.NetworkUDP, destination.AddrPort()) == tailscale.LocalServiceDNS {
 		t.logger.InfoContext(ctx, "inbound MagicDNS packet connection from ", source)
 		err := N.ReportPacketConnHandshakeSuccess(conn, nil)
 		if err == nil {

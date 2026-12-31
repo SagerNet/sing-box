@@ -79,7 +79,7 @@ func New(ctx context.Context, client *tailscale.Client, platformInterface adapte
 		LookupUser: s.lookupUser,
 	})
 	s.backend = selectShellBackend(platformInterface)
-	fwdHandler := &gliderssh.ForwardedTCPHandler{}
+	fwdHandler := &reverseForwardHandler{}
 	unixFwdHandler := &gliderssh.ForwardedUnixHandler{}
 	sshServer := &gliderssh.Server{
 		Version:              "sing-box",
@@ -437,7 +437,7 @@ func (s *Server) handleSession(session gliderssh.Session) {
 	// request loop ends (winCh close) and the connection closes (session context done).
 	shellAccess.Lock()
 	shellAlive = false
-	s.closeShell(shellSession)
+	s.closeShell(ctx, shellSession)
 	shellAccess.Unlock()
 }
 
@@ -490,10 +490,15 @@ func (s *Server) openShell(request shellRequest) (shellSession, error) {
 	return shell, nil
 }
 
-func (s *Server) closeShell(shell shellSession) {
+func (s *Server) closeShell(ctx context.Context, shell shellSession) {
 	s.access.Lock()
 	delete(s.shells, shell)
 	s.access.Unlock()
+	_, isTermination := errors.AsType[*tsssh.TerminationError](context.Cause(ctx))
+	if ctx.Err() != nil && !isTermination {
+		shell.Hangup()
+		return
+	}
 	shell.Close()
 }
 
@@ -599,7 +604,7 @@ func (s *Server) handleSFTP(ctx context.Context, cancel context.CancelCauseFunc,
 	// Use the cancelable child ctx (not session.Context()) so SessionDuration and
 	// revocation also terminate SFTP transfers.
 	s.pumpSession(ctx, session, sftpSession, nil)
-	s.closeShell(sftpSession)
+	s.closeShell(ctx, sftpSession)
 }
 
 func (s *Server) serveBuiltinSFTP(ctx context.Context, session gliderssh.Session, user *adapter.PlatformUser) {

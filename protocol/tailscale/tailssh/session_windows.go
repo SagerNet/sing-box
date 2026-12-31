@@ -422,6 +422,10 @@ func (s *windowsShellSession) Kill() error {
 	return windows.TerminateProcess(s.process, 1)
 }
 
+func (s *windowsShellSession) Hangup() error {
+	return s.Close()
+}
+
 func (s *windowsShellSession) CloseWrite() error {
 	return s.input.Close()
 }
